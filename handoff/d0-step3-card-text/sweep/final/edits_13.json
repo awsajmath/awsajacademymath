@@ -1,0 +1,1243 @@
+[
+ {
+  "fid": 2615,
+  "set": {
+   "visual": [
+    "Draw 1 flat split into rods.",
+    "Count the rods.",
+    "Draw 6 flats split into rods.",
+    "Count all the rods."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Visual list was 5 lines and counted the tens in 10s."
+ },
+ {
+  "fid": 2616,
+  "set": {
+   "concrete": [
+    "Put out base 10 flats like the slide.",
+    "Touch each flat and count in 100s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One concrete line held two actions."
+ },
+ {
+  "fid": 2621,
+  "set": {
+   "concrete": [
+    "Put down base 10 flats one at a time.",
+    "Count in 100s as you put each flat.",
+    "Hold up each number card.",
+    "Check if you said that number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One concrete line held two actions."
+ },
+ {
+  "fid": 2623,
+  "set": {
+   "concrete": [
+    "Put out 9 flats: 900.",
+    "Add 1 more flat: 10 hundreds.",
+    "Stack the 10 flats.",
+    "Count the flats in 100s."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Comparing the 10 flats with a thousand cube named the answer 1,000."
+ },
+ {
+  "fid": 2624,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "Th",
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Put out 10 hundreds counters.",
+    "Count them in 100s."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The chart loaded a 1,000 counter and a step swapped for 1 thousands counter, which both give the answer 1,000."
+ },
+ {
+  "fid": 2629,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The place value chart loaded 438, which builds the hidden answer."
+ },
+ {
+  "fid": 2634,
+  "set": {
+   "concrete": [
+    "Read the digits of 476: 4, 7 and 6.",
+    "Put counters for each digit in its column.",
+    "Check: each digit matches its column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The base 10 tool loaded 476 already built, which is the asked drawing."
+ },
+ {
+  "fid": 2637,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 5 green 100 counters.",
+    "Count them in 100s.",
+    "Point to the red 1 counter.",
+    "Count on 1 more."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "math"
+  ],
+  "why": "The chart loaded 501 in the right columns, and the visual digit per column led to 51."
+ },
+ {
+  "fid": 2638,
+  "set": {
+   "concrete": [
+    "Put out 4 flats, 21 rods and 14 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Keep exchanging 10 rods for 1 flat.",
+    "Count the flats, rods and cubes."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "Concrete list was 5 lines and spelled out exactly two rod exchanges."
+ },
+ {
+  "fid": 2639,
+  "set": {
+   "visual": [
+    "Draw 3 counters in the tens or ones next to the 3 hundreds.",
+    "Write the number.",
+    "Draw the 3 counters a different way.",
+    "Write that number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was 5 lines."
+ },
+ {
+  "fid": 2640,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both charts loaded 326, the hidden answer."
+ },
+ {
+  "fid": 2641,
+  "set": {
+   "concrete": [
+    "Lay out 3 ten rods.",
+    "Count in 10s: 10, 20, 30.",
+    "Add 1 more rod.",
+    "Count in 10s again."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 3
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Laying out 4 rods and a tool of 4 rods gave the answer 40."
+ },
+ {
+  "fid": 2649,
+  "set": {
+   "concrete": [
+    "Build a cube tower for the cat bar.",
+    "Build a cube tower for the fish bar.",
+    "Stand them side by side.",
+    "Count the extra cubes on the taller tower."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube"
+    }
+   ],
+   "visual": [
+    "Read the top of the cat bar on the scale.",
+    "Read the top of the fish bar on the scale.",
+    "Draw 2 bars for the 2 numbers.",
+    "Mark the gap."
+   ],
+   "visual_tool": [
+    {
+     "k": "barchart",
+     "cats": [
+      "cat",
+      "dog",
+      "fish",
+      "bird"
+     ],
+     "vals": [
+      5,
+      7,
+      3,
+      2
+     ],
+     "step": 1,
+     "max": 8,
+     "title": "Our pets",
+     "axis": "children"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Cards and tools gave the bar values 5 and 3, which are blanks in the asked number sentence."
+ },
+ {
+  "fid": 2650,
+  "set": {
+   "concrete": [
+    "Build a cube tower for the Sara bar.",
+    "Build a cube tower for the Mona bar.",
+    "Stand them side by side.",
+    "Count the extra cubes on the taller tower."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube"
+    }
+   ],
+   "visual": [
+    "Read the top of the Sara bar on the scale.",
+    "Read the top of the Mona bar on the scale.",
+    "Draw 2 bars for the 2 numbers.",
+    "Mark the gap."
+   ],
+   "visual_tool": [
+    {
+     "k": "barchart",
+     "cats": [
+      "Ali",
+      "Sara",
+      "Omar",
+      "Mona"
+     ],
+     "vals": [
+      6,
+      10,
+      9,
+      4
+     ],
+     "step": 2,
+     "max": 12,
+     "title": "Books we read",
+     "axis": "books"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Cards and tools gave the bar values 10 and 4, which are blanks in the asked number sentence."
+ },
+ {
+  "fid": 2651,
+  "set": {
+   "visual": [
+    "Write the number on top of each bar.",
+    "Check Ali's bar against 6.",
+    "Find the tallest bar.",
+    "Find the gap between Sara and Omar."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was 5 lines."
+ },
+ {
+  "fid": 2653,
+  "set": {
+   "concrete": [
+    "Line up ten rods to match the Sam bar.",
+    "Line up ten rods to match the Teddy bar.",
+    "Count the extra rods in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod"
+    }
+   ],
+   "visual": [
+    "Read the top of the Sam bar on the scale.",
+    "Read the top of the Teddy bar on the scale.",
+    "Draw 2 bars for the 2 numbers.",
+    "Mark the gap."
+   ],
+   "visual_tool": [
+    {
+     "k": "barchart",
+     "cats": [
+      "Sam",
+      "Ali",
+      "Teddy"
+     ],
+     "vals": [
+      70,
+      45,
+      40
+     ],
+     "step": 10,
+     "max": 80,
+     "title": "Points in a game",
+     "axis": "points"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Cards and tools gave the bar values 70 and 40, which are blanks in the asked number sentence."
+ },
+ {
+  "fid": 2656,
+  "set": {
+   "concrete": [
+    "Make 40 with 4 rods.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 1 rod and 5 cubes.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 2663,
+  "set": {
+   "concrete": [
+    "Put out 5 rods and 3 cubes.",
+    "Push them together.",
+    "Count them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One concrete line held two actions."
+ },
+ {
+  "fid": 2677,
+  "set": {
+   "concrete": [
+    "Build 5 rows of 4 counters.",
+    "Count all the counters.",
+    "Count the counters in 1 row.",
+    "Count the counters in 1 column."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines with two actions on one line."
+ },
+ {
+  "fid": 2687,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cube",
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapes3d",
+     "shape": "cube",
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The 3D shape tools loaded every face numbered, which counts to 6, the slide's hidden answer."
+ },
+ {
+  "fid": 2688,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cube",
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapes3d",
+     "shape": "cube",
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The 3D shape tools loaded every face numbered and the net open, which shows the answer 6."
+ },
+ {
+  "fid": 2689,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cuboid",
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "nets",
+     "shape": "cuboid"
+    },
+    {
+     "k": "shapes3d",
+     "shape": "cuboid",
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The 3D shape tools loaded every face numbered, which counts to 6, the slide's hidden answer."
+ },
+ {
+  "fid": 2690,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "triangular pyramid"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "triangular pyramid"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both tools loaded every edge and vertex numbered, which counts the straws and clay balls asked for."
+ },
+ {
+  "fid": 2691,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "triangular prism"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "nets",
+     "shape": "triangular prism"
+    },
+    {
+     "k": "shapes3d",
+     "shape": "triangular prism"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both tools loaded every edge and vertex numbered, which counts the straws and clay balls asked for."
+ },
+ {
+  "fid": 2692,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "square pyramid"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "nets",
+     "shape": "square pyramid"
+    },
+    {
+     "k": "shapes3d",
+     "shape": "square pyramid"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both tools loaded every edge and vertex numbered, which shows the asked 8 and 5."
+ },
+ {
+  "fid": 2693,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "square pyramid"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "nets",
+     "shape": "square pyramid"
+    },
+    {
+     "k": "shapes3d",
+     "shape": "square pyramid"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both tools loaded every edge and vertex numbered, which shows the asked 8 and 5."
+ },
+ {
+  "fid": 2694,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cuboid"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "nets",
+     "shape": "cuboid"
+    },
+    {
+     "k": "shapes3d",
+     "shape": "cuboid"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both tools loaded every edge numbered, which shows the 12 the question asks about."
+ },
+ {
+  "fid": 2696,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cube"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapes3d",
+     "shape": "cube"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both tools loaded every edge and vertex numbered, which shows 12 and 8 and so the kit."
+ },
+ {
+  "fid": 2698,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cuboid"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cuboid"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both tools loaded every edge numbered, which counts to the answer 12."
+ },
+ {
+  "fid": 2699,
+  "set": {
+   "visual": [
+    "Point to prism A and prism B.",
+    "Find the long edges in both.",
+    "Find the short edges in both.",
+    "Compare the edge lengths."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual lines used the word same, which is the blank answer."
+ },
+ {
+  "fid": 2701,
+  "set": {
+   "visual": [
+    "Use a printed hundred chart.",
+    "Run a finger along each row of 10.",
+    "Count the rows."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: a hundred chart, not a hundred square."
+ },
+ {
+  "fid": 2704,
+  "set": {
+   "concrete": [
+    "Make 2 cubes and 7 cubes: 9 ones.",
+    "Make 2 rods and 7 rods.",
+    "Count the tens.",
+    "Do the same with flats."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two concrete lines each held two actions."
+ },
+ {
+  "fid": 2705,
+  "set": {
+   "concrete": [
+    "Take away 8 cubes from 15 cubes: 7 ones.",
+    "Make 15 rods.",
+    "Take away 8 rods.",
+    "Count the tens left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One concrete line held two actions."
+ },
+ {
+  "fid": 2707,
+  "set": {
+   "concrete": [
+    "Make 6 cubes and 4 cubes: 10 ones.",
+    "Make 6 rods and 4 rods.",
+    "Count the tens.",
+    "Do the same with hundred counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two concrete lines each held two actions."
+ },
+ {
+  "fid": 2708,
+  "set": {
+   "concrete": [
+    "Make a tower of 7 cubes, each worth 10: 4 red and 3 blue.",
+    "Take the red cubes away and count in 10s.",
+    "Put them back.",
+    "Take the blue cubes away and count in 10s."
+   ],
+   "visual": [
+    "Point to the bar: 70 on top, 40 and 30 below.",
+    "Cover the 40 part.",
+    "Read the part left.",
+    "Do the same for the 30 part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions each in both lists."
+ },
+ {
+  "fid": 2710,
+  "set": {
+   "concrete": [
+    "Put out 5 flats.",
+    "Add flats until you have 9.",
+    "Count the flats you added.",
+    "Put 4 flats and 3 flats together."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One concrete line held two actions."
+ },
+ {
+  "fid": 2711,
+  "set": {
+   "concrete": [
+    "Lay out 6 rods and 5 rods.",
+    "Change 10 rods for a flat.",
+    "Read the number.",
+    "Compare it with 1,100."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 2712,
+  "set": {
+   "concrete": [
+    "Take away 6 cubes from 13 cubes: 7 ones.",
+    "Make 13 rods.",
+    "Take away 6 rods.",
+    "Count the tens left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One concrete line held two actions."
+ },
+ {
+  "fid": 2715,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 52,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The base 10 tool loaded b = 8, the answer, as cubes in the second row."
+ },
+ {
+  "fid": 2716,
+  "set": {
+   "concrete": [
+    "Build 37, 28 and 16 with rods and cubes.",
+    "Push all the rods and cubes together.",
+    "Change each group of 10 cubes for a rod.",
+    "Count the rods, then the cubes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "The 21 ones need two exchanges, not one, and a line held two actions."
+ },
+ {
+  "fid": 2719,
+  "set": {
+   "visual": [
+    "Point to the bar: 80 on top, 35 and ? below.",
+    "Draw a number line.",
+    "Count back 30 from 80.",
+    "Count back 5 more."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One visual line held two actions."
+ },
+ {
+  "fid": 2720,
+  "set": {
+   "visual": [
+    "Point to the Car A bar and the 26 more.",
+    "Point to the Car B bar.",
+    "Find how long the Car B bar is."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "A visual line told students to add, the asked choice, and put the 26 on the wrong bar."
+ },
+ {
+  "fid": 2721,
+  "set": {
+   "concrete": [
+    "Build 24 with 2 rods and 4 cubes.",
+    "Add 5 rods and count.",
+    "Change 1 rod for 10 cubes.",
+    "Take away 1 rod and 5 cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 6 lines."
+ },
+ {
+  "fid": 2722,
+  "set": {
+   "concrete": [
+    "Build 46 and 37 with rods and cubes.",
+    "Push them together.",
+    "Count the rods, then the cubes."
+   ],
+   "visual": [
+    "Point to the 2 numbers in the story.",
+    "Decide where each number goes in the bar.",
+    "Write the numbers in the bar.",
+    "Find the total: tens first, then ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "barbuilder",
+     "story": "A machine packs 46 boxes, then 37 more. Complete the bar. Then complete the number sentence.",
+     "target": {
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       46,
+       37
+      ]
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Steps and a bar model tool filled in the bar, which is the asked answer, and named the operation."
+ },
+ {
+  "fid": 2729,
+  "set": {
+   "concrete": [
+    "Look at 0 to 1 cm on a real ruler.",
+    "Count the small spaces."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counting the small marks from 0 to 1 cm gives 9 or 11, not the 10 spaces."
+ },
+ {
+  "fid": 2737,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "mm": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 10,
+     "rows": 3
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The ruler loaded a stick from 0 to 7 and the grid had exactly 7 squares, which draw the asked line."
+ },
+ {
+  "fid": 2741,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "mm": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 10,
+     "rows": 3
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The ruler loaded a stick from 0 to 5 and the grid had exactly 5 squares, which draw the asked line."
+ },
+ {
+  "fid": 2744,
+  "set": {
+   "visual": [
+    "Draw a line 1 cm long with a ruler.",
+    "Look at a meter stick.",
+    "Compare the line with the meter stick."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Drawing a tiny box for 1 cm and a long bar for 1 m told which one is longer."
+ },
+ {
+  "fid": 2751,
+  "set": {
+   "concrete": [
+    "Lay three 1 cm cubes in a row.",
+    "Lay three 1 inch tiles in a row.",
+    "Lay three 1 foot rulers end to end.",
+    "Compare each row with the size of a guitar."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "3 cm cubes and 3 foot rulers read as cubes 3 cm long and rulers 3 feet long."
+ },
+ {
+  "fid": 2755,
+  "set": {
+   "visual": [
+    "Draw a bar for 1 L.",
+    "Split it into 100 mL parts.",
+    "Count the parts in 100s."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Drawing 1 L as 10 cups of 100 mL spelled out the answer 1,000."
+ },
+ {
+  "fid": 2756,
+  "set": {
+   "visual": [
+    "Draw a bar for 1,000.",
+    "Split it into 5 equal parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One visual line held two actions."
+ },
+ {
+  "fid": 2760,
+  "set": {
+   "visual": [
+    "Draw 3 bottles of 1 L.",
+    "Write how many mL each bottle holds.",
+    "Draw a cup of 300 mL."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Drawing 3 bottles of 1,000 mL spelled out the blank 3,000."
+ },
+ {
+  "fid": 2767,
+  "set": {
+   "concrete": [
+    "Fill a jug like jug A on the slide.",
+    "Fill a jug like jug B on the slide.",
+    "Pour each into its own tall jug of the same size.",
+    "Compare the water lines."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Pouring both jugs into the same tall jug mixes them, so they cannot be compared."
+ },
+ {
+  "fid": 2768,
+  "set": {
+   "visual": [
+    "Draw a bar for 1 L.",
+    "Split it into 100 mL parts.",
+    "Count the parts in 100s."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "A bar of 10 boxes of 100 mL spelled out the answer 1,000."
+ },
+ {
+  "fid": 2769,
+  "set": {
+   "visual": [
+    "Draw a bar for 1,000.",
+    "Split it into 10 equal parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One visual line held two actions."
+ },
+ {
+  "fid": 2784,
+  "set": {
+   "concrete": [
+    "Put a ruler on your paper.",
+    "Make a dot at 0.",
+    "Make a dot 6 small marks past 5 cm.",
+    "Join the dots with a line."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "Both rulers loaded a pencil from 0 to 5.6 cm, which is the asked line, and a step held two actions."
+ },
+ {
+  "fid": 2792,
+  "set": {
+   "concrete": [
+    "Put a ruler on your paper.",
+    "Make a dot at 0.",
+    "Make a dot 7 small marks past 5 cm.",
+    "Join the dots with a line."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "Both rulers loaded a pencil from 0 to 5.7 cm, which is the asked line, and a step held two actions."
+ },
+ {
+  "fid": 2797,
+  "set": {
+   "visual": [
+    "Draw a line 1 cm long with a ruler.",
+    "Look at a meter stick.",
+    "Compare the line with the meter stick."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Drawing a long bar for 1 m and a tiny bar for 1 cm told which one is longer."
+ },
+ {
+  "fid": 2798,
+  "set": {
+   "concrete": [
+    "Lay a meter stick on the floor.",
+    "Lay base 10 rods along it, end to end.",
+    "Count the rods in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod"
+    }
+   ],
+   "visual": [
+    "Draw a bar for 1 m.",
+    "Split it into 10 cm parts.",
+    "Count the parts in 10s."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "A tool of exactly 10 rods and 10 parts of 10 cm spelled out 100, and a line had brackets."
+ }
+]

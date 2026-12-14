@@ -1,0 +1,1665 @@
+[
+ {
+  "id": 456,
+  "slug": "g1-compare-mass",
+  "slide": 20,
+  "section": "You Do",
+  "slide_text": "Extra Practice Compare mass 2 ★ Count the cubes. The car balances 6 cubes. Answer: 6",
+  "old": {
+   "concrete": [
+    "Put the car on one pan of a real balance.",
+    "Add cubes to the other pan, 1 at a time.",
+    "Stop when it is level. Count: 6 cubes."
+   ],
+   "visual": [
+    "Touch and number each cube in the picture: 1 to 6.",
+    "Check the scale is level first."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "car"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 6
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put the car on one pan of a real balance.",
+    "Add cubes to the other pan, 1 at a time.",
+    "Stop when it is level. Count the cubes."
+   ],
+   "visual": [
+    "Point to the beam. It is level.",
+    "Touch and count each cube in the picture."
+   ],
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 6,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "fix": "math, tool, steps: Gave away the count; tool balance was not level.",
+  "all_slides": [
+   20
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-compare-mass",
+    "grade": "G1",
+    "slide": 20,
+    "q": 1,
+    "concrete": [
+     "Put the car on one pan of a real balance.",
+     "Add cubes to the other pan, 1 at a time.",
+     "Stop when it is level. Count the cubes."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the beam. It is level.",
+     "Touch and count each cube in the picture."
+    ],
+    "visual_tool": [
+     {
+      "k": "countmat",
+      "n": 6,
+      "kind": "cube",
+      "layout": "line"
+     }
+    ],
+    "teacher": "“Level, so the car has the same mass as 6 cubes.”",
+    "intro": "In this problem we measure with cubes.",
+    "point": "Level: the car has the mass of 6 cubes."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-compare-mass_s20.png"
+ },
+ {
+  "id": 2542,
+  "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+  "slide": 7,
+  "section": "I Do",
+  "slide_text": "I Do Subtract two 2-digit numbers (across a 10) 1 Work out 34 − 5. There are only 4 ones. Tens Ones Tens Ones 34 = 2 tens and 1 4 ones 34 − 5 = 2 9 Answer: 34 = 2 tens and 14 ones · 34 − 5 = 29",
+  "old": {
+   "concrete": [
+    "Build 34 with rods and cubes.",
+    "Not enough ones: exchange 1 rod for 10 cubes.",
+    "Take away 5 cubes.",
+    "Count what is left: 29."
+   ],
+   "visual": [
+    "Draw 34 as sticks and dots.",
+    "Break 1 stick into 10 dots.",
+    "Cross out 5 dots.",
+    "Count what is left: 29."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Build 34 with rods and cubes.",
+    "Not enough ones: exchange 1 rod for 10 cubes.",
+    "Take away 5 cubes.",
+    "Count what is left: 29."
+   ],
+   "visual": [
+    "Point to 34 on the top mat: 3 rods and 4 cubes.",
+    "Point to the bottom mat: 1 rod is now 10 cubes.",
+    "Point to the 5 crossed-out cubes.",
+    "Count what is left: 29."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "picture: Slide already shows 34 and the exchange with 5 cubes crossed out.",
+  "all_slides": [
+   7
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+    "grade": "G1",
+    "slide": 7,
+    "q": 1,
+    "concrete": [
+     "Build 34 with rods and cubes.",
+     "Not enough ones: exchange 1 rod for 10 cubes.",
+     "Take away 5 cubes.",
+     "Count what is left: 29."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to 34 on the top mat: 3 rods and 4 cubes.",
+     "Point to the bottom mat: 1 rod is now 10 cubes.",
+     "Point to the 5 crossed-out cubes.",
+     "Count what is left: 29."
+    ],
+    "visual_tool": null,
+    "teacher": "“Only 4 ones. Exchange 1 ten: 2 tens and 14 ones. 14 − 5 = 9.”",
+    "intro": "In this problem we take 5 from 34.",
+    "point": "Not enough ones: exchange 1 ten for 10 ones. The number stays the same."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-subtract-two-2-digit-numbers-across-a-10_s7.png"
+ },
+ {
+  "id": 2857,
+  "slug": "g1-use-arrays",
+  "slide": 4,
+  "section": "Check",
+  "slide_text": "Check: what do I already know? Use arrays 5 5 + 5 + 5 = 1 5 6 3 groups of 2 = 6 7 Is it a row or a column?",
+  "old": {
+   "concrete": [
+    "Make 3 towers of 5 cubes.",
+    "Count in 5s: 5, 10, 15."
+   ],
+   "visual": [
+    "Draw 3 jumps of 5 on a number line."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Make 3 towers of 5 cubes.",
+    "Count in 5s: 5, 10, 15."
+   ],
+   "visual": [
+    "Draw 3 jumps of 5 on a number line."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "unchanged in the sweep",
+  "all_slides": [
+   4,
+   5
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-use-arrays",
+    "grade": "G1",
+    "slide": 4,
+    "q": 1,
+    "concrete": [
+     "Make 3 towers of 5 cubes.",
+     "Count in 5s: 5, 10, 15."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw 3 jumps of 5 on a number line."
+    ],
+    "visual_tool": null,
+    "teacher": "“5 added 3 times is 15.”",
+    "intro": "In this problem we add 5 three times.",
+    "point": "Repeated addition."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-use-arrays_s4.png"
+ },
+ {
+  "id": 297,
+  "slug": "g1-block-diagrams",
+  "slide": 22,
+  "section": "You Do",
+  "slide_text": "Extra Practice Block diagrams 3 ★★★ Tiny says: “2 more children chose orange than red.” Circle Yes or No. Explain why. yellow orange red blue 0 1 2 3 4 5 6 7 8 9 10 11 12 Yes No 9 − 5 = 4 Answer: No. Orange 9, red 5. 9 − 5 = 4 more.",
+  "old": {
+   "concrete": [
+    "Build a tower of 9 cubes (orange) and 5 cubes (red).",
+    "Stand them side by side on the table.",
+    "Count the cubes above the shorter tower: 4."
+   ],
+   "visual": [
+    "Draw a line across from the top of red.",
+    "Count the blocks of orange above the line: 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      11,
+      9,
+      5,
+      9
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barchart",
+     "cats": [
+      "yellow",
+      "orange",
+      "red",
+      "blue"
+     ],
+     "vals": [
+      11,
+      9,
+      5,
+      9
+     ],
+     "step": 1,
+     "max": 12
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Build a tower of 9 cubes for orange.",
+    "Build a tower of 5 cubes for red.",
+    "Stand them side by side on the table.",
+    "Count the cubes above the shorter tower: 4."
+   ],
+   "visual": [
+    "Draw a line across from the top of red.",
+    "Count the blocks of orange above the line: 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      9,
+      5
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barchart",
+     "cats": [
+      "yellow",
+      "orange",
+      "red",
+      "blue"
+     ],
+     "vals": [
+      11,
+      9,
+      5,
+      9
+     ],
+     "step": 1,
+     "max": 12
+    }
+   ]
+  },
+  "fix": "wording, tool, steps: No asides in brackets; tool shows the towers of 9 and 5.",
+  "all_slides": [
+   22
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-block-diagrams",
+    "grade": "G1",
+    "slide": 22,
+    "q": 1,
+    "concrete": [
+     "Build a tower of 9 cubes for orange.",
+     "Build a tower of 5 cubes for red.",
+     "Stand them side by side on the table.",
+     "Count the cubes above the shorter tower: 4."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       9,
+       5
+      ]
+     }
+    ],
+    "visual": [
+     "Draw a line across from the top of red.",
+     "Count the blocks of orange above the line: 4."
+    ],
+    "visual_tool": [
+     {
+      "k": "barchart",
+      "cats": [
+       "yellow",
+       "orange",
+       "red",
+       "blue"
+      ],
+      "vals": [
+       11,
+       9,
+       5,
+       9
+      ],
+      "step": 1,
+      "max": 12
+     }
+    ],
+    "teacher": "“How many more is the gap. 9 − 5 = 4.”",
+    "intro": "In this problem we check Tiny's idea.",
+    "point": "★★★ Orange 9 and red 5: the gap is 4, not 2."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-block-diagrams_s22.png"
+ },
+ {
+  "id": 2821,
+  "slug": "g1-unit-fractions",
+  "slide": 14,
+  "section": "You Do",
+  "slide_text": "You Do Unit fractions Turn to page 4. Start at ★. Go as far as you can. 1 ★ Write the fraction that is shaded. 2 ★ Write the fraction that is circled. 3 ★★ Circle the shapes with 1 equal part shaded. 4 ★★★ Split the square into 4 equal parts. Shade 1 part. Write the fraction. 1 ★ Write the fraction that is shaded. ___ parts ___ shaded 1 2 ★ Write the fraction that is circled. ___ parts 1 3 ★★ Circle the shapes with 1 equal part shaded. A B C 4 ★★★ Split the square into 4 equal parts. Shade 1 part. Write the fraction. 1",
+  "old": {
+   "concrete": [
+    "Fold a paper square in half, then in half again.",
+    "Open it: 4 equal parts.",
+    "Shade 1 part."
+   ],
+   "visual": [
+    "Draw a square.",
+    "Draw 1 line down and 1 line across the middle.",
+    "Shade 1. Write 1 over 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4,
+     "shade": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "square"
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Fold a paper square in half, then in half again.",
+    "Open it: 4 equal parts.",
+    "Shade 1 part."
+   ],
+   "visual": [
+    "Draw a square.",
+    "Draw 1 line down and 1 line across the middle.",
+    "Shade 1 part.",
+    "Write 1 over 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    }
+   ]
+  },
+  "fix": "tool, wording: Strip tool for a paper square; two actions on one line.",
+  "all_slides": [
+   14,
+   15
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-unit-fractions",
+    "grade": "G1",
+    "slide": 14,
+    "q": 4,
+    "concrete": [
+     "Fold a paper square in half, then in half again.",
+     "Open it: 4 equal parts.",
+     "Shade 1 part."
+    ],
+    "concrete_tool": [
+     {
+      "k": "partition",
+      "shape": "square",
+      "parts": 4,
+      "shade": 1
+     }
+    ],
+    "visual": [
+     "Draw a square.",
+     "Draw 1 line down and 1 line across the middle.",
+     "Shade 1 part.",
+     "Write 1 over 4."
+    ],
+    "visual_tool": [
+     {
+      "k": "partition",
+      "shape": "square",
+      "parts": 4,
+      "shade": 1
+     }
+    ],
+    "teacher": "“4 parts that are the same size. 1 of 4 is   1  4  .”",
+    "intro": "In this problem we make   1  4  .",
+    "point": "2 lines through the middle make 4 equal parts. 1 shaded is   1  4  ."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-unit-fractions_s14.png"
+ },
+ {
+  "id": 679,
+  "slug": "g1-count-in-3s",
+  "slide": 21,
+  "section": "You Do",
+  "slide_text": "Extra Practice Count in 3s 2 ★ Count in 3s. Fill in the missing numbers. 0 3 12 21 Answer: 6, 9, 15, 18",
+  "old": {
+   "concrete": [
+    "Jump a counter in 3s on a number track from 0 to 21."
+   ],
+   "visual": [
+    "Draw jumps of 3 from 0 to 21.",
+    "Write 6, 9, 15, 18."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 0,
+     "to": 21,
+     "hide": [
+      6,
+      9,
+      15,
+      18
+     ],
+     "marker": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 21,
+     "jumps": [
+      [
+       0,
+       3,
+       "+3"
+      ],
+      [
+       3,
+       6,
+       "+3"
+      ],
+      [
+       6,
+       9,
+       "+3"
+      ],
+      [
+       9,
+       12,
+       "+3"
+      ],
+      [
+       12,
+       15,
+       "+3"
+      ],
+      [
+       15,
+       18,
+       "+3"
+      ],
+      [
+       18,
+       21,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put a counter on 0 on a number track.",
+    "Jump it 3 squares each time to 21.",
+    "Say each number it lands on."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 21.",
+    "Draw jumps of 3 from 0.",
+    "Write each landing number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 0,
+     "to": 21,
+     "hide": [
+      6,
+      9,
+      15,
+      18
+     ],
+     "marker": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 21,
+     "labels": [
+      0,
+      3,
+      12,
+      21
+     ],
+     "jumps": [
+      [
+       0,
+       3,
+       "+3"
+      ],
+      [
+       3,
+       6,
+       "+3"
+      ],
+      [
+       6,
+       9,
+       "+3"
+      ],
+      [
+       9,
+       12,
+       "+3"
+      ],
+      [
+       12,
+       15,
+       "+3"
+      ],
+      [
+       15,
+       18,
+       "+3"
+      ],
+      [
+       18,
+       21,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "fix": "steps, math, tool: Concrete was one line; visual wrote the You Do answers.",
+  "all_slides": [
+   21
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-count-in-3s",
+    "grade": "G1",
+    "slide": 21,
+    "q": 1,
+    "concrete": [
+     "Put a counter on 0 on a number track.",
+     "Jump it 3 squares each time to 21.",
+     "Say each number it lands on."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 21,
+      "hide": [
+       6,
+       9,
+       15,
+       18
+      ],
+      "marker": 0
+     }
+    ],
+    "visual": [
+     "Draw a number line from 0 to 21.",
+     "Draw jumps of 3 from 0.",
+     "Write each landing number."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 21,
+      "labels": [
+       0,
+       3,
+       12,
+       21
+      ],
+      "jumps": [
+       [
+        0,
+        3,
+        "+3"
+       ],
+       [
+        3,
+        6,
+        "+3"
+       ],
+       [
+        6,
+        9,
+        "+3"
+       ],
+       [
+        9,
+        12,
+        "+3"
+       ],
+       [
+        12,
+        15,
+        "+3"
+       ],
+       [
+        15,
+        18,
+        "+3"
+       ],
+       [
+        18,
+        21,
+        "+3"
+       ]
+      ]
+     }
+    ],
+    "teacher": "“3 more than 3 is 6. 3 more than 12 is 15.”",
+    "intro": "In this problem we fill gaps counting in 3s.",
+    "point": "Fill gaps counting in 3s."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-count-in-3s_s21.png"
+ },
+ {
+  "id": 999,
+  "slug": "g1-divide-by-10",
+  "slide": 10,
+  "section": "We Do",
+  "slide_text": "We Do Divide by 10 2 Count the jumps of 10 from 0 to 90. 0 10 20 30 40 50 60 70 80 90 90 ÷ 10 = 9 Answer: 9 jumps · 90 ÷ 10 = 9",
+  "old": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 90. A student walks to 90 in 10s.",
+    "Put a counter on 0 on your desk number line, 0 to 90.",
+    "Move it in jumps of 10 to 90. Count the jumps: 9.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Draw jumps of 10 from 0 to 90.",
+    "Count the jumps."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line, 0 to 90.",
+    "Move it in jumps of 10 to 90.",
+    "Count the jumps: 9."
+   ],
+   "visual": [
+    "Point to 0 on the number line.",
+    "Draw jumps of 10 to 90.",
+    "Count the jumps."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "floor, picture: Not the first number-line card in the lesson, so no floor walk; slide already shows the line.",
+  "all_slides": [
+   10
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-divide-by-10",
+    "grade": "G1",
+    "slide": 10,
+    "q": 1,
+    "concrete": [
+     "Put a counter on 0 on your desk number line, 0 to 90.",
+     "Move it in jumps of 10 to 90.",
+     "Count the jumps: 9."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to 0 on the number line.",
+     "Draw jumps of 10 to 90.",
+     "Count the jumps."
+    ],
+    "visual_tool": null,
+    "teacher": "“9 jumps of 10 make 90.”",
+    "intro": "In this problem we count jumps of 10 to 90.",
+    "point": "Each jump is one group of 10: the number of jumps is the answer."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-divide-by-10_s10.png"
+ },
+ {
+  "id": 318,
+  "slug": "g1-bonds-to-10",
+  "slide": 20,
+  "section": "You Do",
+  "slide_text": "Extra Practice Bonds to 10 5 Add or subtract. Write the answer under the line. 2 8 + 10 6 − Answer: 10, 4",
+  "old": {
+   "concrete": [
+    "Put 2 and 8 counters on a ten frame: full, 10.",
+    "Put 10 counters. Take away 6: 4 left."
+   ],
+   "visual": [
+    "Draw a ten frame for each.",
+    "Write the answer under the line."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "column",
+     "op": "+",
+     "a": 2,
+     "b": 8,
+     "mode": "manual"
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put 2 and 8 counters on a ten frame. Count them.",
+    "Put 10 counters. Take away 6. Count what is left."
+   ],
+   "visual": [
+    "Draw a ten frame next to 2 + 8. Draw 2 dots and 8 dots.",
+    "Draw a ten frame next to 10 − 6. Draw 10 dots. Cross out 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 2,
+     "count2": 8
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10
+    }
+   ]
+  },
+  "fix": "math, tool: Steps gave the You Do answers; tools match the ten frames.",
+  "all_slides": [
+   20
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-bonds-to-10",
+    "grade": "G1",
+    "slide": 20,
+    "q": 1,
+    "concrete": [
+     "Put 2 and 8 counters on a ten frame. Count them.",
+     "Put 10 counters. Take away 6. Count what is left."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 2,
+      "count2": 8
+     }
+    ],
+    "visual": [
+     "Draw a ten frame next to 2 + 8. Draw 2 dots and 8 dots.",
+     "Draw a ten frame next to 10 − 6. Draw 10 dots. Cross out 6."
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 10
+     }
+    ],
+    "teacher": "“2 and 8 make 10. 10 take 6 is 4, because 6 and 4 make 10.”",
+    "intro": "In this problem the sums are in columns.",
+    "point": "2 + 8 = 10. 10 − 6 = 4."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-bonds-to-10_s20.png"
+ },
+ {
+  "id": 885,
+  "slug": "g1-count-vertices-on-2d-shapes",
+  "slide": 11,
+  "section": "We Do",
+  "slide_text": "We Do Count vertices on 2D shapes 3 Tiny says it has 5 vertices. Circle Yes or No. Yes No It has 1 0 vertices. Answer: No. Tiny missed the inside vertices. It has 10 vertices.",
+  "old": {
+   "concrete": [
+    "Make the star with 10 straws.",
+    "Put a counter on each outside point: 5.",
+    "Put a counter on each inside corner: 5 more."
+   ],
+   "visual": [
+    "Draw the star.",
+    "Dot the points, then the inside corners. Count all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 10,
+     "rows": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 10,
+     "parts": [
+      5,
+      5
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Make the star with 10 straws.",
+    "Put a counter on each outside point: 5.",
+    "Put a counter on each inside corner: 5 more."
+   ],
+   "visual": [
+    "Point to the 5 red circles on the points.",
+    "Circle the 5 inside corners.",
+    "Draw a part-whole model: 10 is 5 and 5."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 10,
+     "rows": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 10,
+     "parts": [
+      5,
+      5
+     ]
+    }
+   ]
+  },
+  "fix": "picture, tool: Slide star already has the 5 points circled; part-whole tool not named.",
+  "all_slides": [
+   11,
+   16
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-count-vertices-on-2d-shapes",
+    "grade": "G1",
+    "slide": 11,
+    "q": 1,
+    "concrete": [
+     "Make the star with 10 straws.",
+     "Put a counter on each outside point: 5.",
+     "Put a counter on each inside corner: 5 more."
+    ],
+    "concrete_tool": [
+     {
+      "k": "counters",
+      "n": 10,
+      "rows": 5
+     }
+    ],
+    "visual": [
+     "Point to the 5 red circles on the points.",
+     "Circle the 5 inside corners.",
+     "Draw a part-whole model: 10 is 5 and 5."
+    ],
+    "visual_tool": [
+     {
+      "k": "partwhole",
+      "whole": 10,
+      "parts": [
+       5,
+       5
+      ]
+     }
+    ],
+    "teacher": "“2 sides meet inside too. 5 and 5 make 10.”",
+    "intro": "In this problem we check Tiny's count on a star.",
+    "point": "A star has 10 vertices: 5 outside and 5 inside."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-count-vertices-on-2d-shapes_s11.png"
+ },
+ {
+  "id": 648,
+  "slug": "g1-count-in-2s-5s-and-10s",
+  "slide": 16,
+  "section": "You Do",
+  "slide_text": "You Do Count in 2s, 5s and 10s 2 ★ Count the counters in 5s. Answer: 15, 20",
+  "old": {
+   "concrete": [
+    "Put out 4 plates of 5.",
+    "Touch each one and count in 5s: 5, 10, 15, 20."
+   ],
+   "visual": [
+    "Draw jumps of 5 on a number line.",
+    "Write the numbers on top."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 5,
+     "total": 20
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "marks": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put out 4 plates of 5.",
+    "Touch each one and count in 5s: 5, 10, 15, 20."
+   ],
+   "visual": [
+    "Draw jumps of 5 on a number line.",
+    "Write the numbers on top."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 5,
+     "total": 20
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "marks": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "fix": "unchanged in the sweep",
+  "all_slides": [
+   16,
+   18
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-count-in-2s-5s-and-10s",
+    "grade": "G1",
+    "slide": 16,
+    "q": 1,
+    "concrete": [
+     "Put out 4 plates of 5.",
+     "Touch each one and count in 5s: 5, 10, 15, 20."
+    ],
+    "concrete_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 5,
+      "total": 20
+     }
+    ],
+    "visual": [
+     "Draw jumps of 5 on a number line.",
+     "Write the numbers on top."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "step": 5,
+      "marks": [
+       0
+      ],
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        10,
+        "+5"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ],
+       [
+        15,
+        20,
+        "+5"
+       ]
+      ]
+     }
+    ],
+    "teacher": "“Each plate is 5. 5, 10, 15, 20.”",
+    "intro": "In this problem we count the plates in 5s.",
+    "point": "★ Each plate is 5. Count in 5s: 5, 10, 15, 20."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-count-in-2s-5s-and-10s_s16.png"
+ },
+ {
+  "id": 979,
+  "slug": "g1-describe-turns",
+  "slide": 11,
+  "section": "We Do",
+  "slide_text": "We Do Describe turns 3 The pencil does a quarter turn clockwise. Draw the pencil after. Before clockwise After Answer: the pencil points right",
+  "old": {
+   "concrete": [
+    "Put a paper pencil on a clock face. Point it up.",
+    "Turn it a quarter turn clockwise (the way clock hands go).",
+    "Stop. It points right.",
+    "Stand up and do the same turn with your body."
+   ],
+   "visual": [
+    "Draw a circle. Draw the start line.",
+    "Shade the part of the circle it turned: a quarter turn.",
+    "Draw an arrow round the circle clockwise."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 1
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put a paper pencil on a clock face. Point it up.",
+    "Turn it a quarter turn clockwise, the way clock hands go.",
+    "Stop. It points right.",
+    "Stand up and do the same turn with your body."
+   ],
+   "visual": [
+    "Draw a circle. Draw the start line.",
+    "Shade the part of the circle it turned: a quarter turn.",
+    "Draw an arrow around the circle clockwise."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 1
+    }
+   ]
+  },
+  "fix": "wording: Asides in brackets; UK round.",
+  "all_slides": [
+   11
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-describe-turns",
+    "grade": "G1",
+    "slide": 11,
+    "q": 1,
+    "concrete": [
+     "Put a paper pencil on a clock face. Point it up.",
+     "Turn it a quarter turn clockwise, the way clock hands go.",
+     "Stop. It points right.",
+     "Stand up and do the same turn with your body."
+    ],
+    "concrete_tool": [
+     {
+      "k": "turns",
+      "start": "up",
+      "turn": "quarter",
+      "dir": "clockwise"
+     }
+    ],
+    "visual": [
+     "Draw a circle. Draw the start line.",
+     "Shade the part of the circle it turned: a quarter turn.",
+     "Draw an arrow around the circle clockwise."
+    ],
+    "visual_tool": [
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 1
+     }
+    ],
+    "teacher": "“It turned a quarter turn of the way round. It went clockwise.”",
+    "intro": "In this problem we draw a quarter turn clockwise.",
+    "point": "Clockwise is the hands' way: from 12 to 3, so up becomes right."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-describe-turns_s11.png"
+ },
+ {
+  "id": 28,
+  "slug": "g1-10s-and-1s-on-the-number-line-to-100",
+  "slide": 4,
+  "section": "Check",
+  "slide_text": "Check: what do I already know? 10s and 1s on the number line to 100 5 57, 58, 59, 6 0 57 58 59 6 0 to 100 in 10s. Write the number the arrow points to. 0 50 100 7 0 7 Count the intervals from 30 to 40. 30 40 1 0",
+  "old": {
+   "concrete": [
+    "Lay 10 rods in a row.",
+    "Count in 10s along them: 10, 20 ... 70.",
+    "Stop at the arrow: 7 rods is 70."
+   ],
+   "visual": [
+    "Write 10, 20, 30 ... under each mark.",
+    "Read the mark under the arrow: 70."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      50,
+      100
+     ],
+     "marks": [
+      {
+       "at": 70,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 7,
+     "ones": 0
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Lay 10 rods in a row.",
+    "Count in 10s along them: 10, 20 ... 70.",
+    "Stop at the arrow: 7 rods is 70."
+   ],
+   "visual": [
+    "Point to 0, 50 and 100 on the line.",
+    "Write 10, 20, 30 and on under the marks.",
+    "Read the mark under the arrow: 70."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      50,
+      100
+     ],
+     "marks": [
+      {
+       "at": 70,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "fix": "tool, picture: Rods step had a number line tool and the number line step had bundles.",
+  "all_slides": [
+   4,
+   5
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-10s-and-1s-on-the-number-line-to-100",
+    "grade": "G1",
+    "slide": 4,
+    "q": 2,
+    "concrete": [
+     "Lay 10 rods in a row.",
+     "Count in 10s along them: 10, 20 ... 70.",
+     "Stop at the arrow: 7 rods is 70."
+    ],
+    "concrete_tool": [
+     {
+      "k": "rod",
+      "n": 10
+     }
+    ],
+    "visual": [
+     "Point to 0, 50 and 100 on the line.",
+     "Write 10, 20, 30 and on under the marks.",
+     "Read the mark under the arrow: 70."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 100,
+      "step": 10,
+      "labels": [
+       0,
+       50,
+       100
+      ],
+      "marks": [
+       {
+        "at": 70,
+        "show": "?"
+       }
+      ]
+     }
+    ],
+    "teacher": "“Each interval is worth 10 here. 7 jumps of 10 is 70.”",
+    "intro": "In this problem we read a number line that counts in 10s.",
+    "point": "Read a 0 to 100 line in 10s (last week)."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-10s-and-1s-on-the-number-line-to-100_s4.png"
+ },
+ {
+  "id": 1853,
+  "slug": "g1-measure-in-litres",
+  "slide": 17,
+  "section": "You Do",
+  "slide_text": "You Do Measure in liters 4 ★★★ Shade the bucket to show 6 L. 2 L 4 L 6 L 8 L 10 L Answer: Shade up to the 6 L line (the 3rd line).",
+  "old": {
+   "concrete": [
+    "Use a bucket with 5 lines and 10 L at the top.",
+    "Count in 2s up the lines: 2, 4, 6.",
+    "Pour water to the 3rd line."
+   ],
+   "visual": [
+    "Count up 3 lines on the picture.",
+    "Shade from the bottom to that line."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Build a tower of 5 cubes. Each cube is 2 L.",
+    "Count up in 2s: 2, 4, 6.",
+    "Put a finger on the top of the 3rd cube."
+   ],
+   "visual": [
+    "Point to the 6 L line on the bucket.",
+    "Shade from the bottom up to that line."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "steps, picture: A real bucket will not have this scale; the slide's lines are labeled, so point to 6 L.",
+  "all_slides": [
+   17,
+   18
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-measure-in-litres",
+    "grade": "G1",
+    "slide": 17,
+    "q": 1,
+    "concrete": [
+     "Build a tower of 5 cubes. Each cube is 2 L.",
+     "Count up in 2s: 2, 4, 6.",
+     "Put a finger on the top of the 3rd cube."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the 6 L line on the bucket.",
+     "Shade from the bottom up to that line."
+    ],
+    "visual_tool": null,
+    "teacher": "“Each line is 2 L, so 6 L is the 3rd line.”",
+    "intro": "In this problem we shade a scale.",
+    "point": "Each line is 2 L. 6 L is the 3rd line: 2, 4, 6. Shade up to it."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-measure-in-litres_s17.png"
+ },
+ {
+  "id": 1180,
+  "slug": "g1-estimate-numbers-on-a-number-line",
+  "slide": 10,
+  "section": "We Do",
+  "slide_text": "We Do Estimate numbers on a number line 2 Amir says: “The arrow is on 28.” Noor says: “The arrow is on 22.” Who is right? Circle the name. 0 10 20 30 40 50 60 70 80 90 100 Amir Noor The arrow is closer to 3 0 . Answer: Amir. The arrow is past halfway, closer to 30.",
+  "old": {
+   "concrete": [
+    "Lay a 1 m paper strip as a 0 to 100 line. Put ten rods along it: 10, 20, 30 ...",
+    "Put one finger on 20 and one on 30.",
+    "Fold that part in half: the fold is 25.",
+    "28 is past halfway, closer to 30. Check where the arrow is."
+   ],
+   "visual": [
+    "Draw the jump from 20 to 30.",
+    "Mark 25 in red in the middle.",
+    "Draw the arrow past halfway, closer to 30."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 30,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      25,
+      {
+       "at": 28,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "shade": [
+      20,
+      28,
+      30
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put a printed 0 to 100 number line on your desk.",
+    "Put a counter on 20 and a counter on 30.",
+    "Put a red counter halfway, on 25.",
+    "The slide arrow is past halfway, closer to 30. It is about 28."
+   ],
+   "visual": [
+    "Point to the arrow on the slide.",
+    "Point to the 10 on each side of it: 20 and 30.",
+    "Put a finger halfway, at 25. The arrow is past halfway, closer to 30."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all",
+     "marks": [
+      20,
+      30,
+      25,
+      {
+       "at": 28,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 30,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      25,
+      {
+       "at": 28,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "fix": "floor, picture, tool: Arrow is on the slide; desk line with counters; tool matches.",
+  "all_slides": [
+   10,
+   28
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-estimate-numbers-on-a-number-line",
+    "grade": "G1",
+    "slide": 10,
+    "q": 1,
+    "concrete": [
+     "Put a printed 0 to 100 number line on your desk.",
+     "Put a counter on 20 and a counter on 30.",
+     "Put a red counter halfway, on 25.",
+     "The slide arrow is past halfway, closer to 30. It is about 28."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 100,
+      "step": 10,
+      "labels": "all",
+      "marks": [
+       20,
+       30,
+       25,
+       {
+        "at": 28,
+        "show": "?"
+       }
+      ]
+     }
+    ],
+    "visual": [
+     "Point to the arrow on the slide.",
+     "Point to the 10 on each side of it: 20 and 30.",
+     "Put a finger halfway, at 25. The arrow is past halfway, closer to 30."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 20,
+      "to": 30,
+      "step": 1,
+      "labels": "ends",
+      "marks": [
+       25,
+       {
+        "at": 28,
+        "show": "?"
+       }
+      ]
+     }
+    ],
+    "teacher": "“28 is between 20 and 30. It is past halfway, closer to 30.”",
+    "intro": "In this problem we choose the better estimate: 28 or 22.",
+    "point": "Choose the better estimate."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-estimate-numbers-on-a-number-line_s10.png"
+ },
+ {
+  "id": 2775,
+  "slug": "g1-the-5-times-table",
+  "slide": 15,
+  "section": "You Do",
+  "slide_text": "You Do The 5 times-table 3 ★★ Find the missing numbers. 5 5 = 11 × 5 35 = 7 × 5 5 × 0 = 0 10 = 5 × 2 Answer: 55 · 7 · 0 · 2",
+  "old": {
+   "concrete": [
+    "Make towers of 5: 11 towers is 55.",
+    "Count towers to 35: 7.",
+    "0 towers: 0.",
+    "Count towers to 10: 2."
+   ],
+   "visual": [
+    "Use a number line in 5s to 60.",
+    "Count the jumps for each one."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Make 11 towers of 5 cubes.",
+    "Count all 11 towers in 5s.",
+    "Count towers in 5s to 35. Count the towers.",
+    "Count towers in 5s to 10. Count the towers."
+   ],
+   "visual": [
+    "Use a number line in 5s to 60.",
+    "Count the jumps for each one."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "math: Gave away the You Do answers.",
+  "all_slides": [
+   15,
+   17
+  ],
+  "live_cards": [
+   {
+    "slug": "g1-the-5-times-table",
+    "grade": "G1",
+    "slide": 15,
+    "q": 1,
+    "concrete": [
+     "Make 11 towers of 5 cubes.",
+     "Count all 11 towers in 5s.",
+     "Count towers in 5s to 35. Count the towers.",
+     "Count towers in 5s to 10. Count the towers."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Use a number line in 5s to 60.",
+     "Count the jumps for each one."
+    ],
+    "visual_tool": null,
+    "teacher": "“5 × 0 is 5 groups of nothing: 0.”",
+    "intro": "In this problem we find missing numbers.",
+    "point": "★★ Facts in any order; 0 groups is 0."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g1-the-5-times-table_s15.png"
+ }
+]

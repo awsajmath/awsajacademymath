@@ -1,0 +1,4041 @@
+[
+ {
+  "id": 10608,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now shows the ten frame of 5 the slide shows."
+ },
+ {
+  "id": 10609,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle"
+     ],
+     "show": [
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now shows the three shapes to find the circle, not a sorter."
+ },
+ {
+  "id": 10610,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 9,
+     "b": 4,
+     "kind_a": "counter",
+     "kind_b": "counter"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now matches 9 and 4 dots one to one, as the step says."
+ },
+ {
+  "id": 10611,
+  "set": {
+   "concrete": [
+    "Lay word cards two, five and four.",
+    "Put 5 counters in a row.",
+    "Read each card.",
+    "Put the 5 counters by five."
+   ],
+   "concrete_tool": [
+    {
+     "k": "countmat",
+     "n": 5,
+     "kind": "counter",
+     "layout": "line"
+    }
+   ],
+   "visual": [
+    "Point to the 3 word cards on the slide.",
+    "Read each word: two, five, four.",
+    "Show 5 dots. Point to five."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "k_picture",
+   "wording"
+  ],
+  "why": "Concrete tool showed numerals 4 to 6; visual now points to the slide word cards."
+ },
+ {
+  "id": 10612,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now shows the ten frame of 3 the slide shows."
+ },
+ {
+  "id": 10613,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 4,
+     "hide": [
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Track tool now has the 4 boxes the slide shows, with the last one blank."
+ },
+ {
+  "id": 10614,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "countmat",
+     "n": 7,
+     "kind": "counter",
+     "layout": "line"
+    }
+   ],
+   "visual": [
+    "Point to the 3 number cards on the slide.",
+    "Trace the 7 with a finger.",
+    "Show 7 dots."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "k_picture"
+  ],
+  "why": "Concrete tool opened cards 0 to 10; visual drew dots instead of using the slide cards."
+ },
+ {
+  "id": 10615,
+  "set": {
+   "visual": [
+    "Point to the 5 red counters on the slide. Say 5.",
+    "Point to each yellow counter: 6, 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows 5 red and 2 yellow counters; tool now matches."
+ },
+ {
+  "id": 10616,
+  "set": {
+   "visual": [
+    "Point to the track on the slide.",
+    "Jump 1 box at a time to 10.",
+    "Write each number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 5,
+     "to": 10
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool is now the number track the step names; one action per line."
+ },
+ {
+  "id": 10617,
+  "set": {
+   "concrete": [
+    "Put a counter on 3 on a number track.",
+    "Hold up 4 fingers.",
+    "Jump 1 box, put 1 finger down. Do it 4 times.",
+    "Land on 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 0,
+     "to": 10,
+     "marker": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete step now names the number track the tool opens."
+ },
+ {
+  "id": 10618,
+  "set": {
+   "visual": [
+    "Point to the 4 red counters on the slide. Say 4.",
+    "Point to each yellow counter: 5, 6, 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows 4 red and 3 yellow counters; tool now matches."
+ },
+ {
+  "id": 10620,
+  "set": {
+   "concrete": [
+    "Lay number cards 2 to 9 in a row.",
+    "Turn 4, 5, 6, 8 and 9 face down.",
+    "Say each number.",
+    "Turn each card up."
+   ],
+   "visual": [
+    "Point to the track on the slide.",
+    "Touch each box and say the number.",
+    "Write the missing numbers."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Split lines so each has one action."
+ },
+ {
+  "id": 10621,
+  "set": {
+   "concrete": [
+    "Put a counter on 6 on a number track.",
+    "Hold up 3 fingers.",
+    "Jump 1 box, put 1 finger down. Do it 3 times: 9."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete step now names the number track the tool opens."
+ },
+ {
+  "id": 10622,
+  "set": {
+   "concrete": [
+    "Build cube towers of 3, 4, 5, 6 and 7.",
+    "Point to each tower Khalid says.",
+    "Find the tower he skips: 5."
+   ],
+   "visual": [
+    "Point to each box on the slide: 3, 4, 6, 7.",
+    "Count on from 3 on the tool track: 3, 4, 5.",
+    "5 is not on the slide track."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "k_picture"
+  ],
+  "why": "Now says Circle; removed a question; visual now points to the slide track."
+ },
+ {
+  "id": 10623,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 6,
+     "to": 10,
+     "hide": [
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool is now the number track the step names."
+ },
+ {
+  "id": 10624,
+  "set": {
+   "concrete": [
+    "Put a counter on 2 on a number track.",
+    "Move it 1 box at a time to the end.",
+    "Say each number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 2,
+     "to": 6,
+     "hide": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "marker": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 2,
+     "to": 6,
+     "hide": [
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit steps and tools no longer give the answer; step names the track."
+ },
+ {
+  "id": 10625,
+  "set": {
+   "concrete": [
+    "Put a counter on 7 on a number track.",
+    "Move it 1 box at a time to the end.",
+    "Say each number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 7,
+     "to": 10,
+     "hide": [
+      8,
+      9,
+      10
+     ],
+     "marker": 7
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 7,
+     "to": 10,
+     "hide": [
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tools no longer give the hidden answer; step names the track."
+ },
+ {
+  "id": 10626,
+  "set": {
+   "concrete": [
+    "Put a counter on 3 on a number track.",
+    "Move it 1 box at a time to the end.",
+    "Say each number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 3,
+     "to": 7,
+     "hide": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "marker": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 3,
+     "to": 7,
+     "hide": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tools no longer give the hidden answer."
+ },
+ {
+  "id": 10627,
+  "set": {
+   "concrete": [
+    "Put 4 counters on a ten frame. Say 4.",
+    "Add 1 counter.",
+    "Count on from 4."
+   ],
+   "visual": [
+    "Point to the 4 red counters on the slide. Say 4.",
+    "Point to the yellow counter.",
+    "Count on from 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows 4 red and 1 yellow; steps no longer give the hidden answer."
+ },
+ {
+  "id": 10628,
+  "set": {
+   "concrete": [
+    "Build a cube tower of 4.",
+    "Add 1 cube at a time.",
+    "Say the new number each time."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 4,
+     "to": 10,
+     "hide": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool no longer give the hidden answer."
+ },
+ {
+  "id": 10629,
+  "set": {
+   "concrete": [
+    "Put a counter on 2 on a number track.",
+    "Hold up 5 fingers.",
+    "Jump 1 box and put 1 finger down each time."
+   ],
+   "visual": [
+    "Point to 2 on the slide's track.",
+    "Jump a finger 5 times.",
+    "Count the jumps 1 to 5."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps no longer give the hidden answer; step names the track."
+ },
+ {
+  "id": 10630,
+  "set": {
+   "concrete": [
+    "Put a word card three by 3 counters.",
+    "Add 1 counter at a time.",
+    "Say each new number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 3
+    }
+   ],
+   "visual": [
+    "Point to the word card three on the slide.",
+    "Draw 3 dots under it.",
+    "Draw 1 more dot at a time.",
+    "Say each new number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Concrete tool opened number cards; steps no longer give the hidden answers."
+ },
+ {
+  "id": 10631,
+  "set": {
+   "concrete": [
+    "Put a counter on 4 on a number track.",
+    "Hold up 3 fingers.",
+    "Jump 1 box and put 1 finger down each time."
+   ],
+   "visual": [
+    "Point to 4 on the slide's track.",
+    "Jump a finger 3 times.",
+    "Count the jumps 1, 2, 3."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps no longer give the hidden answer; step names the track."
+ },
+ {
+  "id": 10632,
+  "set": {
+   "concrete": [
+    "Show 7 fingers. Say 7.",
+    "Put up 1 more finger. Do it 3 times.",
+    "Say each new number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete steps no longer give the hidden answer."
+ },
+ {
+  "id": 10633,
+  "set": {
+   "concrete": [
+    "Build towers of 5, 6, 7 and 8 cubes.",
+    "Build the next tower."
+   ],
+   "visual": [
+    "Point to the track on the slide: 5 to 8.",
+    "Jump 1 box after 8.",
+    "Circle that number below."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 5,
+     "to": 9,
+     "hide": [
+      9
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool no longer give the hidden answer."
+ },
+ {
+  "id": 10634,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now shows the ten frame of 7 the slide shows."
+ },
+ {
+  "id": 10635,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 3,
+     "b": 7,
+     "kind_a": "counter",
+     "kind_b": "counter"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now matches 3 and 7 dots one to one, as the step says."
+ },
+ {
+  "id": 10636,
+  "set": {
+   "concrete": [
+    "Hold a circle, triangle and square block.",
+    "Count the sides of each.",
+    "3 sides: the triangle."
+   ],
+   "visual": [
+    "Point to the 3 shapes on the slide.",
+    "Touch each side of the triangle: 1, 2, 3.",
+    "3 sides: the triangle."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "triangle",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool",
+   "wording"
+  ],
+  "why": "K visual now points to the slide shapes; tool shows those 3 shapes."
+ },
+ {
+  "id": 10637,
+  "set": {
+   "visual": [
+    "Draw 4 apples.",
+    "Draw 2 more apples.",
+    "Count on from 4: 5, 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "apple",
+       "n": 4,
+       "color": "red"
+      },
+      {
+       "kind": "apple",
+       "n": 2,
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Box 4 shows no apples; student draws them, tool shows 4 and 2 apples."
+ },
+ {
+  "id": 10638,
+  "set": {
+   "concrete": [
+    "Put 8 counters in 2 rows of 4. They are the stars.",
+    "Move each counter to a ten frame as you count.",
+    "The last number: 8."
+   ],
+   "visual": [
+    "Touch each star on the slide as you count.",
+    "Write 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 8,
+     "kind": "star",
+     "layout": "array"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "k_picture",
+   "tool"
+  ],
+  "why": "No printed stars to cover or cross off; visual now touches the 8 slide stars."
+ },
+ {
+  "id": 10639,
+  "set": {
+   "concrete": [
+    "Put a counter on 9 on a number track.",
+    "Move it 1 box on.",
+    "Read the number: 10."
+   ],
+   "visual": [
+    "Draw a number track 0 to 10.",
+    "Circle 9.",
+    "Jump 1 box right: 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 0,
+     "to": 10,
+     "marker": 9
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "wording",
+   "tool"
+  ],
+  "why": "No floor walk on Check; now says Circle; tool is the track the step names."
+ },
+ {
+  "id": 10640,
+  "set": {
+   "visual": [
+    "Point to the 3 cards on the slide: 1, 10, 0.",
+    "Show a full ten frame: 10.",
+    "Point to the card with 2 digits: 10."
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool"
+  ],
+  "why": "K visual now points to the slide cards; step names the ten frame the tool shows."
+ },
+ {
+  "id": 10641,
+  "set": {
+   "visual": [
+    "Point to the full frame on the slide: 10.",
+    "Point to the 4 counters on the next frame.",
+    "Write 14. Write the 1 first."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 4,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed brackets; visual tool now the 2 ten frames on the slide."
+ },
+ {
+  "id": 10642,
+  "set": {
+   "visual": [
+    "Point to the full frame on the slide: 10.",
+    "Point to the 6 counters on the next frame.",
+    "Write 16. Write the 1 first."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 6,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed brackets; visual tool now the 2 ten frames on the slide."
+ },
+ {
+  "id": 10643,
+  "set": {
+   "concrete": [
+    "Lay number cards 18 down to 14 in a row.",
+    "Turn over 16 and 15.",
+    "Step along the cards and say each number going back.",
+    "Turn each hidden card over to check."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 10645,
+  "set": {
+   "visual": [
+    "Point to the full frame on the slide: 10.",
+    "Point to the 2 counters on the next frame.",
+    "Count on from 10.",
+    "Write the number. Write the 1 first."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 2,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed brackets and an aside; visual tool now the 2 ten frames."
+ },
+ {
+  "id": 10646,
+  "set": {
+   "visual": [
+    "Point to the full frame on the slide: 10.",
+    "Point to the 3 counters on the next frame.",
+    "Count on from 10.",
+    "Write the number. Write the 1 first."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 3,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed brackets and an aside; visual tool now the 2 ten frames."
+ },
+ {
+  "id": 10647,
+  "set": {
+   "visual": [
+    "Point to the full frame on the slide: 10.",
+    "Point to the 8 counters on the next frame.",
+    "Count on from 10.",
+    "Write the number. Write the 1 first."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 8,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed brackets and an aside; visual tool now the 2 ten frames."
+ },
+ {
+  "id": 10648,
+  "set": {
+   "concrete": [
+    "Lay number cards 16 to 20 in a row.",
+    "Turn the 2 missing numbers face down.",
+    "Step along the cards and say each number.",
+    "Turn each hidden card over to check."
+   ],
+   "visual": [
+    "Point to each box on the slide and say the number.",
+    "Each box is 1 more.",
+    "Write the missing numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit steps gave the answer."
+ },
+ {
+  "id": 10649,
+  "set": {
+   "concrete": [
+    "Lay cards 10 to 14 in a row.",
+    "Step forward and say each number.",
+    "Lay cards 20 down to 16 in a row.",
+    "Step back and say each number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numcards",
+     "from": 10,
+     "to": 20,
+     "hide": [
+      13,
+      14,
+      16,
+      17,
+      18
+     ]
+    }
+   ],
+   "visual": [
+    "Point to track 1 on the slide. Each box is 1 more.",
+    "Point to track 2. Each box is 1 less.",
+    "Write the missing numbers."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20,
+     "hide": [
+      13,
+      14,
+      16,
+      17,
+      18
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps and tools gave the hidden answers."
+ },
+ {
+  "id": 10650,
+  "set": {
+   "concrete": [
+    "Put 1 counter on a ten frame for each frog.",
+    "Fill the first frame, then the next.",
+    "Say 10. Count on the rest."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 0,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Touch each frog on the slide as you count.",
+    "Check that you touched every frog once.",
+    "Write the number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture",
+   "tool",
+   "picture"
+  ],
+  "why": "Steps and tool gave the hidden answer; no printed frogs to cover or cross off."
+ },
+ {
+  "id": 10651,
+  "set": {
+   "concrete": [
+    "Put a counter on 15 on a number track.",
+    "Move it 1 box on.",
+    "Put it on 20.",
+    "Move it 1 box back."
+   ],
+   "visual": [
+    "Draw a number track 10 to 20.",
+    "Circle 15. Jump 1 box right.",
+    "Circle 20. Jump 1 box left."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "wording",
+   "math",
+   "tool"
+  ],
+  "why": "No floor walk on You Do; now says Circle; steps no longer give the hidden answers."
+ },
+ {
+  "id": 10652,
+  "set": {
+   "concrete": [
+    "Lay cards 16 down to 10.",
+    "Step along and say each number.",
+    "Find each slide number in your cards."
+   ],
+   "visual": [
+    "Draw a track from 16 back to 10.",
+    "Write each number as you count back.",
+    "Circle each slide number that is on your track."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the hidden answers."
+ },
+ {
+  "id": 10653,
+  "set": {
+   "concrete": [
+    "Fill 1 ten frame with 10 counters.",
+    "Put 5 counters on a second frame.",
+    "Say 10. Count on 1 counter at a time."
+   ],
+   "visual": [
+    "Point to the full frame on the slide: 10.",
+    "Point to the 5 counters on the next frame.",
+    "Count on from 10.",
+    "Write the number. Write the 1 first."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 5,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps gave the hidden answer; removed brackets; visual tool now 2 ten frames."
+ },
+ {
+  "id": 10654,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 9,
+     "kind": "apple",
+     "layout": "array"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed 5 counters; now 9 apples."
+ },
+ {
+  "id": 10655,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numcards",
+     "from": 1,
+     "to": 2
+    }
+   ],
+   "visual": [
+    "Point to the 2 pictures on the slide.",
+    "Point to wake up: 1.",
+    "Point to school: 2."
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool"
+  ],
+  "why": "K visual now points to the slide pictures; tool key fixed."
+ },
+ {
+  "id": 10656,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 39
+    }
+   ],
+   "visual": [
+    "Point to 37, 38, 39 on the slide.",
+    "Find 39 on a number track.",
+    "Move 1 box on: 40."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete tool showed sticks, not rods and cubes; visual is now full sentences."
+ },
+ {
+  "id": 10657,
+  "set": {
+   "visual": [
+    "Draw 8 dots.",
+    "Cross out 3.",
+    "Count the dots left: 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Box 4 shows no balls; student draws dots instead."
+ },
+ {
+  "id": 10658,
+  "set": {
+   "concrete": [
+    "Lay number cards 1 to 7.",
+    "Put a finger on 4.",
+    "Step 1 on: 5."
+   ],
+   "visual": [
+    "Draw a number track 1 to 7.",
+    "Put a finger on 4.",
+    "Draw an arrow to the next box: 5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line, full sentences."
+ },
+ {
+  "id": 10659,
+  "set": {
+   "concrete": [
+    "Lay number cards 1 to 7.",
+    "Put a finger on 7.",
+    "Step 1 back: 6."
+   ],
+   "visual": [
+    "Draw a number track 1 to 7.",
+    "Put a finger on 7.",
+    "Draw an arrow back 1 box: 6."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line, full sentences."
+ },
+ {
+  "id": 10660,
+  "set": {
+   "concrete": [
+    "Put 7 counters in rows of 4 and 3. They are the stars.",
+    "Touch each counter as you count: 1 to 7."
+   ],
+   "concrete_tool": [
+    {
+     "k": "countmat",
+     "n": 7,
+     "kind": "counter",
+     "layout": "array"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 7,
+     "kind": "star",
+     "layout": "array"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "No printed stars to cover; tools now show 7 stars, not 1 or 4."
+ },
+ {
+  "id": 10661,
+  "set": {
+   "concrete": [
+    "Lay the 7 day cards in order.",
+    "Turn Tuesday face down.",
+    "Touch each card and say the days.",
+    "Say the missing day. Turn it over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Point to Mon on the slide.",
+    "Point to the empty box.",
+    "Point to Wed.",
+    "The day between is Tuesday."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "One action per line; calendar keys fixed."
+ },
+ {
+  "id": 10662,
+  "set": {
+   "concrete": [
+    "Lay 7 day cards in a ring, Sunday first.",
+    "Stand a counter on Wednesday.",
+    "Tomorrow: move the counter 1 card on.",
+    "Read the card: Thursday."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "One action per line; calendar keys fixed."
+ },
+ {
+  "id": 10663,
+  "set": {
+   "concrete": [
+    "Lay 7 day cards in a ring, Sunday first.",
+    "Stand a counter on Monday.",
+    "Yesterday: move the counter 1 card back.",
+    "Read the card: Sunday."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "One action per line; calendar keys fixed."
+ },
+ {
+  "id": 10664,
+  "set": {
+   "concrete": [
+    "Lay 5 blue day cards: Sunday to Thursday.",
+    "Lay 2 pink day cards: Friday and Saturday.",
+    "Put the pink cards in a pile: the weekend.",
+    "Read them: Friday, Saturday."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      6,
+      7
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 pink days on the slide: Fri, Sat.",
+    "Circle Friday and Saturday below."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Removed brackets; now says Circle; slide already shows pink days; calendar keys fixed."
+ },
+ {
+  "id": 10665,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Calendar used keys not in the tool list."
+ },
+ {
+  "id": 10666,
+  "set": {
+   "concrete": [
+    "Lay the 7 day cards in a row.",
+    "Touch each card and count: 1 to 7."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numcards",
+     "from": 1,
+     "to": 7
+    }
+   ],
+   "visual": [
+    "Point to each day on the slide strip.",
+    "Count: 1 to 7.",
+    "Write 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "One action per line; tools now 1 to 7 and calendar keys fixed."
+ },
+ {
+  "id": 10667,
+  "set": {
+   "concrete": [
+    "Lay 7 day cards in a ring, Sunday first.",
+    "Stand a counter on Sunday.",
+    "The day after: move the counter 1 card on.",
+    "Read the card: Monday."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "One action per line; calendar keys fixed."
+ },
+ {
+  "id": 10668,
+  "set": {
+   "concrete": [
+    "Lay the 7 day cards in order.",
+    "Turn Friday face down.",
+    "Touch each card and say the days.",
+    "Say the missing day. Turn it over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      6
+     ]
+    }
+   ],
+   "visual": [
+    "Point to Thu on the slide.",
+    "Point to the empty box.",
+    "Point to Sat.",
+    "The day between is Friday."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "One action per line; calendar keys fixed."
+ },
+ {
+  "id": 10669,
+  "set": {
+   "concrete": [
+    "Lay 7 day cards in a ring, Sunday first.",
+    "Stand a counter on Monday.",
+    "Tomorrow: move the counter 1 card on.",
+    "Read the card."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Point to Mon on the slide. It says today.",
+    "Move your finger to the next day.",
+    "Read the day."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit steps and calendar gave the answer; calendar keys fixed."
+ },
+ {
+  "id": 10670,
+  "set": {
+   "concrete": [
+    "Lay 7 day cards in a ring, Sunday first.",
+    "Stand a counter on Thursday.",
+    "The day before: move the counter 1 card back.",
+    "Read the card."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the day strip on the slide: Tue, Wed, Thu, Fri.",
+    "Put your finger on Thu.",
+    "Move your finger 1 day back.",
+    "Read the day."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and calendar gave the hidden answer; calendar keys fixed."
+ },
+ {
+  "id": 10671,
+  "set": {
+   "concrete": [
+    "Lay 7 day cards.",
+    "Put the blue school days in a line: Sunday to Thursday.",
+    "Touch each card and count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each blue day on the slide.",
+    "Count the blue days."
+   ],
+   "visual_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the hidden count; slide already colors the days; tools fixed."
+ },
+ {
+  "id": 10672,
+  "set": {
+   "concrete": [
+    "Lay day cards: Monday, Tuesday, Wednesday, Thursday.",
+    "Touch Tuesday.",
+    "Touch Wednesday.",
+    "Say which one comes first."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      3,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Point to Tue on the slide.",
+    "Point to Wed.",
+    "Say which one comes first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture",
+   "tool"
+  ],
+  "why": "Steps gave the hidden answer; K visual now points to the slide; calendar keys fixed."
+ },
+ {
+  "id": 10673,
+  "set": {
+   "concrete": [
+    "Lay 7 day cards in order.",
+    "Put a blue counter on Sunday to Thursday: school days.",
+    "Find each day from the slide in the cards.",
+    "Look for a blue counter."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a week strip: Sun to Sat.",
+    "Color Sun to Thu blue.",
+    "Find each slide day on the strip.",
+    "Circle the blue ones."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Steps counted school days instead of circling the slide's days; calendar keys fixed."
+ },
+ {
+  "id": 10674,
+  "set": {
+   "concrete": [
+    "Lay 7 day cards in a ring, Sunday first.",
+    "Put a counter on Monday. It is tomorrow.",
+    "Move the counter back 1 card.",
+    "Read the card. That is today."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Point to Mon on the slide. It is tomorrow.",
+    "Move your finger back 1 day.",
+    "Read the day. That is today."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps and calendar gave the hidden answer; removed brackets; calendar keys fixed."
+ },
+ {
+  "id": 10675,
+  "set": {
+   "concrete": [
+    "Lay 7 day cards in a ring, Sunday first.",
+    "Stand a counter on Saturday.",
+    "Tomorrow: move the counter 1 card on.",
+    "Read the card."
+   ],
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "November",
+     "start": "Sunday",
+     "days": 30,
+     "highlight": [
+      7
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the day strip on the slide: Thu, Fri, Sat, Sun.",
+    "Put your finger on Sat. It says today.",
+    "Move your finger 1 day on.",
+    "Read the day."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and calendar gave the hidden answer; calendar keys fixed."
+ },
+ {
+  "id": 10676,
+  "set": {
+   "concrete": [
+    "Put 8 counters in 2 rows of 4.",
+    "Touch each counter as you count.",
+    "Say the last number: 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "countmat",
+     "n": 8,
+     "kind": "counter",
+     "layout": "array"
+    }
+   ],
+   "visual": [
+    "Point to each red dot on the slide.",
+    "Count the top row: 4.",
+    "Count on: 5, 6, 7, 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 8,
+     "layout": "domino"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "k_picture",
+   "tool"
+  ],
+  "why": "No printed dots to cover; visual now points to the 8 red dots, tool shows 4 and 4."
+ },
+ {
+  "id": 10677,
+  "set": {
+   "visual": [
+    "Draw a part-whole model.",
+    "Write 6 and 4 in the parts.",
+    "Count on from 6: 7, 8, 9, 10.",
+    "Write 10 in the whole."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 10678,
+  "set": {
+   "visual": [
+    "Draw a ten frame with 10 dots.",
+    "Draw 2 more dots beside it.",
+    "Count on: 11, 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 12,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Box 3 has no picture; student draws the ten and 2 ones, tool shows 12."
+ },
+ {
+  "id": 10680,
+  "set": {
+   "concrete": [
+    "Hold 1 red and 1 blue counter. They are the balloons.",
+    "Hold the red one up high.",
+    "Hold the blue one low.",
+    "Touch the higher one: red."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools showed balls and a table; concrete had a question."
+ },
+ {
+  "id": 10681,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "table"
+      ],
+      [
+       0,
+       1,
+       "cat"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool used a key not in the tool list; now shows the cat under the table."
+ },
+ {
+  "id": 10682,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "square"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed a ball; now shows the circle and square."
+ },
+ {
+  "id": 10683,
+  "set": {
+   "visual": [
+    "Put a finger on the blue square on the slide.",
+    "Move your finger up to the star.",
+    "The star is higher: above."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "star"
+      ],
+      [
+       0,
+       1,
+       "square"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool",
+   "wording"
+  ],
+  "why": "K visual now points to the slide picture; tool shows star above square."
+ },
+ {
+  "id": 10684,
+  "set": {
+   "visual": [
+    "Put a finger on the red heart on the slide.",
+    "Move your finger down to the circle.",
+    "The circle is lower: below."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "heart"
+      ],
+      [
+       0,
+       1,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool",
+   "wording"
+  ],
+  "why": "K visual now points to the slide picture; tool shows heart above circle."
+ },
+ {
+  "id": 10685,
+  "set": {
+   "concrete": [
+    "Build a tower: red on top, then blue, then green.",
+    "Touch the red cube.",
+    "Touch the blue cube. It is lower: below."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed the question; one action per line."
+ },
+ {
+  "id": 10686,
+  "set": {
+   "concrete": [
+    "Put a book on a shelf.",
+    "Put a cup on the shelf below.",
+    "Point down from the book to the cup: below."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Put a finger on the book on the slide.",
+    "Move your finger down to the cup.",
+    "The cup is lower: below."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "book"
+      ],
+      [
+       0,
+       1,
+       "cup"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "k_picture",
+   "steps"
+  ],
+  "why": "Jug tool did not match; steps now use a shelf like the slide and point to the slide."
+ },
+ {
+  "id": 10687,
+  "set": {
+   "concrete": [
+    "Put a counter under a box. It is the cat.",
+    "Say: below.",
+    "Move it behind the box.",
+    "Say: behind. That is the back."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "table"
+      ],
+      [
+       0,
+       1,
+       "cat"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "One action per line; visual tool showed a circle, not the table."
+ },
+ {
+  "id": 10688,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed a teddy; now shows the square with an empty space below."
+ },
+ {
+  "id": 10689,
+  "set": {
+   "concrete": [
+    "Put a star tile on the desk.",
+    "Hold a triangle tile higher than the star.",
+    "Say the position word."
+   ],
+   "visual": [
+    "Put a finger on the orange star on the slide.",
+    "Move your finger to the green triangle.",
+    "Say if your finger moved up or down."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "triangle"
+      ],
+      [
+       0,
+       1,
+       "star"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool",
+   "math"
+  ],
+  "why": "K visual now points to the slide picture without giving the answer."
+ },
+ {
+  "id": 10690,
+  "set": {
+   "concrete": [
+    "Put a cup on a shelf.",
+    "Put a counter on the shelf below. It is the apple.",
+    "Say the position word."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Put a finger on the cup on the slide.",
+    "Move your finger to the apple.",
+    "Say if your finger moved up or down."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "cup"
+      ],
+      [
+       0,
+       1,
+       "apple"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "k_picture",
+   "wording"
+  ],
+  "why": "Jug tool did not match; visual now points to the slide shelf."
+ },
+ {
+  "id": 10692,
+  "set": {
+   "concrete": [
+    "Put a star tile on the desk.",
+    "Hold a heart tile higher than the star.",
+    "Say the position word."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Put a finger on the star on the slide.",
+    "Move your finger to the heart.",
+    "Say if your finger moved up or down."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "heart"
+      ],
+      [
+       0,
+       1,
+       "star"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture",
+   "tool"
+  ],
+  "why": "Exit steps gave the answer; visual now points to the slide; tool keys fixed."
+ },
+ {
+  "id": 10693,
+  "set": {
+   "visual": [
+    "Point to the green cube on the slide.",
+    "Move your finger to the yellow cube.",
+    "Say if your finger moved up or down."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave the hidden answer."
+ },
+ {
+  "id": 10694,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       1,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed a teddy; now shows the circle with space above."
+ },
+ {
+  "id": 10695,
+  "set": {
+   "concrete": [
+    "Hold a heart tile higher than a square tile.",
+    "Say: above.",
+    "Hold the heart behind the square.",
+    "Say: behind. That is the back."
+   ],
+   "visual": [
+    "Point to the blue square on the slide.",
+    "Move your finger to the heart.",
+    "Say if your finger moved up or down."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "heart"
+      ],
+      [
+       0,
+       1,
+       "square"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Visual gave the hidden answer; removed an aside; tool shows heart and square."
+ },
+ {
+  "id": 10696,
+  "set": {
+   "concrete": [
+    "Build a tower: red on top, then green, then yellow.",
+    "Touch the red cube.",
+    "Touch the green cube.",
+    "Say if green is higher or lower than red."
+   ],
+   "visual": [
+    "Point to the tower on the slide: red, green, yellow.",
+    "Move your finger from red to green.",
+    "Say if your finger moved up or down."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the hidden True or False answer."
+ },
+ {
+  "id": 10697,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "size": 3,
+     "items": [
+      [
+       1,
+       1,
+       "star"
+      ]
+     ],
+     "mode": "arrows",
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed a lone circle; now the 3 by 3 grid with the star."
+ },
+ {
+  "id": 10698,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "triangle"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed a teddy; now shows the triangle with space below."
+ },
+ {
+  "id": 10701,
+  "set": {
+   "visual": [
+    "Draw a full ten frame: 10 dots.",
+    "Draw 3 dots in a second frame.",
+    "Count on: 11, 12, 13.",
+    "Write 13."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 13,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Box 3 has no picture; student draws the ten and 3 ones, tool shows 13."
+ },
+ {
+  "id": 10702,
+  "set": {
+   "visual": [
+    "Draw 7 dots.",
+    "Cross out 3.",
+    "Count the rest: 4."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 10703,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       1,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       1,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools used keys not in the list or a number track; now the 3-box track with circle and square."
+ },
+ {
+  "id": 10705,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool was a number track; visual tool used a key not in the list."
+ },
+ {
+  "id": 10707,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "start": [
+      2,
+      0
+     ],
+     "face": "left",
+     "mode": "turns",
+     "goal": [
+      4,
+      0
+     ],
+     "char": "bus"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed a turn; now the bus on the 6-square track facing left."
+ },
+ {
+  "id": 10708,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "start": [
+      3,
+      0
+     ],
+     "face": "right",
+     "mode": "turns",
+     "goal": [
+      1,
+      0
+     ],
+     "char": "car"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed a turn; now the car on the 6-square track facing right."
+ },
+ {
+  "id": 10709,
+  "set": {
+   "concrete": [
+    "Put a counter on square 6 of a 6-square track. It is the bus, facing ←.",
+    "Slide it the way it faces: 1, 2, 3.",
+    "Put a cube where it stops."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "start": [
+      5,
+      0
+     ],
+     "face": "left",
+     "mode": "turns",
+     "char": "bus"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Cube tool did not match; step now names the track square."
+ },
+ {
+  "id": 10710,
+  "set": {
+   "concrete": [
+    "Put a counter on square 4 of a 6-square track. It is the car, facing →.",
+    "Slide it back 2 squares: 1, 2.",
+    "Put a cube where it stops."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "start": [
+      3,
+      0
+     ],
+     "face": "right",
+     "mode": "turns",
+     "char": "car"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Cube tool did not match; step now names the track square."
+ },
+ {
+  "id": 10711,
+  "set": {
+   "concrete": [
+    "Lay a pencil with the tip ←. It is the bus.",
+    "Push it forwards: it goes ←.",
+    "Turn it round.",
+    "Push it forwards: it goes →."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "start": [
+      3,
+      0
+     ],
+     "face": "left",
+     "mode": "turns",
+     "char": "bus"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "One action per line; visual tool now shows the bus facing left."
+ },
+ {
+  "id": 10714,
+  "set": {
+   "concrete": [
+    "Put a counter on square 2 of a 6-square track. It is the bus, facing →.",
+    "Slide it → 2 squares: 1, 2.",
+    "Put a cube where it stops."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "start": [
+      1,
+      0
+     ],
+     "face": "right",
+     "mode": "turns",
+     "char": "bus"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Cube tool did not match; step now names the track square."
+ },
+ {
+  "id": 10715,
+  "set": {
+   "concrete": [
+    "Put a counter on the track. It is the car, facing →.",
+    "Slide it → to the dot.",
+    "Say if it moved the way it faces."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "hide": [
+      5
+     ],
+     "marker": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit step gave the answer; visual tool hid the wrong square."
+ },
+ {
+  "id": 10716,
+  "set": {
+   "concrete": [
+    "Put a counter on the car's square of a 6-square track.",
+    "Jump it 1 square at a time to the dot.",
+    "Count the jumps."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 2
+    }
+   ],
+   "visual": [
+    "Point to the track on the slide.",
+    "Move your finger 1 square at a time from the car to the dot.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the hidden answer 3."
+ },
+ {
+  "id": 10717,
+  "set": {
+   "concrete": [
+    "Put a counter on square 3 of a 6-square track. It is the bus, facing ←.",
+    "Slide it → 3 squares: 1, 2, 3.",
+    "Put a cube where it stops."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "start": [
+      2,
+      0
+     ],
+     "face": "left",
+     "mode": "turns",
+     "char": "bus"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Cube tool did not match; step now names the track square."
+ },
+ {
+  "id": 10718,
+  "set": {
+   "concrete": [
+    "Put a counter on square 6 of a number track.",
+    "Jump it back 1 square at a time. Do it 4 times.",
+    "Read the square it stops on."
+   ],
+   "visual": [
+    "Point to the track 1 to 7 on the slide.",
+    "Put a finger on the car in square 6.",
+    "Move your finger 4 jumps ←.",
+    "Circle the letter for that square."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 7,
+     "marker": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps and tool gave the hidden answer; now says Circle."
+ },
+ {
+  "id": 10719,
+  "set": {
+   "concrete": [
+    "Put a counter on square 1 of a 6-square track. It is the car.",
+    "Slide it → 4 squares.",
+    "Slide it ← 1 square.",
+    "Put a cube where it stops."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "start": [
+      0,
+      0
+     ],
+     "face": "right",
+     "mode": "turns",
+     "char": "car"
+    }
+   ],
+   "visual": [
+    "Put a finger on the car on the slide.",
+    "Move your finger 4 jumps →.",
+    "Move it 1 jump ←.",
+    "Draw the dot there."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 1
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "One action per line; cube tool now the car on the track."
+ },
+ {
+  "id": 10720,
+  "set": {
+   "concrete": [
+    "Lay a pencil with the tip →. It is the car.",
+    "Lay a pencil with the tip ←. It is the bus.",
+    "Push each one forwards.",
+    "Watch which way each one goes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "start": [
+      1,
+      0
+     ],
+     "face": "right",
+     "mode": "turns",
+     "items": [
+      [
+       4,
+       0,
+       "bus"
+      ]
+     ],
+     "char": "car"
+    }
+   ],
+   "visual": [
+    "Point to the car on the slide. Its front faces →.",
+    "Point to the bus on the slide. Its front faces ←.",
+    "Say if they go the same way."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "start": [
+      1,
+      0
+     ],
+     "face": "right",
+     "mode": "turns",
+     "items": [
+      [
+       4,
+       0,
+       "bus"
+      ]
+     ],
+     "char": "car"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps gave the hidden answer; tools now show the car and bus on the track."
+ },
+ {
+  "id": 10721,
+  "set": {
+   "concrete": [
+    "Put a counter on square 5 of a 6-square track. It is the bus, facing ←.",
+    "Slide it ← 2 squares: 1, 2.",
+    "Put a cube where it stops."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "start": [
+      4,
+      0
+     ],
+     "face": "left",
+     "mode": "turns",
+     "char": "bus"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Cube tool did not match; step now names the track square."
+ },
+ {
+  "id": 10722,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      2
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 4,
+     "layout": "line",
+     "parts": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed 2 cubes and 2 dots; now 2 and 2 make 4."
+ },
+ {
+  "id": 10723,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "triangle",
+     "show": [
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a geoboard; now the triangle with its corners."
+ },
+ {
+  "id": 10724,
+  "set": {
+   "visual": [
+    "Draw a full ten frame: 10 dots.",
+    "Draw 5 dots in a second frame.",
+    "Count on: 11, 12, 13, 14, 15."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 5,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Box 3 has no picture; student draws the ten and 5 ones, tool shows 15."
+ },
+ {
+  "id": 10728,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 4,
+     "kind": "car",
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed counters; now 4 cars."
+ },
+ {
+  "id": 10729,
+  "set": {
+   "concrete": [
+    "Lay a paper track of 5 squares.",
+    "Put the triangle tile and the circle tile on it, as in the picture.",
+    "Hold up your left hand. Your thumb and finger make an L.",
+    "Find the side of the circle that the triangle is on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       1,
+       0,
+       "triangle"
+      ],
+      [
+       3,
+       0,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Long lines and a question split; tools now show the 5-square track with the shapes."
+ },
+ {
+  "id": 10730,
+  "set": {
+   "concrete": [
+    "Put a counter on the star's square on a 6-square paper track.",
+    "Jump it 3 squares to the right →: 1, 2, 3.",
+    "Put the star tile where it stops."
+   ],
+   "visual": [
+    "Put a finger on the star on the slide.",
+    "Move your finger 3 jumps →: 1, 2, 3.",
+    "Draw the star in the last square."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "mode": "arrows",
+     "char": "star",
+     "start": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool showed numbers 1 to 3; step now names the star."
+ },
+ {
+  "id": 10731,
+  "set": {
+   "concrete": [
+    "Lay a paper track of 5 squares.",
+    "Put the heart tile and the square tile on it, as in the picture.",
+    "Hold up your left hand. Your thumb and finger make an L.",
+    "Find the side of the square that the heart is on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "square"
+      ],
+      [
+       3,
+       0,
+       "heart"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Long lines and a question split; tools now show the 5-square track with the shapes."
+ },
+ {
+  "id": 10732,
+  "set": {
+   "concrete": [
+    "Put a triangle tile on a 5-square paper track, as in the picture.",
+    "Hold up your left hand. Your thumb and finger make an L.",
+    "Put a circle tile on the left side of the triangle."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       3,
+       0,
+       "triangle"
+      ]
+     ],
+     "char": "circle",
+     "start": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Long line split; concrete tool now the track with the triangle and a circle to place."
+ },
+ {
+  "id": 10733,
+  "set": {
+   "concrete": [
+    "Put a counter on the square's box on a 6-square paper track.",
+    "Jump it 2 squares to the left ←: 1, 2.",
+    "Put the square tile where it stops."
+   ],
+   "visual": [
+    "Put a finger on the blue square on the slide.",
+    "Move your finger 2 jumps ←: 1, 2.",
+    "Draw the square in the last box."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "mode": "arrows",
+     "char": "square",
+     "start": [
+      4,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool showed numbers 1 to 2; step now names the square."
+ },
+ {
+  "id": 10734,
+  "set": {
+   "concrete": [
+    "Lay a paper track of 4 squares.",
+    "Put the triangle tile and the circle tile on it, as in the picture.",
+    "Hold up your left hand. Your thumb and finger make an L.",
+    "Find the side of the circle that the triangle is on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       2,
+       0,
+       "triangle"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Long lines and a question split; tools now show the 4-square track with the shapes."
+ },
+ {
+  "id": 10735,
+  "set": {
+   "concrete": [
+    "Lay a paper track of 4 squares.",
+    "Put the star tile and the circle tile on it, as in the picture.",
+    "Hold up your left hand. Your thumb and finger make an L.",
+    "Find the side of the circle that the star is on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "star"
+      ],
+      [
+       2,
+       0,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Long lines and a question split; tools now show the 4-square track with the shapes."
+ },
+ {
+  "id": 10736,
+  "set": {
+   "concrete": [
+    "Lay a paper track of 4 squares.",
+    "Put the square tile and the heart tile on it, as in the picture.",
+    "Hold up your left hand. Your thumb and finger make an L.",
+    "Find the side of the heart that the square is on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       1,
+       0,
+       "heart"
+      ],
+      [
+       3,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Long lines and a question split; tools now show the 4-square track with the shapes."
+ },
+ {
+  "id": 10737,
+  "set": {
+   "concrete": [
+    "Put a counter on the circle's square on a 6-square paper track.",
+    "Jump it 4 squares to the right →: 1, 2, 3, 4.",
+    "Put the circle tile where it stops."
+   ],
+   "visual": [
+    "Put a finger on the circle on the slide.",
+    "Move your finger 4 jumps →: 1, 2, 3, 4.",
+    "Draw the circle in the last square."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "mode": "arrows",
+     "char": "circle",
+     "start": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool showed numbers 1 to 4; step now names the circle."
+ },
+ {
+  "id": 10738,
+  "set": {
+   "concrete": [
+    "Lay a paper track of 4 squares.",
+    "Put the circle tile and the square tile on it, as in the picture.",
+    "Hold up your left hand. Your thumb and finger make an L.",
+    "Find the side of the square that the circle is on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       1,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "visual": [
+    "Point to the square on the slide.",
+    "Move your finger to the circle.",
+    "Look at the arrows under the track.",
+    "Say the word for that side."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Exit visual gave the answer; removed the bracket line; tools show the track."
+ },
+ {
+  "id": 10739,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       1,
+       0,
+       "star"
+      ]
+     ],
+     "char": "square",
+     "start": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool was a number track; now the track with the star and a square to place."
+ },
+ {
+  "id": 10740,
+  "set": {
+   "concrete": [
+    "Put a counter on the triangle's square on a 6-square paper track.",
+    "Jump it 3 squares to the left ←: 1, 2, 3.",
+    "Put the triangle tile where it stops."
+   ],
+   "visual": [
+    "Put a finger on the triangle on the slide.",
+    "Move your finger 3 jumps ←: 1, 2, 3.",
+    "Draw the triangle in the last square."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "mode": "arrows",
+     "char": "triangle",
+     "start": [
+      5,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool showed numbers 1 to 3; step now names the triangle."
+ },
+ {
+  "id": 10741,
+  "set": {
+   "concrete": [
+    "Put a counter on the heart's square on a 6-square track.",
+    "Jump it 1 square at a time to the dot.",
+    "Count the jumps."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 2
+    }
+   ],
+   "visual": [
+    "Put a finger on the heart on the slide.",
+    "Move your finger 1 square at a time to the dot.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the hidden answer 3; concrete tool had an odd hidden box."
+ },
+ {
+  "id": 10742,
+  "set": {
+   "concrete": [
+    "Put a counter on the star's square on a 6-square track.",
+    "Jump it 3 squares to the right →.",
+    "Jump it 1 square to the left ←.",
+    "Put the star tile where it stops."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Concrete gave the hidden answer; concrete tool hid the wrong box."
+ },
+ {
+  "id": 10743,
+  "set": {
+   "concrete": [
+    "Lay a paper track of 6 squares.",
+    "Put the 5 shape tiles on it, as in the picture.",
+    "Put a finger on the heart.",
+    "Cover the left side with your other hand."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "circle"
+      ],
+      [
+       1,
+       0,
+       "square"
+      ],
+      [
+       2,
+       0,
+       "heart"
+      ],
+      [
+       3,
+       0,
+       "star"
+      ],
+      [
+       5,
+       0,
+       "triangle"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Concrete gave the hidden answer; tools now show the shapes on the track."
+ },
+ {
+  "id": 10744,
+  "set": {
+   "concrete": [
+    "Put a counter on the triangle's square on a 6-square paper track.",
+    "Jump it 2 squares to the right →: 1, 2.",
+    "Put the triangle tile where it stops."
+   ],
+   "visual": [
+    "Put a finger on the triangle on the slide.",
+    "Move your finger 2 jumps →: 1, 2.",
+    "Draw the triangle in the last square."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "mode": "arrows",
+     "char": "triangle",
+     "start": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed the bracket line; visual tool showed numbers 1 to 2."
+ },
+ {
+  "id": 10745,
+  "set": {
+   "visual": [
+    "Touch each apple on the slide as you count.",
+    "Say the last number: 9."
+   ]
+  },
+  "kinds": [
+   "k_picture"
+  ],
+  "why": "K visual now points to the slide apples instead of crossing off."
+ },
+ {
+  "id": 10747,
+  "set": {
+   "visual": [
+    "Draw a full ten frame: 10 dots.",
+    "Draw 4 dots in a second frame.",
+    "Count on: 11, 12, 13, 14."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 4,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Box 3 has no picture; student draws the ten and 4 ones, tool shows 14."
+ },
+ {
+  "id": 10750,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "ways": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool cut a circle; the slide and step use a strip in 4 parts."
+ },
+ {
+  "id": 10751,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up"
+    }
+   ],
+   "visual": [
+    "Put a finger on the tip of the arrow.",
+    "The tip is at the top: up."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete tool was a clock; removed a question."
+ },
+ {
+  "id": 10752,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it up.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count each quarter turn. Stop when it points right.",
+    "1 quarter turn: a quarter turn."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 1,
+     "dir": "clockwise"
+    }
+   ],
+   "visual": [
+    "Point to the gray start arrow on the slide.",
+    "Follow the blue arrow with your finger.",
+    "Point to the red end arrow: right.",
+    "1 quarter turn: a quarter turn."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "k_picture"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool."
+ },
+ {
+  "id": 10753,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it up.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count each quarter turn. Stop when it points down.",
+    "2 quarter turns: a half turn."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 2,
+     "dir": "clockwise"
+    }
+   ],
+   "visual": [
+    "Point to the gray start arrow on the slide.",
+    "Follow the blue arrow with your finger.",
+    "Point to the red end arrow: down.",
+    "2 quarter turns: a half turn."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "k_picture"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool."
+ },
+ {
+  "id": 10754,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it right.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count each quarter turn. Stop when it points up.",
+    "3 quarter turns: a three-quarter turn."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "right",
+     "turn": 3,
+     "dir": "clockwise"
+    }
+   ],
+   "visual": [
+    "Point to the gray start arrow on the slide.",
+    "Follow the blue arrow with your finger.",
+    "Point to the red end arrow: up.",
+    "3 quarter turns: a three-quarter turn."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "k_picture"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool."
+ },
+ {
+  "id": 10755,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it up.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count each quarter turn. Stop when it points up.",
+    "4 quarter turns: a full turn."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 4,
+     "dir": "clockwise"
+    }
+   ],
+   "visual": [
+    "Point to the gray start arrow on the slide.",
+    "Follow the blue arrow with your finger.",
+    "Point to the red end arrow: up.",
+    "4 quarter turns: a full turn."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "k_picture"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool."
+ },
+ {
+  "id": 10756,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it up.",
+    "Turn it clockwise 1 quarter turn.",
+    "Look where it points now."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 1,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the start arrow on the slide: up.",
+    "Turn your finger 1 quarter turn clockwise.",
+    "Draw the arrow where your finger stops."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "math"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool."
+ },
+ {
+  "id": 10757,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it left.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count each quarter turn. Stop when it points right.",
+    "Say the turn."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "left",
+     "turn": 2,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the gray start arrow on the slide.",
+    "Follow the blue arrow with your finger.",
+    "Point to the red end arrow: right.",
+    "Count the quarter turns."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "k_picture",
+   "math"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool."
+ },
+ {
+  "id": 10758,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it down.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count each quarter turn. Stop when it points left.",
+    "Say the turn."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "down",
+     "turn": 1,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the gray start arrow on the slide.",
+    "Follow the blue arrow with your finger.",
+    "Point to the red end arrow: left.",
+    "Count the quarter turns."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "k_picture",
+   "math"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool."
+ },
+ {
+  "id": 10759,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it right.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count each quarter turn. Stop when it points right.",
+    "Say the turn."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "right",
+     "turn": 4,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the gray start arrow on the slide.",
+    "Follow the blue arrow with your finger.",
+    "Point to the red end arrow: right.",
+    "Count the quarter turns."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "k_picture",
+   "math"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool."
+ },
+ {
+  "id": 10760,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it up.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count each quarter turn. Stop when it points left.",
+    "Say the turn."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 3,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the gray start arrow on the slide.",
+    "Follow the blue arrow with your finger.",
+    "Point to the red end arrow: left.",
+    "Count the quarter turns."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "k_picture",
+   "math"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool."
+ },
+ {
+  "id": 10761,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it right.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count each quarter turn. Stop when it points left.",
+    "Say the turn."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "right",
+     "turn": 2,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the Start arrow on the slide: right.",
+    "Point to the End arrow: left.",
+    "Turn your finger from Start to End.",
+    "Count the quarter turns."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "math",
+   "k_picture"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool. Exit steps no longer give the answer."
+ },
+ {
+  "id": 10762,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it up.",
+    "Turn it clockwise 2 quarter turns.",
+    "Look where it points now."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 2,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the start arrow on the slide: up.",
+    "Turn your finger 2 quarter turns clockwise.",
+    "Draw the arrow where your finger stops."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "math"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool. Steps no longer give the hidden answer."
+ },
+ {
+  "id": 10763,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it up.",
+    "Make a quarter turn clockwise.",
+    "Make another quarter turn.",
+    "Look where it points now."
+   ],
+   "visual": [
+    "Point to the gray arrow on the slide: up.",
+    "Follow the blue arrow with your finger.",
+    "Point to the red arrow.",
+    "Count the quarter turns."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 2,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "k_picture"
+  ],
+  "why": "Steps gave the hidden answer; visual tool was a clock."
+ },
+ {
+  "id": 10764,
+  "set": {
+   "concrete": [
+    "Put 2 paper arrows on the desk. Point both up.",
+    "Turn Kim's arrow 1 quarter turn clockwise.",
+    "Turn Mo's arrow 3 quarter turns counterclockwise.",
+    "Look where each arrow points."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 1,
+     "dir": "clockwise",
+     "hide": true
+    },
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 3,
+     "dir": "counterclockwise",
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to Kim's red arrow on the slide.",
+    "Point to Mo's red arrow.",
+    "Say if they point the same way."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 1,
+     "dir": "clockwise",
+     "hide": true
+    },
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 3,
+     "dir": "counterclockwise",
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps gave the hidden answer; fragments rewritten; tools now show both turns with no extra keys."
+ },
+ {
+  "id": 10765,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk. Point it left.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count each quarter turn. Stop when it points up.",
+    "Say the turn."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "left",
+     "turn": 1,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the gray start arrow on the slide.",
+    "Follow the blue arrow with your finger.",
+    "Point to the red end arrow: up.",
+    "Count the quarter turns."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "math",
+   "k_picture"
+  ],
+  "why": "Concrete was a body turn that does not work with an arm pointing up, with a clock tool; now a paper arrow and the turns tool. Steps no longer give the hidden answer."
+ }
+]

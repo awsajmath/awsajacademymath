@@ -1,0 +1,10 @@
+Chunk 13 (lids 2649 to 2845)
+Items checked: 197
+Items changed: 71
+Kinds (an item can have more than one):
+  math: 53
+  tool: 27
+  wording: 19
+  steps: 3
+  picture: 1
+Checks run on edits_13.json: valid JSON, every lid in chunk 13, no duplicate lids, no em or en dashes, no "Ring", every tool key in TOOL_KEYS.md or already on that card.

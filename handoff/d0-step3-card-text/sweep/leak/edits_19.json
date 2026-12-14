@@ -1,0 +1,1602 @@
+[
+ {
+  "lid": 3846,
+  "set": {
+   "concrete": [
+    "Make 7 bundles of 10 straws.",
+    "Count the bundles in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted in 10s to 70, the answer to 7 × 10."
+ },
+ {
+  "lid": 3847,
+  "set": {
+   "concrete": [
+    "Make 2 groups of 7 counters.",
+    "Count all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 7,
+     "total": "?",
+     "answer": 14
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tool gave 14 as the total for 7 × 2."
+ },
+ {
+  "lid": 3848,
+  "set": {
+   "concrete": [
+    "Make 18 with 1 rod and 8 cubes.",
+    "Make 18 again.",
+    "Put the rods together. Count them in 10s.",
+    "Put the cubes together. Count them.",
+    "Add the two numbers."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card gave 20 + 16 = 36, the answer to double 18."
+ },
+ {
+  "lid": 3849,
+  "set": {
+   "concrete": [
+    "Build 5 rows: 1 rod and 2 cubes in each.",
+    "Count the rods in 10s.",
+    "Count the cubes.",
+    "Add the two numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 50 + 10 = 60, the answer to 5 × 12."
+ },
+ {
+  "lid": 3850,
+  "set": {
+   "concrete": [
+    "Take a printed array: 8 rows of 12.",
+    "Lay a pencil after 10 columns.",
+    "Count the left part in 10s.",
+    "Count the right part. Add the two parts.",
+    "Turn the array around. Count the rows and columns."
+   ],
+   "visual": [
+    "Draw an array of 8 rows of 12.",
+    "Turn the page. Count the rows and columns."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 8 × 12 = 96 and 12 × 8 is the same, the circled answers."
+ },
+ {
+  "lid": 3851,
+  "set": {
+   "concrete": [
+    "Take a printed array: 13 rows of 12.",
+    "Lay a pencil after 10 columns.",
+    "Count the left part in 10s.",
+    "Count the right part. Add the two parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 130 + 26 = 156, the answers."
+ },
+ {
+  "lid": 3859,
+  "set": {
+   "concrete": [
+    "Make 6 groups of 3 counters.",
+    "Count in 3s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 6,
+     "each": 3,
+     "total": "?",
+     "answer": 18
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 6,
+     "each": 3,
+     "total": "?",
+     "answer": 18
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 18 and tools loaded 18 as the total."
+ },
+ {
+  "lid": 3860,
+  "set": {
+   "concrete": [
+    "Make 12 with 1 rod and 2 cubes.",
+    "Make 12 again.",
+    "Put the rods together, then the cubes.",
+    "Count them all."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 24, the answer to 2 × 12."
+ },
+ {
+  "lid": 3861,
+  "set": {
+   "concrete": [
+    "Make 5 rows of 6 counters.",
+    "Count in 6s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted in 6s to 30, the answer to 5 × 6."
+ },
+ {
+  "lid": 3863,
+  "set": {
+   "concrete": [
+    "Make cube sticks of 6.",
+    "Add 1 stick each time.",
+    "Count in 6s. Say each number."
+   ],
+   "visual": [
+    "Draw a number line. Start at 0.",
+    "Draw jumps of 6.",
+    "Write the missing numbers."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 36,
+     "step": 6,
+     "labels": [
+      0,
+      6,
+      12,
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 36 and the number line labeled 18, 24 and 36, the missing numbers."
+ },
+ {
+  "lid": 3864,
+  "set": {
+   "concrete": [
+    "3 × ? = 18: share 18 counters into 3 rows. Count 1 row.",
+    "? ÷ 6 = 5: make 5 cups of 6. Count them all.",
+    "6 × ? = 48: make rows of 6 until you have 48. Count the rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 6,
+     "total": "?",
+     "answer": 30
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 6, 30 and 8 and the tool loaded 30 as the total."
+ },
+ {
+  "lid": 3865,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 6.",
+    "Count them in 6s.",
+    "Make 1 more stick of 6. Count on 6.",
+    "Look for 45 in your count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 36 to 54.",
+    "Jump in 6s from 36.",
+    "Mark 45.",
+    "Check if you land on 45."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 36,
+     "to": 54,
+     "step": 3,
+     "marks": [
+      45
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 42 and the No answer; tools showed 42 + 3 and jumps landing on 42 and 48."
+ },
+ {
+  "lid": 3873,
+  "set": {
+   "concrete": [
+    "Make 5 rows of 7 counters: 35.",
+    "Add 1 more row of 7.",
+    "Count on 7 from 35."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 42, the answer to 6 × 7."
+ },
+ {
+  "lid": 3874,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 7 counters: 28.",
+    "Share 28 counters into 7 cups.",
+    "Count 1 cup."
+   ],
+   "visual": [
+    "Draw a bar of 28 with 7 equal parts.",
+    "Find the number in each part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 4 in each, the answer to 28 ÷ 7."
+ },
+ {
+  "lid": 3875,
+  "set": {
+   "concrete": [
+    "Make 28 with 2 ten rods and 8 cubes.",
+    "Swap each rod for a flat.",
+    "Swap each cube for a rod.",
+    "Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 28,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 28
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools gave 280, the answer to 28 × 10."
+ },
+ {
+  "lid": 3876,
+  "set": {
+   "concrete": [
+    "Make 9 cube sticks of 7.",
+    "Count in 7s, 1 stick at a time.",
+    "Circle each card number you say."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card listed 21 and 63 and said 27 is not a multiple."
+ },
+ {
+  "lid": 3877,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 7 counters.",
+    "Count them in 7s.",
+    "Take a printed array: 10 rows of 7.",
+    "Cover 1 row. Count the rest."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 21 and 63, the answers."
+ },
+ {
+  "lid": 3878,
+  "set": {
+   "concrete": [
+    "Make cube sticks of 7 until you have 70.",
+    "Count the sticks.",
+    "Take a printed bar of 48 in parts of 8.",
+    "Count the parts.",
+    "Make rows of 4 until you have 28.",
+    "Count the rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "group",
+     "total": 48,
+     "each": 8,
+     "groups": "?",
+     "answer": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 10, 6 and 7 and the rod tool showed the 10."
+ },
+ {
+  "lid": 3879,
+  "set": {
+   "concrete": [
+    "Make 9 cube sticks of 7. They are the packs of pencils.",
+    "Take away 6 cubes. They are the broken pencils.",
+    "Count what is left."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 55,
+     "to": 65,
+     "step": 1,
+     "marks": [
+      63
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 57 and the jump landed on 57."
+ },
+ {
+  "lid": 3883,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 14,
+     "groups": 7,
+     "mode": "share",
+     "answer": 2
+    },
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": "?",
+     "total": 63,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Array tool showed 9 columns, the answer to 63 ÷ 7."
+ },
+ {
+  "lid": 3887,
+  "set": {
+   "concrete": [
+    "Make 4 bundles of 10 straws.",
+    "Count the bundles in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted in 10s to 40, the answer to 4 × 10."
+ },
+ {
+  "lid": 3888,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 9 counters.",
+    "Count all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 9,
+     "total": "?",
+     "answer": 27
+    }
+   ],
+   "visual": [
+    "Draw 3 rows of 9 dots.",
+    "Count in 9s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 27 and the tool loaded 27 as the total."
+ },
+ {
+  "lid": 3889,
+  "set": {
+   "concrete": [
+    "Take 27 counters.",
+    "Make groups of 9.",
+    "Count the groups."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 9,
+     "total": 27,
+     "answer": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 9,
+     "total": 27,
+     "answer": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools gave 3 groups, the answer to 27 ÷ 9."
+ },
+ {
+  "lid": 3890,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 3 counters: 12.",
+    "Make it 3 times: 12, 12, 12.",
+    "Count all."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 36, the answer."
+ },
+ {
+  "lid": 3891,
+  "set": {
+   "concrete": [
+    "Make 8 cube sticks of 9.",
+    "Count in 9s, 1 stick at a time.",
+    "Circle each card number you say."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card listed 27 and 72 and said 49 is not a multiple."
+ },
+ {
+  "lid": 3892,
+  "set": {
+   "concrete": [
+    "Lay 9 ten rods.",
+    "Count the rods in 10s.",
+    "Make 5 cube sticks of 10: 50.",
+    "Snap 1 cube off each stick.",
+    "Count the cubes left."
+   ],
+   "visual": [
+    "Draw 5 rows of 10 dots.",
+    "Cross out 1 dot in each row.",
+    "Count the dots left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 90 and 45, the answers."
+ },
+ {
+  "lid": 3893,
+  "set": {
+   "concrete": [
+    "Make 6 cube sticks of 10.",
+    "Count them in 10s.",
+    "Snap 1 cube off each stick.",
+    "Count the cubes left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 60 and 54, the answers."
+ },
+ {
+  "lid": 3894,
+  "set": {
+   "concrete": [
+    "Make 6 cube sticks of 9. They are the boxes of eggs.",
+    "Snap off 10 cubes. They are the eggs Ali uses.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a bar with 6 parts of 9.",
+    "Find the total.",
+    "Cross off 10.",
+    "Find what is left."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 6,
+     "each": 9,
+     "total": "?",
+     "answer": 54
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 54 and 44 and the bar tool loaded 54 as the total."
+ },
+ {
+  "lid": 3895,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ]
+    },
+    {
+     "k": "array",
+     "rows": 9,
+     "cols": "?",
+     "total": 36,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Array tool showed 4 columns, the answer to 36 ÷ 9."
+ },
+ {
+  "lid": 3897,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 18,
+     "groups": 9,
+     "mode": "share",
+     "answer": 2
+    },
+    {
+     "k": "array",
+     "rows": 9,
+     "cols": "?",
+     "total": 45,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Array tool showed 5 columns, the answer to 45 ÷ 9."
+ },
+ {
+  "lid": 3898,
+  "set": {
+   "visual": [
+    "Draw a number line. Start at 0.",
+    "Jump 9 each time.",
+    "Write the missing numbers."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 54,
+     "step": 9,
+     "labels": [
+      0,
+      18,
+      27,
+      45
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Number line ran to 54 and labeled 9, 36 and 54, the missing multiples."
+ },
+ {
+  "lid": 3899,
+  "set": {
+   "concrete": [
+    "Take a printed array: 81 dots, 9 in each row.",
+    "Count the rows.",
+    "Take a printed array: 8 rows, 72 dots.",
+    "Count the dots in 1 row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": "?",
+     "cols": 9,
+     "total": 81,
+     "showTotal": true
+    },
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": "?",
+     "total": 72,
+     "showTotal": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "multchart",
+     "col": 9
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools showed 9 rows and 9 columns and the chart hits, the answers."
+ },
+ {
+  "lid": 3902,
+  "set": {
+   "concrete": [
+    "Make 627 with 6 hundreds, 2 tens and 7 ones.",
+    "Add 3 ten counters.",
+    "Count the tens.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw a number line from 627.",
+    "Draw 3 jumps of 10.",
+    "Write the number you land on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 657 and the jumps to 657."
+ },
+ {
+  "lid": 3903,
+  "set": {
+   "concrete": [
+    "Copy the chart with place value counters.",
+    "Count the counters in each place.",
+    "Read the number."
+   ],
+   "visual": [
+    "Point to the counters in each column of the chart.",
+    "Count them.",
+    "Write the digit for each place in the boxes. Write 0 for a place with no counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card read out 1, 3, 4, 0, the digits of the answer 1,340."
+ },
+ {
+  "lid": 3904,
+  "set": {
+   "concrete": [
+    "Build 5,830 with place value counters: 5 thousands, 8 hundreds, 3 tens.",
+    "Take away the thousands and hundreds.",
+    "Count the tens left. Say what they are worth."
+   ],
+   "visual": [
+    "Draw a part-whole model: whole 5,830.",
+    "Write the parts 5,000 and 800.",
+    "Find the last part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 30, the missing part."
+ },
+ {
+  "lid": 3905,
+  "set": {
+   "concrete": [
+    "Build 3,425 with place value counters: 3 thousands, 4 hundreds, 2 tens, 5 ones.",
+    "Add 3 one counters.",
+    "Count the ones.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 8 ones and 3,428, the answer."
+ },
+ {
+  "lid": 3906,
+  "set": {
+   "concrete": [
+    "Build the first number with place value counters.",
+    "Add 1 hundred.",
+    "If you have 10 hundreds, exchange them for 1 thousand.",
+    "Do the same for each number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card worked 3,928 to 4,028, one of the circled answers."
+ },
+ {
+  "lid": 3907,
+  "set": {
+   "concrete": [
+    "Build 3,812 with place value counters: 3 thousands, 8 hundreds, 1 ten, 2 ones.",
+    "Add 1 thousand. Read the number.",
+    "Add 4 hundreds. Count the hundreds.",
+    "Exchange 10 hundreds for 1 thousand.",
+    "Read the number."
+   ],
+   "visual": [
+    "Point to 3,812 on the number line.",
+    "Trace the + 1,000 jump. Read the number.",
+    "Trace the + 400 jump. Write where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 4,812 and 5,212, the answer."
+ },
+ {
+  "lid": 3914,
+  "set": {
+   "concrete": [
+    "Make 3 and 2 fifths with whole strips and fifth pieces.",
+    "Push the whole strips to one side. Count them.",
+    "Push the fifth pieces to the other side. Count them."
+   ],
+   "visual": [
+    "Draw 3 full bars and 1 bar with 2 of 5 parts shaded.",
+    "Circle the full bars. Count them.",
+    "Circle the shaded parts. Count them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named 3 and 2 fifths as the split, the answer."
+ },
+ {
+  "lid": 3915,
+  "set": {
+   "concrete": [
+    "Take a fifths strip.",
+    "Put 2 fifth pieces on it, then 2 more.",
+    "Count the pieces."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 4 fifths, the answer."
+ },
+ {
+  "lid": 3916,
+  "set": {
+   "concrete": [
+    "Take 7 fifth pieces.",
+    "Fill a fifths strip with 5 pieces.",
+    "Put the pieces left on a new strip.",
+    "Count the full strips and the pieces left."
+   ],
+   "visual": [
+    "Draw 2 bars in 5 parts.",
+    "Shade 7 parts: fill the first bar first.",
+    "Count the full bars and the parts left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 1 whole and 2 fifths, the answer."
+ },
+ {
+  "lid": 3917,
+  "set": {
+   "concrete": [
+    "Make 1 and 4 ninths with strips.",
+    "Add 2 ninth pieces.",
+    "Count the wholes and the ninths.",
+    "Compare with Whitney's answer."
+   ],
+   "visual": [
+    "Draw 1 full bar and a bar in 9 parts.",
+    "Shade 4 parts, then 2 more.",
+    "Count the wholes and the ninths.",
+    "Compare with Whitney's answer."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 1 and 6 ninths and said Whitney is wrong."
+ },
+ {
+  "lid": 3918,
+  "set": {
+   "concrete": [
+    "Make 1 and 1 eighth with strips.",
+    "Add 5 eighth pieces.",
+    "Count the eighths. Keep the whole."
+   ],
+   "visual": [
+    "Point to the full blue bar: 1 whole.",
+    "Point to the 1 blue part, then the 5 yellow parts.",
+    "Count the parts. Write the mixed number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 6 eighths and 1 and 6 eighths, the answer."
+ },
+ {
+  "lid": 3920,
+  "set": {
+   "concrete": [
+    "Put 2 whole fourths strips on the table.",
+    "Put 3 fourth pieces next to them.",
+    "Say the mixed number."
+   ],
+   "visual": [
+    "Point to the 2 full bars: 2 wholes.",
+    "Point to the 3 yellow parts out of 4.",
+    "Write the mixed number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said and wrote 2 and 3 fourths, the answer."
+ },
+ {
+  "lid": 3921,
+  "set": {
+   "concrete": [
+    "Take 13 tenth pieces.",
+    "Fill a tenths strip with 10: 1 whole.",
+    "Count the pieces left.",
+    "Add them to the 5."
+   ],
+   "visual": [
+    "Draw 2 bars in 10 parts.",
+    "Shade 13 parts: fill the first bar.",
+    "Count the full bars and the parts left.",
+    "Add them to the 5."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 1 and 3 tenths and 6 and 3 tenths, the answer."
+ },
+ {
+  "lid": 3922,
+  "set": {
+   "concrete": [
+    "Make each day with sixths strips: 1 and 2 sixths, 3 sixths, 4 sixths.",
+    "Put all the sixth pieces together. Count them.",
+    "Fill a strip with 6 pieces: 1 whole.",
+    "Count the pieces left.",
+    "Add the 1 whole from Sunday."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 9 sixths, 3 left and 2 and 3 sixths, the answer."
+ },
+ {
+  "lid": 3923,
+  "set": {
+   "concrete": [
+    "Make 1 and 4 fifths with strips.",
+    "Add 1 fifth. The bar is full.",
+    "Add the other fifths on a new strip.",
+    "Count the wholes and the fifths."
+   ],
+   "visual": [
+    "Draw the number line from 1 to 3 in fifths.",
+    "Start at 1 and 4 fifths.",
+    "Jump 1 fifth. Say the whole you land on.",
+    "Jump the other fifths. Read where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card made 2 then 2 more fifths, the answer 2 and 2 fifths."
+ },
+ {
+  "lid": 3925,
+  "set": {
+   "concrete": [
+    "Make 4 and 3 sixths with strips.",
+    "Add 3 sixth pieces to fill the bar.",
+    "Put the other sixth pieces on a new strip.",
+    "Count the wholes and the sixths."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card put 2 sixths on the new strip, the fraction in the answer."
+ },
+ {
+  "lid": 3927,
+  "set": {
+   "concrete": [
+    "Make 1 and 7 ninths with strips.",
+    "Add ninth pieces until the bar is full. Count them.",
+    "Add the rest of the 5 ninths on a new strip. Count them.",
+    "Count the wholes and the ninths."
+   ],
+   "visual": [
+    "Point to 1 and 7 ninths on the number line.",
+    "Trace the orange jumps to 2. Count them.",
+    "Trace the green jumps. Count them.",
+    "Read where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the 2 jumps and landed on 2 and 3 ninths, the answer."
+ },
+ {
+  "lid": 3931,
+  "set": {
+   "concrete": [
+    "Build 368 and 456 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 14 cubes for 1 rod.",
+    "Exchange 10 of the 12 rods for 1 flat.",
+    "Read the total."
+   ],
+   "visual": [
+    "Draw dots for 368 and 456 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 824, the answer."
+ },
+ {
+  "lid": 3945,
+  "set": {
+   "concrete": [
+    "Build 351 and 263 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 11 rods for 1 flat.",
+    "Read the total."
+   ],
+   "visual": [
+    "Draw dots for 351 and 263 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 614, the answer."
+ },
+ {
+  "lid": 3958,
+  "set": {
+   "concrete": [
+    "Take a printed strip like the bar on the slide.",
+    "Shade the same parts as the slide.",
+    "Count all the parts.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said sevenths and shade 2, the answers 7 parts and 2 shaded."
+ },
+ {
+  "lid": 3967,
+  "set": {
+   "concrete": [
+    "Take 9 counters.",
+    "Split them into 2 groups.",
+    "Count each group. Each group is a top number.",
+    "Split them a new way."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card gave 4 and 5, 2 and 7, the answers."
+ },
+ {
+  "lid": 3987,
+  "set": {
+   "concrete": [
+    "Cover the 3 by 6 rectangle with square tiles.",
+    "Count the tiles.",
+    "Compare your count with 9."
+   ],
+   "visual": [
+    "Point to the 6 squares in the top row.",
+    "Count the 3 rows.",
+    "Write the multiplication."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 18 and 3 × 6 = 18, the answer."
+ },
+ {
+  "lid": 3988,
+  "set": {
+   "concrete": [
+    "Put square tiles along the 5 side: 5 in a row.",
+    "Make 4 rows like that.",
+    "Count the tiles."
+   ],
+   "visual": [
+    "Draw the rectangle on grid paper: 4 squares down, 5 along.",
+    "Draw the row lines.",
+    "Write the multiplication."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 20 square m, the answer."
+ },
+ {
+  "lid": 4006,
+  "set": {
+   "visual": [
+    "Point to the scale under the line.",
+    "Read each length in the list. Draw an X above it.",
+    "Cross the length off the list. Check: X marks = lengths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual step had two actions in one sentence."
+ },
+ {
+  "lid": 4007,
+  "set": {
+   "visual": [
+    "Point to the scale under the line.",
+    "Read each length in the list. Draw an X above it.",
+    "Cross the length off the list. Check: X marks = lengths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual step had two actions in one sentence."
+ },
+ {
+  "lid": 4008,
+  "set": {
+   "visual": [
+    "Point to the scale under the line.",
+    "Read each length in the list. Draw an X above it.",
+    "Cross the length off the list. Check: X marks = lengths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual step had two actions in one sentence."
+ },
+ {
+  "lid": 4012,
+  "set": {
+   "concrete": [
+    "Make 8, 5, 8 and 5 with base 10 cubes.",
+    "Join one 8 and one 5: 13.",
+    "Join the other 8 and 5: 13.",
+    "Put them together. Count them."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Jump 8, 5, 8, 5 from 0.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "step": 1,
+     "labels": [
+      0,
+      10,
+      20,
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 26 and the last jump landed on 26."
+ },
+ {
+  "lid": 4013,
+  "set": {
+   "visual": [
+    "Draw a rectangle.",
+    "Trace the edge in red.",
+    "Shade the inside in another color."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual step labeled the edge perimeter, the answer."
+ },
+ {
+  "lid": 4014,
+  "set": {
+   "concrete": [
+    "Use 2 strips: 10 cm and 7 cm.",
+    "Line them up at one end.",
+    "Measure the extra part."
+   ],
+   "visual": [
+    "Draw a bar of 10.",
+    "Show a part of 7.",
+    "Find the other part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 3 cm, the missing side."
+ },
+ {
+  "lid": 4015,
+  "set": {
+   "concrete": [
+    "Lay 4 strips of paper as a rectangle: 6, 4, 6, 4 cm.",
+    "Walk a finger around and say each side.",
+    "Add the 4 strips."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 20 cm, the answer."
+ },
+ {
+  "lid": 4016,
+  "set": {
+   "concrete": [
+    "Lay 4 strips of 5 cm in a square.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted in 5s to 20, the answer."
+ },
+ {
+  "lid": 4017,
+  "set": {
+   "concrete": [
+    "Find the missing side: 8 − 5 = 3 cm.",
+    "Cut paper strips: 7, 5, 5, 3, 12 and 8 cm.",
+    "Lay the strips end to end in a line.",
+    "Measure the line with a ruler."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 40 cm, the answer."
+ },
+ {
+  "lid": 4018,
+  "set": {
+   "concrete": [
+    "Find the missing side: the 2 inside sides are both 4 cm.",
+    "Cut paper strips: 3, 4, 3, 4, 3, 7, 9 and 7 cm.",
+    "Lay the strips end to end in a line.",
+    "Measure the line with a ruler."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 40 cm, the answer."
+ },
+ {
+  "lid": 4025,
+  "set": {
+   "concrete": [
+    "Count out 135 dh in coins.",
+    "Make a group of 100 dh.",
+    "Exchange it for a QR 1 bill.",
+    "Count the bills and the coins left."
+   ],
+   "visual": [
+    "Draw a bar for 135 dh.",
+    "Split off 100 dh. Label it QR 1.",
+    "Find the dh left."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 135,
+     "parts": [
+      100,
+      "?"
+     ],
+     "unit": "dh",
+     "answer": 35
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and bar tool gave QR 1 and 35 dh, the answer."
+ },
+ {
+  "lid": 4026,
+  "set": {
+   "visual": [
+    "Draw the bills and coins.",
+    "Draw one more QR 1 bill.",
+    "Count the bills, then the coins."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      5
+     ],
+     "coins": [
+      25,
+      10,
+      5,
+      1,
+      1
+     ],
+     "grade": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and visual tool gave QR 6 and 42 dh, the answer."
+ },
+ {
+  "lid": 4027,
+  "set": {
+   "concrete": [
+    "Make 55: 5 ten rods and 5 cubes.",
+    "Add 5 cubes: 60.",
+    "Add 2 rods and 2 cubes: 82.",
+    "Count what you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 82,
+     "b": 55,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 55 to 82.",
+    "Jump + 5 to 60, then + 22 to 82.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 27 and the base 10 tool loaded 27."
+ },
+ {
+  "lid": 4028,
+  "set": {
+   "concrete": [
+    "Build QR 2 and 30 dh and QR 4 and 50 dh.",
+    "Join the bills. Count the riyals.",
+    "Join the coins. Count the dirhams."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1
+     ],
+     "coins": [
+      25,
+      5
+     ],
+     "grade": 3
+    },
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "coins": [
+      50
+     ],
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Draw riyals and dirhams in 2 columns.",
+    "Add each column.",
+    "Write the total in QR and dh."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave QR 6 and 80 dh and the coin tool loaded that total."
+ },
+ {
+  "lid": 4029,
+  "set": {
+   "visual": [
+    "Draw QR 7 and 60 dh as bills and coins.",
+    "Cross out QR 3 and 20 dh.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave QR 4 and 40 dh, the answer."
+ },
+ {
+  "lid": 4030,
+  "set": {
+   "concrete": [
+    "Build QR 3 and 75 dh and QR 2 and 50 dh.",
+    "Join the coins: 125 dh.",
+    "Exchange 100 dh for a QR 1 bill.",
+    "Count the bills and coins."
+   ],
+   "visual": [
+    "Draw coins for 75 dh and 50 dh.",
+    "Circle coins that make 100 dh.",
+    "Write QR 1 next to the circle.",
+    "Count the bills and coins."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave QR 6 and 25 dh, the answer."
+ },
+ {
+  "lid": 4031,
+  "set": {
+   "visual": [
+    "Draw a bar of QR 10.",
+    "Split it: QR 6 and 25 dh and ?.",
+    "Count up to QR 10."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave QR 3 and 75 dh, the answer."
+ },
+ {
+  "lid": 4038,
+  "set": {
+   "concrete": [
+    "Make 150 with 1 hundred flat and 5 ten rods.",
+    "Make 50 with 5 ten rods.",
+    "Push them together. Count them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 200, the answer."
+ },
+ {
+  "lid": 4040,
+  "set": {
+   "concrete": [
+    "Make a tower of 5 red and 3 blue cubes.",
+    "Count the cubes.",
+    "Turn it around: 3 blue and 5 red.",
+    "Count the cubes again."
+   ],
+   "visual": [
+    "Draw 5 dots and 3 dots.",
+    "Draw 3 dots and 5 dots.",
+    "Count each set."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 8 both ways, the answer that they are equal."
+ },
+ {
+  "lid": 4042,
+  "set": {
+   "concrete": [
+    "Make 836 with base 10 flats, rods and cubes.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 465.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 371, the answer."
+ },
+ {
+  "lid": 4043,
+  "set": {
+   "concrete": [
+    "Make 1,105 and 1,306 with place value counters.",
+    "Push them together.",
+    "Count the total.",
+    "Compare it with 2,411."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 2,411 and said yes, the answer."
+ },
+ {
+  "lid": 4044,
+  "set": {
+   "concrete": [
+    "Put 9 hundred flats for 943.",
+    "Take away 6 flats for 627.",
+    "Count the flats left.",
+    "Compare your answer with 1,570."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave about 300 and far too big, the answer."
+ }
+]

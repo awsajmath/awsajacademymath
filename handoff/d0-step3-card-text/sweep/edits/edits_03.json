@@ -1,0 +1,2511 @@
+[
+ {
+  "id": 437,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Start at 9. Jump 1 to 10, then 5 more to 15."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Number line jumps did not say where to start."
+ },
+ {
+  "id": 438,
+  "set": {
+   "visual": [
+    "Point to the 2 rods and 5 cubes in the picture.",
+    "Count the rods: 10, 20. Count on the cubes: 21, 22, 23, 24, 25."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 25,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 2 rods and 5 cubes; point to them, tool now shows rods."
+ },
+ {
+  "id": 443,
+  "set": {
+   "visual": [
+    "Draw a balance: a teddy on the low pan, a leaf on the high pan.",
+    "The teddy is heavy. The leaf is light."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual text now names the balance the tool shows."
+ },
+ {
+  "id": 444,
+  "set": {
+   "concrete": [
+    "Hold the melon in one hand and the apple in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance: the melon side goes down."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question in a step."
+ },
+ {
+  "id": 445,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "car"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "label": "Scale: book and 5 cubes"
+    }
+   ],
+   "visual": [
+    "Point to the beam. It is level.",
+    "Touch and count each cube in the picture: 1 to 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 5,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tool balance was not level and counters did not match cubes."
+ },
+ {
+  "id": 447,
+  "set": {
+   "concrete": [
+    "Hold the apple in one hand and the pencil in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance: the apple side goes down."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question in a step."
+ },
+ {
+  "id": 448,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "teddy"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "label": "Scale: cup and 4 cubes"
+    }
+   ],
+   "visual": [
+    "Point to the beam. It is level.",
+    "Touch and count each cube in the picture: 1 to 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 4,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tool balance was not level and counters did not match cubes."
+ },
+ {
+  "id": 449,
+  "set": {
+   "concrete": [
+    "Hold the 3 cubes in one hand and the can in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance: the 3 cubes side goes down."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question in a step."
+ },
+ {
+  "id": 450,
+  "set": {
+   "concrete": [
+    "Build a tower of 3 cubes for the apple and 5 cubes for the ball.",
+    "Stand them side by side.",
+    "The shorter tower is lighter: the apple."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step ended on heavier; the question asks for the lighter."
+ },
+ {
+  "id": 451,
+  "set": {
+   "concrete": [
+    "Hold the melon in one hand and the spoon in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance: the melon side goes down."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question in a step."
+ },
+ {
+  "id": 452,
+  "set": {
+   "concrete": [
+    "Put a cup on one pan of a real balance.",
+    "Add cubes to the other pan until the pans are level.",
+    "Level: the cup and the cubes have the same mass."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cup"
+     ],
+     "right": [
+      "cube",
+      "cube"
+     ],
+     "label": "Scale: level pans"
+    }
+   ],
+   "visual": [
+    "Point to the cup and the apple on the scale.",
+    "Lay a ruler along the beam. It is flat: the same mass."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "wording"
+  ],
+  "why": "Tool pans were not level; steps fixed for a level balance with cubes."
+ },
+ {
+  "id": 454,
+  "set": {
+   "concrete": [
+    "Hold the ball in one hand and the apple in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance. See which side goes down."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "ball",
+      "ball"
+     ],
+     "right": [
+      "apple"
+     ],
+     "label": "Scale: ball and apple"
+    }
+   ],
+   "visual": [
+    "Draw an arrow down on the low pan and up on the high pan.",
+    "Write “heavier” under the low pan and “lighter” under the high pan."
+   ],
+   "visual_tool": [
+    {
+     "k": "balance",
+     "left": [
+      "ball",
+      "ball"
+     ],
+     "right": [
+      "apple"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave away the Exit answer and tool tipped to the apple."
+ },
+ {
+  "id": 455,
+  "set": {
+   "concrete": [
+    "Hold the book in one hand and the pencil in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance. See which side goes down."
+   ],
+   "visual": [
+    "Draw an arrow down on the low pan and up on the high pan.",
+    "Write “heavier” under the low pan and “lighter” under the high pan."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the You Do answer."
+ },
+ {
+  "id": 456,
+  "set": {
+   "concrete": [
+    "Put the car on one pan of a real balance.",
+    "Add cubes to the other pan, 1 at a time.",
+    "Stop when it is level. Count the cubes."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the beam. It is level.",
+    "Touch and count each cube in the picture."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 6,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Gave away the count; tool balance was not level."
+ },
+ {
+  "id": 457,
+  "set": {
+   "concrete": [
+    "Build a tower of 6 cubes for the bag and 2 cubes for the cup.",
+    "Stand them side by side.",
+    "Find the shorter tower. It is lighter."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the You Do answer."
+ },
+ {
+  "id": 458,
+  "set": {
+   "concrete": [
+    "Hold the bottle in one hand and the pencil in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance. See which side goes down."
+   ],
+   "visual": [
+    "Draw an arrow down on the low pan and up on the high pan.",
+    "Write “heavier” under the low pan and “lighter” under the high pan."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the You Do answer."
+ },
+ {
+  "id": 459,
+  "set": {
+   "concrete": [
+    "Hold the book in one hand and the ball in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance. See which side goes down."
+   ],
+   "visual": [
+    "Draw an arrow down on the low pan and up on the high pan.",
+    "Write “heavier” under the low pan and “lighter” under the high pan."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the You Do answer."
+ },
+ {
+  "id": 460,
+  "set": {
+   "concrete": [
+    "Build a tower of 3 cubes for the apple and 5 cubes for the melon.",
+    "Stand them side by side.",
+    "Find the taller tower. It is heavier."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the You Do answer."
+ },
+ {
+  "id": 538,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 20,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed bundles of 5 tens, not 3 rods and 2 rods."
+ },
+ {
+  "id": 539,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "triangle",
+     "show": [
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a peg board, text draws a triangle."
+ },
+ {
+  "id": 540,
+  "set": {
+   "visual": [
+    "Point to shape A and shape B.",
+    "Touch each part of A: 4 parts, all the same size.",
+    "Touch each part of B: 3 parts, not the same size."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows shapes A and B; point to them."
+ },
+ {
+  "id": 541,
+  "set": {
+   "visual": [
+    "Point to glass A and glass B.",
+    "Trace the water in A up to the top: full."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 2 glasses; point to them."
+ },
+ {
+  "id": 542,
+  "set": {
+   "visual": [
+    "Point to the water in glass A and in glass B.",
+    "Trace the top of each water line. B is higher: more."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 2 glasses; point to them."
+ },
+ {
+  "id": 543,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 7,
+     "b": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed only 7 scattered dots; text matches 7 and 4 in rows."
+ },
+ {
+  "id": 544,
+  "set": {
+   "visual": [
+    "Point to the water in the glass.",
+    "Trace the top of the water. It is halfway up."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the glass; point to it."
+ },
+ {
+  "id": 545,
+  "set": {
+   "visual": [
+    "Point to the water in A and in B.",
+    "Trace the top of each water line. A is higher."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows glasses A and B; point to them."
+ },
+ {
+  "id": 546,
+  "set": {
+   "visual": [
+    "Point to the cup A and the bucket B.",
+    "Draw arrows from the cup into the bucket: many cups fill it."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the cup and bucket; point to them."
+ },
+ {
+  "id": 547,
+  "set": {
+   "visual": [
+    "Point to glass A, glass B and glass C.",
+    "Trace the thin water line in B."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 glasses; point to them."
+ },
+ {
+  "id": 548,
+  "set": {
+   "concrete": [
+    "Pour a little water in cup A.",
+    "Pour more water in cup B.",
+    "Stand the cups side by side. B is higher."
+   ],
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.2,
+      0.6
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the water in A and in B.",
+    "Draw a line from the top of the water in A across to B. B is above the line."
+   ],
+   "visual_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.2,
+      0.6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "Cube towers used made up numbers; slide already shows A and B."
+ },
+ {
+  "id": 549,
+  "set": {
+   "concrete": [
+    "Fill a tall bottle and a wide pot.",
+    "Pour the bottle into an empty pot the same as B.",
+    "Look at the two water lines."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question in a step."
+ },
+ {
+  "id": 550,
+  "set": {
+   "visual": [
+    "Point to glass A, glass B and glass C.",
+    "Write 1, 2, 3 under them from least to most water."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 glasses; point to them."
+ },
+ {
+  "id": 554,
+  "set": {
+   "concrete": [
+    "Pour a little water in cup A and more in cup B.",
+    "Stand the cups side by side.",
+    "Point to each water line."
+   ],
+   "visual": [
+    "Point to the water in A and in B.",
+    "Draw a line from the top of the water in A across to B."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the Exit answer and redrew the slide picture."
+ },
+ {
+  "id": 555,
+  "set": {
+   "concrete": [
+    "Pour juice in 2 same clear cups: a little and more.",
+    "Stand them side by side.",
+    "Point to the higher juice."
+   ],
+   "visual": [
+    "Point to the juice in A and in B.",
+    "Trace the top of each juice line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the You Do answer and redrew the slide picture."
+ },
+ {
+  "id": 556,
+  "set": {
+   "concrete": [
+    "Fill a mug with water.",
+    "Pour mugs of water into a big tub.",
+    "Count the mugs."
+   ],
+   "visual": [
+    "Point to the bath A and the mug B.",
+    "Draw mugs next to the bath to show how many fill it."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A thinking step is not hands-on; slide already shows the bath and mug."
+ },
+ {
+  "id": 557,
+  "set": {
+   "concrete": [
+    "Pour water in 2 same clear cups: a little and more.",
+    "Stand them side by side.",
+    "Point to the lower water."
+   ],
+   "visual": [
+    "Point to the water in A and in B.",
+    "Trace the top of each water line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the You Do answer and redrew the slide picture."
+ },
+ {
+  "id": 559,
+  "set": {
+   "visual": [
+    "Draw a line at the top of the water in A, across all 3 glasses.",
+    "Look at where B and C are next to the line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave away both You Do answers."
+ },
+ {
+  "id": 560,
+  "set": {
+   "concrete": [
+    "Fill a tall glass and a wide glass to the top.",
+    "Pour the tall glass into an empty wide glass.",
+    "Look at how high the water comes."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question in a step."
+ },
+ {
+  "id": 512,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Start at 8. Jump 2 to 10, then 4 more to 14."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Number line jumps did not say where to start."
+ },
+ {
+  "id": 514,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw a jump from 7 to 10. Write 3 on it.",
+    "Draw a jump from 10 to 15. Write 5 on it.",
+    "3 and 5 make 8."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Asides in brackets; ten frame needs 2 frames to reach 15."
+ },
+ {
+  "id": 515,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 6
+    }
+   ],
+   "visual": [
+    "Point to the arrow on the number line.",
+    "Count the jumps of 10 to the arrow: 10, 20, 30, 40, 50, 60."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all",
+     "marks": [
+      {
+       "at": 60,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide line is already labeled in 10s; tools swapped to match rods and the line."
+ },
+ {
+  "id": 516,
+  "set": {
+   "visual": [
+    "Point to the 3 rods and 4 cubes in the picture.",
+    "Write 3 under T and 4 under O."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 3 rods and 4 cubes; point to them."
+ },
+ {
+  "id": 517,
+  "set": {
+   "visual": [
+    "Circle each full ten frame on the slide. Write 10 next to it.",
+    "Count on the rest: 21 to 28."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 28,
+     "frames": 3
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Used the wrong word for circle; tool showed bundles, not the ten frames."
+ },
+ {
+  "id": 518,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed bundles, text uses rods."
+ },
+ {
+  "id": 519,
+  "set": {
+   "concrete": [
+    "Build Omar: 2 rods and 3 cubes. Build Aisha: 1 rod and 9 cubes.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar: 1 rods, 1 cubes or 0 cubes."
+ },
+ {
+  "id": 520,
+  "set": {
+   "concrete": [
+    "Build A: 1 rod and 7 cubes. Build B: 2 rods and 1 cube.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar: 1 rods, 1 cubes or 0 cubes."
+ },
+ {
+  "id": 528,
+  "set": {
+   "concrete": [
+    "Build A: 2 rods and 6 cubes. Build B: 3 rods and 1 cube.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar: 1 rods, 1 cubes or 0 cubes."
+ },
+ {
+  "id": 531,
+  "set": {
+   "concrete": [
+    "Build A: 4 rods and 1 cube. Build B: 3 rods and 7 cubes.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar: 1 rods, 1 cubes or 0 cubes."
+ },
+ {
+  "id": 534,
+  "set": {
+   "concrete": [
+    "Build Omar: 2 rods and 9 cubes. Build Khalid: 3 rods.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar: 1 rods, 1 cubes or 0 cubes."
+ },
+ {
+  "id": 535,
+  "set": {
+   "concrete": [
+    "Build Ali: 3 rods and 6 cubes. Build Sara: 4 rods.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar: 1 rods, 1 cubes or 0 cubes."
+ },
+ {
+  "id": 523,
+  "set": {
+   "concrete": [
+    "Build Mona: 4 rods. Build Omar: 3 rods and 8 cubes.",
+    "Line up the rods side by side.",
+    "Fewer rods means fewer."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Grammar fix; the question asks who has fewer."
+ },
+ {
+  "id": 532,
+  "set": {
+   "concrete": [
+    "Build Rami: 2 rods and 4 cubes. Build Salma: 1 rod and 8 cubes.",
+    "Line up the rods side by side.",
+    "Fewer rods means fewer."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Grammar fix; the question asks who has fewer."
+ },
+ {
+  "id": 533,
+  "set": {
+   "concrete": [
+    "Build A: 1 rod and 1 cube. Build B: 2 rods and 1 cube.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar: 1 rods and 1 cubes."
+ },
+ {
+  "id": 521,
+  "set": {
+   "concrete": [
+    "Build A: 3 rods and 2 cubes. Build B: 3 rods and 2 cubes.",
+    "Line up the rods side by side. Then line up the cubes.",
+    "Same rods and same cubes: they are equal."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step said more cubes means more, but 32 and 32 are equal."
+ },
+ {
+  "id": 529,
+  "set": {
+   "concrete": [
+    "Build A: 1 rod and 5 cubes. Build B: 1 rod and 5 cubes.",
+    "Line up the rods side by side. Then line up the cubes.",
+    "Same rods and same cubes: they are equal."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 15,
+     "b": 15,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Step said more cubes means more, but 15 and 15 are equal; tool showed only A."
+ },
+ {
+  "id": 526,
+  "set": {
+   "concrete": [
+    "Build A: 1 rod and 6 cubes. Build B: 1 rod and 2 cubes.",
+    "Line up the rods side by side. Then line up the cubes.",
+    "Same rods: 6 cubes is more than 2 cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 16,
+     "b": 12,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 16: 1 line for the ten and 6 dots.",
+    "Draw 12: 1 line and 2 dots.",
+    "Same tens: 6 dots is more."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Grammar and brackets; tool showed only 16."
+ },
+ {
+  "id": 527,
+  "set": {
+   "concrete": [
+    "Build A: 1 rod. Build B: 7 cubes.",
+    "Line up the 7 cubes next to the rod.",
+    "The rod is longer: 10 is more than 7."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "b": 7,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "steps"
+  ],
+  "why": "Grammar with 0 rods; tool showed only 10."
+ },
+ {
+  "id": 536,
+  "set": {
+   "visual": [
+    "Draw 2 tens 5 ones and 5 tens 2 ones: a line for each ten, a dot for each one.",
+    "Draw 40 ones as 4 groups of 10 dots: 4 tens."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing numbers, not a picture step."
+ },
+ {
+  "id": 486,
+  "set": {
+   "visual": [
+    "Point to each shape on the slide.",
+    "Trace each side and count. Circle the shape with 4 sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "circle",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Visual tool was a peg board; slide already shows the 3 shapes."
+ },
+ {
+  "id": 487,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Start at 9. Jump 1 to 10, then 3 more to 13."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Number line jumps did not say where to start."
+ },
+ {
+  "id": 488,
+  "set": {
+   "concrete": [
+    "Put a counter on 38 on a printed 30 to 40 number line.",
+    "Count the jumps up to 40: 2.",
+    "Count the jumps back to 30: 8."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Cube track did not match the number line tool; brackets in a step."
+ },
+ {
+  "id": 489,
+  "set": {
+   "visual": [
+    "Point to the 2 rods and 5 cubes in the picture.",
+    "Count the rods: 10, 20. Count on the cubes: 21, 22, 23, 24, 25."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 25,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 2 rods and 5 cubes; point to them."
+ },
+ {
+  "id": 490,
+  "set": {
+   "visual": [
+    "Point to the 4 rods and 5 cubes in the picture.",
+    "Write 4 under T and 5 under O."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was only writing; slide shows 4 rods and 5 cubes."
+ },
+ {
+  "id": 491,
+  "set": {
+   "concrete": [
+    "Put a counter on 30 on a printed number track.",
+    "Move it 1 box at a time: 31, 32, 33.",
+    "Stop at 33."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 30,
+     "to": 40,
+     "marker": 30
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 33,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A cube track from 30 to 40 does not work; tools now match the track and the line."
+ },
+ {
+  "id": 492,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 14,
+     "b": 20,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed only 14; the step builds 14 and 20."
+ },
+ {
+  "id": 496,
+  "set": {
+   "visual": [
+    "Point to the dots on 38 and 41 on the number line.",
+    "The one further right is greater."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 35,
+     "to": 45,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      41,
+      38
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide line already marks 38 and 41 from 35 to 45."
+ },
+ {
+  "id": 497,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all",
+     "marks": [
+      39,
+      45,
+      47,
+      91
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed cube towers; text marks 4 numbers on a line."
+ },
+ {
+  "id": 499,
+  "set": {
+   "visual": [
+    "Draw 67 and 87: a line for each ten, a dot for each one.",
+    "Draw 51 and 28 the same way.",
+    "Compare the tens lines first."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 51,
+     "b": 28,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was only writing numbers, not a picture step."
+ },
+ {
+  "id": 504,
+  "set": {
+   "visual": [
+    "Point to the dots on 23 and 27 on the number line.",
+    "The one further right is greater."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide line already marks 23 and 27; point to them."
+ },
+ {
+  "id": 505,
+  "set": {
+   "visual": [
+    "Mark 31 and 34 on a number line 30 to 40.",
+    "The one further right is greater."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      31,
+      34
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was only writing in a chart, not a picture step."
+ },
+ {
+  "id": 506,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 80,
+     "b": 9,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 8 tens as 8 rods and 9 ones as 9 dots.",
+    "Draw 30 ones as 3 groups of 10 dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 80,
+     "b": 9,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual gave the You Do numbers and was not a picture; tool numbers did not match the step."
+ },
+ {
+  "id": 507,
+  "set": {
+   "concrete": [
+    "Put counters on 32 and 35 on a printed number track.",
+    "Point to each box between them. Say its number."
+   ],
+   "visual": [
+    "Circle 32 and 35 on the number line.",
+    "Point to each mark between them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave away the You Do answer."
+ },
+ {
+  "id": 508,
+  "set": {
+   "visual": [
+    "Draw 9 sticks for 9 tens and 9 dots for 9 ones.",
+    "Compare the two drawings."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave away the You Do answer."
+ },
+ {
+  "id": 509,
+  "set": {
+   "concrete": [
+    "Build 2 rods and 13 cubes.",
+    "Exchange 10 cubes for 1 rod: 3 rods and 3 cubes, 33.",
+    "Build 3 tens next to it. Compare the rods and cubes."
+   ],
+   "visual": [
+    "Draw 2 sticks and 13 dots. Circle 10 dots: a new stick.",
+    "Count the sticks and dots. Compare with 3 sticks."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the You Do answer; used the wrong word for circle."
+ },
+ {
+  "id": 510,
+  "set": {
+   "visual": [
+    "Draw 50 and 50 + 7: a line for each ten, a dot for each one.",
+    "Compare the lines, then the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 57,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was only writing totals, not a picture step."
+ },
+ {
+  "id": 461,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Start at 8. Jump 2 to 10, then 5 more to 15."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Number line jumps did not say where to start."
+ },
+ {
+  "id": 462,
+  "set": {
+   "visual": [
+    "Point to the 3 rods and 6 cubes in the picture.",
+    "Count the rods: 10, 20, 30. Count on the cubes: 31 to 36."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 36,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was only writing; slide shows 3 rods and 6 cubes."
+ },
+ {
+  "id": 464,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "square",
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a peg board; the step marks the slide shapes."
+ },
+ {
+  "id": 466,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 1,
+     "ones": 4
+    },
+    {
+     "k": "bundles",
+     "tens": 2,
+     "ones": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed only 14; the step draws both numbers."
+ },
+ {
+  "id": 468,
+  "set": {
+   "visual": [
+    "Point to the bar for 3 + 6 and the bar for 7 + 1.",
+    "The longer bar is greater."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 2 bars; point to them."
+ },
+ {
+  "id": 469,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      14,
+      7
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      14,
+      9
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed the totals 21 and 23; the slide says do not work it out."
+ },
+ {
+  "id": 470,
+  "set": {
+   "visual": [
+    "Point to the bar for 5 + 4 and the bar for 6 + 3.",
+    "The bars are the same length: equal."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "Slide already shows the bars; the bars are equal, not one longer."
+ },
+ {
+  "id": 471,
+  "set": {
+   "visual": [
+    "Cross out 3 counters on the top row of the slide.",
+    "Cross out 4 counters on the bottom row.",
+    "Count what is left in each row."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 18,
+     "rows": 9
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 2 rows of 9 counters; tool showed 9 scattered dots."
+ },
+ {
+  "id": 472,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "b": 11,
+     "op": "-",
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 45,
+     "b": 24,
+     "op": "-",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 2 bars of 45.",
+    "Cut off 11 and 24. Compare what is left."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Question in a step; tool showed only 45 take away 11."
+ },
+ {
+  "id": 473,
+  "set": {
+   "concrete": [
+    "Put 14 counters on 2 ten frames.",
+    "Take 5 away. Count: 9.",
+    "Put the 5 back. Add 5 more. Count: 19."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Steps now name the ten frames the tool shows, one action each."
+ },
+ {
+  "id": 474,
+  "set": {
+   "visual": [
+    "Point to the bar for 4 + 3 and the bar for 4 + 5.",
+    "The longer bar is greater."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 2 bars; point to them."
+ },
+ {
+  "id": 475,
+  "set": {
+   "concrete": [
+    "Build 22 twice: 2 cube sticks of 10 and 2 cubes each.",
+    "Add 7 cubes to one and 4 cubes to the other.",
+    "Both have 22. Compare the 7 and the 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "55 loose cubes is too many; use cube sticks."
+ },
+ {
+  "id": 476,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      17,
+      18
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "17",
+       "value": 17
+      },
+      {
+       "label": "12 + 6",
+       "value": 18
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools did not show 17 next to 12 + 6."
+ },
+ {
+  "id": 477,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 60,
+     "marks": [
+      38
+     ],
+     "jumps": [
+      [
+       38,
+       50,
+       "+12"
+      ],
+      [
+       38,
+       26,
+       "−12"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool had no jumps from 38."
+ },
+ {
+  "id": 478,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 13: a cube stick of 10 and 3 cubes each.",
+    "Add 5 to one and 9 to the other.",
+    "Compare the 2 towers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      13,
+      13
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      13,
+      5
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      13,
+      9
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Gave away the Exit answer; 40 loose cubes is too many."
+ },
+ {
+  "id": 479,
+  "set": {
+   "concrete": [
+    "Put 20 counters. Take 7 away. Count what is left.",
+    "Put 8 counters. Add 5. Count them.",
+    "Compare the two counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 20,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "marks": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the Exit answer; concrete tool did not match counters."
+ },
+ {
+  "id": 480,
+  "set": {
+   "concrete": [
+    "Build 30 + 4: 3 rods and 4 cubes.",
+    "Build 29 + 5: 2 rods and 9 cubes, then 5 more cubes.",
+    "Exchange 10 cubes for a rod. Compare."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 4,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 29,
+     "b": 5,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw sticks and dots for each side.",
+    "Circle 10 dots to make a new stick. Compare."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 3,
+     "ones": 4
+    },
+    {
+     "k": "bundles",
+     "tens": 2,
+     "ones": 14
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the You Do answer; tools showed the totals."
+ },
+ {
+  "id": 481,
+  "set": {
+   "concrete": [
+    "Put a row of 10 and a row of 9 counters.",
+    "Take 5 off the top and 4 off the bottom.",
+    "Count what is left in each row."
+   ],
+   "visual": [
+    "Cross out 5 counters on the top row of the slide.",
+    "Cross out 4 counters on the bottom row.",
+    "Count what is left in each row."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 19,
+     "rows": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave away the You Do answer; slide already shows the 2 rows."
+ },
+ {
+  "id": 482,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 20: 2 cube sticks of 10 each.",
+    "Take 5 from one and 6 from the other.",
+    "Compare the 2 towers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      20,
+      20
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Gave away the You Do answer; 40 loose cubes is too many."
+ },
+ {
+  "id": 483,
+  "set": {
+   "concrete": [
+    "Put 10 counters on a ten frame and 5 on the next frame.",
+    "Count all the counters.",
+    "Compare the count with 16."
+   ],
+   "visual": [
+    "Draw a full ten frame and 5 more dots.",
+    "Count the dots. Compare with 16."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2,
+     "count2": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the You Do answer; visual tool showed towers."
+ },
+ {
+  "id": 484,
+  "set": {
+   "concrete": [
+    "Put 20 counters. Take 7 away. Count what is left.",
+    "Put 8 counters. Add 5. Count them.",
+    "Compare the two counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 20,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Jump back 7 from 20. Jump on 5 from 8.",
+    "Compare where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "marks": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the You Do answer; concrete tool did not match counters."
+ },
+ {
+  "id": 485,
+  "set": {
+   "concrete": [
+    "Build 65 twice: 6 rods and 5 cubes each.",
+    "Add 17 to Sam's: 1 rod and 7 cubes.",
+    "Add 16 to Mo's: 1 rod and 6 cubes. Compare what each got."
+   ],
+   "visual": [
+    "Draw 2 bars of 65.",
+    "Add a part of 17 to one and 16 to the other. Compare the parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      65,
+      17
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      65,
+      16
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Gave away the You Do answer; aside in brackets and a question."
+ },
+ {
+  "id": 563,
+  "set": {
+   "visual": [
+    "Point to the 4 rods and 7 cubes in the picture.",
+    "Count the rods: 10, 20, 30, 40. Count on the cubes: 41 to 47."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 47,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 4 rods and 7 cubes; point to them."
+ },
+ {
+  "id": 564,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 30,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed bundles of 5 tens; text adds 3 rods to 5 rods."
+ },
+ {
+  "id": 565,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "rectangle",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool was a pattern block outline; text uses 3 card shapes."
+ },
+ {
+  "id": 567,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere",
+      "cube",
+      "cone"
+     ],
+     "show": [
+      "faces"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed flat shapes; the step looks for solids."
+ },
+ {
+  "id": 568,
+  "set": {
+   "visual": [
+    "Point to the 2 half circles on the slide.",
+    "Draw them joined on the straight side.",
+    "Trace round the outside: a circle."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 2 half circles; point to them."
+ },
+ {
+  "id": 569,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 4,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Dot card tool did not match counting the cubes."
+ },
+ {
+  "id": 570,
+  "set": {
+   "visual": [
+    "Point to the blue rectangle and the pink rectangle.",
+    "Draw them pushed together.",
+    "Trace round the outside: 4 equal sides, a square."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The 2 rectangles are apart on the slide, so you cannot trace round them together."
+ },
+ {
+  "id": 572,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "patternblocks",
+     "set": "blocks",
+     "pieces": [
+      "triangle",
+      "triangle",
+      "rhombus",
+      "rhombus"
+     ],
+     "outline": "hexagon"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Pattern block piece name was not a built piece."
+ },
+ {
+  "id": 573,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "patternblocks",
+     "set": "blocks",
+     "pieces": [
+      "triangle",
+      "triangle",
+      "triangle",
+      "triangle",
+      "rhombus"
+     ],
+     "outline": "hexagon"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Pattern block piece name was not a built piece."
+ },
+ {
+  "id": 574,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 5,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Dot card tool did not match counting the cubes."
+ },
+ {
+  "id": 575,
+  "set": {
+   "concrete": [
+    "Take a paper rectangle.",
+    "Draw a line from corner to corner with a ruler.",
+    "Cut on the line: 2 triangles."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "cut": "triangle"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A rectangle does not fold flat corner to corner; tool now shows the cut."
+ },
+ {
+  "id": 576,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "patternblocks",
+     "set": "blocks",
+     "pieces": [
+      "square",
+      "square"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "rectangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools did not match 2 squares joined into a rectangle."
+ },
+ {
+  "id": 577,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "cut": "triangle"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool was a pattern block; text cuts a square into 4 triangles."
+ },
+ {
+  "id": 579,
+  "set": {
+   "concrete": [
+    "Cut 2 paper squares corner to corner: 4 triangles.",
+    "Join 2 triangles: a square. Join the other 2: a square.",
+    "Push the 2 squares together: a rectangle."
+   ],
+   "concrete_tool": [
+    {
+     "k": "patternblocks",
+     "set": "blocks",
+     "pieces": [
+      "square",
+      "square"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the yellow square and the orange square.",
+    "Draw the 2 squares pushed together.",
+    "Trace round the outside: 2 long and 2 short sides."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "Pattern block triangles cannot make a square; slide squares are already outlined."
+ },
+ {
+  "id": 580,
+  "set": {
+   "concrete": [
+    "Cut 2 paper triangles like the ones on the slide.",
+    "Join them on the long side.",
+    "Count the sides and corners of the new shape."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the 2 triangles touching on the long side.",
+    "Trace round the outside. Count the sides."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the Exit answer; empty pattern block outline did not match."
+ },
+ {
+  "id": 581,
+  "set": {
+   "concrete": [
+    "Build the same shape with 5 real cubes.",
+    "Stack the cubes into a tower.",
+    "Take it apart. Count the cubes in a line."
+   ],
+   "visual": [
+    "Put a dot on each cube in the picture as you count.",
+    "Count from the bottom cube up."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 5,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the You Do count; dot card tool did not match."
+ },
+ {
+  "id": 582,
+  "set": {
+   "visual": [
+    "Point to the half circle and the 2 quarter circles next to the circle.",
+    "Draw lines in the circle to show where each piece fits.",
+    "Count the pieces in the circle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave the You Do answer lines."
+ },
+ {
+  "id": 584,
+  "set": {
+   "visual": [
+    "Point to the dashed lines in the hexagon.",
+    "Trace lines to make 1 trapezoid.",
+    "Trace lines to make 3 triangles in the other half."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave the You Do answer lines."
+ },
+ {
+  "id": 585,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2,
+     "cut": "triangle"
+    }
+   ],
+   "visual": [
+    "Trace round Tiny's shape.",
+    "Count its sides."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Visual gave away the You Do answer; pattern block triangle did not match."
+ },
+ {
+  "id": 586,
+  "set": {
+   "concrete": [
+    "Build the same shape with 4 real cubes.",
+    "Put 2 cubes in a row and 2 more on top.",
+    "Take it apart. Count the cubes in a line."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 4,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the You Do count; dot card tool did not match."
+ }
+]

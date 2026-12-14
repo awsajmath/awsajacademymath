@@ -1,0 +1,2828 @@
+[
+ {
+  "lid": 4651,
+  "set": {
+   "concrete": [
+    "Put 10 hundreds place value counters in a row.",
+    "Exchange them for 1 counter from the next column.",
+    "Write the value of that counter."
+   ],
+   "visual": [
+    "Draw 10 squares for 10 hundreds.",
+    "Count in 100s, one for each square.",
+    "Write the number you end on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 1,000, the answer."
+ },
+ {
+  "lid": 4652,
+  "set": {
+   "concrete": [
+    "Put out 30 ones cubes.",
+    "Make groups of 10.",
+    "Exchange each group for a ten rod.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw 30 dots.",
+    "Circle groups of 10.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated the count 3, the answer."
+ },
+ {
+  "lid": 4653,
+  "set": {
+   "concrete": [
+    "Build 3,628 with place value counters.",
+    "Find the column with 6 counters.",
+    "Read the name of that column."
+   ],
+   "visual": [
+    "Write 3,628 in a place value chart.",
+    "Find the column the 6 is in.",
+    "Read the name of that column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated hundreds and 600, the answer."
+ },
+ {
+  "lid": 4654,
+  "set": {
+   "concrete": [
+    "Build 3,472 with place value counters.",
+    "Exchange 1 ten for 10 ones: 12 ones.",
+    "Count the tens left."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the empty part circle.",
+    "Draw 3,472 on a place value chart.",
+    "Move 1 ten into the ones: 12 ones.",
+    "Count the tens left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 60, the answer; split a two-action line."
+ },
+ {
+  "lid": 4655,
+  "set": {
+   "concrete": [
+    "Build 5,263 with place value counters.",
+    "Exchange 1 hundred for 10 tens.",
+    "Exchange 1 ten for 10 ones.",
+    "Count the tens left."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the empty part circle.",
+    "Draw 5,263 on a place value chart.",
+    "Draw the 2 exchanges.",
+    "Count the tens left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 150, the answer; split a two-action line."
+ },
+ {
+  "lid": 4656,
+  "set": {
+   "concrete": [
+    "Build 4,136 with place value counters.",
+    "Exchange 1 thousand for 10 hundreds.",
+    "Count the hundreds."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 1,100, the answer."
+ },
+ {
+  "lid": 4663,
+  "set": {
+   "concrete": [
+    "Build 5,000 + 1,400 + 20 + 9 with place value counters.",
+    "Exchange 10 hundreds for 1 thousand.",
+    "Read the total.",
+    "Compare it with 51,429."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4664,
+  "set": {
+   "concrete": [
+    "Build 68 with 6 rods and 8 cubes.",
+    "Take away the 6 rods: 60.",
+    "Count the cubes left."
+   ],
+   "visual": [
+    "Draw a part-whole model: 68 = 60 + ?.",
+    "Write the ones digit of 68 in the empty part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 68,
+     "parts": [
+      60,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and part-whole tool gave 8, the answer."
+ },
+ {
+  "lid": 4665,
+  "set": {
+   "concrete": [
+    "Build 0.73 with 7 tenth counters and 3 hundredth counters.",
+    "Count the tenth counters."
+   ],
+   "visual": [
+    "Write 0.73 in the O t h chart.",
+    "Read the digit in the tenths column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 7 tenths, the answer."
+ },
+ {
+  "lid": 4666,
+  "set": {
+   "concrete": [
+    "Shade 0.73 on a hundred square: 7 columns and 3 squares.",
+    "Count every small square."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 73,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Count the 7 shaded columns in 10s.",
+    "Count on the 3 more squares.",
+    "Write the number of hundredths."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 70,
+     "show": "hidden",
+     "shaded2": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and grid readout gave 73 hundredths, the answer."
+ },
+ {
+  "lid": 4667,
+  "set": {
+   "concrete": [
+    "Build 0.85 with counters: 8 tenths and 5 hundredths.",
+    "Move the counters into 2 groups to match the rings.",
+    "Count the first group.",
+    "Count the second group.",
+    "Write each group as a decimal."
+   ],
+   "visual": [
+    "Shade 85 squares of a hundred square.",
+    "Circle the squares for the first ring on the slide.",
+    "Count the circled squares.",
+    "Count the rest.",
+    "Write each part as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 85,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card named 0.7 and 0.15 and the grid shaded the answer parts."
+ },
+ {
+  "lid": 4668,
+  "set": {
+   "concrete": [
+    "Build 0.47 with counters: 4 tenths and 7 hundredths.",
+    "Take 0.4 as the first part.",
+    "Count what is left.",
+    "Write it as a decimal."
+   ],
+   "visual": [
+    "Shade 47 squares of a hundred square.",
+    "Circle 40 squares for the first part.",
+    "Count the rest.",
+    "Write it as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 47,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 0.07 and the grid shaded the answer part."
+ },
+ {
+  "lid": 4669,
+  "set": {
+   "concrete": [
+    "Build 1.53 with place value counters.",
+    "Take away 1.1 and 0.03.",
+    "Count what is left.",
+    "Build 2.78 with place value counters.",
+    "Take away 1 and 0.08.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 1.53 as dots in an O t h chart.",
+    "Cross out the dots for 1.1 and 0.03.",
+    "Count what is left.",
+    "Draw 2.78 as dots in an O t h chart.",
+    "Cross out the dots for 1 and 0.08.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 0.4 and 1.7, the answers; split two-action lines."
+ },
+ {
+  "lid": 4670,
+  "set": {
+   "concrete": [
+    "Build 0.62 with place value counters.",
+    "Take some tenths as the first part.",
+    "Count what is left.",
+    "Write it as a decimal."
+   ],
+   "visual": [
+    "Shade 62 squares of a hundred square.",
+    "Circle some full columns for the first part.",
+    "Count the rest.",
+    "Write it as a decimal."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card picked 0.6, part of the sample answer; split two-action lines."
+ },
+ {
+  "lid": 4671,
+  "set": {
+   "concrete": [
+    "Build 0.91 with place value counters.",
+    "Take 0.7 as the first part.",
+    "Count what is left.",
+    "Write it as a decimal."
+   ],
+   "visual": [
+    "Shade 91 squares of a hundred square.",
+    "Circle 70 squares for the first part.",
+    "Count the rest.",
+    "Write it as a decimal."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4673,
+  "set": {
+   "concrete": [
+    "Build 0.74 with place value counters.",
+    "Take 0.7 as the first part.",
+    "Count what is left.",
+    "Write it as a decimal."
+   ],
+   "visual": [
+    "Shade 74 squares of a hundred square.",
+    "Circle 70 squares for the first part.",
+    "Count the rest.",
+    "Write it as a decimal."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4675,
+  "set": {
+   "concrete": [
+    "Build 0.86 with place value counters.",
+    "Take away 0.16.",
+    "Count what is left.",
+    "Build 0.95.",
+    "Take away 0.7.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Shade 86 squares of a hundred square.",
+    "Circle 16 squares.",
+    "Count the rest.",
+    "Shade 95 squares.",
+    "Circle 70.",
+    "Count the rest."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4672,
+  "set": {
+   "concrete": [
+    "Build 0.85 with place value counters.",
+    "Move the counters into 2 groups to match the rings.",
+    "Count the first group.",
+    "Count the second group.",
+    "Write each group as a decimal."
+   ],
+   "visual": [
+    "Shade 85 squares of a hundred square.",
+    "Circle the squares for the first ring on the slide.",
+    "Count the circled squares.",
+    "Count the rest.",
+    "Write each part as a decimal."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card named 0.4, one of the answer parts."
+ },
+ {
+  "lid": 4674,
+  "set": {
+   "concrete": [
+    "Build 0.25 with place value counters.",
+    "Take away 1 tenth.",
+    "Count what is left.",
+    "Build 0.73.",
+    "Take away 5 tenths.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Shade 25 squares of a hundred square.",
+    "Circle 10 squares.",
+    "Count the rest.",
+    "Shade 73 squares.",
+    "Circle 50.",
+    "Count the rest."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two or three actions."
+ },
+ {
+  "lid": 4676,
+  "set": {
+   "concrete": [
+    "Build 0.4, 0.01 and 0.07 with place value counters.",
+    "Count all the counters.",
+    "Build 0.57 next to them.",
+    "Compare the tenths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4677,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip.",
+    "Touch and count each part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      5
+     ],
+     "labels": "none"
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Touch each part and count."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 5,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 5 and tool labels showed fifths."
+ },
+ {
+  "lid": 4678,
+  "set": {
+   "concrete": [
+    "Fold a strip into 3 equal parts.",
+    "Color 1 part.",
+    "Count all the parts.",
+    "Count the colored part."
+   ],
+   "visual": [
+    "Point to the bar with 1 blue part.",
+    "Count all the parts.",
+    "Write the fraction: blue parts over all parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 1 over 3, the answer."
+ },
+ {
+  "lid": 4679,
+  "set": {
+   "concrete": [
+    "Cut 3 pieces of a strip to match the bar.",
+    "Lay one piece on another.",
+    "Check if they are the same size."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Point to each part.",
+    "Compare the sizes of the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the parts are not the same size, the answer."
+ },
+ {
+  "lid": 4680,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "den": 5,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Number line mark showed where 2/5 is, which gives the letter."
+ },
+ {
+  "lid": 4681,
+  "set": {
+   "concrete": [
+    "Lay a paper strip folded into 6 equal parts along a 0 to 1 line.",
+    "Jump a counter along each part from 0 to 1.",
+    "Count the jumps."
+   ],
+   "visual": [
+    "Point to the line from 0 to 1.",
+    "Touch each interval and count.",
+    "Write the fraction for 1 interval."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 6 and 1 sixth, the answers."
+ },
+ {
+  "lid": 4682,
+  "set": {
+   "concrete": [
+    "Fold a strip into 3 equal parts.",
+    "Lay it on the line.",
+    "Mark each fold."
+   ],
+   "visual": [
+    "Draw marks to make 3 equal intervals.",
+    "Number the intervals 1, 2, 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 2 marks and the number line drew them."
+ },
+ {
+  "lid": 4683,
+  "set": {
+   "concrete": [
+    "Fold a strip into 6: fold in half, then in 3.",
+    "Lay it on the line.",
+    "Mark each fold.",
+    "Color 5 parts from 0."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 6,
+     "line": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "den": 6,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools shaded and marked 5/6, the place of A."
+ },
+ {
+  "lid": 4684,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      7
+     ],
+     "labels": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Strip labels showed 1/7, the answer."
+ },
+ {
+  "lid": 4685,
+  "set": {
+   "concrete": [
+    "Fold a strip in half 3 times: 8 parts.",
+    "Lay it on the line.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4690,
+  "set": {
+   "visual": [
+    "Point to each mark on the line.",
+    "Point to each interval between the marks.",
+    "Count the intervals.",
+    "Point to the orange dot.",
+    "Count the jumps from 0."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4691,
+  "set": {
+   "concrete": [
+    "Fold a strip into 4 equal parts.",
+    "Shade 1 part.",
+    "Write the fraction: shaded parts over all parts."
+   ],
+   "visual": [
+    "Draw a bar in 4 equal parts.",
+    "Shade 1 part.",
+    "Write the fraction for the shaded part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4692,
+  "set": {
+   "concrete": [
+    "Shade 50 squares of a hundred square: 5 columns.",
+    "Count the shaded columns: tenths.",
+    "Write the tenths as a decimal."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 50,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw a hundred square.",
+    "Shade 50 squares, full columns first.",
+    "Count the full columns: tenths.",
+    "Write the tenths as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 50,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card, grid readout and chart gave 0.5, the answer."
+ },
+ {
+  "lid": 4693,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Fold it in half.",
+    "Count the tenths in 1 half."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      10
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar in 10 equal parts.",
+    "Shade half of the bar.",
+    "Count the shaded parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 10,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools showed 5 tenths, the answer."
+ },
+ {
+  "lid": 4694,
+  "set": {
+   "concrete": [
+    "Fold a printed hundred square into 4 equal parts.",
+    "Shade 3 parts.",
+    "Count the shaded squares.",
+    "Write the count as hundredths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 50,
+     "show": "hidden",
+     "shaded2": 25
+    }
+   ],
+   "visual": [
+    "Point to the blue part: 50 squares.",
+    "Count the squares in the yellow part.",
+    "Count on from 50.",
+    "Write the total as hundredths."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 50,
+     "show": "hidden",
+     "shaded2": 25
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 25, 75 and 0.75 and the grid read them out."
+ },
+ {
+  "lid": 4695,
+  "set": {
+   "concrete": [
+    "Fold a hundred square in half.",
+    "Fold it in half again.",
+    "Shade 1 of the 4 equal parts.",
+    "Count the shaded squares.",
+    "Write the count as a decimal."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0
+    }
+   ],
+   "visual": [
+    "Draw a hundred square.",
+    "Draw lines to split it into 4 equal parts.",
+    "Shade 1 part.",
+    "Count the shaded squares.",
+    "Write the count as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 25 and 0.25 and the grid shaded the answer."
+ },
+ {
+  "lid": 4696,
+  "set": {
+   "concrete": [
+    "Fold a hundred square in half.",
+    "Count the squares in 1 half.",
+    "Fold another one into fourths.",
+    "Shade 3 parts.",
+    "Count the shaded squares.",
+    "Write each count as a decimal."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 50,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 75,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Shade 1 half and 3 fourths on 2 grids.",
+    "Count the shaded squares on each grid.",
+    "Write each count as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 50,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 75,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 0.5 and 0.75 and the grids read them out."
+ },
+ {
+  "lid": 4697,
+  "set": {
+   "concrete": [
+    "Shade 52 squares on a hundred square, full columns first.",
+    "Count the full columns: tenths.",
+    "Count the extra squares: hundredths.",
+    "Shade 0.39 on another hundred square.",
+    "Count all the shaded squares."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 52,
+     "show": "hidden"
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 0.52 and 39 hundredths and the tools showed them."
+ },
+ {
+  "lid": 4698,
+  "set": {
+   "concrete": [
+    "Fold a hundred square into 4 equal parts.",
+    "Shade 25 squares.",
+    "Count the fourths you shaded.",
+    "Shade 75 squares on another one.",
+    "Count the fourths you shaded."
+   ],
+   "visual": [
+    "Draw a 0 to 1 line in fourths.",
+    "Find 0.25 and 0.75 on the line.",
+    "Count the fourths from 0 to each one."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 1 fourth, 3 fourths and which mark, the answers."
+ },
+ {
+  "lid": 4699,
+  "set": {
+   "concrete": [
+    "Fold a printed hundred square in half.",
+    "Count the squares in 1 half.",
+    "Fold another one into fourths.",
+    "Count the squares in 1 fourth.",
+    "Count the squares in 3 fourths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4700,
+  "set": {
+   "concrete": [
+    "Shade 0.5 on a printed hundred square.",
+    "Shade each other card on its own hundred square.",
+    "Put each one next to 0.5.",
+    "Find the ones that match."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 50,
+     "show": "hidden"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 50,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Grid readout matched cards to 1 half; split a two-action line."
+ },
+ {
+  "lid": 4701,
+  "set": {
+   "concrete": [
+    "Shade 0.4 on a printed hundred square: 40 squares.",
+    "Fold another hundred square into fourths.",
+    "Shade 1 fourth.",
+    "Put them side by side.",
+    "Compare."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4702,
+  "set": {
+   "concrete": [
+    "Show QR 1 with 4 equal coins.",
+    "Take 1 coin away: that is 1 fourth.",
+    "Count the money spent.",
+    "Count the money left."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a hundred square for QR 1.",
+    "Shade 1 fourth of it.",
+    "Count the shaded squares.",
+    "Count the squares left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card and coins showed 25 dh, the amount spent."
+ },
+ {
+  "lid": 4703,
+  "set": {
+   "concrete": [
+    "Move the minute hand of a geared clock once around.",
+    "Count in 5s on each number as it passes."
+   ],
+   "visual": [
+    "Draw a clock face.",
+    "Write 5, 10, 15 and on by each number.",
+    "Read the number you write at the 12."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 60, the answer."
+ },
+ {
+  "lid": 4704,
+  "set": {
+   "concrete": [
+    "Make 6 groups of 6 tens with ten rods.",
+    "Count all the tens.",
+    "Write the tens as a number."
+   ],
+   "visual": [
+    "Draw 6 bars of 60.",
+    "Count in 60s: 60, 120 and on.",
+    "Write the number you end on."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "group",
+     "groups": 6,
+     "each": 60,
+     "total": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 360 and the bar total showed it."
+ },
+ {
+  "lid": 4705,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide.",
+    "Point to the short hand.",
+    "Count the long hand in 5s."
+   ],
+   "visual": [
+    "Point to the short hand: just past the 3.",
+    "Point to the long hand on the 2.",
+    "Count in 5s to the 2."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card set and stated 3:10 and 10 minutes, the answer."
+ },
+ {
+  "lid": 4706,
+  "set": {
+   "concrete": [
+    "Set 11:49 on a geared clock.",
+    "Turn the hands to 12:00.",
+    "Count how many minutes you turned.",
+    "Turn on the rest of the 52 minutes.",
+    "Copy the hands onto the drawing."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "11:49"
+    }
+   ],
+   "visual": [
+    "Draw a time line from 11:49.",
+    "Draw a jump to 12:00.",
+    "Write the minutes above the jump.",
+    "Draw a jump for the rest of the 52 minutes.",
+    "Write the time you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "11:49"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and clock tool showed 12:41, the answer."
+ },
+ {
+  "lid": 4707,
+  "set": {
+   "concrete": [
+    "Start a 1-minute timer.",
+    "Count the seconds until it stops."
+   ],
+   "visual": [
+    "Look at a clock face.",
+    "Count the small marks once around."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 60 seconds, the answer."
+ },
+ {
+  "lid": 4708,
+  "set": {
+   "concrete": [
+    "Make 2 cups with 6 ten rods each: 60 in each cup.",
+    "Count all the rods in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "group",
+     "groups": 2,
+     "each": 60,
+     "total": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 120 and the bar total showed it."
+ },
+ {
+  "lid": 4709,
+  "set": {
+   "concrete": [
+    "Take 30 ten rods: 300.",
+    "Make groups of 6 rods. Each group is 60.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Draw a bar of 300.",
+    "Split it into parts of 60.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 5, the answer."
+ },
+ {
+  "lid": 4710,
+  "set": {
+   "concrete": [
+    "Set 9:45 on a geared clock.",
+    "Turn to 10:00: 15 minutes.",
+    "Turn on 35 more minutes.",
+    "Read the time."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "9:45"
+    }
+   ],
+   "visual": [
+    "Draw a time line: 9:45, 10:00.",
+    "Write +15 and +35 as jumps.",
+    "Write the time you land on."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and clock tool showed 10:35, the answer."
+ },
+ {
+  "lid": 4711,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "group",
+     "groups": 4,
+     "each": 60,
+     "total": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Bar total showed 240, the answer."
+ },
+ {
+  "lid": 4712,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "convert",
+     "pair": "min-s",
+     "rows": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Compare bars showed the longer time straight away."
+ },
+ {
+  "lid": 4713,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "group",
+     "groups": 3,
+     "each": 24,
+     "total": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Bar total showed 72, the answer."
+ },
+ {
+  "lid": 4715,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 60,
+     "total": "?"
+    }
+   ],
+   "concrete": [
+    "Make 4 cups with 6 ten rods in each.",
+    "Make a pile of 25 ten rods: 250.",
+    "Count the rods in the cups.",
+    "Compare the two."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Compare tool loaded 240, the converted answer."
+ },
+ {
+  "lid": 4716,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "group",
+     "groups": 2,
+     "each": 60,
+     "total": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Bar total showed 120, the answer."
+ },
+ {
+  "lid": 4718,
+  "set": {
+   "concrete": [
+    "Shade 1 column of a hundred square: 1 tenth.",
+    "Count the small squares in it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 10,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw a tenth strip.",
+    "Draw hundredth squares next to it until they are the same length.",
+    "Count the hundredth squares."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 10,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 10 and the grid readout showed it."
+ },
+ {
+  "lid": 4719,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade 3 parts.",
+    "Write 3 tenths in an O t chart.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw an O t chart.",
+    "Write 3 in the tenths column.",
+    "Read the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.3",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 0.3 and the chart showed it."
+ },
+ {
+  "lid": 4720,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Count the parts that fill 1 whole."
+   ],
+   "visual": [
+    "Draw a bar for 1 whole in tenths.",
+    "Count the parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 10,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 10 tenths make 1 and the bar shaded it."
+ },
+ {
+  "lid": 4721,
+  "set": {
+   "concrete": [
+    "Shade 36 small squares on a hundred square, full columns first.",
+    "Each column is 1 tenth. Each small square is 1 hundredth.",
+    "Count the full columns.",
+    "Count the extra squares."
+   ],
+   "visual": [
+    "Draw a hundred square.",
+    "Shade 36 squares, full columns first.",
+    "Count the full columns: tenths.",
+    "Write the tenths as a decimal."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Card stated 3 tenths and named colored columns the exit slide does not show."
+ },
+ {
+  "lid": 4722,
+  "set": {
+   "concrete": [
+    "Shade 24 small squares on a hundred square: 2 full columns and 4 more.",
+    "Each column is 1 tenth. Each small square is 1 hundredth.",
+    "Write the tenths and hundredths as a decimal."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 24,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the 2 blue columns: 2 tenths.",
+    "Point to the 4 orange squares: 4 hundredths.",
+    "Write the counts in an O t h chart.",
+    "Read the decimal."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card stated 0.24 and the grid readout showed it."
+ },
+ {
+  "lid": 4723,
+  "set": {
+   "concrete": [
+    "Shade 9 small squares on a hundred square.",
+    "Each column is 1 tenth. Each small square is 1 hundredth.",
+    "Write the tenths and hundredths as a decimal."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 9,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the 9 purple hundredth counters.",
+    "There are no tenth counters: 0 tenths.",
+    "Write the counts in an O t h chart.",
+    "Read the decimal."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card stated 0.09 and the grid readout showed it."
+ },
+ {
+  "lid": 4724,
+  "set": {
+   "concrete": [
+    "Take a hundred square.",
+    "Each column is 1 tenth. Each small square is 1 hundredth.",
+    "Read the tenths digit of 0.35.",
+    "Shade that many full columns.",
+    "Read the hundredths digit.",
+    "Shade that many more squares."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0
+    }
+   ],
+   "visual": [
+    "Point to the empty hundred square.",
+    "Write 0.35 in an O t h chart.",
+    "Shade 1 column for each tenth.",
+    "Shade 1 small square for each hundredth."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and grid showed 3 columns and 5 squares, the answer."
+ },
+ {
+  "lid": 4725,
+  "set": {
+   "concrete": [
+    "Shade 6 columns of a hundred square.",
+    "Count the shaded columns.",
+    "Count the shaded small squares.",
+    "Check each name against your counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 60,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the 6 blue columns.",
+    "Count the small squares in them.",
+    "Check each name against the picture."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 60,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated both names are right, the answer."
+ },
+ {
+  "lid": 4730,
+  "set": {
+   "concrete": [
+    "Shade 0.12 on a hundred square.",
+    "Shade 0.12 a different way on another hundred square.",
+    "Count the shaded squares on each."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0
+    }
+   ],
+   "visual": [
+    "Draw 2 hundred squares.",
+    "Shade 0.12 on the first one.",
+    "Shade 0.12 a different way on the second one.",
+    "Count the shaded squares on each."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and grid gave the sample answer."
+ },
+ {
+  "lid": 4731,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Lay it under the 1 whole strip.",
+    "Count the wholes the 10 tenths fill."
+   ],
+   "visual": [
+    "Draw a bar in 10 equal parts.",
+    "Shade all 10 parts.",
+    "Count the wholes you shaded."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 10 tenths = 1, the answer."
+ },
+ {
+  "lid": 4732,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade 4 parts.",
+    "Write the fraction: shaded parts over all parts."
+   ],
+   "visual": [
+    "Point to the bar with 10 parts.",
+    "Count the blue parts.",
+    "Count all the parts.",
+    "Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4 tenths, the answer."
+ },
+ {
+  "lid": 4733,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade 7 parts.",
+    "Write the fraction: shaded parts over all parts."
+   ],
+   "visual": [
+    "Draw a bar in 10 equal parts.",
+    "Shade 7 parts.",
+    "Write the fraction for the shaded part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 7 out of 10, the answer."
+ },
+ {
+  "lid": 4734,
+  "set": {
+   "concrete": [
+    "Shade 6 columns of a hundred square.",
+    "Count the shaded squares.",
+    "Circle each card that names this amount."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 60,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw the grid.",
+    "Shade 6 columns.",
+    "Circle each card that names this amount."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 60,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and grid readout named the equal cards."
+ },
+ {
+  "lid": 4735,
+  "set": {
+   "concrete": [
+    "Shade 23 small squares on a hundred square: 2 full columns and 3 more.",
+    "The whole square has 100 equal parts.",
+    "Write the fraction: shaded squares over all squares."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 23,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the 2 blue columns: 20 squares.",
+    "Point to the 3 more blue squares.",
+    "Write the fraction: shaded squares on top, all squares under."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 23,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 23 hundredths and the grid readout showed it."
+ },
+ {
+  "lid": 4736,
+  "set": {
+   "concrete": [
+    "Take a hundred square.",
+    "The whole square has 100 equal parts.",
+    "Shade full columns of 10 first.",
+    "Shade single squares until you have 45."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0
+    }
+   ],
+   "visual": [
+    "Point to the empty hundred square.",
+    "Count in 10s as you shade full columns.",
+    "Count on in 1s to 45."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and grid showed 4 columns and 5 squares, the answer."
+ },
+ {
+  "lid": 4737,
+  "set": {
+   "concrete": [
+    "Shade 7 columns on a hundred square.",
+    "Count the shaded squares.",
+    "Shade 80 squares in full columns on another.",
+    "Count the full columns."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 70,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw 2 hundred squares.",
+    "Shade 7 columns on one.",
+    "Count the squares in 10s.",
+    "Shade 80 squares in full columns on the other.",
+    "Count the full columns."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 70,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 80,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 70 and 8 tenths and the grid readout showed them."
+ },
+ {
+  "lid": 4738,
+  "set": {
+   "concrete": [
+    "Shade 32 squares on a hundred square.",
+    "Shade 4 columns on another hundred square.",
+    "Count the squares in the 4 columns.",
+    "Compare the two shaded parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 32,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 40,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the first grid: 32 blue squares.",
+    "Point to the second grid: 4 blue columns.",
+    "Count the squares in the 4 columns.",
+    "Compare the two counts."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 32,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 40,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 40 is more than 32, the answer."
+ },
+ {
+  "lid": 4740,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 8,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Grid readout showed 8/100, the answer."
+ },
+ {
+  "lid": 4742,
+  "set": {
+   "concrete": [
+    "Shade 4 columns on a printed hundred square.",
+    "Count the shaded squares.",
+    "Shade 1 column and 1 small square on another.",
+    "Compare.",
+    "Shade 25 squares.",
+    "Count the full columns and extra squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4743,
+  "set": {
+   "concrete": [
+    "Shade 45 squares on a printed hundred square for Sara.",
+    "Shade 3 columns on another for Ali.",
+    "Lay the squares side by side.",
+    "Count the extra squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4745,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 10,
+     "show": "hidden"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 10,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Grid readout showed 10 hundredths, the answer."
+ },
+ {
+  "lid": 4751,
+  "set": {
+   "concrete": [
+    "Point to each digit of 1.72.",
+    "Put that many counters in each column of an O t h chart.",
+    "Count the counters in each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the O t h chart.",
+    "Draw dots in each column to match each digit of 1.72."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and charts loaded 1 one, 7 tenths and 2 hundredths, the answer."
+ },
+ {
+  "lid": 4757,
+  "set": {
+   "concrete": [
+    "Lay out the 3 digit cards.",
+    "Put the biggest digit in the ones.",
+    "Put the next biggest digit in the tenths.",
+    "Put the last card in the hundredths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4758,
+  "set": {
+   "concrete": [
+    "Stand facing the front.",
+    "Make a quarter turn.",
+    "Find the angle that makes the same square corner."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4761,
+  "set": {
+   "concrete": [
+    "Fold a paper circle into quarters to make a right angle tester.",
+    "Put the corner of the tester on the vertex.",
+    "Line up one arm.",
+    "Check if the other arm fits the corner, fits inside, or opens wider."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4762,
+  "set": {
+   "concrete": [
+    "Fold a paper circle into quarters to make a right angle tester.",
+    "Put the corner of the tester on the vertex.",
+    "Line up one arm.",
+    "Check if the other arm fits the corner, fits inside, or opens wider."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4767,
+  "set": {
+   "visual": [
+    "Trace each angle.",
+    "Draw a square corner on each.",
+    "Circle the ones bigger than the square corner."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4768,
+  "set": {
+   "visual": [
+    "Draw the same angle with short arms and long arms.",
+    "Compare the 2 turns."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the turn is the same, the answer."
+ },
+ {
+  "lid": 4773,
+  "set": {
+   "concrete": [
+    "Build 34 with 3 rods and 4 cubes.",
+    "Count the rods.",
+    "On a desk number line, move a counter 1 jump of 70 for each rod.",
+    "Move it 1 jump of 28 for the 4 cubes.",
+    "Read the number where it stops.",
+    "Compare it with Tiny's 168."
+   ],
+   "visual": [
+    "Point to Tiny's jumps.",
+    "Count the tens in 34.",
+    "Count Tiny's jumps of 10 × 7.",
+    "Compare the two counts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 238 and the missing jump, the answer."
+ },
+ {
+  "lid": 4774,
+  "set": {
+   "concrete": [
+    "Build 27 with 2 rods and 7 cubes.",
+    "Make 6 groups of 2 rods.",
+    "Count the rods in 10s.",
+    "Show 6 groups of 7 on a printed array.",
+    "Count the dots.",
+    "Add the 2 parts."
+   ],
+   "visual": [
+    "Draw a part-whole model: 27 split into 20 and 7.",
+    "Write × 6 under each part.",
+    "Multiply each part.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 120, 42 and 162, the answer."
+ },
+ {
+  "lid": 4775,
+  "set": {
+   "concrete": [
+    "Build 32 with 3 rods and 2 cubes, 3 times.",
+    "Push the rods together.",
+    "Count them in 10s.",
+    "Push the cubes together.",
+    "Count them.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4777,
+  "set": {
+   "concrete": [
+    "Put out 6 cups for the 6 buses.",
+    "Put 3 rods and a stick of 5 cubes in each cup.",
+    "Count all the rods in 10s.",
+    "Count the cube sticks in 5s.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4778,
+  "set": {
+   "concrete": [
+    "Build 28 with 2 rods and 8 cubes, 3 times.",
+    "Push the rods together.",
+    "Count them in 10s.",
+    "Push the cubes together.",
+    "Count them.",
+    "Add the 2 parts."
+   ],
+   "visual": [
+    "Draw a part-whole model: 28 split into 20 and 8.",
+    "Write × 3 under each part.",
+    "Multiply each part.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4779,
+  "set": {
+   "concrete": [
+    "Build 46 with 4 rods and 6 cubes, 3 times.",
+    "Push the rods together.",
+    "Count them in 10s.",
+    "Push the cubes together.",
+    "Count them.",
+    "Add the 2 parts."
+   ],
+   "visual": [
+    "Draw a part-whole model: 46 split into 40 and 6.",
+    "Write × 3 under each part.",
+    "Multiply each part.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4780,
+  "set": {
+   "concrete": [
+    "Build 13 with 1 rod and 3 cubes, 4 times.",
+    "Push the rods together.",
+    "Count them in 10s.",
+    "Push the cubes together.",
+    "Count them.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4781,
+  "set": {
+   "concrete": [
+    "Build 21 with 2 rods and 1 cube, 4 times.",
+    "Push the rods together.",
+    "Count them in 10s.",
+    "Push the cubes together.",
+    "Count them.",
+    "Add the 2 parts."
+   ],
+   "visual": [
+    "Draw a part-whole model: 21 split into 20 and 1.",
+    "Write × 4 under each part.",
+    "Multiply each part.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4782,
+  "set": {
+   "concrete": [
+    "Build 31 with 3 rods and 1 cube, 7 times.",
+    "Push the rods together.",
+    "Count them in 10s.",
+    "Push the cubes together.",
+    "Count them.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4783,
+  "set": {
+   "concrete": [
+    "Build 36 with 3 rods and 6 cubes, 3 times.",
+    "Push the rods together.",
+    "Count them in 10s.",
+    "Push the cubes together.",
+    "Count them.",
+    "Add the 2 parts."
+   ],
+   "visual": [
+    "Draw a part-whole model: 36 split into 30 and 6.",
+    "Write × 3 under each part.",
+    "Multiply each part.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4784,
+  "set": {
+   "concrete": [
+    "Build 35 with 3 rods and 5 cubes, 4 times.",
+    "Push the rods together.",
+    "Count them in 10s.",
+    "Push the cubes together.",
+    "Count them.",
+    "Compare your 2 parts with Omar's 12 and 20."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4790,
+  "set": {
+   "visual": [
+    "Point to the 3 circles for Red.",
+    "Point to the key: = ? cars.",
+    "Draw 3 circles.",
+    "Share 30 dots between them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4794,
+  "set": {
+   "visual": [
+    "Put a dot at each height first.",
+    "For an odd number, put the dot halfway between 2 scale lines.",
+    "Draw the bars with a ruler."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card placed 11 halfway between 10 and 12, part of the answer."
+ },
+ {
+  "lid": 4800,
+  "set": {
+   "visual": [
+    "Draw a number line.",
+    "Jump back 10 from 35.",
+    "Jump back 10 again.",
+    "Write where you land."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4802,
+  "set": {
+   "concrete": [
+    "Put a ruler up from day 3 to the line.",
+    "Turn the ruler across to the scale.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The graph shows days, not times."
+ },
+ {
+  "lid": 4803,
+  "set": {
+   "concrete": [
+    "Read day 1 and day 7 on the graph.",
+    "Make a cube tower for each height.",
+    "Stand them side by side.",
+    "Count the extra cubes."
+   ],
+   "visual": [
+    "Circle the day 1 dot and the day 7 dot.",
+    "Draw a line across from each dot to the scale.",
+    "Write each height.",
+    "Subtract."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4804,
+  "set": {
+   "concrete": [
+    "Make a cube tower of 13 for year 3.",
+    "Make a cube tower of 7 for year 4.",
+    "Stand them side by side.",
+    "Count the extra cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4805,
+  "set": {
+   "concrete": [
+    "Put a ruler up from year 2 to the line.",
+    "Turn the ruler across to the scale.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw a line up from year 2 to the line.",
+    "Draw across to the scale.",
+    "Write the number you reach."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The graph shows years, not times; the visual step was unclear."
+ },
+ {
+  "lid": 4806,
+  "set": {
+   "concrete": [
+    "Put a ruler across from 7 m to the line.",
+    "Turn the ruler down to the year axis.",
+    "Read the year."
+   ],
+   "visual": [
+    "Draw a line across from 7 m to the line.",
+    "Draw a line down to the year axis.",
+    "Write the year you reach."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The graph shows years, not times; the visual step stopped too early."
+ },
+ {
+  "lid": 4808,
+  "set": {
+   "concrete": [
+    "Read the first sentence.",
+    "Lay a ruler on the graph to check it.",
+    "Circle True or False.",
+    "Do the same for each sentence."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Slide asks to circle True or False; split two-action line."
+ },
+ {
+  "lid": 4810,
+  "set": {
+   "concrete": [
+    "Build 35 with 3 rods and 5 cubes.",
+    "Take away 2 rods.",
+    "Count what is left.",
+    "Build 35 again.",
+    "Take away 5 cubes.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a number line from 20 to 35.",
+    "Draw a jump from 20 to 35.",
+    "Count it.",
+    "Draw a jump back 5 from 35."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4817,
+  "set": {
+   "concrete": [
+    "Cut out a paper copy of the triangle.",
+    "Fold it every way the halves match.",
+    "Draw a line on each fold.",
+    "Count the lines."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4821,
+  "set": {
+   "concrete": [
+    "Copy the pattern on squared paper.",
+    "Draw the line.",
+    "Count squares from the line to a shaded square.",
+    "Shade the same count on the other side.",
+    "Do this for every shaded square."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4823,
+  "set": {
+   "concrete": [
+    "Cut out a paper regular octagon.",
+    "Fold it from vertex to vertex.",
+    "Fold it from side to side.",
+    "Count all the folds."
+   ],
+   "visual": [
+    "Trace the octagon.",
+    "Draw a line from each vertex to the opposite vertex.",
+    "Draw a line from each side to the opposite side.",
+    "Count the lines."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4824,
+  "set": {
+   "visual": [
+    "Draw a bar of 100.",
+    "Shade 60.",
+    "Write ? on the other part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4825,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade 7 parts.",
+    "Count the white parts."
+   ],
+   "visual": [
+    "Draw a bar in 10 parts.",
+    "Shade 7.",
+    "Count the white parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4829,
+  "set": {
+   "visual": [
+    "Draw a bar of 100.",
+    "Shade 75.",
+    "Write ? on the white part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4832,
+  "set": {
+   "visual": [
+    "Draw a bar of 100.",
+    "Shade 34.",
+    "Write ? on the white part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4833,
+  "set": {
+   "visual": [
+    "Draw a bar of 100.",
+    "Shade 40.",
+    "Write ? on the white part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4837,
+  "set": {
+   "visual": [
+    "Draw a bar of 100.",
+    "Shade 80.",
+    "Write ? on the white part.",
+    "Compare it with 92."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "lid": 4826,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "grid": 100,
+     "shaded": 0,
+     "show": "hidden"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "grid": 100,
+     "shaded": 0,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Grid readout showed /100, the answer."
+ },
+ {
+  "lid": 4827,
+  "set": {
+   "concrete": [
+    "Cut 1 m of string: 100 cm.",
+    "Cut off 36 cm, then 22 cm.",
+    "Measure what is left with a ruler."
+   ],
+   "visual": [
+    "Draw a bar of 100 cm: 36, 22 and ?.",
+    "Add 36 and 22.",
+    "Subtract the total from 100."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 42 cm, the answer."
+ },
+ {
+  "lid": 4831,
+  "set": {
+   "concrete": [
+    "Lay out 100 dh in play coins: 50, 25 and 25.",
+    "Take away 45 dh.",
+    "Exchange coins if you need to.",
+    "Count the coins left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4838,
+  "set": {
+   "concrete": [
+    "Put 7 counters in a ten frame.",
+    "Fill the empty squares, counting on from 7.",
+    "Count the counters you added."
+   ],
+   "visual": [
+    "Draw a ten frame with 7 dots.",
+    "Draw dots in the empty squares.",
+    "Count the new dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 3, the answer."
+ },
+ {
+  "lid": 4839,
+  "set": {
+   "concrete": [
+    "Show 8 ten rods.",
+    "Add rods to make 10 rods.",
+    "Count the rods you added in 10s."
+   ],
+   "visual": [
+    "Shade 8 rows on a hundred square.",
+    "Count the white squares in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 20, the answer."
+ },
+ {
+  "lid": 4840,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Count the parts.",
+    "The strip is 1 whole."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      10
+     ],
+     "labels": "none"
+    }
+   ],
+   "visual": [
+    "Point to the strip on the slide.",
+    "Number the parts, starting at 1."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 10,
+     "shaded": 0,
+     "bars": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and part labels gave 10, the answer."
+ },
+ {
+  "lid": 4841,
+  "set": {
+   "concrete": [
+    "Put 8 counters labeled 0.1 in a ten frame.",
+    "Fill the empty squares with counters.",
+    "Count the counters you added."
+   ],
+   "visual": [
+    "Point to the 8 counters in the ten frame.",
+    "Count the empty squares."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 2 tenths and 0.2, the answer."
+ },
+ {
+  "lid": 4842,
+  "set": {
+   "concrete": [
+    "Put 4 counters in a ten frame.",
+    "Count the empty squares.",
+    "Clear the frame.",
+    "Put 1 counter in it.",
+    "Count the empty squares."
+   ],
+   "visual": [
+    "Draw a bar of 10 parts.",
+    "Shade 4 parts.",
+    "Count the white parts.",
+    "Draw a new bar.",
+    "Shade 1 part.",
+    "Count the white parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 0.6 and 0.9, the answers."
+ },
+ {
+  "lid": 4843,
+  "set": {
+   "concrete": [
+    "Put 3 counters in a ten frame: that is the 0.3 Mo adds.",
+    "Fill the frame with more counters.",
+    "Count the counters you added."
+   ],
+   "visual": [
+    "Draw a part-whole model: whole 1, parts ? and 0.3.",
+    "Count on in tenths from 0.3 to 1."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 0.7, the answer."
+ },
+ {
+  "lid": 4845,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "grid": 10,
+     "shaded": 4,
+     "show": "hidden"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "grid": 10,
+     "shaded": 4,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Grid readout showed 0.4, the answer."
+ },
+ {
+  "lid": 4846,
+  "set": {
+   "concrete": [
+    "Put 5 counters in a ten frame.",
+    "Count the empty squares.",
+    "Clear the frame.",
+    "Put 9 counters in it.",
+    "Count the empty squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "lid": 4848,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "grid": 10,
+     "shaded": 3,
+     "shaded2": 7,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Grid readout showed 0.3 + 0.7 = 1."
+ },
+ {
+  "lid": 4850,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "grid": 10,
+     "shaded": 9,
+     "shaded2": 1,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Grid readout showed 0.9 + 0.1 = 1, the answer."
+ }
+]

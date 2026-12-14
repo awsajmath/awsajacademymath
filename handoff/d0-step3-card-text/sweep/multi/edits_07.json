@@ -1,0 +1,943 @@
+[
+ {
+  "mid": 675,
+  "slide": 12,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cone",
+      "sphere",
+      "cone"
+     ],
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The cones hoop holds 2 cones and a sphere, not a cube."
+ },
+ {
+  "mid": 675,
+  "slide": 19,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cone",
+      "sphere",
+      "cone"
+     ],
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The cones hoop holds 2 cones and a sphere, not a cube."
+ },
+ {
+  "mid": 678,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Make 16: a full ten frame and 6 counters in a second frame.",
+    "Take 4 counters from the frame with 6.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines; cut to 4 with one action each."
+ },
+ {
+  "mid": 678,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Make 16: a full ten frame and 6 counters in a second frame.",
+    "Take 4 counters from the frame with 6.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines; cut to 4 with one action each."
+ },
+ {
+  "mid": 680,
+  "slide": 4,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 6,
+     "parts": [
+      4,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The part-whole tool held the hidden answer 2."
+ },
+ {
+  "mid": 680,
+  "slide": 5,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 6,
+     "parts": [
+      4,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The part-whole tool held the hidden answer 2."
+ },
+ {
+  "mid": 680,
+  "slide": 15,
+  "set": {
+   "visual": [
+    "Point to the whole: 6.",
+    "Point to the part with 4 counters.",
+    "Count on from 4 to 6.",
+    "Write the number in the empty part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 6,
+     "parts": [
+      4,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "This slide shows the part as 4 counters, and the tool held the answer 2."
+ },
+ {
+  "mid": 680,
+  "slide": 18,
+  "set": {
+   "visual": [
+    "Point to the whole: 6.",
+    "Point to the part with 4 counters.",
+    "Count on from 4 to 6.",
+    "Write the number in the empty part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 6,
+     "parts": [
+      4,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "This slide shows the part as 4 counters, and the tool held the answer 2."
+ },
+ {
+  "mid": 683,
+  "slide": 22,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      4,
+      {
+       "at": 2,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       4,
+       3,
+       ""
+      ],
+      [
+       3,
+       2,
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The number line tool held the hidden answer 2."
+ },
+ {
+  "mid": 685,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Put out 8 counters. They are the children in the pool.",
+    "Move 3 counters out of the pool.",
+    "Count the counters left in the pool."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines and a whole-class step; cut to 3 desk actions."
+ },
+ {
+  "mid": 685,
+  "slide": 23,
+  "set": {
+   "concrete": [
+    "Put out 8 counters. They are the children in the pool.",
+    "Move 3 counters out of the pool.",
+    "Count the counters left in the pool."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines and a whole-class step; cut to 3 desk actions."
+ },
+ {
+  "mid": 686,
+  "slide": 22,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 7,
+     "rows": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The part-whole mat showed 5, the first answer on this question slide."
+ },
+ {
+  "mid": 687,
+  "slide": 7,
+  "set": {
+   "visual": [
+    "Point to the first row: 4 red counters.",
+    "Point to each next row: 1 more yellow.",
+    "Count all the rows."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows every row of counters, so point instead of draw."
+ },
+ {
+  "mid": 687,
+  "slide": 15,
+  "set": {
+   "concrete": [
+    "Line up 4 two-color counters, all red.",
+    "Turn over 1 counter at a time until all are yellow.",
+    "Say the bond each time.",
+    "Find each bond in Tiny's list."
+   ],
+   "visual": [
+    "Draw 4 counters, all red.",
+    "Draw a new row with 1 more yellow.",
+    "Keep going until all are yellow.",
+    "Circle the rows that are not in Tiny's list."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The Exit question asks if Tiny found all bonds, so steps now check his list."
+ },
+ {
+  "mid": 690,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Set a teaching clock to match the slide.",
+    "Follow the short hand to its number.",
+    "Check that the long hand points to 12.",
+    "Compare the time with what Tiny says."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines; cut to 4 with one action each."
+ },
+ {
+  "mid": 690,
+  "slide": 22,
+  "set": {
+   "concrete": [
+    "Set a teaching clock to match the slide.",
+    "Follow the short hand to its number.",
+    "Check that the long hand points to 12.",
+    "Compare the time with what Tiny says."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines; cut to 4 with one action each."
+ },
+ {
+  "mid": 691,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Set a teaching clock to match the slide.",
+    "Follow the short hand to its number.",
+    "Check that the long hand points to 12.",
+    "Say the time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines; cut to 4 with one action each."
+ },
+ {
+  "mid": 691,
+  "slide": 16,
+  "set": {
+   "concrete": [
+    "Set a teaching clock to match the slide.",
+    "Follow the short hand to its number.",
+    "Check that the long hand points to 12.",
+    "Say the time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines; cut to 4 with one action each."
+ },
+ {
+  "mid": 691,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Set a teaching clock to match the slide.",
+    "Follow the short hand to its number.",
+    "Check that the long hand points to 12.",
+    "Say the time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines; cut to 4 with one action each."
+ },
+ {
+  "mid": 694,
+  "slide": 25,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 5,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The number line tool held the answer on this question slide."
+ },
+ {
+  "mid": 695,
+  "slide": 28,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      10,
+      30,
+      50,
+      70,
+      90,
+      100
+     ],
+     "marks": [
+      {
+       "at": 20,
+       "show": "?"
+      },
+      {
+       "at": 40,
+       "show": "?"
+      },
+      {
+       "at": 60,
+       "show": "?"
+      },
+      {
+       "at": 80,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool labeled every ten and held the missing numbers as answers."
+ },
+ {
+  "mid": 698,
+  "slide": 20,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 9,
+     "to": 19,
+     "step": 1,
+     "labels": [
+      12,
+      13
+     ],
+     "marks": [
+      12,
+      13
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool labeled every mark and held 9, 10, 11 as answers, showing the start."
+ },
+ {
+  "mid": 699,
+  "slide": 18,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 1,
+     "labels": [
+      30,
+      40
+     ],
+     "marks": [
+      {
+       "at": 37,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The number line tool held the hidden answer 37."
+ },
+ {
+  "mid": 700,
+  "slide": 10,
+  "set": {
+   "concrete": [
+    "Put 7 red cubes on a ten frame, 1 in each space.",
+    "Fill the empty spaces with yellow cubes.",
+    "Count all the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 3,
+     "frames": 1
+    }
+   ],
+   "visual": [
+    "Point to the 7 red counters on the slide's ten frame.",
+    "Point to the 3 yellow counters.",
+    "Count all the counters."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 3,
+     "frames": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math",
+   "tool"
+  ],
+  "why": "This slide shows a full frame of 7 red and 3 yellow and asks how many in all."
+ },
+ {
+  "mid": 706,
+  "slide": 16,
+  "set": {
+   "concrete": [
+    "Make a tower of 10 red cubes: 1 ten.",
+    "Put white cubes next to it, like the white beads.",
+    "Say 10 and count on the white cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      10,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 10 red beads on the string: 1 ten.",
+    "Point to the white beads: the ones.",
+    "Say 10 and count on the white beads."
+   ],
+   "visual_tool": [
+    {
+     "k": "rekenrek",
+     "beads": 20,
+     "show": 13
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The Exit slide shows a bead string, not ten frames."
+ },
+ {
+  "mid": 708,
+  "slide": 25,
+  "set": {
+   "visual": [
+    "Draw a full ten frame: 10 dots.",
+    "Draw dots in a second frame as you count on to 15.",
+    "Count the dots in the second frame.",
+    "Write that number in the box."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This slide has no picture, so the student draws one."
+ },
+ {
+  "mid": 709,
+  "slide": 17,
+  "set": {
+   "visual": [
+    "Point to the full red ten frame on the slide: 1 ten.",
+    "Point to the 4 yellow counters: 4 ones.",
+    "Write 1 for the ten, then the ones."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The Exit slide has no True or False to circle."
+ },
+ {
+  "mid": 710,
+  "slide": 24,
+  "set": {
+   "visual": [
+    "Draw a full ten frame: 10 dots.",
+    "Draw dots in a second frame as you count on to 16.",
+    "Count the dots in the second frame.",
+    "Write that number in the box."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This slide has no part-whole model, so the student draws one."
+ },
+ {
+  "mid": 710,
+  "slide": 26,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 16,
+     "parts": [
+      10,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The part-whole tool held the hidden answer 6."
+ },
+ {
+  "mid": 711,
+  "slide": 10,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 red counters: 1 full ten.",
+    "Put counters on a second frame, like the slide.",
+    "Say 10, then count on the counters in the second frame."
+   ],
+   "visual": [
+    "Point to the 2 ten frames on the slide.",
+    "The first frame is full: 10.",
+    "Count on the counters in the second frame.",
+    "Write the ones, then the total."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "Both frames are red here and the sentence is 10 + ones = total."
+ },
+ {
+  "mid": 711,
+  "slide": 19,
+  "set": {
+   "visual": [
+    "Point to the 2 ten frames on the slide.",
+    "The red frame is full. Count the yellow counters.",
+    "Write the number: 1 for the ten, then the ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "This slide asks for the whole number, not the ones."
+ },
+ {
+  "mid": 712,
+  "slide": 14,
+  "set": {
+   "visual": [
+    "Point to the 2 ten frames on the slide.",
+    "The first is full. Count the counters in the second.",
+    "Write how many ones in the box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "This slide asks for the ones, not the whole number."
+ },
+ {
+  "mid": 712,
+  "slide": 17,
+  "set": {
+   "visual": [
+    "Point to the 2 ten frames on the slide.",
+    "The first is full. Count the counters in the second.",
+    "Write how many ones in the box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "This slide asks for the ones, not the whole number."
+ },
+ {
+  "mid": 712,
+  "slide": 27,
+  "set": {
+   "visual": [
+    "Point to the full ten frame on the slide: 1 ten.",
+    "Say 10. Draw 1 counter in the empty frame for each number up to 18.",
+    "Count the counters you drew."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The second frame is empty here; the student draws the ones."
+ },
+ {
+  "mid": 713,
+  "slide": 12,
+  "set": {
+   "visual": [
+    "Point to the 2 ten frames on the slide.",
+    "The first frame is full. Count the counters in the second frame.",
+    "Say 10 and count on. Circle that number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "This slide asks to circle the number, with no box."
+ },
+ {
+  "mid": 713,
+  "slide": 18,
+  "set": {
+   "visual": [
+    "Point to the 2 ten frames on the slide.",
+    "The first frame is full. Count the counters in the second frame.",
+    "Write how many tens and how many ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The Exit asks for both the tens and the ones."
+ },
+ {
+  "mid": 713,
+  "slide": 21,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 red counters.",
+    "Put counters on a second frame, like the slide.",
+    "Say 10, then count on the counters in the second frame."
+   ],
+   "visual": [
+    "Point to the 2 ten frames on the slide.",
+    "The first frame is full: 10.",
+    "Count on the counters in the second frame.",
+    "Write the ones, then the total."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "Both frames are red here and the sentence is 10 + ones = total."
+ },
+ {
+  "mid": 717,
+  "slide": 14,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 2,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool showed the jumps to 8 and held the answer 8."
+ },
+ {
+  "mid": 717,
+  "slide": 15,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 2,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool showed the jumps to 8 and held the answer 8."
+ },
+ {
+  "mid": 717,
+  "slide": 17,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 2,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool showed the jumps to 8 and held the answer 8."
+ },
+ {
+  "mid": 718,
+  "slide": 26,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 18,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool labeled every mark and held the hidden answer 18."
+ },
+ {
+  "mid": 719,
+  "slide": 25,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      10,
+      11,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20
+     ],
+     "marks": [
+      {
+       "at": 12,
+       "show": "?"
+      },
+      {
+       "at": 15,
+       "show": "?"
+      },
+      {
+       "at": 18,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool labeled every mark and held the missing numbers as answers."
+ },
+ {
+  "mid": 720,
+  "slide": 24,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 9,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool labeled every mark and held the hidden answer 9."
+ }
+]

@@ -1,0 +1,10 @@
+Chunk 22 (lids 4447 to 4650)
+Items checked: 204
+Items changed: 167
+Kinds:
+  math: 105
+  wording: 101
+  tool: 33
+  steps: 4
+  picture: 0
+Notes: most math fixes stop the card one step short of a stated or counted answer (counts, read numbers, named shapes, rules in input-output tables, True or False reasons). Tool fixes: answer totals or wholes set to "?", array columns that were the answer set to "?" with showTotal false, number line answer points made "?" marks, jump labels that gave the answer set to "?", answer factor-pair arrays replaced by counters or null, ruletable with hideRule where the rule was the answer. Wording fixes split lines with two actions and turned question steps into actions.

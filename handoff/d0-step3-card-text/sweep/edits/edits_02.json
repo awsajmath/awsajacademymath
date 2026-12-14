@@ -1,0 +1,2766 @@
+[
+ {
+  "id": 298,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows 6 and 3 more, as the step builds it."
+ },
+ {
+  "id": 299,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide. It has 2 equal parts.",
+    "1 part is blue. Write 1 over 2."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar in 2 parts; point to it."
+ },
+ {
+  "id": 300,
+  "set": {
+   "visual": [
+    "Draw 4 bundles of 10 sticks and 3 single sticks.",
+    "Write 4 tens and 3 ones: 43."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was only writing digits; now draws the bundles the tool shows."
+ },
+ {
+  "id": 301,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 7
+    }
+   ],
+   "visual": [
+    "Point to the red arrow on the number line.",
+    "Count in 10s from 0 to the arrow: 70."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all",
+     "marks": [
+      {
+       "at": 70,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already labels the marks; tools now match rods and the number line."
+ },
+ {
+  "id": 302,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "five": true
+    }
+   ],
+   "visual": [
+    "Point to the 3 red counters on the slide.",
+    "Circle the 2 empty boxes. 3 and 2 make 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "five": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the five frame; tools now show a five frame; Circle wording fixed."
+ },
+ {
+  "id": 303,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 2
+    }
+   ],
+   "visual": [
+    "Point to the 4 red counters on the slide.",
+    "Point to the 2 yellow counters. Say 4. Count on: 5, 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the frame; tool now shows 4 red and 2 yellow."
+ },
+ {
+  "id": 304,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 12,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now shows 1 ten and 2 ones as drawn."
+ },
+ {
+  "id": 305,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 3
+    }
+   ],
+   "visual": [
+    "Point to the 7 red counters on the slide. Then the 3 yellow.",
+    "Draw a part-whole model: 10 on top, 7 and 3 below."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the ten frame; point to it; tool shows red and yellow; Circle wording fixed."
+ },
+ {
+  "id": 306,
+  "set": {
+   "visual": [
+    "Draw a ten frame with 10 dots.",
+    "Color 1 dot yellow: 9 and 1.",
+    "Color 1 more yellow: 8 and 2. Then 7 and 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 9,
+     "count2": 1
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was a written list; now a ten frame picture that the tool shows."
+ },
+ {
+  "id": 308,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 1,
+     "count2": 9
+    }
+   ],
+   "visual": [
+    "Point to the 1 red counter on the slide. Count the empty squares: 9.",
+    "Draw a part-whole model: 10 on top, 1 and 9 below."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the frame with 1 red; point to it; Circle wording fixed."
+ },
+ {
+  "id": 309,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 8,
+     "count2": 2
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model: 10 on top, 8 and ? below.",
+    "In the ten frame on the slide, draw 8 dots.",
+    "Circle the 2 empty squares. Kim has 2."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows an empty ten frame to draw in; Circle wording fixed."
+ },
+ {
+  "id": 310,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 4
+    }
+   ],
+   "visual": [
+    "Draw a ten frame next to 6 + 4. Draw 6 dots and 4 dots.",
+    "Draw a ten frame next to 10 − 3. Draw 10 dots. Cross out 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the columns; tools now show the ten frame drawn."
+ },
+ {
+  "id": 311,
+  "set": {
+   "concrete": [
+    "Put 6 red counters on a ten frame.",
+    "Fill the empty squares with yellow. Count the yellow.",
+    "Say the bond."
+   ],
+   "visual": [
+    "Draw a part-whole model: 10 on top, 6 and ? below.",
+    "Draw a ten frame: 6 dots. Circle the empty squares. Count them."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 10,
+     "parts": [
+      6,
+      "?"
+     ],
+     "answer": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps no longer give the You Do answer; Circle wording fixed."
+ },
+ {
+  "id": 312,
+  "set": {
+   "concrete": [
+    "Put 2 red counters on a ten frame.",
+    "Fill the empty squares with yellow. Count the yellow.",
+    "Say the bond."
+   ],
+   "visual": [
+    "Draw a part-whole model: 10 on top, 2 and ? below.",
+    "Draw a ten frame: 2 dots. Circle the empty squares. Count them."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 10,
+     "parts": [
+      2,
+      "?"
+     ],
+     "answer": 8
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps no longer give the You Do answer; Circle wording fixed."
+ },
+ {
+  "id": 313,
+  "set": {
+   "concrete": [
+    "Put 6 counters and 2 more on a ten frame. Count them.",
+    "Put 7 counters. Take away 4. Count what is left.",
+    "Put 14 counters on 2 ten frames. Take away 8. Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 2
+    }
+   ],
+   "visual": [
+    "Draw a number line 0 to 14. Put your finger on 14.",
+    "Jump back 4 to 10. Jump back 4 more. Read the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 14,
+     "marks": [
+      14
+     ],
+     "jumps": [
+      [
+       14,
+       10,
+       "−4"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps no longer give the You Do answers; tools match the steps."
+ },
+ {
+  "id": 314,
+  "set": {
+   "concrete": [
+    "Put 3 red counters on a ten frame.",
+    "Fill the empty squares with yellow. Count them.",
+    "Put 4 red counters on a new frame. Fill and count the yellow."
+   ],
+   "visual": [
+    "Draw a part-whole model: 10 on top, 3 and ? below.",
+    "Draw one more: 10 on top, ? and 4 below."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 10,
+     "parts": [
+      3,
+      "?"
+     ],
+     "answer": 7
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Covers both bonds without giving the Exit answers; Circle wording fixed."
+ },
+ {
+  "id": 315,
+  "set": {
+   "concrete": [
+    "Put 9 red counters on a ten frame.",
+    "Fill the empty squares with yellow. Count them.",
+    "Say the bond."
+   ],
+   "visual": [
+    "Point to the 9 red counters on the slide.",
+    "Count the empty squares.",
+    "Draw a part-whole model: 10 on top, 9 and ? below."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 10,
+     "parts": [
+      9,
+      "?"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the frame; no You Do answer; Circle wording fixed."
+ },
+ {
+  "id": 316,
+  "set": {
+   "concrete": [
+    "Show 5 on a ten frame. Count the empty squares.",
+    "Show 3 on a ten frame. Count the empty squares."
+   ],
+   "visual": [
+    "Draw a part-whole model: 10 on top, 5 and ? below.",
+    "Draw another: 10 on top, 3 and ? below."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 10,
+     "parts": [
+      5,
+      "?"
+     ],
+     "answer": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps and tool no longer give the You Do answers."
+ },
+ {
+  "id": 317,
+  "set": {
+   "concrete": [
+    "Build 4 + 6 on a ten frame. Check if it is full.",
+    "Build 3 + 6. Check if it is full.",
+    "Build 2 + 8. Check if it is full."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 6
+    }
+   ],
+   "visual": [
+    "Draw a ten frame for each one.",
+    "Draw the dots. A full frame is 10. Then circle True."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "count2": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Steps gave the You Do answers; visual is now a picture step."
+ },
+ {
+  "id": 318,
+  "set": {
+   "concrete": [
+    "Put 2 and 8 counters on a ten frame. Count them.",
+    "Put 10 counters. Take away 6. Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 2,
+     "count2": 8
+    }
+   ],
+   "visual": [
+    "Draw a ten frame next to 2 + 8. Draw 2 dots and 8 dots.",
+    "Draw a ten frame next to 10 − 6. Draw 10 dots. Cross out 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the You Do answers; tools match the ten frames."
+ },
+ {
+  "id": 319,
+  "set": {
+   "concrete": [
+    "Build each card on a ten frame.",
+    "If the frame is full, circle that card."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "count2": 7
+    }
+   ],
+   "visual": [
+    "Draw a ten frame for each card. Draw the dots.",
+    "Circle the cards with a full frame."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 4
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Visual is now a picture step; tools show a card; no question."
+ },
+ {
+  "id": 320,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools now show 7 and 3 more, as the steps build it."
+ },
+ {
+  "id": 321,
+  "set": {
+   "concrete": [
+    "Take 3 ten rods.",
+    "Count the rods in 10s: 10, 20, 30."
+   ],
+   "visual": [
+    "Point to the 3 rods on the slide.",
+    "Count in 10s: 10, 20, 30."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows 3 rods and no cubes; point to the rods."
+ },
+ {
+  "id": 322,
+  "set": {
+   "visual": [
+    "Point to the 3 rods on the slide. Count 10, 20, 30.",
+    "Point to the 6 cubes. Count on: 31, 32, 33, 34, 35, 36."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 36,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was only writing digits; now points to the rods and cubes on the slide."
+ },
+ {
+  "id": 323,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 8,
+     "layout": "domino",
+     "parts": [
+      4,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows 4 dots and 4 dots."
+ },
+ {
+  "id": 324,
+  "set": {
+   "visual": [
+    "Draw a part-whole model: 10 on top, 3 and ? below.",
+    "Draw a ten frame with 3 dots. Count the empty squares: 7."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual drew dots in a frame it never drew; now draws the frame."
+ },
+ {
+  "id": 325,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the rod on the slide. Then point to the 10 red cubes.",
+    "Count the red cubes: 10. 1 ten is 10 ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "cube",
+     "n": 10
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows a rod and 10 cubes; tools now match rods and cubes."
+ },
+ {
+  "id": 326,
+  "set": {
+   "concrete": [
+    "Lay 6 rods. Count in 10s: 60.",
+    "Add 1 rod: 70. Add 1 more: 80.",
+    "Add 1 rod: 90. Add 1 more: 100."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Rods now start at 60 like the slide; tool shows rods."
+ },
+ {
+  "id": 327,
+  "set": {
+   "concrete": [
+    "Lay out 10 ten rods.",
+    "Split them: 3 rods and 7 rods.",
+    "Count each part in 10s: 30 and 70."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Point to the 3 yellow rods and the 7 green rods on the slide.",
+    "Count in 10s: 30 and 70. Together 100."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Visual now points to the rods on the slide; tool shows rods, not a rekenrek."
+ },
+ {
+  "id": 328,
+  "set": {
+   "concrete": [
+    "Lay out 10 ten rods.",
+    "Split them: 1 rod and 9 rods.",
+    "Count each part in 10s: 10 and 90."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Point to the 1 yellow rod and the 9 green rods on the slide.",
+    "Count in 10s: 10 and 90. Together 100."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Visual now points to the rods on the slide; tool shows rods, not a rekenrek."
+ },
+ {
+  "id": 329,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Point to the 7 red rows on the rekenrek: 70.",
+    "Point to the 3 white rows. Count on in 10s: 80, 90, 100.",
+    "70 and 30 make 100."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the rekenrek on the slide; concrete tool shows rods."
+ },
+ {
+  "id": 330,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Point to the 5 yellow rows on the hundred square: 50.",
+    "Count the white rows in 10s: 10, 20, 30, 40, 50.",
+    "50 and 50 make 100."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "shade": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the hundred square on the slide; tools match."
+ },
+ {
+  "id": 331,
+  "set": {
+   "concrete": [
+    "Lay out 10 ten rods.",
+    "Split them: 9 rods and 1 rod.",
+    "Count each part in 10s: 90 and 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Point to the 9 red rows on the rekenrek: 90.",
+    "Point to the 1 white row. Count on: 100.",
+    "90 and 10 make 100."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Visual now points to the rekenrek; concrete tool shows rods; 1 rod."
+ },
+ {
+  "id": 333,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 11
+    }
+   ],
+   "visual": [
+    "Draw sticks for 20 + 90: 2 sticks and 9 sticks.",
+    "Count the sticks: 11, not 10. Circle 20 + 90."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual is now a picture step; concrete tool shows the rods counted."
+ },
+ {
+  "id": 334,
+  "set": {
+   "concrete": [
+    "Lay out 10 ten rods.",
+    "Take 6 rods: 60.",
+    "Count the rods left in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Draw 10 sticks.",
+    "Circle 6 sticks: 60. Count the other sticks in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Steps no longer give the You Do answer; visual is a picture step; tools match."
+ },
+ {
+  "id": 342,
+  "set": {
+   "concrete": [
+    "Lay out 10 ten rods.",
+    "Take 8 rods: 80.",
+    "Count the rods left in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Draw 10 sticks.",
+    "Circle 8 sticks: 80. Count the other sticks in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Steps no longer give the You Do answer; visual is a picture step; tools match."
+ },
+ {
+  "id": 335,
+  "set": {
+   "concrete": [
+    "Lay out 10 rods. Take away 1 rod. Count the rods left in 10s.",
+    "Lay out 10 rods again. Take away 4 rods. Count the rods left.",
+    "Do the same for 20: take away 2 rods."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Draw 10 sticks for each one.",
+    "Cross out the sticks you know. Count the rest in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Steps no longer give the You Do answers; tools show rods and sticks."
+ },
+ {
+  "id": 336,
+  "set": {
+   "concrete": [
+    "Build 6 + 40: 6 cubes and 4 rods. Count them.",
+    "Build 60 + 40: 6 rods and 4 rods. Count them.",
+    "Check which one makes 100."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 6,
+     "b": 40,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 6 dots and 4 sticks.",
+    "Count the sticks in 10s, then the dots in 1s. Circle Yes or No."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 4,
+     "ones": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Steps no longer give the You Do answer; visual is a clear picture step."
+ },
+ {
+  "id": 337,
+  "set": {
+   "concrete": [
+    "Lay out 10 ten rods.",
+    "Take 4 rods: 40.",
+    "Count the rods left in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Point to the 4 red rows on the rekenrek: 40.",
+    "Count the white rows in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "rekenrek",
+     "beads": 100,
+     "show": 40
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Steps no longer give the Exit answer; visual points to the rekenrek."
+ },
+ {
+  "id": 338,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Point to the 2 yellow rods and the 8 green rods on the slide.",
+    "Count all the rods in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the rods and lets students find the totals; tools show rods."
+ },
+ {
+  "id": 339,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Draw sticks for each one. 1 stick is 10.",
+    "Count the sticks. 10 sticks is 100: circle True."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual gave the You Do answer; now a picture step; tools show rods and sticks."
+ },
+ {
+  "id": 340,
+  "set": {
+   "concrete": [
+    "Start with 1 red row and 9 white rows on the rekenrek.",
+    "Move 1 row across each time.",
+    "Read the red and the white each time."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rekenrek",
+     "beads": 100,
+     "show": 10
+    }
+   ],
+   "visual": [
+    "Draw 10 sticks. Circle 1 stick: 10 and 90.",
+    "Draw 10 sticks again. Circle 2 sticks. Then 3, then 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Steps no longer read out the You Do answers; visual is a picture step."
+ },
+ {
+  "id": 341,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Draw 10 sticks 3 times.",
+    "Circle a different number of sticks each time."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual is now a picture step; tools show rods and sticks."
+ },
+ {
+  "id": 343,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20. Put your finger on 8.",
+    "Jump 2 to 10. Jump 3 more: 13."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Number line jump now starts at 8 as in the problem."
+ },
+ {
+  "id": 345,
+  "set": {
+   "visual": [
+    "Draw 4 sticks of 10 and 3 dots.",
+    "Count 10, 20, 30, 40. Then 41, 42, 43."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing digits; now a picture step."
+ },
+ {
+  "id": 347,
+  "set": {
+   "visual": [
+    "Point to the 3 coins on the slide: 10 dh, 5 dh, 1 dh.",
+    "Start at 10. Count on: 15, 16 dirhams."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 coins; point to them."
+ },
+ {
+  "id": 348,
+  "set": {
+   "concrete": [
+    "Put out a QR 5 bill and a QR 2 bill.",
+    "Start at 5. Count on 2: 6, 7."
+   ],
+   "visual": [
+    "Point to the QR 5 bill and the QR 2 bill on the slide.",
+    "Start at 5. Count on 2: 6, 7."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the bills; bills not notes."
+ },
+ {
+  "id": 350,
+  "set": {
+   "concrete": [
+    "Put out a QR 5 bill and a QR 2 bill.",
+    "Start at 5. Count on 2: 7.",
+    "Ali spends QR 7."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bills not notes."
+ },
+ {
+  "id": 352,
+  "set": {
+   "concrete": [
+    "Put out a QR 10 bill and a QR 5 bill.",
+    "Start at 10. Count on 5: 15."
+   ],
+   "visual": [
+    "Draw a bar: 10 and 5.",
+    "The whole bar is 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bills not notes."
+ },
+ {
+  "id": 355,
+  "set": {
+   "concrete": [
+    "Put out QR 9 in play bills.",
+    "Pick 2 things. Pay for them.",
+    "If it costs more than QR 9, try again."
+   ],
+   "visual": [
+    "Draw a strip of 9 squares: QR 9.",
+    "Color the price of each thing you pick. All must fit in the 9 squares."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Bills not notes; no questions; visual is a picture step."
+ },
+ {
+  "id": 365,
+  "set": {
+   "concrete": [
+    "Put out QR 10 in play bills.",
+    "Pick 3 things. Pay for them.",
+    "If it costs more than QR 10, try again."
+   ],
+   "visual": [
+    "Draw a strip of 10 squares: QR 10.",
+    "Color the price of each thing you pick. All must fit in the 10 squares."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Bills not notes; no questions; visual is a picture step."
+ },
+ {
+  "id": 356,
+  "set": {
+   "concrete": [
+    "Put out play money: QR 3 and QR 4.",
+    "Start at 4. Count on 3."
+   ],
+   "visual": [
+    "Draw a bar: 3 and 4.",
+    "Count the whole bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps no longer give the You Do answer."
+ },
+ {
+  "id": 357,
+  "set": {
+   "concrete": [
+    "Put out play coins: 25 dh, 10 dh and 5 dh.",
+    "Start with 25. Count on 10, then 5."
+   ],
+   "visual": [
+    "Point to the 3 coins on the slide.",
+    "Start at 25. Count on 10, then 5."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Slide already shows the coins; steps no longer give the You Do answer."
+ },
+ {
+  "id": 358,
+  "set": {
+   "concrete": [
+    "Give Ali a QR 10 bill and a QR 5 bill.",
+    "Give Lina a QR 5 bill and 4 QR 2 bills.",
+    "Count each. Count on from the smaller to the bigger."
+   ],
+   "visual": [
+    "Point to Ali's bills and Lina's bills on the slide.",
+    "Draw 2 bars, one for each. Find the gap."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Steps match the slide's bills and no longer give the You Do answer."
+ },
+ {
+  "id": 359,
+  "set": {
+   "concrete": [
+    "Put out 50 dh: 4 coins of 10 dh and 2 coins of 5 dh.",
+    "Pay 20 dh. Then pay 15 dh.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a bar of 50.",
+    "Mark 20 and 15. Find the rest."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Coins now let students pay 15 dh; no You Do answer."
+ },
+ {
+  "id": 360,
+  "set": {
+   "concrete": [
+    "Put out play money: QR 4 and QR 5.",
+    "Start at 5. Count on 4."
+   ],
+   "visual": [
+    "Draw a bar: 4 and 5.",
+    "Count the whole bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps no longer give the Exit answer."
+ },
+ {
+  "id": 361,
+  "set": {
+   "concrete": [
+    "Give Omar 30 dh and Sara 22 dh in play coins.",
+    "Count on from 22 to 30."
+   ],
+   "visual": [
+    "Draw 2 bars: 30 and 22.",
+    "Find the gap."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps no longer give the Exit answer."
+ },
+ {
+  "id": 362,
+  "set": {
+   "concrete": [
+    "Build 25: 2 rods and 5 cubes.",
+    "Build 13: 1 rod and 3 cubes.",
+    "Add the cubes. Then add the rods."
+   ],
+   "visual": [
+    "Draw 25 and 13 as sticks and dots.",
+    "Count the dots, then the sticks. Write each under its column."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Slide already shows the column; no You Do answer."
+ },
+ {
+  "id": 363,
+  "set": {
+   "concrete": [
+    "Put out play money: QR 6 and QR 3.",
+    "Start at 6. Count on 3."
+   ],
+   "visual": [
+    "Draw a bar: 6 and 3.",
+    "Count the whole bar. Circle that total."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps no longer give the You Do answer."
+ },
+ {
+  "id": 364,
+  "set": {
+   "concrete": [
+    "Put out 2 coins of 25 dh.",
+    "Make each 25 with 10, 10, 5.",
+    "Count them all."
+   ],
+   "visual": [
+    "Point to the 2 coins of 25 dh on the slide.",
+    "Draw 2 bars of 25. Find the whole. Circle True or False."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Slide shows the 2 coins; steps no longer give the You Do answer."
+ },
+ {
+  "id": 366,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20. Put your finger on 6.",
+    "Jump 4 to 10. Jump 3 more: 13."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Number line jump now starts at 6."
+ },
+ {
+  "id": 368,
+  "set": {
+   "visual": [
+    "Circle the gate on the slide. Say 5.",
+    "Count on the rest: 6, 7, 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle wording fixed."
+ },
+ {
+  "id": 370,
+  "set": {
+   "concrete": [
+    "Hold up a play 25 dh coin.",
+    "Point to the number on it: 25."
+   ],
+   "visual": [
+    "Point to the coin on the slide.",
+    "Read the number on it: 25 dh."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Point to the coin on the slide; drawing 25 cubes did not fit; play coin."
+ },
+ {
+  "id": 371,
+  "set": {
+   "concrete": [
+    "Put play coins in a tray, biggest value on the left.",
+    "Take the biggest: 10 dh.",
+    "Add the next and count on: 10, 20, 25, 26. Stop at 26."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Play coins for a classroom."
+ },
+ {
+  "id": 372,
+  "set": {
+   "visual": [
+    "Point to 5, 10, 15 on the track on the slide.",
+    "Count on 5 more. Write it in the empty box."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the number track; point to it."
+ },
+ {
+  "id": 373,
+  "set": {
+   "concrete": [
+    "Put play bills in a tray, biggest value on the left.",
+    "Take the biggest that fits: QR 10.",
+    "Add the next and count on: 10, 15. Stop at 15."
+   ],
+   "visual": [
+    "Draw a number line 0 to 15.",
+    "Jump the value of each bill: 10 + 5."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Play bills, not real notes."
+ },
+ {
+  "id": 374,
+  "set": {
+   "concrete": [
+    "Put play coins in a tray, biggest value on the left.",
+    "Take the biggest that fits: 25 dh.",
+    "Add the next and count on: 25, 35. Stop at 35."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Play coins and bills for a classroom."
+ },
+ {
+  "id": 375,
+  "set": {
+   "concrete": [
+    "Put play coins in a tray, biggest value on the left.",
+    "Take the biggest that fits: 25 dh.",
+    "Add the next and count on: 25, 35, 40. Stop at 40."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Play coins and bills for a classroom."
+ },
+ {
+  "id": 376,
+  "set": {
+   "concrete": [
+    "Put play coins in a tray, biggest value on the left.",
+    "Take the biggest that fits: 25 dh.",
+    "Add the next and count on: 25, 30. Stop at 30."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Play coins and bills for a classroom."
+ },
+ {
+  "id": 377,
+  "set": {
+   "concrete": [
+    "Put play bills in a tray, biggest value on the left.",
+    "Take the biggest that fits: QR 10.",
+    "Add the next and count on: 10, 20. Stop at 20."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Jump the value of each bill: 10 + 10."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Play bills, not real notes."
+ },
+ {
+  "id": 378,
+  "set": {
+   "concrete": [
+    "Put play coins in a tray, biggest value on the left.",
+    "Take the biggest that fits: 10 dh.",
+    "Add the next and count on: 10, 15, 16. Stop at 16."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Play coins and bills for a classroom."
+ },
+ {
+  "id": 379,
+  "set": {
+   "concrete": [
+    "Make set A, B and C with play coins.",
+    "Count each set on from the biggest.",
+    "A: 50, 60. B: 25, 50, 60. C: 10 ... 50."
+   ],
+   "visual": [
+    "Point to set A, B and C on the slide.",
+    "Draw a bar for each set: one part for each coin.",
+    "Circle the sets that make 60."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Play coins; visual is now a picture step."
+ },
+ {
+  "id": 380,
+  "set": {
+   "concrete": [
+    "Put play coins in a tray, biggest value on the left.",
+    "Take the biggest that fits.",
+    "Add the next coin that fits. Count on. Stop at 15."
+   ],
+   "visual": [
+    "Draw a number line 0 to 15.",
+    "Jump the value of each coin you pick. Land on 15."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps no longer give the You Do answer; play money."
+ },
+ {
+  "id": 381,
+  "set": {
+   "concrete": [
+    "Put play bills in a tray, biggest value on the left.",
+    "Take the biggest that fits.",
+    "Add the next bill that fits. Count on. Stop at 6."
+   ],
+   "visual": [
+    "Draw a number line 0 to 6.",
+    "Jump the value of each bill you pick. Land on 6."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Steps no longer give the You Do answer; play money."
+ },
+ {
+  "id": 382,
+  "set": {
+   "concrete": [
+    "Put play coins in a tray, biggest value on the left.",
+    "Take the biggest that fits.",
+    "Add the next coin that fits. Count on. Stop at 50."
+   ],
+   "visual": [
+    "Draw a number line 0 to 50.",
+    "Jump the value of each coin you pick. Land on 50."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps no longer give the You Do answer; play money."
+ },
+ {
+  "id": 384,
+  "set": {
+   "concrete": [
+    "Put out play coins: 50 dh, 25 dh, 10 dh, 5 dh. Biggest on the left.",
+    "Take the biggest that fits.",
+    "Add the next coin that fits. Count on. Stop at 60."
+   ],
+   "visual": [
+    "Draw a number line 0 to 60.",
+    "Jump the value of each coin you pick. Land on 60."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps no longer give the You Do answer; play money."
+ },
+ {
+  "id": 383,
+  "set": {
+   "concrete": [
+    "Make each set with play coins.",
+    "Count each set on from the biggest coin."
+   ],
+   "visual": [
+    "Point to set A, B and C on the slide.",
+    "Draw a bar for each set. Circle every set that makes 75."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps no longer give the You Do totals; visual is a picture step."
+ },
+ {
+  "id": 385,
+  "set": {
+   "concrete": [
+    "Put out play coins: 2 of 10 dh and 4 of 5 dh.",
+    "Make 20 dh one way. Count on.",
+    "Make 20 dh another way."
+   ],
+   "visual": [
+    "Point to the coins on the slide.",
+    "Draw 2 number lines 0 to 20. Jump one way on each."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps no longer give a You Do way; match the slide's coins."
+ },
+ {
+  "id": 386,
+  "set": {
+   "concrete": [
+    "Put out play coins: 25 dh, 5 dh, 1 dh.",
+    "Start at 25. Count on 5, then 1."
+   ],
+   "visual": [
+    "Draw a number line 0 to 35.",
+    "Jump 25, then 5, then 1. Circle True or False."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps no longer give the You Do answer; play coins."
+ },
+ {
+  "id": 387,
+  "set": {
+   "concrete": [
+    "Give Sara play bills: QR 10 and QR 5. Count them.",
+    "Add bills until you reach 20."
+   ],
+   "visual": [
+    "Draw a bar of 20: 15 and ?.",
+    "Find the missing part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Bills not notes; steps no longer give the You Do answer."
+ },
+ {
+  "id": 388,
+  "set": {
+   "concrete": [
+    "Put out play bills: QR 10, QR 5, QR 5, QR 1, QR 1.",
+    "Make QR 10 one way.",
+    "Make QR 10 another way."
+   ],
+   "visual": [
+    "Draw 2 number lines 0 to 10.",
+    "Jump one way on each line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "QR 10 is the biggest that fits; now finds 2 ways without giving them; bills."
+ },
+ {
+  "id": 389,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20. Put your finger on 8.",
+    "Jump 2 to 10. Jump 5 more: 15."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Number line jump now starts at 8."
+ },
+ {
+  "id": 391,
+  "set": {
+   "concrete": [
+    "Lay down 4 rods: 40.",
+    "Add 1 rod at a time: 50, 60, 70, 80."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 395,
+  "set": {
+   "concrete": [
+    "Hold a play QR 5 bill and a 5 dh coin.",
+    "The bill is paper: riyals. The coin is metal: dirhams."
+   ],
+   "visual": [
+    "Draw a rectangle for the bill and a circle for the coin.",
+    "Write QR on the rectangle. Write dh on the circle."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bills not notes; no aside in brackets."
+ },
+ {
+  "id": 396,
+  "set": {
+   "concrete": [
+    "Put the coins for A in a tray: 10 dh, 10 dh, 5 dh.",
+    "Put the coins for B in a tray: 25 dh, 25 dh.",
+    "Count each tray, biggest first: A 25 dh, B 50 dh.",
+    "Build each amount with rods and cubes. Stand them side by side."
+   ],
+   "visual": [
+    "Point to set A and set B on the slide.",
+    "Draw a bar for each amount: 25 and 50. The longer bar is more."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Visual now points to the coins and draws bars; no aside in brackets."
+ },
+ {
+  "id": 397,
+  "set": {
+   "concrete": [
+    "Put play bills for A in a tray: QR 5 and QR 1.",
+    "Put a QR 10 bill for B in a tray.",
+    "Count each tray: A QR 6, B QR 10.",
+    "Build each amount with cubes, 1 cube for each riyal. Stand them side by side."
+   ],
+   "visual": [
+    "Point to the bills for A and B on the slide.",
+    "Draw a bar for each amount: 6 and 10. The shorter bar is less."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Bills not notes; visual points to the bills and draws bars."
+ },
+ {
+  "id": 399,
+  "set": {
+   "concrete": [
+    "Put the coins for A in a tray: 25 dh, 10 dh, 5 dh.",
+    "Put the coins for B in a tray: 4 coins of 10 dh.",
+    "Count each tray, biggest first: A 40 dh, B 40 dh.",
+    "Build each amount with rods. Stand them side by side."
+   ],
+   "visual": [
+    "Point to set A and set B on the slide.",
+    "Draw a bar for each amount: 40 and 40. The bars are the same."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Visual points to the coins and draws bars; no aside in brackets."
+ },
+ {
+  "id": 403,
+  "set": {
+   "concrete": [
+    "Put the coins for A in a tray: 2 coins of 10 dh.",
+    "Put the coins for B in a tray: 2 coins of 5 dh.",
+    "Count each tray, biggest first.",
+    "Build each amount with cubes. Stand them side by side."
+   ],
+   "visual": [
+    "Point to set A and set B on the slide.",
+    "Draw a bar for each amount. Circle the longer one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Steps no longer give the You Do totals; visual points to the coins."
+ },
+ {
+  "id": 404,
+  "set": {
+   "concrete": [
+    "Put a play QR 5 bill in tray A. Put a QR 10 bill in tray B.",
+    "Build each amount with cubes, 1 cube for each riyal.",
+    "Stand them side by side. Find the shorter tower."
+   ],
+   "visual": [
+    "Point to bill A and bill B on the slide.",
+    "Draw a bar for each. Circle the shorter one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Bills not notes; no You Do answer; visual points to the bills."
+ },
+ {
+  "id": 406,
+  "set": {
+   "concrete": [
+    "Put Ali's coins in a tray: 25 dh, 25 dh, 10 dh.",
+    "Put Sara's coins in a tray: 50 dh, 5 dh.",
+    "Count each tray, biggest first.",
+    "Build each amount with rods and cubes. Find the difference."
+   ],
+   "visual": [
+    "Draw a bar for Ali and a bar for Sara.",
+    "Circle the longer bar. Find the gap."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Steps no longer give the You Do totals; Ali and Sara, not A and B."
+ },
+ {
+  "id": 409,
+  "set": {
+   "concrete": [
+    "Put the coins for A in a tray: 25 dh, 25 dh.",
+    "Put the coin for B in a tray: 50 dh.",
+    "Count each tray.",
+    "Build each amount with rods. Stand them side by side."
+   ],
+   "visual": [
+    "Point to set A and set B on the slide.",
+    "Draw a bar for each. Compare the bars. Write <, > or =."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Steps no longer give the You Do totals; visual points to the coins."
+ },
+ {
+  "id": 411,
+  "set": {
+   "concrete": [
+    "Put the coins for A in a tray: 4 coins of 5 dh.",
+    "Put the coins for B in a tray: 25 dh, 10 dh.",
+    "Count each tray, biggest first.",
+    "Build each amount with rods and cubes. Stand them side by side."
+   ],
+   "visual": [
+    "Point to set A and set B on the slide.",
+    "Draw a bar for each. The longer bar is more money. Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Steps no longer give the You Do totals; visual points to the coins."
+ },
+ {
+  "id": 398,
+  "set": {
+   "concrete": [
+    "Put QR 5 in play bills and 67 dh in play coins in tray A.",
+    "Put QR 2 and 67 dh in tray B.",
+    "Compare the bills first. More riyals is more money."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills not notes; one action per line."
+ },
+ {
+  "id": 400,
+  "set": {
+   "concrete": [
+    "Put QR 10 in play bills and 9 dh in play coins in tray A.",
+    "Put QR 10 and 20 dh in tray B.",
+    "The bills are the same. Count the coins."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills not notes; one action per line."
+ },
+ {
+  "id": 405,
+  "set": {
+   "concrete": [
+    "Put QR 3 in play bills and 20 dh in play coins in tray A.",
+    "Put QR 3 and 27 dh in tray B.",
+    "The bills are the same. Count the coins."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills not notes; one action per line."
+ },
+ {
+  "id": 407,
+  "set": {
+   "concrete": [
+    "Put QR 4 in play bills and 15 dh in play coins in tray A.",
+    "Put QR 7 and 15 dh in tray B.",
+    "Compare the bills first. More riyals is more money."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills not notes; one action per line."
+ },
+ {
+  "id": 410,
+  "set": {
+   "concrete": [
+    "Make the 4 amounts with play bills and coins.",
+    "Put the ones with QR 5 to one side.",
+    "Of those, count the coins: 2 dh and 20 dh."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bills not notes."
+ },
+ {
+  "id": 401,
+  "set": {
+   "concrete": [
+    "Hold a play QR 1 bill and a 1 dh coin.",
+    "A QR 1 bill is worth 100 dh.",
+    "So QR 23 is much more than 23 dh."
+   ],
+   "visual": [
+    "Draw 1 hundred square for QR 1. Draw 1 small square for 1 dh.",
+    "The QR 1 picture is much bigger. So QR 23 is more than 23 dh."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Bills not notes; drawing 23 hundred squares did not work in class."
+ },
+ {
+  "id": 402,
+  "set": {
+   "concrete": [
+    "Make 25 dh, 60 dh and 45 dh with play coins.",
+    "Use a QR 1 bill for QR 1. It is 100 dh.",
+    "Put a 50 dh coin next to each amount. Keep the ones worth more."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "No question; concrete steps a class can do."
+ },
+ {
+  "id": 412,
+  "set": {
+   "concrete": [
+    "Make 30 dh with 3 coins of 10 dh.",
+    "Make QR 3 with 3 play bills of QR 1. Each bill is 100 dh."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bills not notes."
+ },
+ {
+  "id": 413,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20. Put your finger on 7.",
+    "Jump 3 to 10. Jump 3 more: 13."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Number line jump now starts at 7."
+ },
+ {
+  "id": 414,
+  "set": {
+   "concrete": [
+    "Make a train of 6 centimeter cubes. It is the pencil.",
+    "Lay it on a ruler at 0.",
+    "Read the number at the end: 6."
+   ],
+   "visual": [
+    "Point to the pencil on the ruler on the slide.",
+    "Put your finger on 0. Slide to the tip: 6 cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "start": 0,
+     "end": 6,
+     "length": 8,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "A real pencil is not 6 cm; slide already shows the ruler; tools show the ruler."
+ },
+ {
+  "id": 417,
+  "set": {
+   "concrete": [
+    "Make a train of 5 centimeter cubes. It is the crayon.",
+    "Line its end up with 0 on a ruler.",
+    "Read the number at the other end: 5."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "start": 0,
+     "end": 5,
+     "length": 7,
+     "object": "crayon"
+    }
+   ],
+   "visual": [
+    "Point to the crayon on the ruler on the slide.",
+    "Point to where it starts: 0. Point to where it ends: 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "start": 0,
+     "end": 5,
+     "length": 7,
+     "object": "crayon"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "A real crayon is not 5 cm; slide already shows the ruler 0 to 7."
+ },
+ {
+  "id": 419,
+  "set": {
+   "concrete": [
+    "Build a tower of 3 cubes. It is the bottle.",
+    "Build a tower of 5 cubes. It is the plant.",
+    "Stand them on one table. Point to the higher top."
+   ],
+   "visual": [
+    "Point to the base line on the slide.",
+    "Point to the top of A and the top of B. Circle the taller one."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "unit": "cubes",
+     "items": [
+      {
+       "name": "bottle",
+       "len": 3,
+       "color": "blue"
+      },
+      {
+       "name": "plant",
+       "len": 5,
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Real objects vary; slide shows the base line; numrods is not a built tool; no question."
+ },
+ {
+  "id": 420,
+  "set": {
+   "concrete": [
+    "Make a train of 7 centimeter cubes for A.",
+    "Make a train of 10 centimeter cubes for B.",
+    "Line them up on a ruler from 0. 7 cm < 10 cm."
+   ],
+   "visual": [
+    "Point to bar A and pencil B on the slide. Both start at 0.",
+    "Read the ends: 7 and 10. 7 cm < 10 cm."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Real objects are not exact lengths; slide already shows the ruler and bars."
+ },
+ {
+  "id": 421,
+  "set": {
+   "visual": [
+    "Point to the plant: 41 cm. Point to the bottle: 19 cm.",
+    "Point to the tops. The plant is taller."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the plant and bottle with labels; point to them."
+ },
+ {
+  "id": 422,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "A conversion table did not match the bars drawn."
+ },
+ {
+  "id": 423,
+  "set": {
+   "concrete": [
+    "Make a train of 8 centimeter cubes for A.",
+    "Make a train of 5 centimeter cubes for B.",
+    "Line them up on a ruler from 0. 8 cm > 5 cm."
+   ],
+   "visual": [
+    "Point to crayon A and bar B on the slide. Both start at 0.",
+    "Read the ends: 8 and 5. 8 cm > 5 cm."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Real objects are not exact lengths; slide already shows the ruler and bars."
+ },
+ {
+  "id": 424,
+  "set": {
+   "visual": [
+    "Point to strip A and strip B on the slide. They start at one line.",
+    "Point to the strip that goes further: A."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "unit": "cubes",
+     "items": [
+      {
+       "name": "A",
+       "len": 12,
+       "color": "red"
+      },
+      {
+       "name": "B",
+       "len": 9,
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the strips; no question; tool shows strips."
+ },
+ {
+  "id": 425,
+  "set": {
+   "visual": [
+    "Point to the 3 strips on the slide.",
+    "Point to the shortest, then the next, then the longest."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "unit": "cubes",
+     "items": [
+      {
+       "name": "A",
+       "len": 9,
+       "color": "red"
+      },
+      {
+       "name": "B",
+       "len": 4,
+       "color": "blue"
+      },
+      {
+       "name": "C",
+       "len": 12,
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the strips; tool shows strips."
+ },
+ {
+  "id": 426,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "A conversion table did not match the bars drawn."
+ },
+ {
+  "id": 427,
+  "set": {
+   "concrete": [
+    "Make cube trains of 6 and 11.",
+    "Line up the ends.",
+    "Find the train that stops first."
+   ],
+   "visual": [
+    "Draw 2 strips from one start line: 6 and 11.",
+    "Circle the strip that stops first."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "unit": "cubes",
+     "items": [
+      {
+       "name": "A",
+       "len": 6,
+       "color": "red"
+      },
+      {
+       "name": "B",
+       "len": 11,
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps no longer give the You Do answer; no question; tool shows strips."
+ },
+ {
+  "id": 428,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 6 rods each: 60 and 60.",
+    "Stand them side by side. Compare the tops."
+   ],
+   "visual": [
+    "Draw 2 towers on one base line, 60 cm each.",
+    "Compare the tops."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps no longer give the You Do answer."
+ },
+ {
+  "id": 429,
+  "set": {
+   "concrete": [
+    "Build towers of 5, 7 and 2 cubes. 1 cube is 10 m.",
+    "Stand them on one line.",
+    "Put them in order, tallest first."
+   ],
+   "visual": [
+    "Draw the 3 towers on one base line.",
+    "Number them: tallest 1st."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "unit": "cubes",
+     "items": [
+      {
+       "name": "A",
+       "len": 5,
+       "color": "red"
+      },
+      {
+       "name": "B",
+       "len": 7,
+       "color": "blue"
+      },
+      {
+       "name": "C",
+       "len": 2,
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps no longer give the You Do order; no aside in brackets; tool uses A, B, C."
+ },
+ {
+  "id": 430,
+  "set": {
+   "concrete": [
+    "Make a train of 11 centimeter cubes for A.",
+    "Make a train of 7 centimeter cubes for B.",
+    "Line them up on a ruler from 0. Compare the ends."
+   ],
+   "visual": [
+    "Point to bar A and pencil B on the slide. Both start at 0.",
+    "Read where each one ends."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Real objects are not exact lengths; slide shows the ruler; no answer given."
+ },
+ {
+  "id": 432,
+  "set": {
+   "concrete": [
+    "Make a train of 9 centimeter cubes for A.",
+    "Make a train of 6 centimeter cubes for B.",
+    "Line them up on a ruler from 0. Compare the ends."
+   ],
+   "visual": [
+    "Point to pencil A and bar B on the slide. Both start at 0.",
+    "Read where each one ends."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Real objects are not exact lengths; slide shows the ruler; no answer given."
+ },
+ {
+  "id": 431,
+  "set": {
+   "concrete": [
+    "Build 14 and 17 with rods and cubes.",
+    "Same tens. Compare the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 14,
+     "b": 17,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Find 14 and 17 on a number line.",
+    "Circle the one that comes first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps no longer give the You Do answer; tool shows rods and cubes."
+ },
+ {
+  "id": 433,
+  "set": {
+   "concrete": [
+    "Build 52 and 25 with rods and cubes.",
+    "Count the rods in each.",
+    "More rods is more."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step no longer states the You Do answer."
+ },
+ {
+  "id": 434,
+  "set": {
+   "concrete": [
+    "Make cube trains of 8, 12, 10 and 21.",
+    "Lay a 10 train next to each.",
+    "Keep the trains that go past 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "unit": "cubes",
+     "items": [
+      {
+       "name": "8 cm",
+       "len": 8,
+       "color": "red"
+      },
+      {
+       "name": "12 cm",
+       "len": 12,
+       "color": "blue"
+      },
+      {
+       "name": "10 cm",
+       "len": 10,
+       "color": "green"
+      },
+      {
+       "name": "21 cm",
+       "len": 21,
+       "color": "yellow"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 25,
+     "marks": [
+      8,
+      10,
+      12,
+      21
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps no longer give the You Do answer; no question; tools match."
+ },
+ {
+  "id": 435,
+  "set": {
+   "concrete": [
+    "Show 10 cm on a ruler: a short strip.",
+    "Lay 1 meter stick on the floor. Move it along 8 times: 8 m.",
+    "8 m is much longer."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Few classes have 8 meter sticks; conversion table did not match the bars."
+ },
+ {
+  "id": 436,
+  "set": {
+   "concrete": [
+    "Make cube trains of 10, 13 and 6.",
+    "Line up the ends.",
+    "Put them in order, shortest first."
+   ],
+   "visual": [
+    "Point to the 3 strips on the slide.",
+    "Number them: shortest 1st."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "unit": "cubes",
+     "items": [
+      {
+       "name": "A",
+       "len": 10,
+       "color": "red"
+      },
+      {
+       "name": "B",
+       "len": 13,
+       "color": "blue"
+      },
+      {
+       "name": "C",
+       "len": 6,
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps no longer give the You Do order; slide shows the strips; tool shows strips."
+ }
+]

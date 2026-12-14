@@ -1,0 +1,341 @@
+[
+ {
+  "id": "g3-properties-of-multiplication-commutative-identity-and-distributive|17|1",
+  "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+  "slide": 17,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-divide-a-2-digit-number-by-10|19|1",
+  "slug": "g3-divide-a-2-digit-number-by-10",
+  "slide": 19,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "card says \"T O t chart\" but the slide chart is labeled T O Tth"
+  },
+  "problem": "The card names the chart \"T O t\" while the slide chart header reads \"Tth\", so the names do not match.",
+  "suggested": {
+   "concrete": [
+    "Build 52 with counters on a T O Tth chart.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart."
+   ],
+   "note": "visual and tools unchanged"
+  }
+ },
+ {
+  "id": "g3-find-missing-lengths-in-rectilinear-shapes|23|1",
+  "slug": "g3-find-missing-lengths-in-rectilinear-shapes",
+  "slide": 23,
+  "verdict": "fail",
+  "checks": {
+   "math": "concrete line 3 \"It is the missing part.\" gives the first hidden blank (\"part\") on a question slide",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Extra Practice is a question slide and the hidden answer is \"part; 4 cm\", but the concrete card says \"It is the missing part.\"",
+  "suggested": {
+   "concrete": [
+    "Lay a 13 cm strip for the whole side.",
+    "Lay a 9 cm strip under it, lined up at one end.",
+    "Measure the gap with a ruler."
+   ],
+   "visual": "unchanged",
+   "note": "the barmodel tool also puts the ? in a part box; consider visual_tool null or keep as accepted scaffold"
+  }
+ },
+ {
+  "id": "g3-equivalent-lengths-kilometres-and-metres|13|1",
+  "slug": "g3-equivalent-lengths-kilometres-and-metres",
+  "slide": 13,
+  "verdict": "minor",
+  "checks": {
+   "math": "visual \"Count 250, 500, 750, 1,000.\" says the answer 250 and the card also shows on Extra Practice slide 20 (the slide bar itself prints 250 m three times)",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The visual line counts in 250s, which states the answer on question slide 20, although the slide bar already prints 250 m in 3 parts.",
+  "suggested": {
+   "visual": [
+    "Point to the bar: 1 km in 4 equal parts.",
+    "Read the 3 parts you can see.",
+    "The ? part is the same size."
+   ],
+   "concrete": "unchanged"
+  }
+ },
+ {
+  "id": "g3-multiply-by-100|22|1",
+  "slug": "g3-multiply-by-100",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-equivalent-fraction-families|16|1",
+  "slug": "g3-equivalent-fraction-families",
+  "slide": 16,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "\"Fold only the shaded third in 2\" cannot be done by folding a strip (a fold cuts the whole strip); it also nearly states the hidden choice",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "A strip cannot be folded in only one third, so concrete step 3 should be a drawn line.",
+  "suggested": {
+   "concrete": [
+    "Fold a strip into thirds.",
+    "Shade 1 third.",
+    "Draw a line to cut the shaded third in 2.",
+    "Check if all the parts are equal.",
+    "Now fold every third in 2.",
+    "Count the shaded parts and all the parts."
+   ],
+   "visual": "unchanged"
+  }
+ },
+ {
+  "id": "g3-multiply-by-10|4|1",
+  "slug": "g3-multiply-by-10",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-hours-minutes-and-seconds|19|1",
+  "slug": "g3-hours-minutes-and-seconds",
+  "slide": 19,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual steps say \"Draw a time line\" but visual_tool opens a clock",
+   "wording": "\"Turn the hands on to 12:00\" / \"Turn on the rest\" is awkward for ELL"
+  },
+  "problem": "The visual button opens a clock while the visual steps describe a time line with jumps.",
+  "suggested": {
+   "concrete": [
+    "Set 11:49 on a geared clock.",
+    "Turn the hands forward to 12:00. Count the minutes.",
+    "Turn the hands forward for the rest of the 52 minutes.",
+    "Copy the hands onto the slide clock."
+   ],
+   "visual": "unchanged",
+   "visual_tool": null,
+   "note": "or keep the clock button only on Concrete; no built time line tool fits"
+  }
+ },
+ {
+  "id": "g3-round-to-the-nearest-100|10|1",
+  "slug": "g3-round-to-the-nearest-100",
+  "slide": 10,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "step 2 is a question with its answer (\"Is it before or past halfway, 450? Past.\"), not one plain action"
+  },
+  "problem": "Concrete step 2 is a question, not an action sentence.",
+  "suggested": {
+   "concrete": [
+    "Put a counter on 460 on your desk number line, 400 to 500.",
+    "Find halfway: 450.",
+    "460 is past halfway.",
+    "Slide the counter to the nearer hundred: 500."
+   ],
+   "visual": "unchanged"
+  }
+ },
+ {
+  "id": "g3-compare-and-order-angles|11|1",
+  "slug": "g3-compare-and-order-angles",
+  "slide": 11,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "\"Lay B on D\" needs 2 angle makers (or a tracing), but step 1 uses one angle maker",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "One angle maker cannot hold B and D at the same time to lay one on the other.",
+  "suggested": {
+   "concrete": [
+    "Make angle B with one angle maker.",
+    "Make angle D with another angle maker.",
+    "Lay B on D: D is wider."
+   ],
+   "visual": "unchanged",
+   "note": "optional concrete_tool {\"k\":\"angle\"}"
+  }
+ },
+ {
+  "id": "g3-patterns-on-the-multiplication-table|9|1",
+  "slug": "g3-patterns-on-the-multiplication-table",
+  "slide": 9,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-calculate-with-money-us-dollars-cents|1|2",
+  "slug": "g3-calculate-with-money-us-dollars-cents",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "concrete only adds 3 ones to reach 350; it does not show why 350 and not 340",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The concrete step jumps to the next ten without comparing the distance to 340 and to 350.",
+  "suggested": {
+   "concrete": [
+    "Build 347 with base 10: 3 hundreds, 4 tens, 7 ones.",
+    "Look at the 7 ones: 7 away from 340.",
+    "Add 3 ones to make the next ten: 350.",
+    "3 is fewer than 7: 350 is nearer."
+   ],
+   "visual": "unchanged"
+  }
+ },
+ {
+  "id": "g3-multiply-by-1-and-0|11|1",
+  "slug": "g3-multiply-by-1-and-0",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-quadrilaterals|20|2",
+  "slug": "g3-quadrilaterals",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-9-times-table-and-division-facts|20|1",
+  "slug": "g3-9-times-table-and-division-facts",
+  "slide": 20,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "hundred chart opens with the multiples of 9 already shaded, which shows 27, 36 and 72 on a question slide",
+   "wording": "\"hundred square\" is UK (US: hundred chart); \"Shade the 9s\" is unclear; \"card number\" names nothing on the slide"
+  },
+  "problem": "Wording is UK and vague (\"hundred square\", \"the 9s\", \"card number\") and the visual tool opens pre-shaded with the answers.",
+  "suggested": {
+   "concrete": [
+    "Make a stick of 9 cubes.",
+    "Jump it along a printed number track in 9s to 72.",
+    "Put a counter on each number you land on.",
+    "Circle each number on the slide that has a counter."
+   ],
+   "visual": [
+    "Count in 9s on a hundred chart.",
+    "Shade each number you say.",
+    "Circle each number on the slide that is shaded."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100
+    }
+   ]
+  }
+ }
+]

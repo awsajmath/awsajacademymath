@@ -1,0 +1,4 @@
+Items checked: 94
+Items with edits: 20
+Entries written: 36
+Kinds: math 10, picture 23, steps 15, tool 12, floor 0, wording 6

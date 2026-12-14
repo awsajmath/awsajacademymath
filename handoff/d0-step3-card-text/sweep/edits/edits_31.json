@@ -1,0 +1,3626 @@
+[
+ {
+  "id": 4538,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 3 o'clock.",
+    "Set it to half past 3.",
+    "Look where the long hand points each time."
+   ],
+   "visual": [
+    "Point to the long red hand on the clock. It points to 12.",
+    "Point to the short blue hand. It points to 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "3:00"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Visual pointed to nothing on the slide clock, numberline tool, the wrong word for Circle."
+ },
+ {
+  "id": 4539,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 7,
+     "rows": 2
+    },
+    {
+     "k": "counters",
+     "n": 12,
+     "rows": 2
+    }
+   ],
+   "concrete": [
+    "Make 7 with cubes in pairs.",
+    "Make 12 with cubes in pairs.",
+    "Look for a cube with no partner."
+   ],
+   "visual": [
+    "Draw 7 dots in pairs.",
+    "Draw 12 dots in pairs.",
+    "Circle a dot with no partner."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 7,
+     "rows": 2
+    },
+    {
+     "k": "counters",
+     "n": 12,
+     "rows": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Tool showed only 12 as cube towers; the wrong word for Circle."
+ },
+ {
+  "id": 4540,
+  "set": {
+   "concrete": [
+    "Put 3 plates on the desk.",
+    "Put 4 cubes on each plate.",
+    "Count the cubes in 4s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 4,
+     "total": "?",
+     "answer": 12
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 4,
+     "total": "?",
+     "answer": 12
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool was an array for a draw-circles step."
+ },
+ {
+  "id": 4541,
+  "set": {
+   "concrete": [
+    "Put out 7 rods (tens).",
+    "Add rods until you have 10 rods.",
+    "Count the rods you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 7
+    }
+   ],
+   "visual": [
+    "Draw a number line in 10s.",
+    "Jump 10 at a time from 70 to 100.",
+    "Count the jumps."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       70,
+       80,
+       "+10"
+      ],
+      [
+       80,
+       90,
+       "+10"
+      ],
+      [
+       90,
+       100,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Bundles tool did not match rods; one-action lines."
+ },
+ {
+  "id": 4542,
+  "set": {
+   "concrete": [
+    "Put a pencil and a crayon side by side.",
+    "Line up the left ends.",
+    "Find the one that reaches further."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the yellow pencil and the blue crayon.",
+    "Point to their left ends. They line up.",
+    "Point to the one that reaches further."
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 5,
+     "b": 3,
+     "mode": "lengths"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide already draws both lined up; tools did not match."
+ },
+ {
+  "id": 4543,
+  "set": {
+   "concrete": [
+    "Pick up an inch ruler.",
+    "Find the 0 mark at the left end.",
+    "Put a finger on the 0."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6
+    }
+   ],
+   "visual": [
+    "Draw a ruler with marks 0 to 6.",
+    "Circle the 0."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 6,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "One-line concrete, the wrong word for Circle, tool showed a 1 inch jump."
+ },
+ {
+  "id": 4544,
+  "set": {
+   "concrete": [
+    "Hold up a 1 cm cube.",
+    "Hold up a meter stick.",
+    "Put them side by side."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a tiny box for 1 cm.",
+    "Draw a long bar for 1 m."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools (blank ruler, convert) did not match the steps."
+ },
+ {
+  "id": 4545,
+  "set": {
+   "concrete": [
+    "Put an inch ruler on the desk.",
+    "Lay a paper strip from 0 to 5. It is the pencil.",
+    "Count the inch spaces under the strip: 5."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 0,
+     "end": 5,
+     "object": "pencil"
+    }
+   ],
+   "visual": [
+    "Point to the pink end of the pencil at 0.",
+    "Point to the tip of the pencil at 5.",
+    "Count the inch spaces from 0 to 5."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "A random real object is not that length; slide already shows the picture, so point to it."
+ },
+ {
+  "id": 4546,
+  "set": {
+   "concrete": [
+    "Hold up a 1 inch tile.",
+    "Hold up a 1 foot ruler.",
+    "Lay the ruler up the side of the door, again and again.",
+    "Count the rulers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 12
+    }
+   ],
+   "visual": [
+    "Draw a tall door.",
+    "Draw rulers end to end up the side of the door."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Garbled question line, meter stick off topic, convert tool not named."
+ },
+ {
+  "id": 4547,
+  "set": {
+   "concrete": [
+    "Lay a foot ruler on the desk.",
+    "Put 1 inch tiles along it, end to end.",
+    "Count the tiles: 12."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 12
+    }
+   ],
+   "visual": [
+    "Point to the 0 on the ruler.",
+    "Touch each number from 1 to 12.",
+    "Count the inch spaces: 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 12,
+     "start": 0,
+     "end": 12,
+     "object": "stick"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide already shows the numbered ruler; convert tool not named."
+ },
+ {
+  "id": 4548,
+  "set": {
+   "concrete": [
+    "Put an inch ruler on the desk.",
+    "Lay a paper strip from 0 to 3. It is the crayon.",
+    "Count the inch spaces under the strip: 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 0,
+     "end": 3,
+     "object": "crayon"
+    }
+   ],
+   "visual": [
+    "Point to the back end of the blue crayon at 0.",
+    "Point to the tip of the crayon at 3.",
+    "Count the inch spaces from 0 to 3."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "A random real object is not that length; slide already shows the picture, so point to it."
+ },
+ {
+  "id": 4549,
+  "set": {
+   "concrete": [
+    "Put an inch ruler on the desk.",
+    "Lay a paper strip from 0 to 2. It is the key.",
+    "Count the inch spaces under the strip: 2."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 0,
+     "end": 2,
+     "object": "stick"
+    }
+   ],
+   "visual": [
+    "Point to the round end of the key at 0.",
+    "Point to the other end of the key at 2.",
+    "Count the inch spaces from 0 to 2."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "A random real object is not that length; slide already shows the picture, so point to it."
+ },
+ {
+  "id": 4550,
+  "set": {
+   "concrete": [
+    "Lay 7 cm cubes in a row.",
+    "Lay 7 inch tiles in a row.",
+    "Lay 7 foot rulers end to end on the floor.",
+    "Compare each row with the door."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 12
+    }
+   ],
+   "visual": [
+    "Draw a tall door.",
+    "Draw 7 rulers end to end beside it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question line, not hands-on; convert tool not named."
+ },
+ {
+  "id": 4551,
+  "set": {
+   "concrete": [
+    "Put an inch ruler on the desk.",
+    "Lay a paper strip from 1 to 5. It is the ribbon.",
+    "Count the inch spaces with a finger: 4.",
+    "Slide the strip to 0 to check."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 1,
+     "end": 5,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the pink ribbon at 1.",
+    "Point to the right end at 5.",
+    "Count the inch spaces from 1 to 5."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Random real ribbon; slide already shows the ribbon, so point to it."
+ },
+ {
+  "id": 4552,
+  "set": {
+   "concrete": [
+    "Put an inch ruler on the desk.",
+    "Lay a paper strip on the ruler like the ribbon on the slide.",
+    "Count the inch spaces under the strip."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 0,
+     "end": 6,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the pink ribbon at 0.",
+    "Point to the right end of the ribbon.",
+    "Count the inch spaces under it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the You Do answer; random real ribbon; slide shows the picture."
+ },
+ {
+  "id": 4553,
+  "set": {
+   "concrete": [
+    "Hold up a 1 inch tile.",
+    "Hold up a 1 foot ruler.",
+    "Lay a pencil next to the ruler.",
+    "Compare the pencil with the ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 12
+    }
+   ],
+   "visual": [
+    "Draw a pencil.",
+    "Draw a foot ruler under it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Garbled question line; convert tool not named."
+ },
+ {
+  "id": 4554,
+  "set": {
+   "concrete": [
+    "Put an inch ruler on the desk.",
+    "Lay a paper strip from 2 to 5. It is the spoon.",
+    "Count the inch spaces with a finger.",
+    "Slide the strip to 0 to check."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 2,
+     "end": 5,
+     "object": "stick"
+    }
+   ],
+   "visual": [
+    "Point to the end of the spoon handle at 2.",
+    "Point to the end of the spoon bowl at 5.",
+    "Count the inch spaces from 2 to 5."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Gave the You Do answer; slide already shows the spoon."
+ },
+ {
+  "id": 4555,
+  "set": {
+   "concrete": [
+    "Hold up a 1 inch tile.",
+    "Hold up a 1 foot ruler.",
+    "Lay the ruler along a desk, end over end.",
+    "Count the rulers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 12
+    }
+   ],
+   "visual": [
+    "Draw a desk.",
+    "Draw rulers end to end along it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question line, meter stick off topic; convert tool not named."
+ },
+ {
+  "id": 4556,
+  "set": {
+   "concrete": [
+    "Hold up a 1 inch tile.",
+    "Hold up a 1 foot ruler.",
+    "Lay a pencil along the ruler.",
+    "Count the inches the pencil covers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 12
+    }
+   ],
+   "visual": [
+    "Draw a pencil.",
+    "Draw a foot ruler beside it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Ruler tool showed the 6 inch answer; question line; convert tool not named."
+ },
+ {
+  "id": 4557,
+  "set": {
+   "concrete": [
+    "Lay 3 cm cubes in a row.",
+    "Lay 3 inch tiles in a row.",
+    "Lay 3 foot rulers end to end.",
+    "Compare each row with the size of a guitar."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 12
+    }
+   ],
+   "visual": [
+    "Draw a guitar.",
+    "Draw a foot ruler beside it to compare."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question line, not hands-on; convert tool not named."
+ },
+ {
+  "id": 4558,
+  "set": {
+   "concrete": [
+    "Put an inch ruler on the desk.",
+    "Lay a paper strip from 1 to 6. It is the pencil.",
+    "Count the inch spaces with a finger.",
+    "Slide the strip to 0 to check."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 1,
+     "end": 6,
+     "object": "pencil"
+    }
+   ],
+   "visual": [
+    "Point to the pink end of the pencil at 1.",
+    "Point to the tip of the pencil at 6.",
+    "Count the inch spaces from 1 to 6."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Gave the You Do answer; slide already shows the pencil; jump tool labeled the answer."
+ },
+ {
+  "id": 4559,
+  "set": {
+   "concrete": [
+    "Lay 2 foot rulers end to end.",
+    "Count the inches on the first ruler.",
+    "Keep counting on the second ruler."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw 2 bars side by side.",
+    "Write 12 inches on each bar."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      12,
+      12
+     ],
+     "answer": 24
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Gave the hidden answer 24; tools did not match the steps."
+ },
+ {
+  "id": 4560,
+  "set": {
+   "concrete": [
+    "Put an inch ruler on the desk.",
+    "Lay a paper strip on the ruler like the crayon on the slide.",
+    "Count the inch spaces under the strip."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 0,
+     "end": 4,
+     "object": "crayon"
+    }
+   ],
+   "visual": [
+    "Point to the back end of the blue crayon at 0.",
+    "Point to the tip of the crayon.",
+    "Count the inch spaces under it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the hidden answer; random real crayon; slide shows the picture."
+ },
+ {
+  "id": 4607,
+  "set": {
+   "concrete": [
+    "Build 46: 4 rods and 6 cubes.",
+    "Add 4 cubes to make a new ten: 50.",
+    "Add 3 more cubes: 53."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "b": 7,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Jump +4 from 46 to 50.",
+    "Jump +3 from 50 to 53."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Bundles tool not named; lines had several actions."
+ },
+ {
+  "id": 4608,
+  "set": {
+   "concrete": [
+    "Put out play coins: 25, 10, 5, 1 and 1 dh.",
+    "Start with the 25 dh coin.",
+    "Count on: 35, 40, 41, 42."
+   ],
+   "visual": [
+    "Point to the 25 dh coin. Say 25.",
+    "Point to each next coin and count on.",
+    "Write the total under each coin."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      25,
+      10,
+      5,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool was a number line for a coin step."
+ },
+ {
+  "id": 4609,
+  "set": {
+   "concrete": [
+    "Put 4 plates on the desk.",
+    "Put 3 cubes on each plate.",
+    "Count the cubes in 3s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 3,
+     "total": "?",
+     "answer": 12
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 3,
+     "total": "?",
+     "answer": 12
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool was an array for a draw-circles step."
+ },
+ {
+  "id": 4610,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 3:00.",
+    "Move the long hand to the 6.",
+    "Count the minutes in 5s: 30."
+   ],
+   "visual": [
+    "Draw a clock face.",
+    "Shade the half from 12 to 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "3:00",
+     "to": "3:30"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool was a 0 to 12 number line."
+ },
+ {
+  "id": 4611,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the pencil on the slide.",
+    "Line its end up with 0.",
+    "Read the number at the other end."
+   ],
+   "visual": [
+    "Point to the pink end of the pencil at 0.",
+    "Point to the tip of the pencil.",
+    "Count the cm spaces under it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the Check answer; slide shows the pencil; convert tool not named."
+ },
+ {
+  "id": 4612,
+  "set": {
+   "concrete": [
+    "Pick up a cm ruler.",
+    "Put a finger on 0 and a finger on 1.",
+    "Count the small spaces between your fingers."
+   ],
+   "visual": [
+    "Point to the 0 and the 1 on the ruler.",
+    "Touch each small space from 0 to 1.",
+    "Count the small spaces."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the Check answer; slide already shows the 1 cm ruler; convert tool showed the answer."
+ },
+ {
+  "id": 4613,
+  "set": {
+   "concrete": [
+    "Pick up a cm ruler.",
+    "Put a finger on 0 and one on 5 cm.",
+    "Put a finger on 0 and one on 5 small marks.",
+    "Compare the two lengths."
+   ],
+   "visual": [
+    "Draw a 5 cm line.",
+    "Draw a 5 mm line under it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Two actions in one line; convert tool not named and showed the answer."
+ },
+ {
+  "id": 4614,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip from 0 to 5 cm. It is the eraser.",
+    "Check: no small marks after 5."
+   ],
+   "visual": [
+    "Point to the left end of the eraser at 0.",
+    "Point to the right end at 5.",
+    "Look: it ends on the 5 cm mark."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Random real eraser; slide shows the eraser; mm number line not named."
+ },
+ {
+  "id": 4615,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip from 0 to 2 cm and 8 mm. It is the crayon.",
+    "Read the last full cm: 2.",
+    "Count the small marks after it: 8 mm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10,
+     "start": 0,
+     "end": 2.8,
+     "object": "crayon"
+    }
+   ],
+   "visual": [
+    "Point to the end of the red crayon at 0.",
+    "Point to the 2 cm mark.",
+    "Count the small marks from 2 to the tip: 8."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "A random real object is not that length; slide shows the picture; extra tool not named."
+ },
+ {
+  "id": 4616,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip from 0 to 95 mm. It is the straw.",
+    "Count 9 cm, then 5 small marks.",
+    "Hold up a meter stick: 95 cm is far longer."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 11,
+     "start": 0,
+     "end": 9.5,
+     "object": "stick"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the green straw at 0.",
+    "Point to its right end, between 90 and 100.",
+    "Count the tens: 10, 20 ... 90. Then count 5 more."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Random real straw; slide shows the straw; convert tool not named."
+ },
+ {
+  "id": 4617,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip from 0 to 4 cm and 5 mm. It is the pencil.",
+    "Read the last full cm: 4.",
+    "Count the small marks after it: 5 mm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10,
+     "start": 0,
+     "end": 4.5,
+     "object": "pencil"
+    }
+   ],
+   "visual": [
+    "Point to the pink end of the pencil at 0.",
+    "Point to the 4 cm mark.",
+    "Count the small marks from 4 to the tip: 5."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "A random real object is not that length; slide shows the picture; extra tool not named."
+ },
+ {
+  "id": 4618,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip from 0 to 3 cm and 7 mm. It is the ribbon.",
+    "Read the last full cm: 3.",
+    "Count the small marks after it: 7 mm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10,
+     "start": 0,
+     "end": 3.7,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the blue ribbon at 0.",
+    "Point to the 3 cm mark.",
+    "Count the small marks from 3 to the end: 7."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "A random real object is not that length; slide shows the picture; extra tool not named."
+ },
+ {
+  "id": 4619,
+  "set": {
+   "concrete": [
+    "Put a ruler on your paper.",
+    "Make a dot at 0.",
+    "Count to 5 cm, then 6 small marks. Make a dot.",
+    "Join the dots with a line."
+   ],
+   "visual": [
+    "Look at your line on the ruler.",
+    "Point to the 5 cm mark.",
+    "Count the 6 small marks to the end of the line."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10,
+     "start": 0,
+     "end": 5.6,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Lines had several actions; double number line not named."
+ },
+ {
+  "id": 4620,
+  "set": {
+   "concrete": [
+    "Lay a paper strip from 0 to 4 cm and 5 mm on a ruler.",
+    "Count the small marks in 10s: 10, 20, 30, 40.",
+    "Count on 5 more: 45."
+   ],
+   "visual": [
+    "Draw a 4 cm bar with a 5 mm piece on the end.",
+    "Write 40 mm under the 4 cm bar.",
+    "Write 5 mm under the small piece."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Steps had several actions in one line."
+ },
+ {
+  "id": 4621,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the pencil on the slide.",
+    "Read the last full cm.",
+    "Count the small marks after it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10,
+     "start": 0,
+     "end": 8.5,
+     "object": "pencil"
+    }
+   ],
+   "visual": [
+    "Point to the pink end of the pencil at 0.",
+    "Point to the last full cm mark before the tip.",
+    "Count the small marks from there to the tip."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; random real object; slide shows the picture; the wrong word for Circle."
+ },
+ {
+  "id": 4622,
+  "set": {
+   "concrete": [
+    "Lay a long paper strip on a cm ruler like A.",
+    "Lay a short paper strip on the ruler like B.",
+    "Read the last full cm for each strip.",
+    "Count the small marks after it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10,
+     "start": 0,
+     "end": 6.4,
+     "object": "stick"
+    },
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10,
+     "start": 0,
+     "end": 2.3,
+     "object": "pencil"
+    }
+   ],
+   "visual": [
+    "Point to A, the long cream bar with a red end.",
+    "Point to B, the thin arrow under it.",
+    "Follow each red dotted line down to the ruler.",
+    "Count cm, then small marks, for each one."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "No hands-on action; B missing from the tool; slide already shows A and B."
+ },
+ {
+  "id": 4623,
+  "set": {
+   "concrete": [
+    "Lay a paper strip on a cm ruler like the glue stick on the slide.",
+    "Slide the strip to start at 0.",
+    "Read the last full cm.",
+    "Count the small marks after it."
+   ],
+   "visual": [
+    "Point to the left end of the glue stick. It is not at 0.",
+    "Point to the red cap at the other end.",
+    "Count the small spaces from the start to the cap."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the You Do answer; the wrong word for Circle; convert tool not named."
+ },
+ {
+  "id": 4624,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the straw on the slide.",
+    "Read the last full cm.",
+    "Count the small marks after it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10,
+     "start": 0,
+     "end": 3.5,
+     "object": "stick"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the green straw at 0.",
+    "Point to the last full cm mark before its end.",
+    "Count the small marks from there to the end."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; random real object; slide shows the picture; the wrong word for Circle."
+ },
+ {
+  "id": 4625,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the crayon on the slide.",
+    "Read the last full cm.",
+    "Count the small marks after it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10,
+     "start": 0,
+     "end": 4.9,
+     "object": "crayon"
+    }
+   ],
+   "visual": [
+    "Point to the end of the red crayon at 0.",
+    "Point to the last full cm mark before the tip.",
+    "Count the small marks from there to the tip."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; random real object; slide shows the picture; the wrong word for Circle."
+ },
+ {
+  "id": 4626,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the marker on the slide.",
+    "Read the last full cm.",
+    "Count the small marks after it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10,
+     "start": 0,
+     "end": 3.2,
+     "object": "stick"
+    }
+   ],
+   "visual": [
+    "Point to the white end of the marker at 0.",
+    "Point to the last full cm mark before the purple cap ends.",
+    "Count the small marks from there to the end."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; random real object; slide shows the picture; the wrong word for Circle."
+ },
+ {
+  "id": 4627,
+  "set": {
+   "concrete": [
+    "Put a ruler on your paper.",
+    "Make a dot at 0.",
+    "Count to 5 cm, then 7 small marks. Make a dot.",
+    "Join the dots with a line."
+   ],
+   "visual": [
+    "Look at your line on the ruler.",
+    "Point to the 5 cm mark.",
+    "Count the 7 small marks to the end of the line."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "mm": true,
+     "length": 10,
+     "start": 0,
+     "end": 5.7,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Lines had several actions; double number line not named."
+ },
+ {
+  "id": 4628,
+  "set": {
+   "concrete": [
+    "Lay a paper strip from 0 to 63 mm on a ruler.",
+    "Put a finger on each 10 mm mark: 10, 20, 30 ...",
+    "Count the small marks after the last 10."
+   ],
+   "visual": [
+    "Point to the brown stick on the ruler.",
+    "Touch each 10 mm mark under it: 10, 20, 30 ...",
+    "Count the small marks after the last 10."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; not hands-on; the wrong word for Circle; convert tool showed the answer."
+ },
+ {
+  "id": 4629,
+  "set": {
+   "concrete": [
+    "Draw Sara's line on paper: 5 cm and 4 mm.",
+    "Put a finger on its end.",
+    "Count back 5 small marks.",
+    "Read the new length."
+   ],
+   "visual": [
+    "Point to the end of the green line at 5 cm and 4 mm.",
+    "Count back 5 small marks on the ruler.",
+    "Point to where you stop."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the hidden answer 49; UK rub out; slide already shows the line."
+ },
+ {
+  "id": 4630,
+  "set": {
+   "concrete": [
+    "Lay a paper strip from 0 to 8 cm and 5 mm on a ruler.",
+    "Count the small marks in 10s up to 8 cm.",
+    "Count on the small marks after 8 cm."
+   ],
+   "visual": [
+    "Draw an 8 cm bar and a 5 mm bar end to end.",
+    "Write the mm under each bar."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Gave the hidden answers 80 and 85; convert tool showed 80."
+ },
+ {
+  "id": 4631,
+  "set": {
+   "visual": [
+    "Point to the long red hand. It points to 6.",
+    "Point to the short blue hand, just past 9."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "9:30"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the clock; fraction circle tool not named."
+ },
+ {
+  "id": 4632,
+  "set": {
+   "visual": [
+    "Point to each coin on the slide: 10, 10, 5, 1.",
+    "Count on as you point: 10, 20, 25, 26."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      10,
+      10,
+      5,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the coins; number line tool not named."
+ },
+ {
+  "id": 4633,
+  "set": {
+   "visual": [
+    "Draw 3 rows of 5 dots.",
+    "Circle each row.",
+    "Write 5, 10, 15."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 5,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool was equal groups for a rows step; Loop."
+ },
+ {
+  "id": 4634,
+  "set": {
+   "concrete": [
+    "Build 54: 5 rods and 4 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 2 rods and 7 cubes.",
+    "Count what is left: 27."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 54,
+     "b": 27,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw 5 sticks and 4 dots.",
+    "Cross out 1 stick. Draw 10 dots.",
+    "Cross out 2 sticks and 7 dots."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Place value chart not named; two actions in one line."
+ },
+ {
+  "id": 4635,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the pencil on the slide.",
+    "Line its left end up with 0.",
+    "Read the number at the other end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 6,
+     "object": "pencil"
+    }
+   ],
+   "visual": [
+    "Point to the pink end of the pencil at 0.",
+    "Point to the tip of the pencil.",
+    "Count the cm spaces under it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; bracket aside; slide shows the picture; number line not named."
+ },
+ {
+  "id": 4636,
+  "set": {
+   "concrete": [
+    "Hold up a meter stick.",
+    "Hold up a 1 cm cube.",
+    "Lay them side by side."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a long bar for 1 m.",
+    "Draw a tiny bar for 1 cm."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete gave the Check answer; ribbon and convert tools not named."
+ },
+ {
+  "id": 4637,
+  "set": {
+   "concrete": [
+    "Lay a meter stick on the floor.",
+    "Lay rods (tens) along it, end to end.",
+    "Count the rods in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Draw a bar for 1 m.",
+    "Split it into 10 parts of 10 cm."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Gave the Check answer 100; convert tool not named."
+ },
+ {
+  "id": 4638,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip from 0 to 7. It is the green line.",
+    "Count the cm spaces under the strip: 7."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 7,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the green line at 0.",
+    "Point to its right end at 7.",
+    "Count the cm spaces from 0 to 7."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Bracket aside; slide already shows the line, so point to it; number line not named."
+ },
+ {
+  "id": 4639,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip from 0 to 13. It is the blue line.",
+    "Count the cm spaces under the strip: 13."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 13,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the blue line at 0.",
+    "Point to its right end at 13.",
+    "Count the cm spaces from 0 to 13."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Bracket aside; slide already shows the line, so point to it; number line not named."
+ },
+ {
+  "id": 4640,
+  "set": {
+   "concrete": [
+    "Stand a meter stick on the floor.",
+    "Stand a ruler on top of it.",
+    "Count up the ruler to 60 cm.",
+    "Say: 1 m and 60 cm."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the top of the bookcase.",
+    "Follow the red dotted line to the stick.",
+    "Point to 1 m. Count up in 10s to the dotted line."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "A real object is not that tall; slide shows the measuring stick; convert tool not named."
+ },
+ {
+  "id": 4644,
+  "set": {
+   "concrete": [
+    "Stand a meter stick on the floor.",
+    "Stand a ruler on top of it.",
+    "Count up the ruler to 30 cm.",
+    "Say: 1 m and 30 cm."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the top of the plant.",
+    "Follow the red dotted line to the stick.",
+    "Point to 1 m. Count up in 10s to the dotted line."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "A real object is not that tall; slide shows the measuring stick; convert tool not named."
+ },
+ {
+  "id": 4641,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip from 0 to 12. It is the paintbrush.",
+    "Count the cm spaces under the strip: 12."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 12,
+     "object": "stick"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the paintbrush at 0.",
+    "Point to the brown tip at 12.",
+    "Count the cm spaces from 0 to 12."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Bracket aside; slide already shows the line, so point to it; number line not named."
+ },
+ {
+  "id": 4642,
+  "set": {
+   "concrete": [
+    "Put a ruler on the paper with 0 at the dot.",
+    "Count 9 cm spaces with a finger.",
+    "Make a mark at 9.",
+    "Join the dot and the mark."
+   ],
+   "visual": [
+    "Point to the dot at 0 on the ruler.",
+    "Touch each cm space up to 9.",
+    "Draw the line from the dot to 9."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Slide already shows the ruler and dot; two actions in a line; number line not named."
+ },
+ {
+  "id": 4643,
+  "set": {
+   "visual": [
+    "Point to the left end of the eraser at 1.",
+    "Point to its right end at 6.",
+    "Count the cm spaces from 1 to 6: 5."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the eraser on the ruler; 0 to 15 number line not named."
+ },
+ {
+  "id": 4645,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the red line on the slide.",
+    "Line its left end up with 0.",
+    "Read the number at the other end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 5,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the red line at 0.",
+    "Point to its right end.",
+    "Count the cm spaces under it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; bracket aside; slide shows the picture; number line not named."
+ },
+ {
+  "id": 4646,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the marker on the slide.",
+    "Line its left end up with 0.",
+    "Read the number at the other end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 11,
+     "object": "stick"
+    }
+   ],
+   "visual": [
+    "Point to the white end of the marker at 0.",
+    "Point to the end of the purple cap.",
+    "Count the cm spaces under it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; bracket aside; slide shows the picture; number line not named."
+ },
+ {
+  "id": 4647,
+  "set": {
+   "concrete": [
+    "Take a meter stick to the class door.",
+    "Stand the stick on the floor by the door.",
+    "Count how many sticks tall the door is."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the door picture.",
+    "Draw a door on paper.",
+    "Draw meter sticks up its side, one on top of the other."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the You Do answer; slide shows the door; tools did not match."
+ },
+ {
+  "id": 4648,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the purple line on the slide.",
+    "Line its left end up with 0.",
+    "Read the number at the other end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 9,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the purple line at 0.",
+    "Point to its right end.",
+    "Count the cm spaces under it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; bracket aside; slide shows the picture; number line not named."
+ },
+ {
+  "id": 4649,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the crayon on the slide.",
+    "Line its left end up with 0.",
+    "Read the number at the other end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 8,
+     "object": "crayon"
+    }
+   ],
+   "visual": [
+    "Point to the back end of the red crayon at 0.",
+    "Point to the tip of the crayon.",
+    "Count the cm spaces under it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; bracket aside; slide shows the picture; number line not named."
+ },
+ {
+  "id": 4650,
+  "set": {
+   "concrete": [
+    "Hold a ruler by a real door.",
+    "Hold a meter stick by the door.",
+    "Compare each one with the door."
+   ],
+   "visual": [
+    "Point to the door picture.",
+    "Draw a short ruler next to a door.",
+    "Draw a long meter stick next to the door."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the hidden answer; slide already shows the door; convert tool not named."
+ },
+ {
+  "id": 4651,
+  "set": {
+   "concrete": [
+    "Stand a meter stick on the floor.",
+    "Stand a ruler on top of it.",
+    "Count up past 1 m in 10s: 10, 20, 30 ..."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the top of the door.",
+    "Follow the red dotted line to the stick.",
+    "Point to 1 m. Count up in 10s to the dotted line."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the hidden answer; A real object is not that tall; slide shows the measuring stick; convert tool not named."
+ },
+ {
+  "id": 4652,
+  "set": {
+   "concrete": [
+    "Put a ruler on the paper with 0 at the dot.",
+    "Count 12 cm spaces with a finger.",
+    "Make a mark at 12.",
+    "Join the dot and the mark."
+   ],
+   "visual": [
+    "Point to the dot at 0 on the ruler.",
+    "Touch each cm space up to 12.",
+    "Draw the line from the dot to 12."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Slide already shows the ruler and dot; number line not named."
+ },
+ {
+  "id": 4653,
+  "set": {
+   "concrete": [
+    "Lay a paper strip on a cm ruler from 4 to 13. It is the straw.",
+    "Count the cm spaces with a finger.",
+    "Slide the strip to 0 to check."
+   ],
+   "visual": [
+    "Point to the left end of the straw at 4.",
+    "Point to its right end at 13.",
+    "Count the cm spaces from 4 to 13."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the hidden answer 9; slide already shows the straw."
+ },
+ {
+  "id": 4654,
+  "set": {
+   "concrete": [
+    "Hold a 15 cm ruler by a bookcase.",
+    "Hold a meter stick by it.",
+    "Compare each one with the bookcase."
+   ],
+   "visual": [
+    "Point to the tall bookcase.",
+    "Point to the 15 cm ruler beside it.",
+    "Compare the ruler with the bookcase."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the hidden answer; slide already shows the bookcase and ruler; convert tool not named."
+ },
+ {
+  "id": 4655,
+  "set": {
+   "concrete": [
+    "Build 45: 4 rods and 5 cubes.",
+    "Add 1 more rod.",
+    "Count: 55."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Bundles tool not named; two actions in one line."
+ },
+ {
+  "id": 4656,
+  "set": {
+   "visual": [
+    "Draw 4 rows of 5 dots.",
+    "Write 5, 10, 15, 20 by the rows."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions in one line."
+ },
+ {
+  "id": 4657,
+  "set": {
+   "visual": [
+    "Draw a hexagon.",
+    "Make a check mark on each side as you count."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Dot paper tool not named; check off wording."
+ },
+ {
+  "id": 4658,
+  "set": {
+   "concrete": [
+    "Build 36 and 47 with rods and cubes.",
+    "Put the ones together: 13 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count: 8 tens and 3 ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 36,
+     "b": 47,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 3 sticks and 6 dots for 36.",
+    "Draw 4 sticks and 7 dots for 47.",
+    "Circle 10 dots to make 1 new ten.",
+    "Count the tens and ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 36,
+     "b": 47,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Place value chart not named; bundles showed only the total; several actions in a line."
+ },
+ {
+  "id": 4659,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the blue line on the slide.",
+    "Line its left end up with 0.",
+    "Read the number at the other end."
+   ],
+   "visual": [
+    "Point to the left end of the blue line at 0.",
+    "Point to its right end.",
+    "Count the cm spaces under it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the Check answer; cannot lay a slide line on a ruler; slide shows the line."
+ },
+ {
+  "id": 4660,
+  "set": {
+   "concrete": [
+    "Hold a real pencil by a 30 cm ruler.",
+    "Hold the pencil by a meter stick.",
+    "Compare the pencil with each one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 30
+    }
+   ],
+   "visual": [
+    "Draw a short bar for a pencil.",
+    "Draw a very long bar for 1 m."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave the Check answer 15 cm; convert tool not named."
+ },
+ {
+  "id": 4661,
+  "set": {
+   "concrete": [
+    "Put out 4 rods (tens). Say 40.",
+    "Add 1 rod. Say 50.",
+    "Add 1 rod. Say 60.",
+    "Add 1 more rod and count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    }
+   ],
+   "visual": [
+    "Draw a number line in 10s.",
+    "Jump from 40 to 50, then to 60.",
+    "Make one more jump."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all",
+     "marks": [
+      40,
+      50,
+      60
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave the Check answer 70; bundles tool not named."
+ },
+ {
+  "id": 4662,
+  "set": {
+   "concrete": [
+    "Put a ruler with mm marks on the desk.",
+    "Lay a paper strip from 0 to 40 mm. It is the green line.",
+    "Count the mm in 10s: 10, 20, 30, 40."
+   ],
+   "visual": [
+    "Point to the left end of the green line at 0.",
+    "Point to its right end at 40.",
+    "Count in 10s along the ruler: 10, 20, 30, 40."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Cannot lay a real line; slide shows the line; double number line not named."
+ },
+ {
+  "id": 4663,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip from 0 to 6 cm and 4 mm. It is the blue line.",
+    "Count the mm in 10s: 10, 20 ... 60.",
+    "Count 4 small marks more: 64."
+   ],
+   "visual": [
+    "Point to the left end of the blue line at 0.",
+    "Point to the 6 cm mark: 60 mm.",
+    "Count the small marks from 6 to the end: 4."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Cannot lay a real line; slide shows the line; double number line not named."
+ },
+ {
+  "id": 4664,
+  "set": {
+   "concrete": [
+    "Put a finger on 0 on a ruler with mm marks.",
+    "Count the small marks to 10. That is 1 cm.",
+    "Count on 5 more small marks: 15."
+   ],
+   "visual": [
+    "Point to arrow A.",
+    "Point to 10 mm under 1 cm.",
+    "Count the small marks from 10 to arrow A: 15."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the scale and arrow; two actions per line."
+ },
+ {
+  "id": 4665,
+  "set": {
+   "concrete": [
+    "Put a ruler with mm marks on the desk.",
+    "Lay a paper strip from 0 to 55 mm. It is the crayon.",
+    "Count in 10s to 50.",
+    "Count 5 small marks more: 55."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 0,
+     "end": 5.5,
+     "mm": true,
+     "object": "crayon"
+    }
+   ],
+   "visual": [
+    "Point to the back end of the red crayon at 0.",
+    "Point to 50 on the ruler.",
+    "Count the small marks from 50 to the tip: 5."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Random real crayon; slide shows the crayon; double number line not named."
+ },
+ {
+  "id": 4666,
+  "set": {
+   "concrete": [
+    "Put a finger on 0 on a ruler with mm marks.",
+    "Count the small marks to 4 for B.",
+    "Count the small marks to 19 for C."
+   ],
+   "visual": [
+    "Point to arrow B. Count the small marks from 0: 4.",
+    "Point to arrow C. It is 1 mark before 20 mm: 19."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the scale and arrows."
+ },
+ {
+  "id": 4667,
+  "set": {
+   "concrete": [
+    "Lay a paper strip on a ruler from 1 cm to 6 cm and 2 mm.",
+    "Count the mm it covers: 52.",
+    "Slide the strip to 0 to check."
+   ],
+   "visual": [
+    "Point to the left end of the purple line at 1 cm: 10 mm.",
+    "Point to its right end at 62 mm.",
+    "Count the mm from 10 to 62: 52."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Bracket aside; slide already shows the line; 0 to 70 number line not named."
+ },
+ {
+  "id": 4668,
+  "set": {
+   "concrete": [
+    "Put the ruler 0 on the dot.",
+    "Count 6 cm: that is 60 mm.",
+    "Count 8 small marks more. Make a mark.",
+    "Join the dot and the mark."
+   ],
+   "visual": [
+    "Point to the dot at 0 on the ruler.",
+    "Point to 6 cm: 60 mm.",
+    "Count 8 small marks on to 68 mm."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Bracket aside; slide already shows the ruler and dot; 0 to 100 number line not named."
+ },
+ {
+  "id": 4669,
+  "set": {
+   "concrete": [
+    "Put a ruler with mm marks on the desk.",
+    "Lay a paper strip on it like the red line on the slide.",
+    "Line its left end up with 0.",
+    "Read the mm number at the other end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 0,
+     "end": 3,
+     "mm": true,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the red line at 0.",
+    "Point to its right end.",
+    "Count in 10s along the ruler to the end."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the You Do answer; cannot lay a real line; slide shows the picture."
+ },
+ {
+  "id": 4670,
+  "set": {
+   "concrete": [
+    "Put a ruler with mm marks on the desk.",
+    "Lay a paper strip on it like the pencil on the slide.",
+    "Line its left end up with 0.",
+    "Read the mm number at the other end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 0,
+     "end": 5,
+     "mm": true,
+     "object": "pencil"
+    }
+   ],
+   "visual": [
+    "Point to the pink end of the pencil at 0.",
+    "Point to the tip of the pencil.",
+    "Count in 10s along the ruler to the tip."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the You Do answer; cannot lay a real line; slide shows the picture."
+ },
+ {
+  "id": 4671,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the orange line on the slide.",
+    "Count the cm in 10s of mm.",
+    "Count the small marks after the last cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 0,
+     "end": 4.6,
+     "mm": true,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the orange line at 0.",
+    "Point to the last full cm mark before its end.",
+    "Count the small marks from there to the end."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the hidden answer; cannot lay a real line; slide shows the line."
+ },
+ {
+  "id": 4672,
+  "set": {
+   "concrete": [
+    "Lay a 9 cm paper strip on a ruler.",
+    "Put a finger on each cm mark.",
+    "Count 10 mm for each cm."
+   ],
+   "visual": [
+    "Point to the green line on the ruler.",
+    "Touch each cm space under it.",
+    "Say 10 mm for each space."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the You Do answer 90; slide already shows the line; convert tool not named."
+ },
+ {
+  "id": 4673,
+  "set": {
+   "concrete": [
+    "Pick up a ruler with mm marks.",
+    "Put a finger on 0 and one on 1 cm.",
+    "Count the small spaces between your fingers."
+   ],
+   "visual": [
+    "Point to the 1 cm piece of ruler.",
+    "Touch each small space and count."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the Exit answer; slide already shows the 1 cm piece; convert tool not named."
+ },
+ {
+  "id": 4674,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on the desk.",
+    "Lay a paper strip on it like the blue line on the slide.",
+    "Count the cm in 10s of mm.",
+    "Count the small marks after the last cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 0,
+     "end": 7.5,
+     "mm": true,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the left end of the blue line at 0.",
+    "Point to the last full cm mark before its end.",
+    "Count the small marks from there to the end."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the hidden answer; cannot lay a real line; slide shows the line."
+ },
+ {
+  "id": 4675,
+  "set": {
+   "concrete": [
+    "Pick up a ruler with mm marks.",
+    "Put a finger on one small space: 1 mm.",
+    "Put two fingers on 0 and 1 cm.",
+    "Compare the two lengths."
+   ],
+   "visual": [
+    "Draw a bar 1 cm long.",
+    "Split it into 10 tiny parts.",
+    "Shade 1 part. It is 1 mm."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Gave the hidden answer; several actions in a line; convert tool not named."
+ },
+ {
+  "id": 4676,
+  "set": {
+   "concrete": [
+    "Put a ruler with mm marks on the desk.",
+    "Put a finger on 0.",
+    "Count the small marks, one by one, past 10 mm."
+   ],
+   "visual": [
+    "Point to arrow A. Count the small marks from 0.",
+    "Point to arrow B. Count on from 10 mm."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      {
+       "at": 8,
+       "show": "?"
+      },
+      {
+       "at": 13,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave the hidden answers 8 and 13; slide already shows the arrows."
+ },
+ {
+  "id": 4677,
+  "set": {
+   "concrete": [
+    "Put the ruler 0 on the dot.",
+    "Count 3 cm: that is 30 mm.",
+    "Count 9 small marks more. Make a mark.",
+    "Join the dot and the mark."
+   ],
+   "visual": [
+    "Point to the dot at 0 on the ruler.",
+    "Point to 3 cm: 30 mm.",
+    "Count 9 small marks on to 39 mm."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Bracket aside; slide already shows the ruler and dot; 0 to 100 number line not named."
+ },
+ {
+  "id": 4678,
+  "set": {
+   "concrete": [
+    "Cut a paper strip 4 cm long.",
+    "Draw a line 40 mm long.",
+    "Lay the strip by the line.",
+    "Compare the ends."
+   ],
+   "visual": [
+    "Draw 4 bars of 10 mm end to end.",
+    "Draw a 4 cm bar under them.",
+    "Compare the ends."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Gave the hidden answer; convert tool not named."
+ },
+ {
+  "id": 4561,
+  "set": {
+   "concrete": [
+    "Put out 3 rods (tens).",
+    "Count in 10s: 10, 20, 30."
+   ],
+   "visual": [
+    "Draw 3 sticks of 10.",
+    "Count the sticks in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions; concrete needs 2 to 4 lines."
+ },
+ {
+  "id": 4562,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 9:00.",
+    "Move the long hand to 10.",
+    "Count the minutes in 5s: 50."
+   ],
+   "visual": [
+    "Point to the long hand on the 10.",
+    "Point to the short hand, just before 10.",
+    "Count in 5s around to the long hand."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the clock; several actions in a line."
+ },
+ {
+  "id": 4563,
+  "set": {
+   "concrete": [
+    "Build 64 and 29 with rods and cubes.",
+    "Put the ones together: 13 cubes.",
+    "Exchange 10 cubes for a rod.",
+    "Count: 93."
+   ],
+   "visual": [
+    "Draw sticks and dots for 64 and 29.",
+    "Circle 10 dots.",
+    "Count the tens and ones."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Several actions in a line; the wrong word for Circle."
+ },
+ {
+  "id": 4564,
+  "set": {
+   "concrete": [
+    "Put a 1 kg weight on one side of a balance.",
+    "Put 100 g weights on the other side, one at a time.",
+    "Count in 100s until it balances."
+   ],
+   "visual": [
+    "Draw 10 blocks of 100 g.",
+    "Count the blocks in 100s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held the whole task; two actions in one line."
+ },
+ {
+  "id": 4565,
+  "set": {
+   "concrete": [
+    "Fill a 1 L bottle with water.",
+    "Pour it into 100 mL cups, one at a time.",
+    "Count the cups in 100s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave the Check answer 1,000."
+ },
+ {
+  "id": 4566,
+  "set": {
+   "concrete": [
+    "Put out 10 hundreds place value counters. They make 1,000.",
+    "Share them into 5 equal groups.",
+    "Count the hundreds in one group."
+   ],
+   "visual": [
+    "Draw a bar. Write 1,000 on it.",
+    "Split it into 5 equal parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Gave the Check answer; 1,000 needs place value counters."
+ },
+ {
+  "id": 4567,
+  "set": {
+   "concrete": [
+    "Pour 250 mL into a 1 L jug.",
+    "Pour 250 mL more, 3 more times.",
+    "Read the jug after each pour."
+   ],
+   "visual": [
+    "Draw a number line in 250s from 0.",
+    "Jump 250 at a time, 4 times."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Gave the Check answer 1,000."
+ },
+ {
+  "id": 4568,
+  "set": {
+   "visual": [
+    "Point to the 1 L mark at the top.",
+    "Touch each mark from the bottom: 200, 400, 600, 800.",
+    "Point to the water line at 800 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the jug, so point to it."
+ },
+ {
+  "id": 4569,
+  "set": {
+   "visual": [
+    "Point to the 500 mL mark and the 1 L mark.",
+    "Touch each mark from the bottom: 250, 500, 750.",
+    "Point to the water line at 750 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the jug, so point to it."
+ },
+ {
+  "id": 4570,
+  "set": {
+   "concrete": [
+    "Fill a 1 L bottle with water.",
+    "Pour 400 mL more into a measuring jug.",
+    "Count the 200 mL marks: 200, 400."
+   ],
+   "visual": [
+    "Point to the 1 L mark.",
+    "Count the marks above 1 L in 200s: 200, 400.",
+    "Point to the water line: 1 L 400 mL."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the jug; vague two-action line."
+ },
+ {
+  "id": 4571,
+  "set": {
+   "visual": [
+    "Point to the 500 mL mark.",
+    "Count the marks from the bottom in 100s: 100, 200, 300, 400.",
+    "Point to the water line at 400 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the jug, so point to it."
+ },
+ {
+  "id": 4572,
+  "set": {
+   "concrete": [
+    "Fill a 1 L bottle with water.",
+    "Pour 600 mL more into a measuring jug.",
+    "Count the 200 mL marks: 200, 400, 600."
+   ],
+   "visual": [
+    "Point to the 1 L mark.",
+    "Count the marks above 1 L in 200s: 200, 400, 600.",
+    "Point to the water line: 1 L 600 mL."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the jug; vague two-action line."
+ },
+ {
+  "id": 4573,
+  "set": {
+   "concrete": [
+    "Pour water into a measuring jug.",
+    "Count the marks in 200s: 200, 400, 600.",
+    "Stop at 600 mL."
+   ],
+   "visual": [
+    "Point to the 200, 400 and 600 mL marks on the jug.",
+    "Shade the jug from the bottom up to 600 mL."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the labeled jug; two actions in a line."
+ },
+ {
+  "id": 4574,
+  "set": {
+   "concrete": [
+    "Pour three 1 L bottles into a big bowl.",
+    "Pour a 300 mL cup into another bowl.",
+    "Compare the two bowls."
+   ],
+   "visual": [
+    "Draw 3 bottles of 1,000 mL.",
+    "Draw one small cup of 300 mL."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions in a line; visual missed the 300 mL."
+ },
+ {
+  "id": 4575,
+  "set": {
+   "concrete": [
+    "Pour water into a measuring jug to the same mark as the slide.",
+    "Find what 1 mark is worth.",
+    "Count up the marks to the water line."
+   ],
+   "visual": [
+    "Point to the 500 mL and 1 L marks.",
+    "Count the marks up to 1 L.",
+    "Count up the marks to the water line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Gave the hidden answer; slide already shows the jug."
+ },
+ {
+  "id": 4576,
+  "set": {
+   "concrete": [
+    "Pour water into a measuring jug to the same mark as the slide.",
+    "Find what 1 mark is worth.",
+    "Count up the marks to the water line."
+   ],
+   "visual": [
+    "Point to the 500 mL and 1 L marks.",
+    "Count the marks up to 1 L.",
+    "Count up the marks to the water line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Gave the hidden answer; slide already shows the jug."
+ },
+ {
+  "id": 4577,
+  "set": {
+   "concrete": [
+    "Pour water into a measuring jug up to 200 mL.",
+    "Pour a little more, to halfway up to 400 mL.",
+    "Read the jug."
+   ],
+   "visual": [
+    "Point to the 200 mL and 400 mL marks.",
+    "Point to the water line halfway between them.",
+    "Count on from 200 to the middle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave the You Do answer 300; slide already shows the jug."
+ },
+ {
+  "id": 4578,
+  "set": {
+   "concrete": [
+    "Pour water into a measuring jug to the same mark as the slide.",
+    "Find what 1 mark is worth.",
+    "Count up the marks to the water line."
+   ],
+   "visual": [
+    "Point to the 1 L mark at the top.",
+    "Count the spaces from the bottom up to 1 L.",
+    "Count up the marks to the water line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Gave the hidden answer; slide already shows the jug."
+ },
+ {
+  "id": 4579,
+  "set": {
+   "concrete": [
+    "Fill a 1 L bottle with water.",
+    "Pour it into a jug with 4 equal marks.",
+    "Count the equal parts the water fills."
+   ],
+   "visual": [
+    "Point to the 1 L mark at the top.",
+    "Count the spaces from the bottom to 1 L: 4.",
+    "Draw a bar for 1,000 mL.",
+    "Split it into 4 equal parts."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the jug; one vague concrete line."
+ },
+ {
+  "id": 4580,
+  "set": {
+   "concrete": [
+    "Fill a 1 L bottle with water.",
+    "Pour more water into a second measuring jug.",
+    "Count its marks in 200s."
+   ],
+   "visual": [
+    "Point to the 1 L mark.",
+    "Count the marks above 1 L in 200s.",
+    "Point to the water line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Gave the hidden answer; slide already shows the jug; vague line."
+ },
+ {
+  "id": 4583,
+  "set": {
+   "concrete": [
+    "Fill a 1 L bottle with water.",
+    "Pour more water into a second measuring jug.",
+    "Count its marks in 200s."
+   ],
+   "visual": [
+    "Point to the 1 L mark.",
+    "Count the marks above 1 L in 200s.",
+    "Point to the water line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Gave the hidden answer; slide already shows the jug; vague line."
+ },
+ {
+  "id": 4581,
+  "set": {
+   "concrete": [
+    "Pour water into a measuring jug.",
+    "Count the marks in 250s: 250, 500, 750.",
+    "Stop at 750 mL."
+   ],
+   "visual": [
+    "Point to the 250, 500 and 750 mL marks.",
+    "Shade the jug from the bottom up to 750 mL."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the labeled jug; one line held the whole task."
+ },
+ {
+  "id": 4582,
+  "set": {
+   "concrete": [
+    "Fill a jug like jug A on the slide.",
+    "Fill a jug like jug B on the slide.",
+    "Pour each into the same tall jug.",
+    "Compare the water lines."
+   ],
+   "visual": [
+    "Point to the water line in jug A.",
+    "Point to the water line in jug B.",
+    "Point to the 1 L mark on each jug.",
+    "Compare each water line with 1 L."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Gave the hidden answers; visual was writing, not a picture."
+ },
+ {
+  "id": 4585,
+  "set": {
+   "visual": [
+    "Draw a bar of 20 in 2 parts.",
+    "Write 10 in each part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Second visual line was not an action."
+ },
+ {
+  "id": 4586,
+  "set": {
+   "concrete": [
+    "Build 615, 651 and 156 with flats, rods and cubes.",
+    "Compare the flats. 156 has only 1 flat.",
+    "Compare the rods of 615 and 651.",
+    "Find the number with more rods."
+   ],
+   "visual": [
+    "Draw each number as squares, sticks and dots.",
+    "Compare the squares first.",
+    "Then compare the sticks."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Left out 156; visual was writing in a chart, not a picture."
+ },
+ {
+  "id": 4587,
+  "set": {
+   "concrete": [
+    "Make 45 and 26 with rods and cubes.",
+    "Join the cubes: 11.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count: 7 rods and 1 cube: 71."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions in one line."
+ },
+ {
+  "id": 4588,
+  "set": {
+   "concrete": [
+    "Pour a 1 liter bottle into a jug marked in mL.",
+    "Read the mark at the water line."
+   ],
+   "visual": [
+    "Draw a bar of 10 boxes.",
+    "Write 100 mL in each box.",
+    "Count the boxes in 100s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave the Check answer 1,000."
+ },
+ {
+  "id": 4589,
+  "set": {
+   "concrete": [
+    "Put out 10 hundreds place value counters: 1,000.",
+    "Share them into 10 equal groups.",
+    "Count one group."
+   ],
+   "visual": [
+    "Draw a bar. Write 1,000 on it.",
+    "Split it into 10 equal parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave the Check answer 100."
+ },
+ {
+  "id": 4590,
+  "set": {
+   "concrete": [
+    "Lay 50 dh coins in a row, one at a time.",
+    "Count in 50s as you lay each coin.",
+    "Say the number after 150."
+   ],
+   "visual": [
+    "Draw jumps of 50 on a number line.",
+    "Jump once more after 150."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave the Check answer 200."
+ },
+ {
+  "id": 4591,
+  "set": {
+   "concrete": [
+    "Tape a paper strip up the side of a 1,000 mL jug.",
+    "Mark the strip in 10 equal parts.",
+    "Write 100, 200 ... on the marks.",
+    "Pour water up to 700 mL."
+   ],
+   "visual": [
+    "Point to the 1,000 mL mark at the top.",
+    "Count the spaces from the bottom: 10.",
+    "Count up the marks in 100s to the water: 700 mL."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket aside; a real jug may not have these parts; slide shows the jug, so point to it."
+ },
+ {
+  "id": 4592,
+  "set": {
+   "concrete": [
+    "Tape a paper strip up the side of a 1,000 mL jug.",
+    "Mark the strip in 4 equal parts.",
+    "Write 250, 500 ... on the marks.",
+    "Pour water up to 750 mL."
+   ],
+   "visual": [
+    "Point to the 1,000 mL mark at the top.",
+    "Count the spaces from the bottom: 4.",
+    "Count up the marks in 250s to the water: 750 mL."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket aside; a real jug may not have these parts; slide shows the jug, so point to it."
+ },
+ {
+  "id": 4594,
+  "set": {
+   "concrete": [
+    "Tape a paper strip up the side of a 1,000 mL jug.",
+    "Mark the strip in 5 equal parts.",
+    "Write 200, 400 ... on the marks.",
+    "Pour water up to 600 mL."
+   ],
+   "visual": [
+    "Point to the 1,000 mL mark at the top.",
+    "Count the spaces from the bottom: 5.",
+    "Count up the marks in 200s to the water: 600 mL."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket aside; a real jug may not have these parts; slide shows the jug, so point to it."
+ },
+ {
+  "id": 4595,
+  "set": {
+   "concrete": [
+    "Tape a paper strip up the side of a 200 mL jug.",
+    "Mark the strip in 10 equal parts.",
+    "Write 20, 40 ... on the marks.",
+    "Pour water up to 80 mL."
+   ],
+   "visual": [
+    "Point to the 200 mL mark at the top.",
+    "Count the spaces from the bottom: 10.",
+    "Count up the marks in 20s to the water: 80 mL."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket aside; a real jug may not have these parts; slide shows the jug, so point to it."
+ },
+ {
+  "id": 4598,
+  "set": {
+   "concrete": [
+    "Tape a paper strip up the side of a 1,000 mL jug.",
+    "Mark the strip in 10 equal parts.",
+    "Find what 1 part is worth.",
+    "Pour water to the same mark as the slide."
+   ],
+   "visual": [
+    "Point to the 1,000 mL mark at the top.",
+    "Count the spaces from the bottom.",
+    "Count up the marks to the water line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; bracket aside; slide shows the jug, not a number line."
+ },
+ {
+  "id": 4599,
+  "set": {
+   "concrete": [
+    "Tape a paper strip up the side of a 1,000 mL jug.",
+    "Mark the strip in 4 equal parts.",
+    "Find what 1 part is worth.",
+    "Pour water to the same mark as the slide."
+   ],
+   "visual": [
+    "Point to the 1,000 mL mark at the top.",
+    "Count the spaces from the bottom.",
+    "Count up the marks to the water line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; bracket aside; slide shows the jug, not a number line."
+ },
+ {
+  "id": 4601,
+  "set": {
+   "concrete": [
+    "Tape a paper strip up the side of a 1,000 mL jug.",
+    "Mark the strip in 10 equal parts.",
+    "Find what 1 part is worth.",
+    "Pour water to the same mark as the slide."
+   ],
+   "visual": [
+    "Point to the 1,000 mL mark at the top.",
+    "Count the spaces from the bottom.",
+    "Count up the marks to the water line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; bracket aside; slide shows the jug, not a number line."
+ },
+ {
+  "id": 4603,
+  "set": {
+   "concrete": [
+    "Tape a paper strip up the side of a 200 mL jug.",
+    "Mark the strip in 10 equal parts.",
+    "Find what 1 part is worth.",
+    "Pour water to the same mark as the slide."
+   ],
+   "visual": [
+    "Point to the 200 mL mark at the top.",
+    "Count the spaces from the bottom.",
+    "Count up the marks to the water line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave the hidden answer; bracket aside; slide shows the jug, not a number line."
+ },
+ {
+  "id": 4593,
+  "set": {
+   "visual": [
+    "Point to the 600 and 700 mL marks.",
+    "Point to the water halfway between them.",
+    "Count on 50 from 600: 650 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the jug; two actions in one line."
+ },
+ {
+  "id": 4596,
+  "set": {
+   "concrete": [
+    "Use a 1,000 mL jug with 100 mL marks.",
+    "Count the marks in 100s: 100, 200, 300.",
+    "Pour water up to 300 mL."
+   ],
+   "visual": [
+    "Point to the 500 mL and 1,000 mL marks.",
+    "Count the marks from the bottom in 100s: 100, 200, 300.",
+    "Shade the jug from the bottom up to 300 mL."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "steps"
+  ],
+  "why": "Slide jug has no water to count up to; bracket aside; slide shows the jug."
+ },
+ {
+  "id": 4597,
+  "set": {
+   "concrete": [
+    "Tape a paper strip up the side of a 1,000 mL jug.",
+    "Mark the strip in 4 equal parts.",
+    "Write 250, 500, 750, 1,000 on the marks.",
+    "Pour water up to the 2nd mark: 500 mL."
+   ],
+   "visual": [
+    "Point to the 1,000 mL mark.",
+    "Count the spaces from the bottom: 4.",
+    "Count up the marks in 250s to the water: 250, 500."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Notes had no object; slide already shows the jug."
+ },
+ {
+  "id": 4600,
+  "set": {
+   "concrete": [
+    "Tape a paper strip up the side of a 1,000 mL jug.",
+    "Mark the strip in 5 equal parts.",
+    "Fold one part in half to find its middle.",
+    "Pour water to the same place as the slide."
+   ],
+   "visual": [
+    "Point to the 1,000 mL mark.",
+    "Count the spaces from the bottom: 5.",
+    "Point to the water, halfway between 2 marks."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave the You Do answer; marks are not labeled on the slide; slide shows the jug."
+ },
+ {
+  "id": 4602,
+  "set": {
+   "concrete": [
+    "Use a printed strip with 5 equal parts.",
+    "Write 1,000 mL above the strip.",
+    "Count the parts: 5."
+   ],
+   "visual": [
+    "Point to the 1,000 mL mark on the jug.",
+    "Count the spaces from the bottom: 5.",
+    "Draw a bar for 1,000 mL in 5 equal parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Gave the hidden answer 200; cutting 5 equal parts by hand; slide shows the jug."
+ },
+ {
+  "id": 4604,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again.",
+    "Open it: 4 equal parts.",
+    "Write 1,000 mL above the strip."
+   ],
+   "visual": [
+    "Draw a bar for 1,000 mL.",
+    "Split it into 4 equal parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave the hidden answer 250."
+ },
+ {
+  "id": 4605,
+  "set": {
+   "concrete": [
+    "Fill a jug to 1,000 mL.",
+    "Pour 300 mL into a glass.",
+    "Pour 200 mL into a cup.",
+    "Read the jug."
+   ],
+   "visual": [
+    "Draw a bar for 1,000.",
+    "Shade a part for 300.",
+    "Shade a part for 200.",
+    "Look at the part that is not shaded."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave the hidden answers 700 and 500."
+ },
+ {
+  "id": 4606,
+  "set": {
+   "concrete": [
+    "Use a 200 mL measuring cup with 10 equal parts.",
+    "Find what 1 mark is worth.",
+    "Fold a paper strip of 1 part in half.",
+    "Pour water to the same place as the slide."
+   ],
+   "visual": [
+    "Point to the 100 mL and 200 mL marks.",
+    "Count up the marks to the water.",
+    "Point to the water, halfway between 2 marks."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave the hidden answer; marks 60 and 80 are not labeled; slide shows the jug."
+ }
+]

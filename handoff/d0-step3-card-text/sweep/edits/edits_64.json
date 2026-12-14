@@ -1,0 +1,2461 @@
+[
+ {
+  "id": 9265,
+  "set": {
+   "concrete": [
+    "Build 81: 8 rods and 1 cube.",
+    "Break 1 rod into 10 cubes.",
+    "Take away 4 rods and 6 cubes.",
+    "Count what is left: 35."
+   ],
+   "visual": [
+    "Draw 81: 8 tens sticks and 1 dot.",
+    "Change 1 stick into 10 dots.",
+    "Cross out 4 sticks and 6 dots.",
+    "Count what is left: 35."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket aside; name the blocks for 81 - 46."
+ },
+ {
+  "id": 9268,
+  "set": {
+   "concrete": [
+    "Lay a QR 5 play bill.",
+    "Lay a 25 dh play coin next to it.",
+    "Say the total: QR 5 and 25 dh."
+   ],
+   "visual": [
+    "Point to the QR 5 bill on the slide.",
+    "Point to the 25 dh coin.",
+    "Say the total: QR 5 and 25 dh."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Notes for bills; slide already shows the bill and coin."
+ },
+ {
+  "id": 9269,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip.",
+    "Count the fifths that fill the whole."
+   ],
+   "visual": [
+    "Draw a bar in 5 parts.",
+    "Shade all the parts.",
+    "Count the shaded fifths."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check card gave away the hidden answer."
+ },
+ {
+  "id": 9270,
+  "set": {
+   "concrete": [
+    "Fold a strip into 8 parts. Shade all 8.",
+    "Cross out 2 parts.",
+    "Count the shaded parts left."
+   ],
+   "visual": [
+    "Draw a bar in 8 parts. Cross out 2.",
+    "Count the parts left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check card gave away the hidden answer."
+ },
+ {
+  "id": 9271,
+  "set": {
+   "concrete": [
+    "Take fourths strips.",
+    "Shade 8 fourths, 4 on each strip.",
+    "Count the full strips."
+   ],
+   "visual": [
+    "Draw bars in fourths.",
+    "Shade 8 parts, 4 in each bar.",
+    "Count the full bars."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check card gave away the hidden answer."
+ },
+ {
+  "id": 9272,
+  "set": {
+   "concrete": [
+    "Make 1 whole with 10 tenth pieces from the fraction strips.",
+    "Take away 3 tenth pieces.",
+    "Count what is left: 7 tenths."
+   ],
+   "visual": [
+    "Point to the bar of 10 tenths.",
+    "Point to the 3 crossed-out parts.",
+    "Count the parts not crossed out: 7 tenths."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "wording"
+  ],
+  "why": "No cutting a strip into tenths; slide already shows the crossed bar."
+ },
+ {
+  "id": 9273,
+  "set": {
+   "concrete": [
+    "Make 2 wholes with fifth pieces from the fraction strips: 10 fifths.",
+    "Take away 3 fifth pieces.",
+    "Count what is left: 7 fifths = 1 and 2 fifths."
+   ],
+   "visual": [
+    "Point to the 2 bars in fifths.",
+    "Point to the 3 crossed-out parts.",
+    "Count the parts not crossed out: 1 and 2 fifths."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "No cutting strips into fifths; slide already shows the crossed bars."
+ },
+ {
+  "id": 9274,
+  "set": {
+   "concrete": [
+    "Take 2 whole strips. Cut each into 8 eighths: 16 eighths.",
+    "Take away 10 eighths.",
+    "Count what is left: 6 eighths."
+   ],
+   "visual": [
+    "Point to the 2 bars in eighths.",
+    "Point to the 10 crossed-out parts.",
+    "Count the parts not crossed out: 6 eighths."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the crossed bars; repeated words."
+ },
+ {
+  "id": 9275,
+  "set": {
+   "concrete": [
+    "Take 1 whole strip. Cut it into 8 eighths.",
+    "Take away 5 eighths.",
+    "Count what is left: 3 eighths."
+   ],
+   "visual": [
+    "Point to the bar in eighths.",
+    "Point to the 5 crossed-out parts.",
+    "Count the parts not crossed out: 3 eighths."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the crossed bar; repeated words."
+ },
+ {
+  "id": 9276,
+  "set": {
+   "visual": [
+    "Point to the 3 bars in thirds.",
+    "Point to the 5 crossed-out parts.",
+    "Count the parts not crossed out: 4 thirds = 1 and 1 third."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 crossed bars."
+ },
+ {
+  "id": 9277,
+  "set": {
+   "concrete": [
+    "Make 3 wholes with fifth pieces from the fraction strips.",
+    "Take away 2 fifth pieces.",
+    "Count the fifth pieces left.",
+    "Compare with Huan's 1 fifth."
+   ],
+   "visual": [
+    "Draw 3 bars in fifths.",
+    "Cross out 2 parts from the end.",
+    "Count the parts left. Compare with Huan's 1 fifth."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "No cutting strips into fifths; card also shows on an Extra Practice slide."
+ },
+ {
+  "id": 9278,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 1 to 2. A student walks to 2.",
+    "Put a counter on 2 on your desk number line, 1 to 2 in eighths.",
+    "Move it back to 1 and 5 eighths. Count the jumps.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to 2 on the slide number line.",
+    "Point to 1 and 5 eighths.",
+    "Count the orange jumps between them."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture",
+   "math"
+  ],
+  "why": "Floor line format; slide shows the line and jumps; card also shows on an Extra Practice slide."
+ },
+ {
+  "id": 9279,
+  "set": {
+   "concrete": [
+    "Take 1 whole strip. Cut it into 3 thirds.",
+    "Take away 2 thirds.",
+    "Count the thirds left."
+   ],
+   "visual": [
+    "Point to the bar in thirds.",
+    "Point to the 2 crossed-out parts.",
+    "Count the parts not crossed out."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do card gave away the answer; slide already shows the crossed bar."
+ },
+ {
+  "id": 9280,
+  "set": {
+   "concrete": [
+    "Take 2 whole strips. Cut each into 3 thirds.",
+    "Take away 2 thirds.",
+    "Count the thirds left."
+   ],
+   "visual": [
+    "Point to the 2 bars in thirds.",
+    "Point to the 2 crossed-out parts.",
+    "Count the parts not crossed out."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do card gave away the answer; slide already shows the crossed bars."
+ },
+ {
+  "id": 9281,
+  "set": {
+   "concrete": [
+    "Make 4 wholes with seventh pieces from the fraction strips.",
+    "Take away 5 seventh pieces.",
+    "Count the seventh pieces left."
+   ],
+   "visual": [
+    "Draw 4 bars in sevenths.",
+    "Cross out 5 parts from the end.",
+    "Count the parts left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "You Do card gave away the answer; no cutting strips into sevenths."
+ },
+ {
+  "id": 9282,
+  "set": {
+   "concrete": [
+    "Make 4 wholes with fourth pieces. They are the 4 liters.",
+    "Take away 3 fourth pieces for the first jug.",
+    "Take away 3 more for each of the other 2 jugs.",
+    "Count the fourth pieces left."
+   ],
+   "visual": [
+    "Point to the 4 bars in fourths: 4 liters.",
+    "Draw the 4 bars. Cross out 3 fourths, 3 times.",
+    "Count the parts left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture"
+  ],
+  "why": "Gave away the answer; bracket aside; slide already shows the 4 bars."
+ },
+ {
+  "id": 9283,
+  "set": {
+   "concrete": [
+    "Take 2 whole strips. Cut each into 8 eighths.",
+    "Take away 5 eighths.",
+    "Count the eighths left."
+   ],
+   "visual": [
+    "Point to the 2 bars in eighths.",
+    "Cross out 5 parts from the end on your sheet.",
+    "Count the parts left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit card gave away the answer; slide already shows the 2 bars."
+ },
+ {
+  "id": 9284,
+  "set": {
+   "concrete": [
+    "Make 2 wholes with seventh pieces from the fraction strips.",
+    "Take away 5 seventh pieces.",
+    "Count the seventh pieces left."
+   ],
+   "visual": [
+    "Point to the 2 bars in sevenths.",
+    "Point to the 5 crossed-out parts.",
+    "Count the parts not crossed out."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Gave away the hidden answer; no cutting into sevenths; slide shows the crossed bars."
+ },
+ {
+  "id": 9285,
+  "set": {
+   "concrete": [
+    "Make 3 wholes with fifth pieces from the fraction strips.",
+    "Take away 8 fifth pieces.",
+    "Count the fifth pieces left."
+   ],
+   "visual": [
+    "Point to the 3 bars in fifths.",
+    "Point to the 8 crossed-out parts.",
+    "Count the parts not crossed out."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Gave away the hidden answer; no cutting into fifths; slide shows the crossed bars."
+ },
+ {
+  "id": 9286,
+  "set": {
+   "concrete": [
+    "Make 4 paper pies. Cut 1 pie into 8 slices.",
+    "Give away 5 slices.",
+    "Count the whole pies and the slices left."
+   ],
+   "visual": [
+    "Point to the 4 pies in 8 slices.",
+    "Point to 5 slices on one pie.",
+    "Count the whole pies and the slices left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the hidden answer; slide already shows the 4 pies."
+ },
+ {
+  "id": 9287,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 3 to 4 in eighths.",
+    "Put a counter on 4. Move it back to 3 and 3 eighths.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 9288,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 2 to 3 in tenths.",
+    "Put a counter on 3. Move it back to 2 and 3 tenths.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 9292,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Shade a square 5 squares long on grid paper.",
+    "Write 5 cm on each side.",
+    "Count on in 5s around it: 5, 10, 15, 20."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 5,
+     "rows": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Geoboard did not match the straws; grid size not from the problem."
+ },
+ {
+  "id": 9294,
+  "set": {
+   "concrete": [
+    "Take 1 hundred flat.",
+    "Lay ten rods on it until it is covered.",
+    "Count the rods."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check card gave away the hidden answer."
+ },
+ {
+  "id": 9295,
+  "set": {
+   "concrete": [
+    "Draw an H T O chart on paper.",
+    "Put a counter in each column.",
+    "Put your finger on the column we start with."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Color the column we start with.",
+    "Draw an arrow to show which way we work."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "Tools used numbers from another problem; card gave away the answer."
+ },
+ {
+  "id": 9296,
+  "set": {
+   "visual": [
+    "Point to the counters for 435 in the chart.",
+    "Cross out 1 ten. Draw 10 more ones.",
+    "Cross out 1 hundred. Draw 10 more tens.",
+    "Cross out 268. Count what is left."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 435 counters."
+ },
+ {
+  "id": 9301,
+  "set": {
+   "visual": [
+    "Point to Tiny's answer on the slide: 221.",
+    "Draw 221 and 234 with base 10 sticks and dots.",
+    "Put them together. Count: 455, not 413."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 221,
+     "b": 234,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was not a picture step and the tool did not match."
+ },
+ {
+  "id": 9302,
+  "set": {
+   "concrete": [
+    "Build 417: 4 flats, 1 rod and 7 cubes.",
+    "Build 415 next to it: 4 flats, 1 rod and 5 cubes.",
+    "Put them together. Exchange 10 cubes for 1 rod.",
+    "Count the flats: 8. The missing digit is 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 417,
+     "b": 415,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the empty box in the hundreds.",
+    "Draw 417 and 415 with base 10 squares, sticks and dots.",
+    "Put them together. Count the hundred squares."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "picture"
+  ],
+  "why": "Column tool did not match the blocks; visual was not a picture step."
+ },
+ {
+  "id": 9305,
+  "set": {
+   "visual": [
+    "Point to the counters for 654 in the chart.",
+    "Cross out 1 ten. Draw 10 more ones.",
+    "Cross out 1 hundred. Draw 10 more tens.",
+    "Cross out 178. Count what is left."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 654 counters."
+ },
+ {
+  "id": 9307,
+  "set": {
+   "concrete": [
+    "Build 900 with 9 flats. It is the juice in ml.",
+    "Build 258 two times: 2 flats, 5 rods and 8 cubes each.",
+    "Take both 258s away from 900. Exchange when you need to.",
+    "Count the blocks left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 900,
+     "b": 516,
+     "op": "-",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Gave away the answer; bracket aside; 258 ml cannot be poured exactly; tool did not match."
+ },
+ {
+  "id": 9312,
+  "set": {
+   "visual": [
+    "Draw the answer and the bottom number with base 10 sticks and dots.",
+    "Put them together.",
+    "The same as the top number: True."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was not a picture step."
+ },
+ {
+  "id": 9313,
+  "set": {
+   "concrete": [
+    "Make 6 cube sticks of 8 cubes.",
+    "Count 5 sticks: 40. 1 more stick: 48."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "48 loose counters; use cube sticks."
+ },
+ {
+  "id": 9314,
+  "set": {
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Count in 5s from 12 to the long hand: 45.",
+    "Point to the short hand: just before 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual was counting talk, not the slide clock."
+ },
+ {
+  "id": 9315,
+  "set": {
+   "concrete": [
+    "Lay a QR 10 and a QR 5 play bill.",
+    "Lay a 50 dh and a 25 dh play coin.",
+    "Count the bills: QR 15. Count the coins: 75 dh."
+   ],
+   "visual": [
+    "Point to the 2 bills on the slide.",
+    "Point to the 2 coins.",
+    "Say the total: QR 15 and 75 dh."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Notes for bills; slide already shows the money."
+ },
+ {
+  "id": 9317,
+  "set": {
+   "concrete": [
+    "Make only 753 with place value counters on a H T O chart.",
+    "Take away 242: cross out counters in each place, ones first.",
+    "Count the counters left."
+   ],
+   "visual": [
+    "Draw 753 as place value counters in a H T O chart.",
+    "Cross out 242, one column at a time.",
+    "Count the counters left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Check card gave away the answer; visual was not a picture step."
+ },
+ {
+  "id": 9318,
+  "set": {
+   "concrete": [
+    "Make 4,562 with place value counters.",
+    "Point to the hundreds column.",
+    "Count the 100 counters."
+   ],
+   "visual": [
+    "Write 4,562 in a Th H T O chart.",
+    "Circle the digit under H."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "wrong word for circle; Check card gave away the answer."
+ },
+ {
+  "id": 9319,
+  "set": {
+   "concrete": [
+    "Take 8 counters. Take away 3.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check card gave away the answer."
+ },
+ {
+  "id": 9320,
+  "set": {
+   "visual": [
+    "Point to the counters for 7,438 in the chart.",
+    "Point to the crossed-out counters: 7,206.",
+    "Count the counters not crossed out: 232."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the counters crossed out; visual was not a picture step."
+ },
+ {
+  "id": 9321,
+  "set": {
+   "visual": [
+    "Draw 5,647 as place value counters in a Th H T O chart.",
+    "Cross out 2,406, one column at a time.",
+    "Count the counters left: 3,241."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was column writing, not a picture step."
+ },
+ {
+  "id": 9322,
+  "set": {
+   "concrete": [
+    "Make 8,850 with place value counters: Ali's steps.",
+    "Take away 4,810: Huda's steps.",
+    "Count the counters left: 4,040."
+   ],
+   "visual": [
+    "Point to Ali's bar and Huda's bar.",
+    "Point to the ? part: the gap.",
+    "Write the gap in the ? part: 4,040."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "picture"
+  ],
+  "why": "Bracket aside; loose cubes for 4-digit numbers; slide already shows the bars."
+ },
+ {
+  "id": 9323,
+  "set": {
+   "visual": [
+    "Point to the counters for 2,154 in the chart.",
+    "Point to the crossed-out counters: 1,021.",
+    "Count the counters not crossed out: 1,133."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the counters crossed out; visual was not a picture step."
+ },
+ {
+  "id": 9324,
+  "set": {
+   "visual": [
+    "Draw 2,815 as place value counters in a Th H T O chart.",
+    "Cross out 514, one column at a time.",
+    "Count the counters left: 2,301."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was column writing, not a picture step."
+ },
+ {
+  "id": 9325,
+  "set": {
+   "visual": [
+    "Draw 6,293 as place value counters in a Th H T O chart.",
+    "Cross out 190, one column at a time.",
+    "Count the counters left: 6,103."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was column writing, not a picture step."
+ },
+ {
+  "id": 9326,
+  "set": {
+   "concrete": [
+    "Make 3,658 with place value counters: all the tickets.",
+    "Take away the 3,443 home tickets.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to 3,658 at the top of the model.",
+    "Point to 3,443 and the empty circle.",
+    "Find the empty part: whole take away part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Card also shows on an Extra Practice slide; slide already shows the model."
+ },
+ {
+  "id": 9327,
+  "set": {
+   "concrete": [
+    "Make only 9,316 with place value counters on a Th H T O chart.",
+    "Take away 7,205: cross out counters in each place, ones first.",
+    "Count the counters left."
+   ],
+   "visual": [
+    "Draw 9,316 as place value counters in a Th H T O chart.",
+    "Cross out 7,205, one column at a time.",
+    "Count the counters left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "You Do card gave away the answer; visual was not a picture step."
+ },
+ {
+  "id": 9328,
+  "set": {
+   "concrete": [
+    "Make only 4,927 with place value counters on a Th H T O chart.",
+    "Take away 315: cross out counters in each place, ones first.",
+    "Count the counters left.",
+    "315 has no thousands: the 5 goes under the 7 ones."
+   ],
+   "visual": [
+    "Draw 4,927 as place value counters in a Th H T O chart.",
+    "Cross out 315, one column at a time.",
+    "Count the counters left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "You Do card gave away the answer; visual was not a picture step."
+ },
+ {
+  "id": 9329,
+  "set": {
+   "concrete": [
+    "Make only 8,061 with place value counters on a Th H T O chart.",
+    "Take away 3,060: cross out counters in each place, ones first.",
+    "Count the counters left.",
+    "0 take away 0 is 0: write the 0 to hold the place."
+   ],
+   "visual": [
+    "Draw 8,061 as place value counters in a Th H T O chart.",
+    "Cross out 3,060, one column at a time.",
+    "Count the counters left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "You Do card gave away the answer; visual was not a picture step."
+ },
+ {
+  "id": 9330,
+  "set": {
+   "concrete": [
+    "Make Huda's 1,353 with place value counters.",
+    "Make a second 1,353. Take away 2 hundreds and 3 tens: Ali's points.",
+    "Put both sets together. Count them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do card gave away the answers."
+ },
+ {
+  "id": 9331,
+  "set": {
+   "concrete": [
+    "Make only 5,624 with place value counters on a Th H T O chart.",
+    "Take away 2,301: cross out counters in each place, ones first.",
+    "Count the counters left."
+   ],
+   "visual": [
+    "Draw 5,624 as place value counters in a Th H T O chart.",
+    "Cross out 2,301, one column at a time.",
+    "Count the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One-line concrete; visual was not a picture step."
+ },
+ {
+  "id": 9332,
+  "set": {
+   "concrete": [
+    "Make only 7,405 with place value counters on a Th H T O chart.",
+    "Take away 404: cross out counters in each place, ones first.",
+    "Count the counters left.",
+    "404 has no thousands: the 4 goes under the 5 ones."
+   ],
+   "visual": [
+    "Draw 7,405 as place value counters in a Th H T O chart.",
+    "Cross out 404, one column at a time.",
+    "Count the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One-line concrete; visual was not a picture step."
+ },
+ {
+  "id": 9333,
+  "set": {
+   "concrete": [
+    "Make only 3,412 with place value counters on a Th H T O chart.",
+    "Take away 1,201: cross out counters in each place, ones first.",
+    "Count the counters left."
+   ],
+   "visual": [
+    "Point to the counters for 3,412 in the chart.",
+    "Point to the crossed-out counters: 1,201.",
+    "Count the counters not crossed out."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Gave away the hidden answer; slide already shows the counters crossed out."
+ },
+ {
+  "id": 9334,
+  "set": {
+   "concrete": [
+    "Make 5,400 with place value counters.",
+    "Take away 3,400. Count what is left.",
+    "Do the same for each card."
+   ],
+   "visual": [
+    "Draw the first number of each card as counters in a Th H T O chart.",
+    "Cross out the second number.",
+    "Circle every card with 2,000 left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "steps"
+  ],
+  "why": "Gave away an answer; wrong word for circle; visual was not a picture step."
+ },
+ {
+  "id": 9335,
+  "set": {
+   "concrete": [
+    "Make 3,749 with place value counters: all the pencils.",
+    "Take away the 1,642 blue pencils.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to 3,749 at the top of the model.",
+    "Point to 1,642 and the empty circle.",
+    "Find the empty part: whole take away part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the hidden answer; slide already shows the model."
+ },
+ {
+  "id": 9336,
+  "set": {
+   "concrete": [
+    "Make only 7,585 with place value counters on a Th H T O chart.",
+    "Take away 316: cross out counters in each place, ones first.",
+    "Count the counters left.",
+    "Aisha put 316 on the left: the 6 must go under the 5 ones."
+   ],
+   "visual": [
+    "Draw 7,585 as place value counters in a Th H T O chart.",
+    "Cross out 316, one column at a time.",
+    "Count the counters left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Gave away the hidden answer; visual was not a picture step."
+ },
+ {
+  "id": 9337,
+  "set": {
+   "concrete": [
+    "Take a printed 9 by 6 dot array.",
+    "Count in 6s down the rows: 6, 12, 18, 24, 30, 36, 42, 48, 54."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "54 loose counters; use a printed array."
+ },
+ {
+  "id": 9338,
+  "set": {
+   "concrete": [
+    "Lay 2 QR 1 play bills.",
+    "Lay a 50 dh and a 10 dh play coin.",
+    "Count the bills: QR 2. Count on the coins: 50, 60 dh."
+   ],
+   "visual": [
+    "Point to the 2 QR 1 bills on the slide.",
+    "Point to the 50 dh and 10 dh coins.",
+    "Say the total: QR 2 and 60 dh."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1
+     ],
+     "coins": [
+      50,
+      10
+     ],
+     "grade": 3
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Notes for bills; number line tool did not match; slide shows the money."
+ },
+ {
+  "id": 9340,
+  "set": {
+   "visual": [
+    "Draw a place value chart. Draw dots for both numbers.",
+    "Circle 10 dots in a column. Move 1 dot to the next column.",
+    "Read: 923."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 648,
+     "b": 275,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "wrong word for circle; tool showed only the total."
+ },
+ {
+  "id": 9341,
+  "set": {
+   "concrete": [
+    "Build 57 with place value counters.",
+    "Take away 28, ones first.",
+    "7 ones take away 8? Not enough. Exchange 1 ten for 10 ones.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 57 as dots on an H T O chart.",
+    "Cross out the dots you take away. Need more? Cross out 1 dot and draw 10 in the next column right.",
+    "Read what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check card gave away the answer."
+ },
+ {
+  "id": 9342,
+  "set": {
+   "concrete": [
+    "Take a ten rod.",
+    "Lay cubes beside it until they match.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Draw a ten rod.",
+    "Draw one dot for each cube beside it.",
+    "Count the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Check card gave away the answer; wrong word for circle; tool did not match."
+ },
+ {
+  "id": 9343,
+  "set": {
+   "concrete": [
+    "Take a hundred flat.",
+    "Lay ten rods on it until it is covered.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw a hundred square.",
+    "Draw lines to split it into ten rods.",
+    "Count the rods."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Check card gave away the answer; wrong word for circle; tool did not match."
+ },
+ {
+  "id": 9344,
+  "set": {
+   "visual": [
+    "Point to the crossed-out hundred.",
+    "Point to the 10 new tens in the dashed box.",
+    "Cover 1 hundred, 8 tens and 2 ones.",
+    "Count what is left: 272."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the counters and the exchange."
+ },
+ {
+  "id": 9347,
+  "set": {
+   "concrete": [
+    "Build 346 with place value counters.",
+    "Take away 125, ones first.",
+    "Every top digit is big enough: no exchange.",
+    "Count what is left: 221."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Double period typo."
+ },
+ {
+  "id": 9349,
+  "set": {
+   "concrete": [
+    "Build 364 with place value counters.",
+    "Take away 2 ones from 4 ones.",
+    "8 tens from 6 tens? Not enough. Exchange 1 hundred for 10 tens.",
+    "Take away 8 tens. Count what is left: 282."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 364
+    }
+   ],
+   "visual": [
+    "Draw 364 as dots on an H T O chart.",
+    "Cross out 2 ones. Change 1 hundred dot into 10 tens dots.",
+    "Cross out 8 tens. Count the dots left: 282, not 382."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 364
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Column tool did not match counters; visual was column writing."
+ },
+ {
+  "id": 9351,
+  "set": {
+   "concrete": [
+    "Build 476 with place value counters.",
+    "Take away 158, ones first.",
+    "6 ones take away 8? Not enough. Exchange 1 ten for 10 ones.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 476 as dots on an H T O chart.",
+    "Cross out the dots you take away. Need more? Cross out 1 dot and draw 10 in the next column right.",
+    "Read what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 9352,
+  "set": {
+   "concrete": [
+    "Build 629 with place value counters.",
+    "Take away 472, ones first.",
+    "2 tens take away 7? Not enough. Exchange 1 hundred for 10 tens.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 629 as dots on an H T O chart.",
+    "Cross out the dots you take away. Need more? Cross out 1 dot and draw 10 in the next column right.",
+    "Read what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 9353,
+  "set": {
+   "concrete": [
+    "Build 835 with place value counters.",
+    "Take away 416, ones first.",
+    "5 ones take away 6? Not enough. Exchange 1 ten for 10 ones.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 835 as dots on an H T O chart.",
+    "Cross out the dots you take away. Need more? Cross out 1 dot and draw 10 in the next column right.",
+    "Read what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 9354,
+  "set": {
+   "concrete": [
+    "Build 527 with place value counters.",
+    "Take away 62, ones first.",
+    "2 tens take away 6? Not enough. Exchange 1 hundred for 10 tens.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 527 as dots on an H T O chart.",
+    "Cross out the dots you take away. Need more? Cross out 1 dot and draw 10 in the next column right.",
+    "Read what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 9356,
+  "set": {
+   "concrete": [
+    "Build 361 with place value counters.",
+    "Take away 255, ones first.",
+    "1 one take away 5? Not enough. Exchange 1 ten for 10 ones.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 361 as dots on an H T O chart.",
+    "Cross out the dots you take away. Need more? Cross out 1 dot and draw 10 in the next column right.",
+    "Read what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 9358,
+  "set": {
+   "concrete": [
+    "Build 467 with place value counters.",
+    "Take away 148, ones first.",
+    "7 ones take away 8? Not enough. Exchange 1 ten for 10 ones.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 467 as dots on an H T O chart.",
+    "Cross out the dots you take away. Need more? Cross out 1 dot and draw 10 in the next column right.",
+    "Read what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 9359,
+  "set": {
+   "concrete": [
+    "Build 436 with place value counters.",
+    "Take away 218, ones first.",
+    "6 ones take away 8? Not enough. Exchange 1 ten for 10 ones.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 436 as dots on an H T O chart.",
+    "Cross out the dots you take away. Need more? Cross out 1 dot and draw 10 in the next column right.",
+    "Read what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 9355,
+  "set": {
+   "concrete": [
+    "Build 852 with place value counters. They are the eggs.",
+    "Take away 226 for Monday. Exchange when you need to.",
+    "Take away 315 for Tuesday.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 852
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Gave away the answer; 852 loose counters; tool did not match."
+ },
+ {
+  "id": 9357,
+  "set": {
+   "concrete": [
+    "Take a hundred flat.",
+    "Lay ten rods on it until it is covered.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw a hundred square.",
+    "Draw lines to split it into ten rods.",
+    "Count the rods."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit card gave away the answer."
+ },
+ {
+  "id": 9360,
+  "set": {
+   "concrete": [
+    "Build 318 with base 10 blocks.",
+    "Build 544 next to it.",
+    "Put them together. Exchange 10 cubes for 1 rod.",
+    "Count the flats."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 318,
+     "b": 544,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the empty box in the hundreds.",
+    "Draw 318 and 544 with base 10 squares, sticks and dots.",
+    "Put them together. Count the hundred squares."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 318,
+     "b": 544,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Gave away the hidden answer; column tool showed it; visual was not a picture step."
+ },
+ {
+  "id": 9361,
+  "set": {
+   "concrete": [
+    "Put down 2 QR 10 play bills.",
+    "Exchange 1 QR 10 bill for 10 QR 1 bills.",
+    "Take away QR 7. Count what is left."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Notes for bills."
+ },
+ {
+  "id": 9365,
+  "set": {
+   "concrete": [
+    "Color 3 parts of a sevenths strip.",
+    "Color 2 more parts.",
+    "Count the colored parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check card gave away the answer."
+ },
+ {
+  "id": 9366,
+  "set": {
+   "concrete": [
+    "Put 4 counters in a row.",
+    "Cover 3 with a card.",
+    "Count the ones you see."
+   ],
+   "visual": [
+    "Point to the bar of 4 parts.",
+    "Point to the 3 crossed-out parts.",
+    "Count the parts not crossed out."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check card gave away the answer; slide already shows the bar."
+ },
+ {
+  "id": 9367,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip.",
+    "Color 3 parts.",
+    "Say how many parts are colored and how many parts in all."
+   ],
+   "visual": [
+    "Point to the fraction 3 over 5 on the slide.",
+    "Draw a bar of 5 parts. Shade 3.",
+    "Circle the number that tells the shaded parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "One-line concrete; quote marks in step."
+ },
+ {
+  "id": 9368,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 8 equal parts.",
+    "Color 7 parts.",
+    "Cross out 1 colored part.",
+    "Count what is left: 6 eighths."
+   ],
+   "visual": [
+    "Point to the bar of 8 parts.",
+    "Point to the 7 yellow parts.",
+    "Point to the 1 crossed-out part.",
+    "Count the yellow parts left: 6 eighths."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Grammar fix; slide already shows the bar."
+ },
+ {
+  "id": 9369,
+  "set": {
+   "visual": [
+    "Point to the 7 yellow parts and the 3 blue parts.",
+    "Point to the arrow between them.",
+    "Count the parts under the arrow: 4 eighths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 2 bars."
+ },
+ {
+  "id": 9370,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 2. A student walks to 7 sixths.",
+    "Put a counter on 7 sixths on your desk number line, 0 to 2.",
+    "Move it back 5 jumps of 1 sixth: 2 sixths.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to the blue dot at 7 sixths.",
+    "Count the 5 orange jumps back.",
+    "Point to where the last jump lands: 2 sixths."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture"
+  ],
+  "why": "Floor line format; slide already shows the line and jumps."
+ },
+ {
+  "id": 9371,
+  "set": {
+   "visual": [
+    "Point to the bar of 5 parts.",
+    "Point to the 2 crossed-out parts.",
+    "Count the yellow parts not crossed out: 2 fifths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the crossed bar."
+ },
+ {
+  "id": 9372,
+  "set": {
+   "visual": [
+    "Point to the 9 yellow parts and the 3 blue parts.",
+    "Point to the arrow between them.",
+    "Count the parts under the arrow: 6 tenths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 2 bars."
+ },
+ {
+  "id": 9373,
+  "set": {
+   "concrete": [
+    "Color 5 parts of a ninths strip.",
+    "Cover 1 part.",
+    "Count the colored parts left."
+   ],
+   "visual": [
+    "Point to 5 ninths at the top of the model.",
+    "Point to 1 ninth and the empty circle.",
+    "Draw a bar of 9 parts. Shade 5. Cross out 1."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Card also shows on an Extra Practice slide; slide already shows the model."
+ },
+ {
+  "id": 9374,
+  "set": {
+   "concrete": [
+    "Color 7 parts of a tenths strip.",
+    "Cross out 4.",
+    "Count the parts left. They are still tenths."
+   ],
+   "visual": [
+    "Draw a bar of 10 parts. Shade 7.",
+    "Cross out 4.",
+    "Count the parts left. Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card also shows on an Extra Practice slide; gave away the answer."
+ },
+ {
+  "id": 9375,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip.",
+    "Color 4 parts. Cross out 1 colored part.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the bar of 5 parts.",
+    "Point to the 1 crossed-out part.",
+    "Count the yellow parts not crossed out."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do card gave away the answer; slide already shows the crossed bar."
+ },
+ {
+  "id": 9377,
+  "set": {
+   "concrete": [
+    "Take a printed ninths strip. Color 8 parts.",
+    "Cross out 3 colored parts.",
+    "Count the parts left. Say what size the parts are."
+   ],
+   "visual": [
+    "Draw a bar of 9 parts. Shade 8.",
+    "Cross out 3.",
+    "Write the parts left as a fraction."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do card gave away the answer."
+ },
+ {
+  "id": 9378,
+  "set": {
+   "concrete": [
+    "Put 12 counters. They are the 12 people.",
+    "Take away 7 counters for the adults.",
+    "Take away 2 counters for the children with glasses.",
+    "Count the counters left."
+   ],
+   "visual": [
+    "Draw a bar of 12 parts.",
+    "Color 7 parts for adults and 2 parts for glasses.",
+    "Count the parts not colored."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do card gave away the answers."
+ },
+ {
+  "id": 9379,
+  "set": {
+   "concrete": [
+    "Take 2 printed sixths strips. Color 11 parts.",
+    "Cross out 5 colored parts.",
+    "Count the parts left. Check if they fill 1 whole strip."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit card gave away the answer."
+ },
+ {
+  "id": 9380,
+  "set": {
+   "concrete": [
+    "Take a printed ninths strip.",
+    "Color 7 parts.",
+    "Cross out 5. Count the parts left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit card gave away the answer."
+ },
+ {
+  "id": 9381,
+  "set": {
+   "concrete": [
+    "Take the printed ninths strip.",
+    "Color 7 parts. Cross out 4 colored parts.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the bar of 9 parts on the slide.",
+    "Shade 7. Cross out 4.",
+    "Count the shaded parts not crossed out."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the hidden answer; slide already shows the bar."
+ },
+ {
+  "id": 9382,
+  "set": {
+   "concrete": [
+    "Make 2 cube towers: 9 cubes and 4 cubes.",
+    "Stand them side by side.",
+    "Count how many more."
+   ],
+   "visual": [
+    "Point to the 9 yellow parts and the 4 blue parts.",
+    "Count the parts under the arrow.",
+    "Cross out choices that are not tenths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the hidden answer; slide already shows the 2 bars."
+ },
+ {
+  "id": 9383,
+  "set": {
+   "concrete": [
+    "Put a counter on 13 eighths on your desk number line, 0 to 2.",
+    "Move it back 6 jumps of 1 eighth.",
+    "Read where it lands."
+   ],
+   "visual": [
+    "Point to the blue dot at 13 eighths.",
+    "Count the 6 orange jumps back.",
+    "Point to where the last jump lands."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the hidden answer; slide already shows the line and jumps."
+ },
+ {
+  "id": 9384,
+  "set": {
+   "concrete": [
+    "Color 10 parts of a printed elevenths strip.",
+    "Cover parts until 7 are left. Count the covered parts.",
+    "Lay 4 printed fourths strips. Color 15 parts.",
+    "Cover parts until 2 whole strips are left. Count the covered parts."
+   ],
+   "visual": [
+    "Draw a bar of 11 parts. Shade 10.",
+    "Cross out parts until 7 are left.",
+    "Draw 4 bars of 4 parts. Shade 15.",
+    "Cross out parts until 2 whole bars are left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the hidden answers; question in a step."
+ },
+ {
+  "id": 9386,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "2,346"
+    },
+    {
+     "k": "pvchart",
+     "digits": "1,528"
+    }
+   ],
+   "visual": [
+    "Draw a place value chart. Draw dots for both numbers.",
+    "Circle 10 dots in a column. Move 1 dot to the next column.",
+    "Read: 3,874."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "2,346"
+    },
+    {
+     "k": "pvchart",
+     "digits": "1,528"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Base 10 tool did not match place value counters; wrong word for circle."
+ },
+ {
+  "id": 9387,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 7,
+     "shaded": 4
+    },
+    {
+     "k": "fractionbar",
+     "den": 9,
+     "shaded": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed only the sevenths bar."
+ },
+ {
+  "id": 9388,
+  "set": {
+   "concrete": [
+    "Take a play clock. Set it to 3:00.",
+    "Move the minute hand from 12 to 6.",
+    "Count in 5s as it moves: 30."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One-line concrete."
+ },
+ {
+  "id": 9389,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade 3 parts.",
+    "Count all the parts. Count the shaded parts."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count all the parts.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check card gave away the answer; slide already shows the bar."
+ },
+ {
+  "id": 9390,
+  "set": {
+   "concrete": [
+    "Take a ten rod.",
+    "Lay cubes beside it until they match.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Draw a ten rod.",
+    "Draw one dot for each cube beside it.",
+    "Count the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Check card gave away the answer; wrong word for circle; tool did not match."
+ },
+ {
+  "id": 9391,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 0 to 1 with 10 equal jumps.",
+    "Put a counter on 0. Move it 1 jump.",
+    "Count the jumps from 0 to 1."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Count the intervals from 0 to 1.",
+    "Point to one interval."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check card gave away the answer; slide already shows the line."
+ },
+ {
+  "id": 9392,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip. Shade 1.",
+    "Each part is 1 tenth.",
+    "Write 0 ones, then the point, then 1: 0.1."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar fix: 1 tenth."
+ },
+ {
+  "id": 9394,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line, 0 to 1 in tenths.",
+    "Move it to the arrow: 3 jumps.",
+    "3 tenths: 0.3."
+   ],
+   "visual": [
+    "Point to the arrow on the slide line.",
+    "Count the jumps from 0 to the arrow: 3.",
+    "Say 3 tenths: 0.3."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture"
+  ],
+  "why": "Not the first number-line card; slide already shows the line."
+ },
+ {
+  "id": 9395,
+  "set": {
+   "visual": [
+    "Point to the 4 tenths counters in the chart.",
+    "Point to the empty ones column: 0 ones.",
+    "Read: 0.4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the counters in the chart."
+ },
+ {
+  "id": 9397,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade all 10 parts.",
+    "Look at how much of the strip is shaded."
+   ],
+   "visual": [
+    "Point to the 10 tenths counters in the chart.",
+    "Exchange 10 tenths for 1 one on your own O t chart.",
+    "Write the number you have now."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "digits": "1.0",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Card also shows on an Extra Practice slide; slide shows the chart."
+ },
+ {
+  "id": 9398,
+  "set": {
+   "visual": [
+    "Point to 0, 0.5 and 1 on the slide line.",
+    "Count 7 marks from 0. Draw an arrow.",
+    "Count 2 marks from 0. Draw an arrow."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": "ends",
+     "marks": []
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": "ends",
+     "marks": []
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the line; card also shows on an Extra Practice slide."
+ },
+ {
+  "id": 9399,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade the same parts as the slide bar.",
+    "Count the shaded tenths. Write it with a point."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the shaded parts.",
+    "Draw an O t chart. Write the digits for the shaded part."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "digits": "0.5",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "You Do card gave away the answer; slide shows the bar."
+ },
+ {
+  "id": 9400,
+  "set": {
+   "concrete": [
+    "Take a printed tenths strip.",
+    "Shade 2 parts.",
+    "Write the shaded part with a point."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      10
+     ],
+     "shade": {
+      "10": 2
+     }
+    }
+   ],
+   "visual": [
+    "Draw an O t chart.",
+    "Write 2 tenths in the chart.",
+    "Read the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "digits": "0.2",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Gave away the answer; no folding into 10; tools did not match."
+ },
+ {
+  "id": 9401,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade one part for each counter on the slide.",
+    "Count the shaded tenths. Write it with a point."
+   ],
+   "visual": [
+    "Point to the tenths counters in the chart.",
+    "Count the counters.",
+    "Write the number with a point and in words."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "digits": "0.7",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "You Do card gave away the answer; slide shows the counters."
+ },
+ {
+  "id": 9402,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 0 to 1 in tenths.",
+    "Count the jumps from 0 to each empty box."
+   ],
+   "visual": [
+    "Point to the 2 empty boxes on the slide line.",
+    "Count the jumps from 0 to each box.",
+    "Write the decimal in each box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do card gave away the answer; slide already shows the line."
+ },
+ {
+  "id": 9403,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip. Shade 7.",
+    "Each part is 1 tenth.",
+    "Write the shaded part as a fraction and with a point."
+   ],
+   "visual": [
+    "Draw an O t chart.",
+    "Write the digits for 7 tenths in the chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "digits": "0.7",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit card gave away the answer."
+ },
+ {
+  "id": 9404,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line, 0 to 1 in tenths.",
+    "Move it to the arrow. Count the jumps.",
+    "Write the tenths with a point."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 0.6,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the arrow on the slide line.",
+    "Count the jumps from 0 to the arrow.",
+    "Write the tenths with a point."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 0.6,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; slide shows the line; tool showed the answer."
+ },
+ {
+  "id": 9405,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip. Shade 3.",
+    "Each part is 1 tenth.",
+    "Find the card that shows 3 tenths with a point."
+   ],
+   "visual": [
+    "Draw an O t chart. Write 3 tenths in it.",
+    "Compare the chart with each card."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "digits": "0.3",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 9406,
+  "set": {
+   "concrete": [
+    "Take a printed tenths strip. Shade 5 parts.",
+    "Hold each card next to the strip.",
+    "Keep the cards that show 5 tenths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      10
+     ],
+     "shade": {
+      "10": 5
+     }
+    }
+   ],
+   "visual": [
+    "Draw a tenths strip. Shade 5 parts.",
+    "Write each card under the strip.",
+    "Circle the cards that match the strip."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; no folding into 10; used a number not on the slide."
+ },
+ {
+  "id": 9407,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Put each card on your desk number line in tenths.",
+    "Read the cards from left to right."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": "ends",
+     "marks": []
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 1 in tenths.",
+    "Mark each number.",
+    "Read the marks from left to right."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": "ends",
+     "marks": []
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 9408,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade all 10 parts.",
+    "Look at how much of the strip is shaded."
+   ],
+   "visual": [
+    "Draw an O t chart.",
+    "Draw 10 dots in the tenths column.",
+    "Exchange 10 tenths for 1 one. Write the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ }
+]

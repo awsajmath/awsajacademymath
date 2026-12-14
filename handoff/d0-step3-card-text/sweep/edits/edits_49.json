@@ -1,0 +1,2647 @@
+[
+ {
+  "id": 7131,
+  "set": {
+   "concrete": [
+    "Take a printed dot array with 6 columns of 7 dots.",
+    "Lay a pencil after 5 columns.",
+    "Count the 5 columns in 7s: 35.",
+    "Add 1 more column: 42."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 6,
+     "split": 5,
+     "showTotal": true
+    }
+   ],
+   "visual": [
+    "Draw 6 columns of 7 dots.",
+    "Circle 5 columns, then 1 column."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 6,
+     "split": 5,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "42 loose counters is too many; tool split now shows 5 sevens and 1 seven; uses the word Circle."
+ },
+ {
+  "id": 7132,
+  "set": {
+   "visual": [
+    "Point to the short blue hand past 2.",
+    "Point to the long red hand on 5.",
+    "Count in 5s from 12 to 5: 5, 10, 15, 20, 25."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it."
+ },
+ {
+  "id": 7133,
+  "set": {
+   "concrete": [
+    "Put out a QR 1 bill, a 50 dh coin and a 25 dh coin.",
+    "Count the coins: 50, 75.",
+    "Add the bill: QR 1 and 75 dh."
+   ],
+   "visual": [
+    "Point to the QR 1 bill, the 50 dh coin and the 25 dh coin.",
+    "Draw a number line jump of 100, then 50, then 25.",
+    "Read where you land: 175 dh."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 200,
+     "step": 25,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       100,
+       "+100"
+      ],
+      [
+       100,
+       150,
+       "+50"
+      ],
+      [
+       150,
+       175,
+       "+25"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Bills not notes; slide shows the money; number line tool had a bad key."
+ },
+ {
+  "id": 7134,
+  "set": {
+   "visual": [
+    "Draw 5 boxes with 6 dots each.",
+    "Count in 6s: 6, 12, 18, 24, 30."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 6,
+     "total": "?",
+     "answer": 30
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool now shows 5 groups of 6; one clear count."
+ },
+ {
+  "id": 7135,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 2 cubes.",
+    "Count the cubes in 2s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check is a question slide: do not give 6."
+ },
+ {
+  "id": 7136,
+  "set": {
+   "concrete": [
+    "Make 5 groups of 4 cubes.",
+    "Count the cubes in 4s."
+   ],
+   "visual": [
+    "Draw 5 rows of 4 dots.",
+    "Count the dots in 4s."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check is a question slide: do not give 20; tool total hidden."
+ },
+ {
+  "id": 7137,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 2 cubes.",
+    "Count the groups.",
+    "Count the cubes in 1 group."
+   ],
+   "visual": [
+    "Draw 3 circles with 2 dots each.",
+    "Point to each circle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check is a question slide: do not give 3 × 2."
+ },
+ {
+  "id": 7138,
+  "set": {
+   "concrete": [
+    "Put out 3 shirt cards in a column.",
+    "Put out 2 cap cards in a row.",
+    "Put a counter for each pair: 3 rows of 2.",
+    "Count the counters: 6."
+   ],
+   "visual": [
+    "Point to the table: shirts down, caps across.",
+    "Touch each cell and read the pair.",
+    "Count the cells: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "rows": [
+      "red",
+      "blue",
+      "green"
+     ],
+     "cols": [
+      "yellow",
+      "orange"
+     ],
+     "data": [
+      [
+       "red + yellow",
+       "red + orange"
+      ],
+      [
+       "blue + yellow",
+       "blue + orange"
+      ],
+      [
+       "green + yellow",
+       "green + orange"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the filled table; counters now match the array tool."
+ },
+ {
+  "id": 7139,
+  "set": {
+   "concrete": [
+    "Put out 3 shirt cards in a column.",
+    "Put out 3 cap cards in a row: yellow, orange, purple.",
+    "Put a counter for each pair: 3 rows of 3.",
+    "Count the counters: 9."
+   ],
+   "visual": [
+    "Draw a table: 3 shirts down, 3 caps across.",
+    "Write 1 pair in each cell.",
+    "Count the cells: 9."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "rows": [
+      "red",
+      "blue",
+      "green"
+     ],
+     "cols": [
+      "yellow",
+      "orange",
+      "purple"
+     ],
+     "data": [
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide 8 has no table to add to; tools now match counters and a drawn table."
+ },
+ {
+  "id": 7140,
+  "set": {
+   "concrete": [
+    "Put out 4 flavor cards in a column.",
+    "Put out 2 sauce cards in a row.",
+    "Put a counter for each pair: 4 rows of 2.",
+    "Count the counters: 8."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete now uses counters in an array like the tool."
+ },
+ {
+  "id": 7141,
+  "set": {
+   "visual": [
+    "Point to the 2 cups and the 4 juices.",
+    "Draw 2 rows of 4 dots: 1 row for each cup.",
+    "Count the dots: 8."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual text now names the dot array the tool shows."
+ },
+ {
+  "id": 7142,
+  "set": {
+   "concrete": [
+    "Put out thin and thick cards in a column.",
+    "Put out cheese, olive and corn cards in a row.",
+    "Put a counter for each pair: 2 rows of 3.",
+    "Count the counters: 6."
+   ],
+   "visual": [
+    "Fill the thick row: thick + cheese, thick + olive, thick + corn.",
+    "Count the cells: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "rows": [
+      "thin",
+      "thick"
+     ],
+     "cols": [
+      "cheese",
+      "olive",
+      "corn"
+     ],
+     "data": [
+      [
+       "thin + cheese",
+       "thin + olive",
+       "thin + corn"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete now uses counters like the array tool; table tool shows the thin row."
+ },
+ {
+  "id": 7143,
+  "set": {
+   "concrete": [
+    "Put out 3 ride cards in a column.",
+    "Put out 5 game cards in a row.",
+    "Put a counter for each pair: 3 rows of 5.",
+    "Count the counters: 15."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete now uses counters like the array tool; one action per line."
+ },
+ {
+  "id": 7144,
+  "set": {
+   "concrete": [
+    "Put 5 red cubes in a column. They are the shirts.",
+    "Put 2 blue cubes in a row. They are the shorts.",
+    "Put a counter for each pair: 5 rows of 2.",
+    "Count the counters: 10."
+   ],
+   "visual": [
+    "Draw a table: 5 rows, 2 columns.",
+    "Put a dot in each cell.",
+    "Count the dots: 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 2,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Story labels as sentences; tools now match counters and the drawn table."
+ },
+ {
+  "id": 7145,
+  "set": {
+   "concrete": [
+    "Put out 2 shirt cards in a column.",
+    "Put out 2 cap cards in a row.",
+    "Put a counter for each pair: 2 rows of 2.",
+    "Count the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 2
+    }
+   ],
+   "visual": [
+    "Point to the 2 shirts and the 2 caps.",
+    "Draw 2 rows of 2 dots: 1 row for each shirt.",
+    "Count the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 4; tools now match counters and dots with total hidden."
+ },
+ {
+  "id": 7146,
+  "set": {
+   "concrete": [
+    "Put a counter on each cell of the table.",
+    "Count the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 5
+    }
+   ],
+   "visual": [
+    "Point to the water row.",
+    "Point to the milk row.",
+    "Touch each cell and count."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "rows": [
+      "water",
+      "milk"
+     ],
+     "cols": [
+      "apple",
+      "date",
+      "banana",
+      "grape",
+      "orange"
+     ],
+     "data": [
+      [
+       "water + apple",
+       "water + date",
+       "water + banana",
+       "water + grape",
+       "water + orange"
+      ],
+      [
+       "milk + apple",
+       "milk + date",
+       "milk + banana",
+       "milk + grape",
+       "milk + orange"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 10; visual tool now shows the slide table."
+ },
+ {
+  "id": 7147,
+  "set": {
+   "concrete": [
+    "Put 4 red cubes in a column. They are the shirts.",
+    "Put 3 blue cubes in a row. They are the caps.",
+    "Put a counter for each pair: 4 rows of 3.",
+    "Count the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 3
+    }
+   ],
+   "visual": [
+    "Draw a table: 4 rows, 3 columns.",
+    "Put a dot in each cell.",
+    "Count the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 12; tools now match counters and dots with total hidden."
+ },
+ {
+  "id": 7148,
+  "set": {
+   "concrete": [
+    "Put out 6 sandwich cards in a column.",
+    "Put out 2 drink cards in a row.",
+    "Put a counter for each pair: 6 rows of 2.",
+    "Count the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 2
+    }
+   ],
+   "visual": [
+    "Draw 6 rows of 2 dots.",
+    "Count the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 12; tool total hidden."
+ },
+ {
+  "id": 7149,
+  "set": {
+   "concrete": [
+    "Put out 4 shirt cards.",
+    "Deal 12 counters, 1 to each shirt in turn.",
+    "Count the counters at 1 shirt."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 12,
+     "groups": 4,
+     "mode": "share"
+    }
+   ],
+   "visual": [
+    "Draw 4 rows.",
+    "Put 1 dot in each row, again and again, until there are 12 dots.",
+    "Count the dots in 1 row."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 12,
+     "groups": 4,
+     "mode": "share",
+     "pairs": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 3; tools now deal 12 to 4 shirts without the answer."
+ },
+ {
+  "id": 7150,
+  "set": {
+   "concrete": [
+    "Put out 3 cone cards in a column.",
+    "Put out 6 flavor cards in a row.",
+    "Put a counter for each pair: 3 rows of 6.",
+    "Count the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 6
+    }
+   ],
+   "visual": [
+    "Draw 3 rows of 6 dots.",
+    "Count the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 18; tool total hidden."
+ },
+ {
+  "id": 7151,
+  "set": {
+   "concrete": [
+    "Make 2 rows of 3 counters. They are the sandwiches.",
+    "Make the same 2 rows of 3 again.",
+    "Put milk by the first set and juice by the second set.",
+    "Count all the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 3
+    }
+   ],
+   "visual": [
+    "Point to the 2 breads, 3 fillings and 2 drinks.",
+    "Draw a table: 6 sandwiches down, 2 drinks across.",
+    "Count the cells."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "rows": [
+      "white + cheese",
+      "white + egg",
+      "white + chicken",
+      "brown + cheese",
+      "brown + egg",
+      "brown + chicken"
+     ],
+     "cols": [
+      "milk",
+      "juice"
+     ],
+     "data": [
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "You Do: do not give 12; no bracket aside; table tool lists the 6 sandwiches."
+ },
+ {
+  "id": 7152,
+  "set": {
+   "concrete": [
+    "Hold a cheese card and a white bread card.",
+    "Swap them in your hands.",
+    "Look at the food you hold."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a cheese card, then a white bread card.",
+    "Draw them again: white bread, then cheese.",
+    "Point to the food in each drawing."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "You Do: do not give same; tools had numbers from no problem; uses the word Circle."
+ },
+ {
+  "id": 7153,
+  "set": {
+   "concrete": [
+    "Put 4 red cubes in a column. They are the breads.",
+    "Put 5 blue cubes in a row. They are the fillings.",
+    "Put a counter for each pair: 4 rows of 5.",
+    "Count the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 5
+    }
+   ],
+   "visual": [
+    "Draw a table: 4 rows, 5 columns.",
+    "Put a dot in each cell.",
+    "Count the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit is a question slide: do not give 20; tools match counters and dots, total hidden."
+ },
+ {
+  "id": 7154,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 5 counters for Aisha.",
+    "Make 2 rows of 6 counters for Kim.",
+    "Count each set.",
+    "Point to the bigger set."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 5
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 6
+    }
+   ],
+   "visual": [
+    "Draw 3 rows of 5 dots for Aisha.",
+    "Draw 2 rows of 6 dots for Kim.",
+    "Count the dots in each drawing."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 5
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit is a question slide: do not give 15 and 12; tools show both sets, total hidden."
+ },
+ {
+  "id": 7156,
+  "set": {
+   "concrete": [
+    "Build 703: 7 flats and 3 cubes.",
+    "Exchange 1 flat for 10 rods, then 1 rod for 10 cubes.",
+    "Take away 2 flats, 5 rods and 6 cubes.",
+    "Count what is left: 447."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Name the base 10 material: flats, rods and cubes."
+ },
+ {
+  "id": 7157,
+  "set": {
+   "concrete": [
+    "Put out 2 QR 1 bills and a 50 dh coin.",
+    "Count the bills: QR 2.",
+    "Add the coin: QR 2 and 50 dh."
+   ],
+   "visual": [
+    "Point to the 2 QR 1 bills.",
+    "Point to the 50 dh coin.",
+    "Write QR 2 under the bills and 50 dh under the coin."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Bills not notes; slide already shows the bills and coin."
+ },
+ {
+  "id": 7159,
+  "set": {
+   "concrete": [
+    "Take a printed fifths strip.",
+    "Shade 1 part. Say 1 fifth.",
+    "Shade 1 more part. Say 2 fifths.",
+    "Shade 1 more part. Say the new fraction."
+   ],
+   "visual": [
+    "Point to the 1 fifth card and the 2 fifths card.",
+    "Draw a bar with 5 equal parts.",
+    "Shade 1 part for each card, then 1 more."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check is a question slide: do not give 3 fifths; point to the slide cards."
+ },
+ {
+  "id": 7160,
+  "set": {
+   "concrete": [
+    "Take a strip folded into 4 equal parts.",
+    "Shade all 4 parts.",
+    "Put a whole strip under it to compare."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check is a question slide: do not give 1."
+ },
+ {
+  "id": 7161,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count all the parts.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check is a question slide: do not give 2 thirds; the slide already shows the bar."
+ },
+ {
+  "id": 7162,
+  "set": {
+   "visual": [
+    "Touch each mark from 0 to the arrow.",
+    "Write 3 fifths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide line shows marks, not jumps."
+ },
+ {
+  "id": 7163,
+  "set": {
+   "visual": [
+    "Point to 1 on the slide number line.",
+    "Touch each mark after 1.",
+    "Write 1 and 1 fourth, 1 and 2 fourths, 1 and 3 fourths in the boxes."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 0 to 2 line in fourths; point to it."
+ },
+ {
+  "id": 7165,
+  "set": {
+   "visual": [
+    "Point to 1 on the slide number line.",
+    "Touch each mark after 1.",
+    "Write 1 and 1 third, 1 and 2 thirds in the boxes."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the 0 to 2 line in thirds; plain word mark."
+ },
+ {
+  "id": 7166,
+  "set": {
+   "visual": [
+    "Point to 1 on the slide number line.",
+    "Touch each mark from 1 to the arrow.",
+    "Say 1 and 1 fifth, 1 and 2 fifths, 1 and 3 fifths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide line already shows 1; point to it."
+ },
+ {
+  "id": 7169,
+  "set": {
+   "visual": [
+    "Point to 1 on the slide number line.",
+    "Touch each mark after 1.",
+    "Write the fraction for each box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do: do not give the 4 numbers; slide already shows the line."
+ },
+ {
+  "id": 7171,
+  "set": {
+   "concrete": [
+    "Lay 3 eighths strips end to end.",
+    "Count the eighths from 1 and 2 eighths to 1 and 4 eighths.",
+    "Jump on by that many eighths 2 more times."
+   ],
+   "visual": [
+    "Draw a line in eighths.",
+    "Mark 1 and 2 eighths, 1 and 4 eighths and 1 and 6 eighths.",
+    "Draw the jumps between them.",
+    "Draw 2 more jumps of the same size."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: do not give the jump of 2 eighths."
+ },
+ {
+  "id": 7175,
+  "set": {
+   "concrete": [
+    "Lay 2 sixths strips end to end.",
+    "Start at 1. Count the sixths to the arrow."
+   ],
+   "visual": [
+    "Point to 1 on the slide number line.",
+    "Touch each mark from 1 to the arrow."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice is a question slide: do not give 5; slide line already shows 1."
+ },
+ {
+  "id": 7176,
+  "set": {
+   "visual": [
+    "Draw a line from 0 to 2 in fourths.",
+    "Jump from 1 to the next mark."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use the word mark."
+ },
+ {
+  "id": 7177,
+  "set": {
+   "concrete": [
+    "Take 3 eighths strips.",
+    "Shade 2 whole strips and 1 eighth.",
+    "Take away 1 eighth at a time."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 7178,
+  "set": {
+   "concrete": [
+    "Lay 2 fifths strips, all shaded: 2.",
+    "Take away 2 fifths at a time.",
+    "Say each number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide: do not give 0."
+ },
+ {
+  "id": 7202,
+  "set": {
+   "concrete": [
+    "Build 62: 6 rods and 2 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 2 rods and 8 cubes.",
+    "Count what is left: 34."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Name the base 10 material: rods and cubes."
+ },
+ {
+  "id": 7204,
+  "set": {
+   "visual": [
+    "Point to the rectangle on the slide.",
+    "Write 6 cm and 4 cm on all 4 sides.",
+    "Add: 6 + 4 + 6 + 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the rectangle; point to it."
+ },
+ {
+  "id": 7205,
+  "set": {
+   "concrete": [
+    "Lay a pencil flat on the desk: horizontal.",
+    "Hold the pencil next to each line on the slide.",
+    "Find the line that matches the flat pencil."
+   ],
+   "visual": [
+    "Point to line A, line B and line C.",
+    "Draw a flat line, like the floor.",
+    "Find the slide line that looks the same."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check is a question slide: do not give A; point to the slide lines."
+ },
+ {
+  "id": 7206,
+  "set": {
+   "concrete": [
+    "Hold a pencil straight up: vertical.",
+    "Hold the pencil next to each line on the slide.",
+    "Find the line that matches the pencil."
+   ],
+   "visual": [
+    "Point to line A, line B and line C.",
+    "Draw a straight up line, like a wall.",
+    "Find the slide line that looks the same."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check is a question slide: do not give B; point to the slide lines."
+ },
+ {
+  "id": 7207,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line, 0 to 8.",
+    "Move the counter 1 jump at a time.",
+    "Stop at the number under the arrow."
+   ],
+   "visual": [
+    "Point to 0 on the slide number line.",
+    "Touch each mark up to the arrow.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check is a question slide: do not give 5; slide already shows the line."
+ },
+ {
+  "id": 7208,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide the counter 4 lines across the x-axis.",
+    "Slide it 1 line up. It is on the triangle."
+   ],
+   "visual": [
+    "Point to the orange arrow across to 4.",
+    "Point to the green arrow up to 1.",
+    "Write (4, 1)."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Slide already shows the arrows; counter on a printed grid, not a finger."
+ },
+ {
+  "id": 7209,
+  "set": {
+   "concrete": [
+    "Put a counter on each shape on a printed grid.",
+    "Lay a ruler across at 4 up.",
+    "The star and the hexagon touch the ruler."
+   ],
+   "visual": [
+    "Point to the orange dashed line at 4 up.",
+    "Circle the 2 shapes on the line."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the dashed line at 4; uses the word Circle."
+ },
+ {
+  "id": 7210,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide the counter 2 lines across.",
+    "Do not go up: 0 up. Write (2, 0)."
+   ],
+   "visual": [
+    "Point to the orange arrow across to 2.",
+    "No green arrow: 0 up.",
+    "Write (2, 0)."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the arrow; counter on a printed grid, not a finger."
+ },
+ {
+  "id": 7211,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it 2 across, then 3 up: the hexagon.",
+    "Move it back. Slide it 3 across, then 2 up. It is not on the hexagon."
+   ],
+   "visual": [
+    "Point to the blue dashed line down to 2 and the red dashed line across to 3.",
+    "Draw the route for (3, 2): 3 across, 2 up.",
+    "Point to where each route ends."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the (2, 3) dashed lines; counter not finger."
+ },
+ {
+  "id": 7213,
+  "set": {
+   "concrete": [
+    "Put a counter on the cross on a printed grid.",
+    "Slide it down to the x-axis. Read x.",
+    "Slide it back, then across to the y-axis. Read y.",
+    "Do the same for the star."
+   ],
+   "visual": [
+    "Point to the blue dashed line down from the cross.",
+    "Point to the red dashed line across from the cross.",
+    "Do the same for the star.",
+    "Write each pair in the boxes."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete was not hands-on; slide boxes are already blue and red."
+ },
+ {
+  "id": 7215,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it across until it is under the circle.",
+    "Slide it up to the circle.",
+    "Count the lines across, then up."
+   ],
+   "visual": [
+    "Draw an orange arrow across to under the circle.",
+    "Draw a green arrow up to the circle.",
+    "Write the 2 numbers in the boxes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "You Do: do not give (3, 5); counter not finger."
+ },
+ {
+  "id": 7217,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Move it to (0, 8): 0 across, 8 up.",
+    "Move it back. Move it to (8, 0): 8 across, 0 up.",
+    "Point to the route that ends on the star."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "You Do: do not say which route ends on the star; counter not finger."
+ },
+ {
+  "id": 7218,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it across until it is under P.",
+    "Slide it up to P.",
+    "Count the lines across, then up."
+   ],
+   "visual": [
+    "Draw an orange arrow across to under P.",
+    "Draw a green arrow up to P.",
+    "Write the 2 numbers in the boxes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit is a question slide: do not give (5, 3); counter not finger."
+ },
+ {
+  "id": 7219,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it 2 across.",
+    "Slide it 4 up.",
+    "Read the letter at that point on the slide."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit is a question slide: do not give B; counter not finger."
+ },
+ {
+  "id": 7220,
+  "set": {
+   "concrete": [
+    "Put a counter on A, then on B.",
+    "For each: slide across, then up.",
+    "Count the lines across, then up."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide: do not give the pairs."
+ },
+ {
+  "id": 7221,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it 5 across.",
+    "Slide it 2 up.",
+    "Say which number told you to go across."
+   ],
+   "visual": [
+    "Point to the 5 in the blue box.",
+    "Point to the 2 in the red box.",
+    "On grid paper, draw an arrow 5 across, then an arrow 2 up."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "math",
+   "picture"
+  ],
+  "why": "No floor walk on You Do; do not give x-coordinate; slide already shows (5, 2)."
+ },
+ {
+  "id": 7222,
+  "set": {
+   "concrete": [
+    "Put a counter on G. Count the lines across, then up.",
+    "Put a counter on H. Count the lines across, then up."
+   ],
+   "visual": [
+    "Draw the across and up arrows for G.",
+    "Draw the across and up arrows for H.",
+    "Write 0 when there is no arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide: do not give the 0 parts or 5."
+ },
+ {
+  "id": 7223,
+  "set": {
+   "visual": [
+    "Circle the 2 shapes first.",
+    "Draw the arrows for each.",
+    "Write the pairs."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "uses the word Circle."
+ },
+ {
+  "id": 7225,
+  "set": {
+   "concrete": [
+    "Take a printed array: 7 rows of 6 dots.",
+    "Count in 6s: 6, 12, 18, 24, 30, 36, 42."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "42 loose counters is too many: use a printed array."
+ },
+ {
+  "id": 7227,
+  "set": {
+   "concrete": [
+    "Build 250: 2 flats and 5 rods.",
+    "Build 125: 1 flat, 2 rods and 5 cubes.",
+    "Push the flats, rods and cubes together.",
+    "Count: 3 flats, 7 rods and 5 cubes is QR 375."
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw dots for 250 and for 125.",
+    "Count the dots in each column: 375."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "250 + 125 needs no exchange; name flats, rods and cubes; uses the word Circle."
+ },
+ {
+  "id": 7228,
+  "set": {
+   "visual": [
+    "Draw a line from 360 to 370.",
+    "Mark 365 at halfway.",
+    "Mark 367. It is past halfway, so round up to 370."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 7229,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it across until it is under A.",
+    "Slide it up to A.",
+    "Count the lines across, then up."
+   ],
+   "visual": [
+    "Draw a dashed line down from A to the x-axis.",
+    "Draw a dashed line across from A to the y-axis.",
+    "Read the 2 numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check is a question slide: do not give (3, 2)."
+ },
+ {
+  "id": 7230,
+  "set": {
+   "concrete": [
+    "Put a counter on (1, 3) on a printed grid.",
+    "Slide it 2 squares right.",
+    "Read where it lands."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check is a question slide: do not give (3, 3)."
+ },
+ {
+  "id": 7231,
+  "set": {
+   "concrete": [
+    "Put a counter on A.",
+    "Slide it to B.",
+    "Count each square as you slide."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check is a question slide: do not give 4."
+ },
+ {
+  "id": 7235,
+  "set": {
+   "concrete": [
+    "Put a counter on P.",
+    "Slide it up 1 square at a time. Count: 4.",
+    "It is on Q: 4 squares up."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "First move does not start with Then."
+ },
+ {
+  "id": 7237,
+  "set": {
+   "concrete": [
+    "Put a counter on B.",
+    "Slide it back to A.",
+    "Say the moves: left, not right; down, not up."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line; plain words."
+ },
+ {
+  "id": 7239,
+  "set": {
+   "concrete": [
+    "Put a counter on A.",
+    "Slide it right 1 square at a time.",
+    "Count the squares until it is on B."
+   ],
+   "visual": [
+    "Draw one arrow from A to B.",
+    "Count the squares under the arrow, not the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: do not give 4 squares right."
+ },
+ {
+  "id": 7240,
+  "set": {
+   "concrete": [
+    "Put a counter on C.",
+    "Slide it down 1 square at a time.",
+    "Count the squares until it is on D."
+   ],
+   "visual": [
+    "Draw one arrow from C to D.",
+    "Count the squares under the arrow, not the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: do not give 3 squares down."
+ },
+ {
+  "id": 7241,
+  "set": {
+   "concrete": [
+    "Put a counter on E.",
+    "Slide it right 1 square at a time. Count the squares.",
+    "Then slide it up. Count the squares.",
+    "Stop when it is on F."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: do not give 2 right and 3 up."
+ },
+ {
+  "id": 7242,
+  "set": {
+   "concrete": [
+    "Put a counter on G.",
+    "Slide it left 1 square at a time. Count the squares.",
+    "Then slide it down. Count the squares.",
+    "Stop when it is on H."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: do not give 4 left and 2 down."
+ },
+ {
+  "id": 7243,
+  "set": {
+   "concrete": [
+    "Put a counter on X.",
+    "Slide it to Y: across first, then up. Count the squares.",
+    "Slide it back from Y to X. Count the squares."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: do not give the moves."
+ },
+ {
+  "id": 7244,
+  "set": {
+   "concrete": [
+    "Put a counter on A.",
+    "Slide it right 1 square at a time until it is on B.",
+    "Count the squares."
+   ],
+   "visual": [
+    "Draw one arrow from A to B.",
+    "Count the squares under the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit is a question slide: do not give 2."
+ },
+ {
+  "id": 7245,
+  "set": {
+   "concrete": [
+    "Put a counter on a corner of rectangle A.",
+    "Slide it left 1 square at a time. Count the squares.",
+    "Then slide it down. Count the squares.",
+    "Stop on the same corner of rectangle B."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide: do not give 4 left and 3 down."
+ },
+ {
+  "id": 7246,
+  "set": {
+   "concrete": [
+    "Put counters on A, B and C.",
+    "Slide a counter for each sentence and check it.",
+    "Slide a counter from C to A. Say the moves."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide: do not give the C to A move."
+ },
+ {
+  "id": 7247,
+  "set": {
+   "concrete": [
+    "Put a counter on M.",
+    "Slide it to (5, 3). Count the squares right, then up.",
+    "Move each other corner the same way."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide: do not give 3 right and 2 up."
+ },
+ {
+  "id": 7248,
+  "set": {
+   "concrete": [
+    "Put a counter on X.",
+    "Slide it right until it is under Y. Count the squares.",
+    "Slide it up to Y. Count the squares."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide: do not give 2 and 5."
+ },
+ {
+  "id": 7250,
+  "set": {
+   "concrete": [
+    "Build 347: 3 flats, 4 rods and 7 cubes.",
+    "4 tens is less than 5 tens, so round down to 300."
+   ],
+   "visual": [
+    "Point to 347 on the slide number line.",
+    "Find 350 in the middle.",
+    "Point to the nearer end: 300."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Slide already shows the 300 to 400 line; no question in a step; name flats, rods, cubes."
+ },
+ {
+  "id": 7251,
+  "set": {
+   "visual": [
+    "Point to the short hand on 7.",
+    "Point to the long hand on 3.",
+    "Count in 5s from 12 to 3: 5, 10, 15."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it."
+ },
+ {
+  "id": 7252,
+  "set": {
+   "concrete": [
+    "Take a printed array: 8 rows of 7 dots.",
+    "Lay a pencil after 5 columns.",
+    "Count the left part: 40. Count the right part: 16.",
+    "Add: 40 + 16 = 56."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "56 loose counters is too many: use a printed array; each line an action."
+ },
+ {
+  "id": 7253,
+  "set": {
+   "concrete": [
+    "Make 6 cups with 3 counters in each.",
+    "Count the counters in 3s."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check is a question slide: do not give 18; tool total hidden."
+ },
+ {
+  "id": 7254,
+  "set": {
+   "concrete": [
+    "Make 2 rows of 4 square tiles.",
+    "Count the tiles."
+   ],
+   "visual": [
+    "Point to the 2 rows of 4 squares on the slide.",
+    "Count the squares row by row."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check is a question slide: do not give 8; slide already shows the squares."
+ },
+ {
+  "id": 7255,
+  "set": {
+   "concrete": [
+    "Build 24 and 18 with rods and cubes.",
+    "Put the cubes together.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Jump 10 from 24.",
+    "Jump 8 more. Read where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 45,
+     "marks": [
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check is a question slide: do not give 42; number line tool no longer lands on it."
+ },
+ {
+  "id": 7256,
+  "set": {
+   "concrete": [
+    "Build part A: 4 rows of 4 square tiles.",
+    "Build part B next to it: 4 rows of 3 tiles.",
+    "Count the tiles in A, then in B.",
+    "Push A and B together. Add the 2 counts."
+   ],
+   "visual": [
+    "Point to part A: 4 rows of 4 squares.",
+    "Point to part B: 4 rows of 3 squares.",
+    "Write 4 × 4 and 4 × 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows A and B; one action per line; no brackets."
+ },
+ {
+  "id": 7257,
+  "set": {
+   "concrete": [
+    "Build part A: 3 rows of 5 square tiles.",
+    "Build part B next to it: 3 rows of 3 tiles.",
+    "Count the tiles in A, then in B.",
+    "Push A and B together. Add the 2 counts."
+   ],
+   "visual": [
+    "Point to part A: 3 rows of 5 squares.",
+    "Point to part B: 3 rows of 3 squares.",
+    "Write 3 × 5 and 3 × 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows A and B; one action per line."
+ },
+ {
+  "id": 7258,
+  "set": {
+   "concrete": [
+    "Build part A: 2 rows of 6 square tiles.",
+    "Build part B under it: 3 rows of 3 tiles.",
+    "Count the tiles in A, then in B.",
+    "Add the 2 counts."
+   ],
+   "visual": [
+    "Point to part A: 2 rows of 6 squares.",
+    "Point to part B: 3 rows of 3 squares.",
+    "Write 6 × 2 and 3 × 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the L; one action per line."
+ },
+ {
+  "id": 7259,
+  "set": {
+   "concrete": [
+    "Take a printed grid of 6 rows of 9 squares.",
+    "Lay a pencil after 5 columns.",
+    "Count the squares in A, then in B.",
+    "Add the 2 counts."
+   ],
+   "visual": [
+    "Point to part A: 6 by 5.",
+    "Point to part B: 6 by 4.",
+    "Write 6 × 5 and 6 × 4."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "54 tiles is too many: use a printed grid; slide already shows the split rectangle."
+ },
+ {
+  "id": 7260,
+  "set": {
+   "concrete": [
+    "Build part A: 2 rows of 5 square tiles.",
+    "Build part B under it: 3 rows of 2 tiles.",
+    "Count the tiles in A, then in B.",
+    "Add the 2 counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 5,
+     "rows": 5
+    }
+   ],
+   "visual": [
+    "Point to part A: 2 rows of 5 squares.",
+    "Point to part B: 3 rows of 2 squares.",
+    "Count each part."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 5,
+     "rows": 5
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the L; tools now show the whole L, not just A."
+ },
+ {
+  "id": 7261,
+  "set": {
+   "concrete": [
+    "Build part A: 3 rows of 7 square tiles.",
+    "Build part B under it: 2 rows of 4 tiles.",
+    "Count the tiles in A, then in B.",
+    "Add the 2 counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 7,
+     "rows": 5
+    }
+   ],
+   "visual": [
+    "Point to A and B on the slide.",
+    "Draw A on grid paper: 3 rows of 7 squares.",
+    "Draw B under it: 2 rows of 4 squares.",
+    "Write 7 × 3 and 4 × 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 7,
+     "rows": 5
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the L; tools now show the whole L."
+ },
+ {
+  "id": 7262,
+  "set": {
+   "concrete": [
+    "Build part A: 4 rows of 4 square tiles.",
+    "Build part B next to it: 4 rows of 2 tiles.",
+    "Count the tiles in A, then in B.",
+    "Push A and B together. Add the 2 counts."
+   ],
+   "visual": [
+    "Point to the blue part: 4 rows of 4 squares.",
+    "Point to the orange part: 4 rows of 2 squares.",
+    "Write rows × squares for each part."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the split rectangle; one action per line."
+ },
+ {
+  "id": 7263,
+  "set": {
+   "concrete": [
+    "Build part A: 3 rows of 4 square tiles.",
+    "Build part B next to it: 3 rows of 2 tiles.",
+    "Count the tiles in A, then in B.",
+    "Push A and B together. Add the 2 counts."
+   ],
+   "visual": [
+    "Point to part A: 3 rows of 4 squares.",
+    "Point to part B: 3 rows of 2 squares.",
+    "Write 3 × 4 and 3 × 2."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows A and B; one action per line."
+ },
+ {
+  "id": 7264,
+  "set": {
+   "concrete": [
+    "Build part A: 2 rows of 4 square tiles.",
+    "Build part B under it: 2 rows of 2 tiles.",
+    "Count the tiles in A, then in B.",
+    "Add the 2 counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 4,
+     "rows": 4
+    }
+   ],
+   "visual": [
+    "Point to part A: 2 rows of 4 squares.",
+    "Point to part B: 2 rows of 2 squares.",
+    "Write 4 × 2 and 2 × 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 4,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the L; tools now show the whole L."
+ },
+ {
+  "id": 7265,
+  "set": {
+   "concrete": [
+    "Build part A: 3 rows of 6 square tiles.",
+    "Build part B under it: 2 rows of 3 tiles.",
+    "Count the tiles in A, then in B.",
+    "Add the 2 counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 6,
+     "rows": 5
+    }
+   ],
+   "visual": [
+    "Point to A and B on the slide.",
+    "Draw A on grid paper: 3 rows of 6 squares.",
+    "Draw B under it: 2 rows of 3 squares.",
+    "Write 6 × 3 and 3 × 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "You Do: do not give 18 + 6; slide shows the L; tools show the whole L."
+ },
+ {
+  "id": 7266,
+  "set": {
+   "visual": [
+    "Point to the shape on the slide.",
+    "Draw a line that makes 2 rectangles.",
+    "Count the squares in each rectangle."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shape on a grid."
+ },
+ {
+  "id": 7267,
+  "set": {
+   "concrete": [
+    "Build part A: 4 rows of 5 square tiles.",
+    "Build part B next to it: 4 rows of 3 tiles.",
+    "Count the tiles in A, then in B.",
+    "Push A and B together. Add the 2 counts."
+   ],
+   "visual": [
+    "Point to part A: 4 rows of 5 squares.",
+    "Point to part B: 4 rows of 3 squares.",
+    "Write 4 × 5 and 4 × 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows A and B; one action per line."
+ },
+ {
+  "id": 7268,
+  "set": {
+   "concrete": [
+    "Build part A: 2 rows of 6 square tiles.",
+    "Build part B under it: 3 rows of 4 tiles.",
+    "Count the tiles in A, then in B.",
+    "Add the 2 counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 6,
+     "rows": 5
+    }
+   ],
+   "visual": [
+    "Point to A and B on the slide.",
+    "Draw A on grid paper: 2 rows of 6 squares.",
+    "Draw B under it: 3 rows of 4 squares."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 5
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the L; tools now show the whole L."
+ },
+ {
+  "id": 7269,
+  "set": {
+   "concrete": [
+    "Build part A: 2 rows of 5 square tiles.",
+    "Build part B next to it: 2 rows of 4 tiles.",
+    "Count the tiles in A, then in B.",
+    "Push A and B together. Add the 2 counts."
+   ],
+   "visual": [
+    "Point to part A: 2 rows of 5 squares.",
+    "Point to part B: 2 rows of 4 squares.",
+    "Write 2 × 5 and 2 × 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows A and B; one action per line."
+ },
+ {
+  "id": 7270,
+  "set": {
+   "concrete": [
+    "Take a printed grid of 7 rows of 8 squares.",
+    "Lay a pencil after 5 columns.",
+    "Count the squares in A, then in B.",
+    "Add the 2 counts."
+   ],
+   "visual": [
+    "Point to part A: 7 by 5.",
+    "Point to part B: 7 by 3.",
+    "Write 7 × 5 and 7 × 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "56 tiles is too many: use a printed grid; slide already shows the split rectangle."
+ },
+ {
+  "id": 7271,
+  "set": {
+   "concrete": [
+    "Build part A: 2 rows of 8 square tiles.",
+    "Build part B under it: 4 rows of 3 tiles.",
+    "Count the tiles in A, then in B.",
+    "Add the 2 counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 8,
+     "rows": 6
+    }
+   ],
+   "visual": [
+    "Point to A and B on the slide.",
+    "Draw A on grid paper: 2 rows of 8 squares.",
+    "Draw B under it: 4 rows of 3 squares.",
+    "Write 8 × 2 and 3 × 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Extra Practice: do not give 16 + 12; slide shows the L; tools show the whole L."
+ },
+ {
+  "id": 7272,
+  "set": {
+   "concrete": [
+    "Take a printed grid.",
+    "Shade A: 4 rows of 9 squares.",
+    "Shade B under it: 3 rows of 5 squares.",
+    "Count the squares in A, then in B."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 9,
+     "rows": 7
+    }
+   ],
+   "visual": [
+    "Point to A and B on the slide.",
+    "Draw A on grid paper: 4 rows of 9 squares.",
+    "Draw B under it: 3 rows of 5 squares.",
+    "Write 9 × 4 and 5 × 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 9,
+     "rows": 7
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "51 tiles is too many: printed grid; do not give 36 + 15; slide shows the room."
+ },
+ {
+  "id": 7180,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool now shows the circle halves the step names."
+ },
+ {
+  "id": 7181,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 5 counters.",
+    "Count the rows: 3. Each row is 5."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete text now names the rows of counters the array tool shows."
+ },
+ {
+  "id": 7182,
+  "set": {
+   "concrete": [
+    "Build 456: 4 flats, 5 rods and 6 cubes.",
+    "Take away 1 flat and 2 rods.",
+    "Count what is left: 336."
+   ],
+   "visual": [
+    "Draw 456 on a place value chart with dots.",
+    "Cross out 1 hundred dot and 2 ten dots.",
+    "Read what is left: 336."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "456 − 120 needs no exchange; no bracket aside; name flats and rods."
+ },
+ {
+  "id": 7183,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 4 square tiles.",
+    "Count in 4s, one row at a time."
+   ],
+   "visual": [
+    "Point to the 3 rows of 4 on the slide.",
+    "Write 4 at the end of each row.",
+    "Add the rows."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Card shows on Check, You Do and Exit: do not give 12; point to the slide rows."
+ },
+ {
+  "id": 7184,
+  "set": {
+   "concrete": [
+    "Try to cover a rectangle with coins.",
+    "Try to cover it with square tiles.",
+    "Look for gaps each time."
+   ],
+   "visual": [
+    "Point to picture A: circles in a rectangle.",
+    "Point to picture B: squares in a rectangle.",
+    "Find the gaps in each picture."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check is a question slide: do not give B; slide already shows A and B."
+ },
+ {
+  "id": 7185,
+  "set": {
+   "concrete": [
+    "Take a paper square.",
+    "Fold it corner to corner.",
+    "Open it. Shade 1 part.",
+    "Count the equal parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2,
+     "shade": 1,
+     "cut": "triangle"
+    }
+   ],
+   "visual": [
+    "Point to the square on the slide.",
+    "Trace the line from corner to corner.",
+    "Count the equal parts. Count the shaded part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2,
+     "shade": 1,
+     "cut": "triangle"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Check is a question slide: do not give 1 half; the slide square is cut corner to corner; tools match."
+ },
+ {
+  "id": 7186,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 5,
+     "rows": 4
+    }
+   ],
+   "visual": [
+    "Point to the blue rectangle on the slide.",
+    "Write 5 at the end of each row.",
+    "Add the rows: 5, 10, 15, 20."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 5,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the rectangle; tools now show 4 rows of 5."
+ },
+ {
+  "id": 7187,
+  "set": {
+   "visual": [
+    "Point to the shape on the slide.",
+    "Write 1, 2, 3 in each square.",
+    "The last number is the area: 13 squares."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the shape; one action per line."
+ },
+ {
+  "id": 7188,
+  "set": {
+   "concrete": [
+    "Put 3 square tiles on the 3 whole squares.",
+    "Cut 1 paper square corner to corner: 2 halves.",
+    "Put the 2 halves on the half squares.",
+    "Push the 2 halves together: 1 whole square."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "One action per line; half squares made by cutting a paper square."
+ },
+ {
+  "id": 7189,
+  "set": {
+   "visual": [
+    "Point to the blue rectangle on the slide.",
+    "Write 5 at the end of each row.",
+    "Add the rows: 5, 10, 15."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the rectangle."
+ },
+ {
+  "id": 7190,
+  "set": {
+   "visual": [
+    "Point to the shape on the slide.",
+    "Write 1, 2, 3 in each square.",
+    "The last number is the area: 9 squares."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the shape; one action per line."
+ },
+ {
+  "id": 7192,
+  "set": {
+   "concrete": [
+    "Build 3 rows of 5 tiles: 15.",
+    "Take away the 2 tiles that are not in the shape: 13."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 5,
+     "rows": 3
+    }
+   ],
+   "visual": [
+    "Point to the shape on the slide.",
+    "Find the 2 empty squares in the top row.",
+    "Say: 15 − 2 = 13 squares."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 5,
+     "rows": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "The shape is 3 rows of 5, not 5 rows of 3; slide has no missing squares to cross out; tools fit."
+ },
+ {
+  "id": 7193,
+  "set": {
+   "concrete": [
+    "Cover the shape with square tiles. No gaps, no overlaps.",
+    "Move each tile off as you count it.",
+    "Count the tiles."
+   ],
+   "visual": [
+    "Point to the shaded shape on the slide.",
+    "Write 1, 2, 3 in each shaded square.",
+    "The last number is the area."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do: do not give 18; slide already shows the shape."
+ },
+ {
+  "id": 7194,
+  "set": {
+   "concrete": [
+    "Cover shape A with 6 small tiles.",
+    "Cover shape B with 6 big tiles.",
+    "Lay A on top of B."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: do not say that B covers more."
+ },
+ {
+  "id": 7195,
+  "set": {
+   "concrete": [
+    "Cover the shape with square tiles. No gaps, no overlaps.",
+    "Move each tile off as you count it.",
+    "Count the tiles."
+   ],
+   "visual": [
+    "Point to the shape on the slide.",
+    "Write 1, 2, 3 in each square.",
+    "The last number is the area."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit is a question slide: do not give 11; slide already shows the shape."
+ },
+ {
+  "id": 7196,
+  "set": {
+   "concrete": [
+    "Cover the shape with square tiles. No gaps, no overlaps.",
+    "Move each tile off as you count it.",
+    "Count the tiles."
+   ],
+   "visual": [
+    "Point to the shape on the slide.",
+    "Write 1, 2, 3 in each square.",
+    "The last number is the area."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice is a question slide: do not give 10; slide already shows the shape."
+ },
+ {
+  "id": 7197,
+  "set": {
+   "concrete": [
+    "Make 2 rows of 6 square tiles.",
+    "Count in 6s, one row at a time."
+   ],
+   "visual": [
+    "Point to the blue rectangle on the slide.",
+    "Write 6 at the end of each row.",
+    "Add the rows."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice is a question slide: do not give 12; slide already shows the rectangle."
+ },
+ {
+  "id": 7198,
+  "set": {
+   "concrete": [
+    "Put a square tile on each whole square.",
+    "Cut 1 paper square corner to corner: 2 halves.",
+    "Put the 2 halves on the half squares.",
+    "Push the 2 halves together. Count all the squares."
+   ],
+   "visual": [
+    "Point to the whole squares on the slide. Count them.",
+    "Point to the 2 half squares.",
+    "Pair the 2 halves to make 1 square."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Extra Practice is a question slide: do not give 6 and 7; one action per line."
+ },
+ {
+  "id": 7199,
+  "set": {
+   "concrete": [
+    "Build each shape with tiles: A, B and C.",
+    "Count the tiles in each shape."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide: do not give the counts."
+ },
+ {
+  "id": 7200,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 10,
+     "rows": 4
+    }
+   ],
+   "visual": [
+    "Shade 6 joined squares on grid paper.",
+    "Shade 6 more joined squares in a new shape.",
+    "Count the squares in each shape."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 10,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice: do not give example shapes; tools now match the 10 by 4 slide grid."
+ }
+]

@@ -1,0 +1,2858 @@
+[
+ {
+  "lid": 2440,
+  "set": {
+   "concrete": [
+    "Put out 10 hundreds counters: 1,000.",
+    "Take away 6 hundreds counters.",
+    "Count the hundreds counters that are left."
+   ],
+   "visual": [
+    "Draw a line 0 to 1,000 in 100s.",
+    "Jump from 600 to 1,000."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted the 4 hundreds left, 400, for 1,000 − 600."
+ },
+ {
+  "lid": 2441,
+  "set": {
+   "concrete": [
+    "Put out 10 hundreds counters: 1,000.",
+    "Share them into 2 equal groups.",
+    "Count one group in 100s."
+   ],
+   "visual": [
+    "Draw a bar of 1,000.",
+    "Split it into 2 equal parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted one group to 500 on the Check slide."
+ },
+ {
+  "lid": 2442,
+  "set": {
+   "concrete": [
+    "Put out 7 hundreds counters: 700.",
+    "Add 1 hundreds counter at a time: 800, 900.",
+    "Add 1 more hundreds counter.",
+    "Count the hundreds counters in 100s."
+   ],
+   "visual": [
+    "Draw a line in 100s.",
+    "Jump 100 from 900."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 10 hundreds is 1,000, the next number in the count."
+ },
+ {
+  "lid": 2443,
+  "set": {
+   "concrete": [
+    "Pour 1 kg of rice into 4 bags.",
+    "Make the bags balance, 2 at a time, on a balance scale.",
+    "Weigh one bag."
+   ],
+   "visual": [
+    "Point to the 1,000 g bar.",
+    "Point to the 4 equal parts.",
+    "Read one part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card weighed one bag at 250 g, the answer on the Extra Practice slides."
+ },
+ {
+  "lid": 2444,
+  "set": {
+   "concrete": [
+    "Hold a 1 kg bag in one hand.",
+    "Hold a 1 g paper clip in the other hand.",
+    "Feel which one is heavier."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 1 kg is 1,000 g, the answer to fill in."
+ },
+ {
+  "lid": 2445,
+  "set": {
+   "visual": [
+    "Draw 10 blocks of 100 g.",
+    "Count in 100s."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one visual line."
+ },
+ {
+  "lid": 2448,
+  "set": {
+   "visual": [
+    "Draw a bar of 1,000 g.",
+    "Shade 400 g.",
+    "Count on in 100s to 1,000."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one visual line."
+ },
+ {
+  "lid": 2452,
+  "set": {
+   "visual": [
+    "Draw a 1,000 g bar.",
+    "Split it into 2 equal parts.",
+    "Draw another 1,000 g bar.",
+    "Split it into 4 equal parts."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one visual line."
+ },
+ {
+  "lid": 2453,
+  "set": {
+   "concrete": [
+    "Put out 3 hundreds flats.",
+    "Add 5 more flats.",
+    "Count the flats."
+   ],
+   "visual": [
+    "Draw a number line 0 to 1,000 in hundreds.",
+    "Start at 300.",
+    "Jump forward 500.",
+    "Read the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": "all",
+     "marks": [
+      300
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and number line jump gave 800 for 300 + 500."
+ },
+ {
+  "lid": 2454,
+  "set": {
+   "concrete": [
+    "Make 599 with base 10.",
+    "Put a counter on 599 on your desk number line, 500 to 600.",
+    "Look if 599 is before or past halfway, 550."
+   ],
+   "visual": [
+    "Draw a line from 500 to 600.",
+    "Mark the halfway point 550 in red.",
+    "Mark 599.",
+    "Past halfway: the bigger one. Before: the smaller one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card said 599 is closer to 600."
+ },
+ {
+  "lid": 2455,
+  "set": {
+   "concrete": [
+    "Put out 7 hundreds flats.",
+    "Take away 2 flats.",
+    "Count the flats."
+   ],
+   "visual": [
+    "Draw a number line 0 to 1,000.",
+    "Start at 700.",
+    "Jump back 200.",
+    "Read the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": "all",
+     "marks": [
+      700
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and number line jump gave 500 for 700 − 200."
+ },
+ {
+  "lid": 2456,
+  "set": {
+   "concrete": [
+    "Make 32 and 31 with ten rods and cubes.",
+    "Put 6 ten rods next to them: 60.",
+    "Count all the rods and cubes in 32 and 31.",
+    "Compare it with 60."
+   ],
+   "visual": [
+    "Draw a bar of 60 seats.",
+    "Draw a bar of 32 + 31 under it.",
+    "Compare the lengths."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      32,
+      31
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 63 and No, and the bar tool loaded 63."
+ },
+ {
+  "lid": 2457,
+  "set": {
+   "concrete": [
+    "Make 195 with base 10.",
+    "Make 308 with base 10.",
+    "Round each number to the closest number of flats.",
+    "Count the flats you rounded to."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card rounded 195 to 2 flats and 308 to 3 flats, the estimate."
+ },
+ {
+  "lid": 2459,
+  "set": {
+   "concrete": [
+    "Make 705 with base 10: 7 flats and 5 cubes.",
+    "Round 194 to the closest number of flats.",
+    "Take away that many flats.",
+    "Count the flats that are left.",
+    "Now take away 194 exactly."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card rounded 194 to 2 flats, part of the estimate."
+ },
+ {
+  "lid": 2460,
+  "set": {
+   "concrete": [
+    "Fill a jug to 813 ml.",
+    "Round 495 ml to the closest hundred.",
+    "Pour out that much.",
+    "Read the jug.",
+    "Subtract 813 − 495 exactly."
+   ],
+   "visual": [
+    "Draw a bar: 813 split into 495 and ?.",
+    "Round 813 and 495 to the closest hundred.",
+    "Find the ? part exactly.",
+    "Compare it with 300."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the estimate 800 − 500, about 300 and too close to tell."
+ },
+ {
+  "lid": 2461,
+  "set": {
+   "concrete": [
+    "Make 806 and 291 with base 10.",
+    "Round each number to the closest number of flats.",
+    "Take the flats for 291 away from the flats for 806.",
+    "Count the flats that are left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card rounded 806 to 8 flats and 291 to 3 flats, the estimate."
+ },
+ {
+  "lid": 2462,
+  "set": {
+   "concrete": [
+    "Put out 4 play coins of 50 dh: 200 dh.",
+    "Write price tags: 135 dh and 78 dh.",
+    "Round the prices to tens.",
+    "Add the rounded prices.",
+    "Compare the total with 200 dh."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2463,
+  "set": {
+   "concrete": [
+    "Make 492 with base 10.",
+    "Make 39 with base 10.",
+    "Round 492 to the closest number of flats.",
+    "Round 39 to the closest number of rods.",
+    "Count those flats and rods for the estimate.",
+    "Add exactly with base 10."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card rounded to 5 flats and 4 rods, the estimate 540."
+ },
+ {
+  "lid": 2464,
+  "set": {
+   "concrete": [
+    "Put 10 cubes in a pile.",
+    "Share them onto 2 plates, one at a time.",
+    "Count one plate."
+   ],
+   "visual": [
+    "Draw a bar of 10.",
+    "Split it into 2 equal parts.",
+    "Draw a line from 0 to 10.",
+    "Mark the middle."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 10,
+     "groups": 2,
+     "each": "?",
+     "answer": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 5, and the estimate line marked 5."
+ },
+ {
+  "lid": 2465,
+  "set": {
+   "concrete": [
+    "Put out 10 rods: 100.",
+    "Share them onto 2 plates.",
+    "Count one plate in 10s."
+   ],
+   "visual": [
+    "Draw a line from 0 to 100.",
+    "Mark the middle."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 50,
+       "show": "?",
+       "answer": 50
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 50, and the estimate line marked 50."
+ },
+ {
+  "lid": 2466,
+  "set": {
+   "concrete": [
+    "Put out 1 thousands counter: 1,000.",
+    "Exchange it for 10 hundreds counters.",
+    "Share them onto 2 plates.",
+    "Count one plate in 100s."
+   ],
+   "visual": [
+    "Draw a line 0 to 1,000.",
+    "Mark the middle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 500 for 1,000 ÷ 2."
+ },
+ {
+  "lid": 2467,
+  "set": {
+   "concrete": [
+    "Put a counter on 250 on your desk number line, 200 to 300.",
+    "Put counters on 220, 289 and 251.",
+    "Look if each one is before or after 250."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "A question was asked inside a step."
+ },
+ {
+  "lid": 2468,
+  "set": {
+   "concrete": [
+    "Take your desk number line, 0 to 1,000, marked in 100s.",
+    "Put a counter at each arrow, halfway between 2 hundreds.",
+    "Read the hundreds on each side of each counter."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named 50, 350 and 750, the estimates."
+ },
+ {
+  "lid": 2469,
+  "set": {
+   "concrete": [
+    "Put a counter on 500 on your desk number line, 0 to 1,000.",
+    "Put a counter on 300.",
+    "Put a counter on 800.",
+    "Look which side of 500 each counter is on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 500,
+     "labels": "all",
+     "marks": [
+      500
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the red 500 in the middle.",
+    "Point to where 300 goes.",
+    "Point to where 800 goes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 500,
+     "labels": "all",
+     "marks": [
+      500
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 300 is left and 800 is right, and the tools marked both."
+ },
+ {
+  "lid": 2470,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 600,
+     "to": 800,
+     "step": 10,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 700,
+       "show": "?",
+       "answer": 700
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The estimate line tool showed 700, the halfway answer."
+ },
+ {
+  "lid": 2471,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 200,
+     "to": 400,
+     "step": 10,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 300,
+       "show": "?",
+       "answer": 300
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The estimate line tool showed 300, the halfway answer."
+ },
+ {
+  "lid": 2472,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 150,
+       "show": "?",
+       "answer": 150
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The estimate line tool showed 150, the halfway answer."
+ },
+ {
+  "lid": 2475,
+  "set": {
+   "concrete": [
+    "Put a counter on 500 on your desk number line, 0 to 1,000.",
+    "Put a counter on 99.",
+    "Put a counter on 501.",
+    "Look which side of 500 each one is."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 500,
+     "labels": "all",
+     "marks": [
+      500
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 500,
+     "labels": "all",
+     "marks": [
+      500
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The tools marked 99 and 501, showing which side each goes."
+ },
+ {
+  "lid": 2477,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half.",
+    "Fold it in half again.",
+    "Write 0 and 1,000 at the ends.",
+    "Write 500 on the middle fold.",
+    "Put counters for 200, 400 and 900 near the closest fold."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 250,
+     "labels": [
+      0,
+      500,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 250,
+       "show": "?",
+       "answer": 250
+      },
+      {
+       "at": 750,
+       "show": "?",
+       "answer": 750
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The estimate line tool showed 250, the value of each mark."
+ },
+ {
+  "lid": 2479,
+  "set": {
+   "concrete": [
+    "Put a counter on 109 on your desk number line, 100 to 200.",
+    "Count the steps from 100 to the counter."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      200
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      200
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 109 is just 9 steps from 100, and the tools boxed where 109 goes."
+ },
+ {
+  "lid": 2480,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 500,
+     "labels": "all",
+     "marks": [
+      {
+       "at": 400,
+       "show": "?",
+       "answer": 400
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The estimate line tool showed 400, Huda's number."
+ },
+ {
+  "lid": 2481,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 500,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tools placed 250 on the line, where the arrow goes."
+ },
+ {
+  "lid": 2482,
+  "set": {
+   "concrete": [
+    "Build 49: 4 rods, 9 cubes.",
+    "Add 1 cube.",
+    "Exchange 10 cubes for 1 rod.",
+    "Read the blocks."
+   ],
+   "visual": [
+    "Draw a number line in 1s.",
+    "Jump forward 1 from 49.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 48,
+     "to": 51,
+     "step": 1,
+     "labels": [
+      49
+     ],
+     "marks": [
+      {
+       "at": 50,
+       "show": "?",
+       "answer": 50
+      }
+     ],
+     "jumps": [
+      [
+       49,
+       50,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and number line gave 50 for 1 more than 49."
+ },
+ {
+  "lid": 2483,
+  "set": {
+   "concrete": [
+    "Build 70: 7 rods.",
+    "Take away 1 rod.",
+    "Read the blocks."
+   ],
+   "visual": [
+    "Draw a number line in 10s.",
+    "Jump back 10 from 70.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 80,
+     "step": 10,
+     "labels": [
+      70
+     ],
+     "marks": [
+      {
+       "at": 60,
+       "show": "?",
+       "answer": 60
+      }
+     ],
+     "jumps": [
+      [
+       70,
+       60,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and number line gave 60 for 10 less than 70."
+ },
+ {
+  "lid": 2484,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 241,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw H | T | O.",
+    "Write 2, 4 and 1 in the columns.",
+    "Find that number in the choices."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card found 241 in the choices and the base 10 tool loaded 241."
+ },
+ {
+  "lid": 2485,
+  "set": {
+   "concrete": [
+    "Build 400: 4 flats.",
+    "Exchange 1 flat for 10 rods.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 1 cube.",
+    "Read the blocks."
+   ],
+   "visual": [
+    "Draw a number line in 1s.",
+    "Jump back 1 from 400.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 398,
+     "to": 401,
+     "step": 1,
+     "labels": [
+      400
+     ],
+     "marks": [
+      {
+       "at": 399,
+       "show": "?",
+       "answer": 399
+      }
+     ],
+     "jumps": [
+      [
+       400,
+       399,
+       "−1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and number line gave 399 for 1 less than 400."
+ },
+ {
+  "lid": 2486,
+  "set": {
+   "concrete": [
+    "Build 325: 3 flats, 2 rods, 5 cubes.",
+    "Add 1 cube.",
+    "Read the blocks."
+   ],
+   "visual": [
+    "Draw a number line in 1s.",
+    "Jump forward 1 from 325.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 324,
+     "to": 327,
+     "step": 1,
+     "labels": [
+      325
+     ],
+     "marks": [
+      {
+       "at": 326,
+       "show": "?",
+       "answer": 326
+      }
+     ],
+     "jumps": [
+      [
+       325,
+       326,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and number line gave 326 for 1 more than 325."
+ },
+ {
+  "lid": 2487,
+  "set": {
+   "concrete": [
+    "Build 547: 5 flats, 4 rods, 7 cubes.",
+    "Take away 1 rod.",
+    "Read the blocks."
+   ],
+   "visual": [
+    "Draw a number line in 10s.",
+    "Jump back 10 from 547.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 527,
+     "to": 557,
+     "step": 10,
+     "labels": [
+      547
+     ],
+     "marks": [
+      {
+       "at": 537,
+       "show": "?",
+       "answer": 537
+      }
+     ],
+     "jumps": [
+      [
+       547,
+       537,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and number line gave 537 for 10 less than 547."
+ },
+ {
+  "lid": 2496,
+  "set": {
+   "concrete": [
+    "Build 65: 6 rods, 5 cubes.",
+    "Add 5 cubes to make 70.",
+    "Add 3 rods to make 100.",
+    "Count what you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 65,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 65 to 100.",
+    "Jump +5 to 70.",
+    "Jump +30 to 100.",
+    "Add the 2 jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted 35 and the base 10 tool loaded 35."
+ },
+ {
+  "lid": 2497,
+  "set": {
+   "concrete": [
+    "Put out 10 play QR 1 bills.",
+    "Take away 4 bills.",
+    "Count the bills that are left."
+   ],
+   "visual": [
+    "Draw 10 bills.",
+    "Cross out 4 bills.",
+    "Count the bills that are left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 6 bills left for QR 10 − QR 4."
+ },
+ {
+  "lid": 2498,
+  "set": {
+   "concrete": [
+    "Put out play coins: 50, 25, 10 and 5 dh.",
+    "Start at 50.",
+    "Count on the value of each coin."
+   ],
+   "visual": [
+    "Point to the 4 coins in box 7.",
+    "Draw a number line from 50 to 100.",
+    "Start at 50.",
+    "Jump +25, then +10, then +5.",
+    "Read the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 100,
+     "step": 5,
+     "labels": [
+      50,
+      100
+     ],
+     "marks": [
+      50
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted on to 90 and the number line ended on 90."
+ },
+ {
+  "lid": 2499,
+  "set": {
+   "concrete": [
+    "Play shop: the ball costs QR 4.",
+    "Pay with a QR 10 bill.",
+    "Count up with QR 1 bills from 4 to 10.",
+    "Count the QR 1 bills."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 10.",
+    "Jump from 4 to 10.",
+    "Count the steps in the jump."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       4,
+       10,
+       "+?"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted QR 6 and the jump was labeled +6."
+ },
+ {
+  "lid": 2500,
+  "set": {
+   "concrete": [
+    "Lay out 70 dh: 50, 10 and 10 dh coins.",
+    "Add 10 dh coins up to 100 dh.",
+    "Count the coins you added."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 100.",
+    "Jump from 70 to 100.",
+    "Count the jump in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       70,
+       100,
+       "+?"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted 30 dh and the jump was labeled +30."
+ },
+ {
+  "lid": 2501,
+  "set": {
+   "concrete": [
+    "Build 100: 1 flat.",
+    "Exchange the flat for 10 rods.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 rods and 5 cubes.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the columns on the slide.",
+    "Exchange 1 hundred for 10 tens.",
+    "Exchange 1 ten for 10 ones.",
+    "Subtract each column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 65 left for 100 − 35."
+ },
+ {
+  "lid": 2502,
+  "set": {
+   "concrete": [
+    "Lay out QR 8 and 75 dh in play money.",
+    "Add coins to make QR 9.",
+    "Add QR 1 bills to make QR 10.",
+    "Count the coins and bills you added."
+   ],
+   "visual": [
+    "Draw a number line from 875 dh to 1,000 dh.",
+    "Jump to 900 dh.",
+    "Jump to 1,000 dh.",
+    "Add the 2 jumps."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 875,
+     "to": 1000,
+     "step": 25,
+     "labels": [
+      875,
+      900,
+      1000
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and jump labels gave the change, QR 1 and 25 dh."
+ },
+ {
+  "lid": 2504,
+  "set": {
+   "concrete": [
+    "Lay out QR 9: 8 QR 1 bills and 100 dh in coins.",
+    "Take away the change: QR 4 and 25 dh.",
+    "Count what is left.",
+    "Find that price on the menu."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted QR 4 and 75 dh left, the waffles price."
+ },
+ {
+  "lid": 2509,
+  "set": {
+   "concrete": [
+    "Lay rods on top of a flat until they cover it.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw a 10 by 10 square.",
+    "Shade 1 row at a time.",
+    "Count the rows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card showed 10 rods cover a flat and counted 10 rows, the answer."
+ },
+ {
+  "lid": 2510,
+  "set": {
+   "concrete": [
+    "Build 234: 2 flats, 3 rods, 4 cubes.",
+    "Point to the 3 rods.",
+    "Count the rods in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the 3 rods are worth 30."
+ },
+ {
+  "lid": 2511,
+  "set": {
+   "concrete": [
+    "Snap 10 cubes into a stick.",
+    "Lay it next to a rod.",
+    "Compare the lengths."
+   ],
+   "visual": [
+    "Draw a rod.",
+    "Draw a dot for each one in the rod.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 10 cubes match a rod, the answer to circle."
+ },
+ {
+  "lid": 2512,
+  "set": {
+   "concrete": [
+    "Build 274: 2 flats, 7 rods, 4 cubes.",
+    "Exchange 1 flat for 10 rods.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw 2 squares, 7 sticks and 4 dots.",
+    "Cross out 1 square.",
+    "Draw 10 more sticks.",
+    "Count the sticks in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 17 tens and wrote 100 + 170 + 4."
+ },
+ {
+  "lid": 2513,
+  "set": {
+   "concrete": [
+    "Build 538: 5 flats, 3 rods, 8 cubes.",
+    "Exchange 1 flat for 10 rods.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw 5 squares, 3 sticks and 8 dots.",
+    "Cross out 1 square.",
+    "Draw 10 more sticks.",
+    "Count the sticks in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 13 tens and wrote 400 + 130 + 8."
+ },
+ {
+  "lid": 2514,
+  "set": {
+   "concrete": [
+    "Build 365: 3 flats, 6 rods, 5 cubes.",
+    "Exchange 1 flat for 10 rods.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw 3 squares, 6 sticks and 5 dots.",
+    "Cross out 1 square.",
+    "Draw 10 more sticks.",
+    "Count the sticks in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 16 tens and wrote 200 + 160 + 5."
+ },
+ {
+  "lid": 2523,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Put a cube on each part.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Point to the bar in box 5.",
+    "Touch and count each part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 4 parts, the answer."
+ },
+ {
+  "lid": 2524,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 3 equal parts.",
+    "Color 2 parts.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Point to the bar in box 6.",
+    "Count all the parts.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted 3 parts and 2 shaded, the fraction."
+ },
+ {
+  "lid": 2525,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed 0 to 5 number track.",
+    "Move it 1 step for each mark up to the arrow.",
+    "Read the number."
+   ],
+   "visual": [
+    "Point to the number line in box 7.",
+    "Write 1, 2, 3, 4 under the marks.",
+    "Read the number at the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card read 3 at the arrow."
+ },
+ {
+  "lid": 2526,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 2 equal parts: 1 whole.",
+    "Shade the parts up to the arrow.",
+    "Count the shaded parts.",
+    "Count all the parts."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Count the equal parts from 0 to 1.",
+    "Count the parts up to the arrow.",
+    "Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 1 of 2 parts and wrote 1 over 2."
+ },
+ {
+  "lid": 2527,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts: 1 kg.",
+    "Shade the parts up to the needle.",
+    "Count the shaded parts.",
+    "Count all the parts."
+   ],
+   "visual": [
+    "Point to the scale on the slide.",
+    "Count the equal parts from 0 to 1.",
+    "Count the parts up to the needle.",
+    "Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 3 of 4 parts and wrote 3 over 4."
+ },
+ {
+  "lid": 2528,
+  "set": {
+   "concrete": [
+    "Pour half a liter into a tall 1 liter jug.",
+    "Pour half a liter into a wide 1 liter jug.",
+    "Pour each into the same size cup.",
+    "Compare the water in the cups."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the cups match, the answer False."
+ },
+ {
+  "lid": 2535,
+  "set": {
+   "concrete": [
+    "Take a printed copy of the bar in box 5.",
+    "Put a cube on each part.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Point to the bar in box 5.",
+    "Number each part, starting at 1."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card used a 5 part strip and counted to 5, the answer."
+ },
+ {
+  "lid": 2536,
+  "set": {
+   "concrete": [
+    "Put out 7 rods.",
+    "Share them into 2 groups: 3 rods each, 1 rod left.",
+    "Exchange the last rod for 10 cubes.",
+    "Share the cubes into the 2 groups.",
+    "Count one group."
+   ],
+   "visual": [
+    "Draw a bar for 70.",
+    "Split it into 2 equal parts.",
+    "Find the number for one part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 3 rods and 5 cubes and wrote 35, half of 70."
+ },
+ {
+  "lid": 2537,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 8 equal parts.",
+    "Color 3 parts.",
+    "Count the parts that are not colored."
+   ],
+   "visual": [
+    "Draw a bar with 8 equal parts.",
+    "Shade 3 parts.",
+    "Count the parts that are not shaded."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 5 parts not colored, the missing eighths."
+ },
+ {
+  "lid": 2541,
+  "set": {
+   "concrete": [
+    "Count the gaps on the slide line.",
+    "Fold a paper strip into that many equal parts.",
+    "Write 0 at the left end and 1 at the right end.",
+    "Put a finger in each part and count."
+   ],
+   "visual": [
+    "Point to the line on the slide.",
+    "Number each gap, not each mark.",
+    "Write 1 over the number of gaps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card folded 6 parts, counted to 6 and said each gap is 1 sixth."
+ },
+ {
+  "lid": 2542,
+  "set": {
+   "concrete": [
+    "Count the gaps on the slide line.",
+    "Fold a paper strip into that many equal parts.",
+    "Write 0 at the left end and 1 at the right end.",
+    "Put a finger in each part and count."
+   ],
+   "visual": [
+    "Point to the line on the slide.",
+    "Number each gap, not each mark.",
+    "Write the fraction for 1 gap in each box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card wrote 1 half over each gap, the answer."
+ },
+ {
+  "lid": 2543,
+  "set": {
+   "concrete": [
+    "Fold a strip into 6 equal parts.",
+    "Open it.",
+    "Count the folds inside."
+   ],
+   "visual": [
+    "Draw a line from 0 to 1.",
+    "Split it into 6 equal gaps.",
+    "Count the lines inside."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted 5 lines inside, the answer."
+ },
+ {
+  "lid": 2544,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 6 equal parts.",
+    "Write 0 at the left end and 1 at the right end.",
+    "Count 5 parts from 0."
+   ],
+   "visual": [
+    "Draw a line at each dot.",
+    "Count 5 gaps from 0.",
+    "Mark A there."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said where A goes and that there are 5 lines."
+ },
+ {
+  "lid": 2549,
+  "set": {
+   "concrete": [
+    "Fold a paper to make a square corner.",
+    "Put it in the angle.",
+    "Check if it fits exactly."
+   ],
+   "visual": [
+    "Point to the corner of the angle.",
+    "Look for a small square in the corner."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the corner fits exactly and means a right angle."
+ },
+ {
+  "lid": 2550,
+  "set": {
+   "concrete": [
+    "Put the paper square corner on each angle.",
+    "Find the angle that is smaller than the corner."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said B is acute."
+ },
+ {
+  "lid": 2551,
+  "set": {
+   "concrete": [
+    "Lay a ruler on the line.",
+    "Check if the line bends away from the ruler."
+   ],
+   "visual": [
+    "Draw a straight line next to it with a ruler.",
+    "Compare the two lines."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the line bends and is not straight."
+ },
+ {
+  "lid": 2552,
+  "set": {
+   "concrete": [
+    "Hold a ruler flat, straight across.",
+    "Hold it beside each line on the slide.",
+    "Find the lines that match the flat ruler."
+   ],
+   "visual": [
+    "Draw an arrow straight across.",
+    "Find the lines that go the same way as the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named A and D as the horizontal lines."
+ },
+ {
+  "lid": 2553,
+  "set": {
+   "concrete": [
+    "Hang a string with a weight: it hangs vertical.",
+    "Lay a pencil flat on the table: it is horizontal.",
+    "Hold the string beside each line.",
+    "Find the lines that match the string."
+   ],
+   "visual": [
+    "Draw an arrow straight up and down.",
+    "Find the lines that go the same way as the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named B and C as the vertical lines."
+ },
+ {
+  "lid": 2554,
+  "set": {
+   "visual": [
+    "Draw an arrow straight across.",
+    "Draw an arrow straight up and down.",
+    "Compare each line with the 2 arrows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named each line: A slopes, B across, C up and down."
+ },
+ {
+  "lid": 2562,
+  "set": {
+   "concrete": [
+    "Set a clock to 4:45. The long hand points to 9.",
+    "Turn it to 12 in jumps of 5.",
+    "Count the minutes in 5s."
+   ],
+   "visual": [
+    "Draw a 5-minute strip from 45 to 60.",
+    "Count the jumps in 5s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 3 jumps of 5 is 15, the answer."
+ },
+ {
+  "lid": 2563,
+  "set": {
+   "concrete": [
+    "Turn the minute hand once around a clock.",
+    "Count in 5s at each number."
+   ],
+   "visual": [
+    "Draw a clock.",
+    "Write 5, 10 and 15 by the first 3 numbers.",
+    "Keep counting in 5s around the clock."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted in 5s up to 60, the answer."
+ },
+ {
+  "lid": 2564,
+  "set": {
+   "concrete": [
+    "Build 45 with 4 rods and 5 cubes.",
+    "Take away 1 rod and 5 cubes.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Start at 45.",
+    "Draw a jump back of 10.",
+    "Draw a jump back of 5.",
+    "Write the number you land on."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted to 30 and jumped to 30 for 45 − 15."
+ },
+ {
+  "lid": 2565,
+  "set": {
+   "concrete": [
+    "Build 75 minutes: 7 rods and 5 cubes.",
+    "Put 6 rods together: 60 minutes is 1 hour.",
+    "Count the rods and cubes that are left."
+   ],
+   "visual": [
+    "Draw a bar of 75.",
+    "Split off 60: 60 minutes is 1 hour.",
+    "Find the other part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card gave 1 hour and 15 minutes."
+ },
+ {
+  "lid": 2566,
+  "set": {
+   "concrete": [
+    "Set the clock to 5:00.",
+    "Turn the minute hand once around.",
+    "Turn on 15 more minutes.",
+    "Read the clock."
+   ],
+   "visual": [
+    "Draw a time line from 5:00.",
+    "Draw a jump of 1 hour.",
+    "Draw a jump of 15 minutes.",
+    "Write the end time."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card gave 6:15 and said the clock cannot show 5:75."
+ },
+ {
+  "lid": 2567,
+  "set": {
+   "concrete": [
+    "Set a clock with movable hands to 9:15.",
+    "Turn the minute hand on in jumps: 15, 15.",
+    "Read the clock."
+   ],
+   "visual": [
+    "Draw a time line.",
+    "Mark 9:15.",
+    "Draw the jumps on: 15, 15.",
+    "Write the end time."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card read 9:45, the end time."
+ },
+ {
+  "lid": 2568,
+  "set": {
+   "visual": [
+    "Point to the time line on the slide.",
+    "Count from 1:30 to 2:00.",
+    "Write it in the first box.",
+    "Write the minutes left in the second box.",
+    "Write the end time."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2569,
+  "set": {
+   "concrete": [
+    "Set a clock with movable hands to 7:10.",
+    "Turn the minute hand back in jumps: 1 hour, 10.",
+    "Read the clock."
+   ],
+   "visual": [
+    "Draw a time line.",
+    "Mark 7:10.",
+    "Draw the jumps back: 1 hour, 10.",
+    "Write the start time."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card read 6:00, the start time."
+ },
+ {
+  "lid": 2573,
+  "set": {
+   "visual": [
+    "Draw a time line.",
+    "Mark 12:00.",
+    "Draw the jumps on: 10, 10, 10, 10.",
+    "Write the end time.",
+    "Circle it in the answers."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2576,
+  "set": {
+   "concrete": [
+    "Set the clock to 3:00.",
+    "Turn the minute hand once around: 1 hour.",
+    "Turn on 30 more minutes.",
+    "Read the clock.",
+    "Check Omar's time."
+   ],
+   "visual": [
+    "Draw a bar of 90.",
+    "Split it into 60 and 30.",
+    "Draw a time line from 3:00.",
+    "Draw a jump of 1 hour, then a jump of 30 minutes."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2577,
+  "set": {
+   "concrete": [
+    "Turn the minute hand all the way around once.",
+    "Count in 5s at each number."
+   ],
+   "visual": [
+    "Draw a clock.",
+    "Write 5, 10 and 15 by the first 3 numbers.",
+    "Keep counting in 5s around the clock."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted 12 jumps of 5 is 60, the answer."
+ },
+ {
+  "lid": 2578,
+  "set": {
+   "concrete": [
+    "Set a clock to 3:00.",
+    "Move the minute hand on in 5s to 3:30.",
+    "Count the jumps of 5 minutes."
+   ],
+   "visual": [
+    "Draw a time line from 3:00 to 3:30.",
+    "Draw 6 jumps of 5 minutes.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 30 minutes, the answer."
+ },
+ {
+  "lid": 2579,
+  "set": {
+   "concrete": [
+    "Build 60 with 6 rods.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 35: 3 rods and 5 cubes.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a line 35 to 60.",
+    "Jump +5 to 40.",
+    "Jump +20 to 60.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card gave 25 left for 60 − 35."
+ },
+ {
+  "lid": 2581,
+  "set": {
+   "visual": [
+    "Point to the start clock: 1:05.",
+    "Point to the finish clock: 1:50.",
+    "Draw a time line from 1:05 to 1:50.",
+    "Draw jumps of 5 minutes.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2582,
+  "set": {
+   "concrete": [
+    "Set a clock to 7:40.",
+    "Move the minute hand on to 8:00.",
+    "Count the minutes.",
+    "Move it on to 8:15.",
+    "Count the minutes.",
+    "Add the two parts."
+   ],
+   "visual": [
+    "Point to the time line on the slide.",
+    "Count from 7:40 to 8:00.",
+    "Write it in the first box.",
+    "Count from 8:00 to 8:15.",
+    "Write it in the second box.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2583,
+  "set": {
+   "concrete": [
+    "Set a clock to each film's start time.",
+    "Jump 1 hour.",
+    "Count the minutes on to the end time."
+   ],
+   "visual": [
+    "Draw 2 time lines.",
+    "Write the jumps on each."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card gave both durations, 1 hour 35 and 1 hour 45."
+ },
+ {
+  "lid": 2584,
+  "set": {
+   "concrete": [
+    "Set a clock to 7:35.",
+    "Move the minute hand on to 8:00.",
+    "Count the minutes.",
+    "Move it on to 8:21.",
+    "Count the minutes.",
+    "Add the two parts."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2585,
+  "set": {
+   "concrete": [
+    "Set a clock to 3:00.",
+    "Count in 5s to 3:40.",
+    "Set a clock to 3:10.",
+    "Count in 5s to 3:45.",
+    "Compare the two durations."
+   ],
+   "visual": [
+    "Draw 2 time lines.",
+    "Write the minutes on each."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2586,
+  "set": {
+   "concrete": [
+    "Set a clock to 7:00.",
+    "Move the minute hand all the way around.",
+    "Look where the hour hand is."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line, and UK \"round\"."
+ },
+ {
+  "lid": 2587,
+  "set": {
+   "concrete": [
+    "Set a clock to 11:45.",
+    "Move the minute hand on to 12:00.",
+    "Count the minutes.",
+    "Move it on to 12:30.",
+    "Count the minutes.",
+    "Add the two parts."
+   ],
+   "visual": [
+    "Point to the start clock: 11:45.",
+    "Point to the finish clock: 12:30.",
+    "Draw a time line: 11:45, 12:00, 12:30.",
+    "Draw the two jumps.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2588,
+  "set": {
+   "concrete": [
+    "Set a clock to 2:50.",
+    "Turn the minute hand once around to 3:50: 1 hour.",
+    "Move it on to 4:35.",
+    "Count the minutes.",
+    "Say the hours and minutes."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2589,
+  "set": {
+   "concrete": [
+    "Set a clock to 4:50.",
+    "Move the minute hand on to 5:00.",
+    "Count the minutes.",
+    "Move it on to 5:10.",
+    "Count the minutes.",
+    "Add the two parts.",
+    "Compare with Huda's 60."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2590,
+  "set": {
+   "concrete": [
+    "Put 2 cubes on each of 3 plates.",
+    "Count all the cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted all to 6, the answer."
+ },
+ {
+  "lid": 2591,
+  "set": {
+   "visual": [
+    "Draw a 3 by 2 array.",
+    "Count in 2s."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2592,
+  "set": {
+   "concrete": [
+    "Make towers of 4 cubes: 3 towers, then 1 more.",
+    "Count the cubes in 4s."
+   ],
+   "visual": [
+    "Draw a line.",
+    "Jump 4 each time."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted in 4s to 16, the answer."
+ },
+ {
+  "lid": 2593,
+  "set": {
+   "visual": [
+    "Point to the 3 hats and the 2 scarves.",
+    "Point to each row of the Hat and Scarf table.",
+    "Count the rows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 2 + 2 + 2 = 6 for the Exit question."
+ },
+ {
+  "lid": 2594,
+  "set": {
+   "visual": [
+    "Draw a table: 2 rows, 2 columns.",
+    "Put a dot in each box.",
+    "Count the dots row by row: 2 + 2."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2595,
+  "set": {
+   "visual": [
+    "Draw a table: 3 rows, 2 columns.",
+    "Put a dot in each box.",
+    "Count the dots row by row: 2 + 2 + 2."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2596,
+  "set": {
+   "visual": [
+    "Draw a table: 4 rows, 2 columns.",
+    "Put a dot in each box.",
+    "Count the dots row by row: 2 + 2 + 2 + 2."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2597,
+  "set": {
+   "visual": [
+    "Draw a table: 4 rows, 5 columns.",
+    "Put a dot in each box.",
+    "Count the dots row by row: 5 + 5 + 5 + 5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2598,
+  "set": {
+   "visual": [
+    "Draw a table: 5 rows, 3 columns.",
+    "Put a dot in each box.",
+    "Count the dots row by row: 3 + 3 + 3 + 3 + 3."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2600,
+  "set": {
+   "visual": [
+    "Draw a table: 5 rows, 3 columns.",
+    "Put a dot in each box.",
+    "Count the dots row by row: 3 + 3 + 3 + 3 + 3."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2601,
+  "set": {
+   "visual": [
+    "Draw 3 rows.",
+    "Share the 12 dots into the rows."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2602,
+  "set": {
+   "visual": [
+    "Draw a table of drinks and fruits.",
+    "Split each box in 2 for the snacks."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2603,
+  "set": {
+   "concrete": [
+    "Put out 4 rods.",
+    "Count in 10s."
+   ],
+   "visual": [
+    "Point to each rod on the slide.",
+    "Count in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted in 10s to 40, the answer."
+ },
+ {
+  "lid": 2604,
+  "set": {
+   "concrete": [
+    "Put out 9 rods.",
+    "Add 1 more rod.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw a line in 10s.",
+    "Jump 10 from 90.",
+    "Read the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      90
+     ],
+     "marks": [
+      90
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 10 rods is 100, and the jump landed on 100."
+ },
+ {
+  "lid": 2605,
+  "set": {
+   "concrete": [
+    "Put out base 10 flats like the slide.",
+    "Count them in 100s."
+   ],
+   "visual": [
+    "Point to each flat on the slide.",
+    "Count in 100s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted to 300, the answer."
+ },
+ {
+  "lid": 2606,
+  "set": {
+   "concrete": [
+    "Use base 10 flats.",
+    "Put out one flat for each box.",
+    "Count the flats in 100s."
+   ],
+   "visual": [
+    "Point to each box of 100 on the slide.",
+    "Write the running total under each box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 400, the answer."
+ },
+ {
+  "lid": 2607,
+  "set": {
+   "concrete": [
+    "Put out 5 hundreds flats. They are the bags.",
+    "Add 2 more flats for the 2 new bags.",
+    "Count in 100s from 500."
+   ],
+   "visual": [
+    "Look at the 5 blue cards and 2 yellow cards. Each is 100.",
+    "Draw a bar: 500 and 200.",
+    "Write ? on top."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted to 700, the answer."
+ },
+ {
+  "lid": 2608,
+  "set": {
+   "concrete": [
+    "Use base 10 flats.",
+    "Put out one flat for each bag.",
+    "Count the flats in 100s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 600, the answer."
+ },
+ {
+  "lid": 2609,
+  "set": {
+   "concrete": [
+    "Put out base 10 flats like the slide.",
+    "Count them in 100s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted to 300, the answer."
+ },
+ {
+  "lid": 2610,
+  "set": {
+   "concrete": [
+    "Lay rods on 1 flat until it is covered.",
+    "Count the rods.",
+    "Put 6 flats in a row.",
+    "Count the tens in all 6 flats."
+   ],
+   "visual": [
+    "Draw 1 flat.",
+    "Split it into rods.",
+    "Count the rods.",
+    "Draw 6 flats.",
+    "Count the tens in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 100,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 10 rods in a flat and 10 tens on each flat, and the tool loaded 10 rods."
+ },
+ {
+  "lid": 2613,
+  "set": {
+   "concrete": [
+    "Put out a rod for each rod on the slide.",
+    "Make a group of 10 rods.",
+    "Count the groups.",
+    "Count the rods left."
+   ],
+   "visual": [
+    "Point to each rod on the slide.",
+    "Count the rods.",
+    "Circle a group of 10 rods.",
+    "Count the rods left."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2614,
+  "set": {
+   "concrete": [
+    "Put out 9 flats: 900.",
+    "Take away 1 flat.",
+    "Say the number.",
+    "Keep taking away 1 flat at a time."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2615,
+  "set": {
+   "concrete": [
+    "Put out a rod for each rod on the slide.",
+    "Exchange 10 rods for 1 flat.",
+    "Count the flats.",
+    "Count the rods left."
+   ],
+   "visual": [
+    "Point to each rod on the slide.",
+    "Count the rods.",
+    "Circle a group of 10 rods.",
+    "Count the rods left."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2618,
+  "set": {
+   "concrete": [
+    "Put out 9 flats: 900.",
+    "Add 1 more flat: 10 hundreds.",
+    "Stack the 10 flats.",
+    "Compare them with a thousand cube."
+   ],
+   "visual": [
+    "Draw a line in 100s.",
+    "Jump 100 from 900."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": [
+      0,
+      900
+     ],
+     "marks": [
+      900
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The number line labeled 1,000 where the jump from 900 lands."
+ },
+ {
+  "lid": 2620,
+  "set": {
+   "concrete": [
+    "Put 2 flats and 5 rods on a chart.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw 2 hundreds counters and 5 tens counters.",
+    "Write the digit for each column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card read 250 and wrote its digits, the answer."
+ },
+ {
+  "lid": 2621,
+  "set": {
+   "concrete": [
+    "Build 384.",
+    "Point to the rods.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw a place value chart for 384.",
+    "Circle the tens column.",
+    "Count the tens in 10s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card said 8 tens is 80, the answer."
+ },
+ {
+  "lid": 2622,
+  "set": {
+   "concrete": [
+    "Build 500.",
+    "Count the flats."
+   ],
+   "visual": [
+    "Draw squares of 100 until you reach 500.",
+    "Count the squares."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted 5 flats and drew 5 squares, the answer."
+ },
+ {
+  "lid": 2623,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 400
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 400
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The place value tools loaded 430, one of the answers."
+ },
+ {
+  "lid": 2624,
+  "set": {
+   "concrete": [
+    "Put the counters in the chart: hundreds first, then tens, then ones.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card read 438, the answer."
+ },
+ {
+  "lid": 2625,
+  "set": {
+   "visual": [
+    "Point to the counters in each column.",
+    "Count each kind of counter.",
+    "Write each count.",
+    "Write the number."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2626,
+  "set": {
+   "visual": [
+    "Point to each counter on the slide.",
+    "Count each kind of counter.",
+    "Write each count.",
+    "Write the number."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2627,
+  "set": {
+   "visual": [
+    "Point to the counters in each column.",
+    "Count each kind of counter.",
+    "Write each count.",
+    "Write the number."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2628,
+  "set": {
+   "visual": [
+    "Point to the counters in each column.",
+    "Count each kind of counter.",
+    "Write each count.",
+    "Write the number."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2633,
+  "set": {
+   "concrete": [
+    "Put out 4 flats, 21 rods and 14 cubes.",
+    "Exchange 10 rods for 1 flat.",
+    "Exchange 10 more rods for 1 flat.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the flats, rods and cubes."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2634,
+  "set": {
+   "visual": [
+    "Point to the 3 hundreds counters.",
+    "Draw 3 more counters in the tens or ones.",
+    "Write the number.",
+    "Draw them another way.",
+    "Write that number."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2636,
+  "set": {
+   "concrete": [
+    "Lay out 4 ten rods one at a time.",
+    "Count in 10s as you lay each one."
+   ],
+   "visual": [
+    "Draw jumps of 10 on a number line: 10, 20, 30.",
+    "Draw one more jump of 10.",
+    "Write the number you land on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 40 and wrote 40, the answer."
+ },
+ {
+  "lid": 2637,
+  "set": {
+   "concrete": [
+    "Take 5 ten rods.",
+    "Take 3 away.",
+    "Count what is left in 10s."
+   ],
+   "visual": [
+    "Draw 5 tens.",
+    "Cross out 3.",
+    "Count the tens that are left in 10s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted 2 rods, 20, for 50 − 30."
+ },
+ {
+  "lid": 2638,
+  "set": {
+   "concrete": [
+    "Put out a stick for each tally mark: a gate of 5, then the rest.",
+    "Count the gate: 5.",
+    "Count on the other sticks."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tally",
+     "n": 7,
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the gate of 5.",
+    "Point to the marks after the gate.",
+    "Count on from 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "n": 7,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card put out 7 sticks and counted to 7, and the tally tool showed the count."
+ },
+ {
+  "lid": 2640,
+  "set": {
+   "concrete": [
+    "Build cube towers: 5, 7, 3, 2.",
+    "Find the shortest tower."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named the bird as the shortest tower."
+ },
+ {
+  "lid": 2642,
+  "set": {
+   "concrete": [
+    "Lay a ruler across from the top of the Tuesday bar.",
+    "Put a finger where the ruler meets the scale.",
+    "Read the number.",
+    "Compare it with 25."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2646,
+  "set": {
+   "visual": [
+    "Point to each bar.",
+    "Write its number on top.",
+    "Check Ali's bar against 6.",
+    "Find the tallest bar.",
+    "Find the gap between Sara and Omar."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 2647,
+  "set": {
+   "visual": [
+    "Point to each bar.",
+    "Write its number on top.",
+    "Draw a bar split into 4 parts: 8, 6, 4 and 3.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ }
+]

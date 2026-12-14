@@ -1,0 +1,2288 @@
+[
+ {
+  "id": 734,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide: 4 equal parts.",
+    "Count the shaded parts: 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded bar."
+ },
+ {
+  "id": 737,
+  "set": {
+   "visual": [
+    "Point to the 10 dh coin.",
+    "Draw a bar of 10 ones next to it."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the coin."
+ },
+ {
+  "id": 743,
+  "set": {
+   "concrete": [
+    "Put out play coins like the picture: 25, 25, 10, 5 and 1 dh.",
+    "Put the coins in a line, the coin worth the most first.",
+    "Count on: 25, 50, 60, 65, 66."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Coins are drawn on the slide, not a list."
+ },
+ {
+  "id": 744,
+  "set": {
+   "concrete": [
+    "Put out play coins for box A and box B.",
+    "Count A: 10, 20, 30. Count B: 25, 35.",
+    "Build 30 and 35 with ten rods and cubes: 35 is more."
+   ],
+   "visual": [
+    "Draw a bar of 30 for A.",
+    "Draw a bar of 35 for B."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "65 loose cubes is too many; no brackets."
+ },
+ {
+  "id": 747,
+  "set": {
+   "concrete": [
+    "Build each value with ten rods and cubes: 5, 1, 25, 10.",
+    "The biggest build is 25."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "41 loose cubes is too many."
+ },
+ {
+  "id": 750,
+  "set": {
+   "visual": [
+    "Draw tens as sticks and ones as dots.",
+    "Circle 10 ones: 1 new ten."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use the word Circle."
+ },
+ {
+  "id": 751,
+  "set": {
+   "concrete": [
+    "Count Sara's coins: 40. Count Omar's: 25, 35, 40, 41.",
+    "Build 40 and 41 with ten rods and cubes.",
+    "Compare: 41 has 1 more cube."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "81 loose cubes is too many."
+ },
+ {
+  "id": 752,
+  "set": {
+   "concrete": [
+    "Put the coins in a line, the coin worth the most first.",
+    "Count on from 25. Say each new total."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit step gave the total."
+ },
+ {
+  "id": 753,
+  "set": {
+   "concrete": [
+    "Put out play coins: 3 coins of 10 dh and 1 coin of 25 dh.",
+    "Count them.",
+    "Add the 5 dh coin. Count on 5 more."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the You Do answer."
+ },
+ {
+  "id": 760,
+  "set": {
+   "concrete": [
+    "Put the bills in a line, the most first.",
+    "Count on: 10, 15, 16."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 761,
+  "set": {
+   "concrete": [
+    "Put a pile of play bills and coins on the table.",
+    "Move the bills to one side.",
+    "Bills are riyals."
+   ],
+   "visual": [
+    "Point to the QR 5 bill: a rectangle.",
+    "Point to the 5 dh coin: a circle."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "US word bills, not notes. Point to the drawn bill and coin; no brackets."
+ },
+ {
+  "id": 762,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "Count the QR tray: 5, 6.",
+    "Count the dh tray: 10, 20, 21."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 763,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "Count the QR tray: 5, 6.",
+    "Count the dh tray: 50, 75, 80."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 764,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "QR tray: 10, 11.",
+    "dh tray: 50, 75."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 765,
+  "set": {
+   "concrete": [
+    "Lay out play money for the list.",
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "Count each tray."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes. Play money."
+ },
+ {
+  "id": 766,
+  "set": {
+   "concrete": [
+    "Put QR 10 on a part-whole mat.",
+    "Add QR 1 bills until the bills make QR 15.",
+    "5 bills of QR 1: one QR 5 bill."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 767,
+  "set": {
+   "concrete": [
+    "Hold a QR 5 bill in one hand, a 10 dh coin in the other.",
+    "Put them in 2 trays.",
+    "They do not go in one tray."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 768,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "QR: 5, 6. dh: 10, 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 769,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "QR: 10, 20. dh: 50, 51."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 770,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "QR: 5. dh: 25, 50."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 771,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "QR: 5, 6, 7. dh: 25, 35, 40."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 772,
+  "set": {
+   "concrete": [
+    "Lay out play money for the list.",
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "QR: 2. dh: 25, 50, 60, 65, 66."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes. Play money."
+ },
+ {
+  "id": 774,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "Count the QR tray. Count the dh tray."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "US word bills, not notes. Exit step gave the total."
+ },
+ {
+  "id": 775,
+  "set": {
+   "concrete": [
+    "Put QR 10 on a part-whole mat.",
+    "Add QR 1 bills until the bills make QR 11.",
+    "Count the QR 1 bills you added."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "US word bills, not notes. Step gave the You Do answer."
+ },
+ {
+  "id": 776,
+  "set": {
+   "concrete": [
+    "Put Ahmed's money in 2 trays: QR 5 and 20 dh.",
+    "Add QR 1 to the QR tray. Count it.",
+    "Add 30 dh to the dh tray. Count it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the You Do answer."
+ },
+ {
+  "id": 777,
+  "set": {
+   "concrete": [
+    "Put QR 10 and QR 1 on a part-whole mat.",
+    "Add QR 1 bills until the bills make QR 16.",
+    "Count the QR 1 bills you added. Find one bill worth the same."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "US word bills, not notes. Step gave the You Do answer."
+ },
+ {
+  "id": 779,
+  "set": {
+   "visual": [
+    "Point to shape A: 4 equal parts.",
+    "Count the 3 shaded parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows shapes A and B."
+ },
+ {
+  "id": 783,
+  "set": {
+   "concrete": [
+    "Lay 5 bills of QR 1 on a QR 5 bill.",
+    "Count them: 5."
+   ],
+   "visual": [
+    "Point to the QR 5 bill.",
+    "Draw 5 small QR 1 bills under it."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "US word bills, not notes. Slide already shows the QR 5 bill."
+ },
+ {
+  "id": 785,
+  "set": {
+   "concrete": [
+    "Put out 4 bills of QR 5.",
+    "Put 5 cubes on each bill.",
+    "Count in 5s: 20."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 786,
+  "set": {
+   "concrete": [
+    "Put the bills in a line, the bill worth the most first.",
+    "Count on: 10, 20, 30, 35, 36."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 787,
+  "set": {
+   "concrete": [
+    "Put out 3 bills of QR 10.",
+    "Exchange each bill for a ten rod.",
+    "Count in 10s: 30."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 788,
+  "set": {
+   "concrete": [
+    "Put the bills in a line, the bill worth the most first.",
+    "Count on: 50, 60, 70, 75, 76, 77."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 789,
+  "set": {
+   "concrete": [
+    "Lay out bills for the list.",
+    "Touch each one: 50, 60, 65, 70, 71."
+   ],
+   "visual": [
+    "Draw a jump for each bill."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 790,
+  "set": {
+   "concrete": [
+    "Lay out A and B.",
+    "Exchange 2 bills of QR 5 for 1 bill of QR 10.",
+    "A becomes 2 bills of QR 10, like B."
+   ],
+   "visual": [
+    "Draw a bar of 20 for A.",
+    "Draw a bar of 20 for B."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes. No brackets."
+ },
+ {
+  "id": 791,
+  "set": {
+   "concrete": [
+    "Put out 5 bills of QR 10.",
+    "Count in 10s: 50."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 792,
+  "set": {
+   "concrete": [
+    "Put out 3 bills of QR 5.",
+    "Count in 5s: 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 793,
+  "set": {
+   "concrete": [
+    "Match each bill to a value card.",
+    "Put the cards in order.",
+    "The last card is 50."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 794,
+  "set": {
+   "concrete": [
+    "Put the bills in a line, the bill worth the most first.",
+    "Count on: 10, 20, 25, 26, 27."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 795,
+  "set": {
+   "concrete": [
+    "Lay out bills for the list.",
+    "Touch each one: 50, 60, 70, 80, 85."
+   ],
+   "visual": [
+    "Draw a jump for each bill."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, not notes."
+ },
+ {
+  "id": 796,
+  "set": {
+   "visual": [
+    "Draw tens as sticks and ones as dots.",
+    "Circle 10 ones: 1 new ten."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use the word Circle."
+ },
+ {
+  "id": 797,
+  "set": {
+   "concrete": [
+    "Put out play bills for Sara and Omar.",
+    "Count Sara's bills: 5, 10, 15, 16.",
+    "Count Omar's bills: 10, 15.",
+    "Compare: 16 is more."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "US word bills, not notes. Add a hands-on make step."
+ },
+ {
+  "id": 798,
+  "set": {
+   "concrete": [
+    "Put the bills in a line, the bill worth the most first.",
+    "Count on from 10. Say each new total."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "US word bills, not notes. Exit step gave the total."
+ },
+ {
+  "id": 799,
+  "set": {
+   "concrete": [
+    "Lay out 2 bills of QR 10 and 3 bills of QR 5.",
+    "Count them.",
+    "Add the QR 50 bill. Count on from 50."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: her bills and QR 50.",
+    "Count on from 50."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "US word bills, not notes. Steps gave the You Do answer."
+ },
+ {
+  "id": 800,
+  "set": {
+   "concrete": [
+    "Put out play bills for A and B.",
+    "Count each set.",
+    "Compare the 2 totals."
+   ],
+   "visual": [
+    "Draw a bar for A and a bar for B.",
+    "Find the longer bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 802,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "jumps": [
+      [
+       20,
+       30,
+       "+10"
+      ],
+      [
+       30,
+       40,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools now match rods and the jumps 20 to 40."
+ },
+ {
+  "id": 804,
+  "set": {
+   "visual": [
+    "Point to the full ten frame: 10.",
+    "Point to the 3 more. Count on: 11, 12, 13."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 3,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the ten frame; tool matches."
+ },
+ {
+  "id": 805,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       20,
+       "+10"
+      ],
+      [
+       20,
+       30,
+       "+10"
+      ],
+      [
+       30,
+       40,
+       "+10"
+      ],
+      [
+       40,
+       50,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Rods tool for rods, number line for jumps."
+ },
+ {
+  "id": 806,
+  "set": {
+   "visual": [
+    "Point to the full ten frame: 10.",
+    "Point to the 4 blue counters. Count on: 11, 12, 13, 14."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the ten frame and 4."
+ },
+ {
+  "id": 808,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 36,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool shows sticks and dots as rods and cubes."
+ },
+ {
+  "id": 809,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 23,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Make 2 bundles of 10 straws with bands.",
+    "Put 3 loose straws next to them.",
+    "Count the bundles in tens: 10, 20.",
+    "Count on the loose ones to 23."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Straws match the bundles tool; rods tool for sticks and dots."
+ },
+ {
+  "id": 810,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 47,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool shows sticks and dots as rods and cubes."
+ },
+ {
+  "id": 811,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Make 4 bundles of 10 straws with bands.",
+    "Put 5 loose straws next to them.",
+    "Count the bundles in tens: 10, 20, 30, 40.",
+    "Count on the loose ones to 45."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Straws match the bundles tool; rods tool for sticks and dots."
+ },
+ {
+  "id": 812,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 48,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Make 4 bundles of 10 straws with bands.",
+    "Put 8 loose straws next to them.",
+    "Count the bundles in tens: 10, 20, 30, 40.",
+    "Count on the loose ones to 48."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Straws match the bundles tool; rods tool for sticks and dots."
+ },
+ {
+  "id": 813,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 42,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool shows sticks and dots as rods and cubes."
+ },
+ {
+  "id": 814,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 27,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool shows sticks and dots as rods and cubes."
+ },
+ {
+  "id": 815,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 61,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Make 6 bundles of 10 straws with bands.",
+    "Put 1 loose straw next to them.",
+    "Count the bundles in tens: 10, 20, 30, 40, 50, 60.",
+    "Count on the loose ones to 61."
+   ],
+   "visual": [
+    "Draw 6 long sticks and 1 dot.",
+    "Write 6 in the tens and 1 in the ones."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Rods tool for sticks and dots; grammar."
+ },
+ {
+  "id": 816,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 51,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Make 5 bundles of 10 straws with bands.",
+    "Put 1 loose straw next to them.",
+    "Count the bundles in tens: 10, 20, 30, 40, 50.",
+    "Count on the loose ones to 51."
+   ],
+   "visual": [
+    "Draw 5 long sticks and 1 dot.",
+    "Write 5 in the tens and 1 in the ones."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "wording"
+  ],
+  "why": "Straws match the bundles tool; rods tool for sticks and dots; grammar."
+ },
+ {
+  "id": 817,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 54,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Make 5 bundles of 10 straws with bands.",
+    "Put 4 loose straws next to them.",
+    "Count the bundles in tens: 10, 20, 30, 40, 50.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw 5 long sticks and 4 dots.",
+    "Write the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "Rods tool for sticks and dots; answer hidden."
+ },
+ {
+  "id": 818,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 35,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Make 3 bundles of 10 straws with bands.",
+    "Put 5 loose straws next to them.",
+    "Count the bundles in tens: 10, 20, 30.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw 3 long sticks and 5 dots.",
+    "Write the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "math"
+  ],
+  "why": "Straws match the bundles tool; rods tool for sticks and dots; answer hidden."
+ },
+ {
+  "id": 819,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 32,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Make 3 bundles of 10 straws with bands.",
+    "Put 2 loose straws next to them.",
+    "Count the bundles in tens: 10, 20, 30.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw 3 long sticks and 2 dots.",
+    "Write the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "math"
+  ],
+  "why": "Straws match the bundles tool; rods tool for sticks and dots; answer hidden."
+ },
+ {
+  "id": 820,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 64,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Make 6 bundles of 10 straws with bands.",
+    "Put 4 loose straws next to them.",
+    "Count the bundles in tens: 10, 20, 30, 40, 50, 60.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw 6 long sticks and 4 dots.",
+    "Write the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "math"
+  ],
+  "why": "Straws match the bundles tool; rods tool for sticks and dots; answer hidden."
+ },
+ {
+  "id": 821,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Make 4 bundles of 10 straws with bands.",
+    "Put 6 loose straws next to them.",
+    "Count the bundles in tens: 10, 20, 30, 40.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw 4 long sticks and 6 dots.",
+    "Write the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "math"
+  ],
+  "why": "Straws match the bundles tool; rods tool for sticks and dots; answer hidden."
+ },
+ {
+  "id": 822,
+  "set": {
+   "concrete": [
+    "Make 9 bundles of 10 straws.",
+    "Add 10 loose straws.",
+    "Put a band on the 10 loose: 1 more bundle.",
+    "Count the bundles in tens."
+   ],
+   "visual": [
+    "Color the last column of a 100 square.",
+    "Count the colored squares in tens."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 823,
+  "set": {
+   "concrete": [
+    "Make 5 bundles and 3 loose straws. Count them.",
+    "Make 8 bundles. Count them in tens."
+   ],
+   "visual": [
+    "Draw 8 sticks.",
+    "Count them in tens."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 824,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 67,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "concrete": [
+    "Make 6 bundles of 10 straws with bands.",
+    "Put 7 loose straws next to them.",
+    "Count the bundles in tens: 10, 20, 30, 40, 50, 60.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw 6 long sticks and 7 dots.",
+    "Write the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "math"
+  ],
+  "why": "Straws match the bundles tool; rods tool for sticks and dots; answer hidden."
+ },
+ {
+  "id": 826,
+  "set": {
+   "visual": [
+    "Point to the 4 rods: 10, 20, 30, 40.",
+    "Point to the 3 cubes: 41, 42, 43."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 43,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows 4 rods and 3 cubes."
+ },
+ {
+  "id": 828,
+  "set": {
+   "concrete": [
+    "Put 13 counters on two ten frames: 10 and 3.",
+    "Take the 3 off the second frame.",
+    "Take 2 off the full frame. Count: 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Clear frame words."
+ },
+ {
+  "id": 829,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rekenrek",
+     "beads": 100,
+     "show": 99
+    }
+   ],
+   "visual": [
+    "Point to 97, 98, 99 on the track.",
+    "Point to the empty box: 1 more than 99.",
+    "Write 100."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 97,
+     "to": 100,
+     "hide": [
+      100
+     ],
+     "marker": 97
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Bead string tool; slide already shows the track."
+ },
+ {
+  "id": 831,
+  "set": {
+   "visual": [
+    "Point to each bundle on the slide: 10, 20 ... 100."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 10 bundles."
+ },
+ {
+  "id": 832,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 97,
+     "to": 102,
+     "labels": [
+      97,
+      98,
+      99
+     ],
+     "jumps": [
+      [
+       97,
+       98,
+       "+1"
+      ],
+      [
+       98,
+       99,
+       "+1"
+      ],
+      [
+       99,
+       100,
+       "+1"
+      ],
+      [
+       100,
+       101,
+       "+1"
+      ],
+      [
+       101,
+       102,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows all 5 jumps."
+ },
+ {
+  "id": 833,
+  "set": {
+   "visual": [
+    "Point to 107, 108, 109 on the track.",
+    "Write 110 in the next box: a new ten.",
+    "Write 111, 112."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the track."
+ },
+ {
+  "id": 834,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 11,
+     "ones": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows tens sticks and ones."
+ },
+ {
+  "id": 835,
+  "set": {
+   "visual": [
+    "Point to 98, 99, 100, 101 on the track.",
+    "Jump 1 each box. Write 102, 103."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the track."
+ },
+ {
+  "id": 836,
+  "set": {
+   "concrete": [
+    "Use a printed 120 chart.",
+    "Cover 104, 107, 113 and 116 with counters.",
+    "Say each row. Name each covered number."
+   ],
+   "visual": [
+    "Point to 103 on the slide chart.",
+    "Point to the box below it: 10 more, 113."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 120,
+     "window": [
+      101,
+      120
+     ],
+     "shade": [
+      103,
+      113
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Use a printed 120 chart like the tool; slide shows the rows."
+ },
+ {
+  "id": 837,
+  "set": {
+   "visual": [
+    "Point to 99, 100 and 103 on the track.",
+    "Jump 1 each box. Write 101, 102, 104."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the track."
+ },
+ {
+  "id": 838,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows tens sticks and ones."
+ },
+ {
+  "id": 840,
+  "set": {
+   "visual": [
+    "Point to 102, 103 and 107 on the track.",
+    "Write each empty box: 1 more each time."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the track."
+ },
+ {
+  "id": 841,
+  "set": {
+   "visual": [
+    "Point to 115 and 116 on the track.",
+    "Write each empty box: 1 more each time.",
+    "Point to 120: 12 tens."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the track."
+ },
+ {
+  "id": 842,
+  "set": {
+   "visual": [
+    "Point to 108, 109 and 113 on the track.",
+    "Write 110 in the next box: a new ten.",
+    "Write 111, 112."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the track."
+ },
+ {
+  "id": 843,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 96,
+     "to": 101,
+     "labels": [
+      96,
+      97
+     ],
+     "jumps": [
+      [
+       97,
+       98,
+       "+1"
+      ],
+      [
+       98,
+       99,
+       "+1"
+      ],
+      [
+       99,
+       100,
+       "+1"
+      ],
+      [
+       100,
+       101,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool line 96 to 101 with the 4 jumps."
+ },
+ {
+  "id": 844,
+  "set": {
+   "concrete": [
+    "Put out 11 bundles and 3 straws.",
+    "Count bundles: 10 ... 110. Count on the straws."
+   ],
+   "visual": [
+    "Point to the 11 bundles on the slide: 10 ... 110.",
+    "Point to the 3 straws. Count on."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 11,
+     "ones": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit steps gave the answer; slide shows the straws."
+ },
+ {
+  "id": 845,
+  "set": {
+   "visual": [
+    "Draw tens sticks and dots for each number.",
+    "Write each number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the You Do answer."
+ },
+ {
+  "id": 846,
+  "set": {
+   "concrete": [
+    "Show 12 bundles: 120.",
+    "Open 1 bundle.",
+    "Take away 1 straw at a time. Say each number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 12,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Gave the answer; no brackets; tool starts at 120."
+ },
+ {
+  "id": 847,
+  "set": {
+   "concrete": [
+    "Put out 10 bundles and 6 straws.",
+    "Count bundles: 10 ... 100. Count on the straws."
+   ],
+   "visual": [
+    "Point to the 10 bundles on the slide: 10 ... 100.",
+    "Point to the 6 straws. Count on."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the answer; slide shows the straws."
+ },
+ {
+  "id": 848,
+  "set": {
+   "concrete": [
+    "Use a printed 120 chart.",
+    "Find 96, 106 and 116 on it.",
+    "Read across and down to find each missing number."
+   ],
+   "visual": [
+    "Point to 96 and 97 on the slide: across is 1 more.",
+    "Point to 96 and 106: down is 10 more."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 120,
+     "window": [
+      91,
+      120
+     ],
+     "shade": [
+      96,
+      106,
+      116
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Cards 96 to 120 do not make these rows; no answers given."
+ },
+ {
+  "id": 849,
+  "set": {
+   "concrete": [
+    "Show 10 bundles and 9 straws: 109.",
+    "Add 1 straw. Bundle the loose 10.",
+    "Count the bundles in tens."
+   ],
+   "visual": [
+    "Point to 108, 109 and 200 on the track.",
+    "Draw a jump of 1 from 109.",
+    "Write the number after 109."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 108,
+     "to": 110,
+     "hide": [
+      110
+     ],
+     "marker": 109
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave the answer; slide track shows 200; no question."
+ },
+ {
+  "id": 850,
+  "set": {
+   "concrete": [
+    "Show 10 bundles: 100.",
+    "Add 10 straws one at a time, a finger each.",
+    "Bundle them. Count the bundles in tens."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the You Do answer."
+ },
+ {
+  "id": 851,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 15.",
+    "Jump back 4 from 14 to 10.",
+    "Jump back 2 more."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual now names the number line the tool shows."
+ },
+ {
+  "id": 852,
+  "set": {
+   "concrete": [
+    "Put a counter on 15 on a 100 chart.",
+    "Jump to 20, then 25.",
+    "Jump 5 more."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Hands of cubes did not match the 100 chart tool."
+ },
+ {
+  "id": 854,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Rods tool for ten rods."
+ },
+ {
+  "id": 855,
+  "set": {
+   "visual": [
+    "Point to the shape on the slide.",
+    "Run a finger round it: no straight sides.",
+    "Match it to its name card."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "square",
+      "triangle"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows one circle; tool matches."
+ },
+ {
+  "id": 856,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Point to line A: it bends.",
+    "Point to line B: it is straight."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows lines A and B; no shape tool fits."
+ },
+ {
+  "id": 857,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 9
+    }
+   ],
+   "visual": [
+    "Touch each stick on the slide as you count.",
+    "Say the last number: 9."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the sticks; sticks tool."
+ },
+ {
+  "id": 858,
+  "set": {
+   "visual": [
+    "Trace each shape on the slide with a finger.",
+    "Write the number of sides in its box."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "pentagon",
+      "triangle",
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the 4 shapes."
+ },
+ {
+  "id": 859,
+  "set": {
+   "visual": [
+    "Point to a start corner of the shape on the slide.",
+    "Mark and number each side.",
+    "Stop at the start corner: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the shape; tool shows that shape."
+ },
+ {
+  "id": 860,
+  "set": {
+   "visual": [
+    "Point to a start corner of the shape on the slide.",
+    "Mark and number each side.",
+    "Stop at the start corner: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        1
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the shape; tool shows that shape."
+ },
+ {
+  "id": 861,
+  "set": {
+   "visual": [
+    "Point to a start corner of the shape on the slide.",
+    "Number each side round the edge."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 4,
+     "shapes": [
+      [
+       [
+        1,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the shape; tool shows a 12-sided cross."
+ },
+ {
+  "id": 862,
+  "set": {
+   "visual": [
+    "Point to each orange mark on the slide.",
+    "Find the side with no mark."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shape and marks."
+ },
+ {
+  "id": 863,
+  "set": {
+   "visual": [
+    "Number the sides of Kim's shape on the slide.",
+    "Draw a square. Number its sides."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows Kim's shape."
+ },
+ {
+  "id": 864,
+  "set": {
+   "visual": [
+    "Number the sides of each shape on the slide."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "rotate": 36
+      },
+      {
+       "name": "triangle",
+       "rotate": 90
+      }
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows both shapes."
+ },
+ {
+  "id": 865,
+  "set": {
+   "visual": [
+    "Point to a start corner of the shape on the slide.",
+    "Mark and number each side.",
+    "Stop at the start corner: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "square",
+       "rotate": 45
+      }
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the shape."
+ },
+ {
+  "id": 866,
+  "set": {
+   "visual": [
+    "Number the sides of the arrow shape on the slide.",
+    "Draw a triangle. Number its sides."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the arrow shape."
+ },
+ {
+  "id": 867,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "hexagon",
+       "regular": false
+      },
+      "pentagon",
+      "octagon",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows the 4 slide shapes."
+ },
+ {
+  "id": 868,
+  "set": {
+   "concrete": [
+    "Make the shape with straws, one straw for each side.",
+    "Put a counter on each straw as you count.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to a start corner of the shape on the slide.",
+    "Mark and number each side.",
+    "Stop at the start corner."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit steps gave the answer; slide shows the shape."
+ },
+ {
+  "id": 869,
+  "set": {
+   "concrete": [
+    "Make the shape with straws, one straw for each side.",
+    "Put a counter on each straw as you count.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to a start corner of the shape on the slide.",
+    "Mark and number each side.",
+    "Stop at the start corner."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer; slide shows the shape."
+ },
+ {
+  "id": 871,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon",
+      {
+       "name": "hexagon",
+       "regular": false
+      },
+      "pentagon",
+      "octagon"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows the slide shapes."
+ },
+ {
+  "id": 872,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Tool shapes added to 12, not 15; empty board."
+ },
+ {
+  "id": 873,
+  "set": {
+   "visual": [
+    "Number the sides of Kim's shape on the slide.",
+    "Count the numbers."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "hexagon",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the answer; slide shows Kim's shape."
+ }
+]

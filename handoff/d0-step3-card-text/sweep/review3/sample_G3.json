@@ -1,0 +1,1201 @@
+[
+ {
+  "id": "g3-count-beyond-1|16|1",
+  "slug": "g3-count-beyond-1",
+  "slide": 16,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 16,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 17,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Count beyond 1 3 ★★★ What is each jump? Write the next 2 numbers. 1 2 8 1 4 8 1 6 8",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Lay 3 eighths strips end to end.",
+    "Count the eighths from 1 and 2 eighths to 1 and 4 eighths.",
+    "Jump on by that many eighths 2 more times."
+   ],
+   "visual": [
+    "Draw a line in eighths.",
+    "Mark 1 and 2 eighths, 1 and 4 eighths and 1 and 6 eighths.",
+    "Draw the jumps between them.",
+    "Draw 2 more jumps of the same size."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay 3 eighths strips end to end.",
+     "Count the eighths from 1 and 2 eighths to 1 and 4 eighths.",
+     "Jump on by that many eighths 2 more times."
+    ],
+    "visual": [
+     "Draw a line in eighths.",
+     "Mark 1 and 2 eighths, 1 and 4 eighths and 1 and 6 eighths.",
+     "Draw the jumps between them.",
+     "Draw 2 more jumps of the same size."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“1 and 6 eighths and 2 eighths make 2.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-count-beyond-1_s16.png"
+ },
+ {
+  "id": "g3-use-factor-pairs|20|1",
+  "slug": "g3-use-factor-pairs",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Use factor pairs 2 ★ Find the missing numbers. 3 × = 18 ÷ 9 = 5 Answer: 6; 45",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Deal 18 counters into 3 rows.",
+    "Count one row.",
+    "Take a printed 5 by 9 array.",
+    "Count it in 9s."
+   ],
+   "visual": [
+    "Draw 3 rows and fill to 18.",
+    "Draw 5 groups of 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 18,
+     "groups": 3,
+     "mode": "share"
+    },
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 9
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 9,
+     "total": "?",
+     "answer": 45
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Deal 18 counters into 3 rows.",
+     "Count one row.",
+     "Take a printed 5 by 9 array.",
+     "Count it in 9s."
+    ],
+    "visual": [
+     "Draw 3 rows and fill to 18.",
+     "Draw 5 groups of 9."
+    ],
+    "concrete_tool": [
+     {
+      "k": "sharemat",
+      "total": 18,
+      "groups": 3,
+      "mode": "share"
+     },
+     {
+      "k": "array",
+      "rows": 5,
+      "cols": 9
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 5,
+      "each": 9,
+      "total": "?",
+      "answer": 45
+     }
+    ],
+    "teacher": "“Use a times fact for each box.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-use-factor-pairs_s20.png"
+ },
+ {
+  "id": "g3-hundredths-as-decimals|21|1",
+  "slug": "g3-hundredths-as-decimals",
+  "slide": 21,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 21,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Hundredths as decimals 2 ★★ Rosie says, “3 hundreds is the same as 0 . 03.” Is Rosie correct? Yes No 3 hundreds =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 3 hundreds with 3 flats.",
+    "Shade 3 small squares on a hundred square for 0.03.",
+    "Put them side by side. Compare."
+   ],
+   "visual": [
+    "Draw 3 flats as 3 big squares.",
+    "Draw a hundred square. Shade 3 small squares.",
+    "Compare the two pictures."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 300,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 3,
+     "show": "hidden"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 300,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 3,
+     "show": "hidden"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 3 hundreds with 3 flats.",
+     "Shade 3 small squares on a hundred square for 0.03.",
+     "Put them side by side. Compare."
+    ],
+    "visual": [
+     "Draw 3 flats as 3 big squares.",
+     "Draw a hundred square. Shade 3 small squares.",
+     "Compare the two pictures."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 300,
+      "op": "show",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 3,
+      "show": "hidden"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "base10",
+      "a": 300,
+      "op": "show",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 3,
+      "show": "hidden"
+     }
+    ],
+    "teacher": "“Hundreds and hundredths are different.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-hundredths-as-decimals_s21.png"
+ },
+ {
+  "id": "g3-divide-a-3-digit-number-by-a-1-digit-number|13|1",
+  "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+  "slide": 13,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 17,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Divide a 3-digit number by a 1-digit number 2 ★ Find the answers. 963 ÷ 3 = 884 ÷ 4 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 963 with base 10: 9 flats, 6 rods, 3 cubes.",
+    "Share each place into 3 equal groups.",
+    "Count 1 group.",
+    "Do the same with 884 in 4 groups."
+   ],
+   "visual": [
+    "Draw a part-whole model: 963 = 900 + 60 + 3.",
+    "Write ÷ 3 under each part.",
+    "Add the answers."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 963 with base 10: 9 flats, 6 rods, 3 cubes.",
+     "Share each place into 3 equal groups.",
+     "Count 1 group.",
+     "Do the same with 884 in 4 groups."
+    ],
+    "visual": [
+     "Draw a part-whole model: 963 = 900 + 60 + 3.",
+     "Write ÷ 3 under each part.",
+     "Add the answers."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“3 divides every part, so we share each part and add: 963 ÷ 3 = 321.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-divide-a-3-digit-number-by-a-1-digit-number_s13.png"
+ },
+ {
+  "id": "g3-perimeter-on-a-grid|20|1",
+  "slug": "g3-perimeter-on-a-grid",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Perimeter on a grid 3 ★★ Each square is 1 cm. Find the perimeter of the shape. Perimeter = cm Answer: 18 cm",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build the L with 14 square tiles.",
+    "Put a counter on the top left corner.",
+    "Walk it around the edge. Count each 1 cm."
+   ],
+   "visual": [
+    "Number the 6 sides.",
+    "Write each length: 2, 2, 3, 2, 5, 4.",
+    "Add the 6 lengths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 7,
+     "rows": 6
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      2,
+      2,
+      3,
+      2,
+      5,
+      4
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build the L with 14 square tiles.",
+     "Put a counter on the top left corner.",
+     "Walk it around the edge. Count each 1 cm."
+    ],
+    "visual": [
+     "Number the 6 sides.",
+     "Write each length: 2, 2, 3, 2, 5, 4.",
+     "Add the 6 lengths."
+    ],
+    "concrete_tool": [
+     {
+      "k": "areatiles",
+      "cols": 7,
+      "rows": 6
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "perimeter",
+      "sides": [
+       2,
+       2,
+       3,
+       2,
+       5,
+       4
+      ],
+      "show": "perimeter",
+      "units": "cm"
+     }
+    ],
+    "teacher": "“Every side is part of the way around, so we add all 6.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-perimeter-on-a-grid_s20.png"
+ },
+ {
+  "id": "g3-multiples-of-3|14|1",
+  "slug": "g3-multiples-of-3",
+  "slide": 14,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 14,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 16,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Multiples of 3 2 ★★ Find 5 × 3 + 1 × 3. Circle the answer. a) 15 b) 16 c) 18 d) 21",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 5 towers of 3 cubes.",
+    "Add 1 more tower.",
+    "Count in 3s."
+   ],
+   "visual": [
+    "Draw 5 circles of 3 dots, then 1 more."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 6,
+     "each": 3,
+     "total": "?",
+     "answer": 18
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 5 towers of 3 cubes.",
+     "Add 1 more tower.",
+     "Count in 3s."
+    ],
+    "visual": [
+     "Draw 5 circles of 3 dots, then 1 more."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cubes",
+      "towers": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 6,
+      "each": 3,
+      "total": "?",
+      "answer": 18
+     }
+    ],
+    "teacher": "“5 groups and 1 more group is 6 groups of 3.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-multiples-of-3_s14.png"
+ },
+ {
+  "id": "g3-hundredths-as-fractions|15|1",
+  "slug": "g3-hundredths-as-fractions",
+  "slide": 15,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 15,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 16,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Hundredths as fractions 4 ★★★ Eva says 32 100 is greater than 4 10 . Is Eva right? Explain. Yes No",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Shade 32 squares on a hundred square.",
+    "Shade 4 columns on another hundred square.",
+    "Count the squares in the 4 columns.",
+    "Compare the two shaded parts."
+   ],
+   "visual": [
+    "Point to the first grid: 32 blue squares.",
+    "Point to the second grid: 4 blue columns.",
+    "Count the squares in the 4 columns.",
+    "Compare the two counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 32,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 40,
+     "show": "hidden"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 32,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 40,
+     "show": "hidden"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Shade 32 squares on a hundred square.",
+     "Shade 4 columns on another hundred square.",
+     "Count the squares in the 4 columns.",
+     "Compare the two shaded parts."
+    ],
+    "visual": [
+     "Point to the first grid: 32 blue squares.",
+     "Point to the second grid: 4 blue columns.",
+     "Count the squares in the 4 columns.",
+     "Compare the two counts."
+    ],
+    "concrete_tool": [
+     {
+      "k": "decimalgrid",
+      "shaded": 32,
+      "show": "hidden"
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 40,
+      "show": "hidden"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "decimalgrid",
+      "shaded": 32,
+      "show": "hidden"
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 40,
+      "show": "hidden"
+     }
+    ],
+    "teacher": "“Change tenths to hundredths. Then compare.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-hundredths-as-fractions_s15.png"
+ },
+ {
+  "id": "g3-related-facts-multiplication-and-division|18|1",
+  "slug": "g3-related-facts-multiplication-and-division",
+  "slide": 18,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 18,
+    "title": "Exit ticket",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Exit ticket Related facts - multiplication and division 1 I know 8 × 6 = 48. Complete. 80 × 6 = 8 × 600 = 2 I know 42 ÷ 6 = 7. Complete. 420 ÷ 6 = Then tick: ☐ I can do this. ☐ I need more practice. Answer: 480. 4,800. | 70",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Take a printed 8 by 6 array: 48 dots.",
+    "Each dot is a ten. Say: 48 tens.",
+    "Each dot is a hundred. Say: 48 hundreds.",
+    "Write each as a number."
+   ],
+   "visual": [
+    "Draw 8 rows of 6 dots.",
+    "Write 48 tens under it.",
+    "Write 48 hundreds under it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": 6,
+     "showTotal": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": 6,
+     "showTotal": true
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Take a printed 8 by 6 array: 48 dots.",
+     "Each dot is a ten. Say: 48 tens.",
+     "Each dot is a hundred. Say: 48 hundreds.",
+     "Write each as a number."
+    ],
+    "visual": [
+     "Draw 8 rows of 6 dots.",
+     "Write 48 tens under it.",
+     "Write 48 hundreds under it."
+    ],
+    "concrete_tool": [
+     {
+      "k": "array",
+      "rows": 8,
+      "cols": 6,
+      "showTotal": true
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "array",
+      "rows": 8,
+      "cols": 6,
+      "showTotal": true
+     }
+    ],
+    "teacher": "“Same fact, bigger counters. Say the unit first.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-related-facts-multiplication-and-division_s18.png"
+ },
+ {
+  "id": "g3-add-up-to-two-4-digit-numbers-no-exchange|4|2",
+  "slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "question_slide": true
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Check: what do I already know? Add up to two 4-digit numbers - no exchange 5 327 + 251 = (column method) 3 2 7 2 5 1 + 6 2,532: the 5 is in which place? 7 6 + 3 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 2,532 with place value counters: 2 thousands, 5 hundreds, 3 tens, 2 ones.",
+    "Point to the 5 counters.",
+    "Read the heading above them."
+   ],
+   "visual": [
+    "Draw 2,532 as dots on a Th H T O chart.",
+    "Circle the 5 dots.",
+    "Read the heading above them."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 2,532 with place value counters: 2 thousands, 5 hundreds, 3 tens, 2 ones.",
+     "Point to the 5 counters.",
+     "Read the heading above them."
+    ],
+    "visual": [
+     "Draw 2,532 as dots on a Th H T O chart.",
+     "Circle the 5 dots.",
+     "Read the heading above them."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“The place tells the value. The 5 is under H, so it is 5 hundreds.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-add-up-to-two-4-digit-numbers-no-exchange_s4.png"
+ },
+ {
+  "id": "g3-multiply-three-numbers|8|1",
+  "slug": "g3-multiply-three-numbers",
+  "slide": 8,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 8,
+    "title": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Multiply three numbers 2 Use the cards 2, 5 and 3. Does the order change the product? 2 5 3 2 × 5 = 10, then 10 × 3 = 3 × 5 = 15, then 15 × 2 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 2 rows of 5 cubes: 10.",
+    "Make 3 of these: 30.",
+    "Now make 3 rows of 5 cubes: 15.",
+    "Make 2 of these: 30."
+   ],
+   "visual": [
+    "Draw 3 rows of 10 dots.",
+    "Draw 2 rows of 15 dots.",
+    "Count each array: both are 30."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 10,
+     "total": 30
+    },
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 15,
+     "total": 30
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 10,
+     "showTotal": true
+    },
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 15,
+     "showTotal": true
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 2 rows of 5 cubes: 10.",
+     "Make 3 of these: 30.",
+     "Now make 3 rows of 5 cubes: 15.",
+     "Make 2 of these: 30."
+    ],
+    "visual": [
+     "Draw 3 rows of 10 dots.",
+     "Draw 2 rows of 15 dots.",
+     "Count each array: both are 30."
+    ],
+    "concrete_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 3,
+      "each": 10,
+      "total": 30
+     },
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 15,
+      "total": 30
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 10,
+      "showTotal": true
+     },
+     {
+      "k": "array",
+      "rows": 2,
+      "cols": 15,
+      "showTotal": true
+     }
+    ],
+    "teacher": "“The order does not change the product.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-multiply-three-numbers_s8.png"
+ },
+ {
+  "id": "g3-perimeter-of-polygons|12|1",
+  "slug": "g3-perimeter-of-polygons",
+  "slide": 12,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 12,
+    "title": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "We Do Perimeter of polygons 3 A rectangle has a perimeter of 30 cm. The length is 9 cm. Find the width. 9 cm ? cm Width = cm",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Cut a 30 cm string.",
+    "Mark 9 cm two times: 18 cm.",
+    "Fold the 12 cm that is left in half: 6 cm."
+   ],
+   "visual": [
+    "Point to the 9 cm side of the rectangle.",
+    "Write 9 on the other long side too.",
+    "Share what is left between the 2 short sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 30,
+     "parts": [
+      9,
+      9,
+      "?",
+      "?"
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 10,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        9,
+        6
+       ],
+       [
+        0,
+        6
+       ]
+      ]
+     ],
+     "show": [
+      "perimeter"
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Cut a 30 cm string.",
+     "Mark 9 cm two times: 18 cm.",
+     "Fold the 12 cm that is left in half: 6 cm."
+    ],
+    "visual": [
+     "Point to the 9 cm side of the rectangle.",
+     "Write 9 on the other long side too.",
+     "Share what is left between the 2 short sides."
+    ],
+    "concrete_tool": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 30,
+      "parts": [
+       9,
+       9,
+       "?",
+       "?"
+      ],
+      "unit": "cm"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "geoboard",
+      "size": 10,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         9,
+         0
+        ],
+        [
+         9,
+         6
+        ],
+        [
+         0,
+         6
+        ]
+       ]
+      ],
+      "show": [
+       "perimeter"
+      ]
+     }
+    ],
+    "teacher": "“2 lengths and 2 widths make the perimeter.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-perimeter-of-polygons_s12.png"
+ },
+ {
+  "id": "g3-find-the-rule-in-an-input-output-table|1|2",
+  "slug": "g3-find-the-rule-in-an-input-output-table",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Find the rule in an input-output table 1 Multiplication 12 × 2 = 2 Place value 10 more than 386 is 3 Time Write the time. 1 2 3 4 5 6 7 8 9 10 11 12 4 Add and subtract 73 − 28 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 386: 3 flats, 8 rods and 6 cubes.",
+    "Add 1 rod.",
+    "Read: 396."
+   ],
+   "visual": [
+    "Draw H T O columns: 3, 8, 6.",
+    "Add 1 to the tens: 3, 9, 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 386,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 386
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 386: 3 flats, 8 rods and 6 cubes.",
+     "Add 1 rod.",
+     "Read: 396."
+    ],
+    "visual": [
+     "Draw H T O columns: 3, 8, 6.",
+     "Add 1 to the tens: 3, 9, 6."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 386,
+      "op": "show",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "pvchart",
+      "digits": 386
+     }
+    ],
+    "teacher": "“10 more is 1 more ten.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-find-the-rule-in-an-input-output-table_s1.png"
+ },
+ {
+  "id": "g3-subtract-from-mixed-numbers|9|1",
+  "slug": "g3-subtract-from-mixed-numbers",
+  "slide": 9,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 9,
+    "title": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Subtract from mixed numbers 3 Tiny says 1 1 4 − 3 4 is not possible. Break a whole to show it is. 1 1 4 − 3 4 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 1 and 1 fourth with printed fourths strips.",
+    "There is only 1 fourth. Break the whole into 4 fourths: now 5 fourths.",
+    "Take away 3 fourths: 2 fourths left."
+   ],
+   "visual": [
+    "Draw a number line in fourths. Start at 1 and 1 fourth.",
+    "Jump back 1 to 1, then 2 more."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 1 and 1 fourth with printed fourths strips.",
+     "There is only 1 fourth. Break the whole into 4 fourths: now 5 fourths.",
+     "Take away 3 fourths: 2 fourths left."
+    ],
+    "visual": [
+     "Draw a number line in fourths. Start at 1 and 1 fourth.",
+     "Jump back 1 to 1, then 2 more."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“Not enough parts? Break a whole.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-subtract-from-mixed-numbers_s9.png"
+ },
+ {
+  "id": "g3-partition-a-mixed-number|1|4",
+  "slug": "g3-partition-a-mixed-number",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Partition a mixed number 1 Multiplication facts 6 × 8 = 2 Money Count the money: QR 1, 50 dh, 25 dh, 10 dh. QR and dh QR 1 1 riyal 1 1 50 dh 25 dh 10 dh 3 Add and subtract 456 + 238 = 4 Time What time does the clock show? : 1 2 3 4 5 6 7 8 9 10 11 12",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Use a clock with hands. Set it to 7:00.",
+    "Move the long hand round in 5s to the 9: 45 minutes."
+   ],
+   "visual": [
+    "Write 5, 10, 15 … next to the numbers on the clock.",
+    "Stop at the long hand: 45."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Use a clock with hands. Set it to 7:00.",
+     "Move the long hand round in 5s to the 9: 45 minutes."
+    ],
+    "visual": [
+     "Write 5, 10, 15 … next to the numbers on the clock.",
+     "Stop at the long hand: 45."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“The long hand goes all the way round in 60 minutes. On the 9 it is 45 minutes past.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-partition-a-mixed-number_s1.png"
+ },
+ {
+  "id": "g3-make-a-whole-with-hundredths|11|1",
+  "slug": "g3-make-a-whole-with-hundredths",
+  "slide": 11,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 11,
+    "title": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "We Do Make a whole with hundredths 3 Tiny says, “0 . 6 + 0 . 94 = 1.” Is Tiny correct? Yes No 0 . 6 + = 1",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Shade 0.6 on a hundred square: 6 columns = 60 squares.",
+    "Count the white squares: 40, not 94."
+   ],
+   "visual": [
+    "Point to the 6 shaded columns: 60 squares.",
+    "Point to the white columns.",
+    "60 + 40 = 100, so 0.6 + 0.4 = 1."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 60,
+     "grid": 100
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "grid": 100,
+     "shaded": 60
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Shade 0.6 on a hundred square: 6 columns = 60 squares.",
+     "Count the white squares: 40, not 94."
+    ],
+    "visual": [
+     "Point to the 6 shaded columns: 60 squares.",
+     "Point to the white columns.",
+     "60 + 40 = 100, so 0.6 + 0.4 = 1."
+    ],
+    "concrete_tool": [
+     {
+      "k": "decimalgrid",
+      "shaded": 60,
+      "grid": 100
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "decimalgrid",
+      "grid": 100,
+      "shaded": 60
+     }
+    ],
+    "teacher": "“0.6 is 60 hundredths.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g3-make-a-whole-with-hundredths_s11.png"
+ }
+]

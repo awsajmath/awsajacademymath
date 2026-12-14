@@ -1,0 +1,10 @@
+Chunk 37 sweep
+Items checked: 158
+Items changed: 151
+math: 34
+picture: 40
+steps: 84
+floor: 0
+k_picture: 0
+tool: 122
+wording: 30

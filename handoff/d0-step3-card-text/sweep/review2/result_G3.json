@@ -1,0 +1,403 @@
+[
+ {
+  "id": 9569,
+  "slug": "g3-triangles",
+  "slide": 19,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 8561,
+  "slug": "g3-order-decimals",
+  "slide": 9,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'put a counter on each red dot': the red dots are on the slide, not on the desk line"
+  },
+  "problem": "Desk number line step names red dots that are only on the slide picture.",
+  "suggested": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 2 in tenths. A student walks to 0.3.",
+    "On your desk number line, 0 to 2, put a counter where each red dot is.",
+    "Read each mark: 0.3, 0.8, 1.1, 1.4.",
+    "Move to the picture when you are ready."
+   ]
+  }
+ },
+ {
+  "id": 7504,
+  "slug": "g3-draw-line-graphs",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok (states 80 on the Warm-up question slide; Warm-up is not in the hidden-answer list)",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "no tool though coins exists",
+   "wording": "'3 10 dh coins' reads like 310"
+  },
+  "problem": "'3 10 dh coins' is hard to read and the money step has no coins tool.",
+  "suggested": {
+   "concrete": [
+    "Put out one 50 dh coin.",
+    "Put out three 10 dh coins.",
+    "Count on from 50 in 10s."
+   ],
+   "visual": [
+    "Draw the 4 coins.",
+    "Count on in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      10,
+      10,
+      10
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": 8837,
+  "slug": "g3-perimeter-on-a-grid",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 9668,
+  "slug": "g3-understand-the-whole",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the answer on a Check question slide: 'The unit fraction is just 1 part' / 'Circle the bar with 1 shaded part'",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "both tools show only 1 sixth shaded (the answer), text says 2 strips / 2 bars",
+   "wording": "ok"
+  },
+  "problem": "Card and tools give away the Check answer (1 sixth) on question slide 4.",
+  "suggested": {
+   "concrete": [
+    "Fold 2 strips into 6 equal parts.",
+    "Shade 1 part on one strip.",
+    "Shade 4 parts on the other strip.",
+    "Say the fraction for each strip."
+   ],
+   "visual": [
+    "Draw 2 bars in sixths.",
+    "Shade 1 part on the first bar.",
+    "Shade 4 parts on the second bar.",
+    "Write the fraction under each bar."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 6
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 6,
+     "bars": 2,
+     "shaded": "?"
+    }
+   ]
+  }
+ },
+ {
+  "id": 8484,
+  "slug": "g3-number-line-to-1000",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the answer 100 on a Check question slide ('Each group is 100', 'Write 100 in each part')",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Card states the Check answer 100 on question slide 4.",
+  "suggested": {
+   "concrete": [
+    "Put 1 thousand counter on a place value chart: 1,000.",
+    "Exchange it for 10 hundreds counters.",
+    "Share them into 10 groups.",
+    "Read the value of 1 group."
+   ],
+   "visual": [
+    "Draw a bar of 1,000 in 10 equal parts.",
+    "Write ? in each part."
+   ]
+  }
+ },
+ {
+  "id": 7221,
+  "slug": "g3-describe-position-using-coordinates",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 6993,
+  "slug": "g3-convert-between-analogue-and-digital-times",
+  "slide": 4,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok (day line tool labels 0, 12, 24, text says midnight, noon, midnight)",
+   "wording": "'Move the hands on to lunch time' is not US phrasing; line 3 hides a question ('is lunch before or after noon')"
+  },
+  "problem": "Small wording edits: 'on to' and a question inside a step.",
+  "suggested": {
+   "concrete": [
+    "Set a real clock to 12:00 noon.",
+    "Move the hands to lunch time.",
+    "Tell a partner if lunch is before noon or after noon."
+   ]
+  }
+ },
+ {
+  "id": 7683,
+  "slug": "g3-estimate-on-a-number-line-to-10000",
+  "slide": 13,
+  "verdict": "fail",
+  "checks": {
+   "math": "card also shows on slide 25 (Extra Practice, hidden answer) and states 8,000 twice",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The shared card gives the answer 8,000 on Extra Practice question slide 25.",
+  "suggested": {
+   "concrete": [
+    "Take a blank desk number line. Put a sticky note at the midpoint: 4,000.",
+    "Move a counter from 0 to 4,000.",
+    "Move it the same distance again. Read the end."
+   ],
+   "visual": [
+    "Point to 0 and the middle mark, 4,000.",
+    "Point to the end mark.",
+    "Add 4,000 + 4,000."
+   ]
+  }
+ },
+ {
+  "id": 9297,
+  "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+  "slide": 8,
+  "verdict": "fail",
+  "checks": {
+   "math": "generic step 'Exchange 1 counter from the next column for 10' cannot be done: 402 has no tens (the slide says so); needs 1 hundred to 10 tens, then 1 ten to 10 ones",
+   "picture": "ok",
+   "pedagogy": "steps do not fit this exchange-across-zero problem",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Not enough?' is a question"
+  },
+  "problem": "Generic exchange steps do not work for 402 - 119, where the tens column is empty.",
+  "suggested": {
+   "concrete": [
+    "Make 402 with place value counters on an H T O chart.",
+    "There are no tens. Exchange 1 hundred for 10 tens.",
+    "Exchange 1 ten for 10 ones.",
+    "Take away 119: 9 ones, 1 ten, 1 hundred.",
+    "Count what is left: 283."
+   ],
+   "visual": [
+    "Draw the counters in an H T O chart.",
+    "Cross out 1 hundred. Draw 10 tens.",
+    "Cross out 1 ten. Draw 10 ones.",
+    "Cross out 119. Read what is left: 283."
+   ]
+  }
+ },
+ {
+  "id": 8184,
+  "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+  "slide": 8,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "jug has long lines every 100 and short lines every 50; 'Count the lines in 100s' fits only the long lines",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Counting step should say long lines, because the jug also has 50 mL lines.",
+  "suggested": {
+   "concrete": [
+    "Pour water into a 1 liter measuring jug up to the 600 line.",
+    "Count the long lines in 100s from the bottom with a finger.",
+    "Stop at the top of the water: 600 mL."
+   ]
+  }
+ },
+ {
+  "id": 6922,
+  "slug": "g3-compare-numbers-to-10000",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the answer on a Check question slide: '5 hundreds is more: 523'",
+   "picture": "ok",
+   "pedagogy": "'counters' should be place value counters for 3-digit numbers",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "no tool though base10 / pvchart fit",
+   "wording": "ok"
+  },
+  "problem": "Card states the Check answer 523 on question slide 4.",
+  "suggested": {
+   "concrete": [
+    "Build 352 and 523 with place value counters, one row each.",
+    "Look at the hundreds first.",
+    "Find the row with more hundreds."
+   ],
+   "visual": [
+    "Write 352 above 523 in an H T O chart.",
+    "Circle the 2 hundreds digits."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 352,
+     "b": 523,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": 9688,
+  "slug": "g3-use-factor-pairs",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "equalgroups shows total 24 outright and plates, while the visual step says arrays",
+   "wording": "ok"
+  },
+  "problem": "Tool shows the product 24 instead of a tap-to-show '?'.",
+  "suggested": {
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 6,
+     "total": "?",
+     "answer": 24
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 6,
+     "total": "?",
+     "answer": 24
+    }
+   ]
+  }
+ },
+ {
+  "id": 8512,
+  "slug": "g3-number-line-to-10000",
+  "slide": 7,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 9334,
+  "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

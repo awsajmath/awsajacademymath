@@ -1,0 +1,1120 @@
+[
+ {
+  "id": "g2-roman-numerals-to-12|19|1",
+  "slug": "g2-roman-numerals-to-12",
+  "slide": 19,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 19,
+    "title": "Exit ticket",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Exit ticket Roman numerals to 12 1 Write the numbers. IX = XI = Then tick: ☐ I can do this. ☐ I need more practice. Answer: 9 · 11",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build X with straws.",
+    "Put 1 straw before X: IX.",
+    "Move that straw after X: XI.",
+    "Count back or on from 10."
+   ],
+   "visual": [
+    "Draw a number line from 8 to 12.",
+    "Write IX and XI where they belong."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build X with straws.",
+     "Put 1 straw before X: IX.",
+     "Move that straw after X: XI.",
+     "Count back or on from 10."
+    ],
+    "visual": [
+     "Draw a number line from 8 to 12.",
+     "Write IX and XI where they belong."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“Before: take away. After: add.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-roman-numerals-to-12_s19.png"
+ },
+ {
+  "id": "g2-the-4-times-table|23|1",
+  "slug": "g2-the-4-times-table",
+  "slide": 23,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 23,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice The 4 times-table 5 Use doubling to find 8 × 4. 8 × 2 = Double it: 8 × 4 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Take a printed array of 2 rows of 8.",
+    "Count it.",
+    "Put a second copy under it: 4 rows of 8.",
+    "Count all the dots."
+   ],
+   "visual": [
+    "Draw 2 rows of 8 dots.",
+    "Draw 2 more rows under them.",
+    "Count all the dots."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 8
+    },
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 8
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 8
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Take a printed array of 2 rows of 8.",
+     "Count it.",
+     "Put a second copy under it: 4 rows of 8.",
+     "Count all the dots."
+    ],
+    "visual": [
+     "Draw 2 rows of 8 dots.",
+     "Draw 2 more rows under them.",
+     "Count all the dots."
+    ],
+    "concrete_tool": [
+     {
+      "k": "array",
+      "rows": 2,
+      "cols": 8
+     },
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 8
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "array",
+      "rows": 2,
+      "cols": 8
+     }
+    ],
+    "teacher": "“Double 16 is 32.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-the-4-times-table_s23.png"
+ },
+ {
+  "id": "g2-compare-capacity-and-volume|16|1",
+  "slug": "g2-compare-capacity-and-volume",
+  "slide": 16,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 16,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 17,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Compare capacity and volume 3 ★★★ Write or =. Explain why. half a liter 600 mL Half a liter is mL.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Fill a 1 liter jug with water.",
+    "Pour half into a second jug.",
+    "Fill a third jug to 600 mL.",
+    "Compare the second and third jugs."
+   ],
+   "visual": [
+    "Draw a jug scale from 0 to 1,000 mL.",
+    "Mark half of the jug.",
+    "Mark 600 mL.",
+    "Compare the 2 marks."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Fill a 1 liter jug with water.",
+     "Pour half into a second jug.",
+     "Fill a third jug to 600 mL.",
+     "Compare the second and third jugs."
+    ],
+    "visual": [
+     "Draw a jug scale from 0 to 1,000 mL.",
+     "Mark half of the jug.",
+     "Mark 600 mL.",
+     "Compare the 2 marks."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“Half of 1,000 mL is 500 mL.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-compare-capacity-and-volume_s16.png"
+ },
+ {
+  "id": "g2-hundreds-tens-and-ones|15|1",
+  "slug": "g2-hundreds-tens-and-ones",
+  "slide": 15,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 15,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 17,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Hundreds, tens and ones 2 ★ What number is shown? 100 10 1 1 1 100 10 10 100 10 10 1 10 10 Answer: 374",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put a flat for each 100 counter.",
+    "Put a rod for each 10 counter.",
+    "Put a cube for each 1 counter.",
+    "Count the flats, rods and cubes."
+   ],
+   "visual": [
+    "Point to each counter on the slide.",
+    "Count each kind of counter.",
+    "Write each count.",
+    "Write the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 374,
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 374,
+     "show": "hidden"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put a flat for each 100 counter.",
+     "Put a rod for each 10 counter.",
+     "Put a cube for each 1 counter.",
+     "Count the flats, rods and cubes."
+    ],
+    "visual": [
+     "Point to each counter on the slide.",
+     "Count each kind of counter.",
+     "Write each count.",
+     "Write the number."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 374,
+      "op": "show"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "pvchart",
+      "digits": 374,
+      "show": "hidden"
+     }
+    ],
+    "teacher": "“Count each column. Hundreds, tens, ones.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-hundreds-tens-and-ones_s15.png"
+ },
+ {
+  "id": "g2-hours-and-minutes-use-start-and-end-times|19|1",
+  "slug": "g2-hours-and-minutes-use-start-and-end-times",
+  "slide": 19,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 19,
+    "title": "Exit ticket",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Exit ticket Hours and minutes - use start and end times 1 Find the duration. From 7:35 a.m. to 8:21 a.m. is minutes. 2 A is 3:00 to 3:40. B is 3:10 to 3:45. Circle the longer time. A B Then tick: ☐ I can do this. ☐ I need more practice.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Set a clock to 7:35.",
+    "Move the minute hand on to 8:00.",
+    "Count the minutes.",
+    "Move it on to 8:21.",
+    "Count the minutes.",
+    "Add the two parts."
+   ],
+   "visual": [
+    "Draw a time line: 7:35, 8:00, 8:21.",
+    "Draw a jump from 7:35 to 8:00.",
+    "Draw a jump from 8:00 to 8:21.",
+    "Add the jumps."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Set a clock to 7:35.",
+     "Move the minute hand on to 8:00.",
+     "Count the minutes.",
+     "Move it on to 8:21.",
+     "Count the minutes.",
+     "Add the two parts."
+    ],
+    "visual": [
+     "Draw a time line: 7:35, 8:00, 8:21.",
+     "Draw a jump from 7:35 to 8:00.",
+     "Draw a jump from 8:00 to 8:21.",
+     "Add the jumps."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“25 minutes to 8:00, then 21 more.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-hours-and-minutes-use-start-and-end-times_s19.png"
+ },
+ {
+  "id": "g2-estimate-answers|20|1",
+  "slug": "g2-estimate-answers",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Estimate answers 3 Estimate 492 + 39. Then work it out exactly. Estimate: + =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 492 with base 10.",
+    "Make 39 with base 10.",
+    "Round 492 to the closest number of flats.",
+    "Round 39 to the closest number of rods.",
+    "Count those flats and rods for the estimate.",
+    "Add exactly with base 10."
+   ],
+   "visual": [
+    "Draw lines 400 to 500 and 30 to 40.",
+    "Mark 492 and 39.",
+    "Write the closest hundred and the closest ten."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 492,
+     "b": 39,
+     "op": "+"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 400,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      400,
+      450,
+      500
+     ],
+     "marks": [
+      492
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 1,
+     "labels": [
+      30,
+      35,
+      40
+     ],
+     "marks": [
+      39
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 492 with base 10.",
+     "Make 39 with base 10.",
+     "Round 492 to the closest number of flats.",
+     "Round 39 to the closest number of rods.",
+     "Count those flats and rods for the estimate.",
+     "Add exactly with base 10."
+    ],
+    "visual": [
+     "Draw lines 400 to 500 and 30 to 40.",
+     "Mark 492 and 39.",
+     "Write the closest hundred and the closest ten."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 492,
+      "b": 39,
+      "op": "+"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 400,
+      "to": 500,
+      "step": 10,
+      "labels": [
+       400,
+       450,
+       500
+      ],
+      "marks": [
+       492
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 30,
+      "to": 40,
+      "step": 1,
+      "labels": [
+       30,
+       35,
+       40
+      ],
+      "marks": [
+       39
+      ]
+     }
+    ],
+    "teacher": "“Estimate, then check: 531 is close to 540.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-estimate-answers_s20.png"
+ },
+ {
+  "id": "g2-how-many-ways|7|1",
+  "slug": "g2-how-many-ways",
+  "slide": 7,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 7,
+    "title": "I Do",
+    "question_slide": false
+   },
+   {
+    "n": 19,
+    "title": "Exit ticket",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "I Do How many ways? 1 3 hats. 2 scarves. Pick 1 hat and 1 scarf. How many ways? red blue green red blue Hat Scarf red red red blue blue red blue blue green red green blue 2 + 2 + 2 = 3 × 2 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 3 hat cards in a column.",
+    "Put 2 scarf cards in a row.",
+    "Put a counter for each hat and scarf pair."
+   ],
+   "visual": [
+    "Point to the 3 hats and the 2 scarves.",
+    "Point to each row of the Hat and Scarf table.",
+    "Count the rows."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 3 hat cards in a column.",
+     "Put 2 scarf cards in a row.",
+     "Put a counter for each hat and scarf pair."
+    ],
+    "visual": [
+     "Point to the 3 hats and the 2 scarves.",
+     "Point to each row of the Hat and Scarf table.",
+     "Count the rows."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“For every hat, there are 2 scarves. 3 × 2 = 6.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-how-many-ways_s7.png"
+ },
+ {
+  "id": "g2-years-months-and-days|4|3",
+  "slug": "g2-years-months-and-days",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "question_slide": true
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "question_slide": false
+   },
+   {
+    "n": 7,
+    "title": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Check: what do I already know? Years, months and days 5 Which day comes after Monday? Write it: 6 Which month comes before January? Write it: 7 2 × 7 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Lay 2 rows of 7 counters: 1 row is 1 week.",
+    "Count all the counters in 7s."
+   ],
+   "visual": [
+    "Draw 2 rows of 7 squares, one row for each week.",
+    "Count in 7s down the rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 7
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "areatiles",
+     "cols": 7,
+     "rows": 2
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay 2 rows of 7 counters: 1 row is 1 week.",
+     "Count all the counters in 7s."
+    ],
+    "visual": [
+     "Draw 2 rows of 7 squares, one row for each week.",
+     "Count in 7s down the rows."
+    ],
+    "concrete_tool": [
+     {
+      "k": "array",
+      "rows": 2,
+      "cols": 7
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "areatiles",
+      "cols": 7,
+      "rows": 2
+     }
+    ],
+    "teacher": "“Every week has 7 days, so 2 weeks is 2 × 7 = 14 days.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-years-months-and-days_s4.png"
+ },
+ {
+  "id": "g2-add-and-subtract-10s|18|1",
+  "slug": "g2-add-and-subtract-10s",
+  "slide": 18,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 18,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Add and subtract 10s 1 ★ Use the place value chart. Complete. Hundreds 100 100 100 100 Tens 10 Ones 1 1 412 + 40 = 412 − 10 = Answer: 452 · 402",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 412: 4 flats, 1 rod, 2 cubes.",
+    "Add 4 rods.",
+    "Read the number.",
+    "Build 412 again.",
+    "Take away 1 rod.",
+    "Read the number."
+   ],
+   "visual": [
+    "Point to the 1 ten counter.",
+    "Add 4 ten counters.",
+    "Read the number.",
+    "Start again and cross out the 1 ten counter.",
+    "Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 412,
+     "b": 40,
+     "op": "+"
+    },
+    {
+     "k": "base10",
+     "a": 412,
+     "b": 10,
+     "op": "-"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 412
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 412: 4 flats, 1 rod, 2 cubes.",
+     "Add 4 rods.",
+     "Read the number.",
+     "Build 412 again.",
+     "Take away 1 rod.",
+     "Read the number."
+    ],
+    "visual": [
+     "Point to the 1 ten counter.",
+     "Add 4 ten counters.",
+     "Read the number.",
+     "Start again and cross out the 1 ten counter.",
+     "Read the number."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 412,
+      "b": 40,
+      "op": "+"
+     },
+     {
+      "k": "base10",
+      "a": 412,
+      "b": 10,
+      "op": "-"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "pvchart",
+      "digits": 412
+     }
+    ],
+    "teacher": "“1 ten take away 1 ten is 0 tens: 402.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-add-and-subtract-10s_s18.png"
+ },
+ {
+  "id": "g2-convert-pounds-and-pence-us-dollars-cents|10|1",
+  "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+  "slide": 10,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 10,
+    "title": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "We Do Convert riyals and dirhams 2 Convert QR 3 and 7 dh to dirhams. QR 3 and 7 dh = dh Answer: 307 dh",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 3 hundreds counters on an H T O chart: QR 3 is 300 dh.",
+    "Put 7 ones counters for 7 dh.",
+    "Read the chart: 307 dh."
+   ],
+   "visual": [
+    "Draw a part-whole model.",
+    "Write 300 dh and 7 dh in the parts.",
+    "Add the parts for the whole: 307 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 307,
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      300,
+      7
+     ],
+     "answer": 307
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 3 hundreds counters on an H T O chart: QR 3 is 300 dh.",
+     "Put 7 ones counters for 7 dh.",
+     "Read the chart: 307 dh."
+    ],
+    "visual": [
+     "Draw a part-whole model.",
+     "Write 300 dh and 7 dh in the parts.",
+     "Add the parts for the whole: 307 dh."
+    ],
+    "concrete_tool": [
+     {
+      "k": "pvchart",
+      "digits": 307,
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       300,
+       7
+      ],
+      "answer": 307
+     }
+    ],
+    "teacher": "“QR 1 is 100 dh, so QR 3 is 300 dh. Then we add the 7 dh.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-convert-pounds-and-pence-us-dollars-cents_s10.png"
+ },
+ {
+  "id": "g2-multiples-of-5-and-10|1|4",
+  "slug": "g2-multiples-of-5-and-10",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Multiples of 5 and 10 1 Subtract 17 − 8 = 2 Shapes Count the vertices of the shape. vertices 3 Length A desk is 70 tall. cm or m? 4 Fractions Half of 8 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Share 8 counters into 2 cups.",
+    "Count 1 cup."
+   ],
+   "visual": [
+    "Point to the 8 dots.",
+    "Draw a line through the middle.",
+    "Count 1 side: 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 8,
+     "groups": 2,
+     "mode": "share",
+     "pairs": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 8,
+     "rows": 4
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Share 8 counters into 2 cups.",
+     "Count 1 cup."
+    ],
+    "visual": [
+     "Point to the 8 dots.",
+     "Draw a line through the middle.",
+     "Count 1 side: 4."
+    ],
+    "concrete_tool": [
+     {
+      "k": "sharemat",
+      "total": 8,
+      "groups": 2,
+      "mode": "share",
+      "pairs": true
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "counters",
+      "n": 8,
+      "rows": 4
+     }
+    ],
+    "teacher": "“2 equal parts of 8 are 4 each.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-multiples-of-5-and-10_s1.png"
+ },
+ {
+  "id": "g2-count-in-50s|10|1",
+  "slug": "g2-count-in-50s",
+  "slide": 10,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 10,
+    "title": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "We Do Count in 50s 2 Count in 50s. Fill in the track. 0 50 150 300 +50 +50 +50 +50 +50 +50 +50",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Use 50 dh coins. Lay one coin for each box.",
+    "Say the total at each coin."
+   ],
+   "visual": [
+    "Point to each +50 jump on the track.",
+    "Write the missing numbers in the empty boxes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 350,
+     "step": 50,
+     "labels": [
+      0,
+      50,
+      150,
+      300
+     ],
+     "marks": [
+      {
+       "at": 100,
+       "show": "?"
+      },
+      {
+       "at": 200,
+       "show": "?"
+      },
+      {
+       "at": 250,
+       "show": "?"
+      },
+      {
+       "at": 350,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Use 50 dh coins. Lay one coin for each box.",
+     "Say the total at each coin."
+    ],
+    "visual": [
+     "Point to each +50 jump on the track.",
+     "Write the missing numbers in the empty boxes."
+    ],
+    "concrete_tool": [
+     {
+      "k": "coins",
+      "coins": [
+       50,
+       50,
+       50,
+       50,
+       50,
+       50,
+       50
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 350,
+      "step": 50,
+      "labels": [
+       0,
+       50,
+       150,
+       300
+      ],
+      "marks": [
+       {
+        "at": 100,
+        "show": "?"
+       },
+       {
+        "at": 200,
+        "show": "?"
+       },
+       {
+        "at": 250,
+        "show": "?"
+       },
+       {
+        "at": 350,
+        "show": "?"
+       }
+      ]
+     }
+    ],
+    "teacher": "“Add 50 each time.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-count-in-50s_s10.png"
+ },
+ {
+  "id": "g2-reasoning-with-fractions-of-an-amount|7|1",
+  "slug": "g2-reasoning-with-fractions-of-an-amount",
+  "slide": 7,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 7,
+    "title": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Reasoning with fractions of an amount 1 There are 15 balloons. 3 5 are red. The rest are green. How many are green? 3 3 3 3 3 15 ? green balloons",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Count out 15 counters for the balloons.",
+    "Share them into 5 equal groups: 3 in each.",
+    "3 groups are used. 2 groups left: 6."
+   ],
+   "visual": [
+    "Point to the bar of 15 on the slide.",
+    "Point to the 3 blue parts: the red balloons.",
+    "Point to the 2 white parts under the ?: 3 + 3 = 6."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Count out 15 counters for the balloons.",
+     "Share them into 5 equal groups: 3 in each.",
+     "3 groups are used. 2 groups left: 6."
+    ],
+    "visual": [
+     "Point to the bar of 15 on the slide.",
+     "Point to the 3 blue parts: the red balloons.",
+     "Point to the 2 white parts under the ?: 3 + 3 = 6."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“Find 1 part first. Then count the parts that are left.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-reasoning-with-fractions-of-an-amount_s7.png"
+ },
+ {
+  "id": "g2-divide-by-8|8|1",
+  "slug": "g2-divide-by-8",
+  "slide": 8,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 8,
+    "title": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Divide by 8 2 Share 16 cups onto 8 trays. Each tray has cups. 16 ÷ 8 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put out 8 paper plates. They are the trays.",
+    "Deal 16 counters 1 at a time onto the plates.",
+    "Count 1 plate: 2."
+   ],
+   "visual": [
+    "Point to the 8 blue circles. They are the trays.",
+    "Count the dots in 1 circle: 2."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put out 8 paper plates. They are the trays.",
+     "Deal 16 counters 1 at a time onto the plates.",
+     "Count 1 plate: 2."
+    ],
+    "visual": [
+     "Point to the 8 blue circles. They are the trays.",
+     "Count the dots in 1 circle: 2."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“16 shared into 8 equal groups is 2 each.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-divide-by-8_s8.png"
+ },
+ {
+  "id": "g2-scaling|8|1",
+  "slug": "g2-scaling",
+  "slide": 8,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 8,
+    "title": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Scaling 2 Annie has 10 stickers. Ron has 3 times as many. Find how many Ron has. Annie 10 Ron 10 10 10 ? 3 × 10 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 1 rod for Annie: 10.",
+    "Put 3 rods for Ron.",
+    "Count in 10s: 10, 20, 30."
+   ],
+   "visual": [
+    "Point to Annie's bar: 10.",
+    "Point to Ron's 3 parts of 10.",
+    "Count in 10s: 30."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 1 rod for Annie: 10.",
+     "Put 3 rods for Ron.",
+     "Count in 10s: 10, 20, 30."
+    ],
+    "visual": [
+     "Point to Annie's bar: 10.",
+     "Point to Ron's 3 parts of 10.",
+     "Count in 10s: 30."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“3 times as many means 3 groups of 10.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g2-scaling_s8.png"
+ }
+]

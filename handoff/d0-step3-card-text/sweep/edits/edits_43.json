@@ -1,0 +1,3427 @@
+[
+ {
+  "id": 6279,
+  "set": {
+   "concrete": [
+    "Put 5 cubes on each of 3 plates.",
+    "Count in 5s: 5, 10, 15."
+   ],
+   "visual": [
+    "Draw 3 circles.",
+    "Draw 5 dots in each circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 5,
+     "total": 15
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Old wording renamed to circles; concrete step now names plates to match the equal groups tool."
+ },
+ {
+  "id": 6280,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 12.",
+    "Mark each inch from 0 to 12."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual step now names the number line the tool opens."
+ },
+ {
+  "id": 6281,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "b": 37,
+     "op": "+"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 90,
+     "step": 1,
+     "labels": [
+      40,
+      46,
+      50,
+      60,
+      70,
+      76,
+      80,
+      83,
+      90
+     ],
+     "jumps": [
+      [
+       46,
+       76,
+       "+30"
+      ],
+      [
+       76,
+       83,
+       "+7"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Extra bundles tool removed; number line ticks now show 46, 76 and 83."
+ },
+ {
+  "id": 6282,
+  "set": {
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Count in 5s from 1 to 7: 5, 10 ... 35."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "4:35"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the clock: point to it; visual tool is now the clock."
+ },
+ {
+  "id": 6283,
+  "set": {
+   "concrete": [
+    "Look at the slide clock.",
+    "Set a geared clock to match it.",
+    "Count in 5s to the long hand."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Count in 5s from the 12 to it."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "3:10"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Check slide: no answer given; point to the slide clock; clock tool for the visual."
+ },
+ {
+  "id": 6284,
+  "set": {
+   "concrete": [
+    "Turn the hour hand all the way around: 12 hours.",
+    "Turn it all the way around again: 12 more hours.",
+    "Add the two 12s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Check answer removed; round replaced with around."
+ },
+ {
+  "id": 6285,
+  "set": {
+   "concrete": [
+    "Give 2 picture cards: breakfast and bed.",
+    "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+    "Put each card on the strip.",
+    "Point to the card on the morning half."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a day line.",
+    "Draw a sun on the morning half.",
+    "Draw a moon at night."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "Concrete tool now matches the day line strip; no answer given on the Check slide."
+ },
+ {
+  "id": 6286,
+  "set": {
+   "concrete": [
+    "Set a clock to 7:00.",
+    "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+    "Put a sun card on the morning half, before 12 noon.",
+    "Say: it is a.m."
+   ],
+   "visual": [
+    "Draw a day line from 12 midnight to 12 midnight.",
+    "Color the a.m. half yellow and the p.m. half blue.",
+    "Draw a dot for 7:00 on the a.m. half."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "7:00 a.m. dot was put on the p.m. half; clock step added for the tool; double the and brackets removed."
+ },
+ {
+  "id": 6287,
+  "set": {
+   "concrete": [
+    "Set a clock to 3:10.",
+    "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+    "Put a school ends card on the afternoon half, after 12 noon.",
+    "Say: it is p.m."
+   ],
+   "visual": [
+    "Draw a day line from 12 midnight to 12 midnight.",
+    "Color the a.m. half yellow and the p.m. half blue.",
+    "Draw a dot for 3:10 on the p.m. half."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Question and brackets removed; clock step added to match the clock tool."
+ },
+ {
+  "id": 6289,
+  "set": {
+   "concrete": [
+    "Set a clock to 1:45.",
+    "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+    "Put a moon card on the morning half, before 12 noon.",
+    "Say: it is a.m."
+   ],
+   "visual": [
+    "Draw a day line from 12 midnight to 12 midnight.",
+    "Color the a.m. half yellow and the p.m. half blue.",
+    "Draw a dot for 1:45 on the a.m. half."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "1:45 a.m. dot was put on the p.m. half; question and brackets removed; clock step added."
+ },
+ {
+  "id": 6293,
+  "set": {
+   "concrete": [
+    "Set a clock to 12:30.",
+    "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+    "Put a lunch card where it goes in the day.",
+    "Find the half it is on: a.m. or p.m."
+   ],
+   "visual": [
+    "Draw a day line from 12 midnight to 12 midnight.",
+    "Color the a.m. half yellow and the p.m. half blue.",
+    "Draw a dot for lunch on the line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "You Do answer no longer given; question and brackets removed; clock step added."
+ },
+ {
+  "id": 6294,
+  "set": {
+   "concrete": [
+    "Set a clock to 8:15.",
+    "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+    "Put a bed time card where it goes in the day.",
+    "Find the half it is on: a.m. or p.m."
+   ],
+   "visual": [
+    "Draw a day line from 12 midnight to 12 midnight.",
+    "Color the a.m. half yellow and the p.m. half blue.",
+    "Draw a dot for bed time on the line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "You Do answer no longer given; question and brackets removed; clock step added."
+ },
+ {
+  "id": 6295,
+  "set": {
+   "concrete": [
+    "Set a clock to 7:30.",
+    "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+    "Put a school starts card where it goes in the day.",
+    "Find the half it is on: a.m. or p.m."
+   ],
+   "visual": [
+    "Draw a day line from 12 midnight to 12 midnight.",
+    "Color the a.m. half yellow and the p.m. half blue.",
+    "Draw a dot for school starts on the line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "You Do answer no longer given; dot was on the wrong half; clock step added."
+ },
+ {
+  "id": 6298,
+  "set": {
+   "concrete": [
+    "Set a clock to 8:00.",
+    "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+    "Put a breakfast card where it goes in the day.",
+    "Find the half it is on: a.m. or p.m."
+   ],
+   "visual": [
+    "Draw a day line from 12 midnight to 12 midnight.",
+    "Color the a.m. half yellow and the p.m. half blue.",
+    "Draw a dot for breakfast on the line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Exit answer no longer given; dot was on the wrong half; clock step added."
+ },
+ {
+  "id": 6288,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Clock tool showed one time (often the answer); now opens the day line strip the steps use."
+ },
+ {
+  "id": 6290,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Clock tool showed one time (often the answer); now opens the day line strip the steps use."
+ },
+ {
+  "id": 6296,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Clock tool showed one time (often the answer); now opens the day line strip the steps use."
+ },
+ {
+  "id": 6297,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Clock tool showed one time (often the answer); now opens the day line strip the steps use."
+ },
+ {
+  "id": 6291,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 12:15 on the slide day line.",
+    "Point to 4:00 on the slide day line.",
+    "Say which one is further right."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the day line: point to it; concrete tool now the day line strip."
+ },
+ {
+  "id": 6292,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "7:40"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool is now the clock the step draws on."
+ },
+ {
+  "id": 6299,
+  "set": {
+   "concrete": [
+    "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+    "Write each time on a sticky note.",
+    "Put each note on the strip.",
+    "Point to the note nearest the left end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the day line.",
+    "Mark each time on it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer no longer given; concrete tool now the day line strip."
+ },
+ {
+  "id": 6300,
+  "set": {
+   "concrete": [
+    "Look at the slide clock.",
+    "Set a geared clock to match it.",
+    "Count in 5s to the long hand.",
+    "It is morning, so write a.m."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Count in 5s from the 12 to it."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "9:25"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer no longer given; point to the slide clock; clock tool for the visual."
+ },
+ {
+  "id": 6301,
+  "set": {
+   "concrete": [
+    "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+    "Put a 3:00 a.m. sticky note on the strip.",
+    "Point to 12 noon.",
+    "Point to the afternoon part of the strip."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a day line.",
+    "Mark 12 noon in the middle.",
+    "Draw a dot for 3:00 a.m."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Answer words no longer given; concrete tool matches the strip; visual is a drawing step."
+ },
+ {
+  "id": 6302,
+  "set": {
+   "concrete": [
+    "Put 14 counters on 2 ten frames.",
+    "Take 4 from the second frame.",
+    "Take 2 more from the first frame.",
+    "Count what is left: 8."
+   ],
+   "visual": [
+    "Draw a number line from 5 to 15.",
+    "Start at 14. Jump back 4 to 10.",
+    "Jump back 2 more to 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 5,
+     "to": 15,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       14,
+       10,
+       "-4"
+      ],
+      [
+       10,
+       8,
+       "-2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action per line; visual tool now the number line the step draws."
+ },
+ {
+  "id": 6303,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 253,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the 2 hundreds counters in the slide chart.",
+    "Point to the 5 tens and the 3 ones.",
+    "Write 2, 5, 3 under them."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "253"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Extra place value chart tool removed from concrete; visual points to the counters chart the slide shows."
+ },
+ {
+  "id": 6304,
+  "set": {
+   "concrete": [
+    "Lay out play coins: 10 dh, 10 dh, 5 dh, 1 dh, 1 dh, 1 dh.",
+    "Count on from the biggest: 10, 20, 25, 26, 27, 28."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 30.",
+    "Jump 10, 10, 5, 1, 1, 1."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "step": 1,
+     "labels": [
+      0,
+      10,
+      20,
+      25,
+      28,
+      30
+     ],
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       20,
+       "+10"
+      ],
+      [
+       20,
+       25,
+       "+5"
+      ],
+      [
+       25,
+       26,
+       "+1"
+      ],
+      [
+       26,
+       27,
+       "+1"
+      ],
+      [
+       27,
+       28,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete names the play coins; number line tool now starts at 0 like the step."
+ },
+ {
+  "id": 6305,
+  "set": {
+   "visual": [
+    "Point to the long hand on the slide clock: it is on 12.",
+    "Point to the short hand: it is on 11."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "11:00"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the clock: point to it; visual tool is the clock."
+ },
+ {
+  "id": 6306,
+  "set": {
+   "concrete": [
+    "Put 2 counters on each of 4 plates.",
+    "Count in 2s."
+   ],
+   "visual": [
+    "Point to each circle on the slide.",
+    "Count the dots in 2s."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 2,
+     "total": "?",
+     "answer": 8
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Check answer removed; slide already shows the 4 circles; visual tool now equal groups."
+ },
+ {
+  "id": 6307,
+  "set": {
+   "concrete": [
+    "Put 5 cubes on each of 3 plates.",
+    "Count in 5s."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Jump 5 three times from 0."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      0,
+      5,
+      10,
+      15,
+      20
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer removed; concrete names plates to match the equal groups tool."
+ },
+ {
+  "id": 6308,
+  "set": {
+   "concrete": [
+    "Line up 5 counters across the table: a row.",
+    "Line up 5 cubes going down the table: a column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 1,
+     "cols": 5
+    }
+   ],
+   "visual": [
+    "Point to the 5 blue dots on the slide.",
+    "Draw an arrow across: row.",
+    "Draw an arrow down: column."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Brackets removed; concrete tool now shows a row; visual points to the 5 blue dots."
+ },
+ {
+  "id": 6309,
+  "set": {
+   "visual": [
+    "Point to the line across each row on the slide.",
+    "Say 5 for each row: 5 + 5 + 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 5,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Slide already draws the array with a line on each row: point to it; tool now the array."
+ },
+ {
+  "id": 6310,
+  "set": {
+   "visual": [
+    "Point to the line down each column on the slide.",
+    "Say 3 for each column: 3 + 3 + 3 + 3 + 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 5,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Slide already draws a line down each column: point to it; tool now the array."
+ },
+ {
+  "id": 6311,
+  "set": {
+   "visual": [
+    "Circle each row of the slide array: 3 × 4 = 12.",
+    "Circle each column: 4 × 3 = 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 4,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Slide already shows the 3 by 4 array; wording changed to Circle; tool now the array."
+ },
+ {
+  "id": 6312,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 7,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now the array the step draws."
+ },
+ {
+  "id": 6313,
+  "set": {
+   "visual": [
+    "Draw 2 rows of 6 dots on squared paper.",
+    "Circle each row: 2 × 6 = 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 6,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "wording changed to Circle; tool now the array."
+ },
+ {
+  "id": 6314,
+  "set": {
+   "visual": [
+    "Point to each row on the slide.",
+    "Point to the last row: it has only 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 24,
+     "rows": 5
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Visual points to the short last row the slide shows; tool shows 24 counters in rows of 5."
+ },
+ {
+  "id": 6315,
+  "set": {
+   "concrete": [
+    "Copy the slide array with counters: 4 rows of 6.",
+    "Slide a ruler across each row.",
+    "Count the rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 6
+    }
+   ],
+   "visual": [
+    "Point to the line across each row on the slide.",
+    "Count the rows.",
+    "Count the dots in one row."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "You Do total no longer given; slide already lines the rows: point to them."
+ },
+ {
+  "id": 6316,
+  "set": {
+   "concrete": [
+    "Copy the slide array with counters: 3 rows of 4.",
+    "Slide a ruler down each column.",
+    "Count the columns."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 4
+    }
+   ],
+   "visual": [
+    "Point to the line down each column on the slide.",
+    "Count the columns.",
+    "Count the dots in one column."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "You Do answer no longer given; slide already lines the columns: point to them."
+ },
+ {
+  "id": 6317,
+  "set": {
+   "concrete": [
+    "Count out 15 counters.",
+    "Make a row of 3 for each 3 in the sum.",
+    "Count the rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 15
+    }
+   ],
+   "visual": [
+    "Draw a row of 3 dots for each 3 in the sum.",
+    "Line up the rows under each other."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "You Do array answer no longer given in steps or tools; wording changed to Circle."
+ },
+ {
+  "id": 6318,
+  "set": {
+   "concrete": [
+    "Copy Tiny's shape: 14 counters around the edge.",
+    "Fill the empty middle with counters.",
+    "Count all the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 5
+    }
+   ],
+   "visual": [
+    "Point to the empty middle of Tiny's shape.",
+    "Count the dots in each row of the slide picture."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "You Do answer no longer given; visual points to Tiny's empty middle on the slide."
+ },
+ {
+  "id": 6319,
+  "set": {
+   "concrete": [
+    "Lay 4 ten rods in 4 rows: 4 rows of 10.",
+    "Count across the rows in 10s.",
+    "Slide a ruler down each column: 10 columns of 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 10
+    }
+   ],
+   "visual": [
+    "Point to each row of dots on the slide.",
+    "Point to each column of dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Exit answer no longer given; slide already shows the array: point to it."
+ },
+ {
+  "id": 6320,
+  "set": {
+   "concrete": [
+    "Put 8 counters in 2 rows of 4.",
+    "Slide a ruler across each row.",
+    "Slide the ruler down each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 4
+    }
+   ],
+   "visual": [
+    "Circle each row of the slide array.",
+    "Circle each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answer no longer given; slide already shows the array; wording changed to Circle."
+ },
+ {
+  "id": 6321,
+  "set": {
+   "concrete": [
+    "Put 3 rows of 10 counters.",
+    "Slide a ruler across each row.",
+    "Slide the ruler down each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 10
+    }
+   ],
+   "visual": [
+    "Draw 3 rows of 10 dots on squared paper.",
+    "Circle each row.",
+    "Circle each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice facts no longer given; wording changed to Circle; tool now the array."
+ },
+ {
+  "id": 6322,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 5 counters.",
+    "Hold each card next to the array.",
+    "Keep the cards that match the rows or the columns."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 5
+    }
+   ],
+   "visual": [
+    "Circle each row of the slide array.",
+    "Circle each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Answer cards no longer listed; question removed; slide array: point and circle."
+ },
+ {
+  "id": 6323,
+  "set": {
+   "concrete": [
+    "Count out 8 counters, then 10 more.",
+    "Try to put them in 2 equal rows.",
+    "Try 3 rows, then 4 rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 18
+    }
+   ],
+   "visual": [
+    "Draw each array that works.",
+    "Write a multiplication for each one."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice arrays no longer given in steps or tools."
+ },
+ {
+  "id": 6324,
+  "set": {
+   "concrete": [
+    "Deal 12 counters into 5 rows, 1 at a time.",
+    "Count each row.",
+    "Check if all the rows are the same."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 12,
+     "groups": 5,
+     "mode": "share"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 12,
+     "groups": 5,
+     "mode": "share"
+    }
+   ],
+   "visual": [
+    "Draw 5 rows.",
+    "Share 12 dots into the rows, 1 at a time."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Row counts no longer given; tools now deal 12 into 5 rows."
+ },
+ {
+  "id": 6325,
+  "set": {
+   "concrete": [
+    "Lay out 5 ten rods.",
+    "Count in 10s: 10, 20, 30, 40, 50."
+   ],
+   "visual": [
+    "Draw 5 sticks for 5 tens.",
+    "Write 10, 20, 30, 40, 50 under them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 6326,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 8 o'clock.",
+    "Move the long hand to 4.",
+    "Count in 5s: 5, 10, 15, 20."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Count in 5s from 12 to 4: 5, 10, 15, 20."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "One action per line; the slide shows the clock, so point to it."
+ },
+ {
+  "id": 6327,
+  "set": {
+   "concrete": [
+    "Build 58 and 26 with base 10.",
+    "Put the ones together: 14 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count: 8 tens and 4 ones is 84."
+   ],
+   "visual": [
+    "Draw 58 and 26 as sticks and dots.",
+    "Circle 10 dots: 1 new ten.",
+    "Count the sticks and dots: 84."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action per line; names base 10."
+ },
+ {
+  "id": 6328,
+  "set": {
+   "visual": [
+    "Draw a bar for 12 in 4 equal parts.",
+    "Write 3 in each part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 6329,
+  "set": {
+   "concrete": [
+    "Lay out 10 ten rods: 100.",
+    "Share the rods into 10 equal groups.",
+    "Count one group."
+   ],
+   "visual": [
+    "Draw a bar for 100.",
+    "Split it into 10 equal parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Check answer no longer given; brackets removed."
+ },
+ {
+  "id": 6330,
+  "set": {
+   "concrete": [
+    "Put a counter on 20 on a desk number line, 0 to 100.",
+    "Jump the counter 20 to 40, then 20 to 60.",
+    "Jump 20 more."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Draw jumps of 20 from 0 to 60.",
+    "Draw 1 more jump of 20."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Concrete is now a hands-on counter on a desk line; Check answer not given."
+ },
+ {
+  "id": 6331,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line, 0 to 100.",
+    "Jump the counter in 10s to 60.",
+    "Jump 10 more: that is the missing number."
+   ],
+   "visual": [
+    "Point to 0 on the slide number line.",
+    "Count the marks in 10s to the gap."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Check answer no longer given; hands-on counter; visual points to the slide line."
+ },
+ {
+  "id": 6332,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 100. A student walks to 100 in 10s.",
+    "Put a counter on 0 on your desk line, 0 to 100, with 10 gaps.",
+    "Jump the counter 1 gap at a time, counting in 10s.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to the yellow first gap on the slide scale.",
+    "Count all the gaps: 10.",
+    "Write 10 under the first mark."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "One action per line; the slide shows the scale, so point to it."
+ },
+ {
+  "id": 6333,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line, 0 to 100, with 5 gaps.",
+    "Jump in 20s to 100 to check each gap is 20.",
+    "Put the counter back on 0.",
+    "Jump 3 gaps: 20, 40, 60."
+   ],
+   "visual": [
+    "Point to the red arrow on the slide.",
+    "Count the gaps from 0 to the arrow: 3.",
+    "Say 20, 40, 60 for the 3 gaps."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete is hands-on; the slide shows the scale, so point to it."
+ },
+ {
+  "id": 6334,
+  "set": {
+   "concrete": [
+    "Lay out 20 ten rods: 200.",
+    "Share the rods into 5 equal groups, 1 for each gap.",
+    "Count one group: 4 rods is 40.",
+    "Jump a counter in 40s on a desk number line to 200."
+   ],
+   "visual": [
+    "Point to each gap on the slide scale.",
+    "Count the gaps: 5.",
+    "Write 40, 80, 120, 160 under the marks."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "One action per line; visual points to the slide scale."
+ },
+ {
+  "id": 6335,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 0 to 100, with 4 equal gaps.",
+    "Put a counter on 0.",
+    "Jump the counter in 25s: 25, 50, 75, 100."
+   ],
+   "visual": [
+    "Point to each gap on the slide scale.",
+    "Count the gaps: 4.",
+    "Write 25, 50, 75 under the marks."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete is hands-on; visual points to the slide scale."
+ },
+ {
+  "id": 6336,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line, 0 to 100, with 10 gaps.",
+    "Jump 3 gaps in 10s: 30.",
+    "Jump on to 8 gaps: 80."
+   ],
+   "visual": [
+    "Point to each red arrow on the slide.",
+    "Count the gaps to each arrow: 3 and 8.",
+    "Say 10 for each gap: 30 and 80."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete is hands-on; visual points to the slide arrows."
+ },
+ {
+  "id": 6337,
+  "set": {
+   "concrete": [
+    "Put a counter on 100 on a desk number line, 100 to 200, with 10 gaps.",
+    "Jump 5 gaps in 10s: 110, 120, 130, 140, 150."
+   ],
+   "visual": [
+    "Point to 100 at the start of the slide scale.",
+    "Count the gaps to the red arrow: 5.",
+    "Count on in 10s from 100: 150."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete is hands-on; visual points to the slide scale."
+ },
+ {
+  "id": 6338,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line, 0 to 200, with 10 gaps.",
+    "Jump in 10s: you reach 100, not 200.",
+    "Jump in 20s: you reach 200."
+   ],
+   "visual": [
+    "Point to each gap on the slide scale.",
+    "Count the gaps: 10.",
+    "Write 20, 40, 60 under the first marks."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete is hands-on; visual points to the slide scale."
+ },
+ {
+  "id": 6339,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 0 to 100, with 2 equal gaps.",
+    "Put a counter on 0.",
+    "Try a jump size that reaches 100 in 2 jumps."
+   ],
+   "visual": [
+    "Point to each gap on the slide scale.",
+    "Count the gaps.",
+    "Write a number at the middle mark."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "You Do answer no longer given; hands-on counter; visual points to the slide scale."
+ },
+ {
+  "id": 6340,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 0 to 100, with 4 equal gaps.",
+    "Put a counter on 0.",
+    "Find the jump that reaches 100 in 4 jumps.",
+    "Jump the counter 3 gaps."
+   ],
+   "visual": [
+    "Point to the red arrow on the slide.",
+    "Count the gaps from 0 to the arrow.",
+    "Write what each mark is worth under it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "You Do answer no longer given; hands-on counter; visual points to the slide arrow."
+ },
+ {
+  "id": 6341,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 0 to 200, with 4 equal gaps.",
+    "Put a counter on 0.",
+    "Find the jump that reaches 200 in 4 jumps.",
+    "Jump the counter 3 gaps."
+   ],
+   "visual": [
+    "Point to the red arrow on the slide.",
+    "Count the gaps from 0 to the arrow.",
+    "Write what each mark is worth under it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "You Do answer no longer given; hands-on counter; visual points to the slide arrow."
+ },
+ {
+  "id": 6342,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 0 to 100, with 5 equal gaps.",
+    "Put a counter on 0.",
+    "Try a jump size that reaches 100 in 5 jumps."
+   ],
+   "visual": [
+    "Point to each gap on the slide scale.",
+    "Count the gaps.",
+    "Write a number under the first mark."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Exit answer no longer given; hands-on counter; visual points to the slide scale."
+ },
+ {
+  "id": 6343,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 0 to 100, with 10 equal gaps.",
+    "Put a counter on 0.",
+    "Find the jump that reaches 100 in 10 jumps.",
+    "Jump the counter 4 gaps."
+   ],
+   "visual": [
+    "Point to the red arrow on the slide.",
+    "Count the gaps from 0 to the arrow.",
+    "Write what each mark is worth under it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Extra Practice answer no longer given; hands-on counter; visual points to the slide arrow."
+ },
+ {
+  "id": 6344,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 0 to 100, with 5 equal gaps.",
+    "Put a counter on 0.",
+    "Find the jump that reaches 100 in 5 jumps."
+   ],
+   "visual": [
+    "Point to each empty box on the slide scale.",
+    "Count the gaps from 0 to 100.",
+    "Write the number for each mark in its box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Extra Practice answer no longer given; hands-on counter; visual points to the slide boxes."
+ },
+ {
+  "id": 6345,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 0 to 200, with 10 equal gaps.",
+    "Put a counter on 0.",
+    "Find the jump that reaches 200 in 10 jumps.",
+    "Jump the counter 6 gaps."
+   ],
+   "visual": [
+    "Point to the red arrow on the slide.",
+    "Count the gaps from 0 to the arrow.",
+    "Write what each mark is worth under it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Extra Practice answer no longer given; hands-on counter; visual points to the slide arrow."
+ },
+ {
+  "id": 6346,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 0 to 100, with 5 equal gaps.",
+    "Put a counter on 0.",
+    "Try each jump size on the slide: 5, 10, 20, 25.",
+    "Keep the one that lands on 100 in 5 jumps."
+   ],
+   "visual": [
+    "Point to each gap on the slide scale.",
+    "Count the gaps.",
+    "Write a number under each mark."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Extra Practice answer no longer given; hands-on counter; visual points to the slide scale."
+ },
+ {
+  "id": 6347,
+  "set": {
+   "concrete": [
+    "Take 2 desk number lines with 10 gaps: 0 to 100 and 0 to 200.",
+    "Find what 1 gap is worth on each line.",
+    "Put a counter 5 gaps along each line.",
+    "Read the number under each counter."
+   ],
+   "visual": [
+    "Point to arrow A, then arrow B.",
+    "Count the gaps to each arrow.",
+    "Write what the marks are worth under each scale."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Extra Practice answers no longer given; hands-on lines; visual points to the slide arrows."
+ },
+ {
+  "id": 6348,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 0 to 200, with 5 equal gaps.",
+    "Put a counter on 0.",
+    "Find the jump that reaches 200 in 5 jumps.",
+    "Jump the counter 3 gaps."
+   ],
+   "visual": [
+    "Point to the red arrow on the slide.",
+    "Count the gaps from 0 to the arrow.",
+    "Write what each mark is worth under it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Extra Practice answer no longer given; hands-on counter; visual points to the slide arrow."
+ },
+ {
+  "id": 6350,
+  "set": {
+   "concrete": [
+    "Lay out 3 ten rods.",
+    "Lay out 3 more ten rods.",
+    "Count in 10s: 60."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 6352,
+  "set": {
+   "concrete": [
+    "Build 82 with 8 rods and 2 cubes.",
+    "Take away 4 rods.",
+    "Count what is left: 42."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 6353,
+  "set": {
+   "concrete": [
+    "Put 6 counters in a ten frame.",
+    "Put 6 counters in a second ten frame.",
+    "Move counters to fill the first frame.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Draw 2 rows of 6 dots.",
+    "Count all the dots."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Check answer no longer given; one action per line."
+ },
+ {
+  "id": 6354,
+  "set": {
+   "concrete": [
+    "Hold a rectangle card.",
+    "Run a finger along each side.",
+    "Count the sides."
+   ],
+   "visual": [
+    "Draw a rectangle.",
+    "Trace each side in a new color.",
+    "Count the colors."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Check answer no longer given; one action per line; the slide has no rectangle, so draw one."
+ },
+ {
+  "id": 6355,
+  "set": {
+   "concrete": [
+    "Hold a pentagon card.",
+    "Put a cube on each side.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Draw a pentagon.",
+    "Number each side."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Check answer no longer given; one action per line."
+ },
+ {
+  "id": 6356,
+  "set": {
+   "concrete": [
+    "Make a closed square with string.",
+    "Make an open square with a gap, like A.",
+    "Slide a counter around each one.",
+    "The counter stops at the gap in A."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Story car removed; one action per line with string and a counter."
+ },
+ {
+  "id": 6357,
+  "set": {
+   "visual": [
+    "Point to each side of the square on the slide.",
+    "Count on for each side: 2, 4, 6, 8."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the labeled square: point to it."
+ },
+ {
+  "id": 6360,
+  "set": {
+   "concrete": [
+    "Build the shape with 4 square tiles.",
+    "Put a counter on each outside edge.",
+    "Count the counters: 10."
+   ],
+   "visual": [
+    "Put a dot on each square side on the edge.",
+    "Count the dots: 10."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action per line; visual line 2 was not an action."
+ },
+ {
+  "id": 6362,
+  "set": {
+   "concrete": [
+    "Make a square with 4 straws of 3 cm.",
+    "Lay the straws in a line.",
+    "Measure the line with a ruler."
+   ],
+   "visual": [
+    "Point to each side of the square on the slide.",
+    "Count on 3 for each side."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do answer no longer given; the slide already labels the sides: point to them."
+ },
+ {
+  "id": 6363,
+  "set": {
+   "concrete": [
+    "Make the triangle with straws of 4, 3 and 5 cm.",
+    "Lay the straws in a line.",
+    "Measure the line with a ruler."
+   ],
+   "visual": [
+    "Point to each side of the triangle on the slide.",
+    "Say each length: 4 cm, 3 cm, 5 cm."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "You Do answer no longer given; visual is a picture step."
+ },
+ {
+  "id": 6364,
+  "set": {
+   "concrete": [
+    "Make 4 cube sticks: 6, 4, 6 and 4 cubes.",
+    "Lay them as a rectangle: 1 cube is 1 m.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Draw the garden as a rectangle.",
+    "Write 6 m and 4 m on all 4 sides."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "math"
+  ],
+  "why": "No floor walk on You Do; answer no longer given."
+ },
+ {
+  "id": 6365,
+  "set": {
+   "concrete": [
+    "Make a square with 4 straws of 4 cm.",
+    "Lay the straws in a line.",
+    "Measure the line with a ruler."
+   ],
+   "visual": [
+    "Point to each side of the square on the slide.",
+    "Count on 4 for each side."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit answer no longer given; the slide already labels the sides: point to them."
+ },
+ {
+  "id": 6366,
+  "set": {
+   "concrete": [
+    "Build a 2 by 2 square with tiles.",
+    "Put a counter on each outside edge.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Put a dot on each square side on the edge.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Extra Practice answer no longer given; one action per line."
+ },
+ {
+  "id": 6367,
+  "set": {
+   "concrete": [
+    "Make the 3 shapes with string.",
+    "Walk a finger around each one.",
+    "Stop when you reach a gap."
+   ],
+   "visual": [
+    "Trace each shape on the slide.",
+    "Put a cross on each gap.",
+    "Circle the shape with no cross."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Question removed; one action per line."
+ },
+ {
+  "id": 6368,
+  "set": {
+   "concrete": [
+    "Build a 4 by 2 rectangle with tiles.",
+    "Put a counter on each outside edge.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Put a dot on each square side on the edge.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Extra Practice answer no longer given; one action per line."
+ },
+ {
+  "id": 6369,
+  "set": {
+   "concrete": [
+    "Build the shape with 6 tiles: 3 by 2.",
+    "Count the tiles: that is what Max counted.",
+    "Put a counter on each outside edge.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Put a dot on each square side on the edge.",
+    "Count the dots.",
+    "Compare with Max's 6."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Extra Practice answer no longer given; one action per line."
+ },
+ {
+  "id": 6370,
+  "set": {
+   "concrete": [
+    "Build the slide shape with 3 tiles in a line.",
+    "Move the tiles to make a new shape.",
+    "Put a counter on each outside edge.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Draw a new shape on the grid.",
+    "Put a dot on each side on the edge.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Example answer no longer given on Extra Practice."
+ },
+ {
+  "id": 6371,
+  "set": {
+   "concrete": [
+    "Make an open shape with string.",
+    "Walk a finger around it.",
+    "Stop where the finger cannot go on."
+   ],
+   "visual": [
+    "Draw an open shape.",
+    "Circle the place where it is not joined."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Answer words no longer given; round replaced with around."
+ },
+ {
+  "id": 6372,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 4 sticks.",
+    "Count 10, 20, 30, 40."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Extra place value chart tool removed; one action per line."
+ },
+ {
+  "id": 6373,
+  "set": {
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Count in 5s from 1 to 8: 5, 10 ... 40."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "10:40"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows the clock: point to it; visual tool is the clock."
+ },
+ {
+  "id": 6374,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 72,
+     "b": 31,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw 7 sticks and 2 dots.",
+    "Cross out 3 sticks and 1 dot."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Extra place value chart tool removed; one action per line."
+ },
+ {
+  "id": 6375,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 8,
+     "groups": 2,
+     "mode": "share",
+     "pairs": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Extra counters tool not named in the steps removed."
+ },
+ {
+  "id": 6376,
+  "set": {
+   "concrete": [
+    "Look at the top row of a calendar: the days in order.",
+    "Put a counter on Mon.",
+    "Move the counter 1 day on."
+   ],
+   "visual": [
+    "Draw the 7 days in a circle.",
+    "Draw an arrow from Monday to the next day."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete now uses the calendar the tool opens; one action per line."
+ },
+ {
+  "id": 6377,
+  "set": {
+   "concrete": [
+    "Put 12 month cards in a circle.",
+    "Put a counter on January.",
+    "Move the counter 1 card back."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw the 12 months in a circle.",
+    "Draw an arrow back from January."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Check answer no longer given; calendar tool did not match the month cards."
+ },
+ {
+  "id": 6378,
+  "set": {
+   "concrete": [
+    "Lay 2 rows of 7 counters: 1 row is 1 week.",
+    "Count all the counters in 7s."
+   ],
+   "visual": [
+    "Draw 2 rows of 7 squares, one row for each week.",
+    "Count in 7s down the rows."
+   ],
+   "visual_tool": [
+    {
+     "k": "areatiles",
+     "cols": 7,
+     "rows": 2
+    }
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 7
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Check answer no longer given; brackets removed; steps and tools match."
+ },
+ {
+  "id": 6379,
+  "set": {
+   "concrete": [
+    "Find April on a year calendar.",
+    "Put a counter on each day of April.",
+    "Count the counters: 30."
+   ],
+   "visual": [
+    "Point to April on the slide chart.",
+    "Read the number under it: 30 days."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Hands-on step with a year calendar; visual points to April on the slide chart."
+ },
+ {
+  "id": 6380,
+  "set": {
+   "concrete": [
+    "Join 4 trains of 7 cubes: 28 cubes, 4 weeks.",
+    "Make 1 train of 31 cubes: March.",
+    "Line them up side by side.",
+    "Count the extra cubes: 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      28,
+      31
+     ]
+    }
+   ],
+   "visual": [
+    "Draw March as a calendar: 31 days.",
+    "Circle 4 rows of 7 days.",
+    "Count the days left: 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "calendar",
+     "month": "March",
+     "start": 0,
+     "days": 31
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Brackets removed, Circle wording used; tools now match cube trains and the calendar."
+ },
+ {
+  "id": 6381,
+  "set": {
+   "concrete": [
+    "Lay 3 rows of 7 counters: 1 row is 1 week.",
+    "Count all the counters in 7s: 7, 14, 21."
+   ],
+   "visual": [
+    "Point to each row of 7 squares on the slide.",
+    "Count in 7s down the rows: 7, 14, 21."
+   ],
+   "visual_tool": [
+    {
+     "k": "areatiles",
+     "cols": 7,
+     "rows": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "The slide already shows the 3 rows of 7: point to them; brackets removed; tools match."
+ },
+ {
+  "id": 6382,
+  "set": {
+   "concrete": [
+    "Find the Mon column on a June calendar.",
+    "Put a counter on each Monday.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to the shaded Mon column on the slide.",
+    "Count the days in it: 7, 14, 21, 28."
+   ],
+   "visual_tool": [
+    {
+     "k": "calendar",
+     "month": "June",
+     "start": "Tuesday",
+     "days": 30,
+     "highlight": [
+      7,
+      14,
+      21,
+      28
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Mon column is already shaded: point to it; visual tool is the calendar."
+ },
+ {
+  "id": 6383,
+  "set": {
+   "concrete": [
+    "Make 2 trains of 7 cubes: 2 weeks.",
+    "Make a train of 14 cubes: 14 days.",
+    "Line them up side by side.",
+    "See that they are the same length."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      14,
+      14
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar for 2 weeks in 2 parts of 7.",
+    "Draw a bar for 14 days under it.",
+    "Compare the bar lengths."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "2 weeks",
+       "value": 14
+      },
+      {
+       "label": "14 days",
+       "value": 14
+      }
+     ],
+     "unit": "days"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Question removed; tools now match the cube trains and bars."
+ },
+ {
+  "id": 6384,
+  "set": {
+   "visual": [
+    "Draw a long bar for 365 days.",
+    "Add a small part for 1 more day."
+   ],
+   "visual_tool": [
+    {
+     "k": "bar",
+     "parts": [
+      365,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool now the bar the step draws; one action per line."
+ },
+ {
+  "id": 6385,
+  "set": {
+   "concrete": [
+    "Open a year calendar.",
+    "Put a counter on each month.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to each month on a year calendar.",
+    "Make a tally mark for each month."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "You Do answer no longer given; concrete now 3 hands-on lines with the year calendar."
+ },
+ {
+  "id": 6386,
+  "set": {
+   "concrete": [
+    "Open a year calendar.",
+    "Put a counter on June.",
+    "Move the counter to the next month."
+   ],
+   "visual": [
+    "Write the months in order on a strip.",
+    "Draw an arrow from June to the next month."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action per line; concrete now uses the year calendar the tool opens."
+ },
+ {
+  "id": 6387,
+  "set": {
+   "concrete": [
+    "Lay 4 rows of 7 counters: 1 row is 1 week.",
+    "Count all the counters in 7s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 7
+    }
+   ],
+   "visual": [
+    "Point to each row of 7 squares on the slide.",
+    "Count in 7s down the rows."
+   ],
+   "visual_tool": [
+    {
+     "k": "areatiles",
+     "cols": 7,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "You Do answer no longer given; slide grid: point to it; brackets removed; tools match."
+ },
+ {
+  "id": 6388,
+  "set": {
+   "concrete": [
+    "Open a year calendar.",
+    "Find April, May, June and July.",
+    "Count the days in each month."
+   ],
+   "visual": [
+    "Point to April, May, June and July on a year calendar.",
+    "Circle each month that ends on 30."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete uses the year calendar the tool opens; visual is a picture step."
+ },
+ {
+  "id": 6389,
+  "set": {
+   "concrete": [
+    "Make 5 trains of 7 cubes: 5 weeks.",
+    "Make 3 ten rods: 30 days.",
+    "Line them up side by side.",
+    "Find the longer one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      35,
+      30
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar of 5 equal parts: 1 part is 7 days.",
+    "Draw a bar for 30 days under it.",
+    "Compare the bar lengths."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "total": "?",
+     "groups": 5,
+     "each": 7,
+     "answer": 35
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do answer no longer given; tools match the cube trains and bars."
+ },
+ {
+  "id": 6390,
+  "set": {
+   "concrete": [
+    "Open a year calendar.",
+    "Find February in a leap year.",
+    "Point to the extra day: February 29."
+   ],
+   "visual": [
+    "Draw a bar for a year.",
+    "Add a small part for February 29."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit answers no longer given; visual tool did not match the bar."
+ },
+ {
+  "id": 6391,
+  "set": {
+   "concrete": [
+    "Make 5 trains of 7 cubes: 5 weeks.",
+    "Make a train of 31 cubes: the longest month.",
+    "Line them up side by side.",
+    "Find the longer one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      35,
+      31
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar of 5 equal parts: 1 part is 7 days.",
+    "Draw a bar for 31 days under it.",
+    "Compare the bar lengths."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "total": "?",
+     "groups": 5,
+     "each": 7,
+     "answer": 35
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Exit answer no longer given; brackets and question removed; tools match."
+ },
+ {
+  "id": 6392,
+  "set": {
+   "concrete": [
+    "Put a counter on 15 on a June calendar.",
+    "Slide it straight up to the day name."
+   ],
+   "visual": [
+    "Point to the red circle on 15.",
+    "Draw a line from 15 up to the top row."
+   ],
+   "visual_tool": [
+    {
+     "k": "calendar",
+     "month": "June",
+     "start": "Tuesday",
+     "days": 30,
+     "highlight": [
+      15
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Visual points to the red circle on 15; concrete uses a counter; visual tool is the calendar."
+ },
+ {
+  "id": 6393,
+  "set": {
+   "concrete": [
+    "Open a calendar for February in a leap year.",
+    "Put a counter on each day.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to the last day of February on the calendar.",
+    "Read its number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice answer and brackets removed."
+ },
+ {
+  "id": 6394,
+  "set": {
+   "concrete": [
+    "Make 4 trains of 7 cubes: 4 weeks.",
+    "Make a train of 31 cubes: January.",
+    "Line them up side by side.",
+    "Count the extra cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      28,
+      31
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar of 4 equal parts: 1 part is 7 days.",
+    "Draw a bar for 31 days under it.",
+    "Compare the bar lengths."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "total": "?",
+     "groups": 4,
+     "each": 7,
+     "answer": 28
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Answers, brackets and question removed; tools match the cube trains and bars."
+ },
+ {
+  "id": 6395,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 6
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now shows the 6 rods the step draws."
+ },
+ {
+  "id": 6396,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 66,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now shows rods and cubes like the step."
+ },
+ {
+  "id": 6397,
+  "set": {
+   "concrete": [
+    "Put a counter on 67 on your desk number line, 60 to 70.",
+    "Find halfway: 65. The counter is past it.",
+    "Slide the counter to the nearer ten: 70."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question removed from the steps."
+ },
+ {
+  "id": 6399,
+  "set": {
+   "concrete": [
+    "Make 7 bundles of 10 straws.",
+    "Count the bundles in 10s."
+   ],
+   "visual": [
+    "Draw 7 rods.",
+    "Count in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "70 loose counters and the Check answer removed; visual tool shows the rods."
+ },
+ {
+  "id": 6400,
+  "set": {
+   "concrete": [
+    "Put 7 counters on 1 plate.",
+    "Count them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": 7,
+     "total": "?",
+     "answer": 7
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": 7,
+     "total": "?",
+     "answer": 7
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer removed; plates match the equal groups tools."
+ },
+ {
+  "id": 6401,
+  "set": {
+   "visual": [
+    "Draw a part-whole model.",
+    "Write 44 at the top and 4 in one part.",
+    "Count the rods in 10s for the other part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 44,
+     "parts": [
+      "?",
+      4
+     ],
+     "answer": 40
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer 40 no longer written in the visual step or tool."
+ },
+ {
+  "id": 6402,
+  "set": {
+   "concrete": [
+    "Lay 7 ten rods in a column: 7 rows of 10.",
+    "Put 1 cube at the end of each rod.",
+    "Count the rods in 10s: 70.",
+    "Add the 7 cubes: 77."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 77,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the red part: 7 rows of 10.",
+    "Point to the blue part: 7 rows of 1.",
+    "Write 70 and 7 under the parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "77 loose counters replaced by rods and cubes; the slide shows the split array: point to it."
+ },
+ {
+  "id": 6403,
+  "set": {
+   "concrete": [
+    "Make 33 with 3 ten rods and 3 cubes.",
+    "Make groups of 1 rod and 1 cube: 11 in each.",
+    "Count the groups: 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 33,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "33 loose counters replaced by rods and cubes."
+ },
+ {
+  "id": 6404,
+  "set": {
+   "concrete": [
+    "Lay 5 ten rods in a column: 5 rows of 10.",
+    "Put 1 cube at the end of each rod.",
+    "Count the rods: 50. Count the cubes: 5.",
+    "Add: 55."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 55,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "55 loose counters replaced by rods and cubes; one action per line."
+ },
+ {
+  "id": 6406,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 88,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 66,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool now shows the rods and cubes the steps use."
+ },
+ {
+  "id": 6407,
+  "set": {
+   "concrete": [
+    "Put a counter on 88 on a desk number line in 11s.",
+    "Jump 11 to 99, then to 110, then to 121.",
+    "Write each number you land on.",
+    "Look at the digits of each number."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete is now a hands-on counter on the number line the tool opens."
+ },
+ {
+  "id": 6408,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 10 red counters.",
+    "Put 1 blue counter at the end of each row.",
+    "Count the red, then the blue."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 11,
+     "split": 10
+    }
+   ],
+   "visual": [
+    "Draw 3 rows of 11 dots.",
+    "Draw a line after 10 dots.",
+    "Write the red total and the blue total."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 11,
+     "split": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do answer no longer given in steps or tools."
+ },
+ {
+  "id": 6409,
+  "set": {
+   "concrete": [
+    "Make 77 with 7 ten rods and 7 cubes.",
+    "Make groups of 1 rod and 1 cube. Count the groups.",
+    "Make 4 groups of 1 rod and 1 cube.",
+    "Count them in 11s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 77,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 11,
+     "total": "?",
+     "answer": 44
+    }
+   ],
+   "visual": [
+    "Find 77 in the 11s column of a multiplication chart.",
+    "Draw 4 groups of 11 dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "multchart",
+     "col": 11
+    },
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 11,
+     "total": "?",
+     "answer": 44
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "77 loose counters and the answers removed; rods and cubes; tools hide the answer."
+ },
+ {
+  "id": 6410,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 1 rod and 1 cube: 4 teams of 11.",
+    "Count the players in 11s.",
+    "Take away 2 cubes: the hurt players.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 44,
+     "b": 2,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw a bar for all the players.",
+    "Split off a part of 2 for the hurt players.",
+    "Write ? on the other part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "44 loose counters and the answers removed; rods and cubes match the base 10 tool."
+ },
+ {
+  "id": 6411,
+  "set": {
+   "concrete": [
+    "Take a printed array: 9 rows of 11 dots.",
+    "Lay a pencil after the 10th dot in each row.",
+    "Count the big part in 10s, then the small part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 9,
+     "cols": 11,
+     "split": 10
+    }
+   ],
+   "visual": [
+    "Draw a rectangle for 11 × 9.",
+    "Split it into 10 × 9 and 1 × 9.",
+    "Write the total of each part inside it."
+   ],
+   "visual_tool": [
+    {
+     "k": "areamodel",
+     "a": 11,
+     "b": 9,
+     "split": [
+      [
+       10,
+       1
+      ],
+      [
+       9
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "99 loose counters and the Exit answer removed; printed array and area model."
+ },
+ {
+  "id": 6412,
+  "set": {
+   "concrete": [
+    "Make 55 with 5 ten rods and 5 cubes.",
+    "Make groups of 1 rod and 1 cube. Count the groups.",
+    "Do the same with 44."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 55,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 44,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit answers no longer given; one action per line; tool shows the rods and cubes."
+ },
+ {
+  "id": 6413,
+  "set": {
+   "concrete": [
+    "Make 6 bundles of 10 straws and 6 single straws.",
+    "Count them.",
+    "Make 2 bundles of 10 straws and 2 single straws.",
+    "Count them."
+   ],
+   "visual": [
+    "Draw 6 rows of 11 dots.",
+    "Draw a line after 10 dots.",
+    "Write the total of each part."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 11,
+     "split": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answers no longer given in steps or tools."
+ },
+ {
+  "id": 6414,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line, 0 to 66.",
+    "Jump the counter 11 at a time.",
+    "Say each number you land on."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete now a counter on the number line the tool opens."
+ },
+ {
+  "id": 6415,
+  "set": {
+   "concrete": [
+    "Make 11 with 1 ten rod and 1 cube.",
+    "Add 1 rod and 1 cube each time and count.",
+    "Stop at 121.",
+    "Circle each slide number you say."
+   ],
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 121,
+     "step": 11,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Question removed; tools now match the rods count and the number line."
+ },
+ {
+  "id": 6416,
+  "set": {
+   "concrete": [
+    "Make 11 × 8: 8 bundles of 10 and 8 single straws.",
+    "Make 11 × 10: 10 bundles of 10 and 10 single straws.",
+    "Bundle the 10 single straws into 1 more ten.",
+    "Count each set and compare with the slide."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 8,
+     "ones": 8
+    },
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 10
+    }
+   ],
+   "visual": [
+    "Draw a place value chart: hundreds, tens, ones.",
+    "Draw counters in it for 11 tens.",
+    "Exchange 10 tens for 1 hundred."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "110",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer 110 no longer given; tools match the bundles and chart."
+ },
+ {
+  "id": 6417,
+  "set": {
+   "concrete": [
+    "Take a printed array: 11 rows of 11 dots.",
+    "Cover the bottom row with a paper strip.",
+    "Count the 10 rows left in 11s.",
+    "Take off the strip and add 11."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 11,
+     "cols": 11
+    }
+   ],
+   "visual": [
+    "Draw a rectangle for 11 rows of 11.",
+    "Draw a line under the top 10 rows.",
+    "Write 10 × 11 in the big part and 1 × 11 in the small part."
+   ],
+   "visual_tool": [
+    {
+     "k": "areamodel",
+     "a": 11,
+     "b": 11,
+     "split": [
+      [
+       10,
+       1
+      ],
+      [
+       11
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "121 loose counters and the answer removed; printed array and area model."
+ }
+]

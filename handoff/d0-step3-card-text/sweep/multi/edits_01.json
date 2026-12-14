@@ -1,0 +1,1644 @@
+[
+ {
+  "mid": 95,
+  "slide": 15,
+  "set": {
+   "visual": [
+    "Point to the 10 red dots.",
+    "Draw 1 dot in each part of the bar, then 1 more in each.",
+    "Keep going until you use all 10.",
+    "Count the dots in 1 part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The You Do bar is empty and has no 10 label, so the student shares the dots into it."
+ },
+ {
+  "mid": 95,
+  "slide": 18,
+  "set": {
+   "visual": [
+    "Point to the 10 red dots.",
+    "Draw 1 dot in each part of the bar, then 1 more in each.",
+    "Keep going until you use all 10.",
+    "Count the dots in 1 part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The You Do bar is empty and has no 10 label, so the student shares the dots into it."
+ },
+ {
+  "mid": 98,
+  "slide": 12,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide. It is 20.",
+    "Point to the 4 equal parts.",
+    "Share 20 dots into the 4 parts, 1 at a time.",
+    "Write the number in each part."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 20,
+     "groups": 4,
+     "each": "?",
+     "answer": 5
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This We Do slide shows a bar of 20, not 4 plates."
+ },
+ {
+  "mid": 99,
+  "slide": 14,
+  "set": {
+   "visual": [
+    "Point to the 8 red dots.",
+    "Draw 1 dot in each part of the bar.",
+    "Keep going until you use all 8.",
+    "Count the dots in 1 part."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 8,
+     "groups": 4,
+     "each": "?",
+     "answer": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The You Do slide shows 8 dots and an empty bar, not 4 plates."
+ },
+ {
+  "mid": 99,
+  "slide": 19,
+  "set": {
+   "visual": [
+    "Point to the 8 red dots.",
+    "Draw 1 dot in each part of the bar.",
+    "Keep going until you use all 8.",
+    "Count the dots in 1 part."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 8,
+     "groups": 4,
+     "each": "?",
+     "answer": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The You Do slide shows 8 dots and an empty bar, not 4 plates."
+ },
+ {
+  "mid": 100,
+  "slide": 20,
+  "set": {
+   "visual": [
+    "Point to the 4 plates on the slide.",
+    "Draw 1 dot on each plate.",
+    "Keep going until there are 16 dots.",
+    "Count the dots on 1 plate."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": "?",
+     "total": 16,
+     "answer": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The Exit slide shows 4 empty plates, not a bar of 16."
+ },
+ {
+  "mid": 101,
+  "slide": 15,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide. It is 9.",
+    "Point to the 3 equal parts.",
+    "Share 9 dots into the 3 parts, 1 at a time.",
+    "Write the number in each part."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 9,
+     "groups": 3,
+     "each": "?",
+     "answer": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The You Do slide already shows the bar of 9, so the student points to it instead of drawing it."
+ },
+ {
+  "mid": 101,
+  "slide": 19,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide. It is 9.",
+    "Point to the 3 equal parts.",
+    "Share 9 dots into the 3 parts, 1 at a time.",
+    "Write the number in each part."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 9,
+     "groups": 3,
+     "each": "?",
+     "answer": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The You Do slide already shows the bar of 9, so the student points to it instead of drawing it."
+ },
+ {
+  "mid": 103,
+  "slide": 23,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide. It is 18.",
+    "Point to the 3 equal parts.",
+    "Share 18 dots into the 3 parts, 1 at a time.",
+    "Write the number in each part."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 18,
+     "groups": 3,
+     "each": "?",
+     "answer": 6
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This Extra Practice slide shows a bar of 18, not 3 plates."
+ },
+ {
+  "mid": 104,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Put out 10 coins of 10 dh. That is QR 1.",
+    "Swap 1 coin of 10 dh for 10 coins of 1 dh.",
+    "Take away 3 coins of 10 dh and 5 coins of 1 dh.",
+    "Count the coins left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "price": "35 dh"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4 with a coin tool for 35 dh."
+ },
+ {
+  "mid": 104,
+  "slide": 23,
+  "set": {
+   "concrete": [
+    "Put out 10 coins of 10 dh. That is QR 1.",
+    "Swap 1 coin of 10 dh for 10 coins of 1 dh.",
+    "Take away 3 coins of 10 dh and 5 coins of 1 dh.",
+    "Count the coins left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     "price": "35 dh"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4 with a coin tool for 35 dh."
+ },
+ {
+  "mid": 108,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Count out 8 counters.",
+    "Share them onto 4 plates, 1 at a time.",
+    "Push 3 plates together.",
+    "Count the counters on those 3 plates."
+   ],
+   "visual": [
+    "Point to the 8 red dots and the 4 plates.",
+    "Draw 1 dot on each plate until you use all 8.",
+    "Circle 3 plates.",
+    "Count the dots on the 3 plates."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": "?",
+     "total": 8,
+     "answer": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math",
+   "tool"
+  ],
+  "why": "This question slide shows 8 dots and 4 empty plates, so the card no longer says 2 in each."
+ },
+ {
+  "mid": 109,
+  "slide": 10,
+  "set": {
+   "visual": [
+    "Point to the 4 plates on the slide.",
+    "Count the dots on 1 plate.",
+    "Circle 3 plates.",
+    "Count the dots on the 3 plates."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 3,
+     "total": 12
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This We Do slide shows 4 plates of 3 dots, not a bar of 12."
+ },
+ {
+  "mid": 110,
+  "slide": 23,
+  "set": {
+   "concrete": [
+    "Count out 20 counters.",
+    "Share them into 4 cups, 1 at a time.",
+    "Pour 3 cups together.",
+    "Count them."
+   ],
+   "visual": [
+    "Point to the bar on the slide. It is 20.",
+    "Share 20 dots into the 4 parts, 1 at a time.",
+    "Shade 3 parts.",
+    "Add the shaded parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 20,
+     "groups": 4,
+     "each": "?",
+     "answer": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "On this question slide the card no longer says 5 in each part before the student shares."
+ },
+ {
+  "mid": 114,
+  "slide": 13,
+  "set": {
+   "visual": [
+    "Point to the wall of 6 equal blocks.",
+    "Share 12 dots into the 6 blocks, 1 at a time.",
+    "Count the dots in 1 block."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 12,
+     "groups": 6,
+     "each": "?",
+     "answer": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the tower of 6 blocks, so the student marks it instead of drawing a new one."
+ },
+ {
+  "mid": 114,
+  "slide": 19,
+  "set": {
+   "visual": [
+    "Point to the wall of 6 equal blocks.",
+    "Share 12 dots into the 6 blocks, 1 at a time.",
+    "Count the dots in 1 block."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 12,
+     "groups": 6,
+     "each": "?",
+     "answer": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the tower of 6 blocks, so the student marks it instead of drawing a new one."
+ },
+ {
+  "mid": 119,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Turn the hour hand of a toy clock all the way around 2 times.",
+    "Count the hours as it turns."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 119,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Turn the hour hand of a toy clock all the way around 2 times.",
+    "Count the hours as it turns."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 120,
+  "slide": 14,
+  "set": {
+   "concrete": [
+    "Turn the hour hand of a toy clock all the way around 2 times.",
+    "Count 12 hours for each turn.",
+    "Add the two turns."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 120,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Turn the hour hand of a toy clock all the way around 2 times.",
+    "Count 12 hours for each turn.",
+    "Add the two turns."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 120,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Turn the hour hand of a toy clock all the way around 2 times.",
+    "Count 12 hours for each turn.",
+    "Add the two turns."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 126,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Lay 1 ten rod and 6 cubes. That is 16.",
+    "Under them, lay 4 cubes. That is 4.",
+    "Compare the 2 rows.",
+    "Point to the longer row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 16,
+     "b": 4,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 parts under the 20: 16 and 4.",
+    "Compare how long the 2 parts are.",
+    "Circle the longer part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "This slide asks for the greater part, so the steps now compare 16 and 4."
+ },
+ {
+  "mid": 134,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Take 4 cube sticks of 10. That is 40.",
+    "Break them into sticks of 5.",
+    "Check that no cubes are left over.",
+    "Try sticks of 2 the same way."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 134,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Take 4 cube sticks of 10. That is 40.",
+    "Break them into sticks of 5.",
+    "Check that no cubes are left over.",
+    "Try sticks of 2 the same way."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 137,
+  "slide": 8,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 12 o'clock.",
+    "Move the minute hand halfway around to 6.",
+    "Count in 5s as it moves."
+   ],
+   "visual": [
+    "Use a printed clock face with the 5s.",
+    "Shade from 12 halfway around to 6.",
+    "Count the 5s in the shaded part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 137,
+  "slide": 15,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 12 o'clock.",
+    "Move the minute hand halfway around to 6.",
+    "Count in 5s as it moves."
+   ],
+   "visual": [
+    "Use a printed clock face with the 5s.",
+    "Shade from 12 halfway around to 6.",
+    "Count the 5s in the shaded part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 137,
+  "slide": 22,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 12 o'clock.",
+    "Move the minute hand halfway around to 6.",
+    "Count in 5s as it moves."
+   ],
+   "visual": [
+    "Use a printed clock face with the 5s.",
+    "Shade from 12 halfway around to 6.",
+    "Count the 5s in the shaded part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 138,
+  "slide": 10,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 12 o'clock.",
+    "Move the minute hand a quarter of the way around to 3.",
+    "Count in 5s as it moves."
+   ],
+   "visual": [
+    "Use a printed clock face with the 5s.",
+    "Shade from 12 a quarter of the way around to 3.",
+    "Count the 5s in the shaded part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 138,
+  "slide": 16,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 12 o'clock.",
+    "Move the minute hand a quarter of the way around to 3.",
+    "Count in 5s as it moves."
+   ],
+   "visual": [
+    "Use a printed clock face with the 5s.",
+    "Shade from 12 a quarter of the way around to 3.",
+    "Count the 5s in the shaded part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 138,
+  "slide": 22,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 12 o'clock.",
+    "Move the minute hand a quarter of the way around to 3.",
+    "Count in 5s as it moves."
+   ],
+   "visual": [
+    "Use a printed clock face with the 5s.",
+    "Shade from 12 a quarter of the way around to 3.",
+    "Count the 5s in the shaded part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 139,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Make a tower of 7 cubes. It is the 7 you take away.",
+    "Break off 4 cubes. They take 34 down to 30.",
+    "Count the cubes left in the tower."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The hands-on part had 6 lines; it now has 3 that match the 7, 4 part-whole model on the slide."
+ },
+ {
+  "mid": 139,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Make a tower of 7 cubes. It is the 7 you take away.",
+    "Break off 4 cubes. They take 34 down to 30.",
+    "Count the cubes left in the tower."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The hands-on part had 6 lines; it now has 3 that match the 7, 4 part-whole model on the slide."
+ },
+ {
+  "mid": 141,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Put out a plate for each plate on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the counters on 1 plate.",
+    "Skip count, 1 plate at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 6 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 141,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Put out a plate for each plate on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the counters on 1 plate.",
+    "Skip count, 1 plate at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 6 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 141,
+  "slide": 16,
+  "set": {
+   "concrete": [
+    "Put out a plate for each plate on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the counters on 1 plate.",
+    "Skip count, 1 plate at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 6 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 141,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Put out a plate for each plate on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the counters on 1 plate.",
+    "Skip count, 1 plate at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 6 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 141,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Put out a plate for each plate on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the counters on 1 plate.",
+    "Skip count, 1 plate at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 6 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 141,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Put out a plate for each plate on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the counters on 1 plate.",
+    "Skip count, 1 plate at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 6 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 149,
+  "slide": 27,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 70,
+     "to": 90,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "On this question slide the number line opens blank so the student marks 87, 78 and 83 and the order is not shown."
+ },
+ {
+  "mid": 151,
+  "slide": 14,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Sort the cards by tens, fewest tens first.",
+    "Build 57 and 59 with rods and cubes.",
+    "Compare the cubes to put 57 and 59 in order."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 57,
+     "b": 59,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Building all 5 numbers took over 50 pieces; now only 57 and 59 are built."
+ },
+ {
+  "mid": 151,
+  "slide": 25,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Sort the cards by tens, fewest tens first.",
+    "Build 57 and 59 with rods and cubes.",
+    "Compare the cubes to put 57 and 59 in order."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 57,
+     "b": 59,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 80,
+     "step": 5
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Building all 5 numbers took over 50 pieces, and the number line now opens blank on this question slide."
+ },
+ {
+  "mid": 154,
+  "slide": 8,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 4 o'clock.",
+    "Turn the long hand around to 9. 1 quarter is left to 12.",
+    "Watch the short hand move nearly to 5.",
+    "Say quarter to 5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses the US word around in place of round."
+ },
+ {
+  "mid": 154,
+  "slide": 9,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 4 o'clock.",
+    "Turn the long hand around to 9. 1 quarter is left to 12.",
+    "Watch the short hand move nearly to 5.",
+    "Say quarter to 5."
+   ],
+   "visual": [
+    "Look at clocks A, B and C.",
+    "Find the clock with the long red hand on 9.",
+    "Check that its short blue hand is nearly at 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "This slide shows 3 clocks with no shaded quarter, so the picture steps compare the clocks."
+ },
+ {
+  "mid": 158,
+  "slide": 14,
+  "set": {
+   "visual": [
+    "Draw a circle.",
+    "Draw 2 lines across it to make 4 equal parts.",
+    "Color 1 part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This You Do slide lists the tasks with no circle picture, so the student draws the circle."
+ },
+ {
+  "mid": 158,
+  "slide": 15,
+  "set": {
+   "visual": [
+    "Draw a circle.",
+    "Draw 2 lines across it to make 4 equal parts.",
+    "Color 1 part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This You Do slide lists the tasks with no circle picture, so the student draws the circle."
+ },
+ {
+  "mid": 159,
+  "slide": 19,
+  "set": {
+   "visual": [
+    "Point to the 4 equal parts of the square.",
+    "Point to the 1 blue part.",
+    "Count the blue parts and all the parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This slide already shows 1 part shaded, so the student points to it instead of shading."
+ },
+ {
+  "mid": 161,
+  "slide": 18,
+  "set": {
+   "visual": [
+    "Point to the 4 parts of the bar.",
+    "Check that the 4 parts are the same size.",
+    "Point to the 1 blue part."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 4,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This slide already shows 1 part shaded, so the student points to it instead of shading."
+ },
+ {
+  "mid": 161,
+  "slide": 21,
+  "set": {
+   "visual": [
+    "Draw lines on the rectangle to make 4 equal parts.",
+    "Check that the 4 parts are the same size.",
+    "Color 1 part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This rectangle has no lines yet, so the student draws the 4 parts."
+ },
+ {
+  "mid": 162,
+  "slide": 7,
+  "set": {
+   "visual": [
+    "Point to the 3 lines on the circle.",
+    "Number the parts 1, 2, 3.",
+    "Point to the 1 blue part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The circle in 3 parts has 3 lines from the middle, not 2."
+ },
+ {
+  "mid": 162,
+  "slide": 13,
+  "set": {
+   "visual": [
+    "Draw a circle.",
+    "Draw 3 lines from the middle to make 3 equal parts.",
+    "Color 1 part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This You Do slide lists the tasks with no circle picture, so the student draws the circle."
+ },
+ {
+  "mid": 162,
+  "slide": 14,
+  "set": {
+   "visual": [
+    "Draw a circle.",
+    "Draw 3 lines from the middle to make 3 equal parts.",
+    "Color 1 part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This You Do slide lists the tasks with no circle picture, so the student draws the circle."
+ },
+ {
+  "mid": 163,
+  "slide": 13,
+  "set": {
+   "visual": [
+    "Draw a rectangle.",
+    "Draw 2 lines down it to make 3 equal parts.",
+    "Color 1 part.",
+    "Compare it with the shape on your page."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This You Do slide lists the tasks with no rectangle picture, so the student draws one."
+ },
+ {
+  "mid": 163,
+  "slide": 14,
+  "set": {
+   "visual": [
+    "Draw a rectangle.",
+    "Draw 2 lines down it to make 3 equal parts.",
+    "Color 1 part.",
+    "Compare it with the shape on your page."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This You Do slide lists the tasks with no rectangle picture, so the student draws one."
+ },
+ {
+  "mid": 163,
+  "slide": 19,
+  "set": {
+   "visual": [
+    "Draw 2 lines on the rectangle to make 3 equal parts.",
+    "Check that the 3 parts are the same size.",
+    "Color 1 part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This rectangle has no lines or blue part yet, so the student draws the parts."
+ },
+ {
+  "mid": 165,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates on the table.",
+    "Put 5 cubes on each plate.",
+    "Count the cubes on 1 plate.",
+    "Count the plates."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 165,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates on the table.",
+    "Put 5 cubes on each plate.",
+    "Count the cubes on 1 plate.",
+    "Count the plates."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 165,
+  "slide": 21,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates on the table.",
+    "Put 5 cubes on each plate.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Draw 2 circles.",
+    "Draw 5 dots in each circle.",
+    "Count all the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 5,
+     "total": "?",
+     "answer": 10
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "This slide has no picture of plates, so the student draws the 2 groups of 5."
+ },
+ {
+  "mid": 169,
+  "slide": 7,
+  "set": {
+   "concrete": [
+    "Color half of a paper strip.",
+    "Fold a same-size strip into 4 equal parts.",
+    "Lay the 2 strips side by side.",
+    "Color the fourths under the colored half."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 169,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Color half of a paper strip.",
+    "Fold a same-size strip into 4 equal parts.",
+    "Lay the 2 strips side by side.",
+    "Color the fourths under the colored half."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 169,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Color half of a paper strip.",
+    "Fold a same-size strip into 4 equal parts.",
+    "Lay the 2 strips side by side.",
+    "Color the fourths under the colored half."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 169,
+  "slide": 26,
+  "set": {
+   "concrete": [
+    "Color half of a paper strip.",
+    "Fold a same-size strip into 4 equal parts.",
+    "Lay the 2 strips side by side.",
+    "Color the fourths under the colored half."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4, one action each."
+ },
+ {
+  "mid": 169,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Color half of a paper strip.",
+    "Fold a same-size strip into 4 equal parts.",
+    "Lay the 2 strips side by side.",
+    "Color the fourths under the colored half."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Color 1 of the 2 parts of the top bar.",
+    "Color 2 of the 4 parts of the bottom bar.",
+    "Look where each colored part ends."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "The Exit bars are blank, so the student colors them, and the hands-on part now has 4 lines."
+ },
+ {
+  "mid": 170,
+  "slide": 25,
+  "set": {
+   "concrete": [
+    "Count out 16 counters.",
+    "Share them into 4 cups, 1 at a time.",
+    "Pour 2 cups together.",
+    "Count them."
+   ],
+   "visual": [
+    "Point to the 16 red dots and the 4 boxes.",
+    "Draw 1 dot in each box until you use all 16.",
+    "Count the dots in 2 boxes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "On this question slide the card no longer says 4 in each box before the student shares."
+ },
+ {
+  "mid": 171,
+  "slide": 14,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again: 4 equal parts.",
+    "Color the parts that are shaded on your page.",
+    "Count the colored parts in fourths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4
+    }
+   ],
+   "visual": [
+    "Draw a bar in 4 equal parts.",
+    "Shade the same parts as the shape on your page.",
+    "Count the shaded parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 4,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This You Do slide has no picture, and tools with 3 parts shaded would give the count away."
+ },
+ {
+  "mid": 171,
+  "slide": 15,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again: 4 equal parts.",
+    "Color the parts that are shaded on your page.",
+    "Count the colored parts in fourths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4
+    }
+   ],
+   "visual": [
+    "Draw a bar in 4 equal parts.",
+    "Shade the same parts as the shape on your page.",
+    "Count the shaded parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 4,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This You Do slide has no picture, and tools with 3 parts shaded would give the count away."
+ },
+ {
+  "mid": 172,
+  "slide": 16,
+  "set": {
+   "visual": [
+    "Point to the 4 equal parts of the circle.",
+    "Color 1 part at a time, saying the fourths.",
+    "Stop at three fourths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The Exit circle has no shaded parts yet, so the student colors them."
+ },
+ {
+  "mid": 176,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Put 7 red counters on 2 ten frames.",
+    "Add yellow counters until there are 13.",
+    "Count the yellow counters.",
+    "Take away the 7 red counters. The yellow ones are left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4."
+ },
+ {
+  "mid": 176,
+  "slide": 21,
+  "set": {
+   "concrete": [
+    "Put 7 red counters on 2 ten frames.",
+    "Add yellow counters until there are 13.",
+    "Count the yellow counters.",
+    "Take away the 7 red counters. The yellow ones are left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4."
+ },
+ {
+  "mid": 178,
+  "slide": 22,
+  "set": {
+   "concrete": [
+    "Mark the top of a cut-out shape with a dot.",
+    "Turn it a half turn.",
+    "Turn it a half turn again.",
+    "Look where the dot is each time."
+   ],
+   "visual": [
+    "Draw your shape in the box.",
+    "Draw it again after a half turn.",
+    "Keep going until you have 4 shapes."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide has an empty box and no gray or red arrow, so the student draws the shapes."
+ },
+ {
+  "mid": 179,
+  "slide": 7,
+  "set": {
+   "concrete": [
+    "Hold a cut-out arrow pointing up, like the first arrow.",
+    "Turn it the way clock hands go until it matches the next arrow.",
+    "Turn it again to match the third arrow.",
+    "Turn it once more for the next shape."
+   ],
+   "visual": [
+    "Point to the 3 red arrows: up, right, down.",
+    "Trace the turn from each arrow to the next with a finger.",
+    "Draw the next arrow after 1 more turn."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This I Do slide shows a row of 3 red arrows, not circles A and B."
+ },
+ {
+  "mid": 180,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Put a cut-out flag down like the first picture.",
+    "Mark its top with a dot.",
+    "Turn it until it matches the next picture.",
+    "Count the quarter turns."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4."
+ },
+ {
+  "mid": 180,
+  "slide": 25,
+  "set": {
+   "concrete": [
+    "Put a cut-out flag down like the first picture.",
+    "Mark its top with a dot.",
+    "Turn it until it matches the next picture.",
+    "Count the quarter turns."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4."
+ },
+ {
+  "mid": 185,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Put 16 counters on 2 ten frames: 10 and 6.",
+    "Take away the 6 loose counters.",
+    "Take 1 more from the full frame.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the number line from 8 to 16.",
+    "Draw a jump back 6 from 16.",
+    "Draw a jump back 1 more.",
+    "Read where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 8,
+     "to": 16,
+     "step": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "On this question slide the card and number line no longer show that 16 take away 6 is 10."
+ },
+ {
+  "mid": 187,
+  "slide": 10,
+  "set": {
+   "concrete": [
+    "Put out 6 rods for the 6 packs of 10.",
+    "Swap 1 rod for 10 cubes.",
+    "Take away 3 cubes for Jack and 4 cubes for Kim.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 60,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4 with a base ten tool for 60."
+ },
+ {
+  "mid": 187,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Put out 6 rods for the 6 packs of 10.",
+    "Swap 1 rod for 10 cubes.",
+    "Take away 3 cubes for Jack and 4 cubes for Kim.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 60,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The hands-on part had 5 lines; it now has 4 with a base ten tool for 60."
+ }
+]

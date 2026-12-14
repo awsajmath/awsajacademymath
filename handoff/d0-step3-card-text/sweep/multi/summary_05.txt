@@ -1,0 +1,6 @@
+chunk 05
+items checked: 94 (207 slides; 4 missing pngs for g3-one-step-multiplication-and-division-word-problems read from lesson HTML)
+items with new per-slide versions: 28
+entries written: 52
+kinds: steps 29, picture 19, tool 19, math 9, floor 8, wording 3
+validation: valid JSON; all mids and slides from chunk; no em or en dashes; no "Ring"; all tool keys and setup keys in TOOL_KEYS.md

@@ -1,0 +1,4121 @@
+[
+ {
+  "id": 3222,
+  "set": {
+   "visual": [
+    "Draw 2 ten frames: 8 dots and 5 dots.",
+    "Move 2 dots to fill the first frame."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual line had two actions."
+ },
+ {
+  "id": 3223,
+  "set": {
+   "concrete": [
+    "Set a clock to 3:00.",
+    "Move the long hand to 6.",
+    "Count in 5s: 30."
+   ],
+   "visual": [
+    "Draw a clock.",
+    "Shade from 12 to 6: half."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "3:00",
+     "to": "3:30"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool was a number line, not a clock; lines had two actions."
+ },
+ {
+  "id": 3224,
+  "set": {
+   "concrete": [
+    "Build 452 and 425 with base 10 blocks.",
+    "Count the flats: the same.",
+    "Count the rods: 5 and 2."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 452,
+     "b": 425,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 452 and 425 as flats, rods and cubes.",
+    "Circle the rods: 5 rods and 2 rods."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 452,
+     "b": 425,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools showed only 452 and a chart not named; used the wrong word for Circle."
+ },
+ {
+  "id": 3225,
+  "set": {
+   "concrete": [
+    "Build 395 with flats, rods and cubes.",
+    "Add 1 rod to make 10 rods.",
+    "Swap 10 rods for 1 flat: 405."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 395,
+     "b": 10,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a line from 390 to 410.",
+    "Jump 10 from 395."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Extra place value chart tool not named; lines had two actions."
+ },
+ {
+  "id": 3226,
+  "set": {
+   "visual": [
+    "Draw 2 ten frames: 7 dots and 6 dots.",
+    "Move 3 dots to fill the first frame."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 6,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual line had two actions."
+ },
+ {
+  "id": 3227,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 14,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the part-whole model: 14 and 10.",
+    "Draw 4 dots in the empty circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 14,
+     "parts": [
+      10,
+      "?"
+     ],
+     "answer": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Sticks tool and chart tool did not match; slide shows a part-whole model."
+ },
+ {
+  "id": 3228,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 23,
+     "b": 14,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 23 and 14 as rods and cubes in a T O chart.",
+    "Count the ones, then the tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 23,
+     "b": 14,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Sticks and chart tools did not match the blocks named."
+ },
+ {
+  "id": 3229,
+  "set": {
+   "concrete": [
+    "Build 138 and 124 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count: 2 flats, 6 rods, 2 cubes: 262."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 138,
+     "b": 124,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the blocks on the chart.",
+    "Point to the 10 cubes in the blue circle.",
+    "Draw an arrow to the tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 138,
+     "b": 124,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows base 10 blocks with 10 ones already circled; tools now match."
+ },
+ {
+  "id": 3230,
+  "set": {
+   "concrete": [
+    "Build 243 and 108 with place value counters.",
+    "Swap 10 one counters for 1 ten counter.",
+    "Count: 3 hundreds, 5 tens, 1 one: 351."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 243
+    },
+    {
+     "k": "pvchart",
+     "digits": 108
+    }
+   ],
+   "visual": [
+    "Point to the counters on the chart.",
+    "Circle 10 one counters.",
+    "Draw an arrow to the tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 243
+    },
+    {
+     "k": "pvchart",
+     "digits": 108
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Slide asks for place value counters; tools now show both numbers as counters; used the wrong word for Circle."
+ },
+ {
+  "id": 3231,
+  "set": {
+   "concrete": [
+    "Build 256 and 128 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count the rods: 8 tens.",
+    "The total is 384, not 374."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 256,
+     "b": 128,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to Tiny's column on the slide.",
+    "Point to Tiny's tens: 7.",
+    "Write the small 1 under the tens."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows Tiny's column; tool showed blocks not counters; used the wrong word for Circle."
+ },
+ {
+  "id": 3232,
+  "set": {
+   "concrete": [
+    "Build 225 and 147 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count the flats, rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 225,
+     "b": 147,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 225 and 147 as flats, rods and cubes.",
+    "Circle 10 cubes.",
+    "Draw an arrow to the tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 225,
+     "b": 147,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "tools now match the blocks named; used the wrong word for Circle."
+ },
+ {
+  "id": 3240,
+  "set": {
+   "concrete": [
+    "Build 235 and 157 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count the flats, rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 235,
+     "b": 157,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 235 and 157 as flats, rods and cubes.",
+    "Circle 10 cubes.",
+    "Draw an arrow to the tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 235,
+     "b": 157,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; tools now match the blocks named; used the wrong word for Circle."
+ },
+ {
+  "id": 3242,
+  "set": {
+   "concrete": [
+    "Build 349 and 135 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count the flats, rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 349,
+     "b": 135,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 349 and 135 as flats, rods and cubes.",
+    "Circle 10 cubes.",
+    "Draw an arrow to the tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 349,
+     "b": 135,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; tools now match the blocks named; used the wrong word for Circle."
+ },
+ {
+  "id": 3233,
+  "set": {
+   "concrete": [
+    "Build 456 and 134 with flats, rods and cubes.",
+    "Swap all 10 cubes for 1 rod.",
+    "0 cubes are left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 456,
+     "b": 134,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 456 and 134 as flats, rods and cubes.",
+    "Circle all 10 cubes.",
+    "Write 0 in the ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 456,
+     "b": 134,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools now match the blocks named; used the wrong word for Circle."
+ },
+ {
+  "id": 3234,
+  "set": {
+   "concrete": [
+    "Build 226 with flats, rods and cubes.",
+    "Add blocks until you have 762.",
+    "Count the blocks you added: 536."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 226,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the column on the slide.",
+    "Fill the ones first.",
+    "Then fill the tens and the hundreds."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "wording"
+  ],
+  "why": "Chart tool did not match; slide already shows the column."
+ },
+ {
+  "id": 3235,
+  "set": {
+   "concrete": [
+    "Build 46 and 37 with rods and cubes.",
+    "Swap 10 cubes for 1 rod: 83.",
+    "Build 517 and 234 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod: 751."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "b": 37,
+     "op": "+"
+    },
+    {
+     "k": "base10",
+     "a": 517,
+     "b": 234,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 46 and 37 as rods and cubes.",
+    "Circle 10 cubes.",
+    "Do the same for 517 and 234."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "b": 37,
+     "op": "+"
+    },
+    {
+     "k": "base10",
+     "a": 517,
+     "b": 234,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Sticks and chart tools did not match; used the wrong word for Circle."
+ },
+ {
+  "id": 3236,
+  "set": {
+   "concrete": [
+    "Put the 2 ones digits in 2 ten frames.",
+    "Move counters to fill the first frame.",
+    "A full frame means an exchange."
+   ],
+   "visual": [
+    "Draw 2 ten frames for the ones of each sum.",
+    "Start with 8 + 1, then 7 + 8, 8 + 4 and 2 + 5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a question and a bracket aside."
+ },
+ {
+  "id": 3237,
+  "set": {
+   "concrete": [
+    "Build 436 with flats, rods and cubes.",
+    "Add blocks until you have 672.",
+    "Count the blocks you added: 236."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 436,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Counters named but tools showed blocks and a chart."
+ },
+ {
+  "id": 3238,
+  "set": {
+   "concrete": [
+    "Build 136 and 457 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count the flats, rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 136,
+     "b": 457,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 136 and 457 as flats, rods and cubes.",
+    "Circle 10 cubes.",
+    "Draw an arrow to the tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 136,
+     "b": 457,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit is a question slide; tools now match; used the wrong word for Circle."
+ },
+ {
+  "id": 3239,
+  "set": {
+   "concrete": [
+    "Build 526 and 239 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count the flats, rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 526,
+     "b": 239,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Point to the 2 parts: 526 and 239.",
+    "Point to the ? on top: the total."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      526,
+      239
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave the answer; no 526 g bag exists; slide shows the bar."
+ },
+ {
+  "id": 3241,
+  "set": {
+   "concrete": [
+    "Build 348 and 127 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count the rods.",
+    "Compare with Tiny's 6 tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 348,
+     "b": 127,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to Tiny's column on the slide.",
+    "Point to Tiny's tens: 6.",
+    "Write the small 1 under the tens."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave the answer; slide already shows Tiny's column."
+ },
+ {
+  "id": 3243,
+  "set": {
+   "visual": [
+    "Draw a ten frame for the ones of each sum.",
+    "Look for the full frames."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 3
+    },
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 4
+    },
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 5
+    },
+    {
+     "k": "tenframe",
+     "count": 0,
+     "count2": 7
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Visual named which sums end in 0 on a question slide."
+ },
+ {
+  "id": 3244,
+  "set": {
+   "concrete": [
+    "Build 28 and 43 with rods and cubes.",
+    "Push the cubes together.",
+    "Count the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 28,
+     "b": 43,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 2 ten frames.",
+    "Draw 8 dots and 3 dots.",
+    "Fill the first frame."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer and the exchange."
+ },
+ {
+  "id": 3245,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 90,
+     "b": 40,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 9 sticks and 4 sticks.",
+    "Count in 10s."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Chart tool not named; visual line had two actions."
+ },
+ {
+  "id": 3246,
+  "set": {
+   "concrete": [
+    "Put 6 groups of 5 counters.",
+    "Count in 5s: 30."
+   ],
+   "visual": [
+    "Draw an array: 5 rows of 6 dots.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool showed equal groups, not cube towers; visual line had two actions."
+ },
+ {
+  "id": 3247,
+  "set": {
+   "visual": [
+    "Draw a triangle.",
+    "Draw a dot on each corner."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "triangle",
+     "show": [
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool was blank dot paper; line had two actions."
+ },
+ {
+  "id": 3248,
+  "set": {
+   "visual": [
+    "Point to the 3 coins on the slide.",
+    "Write the total under each coin: 25, 35, 40."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      25,
+      10,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Visual tool was a number line; the slide shows the coins."
+ },
+ {
+  "id": 3249,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 70,
+     "b": 60,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 7 sticks and 6 sticks.",
+    "Count all the sticks."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools showed 130 and a chart, not 7 rods and 6 rods."
+ },
+ {
+  "id": 3250,
+  "set": {
+   "concrete": [
+    "Put 13 rods on a place value chart.",
+    "Swap 10 rods for 1 flat.",
+    "3 rods are left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 13
+    }
+   ],
+   "visual": [
+    "Draw 13 rods.",
+    "Circle 10 rods: 1 hundred."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 13
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools showed 130 already exchanged; used the wrong word for Circle."
+ },
+ {
+  "id": 3251,
+  "set": {
+   "concrete": [
+    "Build 156 and 128 with base 10 blocks.",
+    "Swap 10 cubes for 1 rod.",
+    "Count: 284."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 156,
+     "b": 128,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 156 and 128 as flats, rods and cubes.",
+    "Circle 10 cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 156,
+     "b": 128,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Chart tool not named; used the wrong word for Circle."
+ },
+ {
+  "id": 3252,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 243,
+     "b": 172,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the blocks on the chart.",
+    "Point to the 10 rods in the blue circle.",
+    "Draw an arrow to the hundreds."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 243,
+     "b": 172,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the blocks with 10 rods circled; tools now match."
+ },
+ {
+  "id": 3253,
+  "set": {
+   "concrete": [
+    "Build 371 and 263 with place value counters.",
+    "Swap 10 ten counters for 1 hundred counter.",
+    "Count: 634 points."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 371
+    },
+    {
+     "k": "pvchart",
+     "digits": 263
+    }
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: 371 and 263.",
+    "Write ? on top for the total."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows place value counters; tools now show both numbers as counters."
+ },
+ {
+  "id": 3254,
+  "set": {
+   "concrete": [
+    "Build 254 and 162 with place value counters.",
+    "Swap 10 ten counters for 1 hundred counter.",
+    "Count: 416."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 254
+    },
+    {
+     "k": "pvchart",
+     "digits": 162
+    }
+   ],
+   "visual": [
+    "Point to the counters on the chart.",
+    "Circle 10 ten counters.",
+    "Draw an arrow to the hundreds."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 254
+    },
+    {
+     "k": "pvchart",
+     "digits": 162
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the counters; tools now show counters; used the wrong word for Circle."
+ },
+ {
+  "id": 3255,
+  "set": {
+   "concrete": [
+    "Build 365 and 172 with flats, rods and cubes.",
+    "Count the cubes.",
+    "Count the rods.",
+    "Do the same for each sum."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 365,
+     "b": 172,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a ten frame for the ones of each sum.",
+    "Draw ten frames for the tens of each sum.",
+    "A full frame shows the exchange."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 2
+    },
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 7,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had no hands-on material; visual was writing, not a picture."
+ },
+ {
+  "id": 3256,
+  "set": {
+   "concrete": [
+    "Build 637 and 295 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Swap again if you have 10 rods.",
+    "Count your swaps."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 637,
+     "b": 295,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the column on the slide.",
+    "Write each small 1 in a different color."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Card also shows on an Extra Practice slide, so no answer; slide shows the column."
+ },
+ {
+  "id": 3257,
+  "set": {
+   "concrete": [
+    "Put 6 counters in a ten frame.",
+    "Add counters until you have 7.",
+    "Put 8 rods. Add rods until you have 12.",
+    "Count what you added each time."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6
+    },
+    {
+     "k": "rod",
+     "n": 8
+    }
+   ],
+   "visual": [
+    "Point to the column on the slide.",
+    "Fill the ones first.",
+    "Then fill the tens."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Card also shows on an Extra Practice slide; building 346 gave the missing digit."
+ },
+ {
+  "id": 3258,
+  "set": {
+   "concrete": [
+    "Build 257 and 161 with flats, rods and cubes.",
+    "Swap 10 rods for 1 flat.",
+    "Count the flats.",
+    "Compare with Tiny's 3 hundreds."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 257,
+     "b": 161,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to Tiny's answer: 318.",
+    "Point to the tens: 5 and 6.",
+    "Write the small 1 under the hundreds."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Card also shows on an Extra Practice slide, so no answer; slide shows Tiny's sum."
+ },
+ {
+  "id": 3259,
+  "set": {
+   "concrete": [
+    "Build 281 and 436 with flats, rods and cubes.",
+    "Swap 10 rods for 1 flat.",
+    "Count: 717."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 281,
+     "b": 436,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 281 and 436 as flats, rods and cubes.",
+    "Circle 10 rods."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 281,
+     "b": 436,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Chart tool not named; one line had many actions; used the wrong word for Circle."
+ },
+ {
+  "id": 3260,
+  "set": {
+   "concrete": [
+    "Build 187 and 471 with place value counters.",
+    "Swap 10 ten counters for 1 hundred counter.",
+    "Count: 658."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 187
+    },
+    {
+     "k": "pvchart",
+     "digits": 471
+    }
+   ],
+   "visual": [
+    "Point to the counters on the chart.",
+    "Circle 10 ten counters."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 187
+    },
+    {
+     "k": "pvchart",
+     "digits": 471
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the counters; tools now show counters; used the wrong word for Circle."
+ },
+ {
+  "id": 3261,
+  "set": {
+   "concrete": [
+    "Build 248 and 390 with flats, rods and cubes.",
+    "Swap 10 rods for 1 flat.",
+    "Count: 638 stickers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 248,
+     "b": 390,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Chart tool not named; one line had many actions."
+ },
+ {
+  "id": 3263,
+  "set": {
+   "concrete": [
+    "Build 284 and 135 with flats, rods and cubes.",
+    "Swap 10 rods for 1 flat.",
+    "Count the flats, rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 284,
+     "b": 135,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 284 and 135 as flats, rods and cubes.",
+    "Circle 10 rods."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 284,
+     "b": 135,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; tools now match; used the wrong word for Circle."
+ },
+ {
+  "id": 3264,
+  "set": {
+   "concrete": [
+    "Build 392 and 144 with flats, rods and cubes.",
+    "Swap 10 rods for 1 flat.",
+    "Count the flats, rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 392,
+     "b": 144,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 392 and 144 as flats, rods and cubes.",
+    "Circle 10 rods."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 392,
+     "b": 144,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; tools now match; used the wrong word for Circle."
+ },
+ {
+  "id": 3262,
+  "set": {
+   "concrete": [
+    "Build 466 with flats, rods and cubes.",
+    "Add blocks until you have 719.",
+    "Count the blocks you added in each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 466,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Counters named but tools showed blocks and a chart."
+ },
+ {
+  "id": 3265,
+  "set": {
+   "concrete": [
+    "Build 345 and 258 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Swap again if you have 10 rods.",
+    "Count your swaps."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 345,
+     "b": 258,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 345 + 258 in a column.",
+    "Write a small 1 for each exchange."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; used the wrong word for Circle."
+ },
+ {
+  "id": 3266,
+  "set": {
+   "concrete": [
+    "Build 134 and 209 with flats, rods and cubes.",
+    "Count the cubes.",
+    "Count the rods.",
+    "Do the same for each sum."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 134,
+     "b": 209,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw ten frames for the ones of each sum.",
+    "Draw ten frames for the tens of each sum.",
+    "Look for 10 or more."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 9,
+     "frames": 2
+    },
+    {
+     "k": "tenframe",
+     "count": 3
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had no hands-on material; visual was writing, not a picture."
+ },
+ {
+  "id": 3267,
+  "set": {
+   "concrete": [
+    "Build 277 with flats, rods and cubes.",
+    "Add 114 more: this is turn 2.",
+    "Build 277 again for turn 1.",
+    "Count all the blocks."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 277,
+     "b": 114,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a bar for turn 1: 277.",
+    "Draw a longer bar for turn 2: 277 and 114 more.",
+    "Write ? for the total."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      277,
+      114
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave both answers; bar tool held the answer."
+ },
+ {
+  "id": 3268,
+  "set": {
+   "concrete": [
+    "Build 245 and 356 with flats, rods and cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count the rods."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 245,
+     "b": 356,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 245 + 356 in a column.",
+    "Write the small 1 for the ones exchange.",
+    "Look at the tens column."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Question slide gave the answer; visual was writing, not a picture."
+ },
+ {
+  "id": 3338,
+  "set": {
+   "concrete": [
+    "Put 9 counters in each ten frame.",
+    "Each frame has 1 empty space.",
+    "20 take away 2 is 18."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Concrete line had two sentences."
+ },
+ {
+  "id": 3339,
+  "set": {
+   "concrete": [
+    "Put a cm ruler on your desk.",
+    "Find 40 mm.",
+    "It ends at the 4 cm mark."
+   ],
+   "visual": [
+    "Draw a line 4 cm long.",
+    "Write 10 mm under each cm.",
+    "Count in 10s to 40."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete was only looking; lines had two actions."
+ },
+ {
+  "id": 3340,
+  "set": {
+   "concrete": [
+    "Lay a meter stick on the desk.",
+    "Cover 30 cm with paper.",
+    "Read what is left: 70 cm."
+   ],
+   "visual": [
+    "Draw a bar of 100.",
+    "Cross out 30.",
+    "Count the rest in 10s: 70."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Lines had two actions."
+ },
+ {
+  "id": 3341,
+  "set": {
+   "visual": [
+    "Draw a bar of 40.",
+    "Split it into 2 equal parts.",
+    "Write 20 in each part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual line had two actions."
+ },
+ {
+  "id": 3342,
+  "set": {
+   "concrete": [
+    "Lay a 3 cm paper strip along a ruler.",
+    "Count the mm in 10s: 10, 20, 30.",
+    "The strip ends at 3 cm."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had no hands-on action."
+ },
+ {
+  "id": 3344,
+  "set": {
+   "concrete": [
+    "Cut a paper rectangle.",
+    "Fold it top to bottom.",
+    "The top and bottom match."
+   ],
+   "visual": [
+    "Draw a rectangle.",
+    "Draw 1 small mark on each long side.",
+    "Draw 2 small marks on each short side."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US wording: no tick mark; lines had two actions."
+ },
+ {
+  "id": 3346,
+  "set": {
+   "concrete": [
+    "Look at 30 mm on a ruler: 3 cm.",
+    "Make a square with 4 straws of 3 cm.",
+    "Lay them in a line and measure: 12 cm."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Concrete line had two actions."
+ },
+ {
+  "id": 3347,
+  "set": {
+   "visual": [
+    "Put a dot at one corner of the shape.",
+    "Go around and mark each side as you add it.",
+    "Stop when you are back at the dot."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual lines had two actions."
+ },
+ {
+  "id": 3354,
+  "set": {
+   "visual": [
+    "Put a dot at one corner of the shape.",
+    "Go around and mark each side as you add it.",
+    "Stop when you are back at the dot."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual lines had two actions."
+ },
+ {
+  "id": 3349,
+  "set": {
+   "concrete": [
+    "Make the rectangle with strips of 6, 4, 6 and 4 cm.",
+    "Rosie used only 2 strips.",
+    "Lay all 4 strips in a line: 20 cm."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Concrete line had two actions."
+ },
+ {
+  "id": 3350,
+  "set": {
+   "visual": [
+    "Point to the octagon on the slide.",
+    "Write 4 in on every side.",
+    "Mark each side as you add it."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the octagon, so point to it."
+ },
+ {
+  "id": 3351,
+  "set": {
+   "concrete": [
+    "Cut a string 18 cm long.",
+    "Lay 2 strips of 6 cm along the string.",
+    "Cut off 12 cm. 6 cm is left.",
+    "Fold the 6 cm in half: 3 cm."
+   ],
+   "visual": [
+    "Draw a bar of 18.",
+    "Cross out 6 and 6.",
+    "Split the 6 left into 2 equal parts: 3 and 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete lines had many actions."
+ },
+ {
+  "id": 3353,
+  "set": {
+   "visual": [
+    "Draw a rectangle.",
+    "Label the sides 4, 9, 4 and 9.",
+    "Add the 4s, then the 9s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only number talk, not a picture."
+ },
+ {
+  "id": 3355,
+  "set": {
+   "concrete": [
+    "Cut a string 24 cm long.",
+    "Lay 2 strips of 8 cm along it.",
+    "8 cm of string is left.",
+    "Fold the 8 cm in half: 4 cm."
+   ],
+   "visual": [
+    "Draw a bar of 24.",
+    "Cross out 8 and 8.",
+    "Split the 8 left into 2 equal parts: 4 and 4."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Lines had many actions."
+ },
+ {
+  "id": 3356,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 7, 4, 7, 4 cm.",
+    "Lay them in a line.",
+    "Measure the line."
+   ],
+   "visual": [
+    "Label the 2 missing sides: opposite sides are equal.",
+    "Add the 7s, then the 4s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3357,
+  "set": {
+   "visual": [
+    "Draw an octagon.",
+    "Write 5 in on every side.",
+    "Mark each side as you add it."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual line had two actions."
+ },
+ {
+  "id": 3358,
+  "set": {
+   "visual": [
+    "Point to the square on the slide.",
+    "Write 7 m on every side.",
+    "Mark each side as you add it."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the square, so point to it."
+ },
+ {
+  "id": 3359,
+  "set": {
+   "visual": [
+    "Point to the pentagon on the slide.",
+    "Write 6 cm on every side.",
+    "Mark each side as you add it."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the pentagon, so point to it."
+ },
+ {
+  "id": 3360,
+  "set": {
+   "visual": [
+    "Draw each shape.",
+    "Label all 4 sides.",
+    "Add the 4 sides of each shape.",
+    "Circle the shapes that make 16."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual lines had two actions."
+ },
+ {
+  "id": 3361,
+  "set": {
+   "concrete": [
+    "Find 20 mm on a ruler: 2 cm.",
+    "Make the rectangle with strips of 5, 2, 5, 2 cm.",
+    "Lay them in a line and measure."
+   ],
+   "visual": [
+    "Draw the rectangle.",
+    "Label all 4 sides in cm.",
+    "Add the 4 sides."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide gave the answer; visual was writing, not a picture."
+ },
+ {
+  "id": 3269,
+  "set": {
+   "concrete": [
+    "Put 6 counters in a ten frame.",
+    "Put 3 more counters.",
+    "Count on: 7, 8, 9."
+   ],
+   "visual": [
+    "Draw a part-whole model.",
+    "Write 6 and 3 in the parts.",
+    "Count on to find the whole."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Steps did not name the ten frame or the part-whole model the tools show."
+ },
+ {
+  "id": 3270,
+  "set": {
+   "visual": [
+    "Point to the 4 coins on the slide.",
+    "Write the total under each coin: 10, 20, 25, 26."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      10,
+      10,
+      5,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Visual tool was a number line; the slide shows the coins."
+ },
+ {
+  "id": 3271,
+  "set": {
+   "concrete": [
+    "Build 2 flats, 4 rods and 3 cubes.",
+    "Put each in its column.",
+    "Read the digits."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 243,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a H T O chart.",
+    "Draw 2 squares, 4 sticks and 3 dots in it.",
+    "Write the digits under the chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 243,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Chart tool not named; visual was only writing digits."
+ },
+ {
+  "id": 3272,
+  "set": {
+   "concrete": [
+    "Build 340 with flats and rods.",
+    "Add 2 rods.",
+    "Count: 3 flats, 6 rods: 360."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 340,
+     "b": 20,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a line from 340 to 370.",
+    "Draw 2 jumps of 10 from 340."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Chart tool not named; lines had two actions."
+ },
+ {
+  "id": 3273,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 345,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 345 as flats, rods and cubes.",
+    "Circle the 4 rods."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 345,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Chart tool not named; used the wrong word for Circle."
+ },
+ {
+  "id": 3274,
+  "set": {
+   "concrete": [
+    "Put 4 counters in a ten frame.",
+    "Add counters until there are 9.",
+    "Count what you added: 5."
+   ],
+   "visual": [
+    "Draw a part-whole model: 9 and 4.",
+    "Draw dots in the empty part to make 9."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual did not match the part-whole tool; used the wrong word for Circle."
+ },
+ {
+  "id": 3275,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 43,
+     "b": 23,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 43 and 23 as sticks and dots in a T O chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 43,
+     "b": 23,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Sticks and chart tools did not match the blocks named."
+ },
+ {
+  "id": 3276,
+  "set": {
+   "concrete": [
+    "Build 212 and 147 with base 10 blocks.",
+    "Push the cubes together: 9.",
+    "Push the rods together: 5.",
+    "Push the flats together: 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 212,
+     "b": 147,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the blocks on the chart.",
+    "Count the cubes, then the rods, then the flats."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 212,
+     "b": 147,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the blocks; chart tool not named."
+ },
+ {
+  "id": 3277,
+  "set": {
+   "concrete": [
+    "Build 351 and 213 with place value counters.",
+    "Push the counters together in each column.",
+    "Count: 5 hundreds, 6 tens, 4 ones: 564."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 351
+    },
+    {
+     "k": "pvchart",
+     "digits": 213
+    }
+   ],
+   "visual": [
+    "Point to the counters on the chart.",
+    "Count each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 351
+    },
+    {
+     "k": "pvchart",
+     "digits": 213
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows place value counters; tools now show both numbers as counters."
+ },
+ {
+  "id": 3278,
+  "set": {
+   "concrete": [
+    "Build 425 with flats, rods and cubes.",
+    "Build 32 under it: 3 rods, 2 cubes.",
+    "Put rods with rods, cubes with cubes: 457."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 425,
+     "b": 32,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to Tiny's 32 under the H and the T.",
+    "Draw a new H T O chart.",
+    "Write 32 under the T and the O."
+   ],
+   "visual_tool": [
+    {
+     "k": "column",
+     "op": "+",
+     "a": 425,
+     "b": 32
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows Tiny's column; chart tool not named."
+ },
+ {
+  "id": 3279,
+  "set": {
+   "concrete": [
+    "Build 206 and 503 with flats and cubes.",
+    "There are no rods.",
+    "Count: 7 flats, 0 rods, 9 cubes: 709."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 206,
+     "b": 503,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 206 and 503 as squares and dots.",
+    "Point to the empty tens: 0."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 206,
+     "b": 503,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "wording"
+  ],
+  "why": "Chart tool not named; visual was only writing a digit."
+ },
+ {
+  "id": 3280,
+  "set": {
+   "concrete": [
+    "Build 314 and 121 with flats, rods and cubes.",
+    "Push them together and count.",
+    "Do the same for 121 and 420."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 314,
+     "b": 121,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the pyramid on the slide.",
+    "Point to 314 and 121.",
+    "Write their total in the brick above."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Card also shows on an Extra Practice slide, so no answer; slide shows the pyramid."
+ },
+ {
+  "id": 3281,
+  "set": {
+   "concrete": [
+    "Put 2 cubes. Add cubes to make 5.",
+    "Put 5 rods and 3 rods together.",
+    "Put 3 flats. Add flats to make 9.",
+    "Count what you added each time."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the column on the slide.",
+    "Fill the ones first.",
+    "Then fill the tens and the hundreds."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Card also shows on an Extra Practice slide; building 652 gave a missing digit."
+ },
+ {
+  "id": 3282,
+  "set": {
+   "concrete": [
+    "Build 34 and 53 with rods and cubes: 87.",
+    "Build 711 and 140 with flats, rods and cubes: 851."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "b": 53,
+     "op": "+"
+    },
+    {
+     "k": "base10",
+     "a": 711,
+     "b": 140,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 34 and 53 as sticks and dots.",
+    "Count each column.",
+    "Do the same for 711 and 140."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "b": 53,
+     "op": "+"
+    },
+    {
+     "k": "base10",
+     "a": 711,
+     "b": 140,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Sticks and chart tools did not match the blocks named."
+ },
+ {
+  "id": 3283,
+  "set": {
+   "concrete": [
+    "Build 624 with flats, rods and cubes.",
+    "Build 53 under the tens and ones.",
+    "Build 405 and 361 the same way."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 624,
+     "b": 53,
+     "op": "+"
+    },
+    {
+     "k": "base10",
+     "a": 405,
+     "b": 361,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 624 as squares, sticks and dots in a H T O chart.",
+    "Draw 53 under the tens and ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 624,
+     "b": 53,
+     "op": "+"
+    },
+    {
+     "k": "base10",
+     "a": 405,
+     "b": 361,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool was a number line; text was a chart with no picture."
+ },
+ {
+  "id": 3284,
+  "set": {
+   "concrete": [
+    "Build 615 with flats, rods and cubes.",
+    "Add blocks until you have 819.",
+    "Count the blocks you added: 204."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 615,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Counters named but tools showed blocks and a chart."
+ },
+ {
+  "id": 3285,
+  "set": {
+   "concrete": [
+    "Build 345 and 432 with flats, rods and cubes.",
+    "Push the cubes together.",
+    "Push the rods, then the flats.",
+    "Count each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 345,
+     "b": 432,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 345 and 432 as flats, rods and cubes.",
+    "Count each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 345,
+     "b": 432,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit is a question slide; chart tool not named."
+ },
+ {
+  "id": 3286,
+  "set": {
+   "concrete": [
+    "Build 230 and 169 with flats, rods and cubes.",
+    "Push each place together.",
+    "Count each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 230,
+     "b": 169,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Point to the parts: 230 and 169.",
+    "Point to the ? for the total."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      230,
+      169
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave the answer; 230 km strips do not work; slide shows the bar."
+ },
+ {
+  "id": 3287,
+  "set": {
+   "concrete": [
+    "Build 362 and 205 with flats, rods and cubes.",
+    "Push each place together.",
+    "Count each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 362,
+     "b": 205,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 362 and 205 as flats, rods and cubes.",
+    "Count each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 362,
+     "b": 205,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide gave the answer; tools now show both numbers."
+ },
+ {
+  "id": 3289,
+  "set": {
+   "concrete": [
+    "Build 480 and 309 with flats, rods and cubes.",
+    "Push each place together.",
+    "Count each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 480,
+     "b": 309,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 480 and 309 as flats, rods and cubes.",
+    "Point to 0 cubes and 9 cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 480,
+     "b": 309,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide gave the answer; tools now show both numbers."
+ },
+ {
+  "id": 3288,
+  "set": {
+   "concrete": [
+    "Build 121 and 203 with flats, rods and cubes.",
+    "Push them together and count.",
+    "Do the same for 203 and 42."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 121,
+     "b": 203,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the pyramid on the slide.",
+    "Point to 121 and 203.",
+    "Write their total in the brick above."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave the answers; slide shows the pyramid."
+ },
+ {
+  "id": 3290,
+  "set": {
+   "concrete": [
+    "Build 432 and 215 with flats, rods and cubes.",
+    "Push them together and count.",
+    "Swap the order and count again."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 432,
+     "b": 215,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a bar with parts 432 and 215.",
+    "Draw a bar with parts 215 and 432.",
+    "Compare the 2 wholes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; chart tool not named."
+ },
+ {
+  "id": 3291,
+  "set": {
+   "concrete": [
+    "Build 524 and 373 with flats, rods and cubes.",
+    "Push each place together.",
+    "Count each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 524,
+     "b": 373,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 524 and 373 as squares, sticks and dots.",
+    "Count each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 524,
+     "b": 373,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete line had two actions; visual was writing, not a picture."
+ },
+ {
+  "id": 3293,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "8:00",
+     "to": "9:00"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a number line, not a clock."
+ },
+ {
+  "id": 3294,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 3,
+     "shade": 1,
+     "line": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Fraction circles tool did not match the paper strip named."
+ },
+ {
+  "id": 3295,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "start": 0,
+     "end": 12,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a number line, not a picture of the lengths."
+ },
+ {
+  "id": 3297,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    },
+    {
+     "k": "rod",
+     "n": 3
+    },
+    {
+     "k": "rod",
+     "n": 2
+    }
+   ],
+   "visual": [
+    "Point to the rods on the slide: 4, 3 and 2.",
+    "Count them in tens: 10, 20 ... 90."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 9
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 4, 3 and 2 rods; tools showed 40 and a chart."
+ },
+ {
+  "id": 3298,
+  "set": {
+   "visual": [
+    "Point to the 2 rods and 3 cubes on the slide.",
+    "Write 2 under Tens and 3 under Ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 23,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 2 rods and 3 cubes, so point to them."
+ },
+ {
+  "id": 3299,
+  "set": {
+   "concrete": [
+    "Build 23, 14 and 31 with rods and cubes.",
+    "Push all the rods together: 6 tens.",
+    "Push all the cubes together: 8 ones.",
+    "Count: 68."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 23,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 14,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 31,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the rods and cubes on the slide.",
+    "Circle all the rods: 60.",
+    "Circle all the cubes: 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 23,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 14,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 31,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the blocks; tools showed only 23; used the wrong word for Circle."
+ },
+ {
+  "id": 3300,
+  "set": {
+   "concrete": [
+    "Build 16, 24, 35 and 12 with rods and cubes.",
+    "Put 6 cubes and 4 cubes on a ten frame.",
+    "Swap the full ten frame for a rod.",
+    "Count: 8 tens and 7 ones: 87."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 16,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 24,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 35,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 12,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the rods and cubes on the slide.",
+    "Circle 6 cubes and 4 cubes: 10.",
+    "Count the tens, then the ones: 70 and 17."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 16,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 24,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 35,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 12,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the blocks; tools showed only 16; used the wrong word for Circle."
+ },
+ {
+  "id": 3301,
+  "set": {
+   "concrete": [
+    "Build 32, 15 and 21 with rods and cubes.",
+    "Count the rods: 60.",
+    "Count the cubes: 8.",
+    "Put together: 68."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 32,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 15,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 21,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw an open number line from 32.",
+    "Jump +10, +5, then +20, +1.",
+    "Land on 68."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 70,
+     "step": 10,
+     "labels": "all",
+     "open": true,
+     "jumps": [
+      [
+       32,
+       42,
+       "+10"
+      ],
+      [
+       42,
+       47,
+       "+5"
+      ],
+      [
+       47,
+       67,
+       "+20"
+      ],
+      [
+       67,
+       68,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools showed only 32 and different jumps from the text."
+ },
+ {
+  "id": 3302,
+  "set": {
+   "concrete": [
+    "Build 14, 26 and 33 with rods and cubes.",
+    "Put 4 cubes and 6 cubes together: a ten.",
+    "Swap them for a rod.",
+    "Count: 7 rods and 3 cubes: 73."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 14,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 26,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 33,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the rods and cubes on the slide.",
+    "Circle 4 cubes and 6 cubes: 10.",
+    "Count the tens and the ones: 60 and 13."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 14,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 26,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 33,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the blocks; tools showed only 14; used the wrong word for Circle."
+ },
+ {
+  "id": 3303,
+  "set": {
+   "concrete": [
+    "Build 25, 13, 32 and 18 on a tens and ones mat.",
+    "Push all the cubes together: 18.",
+    "Swap 10 cubes for a rod.",
+    "Count the rods: 8 tens. 88."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 25,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 13,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 32,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 18,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the chart on the slide.",
+    "Add the Ones column: 18.",
+    "Write 8 and move 1 ten to the Tens.",
+    "Add the Tens column: 8 tens."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Tools used 38 + 50 and a bad key; slide already shows the chart."
+ },
+ {
+  "id": 3305,
+  "set": {
+   "concrete": [
+    "Build 12, 23 and 31 with rods and cubes.",
+    "Count the rods: 60.",
+    "Count the cubes: 6.",
+    "Write 66."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 12,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 23,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 31,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the rods and cubes on the slide.",
+    "Circle the rods: 60.",
+    "Circle the cubes: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 12,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 23,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 31,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the blocks; tools showed only 12; used the wrong word for Circle."
+ },
+ {
+  "id": 3306,
+  "set": {
+   "concrete": [
+    "Build 17, 13 and 25 with rods and cubes.",
+    "Put 7 cubes and 3 cubes on a ten frame.",
+    "Swap the full frame for a rod.",
+    "Count: 5 rods and 5 cubes: 55."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 17,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 13,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 25,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the rods and cubes on the slide.",
+    "Circle 7 cubes and 3 cubes: 10.",
+    "Count the tens and the ones: 40 and 15."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 17,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 13,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 25,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the blocks; tools showed only 17; used the wrong word for Circle."
+ },
+ {
+  "id": 3307,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 60,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Sticks tool did not match the rods named."
+ },
+ {
+  "id": 3308,
+  "set": {
+   "concrete": [
+    "Build 34, 12, 21 and 23 with rods and cubes.",
+    "Push all the cubes together.",
+    "Swap 10 cubes for a rod if you can.",
+    "Count the rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 12,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 21,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 23,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw sticks and dots for each number.",
+    "Circle all the sticks.",
+    "Circle all the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 12,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 21,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 23,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit is a question slide; tools showed the answer 90."
+ },
+ {
+  "id": 3309,
+  "set": {
+   "concrete": [
+    "Lay out 2, 3, 1 and 2 rods.",
+    "Count in tens.",
+    "Compare with 80."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 2
+    },
+    {
+     "k": "rod",
+     "n": 3
+    },
+    {
+     "k": "rod",
+     "n": 1
+    },
+    {
+     "k": "rod",
+     "n": 2
+    }
+   ],
+   "visual": [
+    "Point to the rods on the slide: 2, 3, 1 and 2.",
+    "Count them in tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 2
+    },
+    {
+     "k": "rod",
+     "n": 3
+    },
+    {
+     "k": "rod",
+     "n": 1
+    },
+    {
+     "k": "rod",
+     "n": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave the answer; slide already shows the rods."
+ },
+ {
+  "id": 3310,
+  "set": {
+   "concrete": [
+    "Build 41, 15 and 22 on a tens and ones mat.",
+    "Push the cubes together.",
+    "Push the rods together.",
+    "Count the tens and ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 41,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 15,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 22,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the chart on the slide.",
+    "Add down the Ones column.",
+    "Add down the Tens column."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave the answer; tool used a bad key and 2 numbers."
+ },
+ {
+  "id": 3311,
+  "set": {
+   "concrete": [
+    "Build 13, 24, 16 and 21 with rods and cubes.",
+    "Push the cubes together.",
+    "Swap 10 cubes for a rod.",
+    "Count the rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 13,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 24,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 16,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 21,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the chart on the slide.",
+    "Add down the Ones column.",
+    "Move the new ten to the Tens.",
+    "Add down the Tens column."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave the answer; tools used 37 + 37 and a bad key."
+ },
+ {
+  "id": 3312,
+  "set": {
+   "concrete": [
+    "Build 25, 32 and 19 with rods and cubes.",
+    "Push the cubes together.",
+    "Swap 10 cubes for a rod.",
+    "Count the rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 25,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 32,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 19,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a bar with 3 parts: 25, 32 and 19.",
+    "Write ? for the whole."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; tools showed 76."
+ },
+ {
+  "id": 3313,
+  "set": {
+   "concrete": [
+    "Build 26, 14 and 35 with rods and cubes.",
+    "Push the cubes together.",
+    "Swap 10 cubes for a rod.",
+    "Count the rods and cubes. Compare with 65."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 26,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 14,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 35,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw sticks and dots for each number.",
+    "Circle 6 dots and 4 dots: a new ten.",
+    "Count the sticks, then the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 26,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 14,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 35,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; tools showed only 26; used the wrong word for Circle."
+ },
+ {
+  "id": 3314,
+  "set": {
+   "concrete": [
+    "Build 19, 11 and 36 with rods and cubes.",
+    "Find 2 groups of cubes that make 10.",
+    "Swap them for a rod.",
+    "Count the rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 19,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 11,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 36,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the rods and cubes on the slide.",
+    "Circle the 2 groups of cubes that make 10.",
+    "Count the tens, then the ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 19,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 11,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 36,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; slide already shows the blocks."
+ },
+ {
+  "id": 3315,
+  "set": {
+   "visual": [
+    "Draw 3 circles with 5 dots in each.",
+    "Write 5, 10, 15 under them."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 5,
+     "total": "?",
+     "answer": 15
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool was an array, not groups; used the wrong word for circles."
+ },
+ {
+  "id": 3316,
+  "set": {
+   "visual": [
+    "Draw a number line from 0.",
+    "Jump 10, 10, 5, then 1."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual line was not a plain one-action sentence."
+ },
+ {
+  "id": 3317,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4,
+     "shade": 1,
+     "line": true
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the equal parts: 4.",
+    "Point to the 1 blue part: a fourth."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the bar with 1 part shaded; fraction circles not named."
+ },
+ {
+  "id": 3318,
+  "set": {
+   "visual": [
+    "Point to the 7 blue dots on the slide.",
+    "Circle each pair.",
+    "Point to the 1 dot left."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 7,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the 7 blue dots in pairs; used the wrong word for Circle."
+ },
+ {
+  "id": 3319,
+  "set": {
+   "visual": [
+    "Draw a ten frame.",
+    "Cross out 7 squares.",
+    "Count the squares with no cross: 3."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual line had two actions."
+ },
+ {
+  "id": 3320,
+  "set": {
+   "visual": [
+    "Draw a part-whole model: 8 and 5.",
+    "Draw dots in the empty part to make 8."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual did not match the part-whole tool; used the wrong word for Circle."
+ },
+ {
+  "id": 3321,
+  "set": {
+   "visual": [
+    "Point to the 4 ten counters on the slide.",
+    "Count in tens: 10, 20, 30, 40."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows 4 ten counters, so point to them."
+ },
+ {
+  "id": 3322,
+  "set": {
+   "concrete": [
+    "Make 5 + 2 with one counters: 7.",
+    "Swap each counter for a ten counter.",
+    "Count in tens: 7 tens is 70."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 7
+    },
+    {
+     "k": "pvchart",
+     "digits": 70
+    }
+   ],
+   "visual": [
+    "Point to the 5 and 2 one counters.",
+    "Point to the 5 and 2 ten counters.",
+    "Count the ten counters in tens: 70."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 70
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the counters; tools showed blocks and sticks."
+ },
+ {
+  "id": 3323,
+  "set": {
+   "concrete": [
+    "Build 2 + 4 with one counters: 6.",
+    "Swap for ten counters: 20 + 40 = 60.",
+    "Swap for hundred counters: 200 + 400 = 600."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 6
+    },
+    {
+     "k": "pvchart",
+     "digits": 60
+    },
+    {
+     "k": "pvchart",
+     "digits": 600
+    }
+   ],
+   "visual": [
+    "Point to the 3 part-whole models.",
+    "Write 60 and 600 in the empty wholes."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      20,
+      40
+     ],
+     "answer": 60
+    },
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      200,
+      400
+     ],
+     "answer": 600
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 3 part-whole models; tools did not match."
+ },
+ {
+  "id": 3324,
+  "set": {
+   "concrete": [
+    "Make 3 + 1 with one counters: 4.",
+    "Swap each counter for a hundred counter.",
+    "Count in hundreds: 4 hundreds is 400."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 4
+    },
+    {
+     "k": "pvchart",
+     "digits": 400
+    }
+   ],
+   "visual": [
+    "Draw 3 circles and label each 100.",
+    "Draw 1 more circle.",
+    "Write 300 + 100 = 400."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 400
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools did not match the counters named; grammar fix."
+ },
+ {
+  "id": 3325,
+  "set": {
+   "concrete": [
+    "Put 9 one counters. Take away 2: 7.",
+    "Put 9 ten counters. Take away 2.",
+    "Count in tens: 7 tens is 70."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 9
+    },
+    {
+     "k": "pvchart",
+     "digits": 90
+    }
+   ],
+   "visual": [
+    "Point to the 9 one counters and the 9 ten counters.",
+    "Cross out 2 in each group.",
+    "Count the ten counters left in tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 90
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows both groups of counters; tools did not match."
+ },
+ {
+  "id": 3326,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 400
+    },
+    {
+     "k": "pvchart",
+     "digits": 500
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide: 400 and 500.",
+    "Write 900 in the whole."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      400,
+      500
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the bar; tool showed the answer 900."
+ },
+ {
+  "id": 3327,
+  "set": {
+   "concrete": [
+    "Put 7 ten counters in a ten frame.",
+    "Count the empty squares.",
+    "Count them in tens."
+   ],
+   "visual": [
+    "Point to the part-whole model: 100 and 70.",
+    "Draw a ten frame with 7 squares shaded.",
+    "Count the empty squares in tens."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Card also shows on an Extra Practice slide, so no answer; bracket aside removed."
+ },
+ {
+  "id": 3328,
+  "set": {
+   "concrete": [
+    "Make 4 + 3 with one counters: 7.",
+    "Swap each counter for a ten counter.",
+    "Count in tens: 7 tens is 70."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 7
+    },
+    {
+     "k": "pvchart",
+     "digits": 70
+    }
+   ],
+   "visual": [
+    "Point to the 4 ten counters and the 3 ten counters.",
+    "Count them in tens: 70."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 70
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the ten counters; tools showed blocks and sticks."
+ },
+ {
+  "id": 3329,
+  "set": {
+   "concrete": [
+    "Put 6 ten counters in a ten frame.",
+    "Count the empty squares in tens: 40.",
+    "Put 9 ten counters. Move 2 aside.",
+    "Count the rest in tens: 70."
+   ],
+   "visual": [
+    "Draw 10 sticks.",
+    "Circle 6 sticks. Count the rest: 4 tens.",
+    "Draw 9 sticks.",
+    "Circle 2 sticks. Count the rest: 7 tens."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Lines had many actions; used the wrong word for Circle."
+ },
+ {
+  "id": 3330,
+  "set": {
+   "concrete": [
+    "Take 7 ten counters.",
+    "Split them into 2 groups.",
+    "Count each group in tens.",
+    "Split again a new way."
+   ],
+   "visual": [
+    "Draw 7 sticks.",
+    "Draw a line to split them.",
+    "Write each split: 10 + 60, 20 + 50, 30 + 40."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 7,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool did not match the sticks; line had two actions."
+ },
+ {
+  "id": 3331,
+  "set": {
+   "concrete": [
+    "Make 7 + 2 with one counters: 9.",
+    "Swap each counter for a hundred counter.",
+    "Count in hundreds."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 9
+    },
+    {
+     "k": "pvchart",
+     "digits": 700
+    },
+    {
+     "k": "pvchart",
+     "digits": 200
+    }
+   ],
+   "visual": [
+    "Draw 7 circles and label each 100.",
+    "Draw 2 more circles.",
+    "Count in hundreds."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 700
+    },
+    {
+     "k": "pvchart",
+     "digits": 200
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit is a question slide; tools showed the answer 900."
+ },
+ {
+  "id": 3332,
+  "set": {
+   "concrete": [
+    "Make 2 + 5 with one counters: 7.",
+    "Swap each counter for a hundred counter.",
+    "Count in hundreds."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 200
+    },
+    {
+     "k": "pvchart",
+     "digits": 500
+    }
+   ],
+   "visual": [
+    "Point to the 2 and 5 hundred counters on the slide.",
+    "Count them in hundreds."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 200
+    },
+    {
+     "k": "pvchart",
+     "digits": 500
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave the answer; slide already shows the hundred counters."
+ },
+ {
+  "id": 3333,
+  "set": {
+   "concrete": [
+    "Put 8 one counters. Take away 5.",
+    "Put 8 hundred counters. Take away 5.",
+    "Count the rest in hundreds."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 8
+    },
+    {
+     "k": "pvchart",
+     "digits": 800
+    }
+   ],
+   "visual": [
+    "Draw 8 circles and label each 100.",
+    "Cross out 5 circles.",
+    "Count the rest in hundreds."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 800
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide gave the answer; tools did not match the counters."
+ },
+ {
+  "id": 3334,
+  "set": {
+   "concrete": [
+    "Put 2 ten counters and 4 ten counters.",
+    "Count them all in tens.",
+    "Cover the 2 ten counters.",
+    "Count the rest in tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 20
+    },
+    {
+     "k": "pvchart",
+     "digits": 40
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide: 60, 20 and 40.",
+    "Write an addition from the bar.",
+    "Write a subtraction from the bar."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 60,
+     "parts": [
+      20,
+      40
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave the fact; slide already shows the bar."
+ },
+ {
+  "id": 3335,
+  "set": {
+   "concrete": [
+    "Put 7 hundred counters.",
+    "Move 3 aside. Count the rest.",
+    "Put 9 hundred counters. Take some away until 6 are left.",
+    "Count the counters you took."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 700
+    },
+    {
+     "k": "pvchart",
+     "digits": 900
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model: 700 and 300.",
+    "Draw a part-whole model: 900 and 600.",
+    "Find each missing part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 700,
+     "parts": [
+      "?",
+      300
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": 900,
+     "parts": [
+      600,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave both answers; tools held the answer."
+ },
+ {
+  "id": 3336,
+  "set": {
+   "concrete": [
+    "Put 4 hundred counters for the girls.",
+    "Put 4 hundred counters and 1 more for the boys.",
+    "Put all the counters together and count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 400
+    }
+   ],
+   "visual": [
+    "Point to the girls bar: 400.",
+    "Point to the dashed 100 part.",
+    "The boys bar is 400 and 100 more."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave both answers; slide already shows the bars."
+ },
+ {
+  "id": 3337,
+  "set": {
+   "concrete": [
+    "Put 3 ten counters and 5 one counters.",
+    "Count them.",
+    "Swap the 5 one counters for 5 ten counters.",
+    "Count them in tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 35
+    }
+   ],
+   "visual": [
+    "Draw 3 sticks and 5 dots.",
+    "Draw 3 sticks and 5 sticks.",
+    "Count each picture."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 3,
+     "ones": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide gave the fix; tools did not match the counters."
+ }
+]

@@ -1,0 +1,1514 @@
+[
+ {
+  "cat": "q",
+  "id": "g3-properties-of-multiplication-commutative-identity-and-distributive|17|1",
+  "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+  "slide": 17,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 17,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 18,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Properties of multiplication: commutative, identity and distributive 4 ★★★ 5 × 8 = 40. 2 × 8 = 16. Find 7 × 8. 7 × 8 = (5 × 8) + (2 × 8) 7 × 8 =",
+  "hidden_answer": "56 Answer: 56 (40 + 16)",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Lay 7 cube sticks of 8 cubes in 7 rows.",
+    "Lay a ruler under row 5.",
+    "Count each part: 5 × 8 = 40 and 2 × 8 = 16.",
+    "Add the 2 parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 8
+    }
+   ],
+   "visual": [
+    "Draw 7 rows of 8 dots.",
+    "Draw a red line after row 5.",
+    "Write 40 + 16.",
+    "Add the 2 parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 8
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay 7 cube sticks of 8 cubes in 7 rows.",
+     "Lay a ruler under row 5.",
+     "Count each part: 5 × 8 = 40 and 2 × 8 = 16.",
+     "Add the 2 parts."
+    ],
+    "concrete_tool": [
+     {
+      "k": "array",
+      "rows": 7,
+      "cols": 8
+     }
+    ],
+    "visual": [
+     "Draw 7 rows of 8 dots.",
+     "Draw a red line after row 5.",
+     "Write 40 + 16.",
+     "Add the 2 parts."
+    ],
+    "visual_tool": [
+     {
+      "k": "array",
+      "rows": 7,
+      "cols": 8
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-properties-of-multiplication-commutative-identity-and-distributive_s17.png"
+ },
+ {
+  "cat": "q",
+  "id": "g3-divide-a-2-digit-number-by-10|19|1",
+  "slug": "g3-divide-a-2-digit-number-by-10",
+  "slide": 19,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 19,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Exit ticket Divide a 2-digit number by 10 1 Find 52 ÷ 10. T O Tth 5 2 ÷ 10 ÷ 10: 1 place right Every digit moves 1 place right. 52 ÷ 10 = Then tick: ☐ I can do this. ☐ I need more practice. Answer: 5.2",
+  "hidden_answer": "5.2",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 52 with counters on a T O t chart.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 52,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 5 tens and the 2 ones on the chart.",
+    "Follow the arrow: each digit moves 1 place right.",
+    "Read the new number."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 52,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 52 with counters on a T O t chart.",
+     "Divide by 10: move each counter 1 place right.",
+     "Read the chart."
+    ],
+    "concrete_tool": [
+     {
+      "k": "pvchart",
+      "digits": 52,
+      "cols": [
+       "T",
+       "O",
+       "t"
+      ]
+     }
+    ],
+    "visual": [
+     "Point to the 5 tens and the 2 ones on the chart.",
+     "Follow the arrow: each digit moves 1 place right.",
+     "Read the new number."
+    ],
+    "visual_tool": [
+     {
+      "k": "pvchart",
+      "digits": 52,
+      "cols": [
+       "T",
+       "O",
+       "t"
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-divide-a-2-digit-number-by-10_s19.png"
+ },
+ {
+  "cat": "q",
+  "id": "g3-find-missing-lengths-in-rectilinear-shapes|23|1",
+  "slug": "g3-find-missing-lengths-in-rectilinear-shapes",
+  "slide": 23,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 23,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Find missing lengths in rectilinear shapes 3 ★★★ Tiny says: “The missing side is 13 + 9 = 22 cm.” Explain why Tiny is wrong. 9 cm 3 cm ? 4 cm 13 cm 7 cm It is a , so I subtract. 13 − 9 = cm",
+  "hidden_answer": "Answer: part; 4 cm",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Lay a 13 cm strip for the whole side.",
+    "Lay a 9 cm strip under it, lined up at one end.",
+    "Measure the gap. It is the missing part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 13,
+     "parts": [
+      9,
+      "?"
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual": [
+    "Draw a bar model: the whole on top, 2 parts below.",
+    "Write 13 on top and 9 in 1 part.",
+    "Decide if the missing side is a part or the whole."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 13,
+     "parts": [
+      9,
+      "?"
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay a 13 cm strip for the whole side.",
+     "Lay a 9 cm strip under it, lined up at one end.",
+     "Measure the gap. It is the missing part."
+    ],
+    "concrete_tool": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 13,
+      "parts": [
+       9,
+       "?"
+      ],
+      "unit": "cm"
+     }
+    ],
+    "visual": [
+     "Draw a bar model: the whole on top, 2 parts below.",
+     "Write 13 on top and 9 in 1 part.",
+     "Decide if the missing side is a part or the whole."
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 13,
+      "parts": [
+       9,
+       "?"
+      ],
+      "unit": "cm"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-find-missing-lengths-in-rectilinear-shapes_s23.png"
+ },
+ {
+  "cat": "m",
+  "id": "g3-equivalent-lengths-kilometres-and-metres|13|1",
+  "slug": "g3-equivalent-lengths-kilometres-and-metres",
+  "slide": 13,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   },
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "We Do Equivalent lengths (kilometers and meters) 4 1 km is split into 4 equal parts. Find 1 part. 1 km = 1,000 m 250 m 250 m ? 250 m m Answer: 250 m",
+  "hidden_answer": "250",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Take 10 hundreds counters for 1,000 m.",
+    "Share them into 4 groups.",
+    "Swap the 2 left for 20 tens. Share them too.",
+    "Count one group."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the bar: 1 km in 4 equal parts.",
+    "Count 250, 500, 750, 1,000."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Take 10 hundreds counters for 1,000 m.",
+     "Share them into 4 groups.",
+     "Swap the 2 left for 20 tens. Share them too.",
+     "Count one group."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the bar: 1 km in 4 equal parts.",
+     "Count 250, 500, 750, 1,000."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-equivalent-lengths-kilometres-and-metres_s13.png"
+ },
+ {
+  "cat": "q",
+  "id": "g3-multiply-by-100|22|1",
+  "slug": "g3-multiply-by-100",
+  "slide": 22,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 22,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Multiply by 100 4 ★★ Complete. 9 × 100 = 12 × 100 =",
+  "hidden_answer": "900 1,200 Answer: 900, 1,200",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Count out 9 hundreds counters.",
+    "Count out 12 hundreds counters.",
+    "Exchange 10 hundreds for 1 thousand.",
+    "Read each number."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Write 9 and 12 in a place value chart.",
+    "Move the digits 2 places to the left."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Count out 9 hundreds counters.",
+     "Count out 12 hundreds counters.",
+     "Exchange 10 hundreds for 1 thousand.",
+     "Read each number."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Write 9 and 12 in a place value chart.",
+     "Move the digits 2 places to the left."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-multiply-by-100_s22.png"
+ },
+ {
+  "cat": "q",
+  "id": "g3-equivalent-fraction-families|16|1",
+  "slug": "g3-equivalent-fraction-families",
+  "slide": 16,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 16,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 17,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Equivalent fraction families 3 ★★★ Mariam says 1 3 = 2 4 . What mistake has Mariam made? 1 3 = 6 Mariam split only one part. Mariam shaded too much.",
+  "hidden_answer": "Answer: Mariam split only one part. Split every third: 1 3 = 2 6",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Fold a strip into thirds.",
+    "Shade 1 third.",
+    "Fold only the shaded third in 2.",
+    "Check if all the parts are equal.",
+    "Fold every third in 2.",
+    "Count the parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 3,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to Mariam's bar on the slide.",
+    "Point to the one dashed line.",
+    "Draw the bar again.",
+    "Draw a dashed line in every third.",
+    "Count the shaded parts and all the parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 3,
+     "shaded": 1,
+     "bars": 1
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Fold a strip into thirds.",
+     "Shade 1 third.",
+     "Fold only the shaded third in 2.",
+     "Check if all the parts are equal.",
+     "Fold every third in 2.",
+     "Count the parts."
+    ],
+    "concrete_tool": [
+     {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 3,
+      "shade": 1
+     }
+    ],
+    "visual": [
+     "Point to Mariam's bar on the slide.",
+     "Point to the one dashed line.",
+     "Draw the bar again.",
+     "Draw a dashed line in every third.",
+     "Count the shaded parts and all the parts."
+    ],
+    "visual_tool": [
+     {
+      "k": "fractionbar",
+      "den": 3,
+      "shaded": 1,
+      "bars": 1
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-equivalent-fraction-families_s16.png"
+ },
+ {
+  "cat": "q",
+  "id": "g3-multiply-by-10|4|1",
+  "slug": "g3-multiply-by-10",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "section": "Check",
+    "question_slide": true
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "section": "Check",
+    "question_slide": false
+   },
+   {
+    "n": 7,
+    "title": "I Do",
+    "section": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Check: what do I already know? Multiply by 10 5 5 tens = 6 Count in 10s: 40, 50, 40 50 7 What is the 4 worth in 142?",
+  "hidden_answer": "50 60",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Take 5 ten rods.",
+    "Count them in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 5
+    }
+   ],
+   "visual": [
+    "Point to the 5 rods.",
+    "Count them in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 5
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Take 5 ten rods.",
+     "Count them in 10s."
+    ],
+    "concrete_tool": [
+     {
+      "k": "rod",
+      "n": 5
+     }
+    ],
+    "visual": [
+     "Point to the 5 rods.",
+     "Count them in 10s."
+    ],
+    "visual_tool": [
+     {
+      "k": "rod",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Make 4 bundles of 10 straws: 40.",
+     "Add 1 bundle: 50.",
+     "Add 1 more bundle.",
+     "Count the bundles in 10s."
+    ],
+    "concrete_tool": [
+     {
+      "k": "bundles",
+      "tens": 5,
+      "ones": 0
+     }
+    ],
+    "visual": [
+     "Draw a number line in 10s.",
+     "Jump 10 from 50."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 100,
+      "step": 10,
+      "labels": [
+       0,
+       40,
+       50,
+       100
+      ],
+      "marks": [
+       40,
+       50
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build 142 with base 10: 1 flat, 4 rods, 2 cubes.",
+     "Point to the 4 rods.",
+     "Count them in 10s."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 142,
+      "op": "show",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ],
+    "visual": [
+     "Write 142 in a place value chart.",
+     "Point to the tens column."
+    ],
+    "visual_tool": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "142"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-multiply-by-10_s4.png"
+ },
+ {
+  "cat": "m",
+  "id": "g3-hours-minutes-and-seconds|19|1",
+  "slug": "g3-hours-minutes-and-seconds",
+  "slide": 19,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 19,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 12,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Extra Practice Hours, minutes and seconds 1 It is 11:49. Draw the hands to show the time 52 minutes later. 1 2 3 4 5 6 7 8 9 10 11 12",
+  "hidden_answer": "Answer: 12:41: hour hand just past 12, minute hand just past 8 (41 minutes).",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Set 11:49 on a geared clock.",
+    "Turn the hands on to 12:00. Count the minutes.",
+    "Turn on the rest of the 52 minutes.",
+    "Copy the hands onto the slide clock."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "11:49"
+    }
+   ],
+   "visual": [
+    "Draw a time line from 11:49.",
+    "Draw a jump to 12:00.",
+    "Write the minutes above the jump.",
+    "Draw a jump for the rest of the 52 minutes.",
+    "Write the time you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "11:49"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Set 11:49 on a geared clock.",
+     "Turn the hands on to 12:00. Count the minutes.",
+     "Turn on the rest of the 52 minutes.",
+     "Copy the hands onto the slide clock."
+    ],
+    "concrete_tool": [
+     {
+      "k": "clock",
+      "time": "11:49"
+     }
+    ],
+    "visual": [
+     "Draw a time line from 11:49.",
+     "Draw a jump to 12:00.",
+     "Write the minutes above the jump.",
+     "Draw a jump for the rest of the 52 minutes.",
+     "Write the time you land on."
+    ],
+    "visual_tool": [
+     {
+      "k": "clock",
+      "time": "11:49"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-hours-minutes-and-seconds_s19.png"
+ },
+ {
+  "cat": "t",
+  "id": "g3-round-to-the-nearest-100|10|1",
+  "slug": "g3-round-to-the-nearest-100",
+  "slide": 10,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 10,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "We Do Round to the nearest 100 1 Round 460 to the nearest 100. 400 410 420 430 440 450 460 470 480 490 500 halfway 460 460 is between 400 and 500. It is after halfway. 460 rounds to Answer: 500",
+  "hidden_answer": "500",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put a counter on 460 on your desk number line, 400 to 500.",
+    "Is it before or past halfway, 450? Past.",
+    "Slide it to the nearer hundred: 500."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 400,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      400,
+      450,
+      500
+     ],
+     "marks": [
+      460
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 460 on the number line on the slide.",
+    "Point to the halfway mark, 450.",
+    "Look at the tens digit: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 400,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      400,
+      450,
+      500
+     ],
+     "marks": [
+      460
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put a counter on 460 on your desk number line, 400 to 500.",
+     "Is it before or past halfway, 450? Past.",
+     "Slide it to the nearer hundred: 500."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 400,
+      "to": 500,
+      "step": 10,
+      "labels": [
+       400,
+       450,
+       500
+      ],
+      "marks": [
+       460
+      ]
+     }
+    ],
+    "visual": [
+     "Point to 460 on the number line on the slide.",
+     "Point to the halfway mark, 450.",
+     "Look at the tens digit: 6."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 400,
+      "to": 500,
+      "step": 10,
+      "labels": [
+       400,
+       450,
+       500
+      ],
+      "marks": [
+       460
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-round-to-the-nearest-100_s10.png"
+ },
+ {
+  "cat": "t",
+  "id": "g3-compare-and-order-angles|11|1",
+  "slug": "g3-compare-and-order-angles",
+  "slide": 11,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 11,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "We Do Compare and order angles 2 Circle the greatest angle. A B C D",
+  "hidden_answer": "Answer: D",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make each angle with the angle maker.",
+    "Find the 2 obtuse angles: B and D.",
+    "Lay B on D: D is wider."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Write a, r or o under each angle.",
+    "Circle the 2 obtuse angles.",
+    "Compare B and D: D is wider."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make each angle with the angle maker.",
+     "Find the 2 obtuse angles: B and D.",
+     "Lay B on D: D is wider."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Write a, r or o under each angle.",
+     "Circle the 2 obtuse angles.",
+     "Compare B and D: D is wider."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-compare-and-order-angles_s11.png"
+ },
+ {
+  "cat": "t",
+  "id": "g3-patterns-on-the-multiplication-table|9|1",
+  "slug": "g3-patterns-on-the-multiplication-table",
+  "slide": 9,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 9,
+    "title": "I Do",
+    "section": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Patterns on the multiplication table 3 The odd products are orange. Find the pattern. × 1 2 3 4 5 6 7 8 1 1 2 3 4 5 6 7 8 2 2 4 6 8 10 12 14 16 3 3 6 9 12 15 18 21 24 4 4 8 12 16 20 24 28 32 odd × odd = even × odd =",
+  "hidden_answer": "Answer: odd × odd = odd. even × odd = even.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 3 rows of 5 counters.",
+    "Pair them: 1 is left over.",
+    "Make 2 rows of 5 counters.",
+    "Pair them: none is left over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 5,
+     "showTotal": true
+    }
+   ],
+   "visual": [
+    "Point to each orange product.",
+    "Look at its row and column: both are odd.",
+    "Point to a white product in row 2: 2 is even."
+   ],
+   "visual_tool": [
+    {
+     "k": "multchart"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 3 rows of 5 counters.",
+     "Pair them: 1 is left over.",
+     "Make 2 rows of 5 counters.",
+     "Pair them: none is left over."
+    ],
+    "concrete_tool": [
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 5,
+      "showTotal": true
+     }
+    ],
+    "visual": [
+     "Point to each orange product.",
+     "Look at its row and column: both are odd.",
+     "Point to a white product in row 2: 2 is even."
+    ],
+    "visual_tool": [
+     {
+      "k": "multchart"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-patterns-on-the-multiplication-table_s9.png"
+ },
+ {
+  "cat": "t",
+  "id": "g3-calculate-with-money-us-dollars-cents|1|2",
+  "slug": "g3-calculate-with-money-us-dollars-cents",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Calculate with money (US: dollars & cents) 1 Multiplication 6 × 8 = 2 Place value Round 347 to the nearest 10. 3 Subtraction 523 − 248 = 4 Division 20 ÷ 4 =",
+  "hidden_answer": "48 350 275 5",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 347 with base 10: 3 hundreds, 4 tens, 7 ones.",
+    "Add 3 ones to make the next ten: 350."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 347,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a line from 340 to 350.",
+    "Mark 345 in the middle and 347.",
+    "347 is past halfway: 350."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 340,
+     "to": 350,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      347
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 6 groups of 8 counters.",
+     "Count in 8s."
+    ],
+    "concrete_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 6,
+      "each": 8,
+      "total": "?",
+      "answer": 48
+     }
+    ],
+    "visual": [
+     "Draw a 6 by 8 array.",
+     "Split it into 3 rows and 3 rows.",
+     "Add: 24 + 24 = 48."
+    ],
+    "visual_tool": [
+     {
+      "k": "array",
+      "rows": 6,
+      "cols": 8
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build 347 with base 10: 3 hundreds, 4 tens, 7 ones.",
+     "Add 3 ones to make the next ten: 350."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 347,
+      "op": "show",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ],
+    "visual": [
+     "Draw a line from 340 to 350.",
+     "Mark 345 in the middle and 347.",
+     "347 is past halfway: 350."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 340,
+      "to": 350,
+      "step": 1,
+      "labels": "ends",
+      "marks": [
+       347
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build 523 with base 10.",
+     "Exchange 1 ten for 10 ones.",
+     "Exchange 1 hundred for 10 tens.",
+     "Take away 248: 275 is left."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 523,
+      "b": 248,
+      "op": "-"
+     }
+    ],
+    "visual": [
+     "Draw H T O columns.",
+     "Cross out and exchange.",
+     "Check: 275 + 248 = 523."
+    ],
+    "visual_tool": [
+     {
+      "k": "column",
+      "op": "-",
+      "a": 523,
+      "b": 248,
+      "mode": "steps"
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Share 20 counters onto 4 plates, one at a time.",
+     "Count one plate: 5."
+    ],
+    "concrete_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 5,
+      "total": 20
+     }
+    ],
+    "visual": [
+     "Draw 4 circles.",
+     "Draw dots in turn until 20.",
+     "5 in each."
+    ],
+    "visual_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 5,
+      "total": 20
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-calculate-with-money-us-dollars-cents_s1.png"
+ },
+ {
+  "cat": "t",
+  "id": "g3-multiply-by-1-and-0|11|1",
+  "slug": "g3-multiply-by-1-and-0",
+  "slide": 11,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 11,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "We Do Multiply by 1 and 0 2 There are 8 vases. There are 0 flowers in each vase. Write a multiplication. × = Answer: 8 × 0 = 0",
+  "hidden_answer": "8 0 0",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put out 8 cups. They are the vases.",
+    "Put nothing in them.",
+    "Count the counters: 0."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 8,
+     "each": 0,
+     "total": 0
+    }
+   ],
+   "visual": [
+    "Point to the 8 vases.",
+    "Count the flowers: 0."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 8,
+     "each": 0,
+     "total": 0
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put out 8 cups. They are the vases.",
+     "Put nothing in them.",
+     "Count the counters: 0."
+    ],
+    "concrete_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 8,
+      "each": 0,
+      "total": 0
+     }
+    ],
+    "visual": [
+     "Point to the 8 vases.",
+     "Count the flowers: 0."
+    ],
+    "visual_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 8,
+      "each": 0,
+      "total": 0
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-multiply-by-1-and-0_s11.png"
+ },
+ {
+  "cat": "m",
+  "id": "g3-quadrilaterals|20|2",
+  "slug": "g3-quadrilaterals",
+  "slide": 20,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Exit ticket Quadrilaterals 1 Circle all the rectangles, rhombuses and squares. A B C D 2 A shape has 4 equal sides and no right angles. Circle the name. a) square b) rhombus c) rectangle Then tick: ☐ I can do this. ☐ I need more practice.",
+  "hidden_answer": "Answer: A and C | b) rhombus",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make a shape with 4 equal sides on a geoboard.",
+    "Lean it over so no corner is a right angle.",
+    "Check each corner with a paper corner."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 9,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        3,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a shape with 4 equal sides and no right angles.",
+    "Mark each side with the same small line.",
+    "Read the marks to name it."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rhombus"
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make each shape on a geoboard.",
+     "Put a paper corner in each corner.",
+     "Lay a ruler on the sides to compare lengths.",
+     "Keep the rectangles, rhombuses and squares."
+    ],
+    "concrete_tool": [
+     {
+      "k": "geoboard",
+      "size": 11,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ],
+       [
+        [
+         6,
+         0
+        ],
+        [
+         8,
+         0
+        ],
+        [
+         9,
+         2
+        ],
+        [
+         5,
+         2
+        ]
+       ],
+       [
+        [
+         0,
+         5
+        ],
+        [
+         5,
+         5
+        ],
+        [
+         8,
+         9
+        ],
+        [
+         3,
+         9
+        ]
+       ],
+       [
+        [
+         9,
+         3
+        ],
+        [
+         10,
+         4
+        ],
+        [
+         9,
+         7
+        ],
+        [
+         8,
+         4
+        ]
+       ]
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ]
+     }
+    ],
+    "visual": [
+     "Point to the right angle marks on A.",
+     "Mark the equal sides on each shape.",
+     "Circle the shapes you keep."
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square",
+       "trapezoid",
+       "rhombus",
+       "kite"
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ],
+      "hideNames": true
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Make a shape with 4 equal sides on a geoboard.",
+     "Lean it over so no corner is a right angle.",
+     "Check each corner with a paper corner."
+    ],
+    "concrete_tool": [
+     {
+      "k": "geoboard",
+      "size": 9,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         5,
+         0
+        ],
+        [
+         8,
+         4
+        ],
+        [
+         3,
+         4
+        ]
+       ]
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ]
+     }
+    ],
+    "visual": [
+     "Draw a shape with 4 equal sides and no right angles.",
+     "Mark each side with the same small line.",
+     "Read the marks to name it."
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "rhombus"
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ],
+      "hideNames": true
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-quadrilaterals_s20.png"
+ },
+ {
+  "cat": "m",
+  "id": "g3-9-times-table-and-division-facts|20|1",
+  "slug": "g3-9-times-table-and-division-facts",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 13,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Extra Practice 9 times-table and division facts 2 Circle all the multiples of 9. a) 27 b) 36 c) 49 d) 72",
+  "hidden_answer": "Answer: a) 27, b) 36 and d) 72",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make a stick of 9 cubes.",
+    "Jump it along a printed number track in 9s to 72.",
+    "Put a counter on each number you land on.",
+    "Circle each card number with a counter."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 9
+    }
+   ],
+   "visual": [
+    "Shade the 9s on a hundred square.",
+    "Circle each number that is shaded."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "multiples": 9
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make a stick of 9 cubes.",
+     "Jump it along a printed number track in 9s to 72.",
+     "Put a counter on each number you land on.",
+     "Circle each card number with a counter."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cubes",
+      "n": 9
+     }
+    ],
+    "visual": [
+     "Shade the 9s on a hundred square.",
+     "Circle each number that is shaded."
+    ],
+    "visual_tool": [
+     {
+      "k": "hundred",
+      "multiples": 9
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g3-9-times-table-and-division-facts_s20.png"
+ }
+]

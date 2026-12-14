@@ -1,0 +1,2603 @@
+[
+ {
+  "id": 2192,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Start at 8. Jump 2 to 10.",
+    "Jump 5 more to 15."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual jumps did not say where to start."
+ },
+ {
+  "id": 2193,
+  "set": {
+   "concrete": [
+    "Put out 4 rods. Count 10, 20, 30, 40.",
+    "Add 1 rod: 50.",
+    "Add 1 more rod: 60."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 6
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Rods step opened a hundred chart; one action per line."
+ },
+ {
+  "id": 2194,
+  "set": {
+   "visual": [
+    "Draw 5 bundles of 10 sticks.",
+    "Draw 3 single sticks.",
+    "Count 10, 20, 30, 40, 50, then 51, 52, 53."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was only writing digits and did not match the bundles tool."
+ },
+ {
+  "id": 2197,
+  "set": {
+   "visual": [
+    "Point to the orange cube, the red ball and the purple cylinder.",
+    "Find the round one with no flat faces.",
+    "The red ball B is the sphere."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a sphere the slide already shows."
+ },
+ {
+  "id": 2199,
+  "set": {
+   "visual": [
+    "Point to the green square. It is flat: 2D.",
+    "Point to the green cube. It is solid: 3D."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ]
+    },
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Drew shapes the slide already shows; tool now shows both."
+ },
+ {
+  "id": 2201,
+  "set": {
+   "visual": [
+    "Point to each shape A to F.",
+    "Find the flat ones and the solid ones.",
+    "Write each letter in its column."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already has a 2D and 3D table; no hoops to draw."
+ },
+ {
+  "id": 2202,
+  "set": {
+   "visual": [
+    "Point to the red ball A, the green cone B and the blue cylinder C.",
+    "Look at the faces of each one.",
+    "Write each letter next to its name."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew solids the slide already shows."
+ },
+ {
+  "id": 2203,
+  "set": {
+   "concrete": [
+    "Put out a cube, a box, a card triangle and a pyramid.",
+    "Try to stand each one up.",
+    "The triangle card is flat: it is the odd one out."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid",
+      "square pyramid"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the yellow cube, the pink box and the pink pyramid.",
+    "Point to the pink triangle C. It is flat.",
+    "Circle C, the odd one out."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid",
+      "square pyramid"
+     ]
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Bracket aside removed; tools now show all 4 slide shapes."
+ },
+ {
+  "id": 2204,
+  "set": {
+   "concrete": [
+    "Hold a cube.",
+    "Press one face onto paper. Trace around it: a square.",
+    "The cube is solid: not a square."
+   ],
+   "visual": [
+    "Point to the orange cube.",
+    "Point to 1 face. That face is a square.",
+    "The cube is 3D, not a square."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ],
+     "show": [
+      "faces"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "US wording; point to the cube the slide shows; tool shows the cube."
+ },
+ {
+  "id": 2206,
+  "set": {
+   "concrete": [
+    "Put out 3 card squares and a cube.",
+    "Pick up each one.",
+    "Find the one you can hold like a box."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ]
+    },
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Question removed from step; tool shows both kinds."
+ },
+ {
+  "id": 2208,
+  "set": {
+   "concrete": [
+    "Hold a cube.",
+    "Hold a card square.",
+    "Feel which one is flat and which one is solid."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit question slide: the step gave the answer away."
+ },
+ {
+  "id": 2209,
+  "set": {
+   "visual": [
+    "Point to each shape A to D.",
+    "Find the flat ones and the solid ones.",
+    "Write each letter in its column."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already has a 2D and 3D table; no hoops to draw."
+ },
+ {
+  "id": 2210,
+  "set": {
+   "concrete": [
+    "Hold a card circle, a card rectangle and a can.",
+    "Try to stand each one up.",
+    "Find the one that is solid."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice question slide: the step gave the answer away."
+ },
+ {
+  "id": 2211,
+  "set": {
+   "visual": [
+    "Point to the yellow cube A, the pink pyramid B and the green box C.",
+    "Look at the faces of each one.",
+    "Write each letter next to its name."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew solids the slide already shows."
+ },
+ {
+  "id": 2212,
+  "set": {
+   "visual": [
+    "Point to each shape A to F.",
+    "Find the flat ones and the solid ones.",
+    "Write each letter in its column."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already has a 2D and 3D table; no hoops to draw."
+ },
+ {
+  "id": 2214,
+  "set": {
+   "visual": [
+    "Point to each shape in the box.",
+    "Make a check mark on each shape as you count it.",
+    "Write the count for each kind."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Geoboard tool did not match the counting picture step."
+ },
+ {
+  "id": 2297,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows 7 red and 3 yellow as the steps say."
+ },
+ {
+  "id": 2298,
+  "set": {
+   "visual": [
+    "Point to the 2 lines.",
+    "Look at where each line ends.",
+    "The line that goes further is longer."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide lines have no squares to count."
+ },
+ {
+  "id": 2299,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 45,
+     "to": 52,
+     "marks": [
+      50
+     ],
+     "jumps": [
+      [
+       49,
+       50,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool range now matches the 45 to 52 line in the step."
+ },
+ {
+  "id": 2300,
+  "set": {
+   "concrete": [
+    "Put 4 rows of 5 counters.",
+    "Touch each row.",
+    "Count 5, 10, 15, 20."
+   ],
+   "visual": [
+    "Draw a number line 0 to 25.",
+    "Start at 10. Jump 5 to 15.",
+    "Jump 5 more to 20."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 25,
+     "jumps": [
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "steps"
+  ],
+  "why": "Bracket aside removed; steps now match the counters and number line tools."
+ },
+ {
+  "id": 2301,
+  "set": {
+   "visual": [
+    "Point to the ten frame.",
+    "Touch each red counter. Count to 10.",
+    "No empty boxes: 1 ten."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a ten frame the slide already shows."
+ },
+ {
+  "id": 2302,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed 3 bundles; the count goes to 50."
+ },
+ {
+  "id": 2303,
+  "set": {
+   "visual": [
+    "Point to the red cube.",
+    "Point to the yellow rod. Count its 10 squares.",
+    "Circle the rod. It is 1 ten."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a rod and cube the slide already shows."
+ },
+ {
+  "id": 2304,
+  "set": {
+   "concrete": [
+    "Put out 3 printed full ten frames.",
+    "Put 2 counters on an empty ten frame.",
+    "Touch each full frame. Count 10, 20, 30.",
+    "Count on the ones: 31 to 32."
+   ],
+   "visual": [
+    "Point to each full ten frame. Count 10, 20, 30.",
+    "Point to the 2 red counters on the last frame.",
+    "Count on: 31 to 32."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 32
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Over 30 loose counters; visual drew sticks the slide does not show instead of pointing to its ten frames."
+ },
+ {
+  "id": 2306,
+  "set": {
+   "concrete": [
+    "Put out 2 printed full ten frames.",
+    "Put 6 counters on an empty ten frame.",
+    "Touch each full frame. Count 10, 20.",
+    "Count on the ones: 21 to 26."
+   ],
+   "visual": [
+    "Point to each full ten frame. Count 10, 20.",
+    "Point to the 6 red counters on the last frame.",
+    "Count on: 21 to 26."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 26
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Over 30 loose counters; visual drew sticks the slide does not show instead of pointing to its ten frames."
+ },
+ {
+  "id": 2307,
+  "set": {
+   "concrete": [
+    "Put out 3 printed full ten frames.",
+    "Put 7 counters on an empty ten frame.",
+    "Touch each full frame. Count 10, 20, 30.",
+    "Count on the ones: 31 to 37."
+   ],
+   "visual": [
+    "Point to each full ten frame. Count 10, 20, 30.",
+    "Point to the 7 red counters on the last frame.",
+    "Count on: 31 to 37."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 37
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Over 30 loose counters; visual drew sticks the slide does not show instead of pointing to its ten frames."
+ },
+ {
+  "id": 2305,
+  "set": {
+   "visual": [
+    "Point to each yellow rod. Count 10, 20, 30, 40.",
+    "Point to each red cube. Count on 41 to 47.",
+    "Write 47: 4 tens and 7 ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 47,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Drew rods the slide already shows; tool now matches the rods and cubes."
+ },
+ {
+  "id": 2308,
+  "set": {
+   "visual": [
+    "Point to each yellow rod. Count 10, 20, 30, 40.",
+    "Point to each red cube. Count on 41 to 48.",
+    "Write 48: 4 tens and 8 ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 48,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Drew rods the slide already shows; tool now matches the rods and cubes."
+ },
+ {
+  "id": 2309,
+  "set": {
+   "visual": [
+    "Point to each bundle. Count 10, 20, 30.",
+    "Point to each loose straw. Count on 31 to 36.",
+    "Write 36: 3 tens and 6 ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 3,
+     "ones": 6
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Drew a picture the slide already shows; tool now matches the straws."
+ },
+ {
+  "id": 2310,
+  "set": {
+   "visual": [
+    "Point to each bundle. Count 10, 20, 30, 40, 50.",
+    "Point to each loose straw. Count on 51 to 52.",
+    "Write 52: 5 tens and 2 ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Drew a picture the slide already shows; tool now matches the straws."
+ },
+ {
+  "id": 2313,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 56,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 6
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools now match the rods step and the drawing step like the other You Do cards."
+ },
+ {
+  "id": 2314,
+  "set": {
+   "concrete": [
+    "Build the picture: 4 rods and 5 cubes.",
+    "Touch each rod. Count in tens.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to each yellow rod. Count in tens.",
+    "Point to each red cube. Count on.",
+    "Write the number: tens first, then ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: steps gave the hidden answer; point to the slide rods."
+ },
+ {
+  "id": 2316,
+  "set": {
+   "concrete": [
+    "Build the picture: 8 rods and 3 cubes.",
+    "Touch each rod. Count in tens.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to each yellow rod. Count in tens.",
+    "Point to each red cube. Count on.",
+    "Write the number: tens first, then ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 83,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: steps gave the hidden answer; point to the slide rods."
+ },
+ {
+  "id": 2321,
+  "set": {
+   "concrete": [
+    "Build the picture: 8 rods and 6 cubes.",
+    "Touch each rod. Count in tens.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to each yellow rod. Count in tens.",
+    "Point to each red cube. Count on.",
+    "Write the number: tens first, then ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 86,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: steps gave the hidden answer; point to the slide rods."
+ },
+ {
+  "id": 2315,
+  "set": {
+   "concrete": [
+    "Put out bundles of 10 straws like the picture.",
+    "Touch each bundle. Count in tens.",
+    "Look for loose straws. There are none."
+   ],
+   "visual": [
+    "Point to each bundle on the slide.",
+    "Count the bundles in tens.",
+    "Look for loose straws. There are none."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: steps and number chart gave the hidden answer."
+ },
+ {
+  "id": 2317,
+  "set": {
+   "concrete": [
+    "Build the picture: 9 bundles of 10 straws and 4 loose straws.",
+    "Touch each bundle. Count in tens.",
+    "Count on the loose straws."
+   ],
+   "visual": [
+    "Point to each bundle. Count in tens.",
+    "Point to each loose straw. Count on.",
+    "Write the number: tens first, then ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 9,
+     "ones": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: steps and number chart gave the hidden answer."
+ },
+ {
+  "id": 2318,
+  "set": {
+   "concrete": [
+    "Build 42 with rods and cubes.",
+    "Count your rods in tens.",
+    "Count on your cubes.",
+    "Check that you reach 42."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod"
+    },
+    {
+     "k": "cube"
+    }
+   ],
+   "visual": [
+    "Draw a long stick for each rod.",
+    "Draw a small square for each cube.",
+    "Count in tens, then ones, to check 42."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: steps and tools showed the hidden answer, 4 rods and 2 cubes."
+ },
+ {
+  "id": 2319,
+  "set": {
+   "concrete": [
+    "Build the picture: 2 bundles and 5 loose straws.",
+    "Touch each bundle. Count in tens.",
+    "Count on the loose straws.",
+    "Compare your number with 70."
+   ],
+   "visual": [
+    "Point to the 2 bundles. Count in tens.",
+    "Point to the 5 loose straws. Count on.",
+    "Compare your number with 70."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 2,
+     "ones": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: steps gave 25; point to the slide straws."
+ },
+ {
+  "id": 2320,
+  "set": {
+   "concrete": [
+    "Build 68: 6 rods and 8 cubes.",
+    "Cover 4 rods. Yousef has these.",
+    "Count the rods and cubes left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 68,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 4 bundles. They are Yousef's 4 boxes.",
+    "Draw a bar for 68.",
+    "Split it into 40 and an empty part.",
+    "Count on from 40 to 68 in tens, then ones."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: steps gave 28; tool showed 40, not the 68 built."
+ },
+ {
+  "id": 2215,
+  "set": {
+   "concrete": [
+    "Put 14 counters on two ten frames: 10 and 4.",
+    "Take away the 4 on the second frame.",
+    "Take away 2 more from the full frame.",
+    "Count what is left: 8."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Start at 14. Jump back 4 to 10.",
+    "Jump back 2 more to 8."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "One action per line; the jumps now say where to start."
+ },
+ {
+  "id": 2219,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Point to the 2 parts of the rectangle.",
+    "Look at the size of each part.",
+    "Same size: the parts are equal."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 2,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Questions removed; tools no longer shade a part the slide leaves white."
+ },
+ {
+  "id": 2220,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Point to each part of the circle.",
+    "Number each part: 1, 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed a rectangle and a bar; the slide shows a circle."
+ },
+ {
+  "id": 2221,
+  "set": {
+   "visual": [
+    "Point to the 10 red cubes and the 2 plates.",
+    "Draw 1 dot on each plate in turn for each cube.",
+    "Count the dots on 1 plate: 5."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Drew plates the slide already shows; dot card tool did not fit."
+ },
+ {
+  "id": 2222,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 2,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to the 2 parts of the circle.",
+    "Look: the parts are the same size.",
+    "Point to the 1 blue part: one half."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Questions removed; tools now show a circle like the slide."
+ },
+ {
+  "id": 2223,
+  "set": {
+   "visual": [
+    "Point to the 2 equal parts.",
+    "Point to the 1 blue part.",
+    "Write 1 over 2."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a bar the slide already shows."
+ },
+ {
+  "id": 2224,
+  "set": {
+   "concrete": [
+    "Cut out a paper rectangle like the picture.",
+    "Fold it on the line.",
+    "Check if the 2 parts match."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "unequal": true
+    }
+   ],
+   "visual": [
+    "Point to the blue part and the white part.",
+    "Compare the size of the 2 parts.",
+    "Equal parts are needed for one half."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "math"
+  ],
+  "why": "Questions removed; tools showed equal halves for unequal parts; no answer on the Extra Practice slide."
+ },
+ {
+  "id": 2225,
+  "set": {
+   "concrete": [
+    "Cut out paper copies of the shapes.",
+    "Fold each one on the line.",
+    "Parts match and 1 is shaded: that shows 1 half."
+   ],
+   "visual": [
+    "Point to shapes A, B and C.",
+    "Count the equal parts in each.",
+    "Circle each shape with 2 equal parts and 1 shaded."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "shade": 1
+    },
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 3,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Questions removed; symmetry tool did not show the shaded parts."
+ },
+ {
+  "id": 2226,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Point to the line on the square.",
+    "Point to the 2 equal parts.",
+    "Shade 1 part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already draws the line; tools now show a square in 2 parts."
+ },
+ {
+  "id": 2227,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Grid tool did not match the mirror step."
+ },
+ {
+  "id": 2228,
+  "set": {
+   "visual": [
+    "Point to the blue part and the white part.",
+    "Look: the blue part is bigger.",
+    "Halves are the same size, so these are not halves."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows unequal parts, not 2 equal parts to draw."
+ },
+ {
+  "id": 2229,
+  "set": {
+   "visual": [
+    "Point to the 2 parts of the kite.",
+    "Look at the size of each part.",
+    "Point to the 1 blue part."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Questions removed; bar tool did not match the kite."
+ },
+ {
+  "id": 2230,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 2,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to the 2 parts of the circle.",
+    "Point to the 1 blue part.",
+    "Count: 1 of 2 equal parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tools showed a strip and bar; the slide shows a circle."
+ },
+ {
+  "id": 2231,
+  "set": {
+   "concrete": [
+    "Fold a paper square in half.",
+    "Open it. Color 1 part.",
+    "Count the equal parts and the colored part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit question slide: the step gave the answer; tool showed a strip."
+ },
+ {
+  "id": 2232,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Point to the line on the circle.",
+    "Point to the 2 equal parts.",
+    "Shade 1 part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already draws the line; tools now show a circle."
+ },
+ {
+  "id": 2233,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half.",
+    "Open it. Color 1 part.",
+    "Count the equal parts and the colored part."
+   ],
+   "visual": [
+    "Point to the 2 equal parts.",
+    "Point to the 1 blue part.",
+    "Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice question slide: steps gave the answer."
+ },
+ {
+  "id": 2234,
+  "set": {
+   "concrete": [
+    "Cut out a paper circle like the picture.",
+    "Draw the 3 lines on it.",
+    "Cut on the lines. Count the parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 3,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to each part of the circle.",
+    "Count the parts.",
+    "Point to the 1 blue part."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 3,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "The circle has 3 parts, not 2; questions and answer removed."
+ },
+ {
+  "id": 2236,
+  "set": {
+   "concrete": [
+    "Share 8 cubes onto 2 plates.",
+    "Count the cubes on 1 plate."
+   ],
+   "visual": [
+    "Point to the 8 red cubes and the 2 plates.",
+    "Draw 1 dot on each plate in turn for each cube.",
+    "Count the dots on 1 plate."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: steps gave 4; plates are already drawn."
+ },
+ {
+  "id": 2276,
+  "set": {
+   "visual": [
+    "Draw 46: 4 sticks and 6 dots.",
+    "Draw 64: 6 sticks and 4 dots.",
+    "Compare the sticks: 64 has more tens."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 2278,
+  "set": {
+   "visual": [
+    "Point to each side of the blue shape.",
+    "Number each side 1 to 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a shape the slide already shows."
+ },
+ {
+  "id": 2279,
+  "set": {
+   "visual": [
+    "Point to each blue counter on the plate.",
+    "Touch and count: 1 to 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew dots the slide already shows."
+ },
+ {
+  "id": 2281,
+  "set": {
+   "visual": [
+    "Point to the 2 plates of red counters.",
+    "Draw a line from each counter to a partner on the other plate.",
+    "Every counter has a partner: same number."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew groups the slide already shows."
+ },
+ {
+  "id": 2282,
+  "set": {
+   "visual": [
+    "Write the number under each group in the picture.",
+    "Circle the numbers that are the same."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Changed the old word to Circle."
+ },
+ {
+  "id": 2283,
+  "set": {
+   "visual": [
+    "Point to each plate. Count 4 on each.",
+    "Count the plates: 3.",
+    "Count all the counters: 12."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew plates the slide already shows."
+ },
+ {
+  "id": 2285,
+  "set": {
+   "visual": [
+    "Point to the 3 full plates. Count 3 on each.",
+    "Point to the empty plate.",
+    "Draw 3 dots on the empty plate."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew 4 circles; the slide already shows the plates."
+ },
+ {
+  "id": 2286,
+  "set": {
+   "concrete": [
+    "Put cubes on paper plates like the picture: 5, 5, 4, 5.",
+    "Count each plate. Say the number.",
+    "Find the plate that is different."
+   ],
+   "visual": [
+    "Write the number under each group in the picture.",
+    "Circle the numbers that are the same."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Changed the old word to Circle; no answer on the Extra Practice copy."
+ },
+ {
+  "id": 2287,
+  "set": {
+   "visual": [
+    "Point to the 2 plates.",
+    "Count the red counters on 1 plate.",
+    "Count the plates."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew plates the slide already shows."
+ },
+ {
+  "id": 2288,
+  "set": {
+   "visual": [
+    "Point to each plate. Count the counters.",
+    "Count the plates.",
+    "Say the groups and the number in each."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew plates the slide already shows."
+ },
+ {
+  "id": 2289,
+  "set": {
+   "visual": [
+    "Point to each plate. Count the counters.",
+    "Count the plates.",
+    "Count all the counters in 5s."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew plates the slide already shows."
+ },
+ {
+  "id": 2291,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 2 cubes.",
+    "Count all the cubes: 8.",
+    "Push them together. Make 2 groups of 4.",
+    "Count all again: 8."
+   ],
+   "visual": [
+    "Point to the 4 blue plates of 2.",
+    "Point to the 2 red plates of 4.",
+    "Count all the counters in each row."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "One action per line; the slide already shows both sets."
+ },
+ {
+  "id": 2292,
+  "set": {
+   "concrete": [
+    "Put 3 paper plates on the table.",
+    "Put 2 cubes on each plate, one plate at a time.",
+    "Count one plate: 2. Count the plates: 3.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Draw 3 circles.",
+    "Draw 2 dots in each circle.",
+    "Count all the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit question slide: the total was given away."
+ },
+ {
+  "id": 2293,
+  "set": {
+   "concrete": [
+    "Put out 5 paper plates like the picture.",
+    "Put 2 cubes on each plate but one.",
+    "Make the empty plate match the others."
+   ],
+   "visual": [
+    "Point to the 4 full plates.",
+    "Count the counters on each.",
+    "Draw dots on the empty plate to match."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: steps gave the answer; plates are already drawn."
+ },
+ {
+  "id": 2294,
+  "set": {
+   "visual": [
+    "Point to the plates in A, B and C.",
+    "Count the plates in each picture.",
+    "Count the counters on each plate."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew plates; the slide already shows 3 pictures to choose from."
+ },
+ {
+  "id": 2295,
+  "set": {
+   "concrete": [
+    "Put cubes on paper plates like the picture: 5, 5, 4.",
+    "Count each plate. Say the number.",
+    "Find the plate that is different."
+   ],
+   "visual": [
+    "Write the number under each group in the picture.",
+    "Circle the numbers that are the same."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Changed the old word to Circle; question slide answer removed."
+ },
+ {
+  "id": 2296,
+  "set": {
+   "concrete": [
+    "Make 3 cubes joined and 3 cubes spread out.",
+    "Count each group.",
+    "Join the spread ones. Count again."
+   ],
+   "visual": [
+    "Point to the joined group. Count the cubes.",
+    "Point to the spread out group. Count the counters.",
+    "Write the number under each group."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: steps gave the answer."
+ },
+ {
+  "id": 2322,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Start at 8. Jump 2 to 10.",
+    "Jump 5 more to 15."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual jumps did not say where to start."
+ },
+ {
+  "id": 2323,
+  "set": {
+   "visual": [
+    "Point to each rod. Count 10, 20, 30.",
+    "Point to each cube. Count on 31 to 37."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing digits, not a picture step."
+ },
+ {
+  "id": 2324,
+  "set": {
+   "visual": [
+    "Point to each coin on the slide.",
+    "Start with 10. Count on: 10, 20, 25, 26."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew coins the slide already shows."
+ },
+ {
+  "id": 2325,
+  "set": {
+   "concrete": [
+    "Put 15 counters on two ten frames: 10 and 5.",
+    "Take away the 5 on the second frame.",
+    "Take away 3 more from the full frame.",
+    "Count what is left: 7."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Start at 15. Jump back 5 to 10.",
+    "Jump back 3 more to 7."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "One action per line; the jumps now say where to start."
+ },
+ {
+  "id": 2326,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half.",
+    "Color 1 part.",
+    "2 equal parts, 1 colored: 1 half."
+   ],
+   "visual": [
+    "Point to the 2 equal parts of the circle.",
+    "Point to the 1 blue part."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "One action per line; visual was only counting talk."
+ },
+ {
+  "id": 2327,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4.",
+    "Color 1 part.",
+    "4 equal parts, 1 colored: 1 fourth."
+   ],
+   "visual": [
+    "Point to the 4 equal parts of the bar.",
+    "Point to the 1 blue part."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "One action per line; visual was only counting talk."
+ },
+ {
+  "id": 2328,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4.",
+    "Color 2 parts.",
+    "Count: 4 parts, 2 colored."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 2329,
+  "set": {
+   "concrete": [
+    "Fold one paper strip in half. Color 1 part.",
+    "Fold a same-size strip into 4. Color 2 parts.",
+    "Lay them side by side. Compare the colored parts."
+   ],
+   "visual": [
+    "Point to the 1 half bar and the 2 fourths bar.",
+    "Trace the blue part of each bar.",
+    "Look where each blue part ends."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "The slide already shows the shaded bars; no answer on the Exit and Extra copies."
+ },
+ {
+  "id": 2330,
+  "set": {
+   "visual": [
+    "Point to the circle in 4 parts.",
+    "Shade 2 parts next to each other.",
+    "Compare with the 1 half circle."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a circle the slide already shows."
+ },
+ {
+  "id": 2331,
+  "set": {
+   "concrete": [
+    "Count out 8 counters.",
+    "Share them onto 2 plates: 4 each.",
+    "Share 8 into 4 cups: 2 each.",
+    "Put 2 cups together: 4."
+   ],
+   "visual": [
+    "Point to the 2 boxes of 4. 1 half of 8 is 4.",
+    "Point to 2 of the 4 boxes of 2.",
+    "2 and 2 is 4: the same."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "One action per line; point to the groups the slide shows."
+ },
+ {
+  "id": 2332,
+  "set": {
+   "visual": [
+    "Point to the blue half of the first circle.",
+    "Point to the 2 blue fourths of the second circle.",
+    "Compare the blue parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew circles the slide already shows."
+ },
+ {
+  "id": 2333,
+  "set": {
+   "concrete": [
+    "Fold a paper square on both diagonals: 4 parts.",
+    "Color the top part and the bottom part.",
+    "Color half of a second square.",
+    "Compare: the same amount."
+   ],
+   "visual": [
+    "Point to the 4 parts of the square.",
+    "Point to the 2 blue parts.",
+    "2 fourths is the same as 1 half."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "One action per line; the slide already shows the square in fourths."
+ },
+ {
+  "id": 2334,
+  "set": {
+   "concrete": [
+    "Count out 16 counters.",
+    "Share them into 4 cups: 4 each.",
+    "Pour 2 cups together. Count."
+   ],
+   "visual": [
+    "Point to the 16 red counters and the 4 boxes.",
+    "Draw 4 dots in each box.",
+    "Count the dots in 2 boxes."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "Point to the slide counters and boxes; no answer on the Extra Practice copy."
+ },
+ {
+  "id": 2335,
+  "set": {
+   "concrete": [
+    "Cut out paper copies of the shapes.",
+    "Fold each one in half.",
+    "Check if half of it is colored."
+   ],
+   "visual": [
+    "Point to shapes A, B, C and D.",
+    "Count the equal parts and the blue parts in each.",
+    "Circle each shape with 1 half or 2 fourths blue."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Questions removed from the steps."
+ },
+ {
+  "id": 2336,
+  "set": {
+   "visual": [
+    "Point to the 12 red counters and the 2 boxes.",
+    "Draw 1 dot in each box in turn for each counter.",
+    "Count the dots in 1 box: 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew circles; the slide already shows 2 boxes."
+ },
+ {
+  "id": 2337,
+  "set": {
+   "visual": [
+    "Point to the 2 equal parts of the bar.",
+    "Draw a dashed line in each part: now 4 fourths.",
+    "Shade 2 fourths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a bar the slide already shows."
+ },
+ {
+  "id": 2339,
+  "set": {
+   "concrete": [
+    "Cut 2 same-size paper circles: halves and fourths.",
+    "Color 1 half and 2 fourths.",
+    "Lay them on top of each other. Compare."
+   ],
+   "visual": [
+    "Shade 1 half of the first circle.",
+    "Shade 2 fourths of the second circle.",
+    "Compare the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: the steps gave the answer."
+ },
+ {
+  "id": 2340,
+  "set": {
+   "concrete": [
+    "Count out 12 counters.",
+    "Share them into 4 cups: 3 each.",
+    "Pour 2 cups together. Count."
+   ],
+   "visual": [
+    "Point to the 12 red counters and the 4 boxes.",
+    "Draw 3 dots in each box.",
+    "Count the dots in 2 boxes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: steps gave 6; point to the slide boxes."
+ },
+ {
+  "id": 2341,
+  "set": {
+   "concrete": [
+    "Put out 8 coins of 1 dh.",
+    "Share them into 4 cups: 2 each.",
+    "Pour 2 cups together. Count the dirhams."
+   ],
+   "visual": [
+    "Point to the 8 coins.",
+    "Draw a bar in 4 equal parts.",
+    "Write 2 dh in each part. Count 2 parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: steps gave 4 dirhams."
+ },
+ {
+  "id": 2342,
+  "set": {
+   "concrete": [
+    "Share 20 counters onto 2 plates.",
+    "Count the counters on 1 plate.",
+    "Share 20 counters into 4 cups.",
+    "Count the counters in 2 cups."
+   ],
+   "visual": [
+    "Point to the 20 red counters and the 4 boxes.",
+    "Draw 5 dots in each box.",
+    "Count the dots in 2 boxes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: steps gave 10; point to the slide boxes."
+ },
+ {
+  "id": 2239,
+  "set": {
+   "concrete": [
+    "Put 4 rows of 5 counters.",
+    "Touch each row.",
+    "Count 5, 10, 15, 20."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 20,
+     "rows": 5
+    }
+   ],
+   "visual": [
+    "Draw a number line 0 to 25.",
+    "Start at 10. Jump 5 to 15.",
+    "Jump 5 more to 20."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 25,
+     "jumps": [
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Bracket aside removed; 10 fingers did not show 4 groups of 5."
+ },
+ {
+  "id": 2240,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Number line tool did not match the sticks drawing."
+ },
+ {
+  "id": 2241,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "unequal": true
+    }
+   ],
+   "visual": [
+    "Point to each part of the bar.",
+    "Compare the sizes: some are thin, some are wide.",
+    "Different sizes: not equal."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide bar has no squares; tools showed equal parts."
+ },
+ {
+  "id": 2242,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4
+    }
+   ],
+   "visual": [
+    "Point to the 2 lines on the square.",
+    "Number the parts 1 to 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Drew a square the slide already shows; tools showed a strip and bar."
+ },
+ {
+  "id": 2243,
+  "set": {
+   "visual": [
+    "Point to the line in the middle of the bar.",
+    "Point to the 1 blue part of 2 equal parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a bar the slide already shows."
+ },
+ {
+  "id": 2244,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half, then in half again.",
+    "Open it. Count the 4 parts.",
+    "Color 1 part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 4,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to the 4 equal parts of the circle.",
+    "Number the parts 1 to 4.",
+    "Point to the 1 blue part."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Question removed; point to the slide circle; tools now show a circle."
+ },
+ {
+  "id": 2245,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "shade": 1,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed equal parts for a bar with unequal parts."
+ },
+ {
+  "id": 2246,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "cut": "triangle",
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to the 4 triangles in the square.",
+    "Number the 4 triangles.",
+    "Point to the 1 blue triangle."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "cut": "triangle",
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Drew a square the slide already shows; tools now cut a square into triangles."
+ },
+ {
+  "id": 2247,
+  "set": {
+   "concrete": [
+    "Fold a paper square in half, then in half again.",
+    "Open it. Count the 4 parts.",
+    "Color 1 part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4
+    }
+   ],
+   "visual": [
+    "Point to the 4 equal parts of the square.",
+    "Number the parts 1 to 4.",
+    "Shade 1 part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Question removed; the slide already draws the lines; tools show a square."
+ },
+ {
+  "id": 2248,
+  "set": {
+   "concrete": [
+    "Take a printed strip in 5 equal parts.",
+    "Count the parts: 5.",
+    "Fold another strip into 4 and compare."
+   ],
+   "visual": [
+    "Point to each part of the bar. Number them 1 to 5.",
+    "Draw a bar in 4 parts under it.",
+    "1 of 5 is not 1 of 4."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside removed; the slide already shows the bar."
+ },
+ {
+  "id": 2249,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to the blue part in square A.",
+    "Point to the blue part in square B.",
+    "Count the equal parts in each square."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Drew squares the slide already shows; geoboard did not match."
+ },
+ {
+  "id": 2250,
+  "set": {
+   "concrete": [
+    "Make each shape from paper.",
+    "Fold or cut it into its parts.",
+    "Keep the shapes with 4 equal parts and 1 colored."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Questions removed from the step."
+ },
+ {
+  "id": 2252,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again.",
+    "Open it. Count the 4 parts.",
+    "Color 1 part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4
+    }
+   ],
+   "visual": [
+    "Point to the 4 equal parts of the bar.",
+    "Shade 1 part.",
+    "Count the shaded part and all the parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 4,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Question removed; the slide already shows the bar; tools no longer show the Exit answer."
+ },
+ {
+  "id": 2253,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4.",
+    "Color every part.",
+    "Count the colored parts and all the parts."
+   ],
+   "visual": [
+    "Point to each part of the bar.",
+    "Count the blue parts.",
+    "Count all the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: steps gave the answer; the bar is already shaded on the slide."
+ },
+ {
+  "id": 2254,
+  "set": {
+   "concrete": [
+    "Cut a strip into Tiny's 4 parts.",
+    "Lay them on top of each other.",
+    "Check if the parts match."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "shade": 1,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: step gave the answer; tool showed equal parts."
+ },
+ {
+  "id": 2255,
+  "set": {
+   "concrete": [
+    "Cut a strip into the 4 parts in the picture.",
+    "Lay them on top of each other.",
+    "Check if the parts match."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "shade": 1,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: step gave the answer; tool showed equal parts."
+ },
+ {
+  "id": 2256,
+  "set": {
+   "visual": [
+    "Draw a number line 5 to 20.",
+    "Start at 9. Jump 1 to 10.",
+    "Jump 5 more to 15."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual jumps did not say where to start."
+ },
+ {
+  "id": 2261,
+  "set": {
+   "visual": [
+    "Point to the line on the circle.",
+    "Point to the 1 blue part of 2 equal parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a circle the slide already shows."
+ },
+ {
+  "id": 2262,
+  "set": {
+   "visual": [
+    "Point to each part of the bar.",
+    "Number the parts 1, 2, 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a bar the slide already shows."
+ },
+ {
+  "id": 2263,
+  "set": {
+   "concrete": [
+    "Take a printed circle in 3 equal parts.",
+    "Cut out the 3 parts.",
+    "Lay them on top of each other: same size.",
+    "Color 1 part: 1 third."
+   ],
+   "visual": [
+    "Point to the 2 lines on the circle.",
+    "Number the parts 1, 2, 3.",
+    "Point to the 1 blue part."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "picture"
+  ],
+  "why": "Bracket aside removed; a circle cannot be folded into 3 like a letter; the slide already shows the circle."
+ },
+ {
+  "id": 2265,
+  "set": {
+   "concrete": [
+    "Fold a paper square into 3 equal parts, like a letter.",
+    "Open it. Check the 3 parts are the same size.",
+    "Color 1 part: 1 third."
+   ],
+   "visual": [
+    "Point to the 2 lines on the square.",
+    "Number the parts 1, 2, 3.",
+    "Shade 1 part."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside removed; the slide already draws the lines."
+ },
+ {
+  "id": 2266,
+  "set": {
+   "visual": [
+    "Point to each part of the square. Number them 1 to 4.",
+    "Draw a bar in 3 parts under it."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a square the slide already shows."
+ },
+ {
+  "id": 2267,
+  "set": {
+   "visual": [
+    "Point to the 3 parts of the triangle.",
+    "Number the parts.",
+    "Match: 2 halves, 3 thirds, 4 fourths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Drew a triangle the slide already shows."
+ },
+ {
+  "id": 2268,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle into 3 equal parts, like a letter.",
+    "Open it. Check the 3 parts are the same size.",
+    "Color 1 part."
+   ],
+   "visual": [
+    "Point to the 2 lines on the rectangle.",
+    "Number the parts 1, 2, 3.",
+    "Point to the 1 blue part."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "math"
+  ],
+  "why": "Bracket aside removed; the slide already shows the rectangle; no answer on the Exit copy."
+ },
+ {
+  "id": 2271,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half.",
+    "Count the parts.",
+    "Color 1 part."
+   ],
+   "visual": [
+    "Point to the line on the circle.",
+    "Count the equal parts.",
+    "Point to the 1 blue part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: steps gave the answer; the slide already shows the circle."
+ },
+ {
+  "id": 2272,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half and in half again.",
+    "Open it. Count the parts.",
+    "Check the parts are the same size."
+   ],
+   "visual": [
+    "Point to the 2 lines on the circle.",
+    "Number each part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: step gave the answer; the slide already shows the circle."
+ },
+ {
+  "id": 2273,
+  "set": {
+   "concrete": [
+    "Fold 2 strips the same length: one in 2, one in 3.",
+    "Cut out 1 half and 1 third.",
+    "Lay them on top of each other. Compare."
+   ],
+   "visual": [
+    "Point to bar A. 1 third is blue.",
+    "Point to bar B. 1 half is blue.",
+    "Compare the 2 blue parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: step gave the answer; the slide already shows both bars."
+ },
+ {
+  "id": 2274,
+  "set": {
+   "concrete": [
+    "Cut a paper strip into the 3 parts in the picture.",
+    "Lay the parts on top of each other.",
+    "Compare the sizes of the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: step gave the answer."
+ }
+]

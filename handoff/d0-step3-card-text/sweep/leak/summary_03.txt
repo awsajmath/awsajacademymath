@@ -1,0 +1,10 @@
+Chunk 03 (lids 590 to 795)
+Items checked: 206
+Items changed: 144
+Kinds:
+  math: 104
+  tool: 41
+  wording: 39
+  picture: 0
+  steps: 0
+Notes: most changes stop the card one step short of a stated or counted answer. Tool fixes: gridmap "route" removed where its words gave the answer route; turns "end" removed where the opened tool named the answer turn; tally totals hidden; pictogram rows the student must draw set to 0; answer totals or "each" values replaced by "?" or by the question's own parts. Wording changes split lines that had two or more actions.

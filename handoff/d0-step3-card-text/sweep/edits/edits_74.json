@@ -1,0 +1,3614 @@
+[
+ {
+  "id": 10767,
+  "set": {
+   "concrete": [
+    "Hold a circle, a square and a triangle block.",
+    "Run a finger around each block.",
+    "Count the sides of each one."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "square",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool opened a geoboard, not the slide shapes; round is not US wording."
+ },
+ {
+  "id": 10768,
+  "set": {
+   "visual": [
+    "Draw a number track from 0 to 10.",
+    "Circle 6 and 9.",
+    "6 comes first. 6 is smaller."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      9,
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "the word for circle was wrong; concrete tool showed one tower, not 9 and 6."
+ },
+ {
+  "id": 10769,
+  "set": {
+   "concrete": [
+    "Make 7 bundles of 10 straws and 9 ones.",
+    "Add 1 more straw.",
+    "Bundle the 10 ones into a new ten.",
+    "Now there are 8 bundles: 80."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 7,
+     "ones": 9
+    }
+   ],
+   "visual": [
+    "Point to 77, 78, 79 on the slide.",
+    "Point to the empty box after 79.",
+    "Say the next number: 80."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 77,
+     "to": 80,
+     "hide": [
+      80
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "k_picture",
+   "picture"
+  ],
+  "why": "Bundles tool had 7 ones, not 9; K visual must point to the slide number track."
+ },
+ {
+  "id": 10770,
+  "set": {
+   "concrete": [
+    "Make the dots with counters: 3 on top, 2 below.",
+    "Move each counter as you count it.",
+    "The last number you say is how many."
+   ],
+   "visual": [
+    "Point to the red dots on the slide.",
+    "Touch each dot as you count.",
+    "Say the last number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Check answer 5 was given away; counters cannot go on slide dots."
+ },
+ {
+  "id": 10771,
+  "set": {
+   "concrete": [
+    "Put 4 red counters on a ten frame.",
+    "Put 1 yellow counter after them.",
+    "Count them all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 1
+    }
+   ],
+   "visual": [
+    "Point to the 4 red dots and 1 yellow dot on the slide.",
+    "Touch each dot as you count them all."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 5,
+     "layout": "line",
+     "parts": [
+      4,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer 5 was given away; tools showed 4, not 4 red and 1 yellow."
+ },
+ {
+  "id": 10772,
+  "set": {
+   "concrete": [
+    "Hold up 5 fingers and 2 fingers.",
+    "Say 5 for the full hand.",
+    "Count on for the 2 fingers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fingers",
+     "n": 7,
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the hands on the slide: 5 fingers and 2 fingers.",
+    "Say 5 for the full hand.",
+    "Count on for the 2 fingers."
+   ],
+   "visual_tool": [
+    {
+     "k": "fingers",
+     "n": 7,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer 7 was given away; concrete tool showed 5, not 5 and 2."
+ },
+ {
+  "id": 10774,
+  "set": {
+   "visual": [
+    "Point to the 4 red dots and the 4 blue dots on the slide.",
+    "Pair each red dot with a blue dot.",
+    "Count on from 4: 5, 6, 7, 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 4,
+     "b": 4,
+     "kind_a": "counter",
+     "kind_b": "counter",
+     "mode": "objects"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows 4 red and 4 blue dots; tool showed apples."
+ },
+ {
+  "id": 10775,
+  "set": {
+   "visual": [
+    "Point to the 2 hands on the slide.",
+    "Each hand shows 2 fingers.",
+    "Draw a dot for each finger: 2 and 2.",
+    "Count all the dots: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 4,
+     "layout": "domino",
+     "parts": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool had n 2 with parts 2 and 2; now dots for the fingers."
+ },
+ {
+  "id": 10776,
+  "set": {
+   "concrete": [
+    "Put 3 counters in a row.",
+    "Put 4 counters in a row below.",
+    "Pair the counters across.",
+    "1 is left over: not the same."
+   ],
+   "concrete_tool": [
+    {
+     "k": "matchline",
+     "a": 3,
+     "b": 4,
+     "kind_a": "counter",
+     "kind_b": "counter",
+     "mode": "objects"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Counters cannot go on slide dots; tool showed apples, not counters."
+ },
+ {
+  "id": 10777,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 8,
+     "color": "red",
+     "rows": 4
+    }
+   ],
+   "visual": [
+    "Point to the 4 red dots on top and the 4 yellow dots below.",
+    "Count all: 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 8,
+     "layout": "domino",
+     "parts": [
+      4,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tools showed 4, not 4 on top and 4 below; slide colors named."
+ },
+ {
+  "id": 10778,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 6,
+     "color": "red",
+     "rows": 3
+    }
+   ],
+   "visual": [
+    "Draw 3 counters in the top row of the frame.",
+    "Draw 3 counters in the row below.",
+    "Count them all: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 6,
+     "layout": "domino",
+     "parts": [
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tools showed 3, not 3 and 3; drawing goes in the slide ten frame."
+ },
+ {
+  "id": 10779,
+  "set": {
+   "concrete": [
+    "Put 1 counter on the left.",
+    "Put 1 counter on the right.",
+    "Count them all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "countmat",
+     "n": 2,
+     "kind": "counter",
+     "layout": "line"
+    }
+   ],
+   "visual": [
+    "Point to the domino on the slide.",
+    "Point to the 1 dot on each side.",
+    "Count all the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 2,
+     "layout": "domino",
+     "parts": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "k_picture"
+  ],
+  "why": "You Do answer 2 was given away; tools showed 1, not 1 and 1."
+ },
+ {
+  "id": 10780,
+  "set": {
+   "concrete": [
+    "Make each domino with counters: 2 and 3, 4 and 4, 1 and 5.",
+    "Pair the counters across each one.",
+    "Find the one with none left over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "matchline",
+     "a": 2,
+     "b": 3,
+     "kind_a": "counter",
+     "kind_b": "counter",
+     "mode": "objects"
+    },
+    {
+     "k": "matchline",
+     "a": 4,
+     "b": 4,
+     "kind_a": "counter",
+     "kind_b": "counter",
+     "mode": "objects"
+    },
+    {
+     "k": "matchline",
+     "a": 1,
+     "b": 5,
+     "kind_a": "counter",
+     "kind_b": "counter",
+     "mode": "objects"
+    }
+   ],
+   "visual": [
+    "Point to each domino on the slide.",
+    "Count the dots on each side.",
+    "Circle the domino with the same on each side."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 5,
+     "layout": "domino",
+     "parts": [
+      2,
+      3
+     ]
+    },
+    {
+     "k": "dotcards",
+     "n": 8,
+     "layout": "domino",
+     "parts": [
+      4,
+      4
+     ]
+    },
+    {
+     "k": "dotcards",
+     "n": 6,
+     "layout": "domino",
+     "parts": [
+      1,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "You Do answer was given away; the word for circle was wrong; tools showed only the answer domino."
+ },
+ {
+  "id": 10781,
+  "set": {
+   "concrete": [
+    "Take 4 counters.",
+    "Share them into 2 rows, 1 at a time.",
+    "Count the counters in 1 row."
+   ],
+   "visual": [
+    "Draw 4 dots in 2 rows.",
+    "Make the rows the same.",
+    "Count the dots in 1 row."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do answer 2 was given away."
+ },
+ {
+  "id": 10782,
+  "set": {
+   "concrete": [
+    "Put 2 empty cups on the desk.",
+    "Put 0 counters in each cup.",
+    "Count all the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 0,
+     "total": "?"
+    }
+   ],
+   "visual": [
+    "Point to the domino on the slide.",
+    "Point to each empty side.",
+    "Count the dots on the domino."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 0,
+     "layout": "domino"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "k_picture"
+  ],
+  "why": "You Do answer 0 was given away; visual tool showed 2 dots."
+ },
+ {
+  "id": 10783,
+  "set": {
+   "concrete": [
+    "Make a row of 3 counters.",
+    "Make the same row of 3 below.",
+    "Count them all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 6,
+     "color": "red",
+     "rows": 3
+    }
+   ],
+   "visual": [
+    "Point to the 3 red dots on top.",
+    "Point to the 3 blue dots below.",
+    "Count on from 3 to find how many."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 6,
+     "layout": "domino",
+     "parts": [
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Exit answer 6 was given away; tools did not match the 3 red and 3 blue rows."
+ },
+ {
+  "id": 10784,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 counters.",
+    "Count the counters in 1 row.",
+    "Check the other row is the same."
+   ],
+   "visual": [
+    "Draw a ten frame with 10 dots.",
+    "Circle 1 row.",
+    "Count the dots in that row."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Extra Practice answer 5 was given away; the word for circle was wrong."
+ },
+ {
+  "id": 10785,
+  "set": {
+   "concrete": [
+    "Put 1 counter for Mo's cookie.",
+    "Put the same again: 1 more.",
+    "Count the counters.",
+    "Put 3 counters below and compare."
+   ],
+   "visual": [
+    "Point to Mo's 1 cookie on the slide.",
+    "Point to Mo's 3 cookies.",
+    "Draw 1 dot and 1 more dot.",
+    "Compare your dots to the 3 cookies."
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture"
+  ],
+  "why": "Extra Practice reasoning gave away double 1 is 2."
+ },
+ {
+  "id": 10786,
+  "set": {
+   "concrete": [
+    "Take 8 counters.",
+    "Share them into 2 rows, 1 at a time.",
+    "Count the counters in 1 row."
+   ],
+   "visual": [
+    "Point to the empty ten frame on the slide.",
+    "Draw 8 dots in it, the same in each row.",
+    "Count the dots in 1 row."
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture"
+  ],
+  "why": "Extra Practice answer 4 was given away; K visual must use the slide ten frame."
+ },
+ {
+  "id": 10787,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "square",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool opened a geoboard, not the slide shapes."
+ },
+ {
+  "id": 10790,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 8,
+     "layout": "line",
+     "parts": [
+      5,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Dot card had n 5 with parts 5 and 3."
+ },
+ {
+  "id": 10791,
+  "set": {
+   "concrete": [
+    "Lay number cards 0 to 10 in a line.",
+    "Turn the card after 6 face down.",
+    "Count along the cards from 0.",
+    "Say the hidden number."
+   ],
+   "visual": [
+    "Point to the line 0 to 10 on the slide.",
+    "Touch each mark from 0 as you count.",
+    "Stop at the box. Say the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "labels": [
+      0,
+      5,
+      10
+     ],
+     "marks": [
+      {
+       "at": 7,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Check answer 7 was given away; tool labels showed every number."
+ },
+ {
+  "id": 10792,
+  "set": {
+   "concrete": [
+    "Take a printed 0 to 10 paper strip.",
+    "Fold it in half.",
+    "Open it. Read the number on the fold."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Point to the line 0 to 10 on the slide.",
+    "Count the marks in from each end, one at a time.",
+    "Stop where your fingers meet."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer 5 was given away; fold tool put the strip on a 0 to 1 line."
+ },
+ {
+  "id": 10793,
+  "set": {
+   "concrete": [
+    "Put a counter on 2 on a 0 to 10 track.",
+    "Count the jumps to 0.",
+    "Count the jumps to 10.",
+    "Fewer jumps means closer."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 0,
+     "to": 10,
+     "marker": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "labels": [
+      0,
+      2,
+      10
+     ],
+     "marks": [
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer was given away; slide shows a line, not a track."
+ },
+ {
+  "id": 10794,
+  "set": {
+   "concrete": [
+    "Take a printed 10 to 20 paper strip.",
+    "Fold it in half. The fold is 15.",
+    "Lay number cards 10 to 20 under it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Fold tool put the strip on a 0 to 1 line; one action each line."
+ },
+ {
+  "id": 10795,
+  "set": {
+   "concrete": [
+    "Lay a 0 to 10 strip on top of a 10 to 20 strip.",
+    "Put a finger on 3. Slide it down to 13.",
+    "Put a finger on 9. Slide it down to 19."
+   ],
+   "visual_tool": [
+    {
+     "k": "doublenumberline",
+     "top": {
+      "from": 0,
+      "to": 10,
+      "step": 1
+     },
+     "bottom": {
+      "from": 10,
+      "to": 20,
+      "step": 1
+     },
+     "pairs": [
+      [
+       3,
+       13
+      ],
+      [
+       9,
+       19
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool showed one line, not the slide's two lines; one action each line."
+ },
+ {
+  "id": 10796,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Fold tool put the strip on a 0 to 1 line."
+ },
+ {
+  "id": 10797,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Fold tool put the strip on a 0 to 1 line."
+ },
+ {
+  "id": 10799,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "labels": [
+      10,
+      15,
+      20
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Slide shows a 10 to 20 number line, not a 10 to 15 track."
+ },
+ {
+  "id": 10800,
+  "set": {
+   "concrete": [
+    "Take a printed 10 to 20 paper strip.",
+    "Fold it in half. The fold is 15.",
+    "Put a counter where the slide arrow is.",
+    "Compare the counter to the fold."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Point to the middle of the slide's line: 15.",
+    "Point to the red arrow.",
+    "Check if the arrow is on 15 or before it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Card also shows on an Extra Practice slide: no answer, no question; fold tool fixed."
+ },
+ {
+  "id": 10801,
+  "set": {
+   "concrete": [
+    "Slide 20 beads on a rekenrek.",
+    "Slide 1 bead back.",
+    "Count the beads that are left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rekenrek",
+     "beads": 20,
+     "show": 20
+    }
+   ],
+   "visual": [
+    "Point to 20 on the slide's line.",
+    "Point to the red arrow. It is just before 20.",
+    "Say a number just before 20."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card also shows on an Extra Practice slide: rekenrek and steps gave away 19."
+ },
+ {
+  "id": 10802,
+  "set": {
+   "concrete": [
+    "Put a counter on 19 on a 10 to 20 track.",
+    "Count the jumps to 20.",
+    "Count the jumps to 10.",
+    "Fewer jumps means closer."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20,
+     "marker": 19
+    }
+   ],
+   "visual": [
+    "Point to the blue dashed mark in the middle: 15.",
+    "Point to 19 on the slide's line.",
+    "Find which end 19 is near."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do answer was given away; slide shows the blue dashed middle mark."
+ },
+ {
+  "id": 10803,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Point to the blue dashed mark in the middle: 15.",
+    "14 is 1 less than 15. Look just before 15.",
+    "Circle the arrow you find there."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit answer A was given away; fold tool put the strip on a 0 to 1 line."
+ },
+ {
+  "id": 10804,
+  "set": {
+   "concrete": [
+    "Put a counter on 12 on a 10 to 20 track.",
+    "Count the jumps to 10.",
+    "Count the jumps to 20.",
+    "Fewer jumps means closer."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20,
+     "marker": 12
+    }
+   ],
+   "visual": [
+    "Point to the blue dashed mark in the middle: 15.",
+    "Point to 12 on the slide's line.",
+    "Find which end 12 is near."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer was given away."
+ },
+ {
+  "id": 10805,
+  "set": {
+   "concrete": [
+    "Put a counter on 17 on a 10 to 20 track.",
+    "Count the jumps to 20.",
+    "Count the jumps to 10.",
+    "Fewer jumps means closer."
+   ],
+   "visual": [
+    "Point to the blue dashed mark in the middle: 15.",
+    "Point to 17 on the slide's line.",
+    "Find which end 17 is near."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer was given away."
+ },
+ {
+  "id": 10806,
+  "set": {
+   "concrete": [
+    "Lay cards 15 and 20 with a gap.",
+    "Put the cards that come between them in the gap.",
+    "Pick 2 of those cards."
+   ],
+   "visual": [
+    "Point to 15 and 20 on the slide's line.",
+    "Touch each mark between them. Count on from 15.",
+    "Write 2 of them in the blanks."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "labels": [
+      10,
+      15,
+      20
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answers were listed; slide shows a 10 to 20 line, not a track."
+ },
+ {
+  "id": 10807,
+  "set": {
+   "concrete": [
+    "Take a printed 10 to 20 paper strip.",
+    "Fold it in half. The fold is 15.",
+    "Count on from the fold to 16.",
+    "Put a counter there."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Point to the blue dashed mark in the middle: 15.",
+    "16 is 1 more than 15.",
+    "Draw your arrow."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given away; the slide already shows the middle mark."
+ },
+ {
+  "id": 10808,
+  "set": {
+   "visual": [
+    "Point to the blue dashed mark in the middle: 15.",
+    "18 is more than 15. Look after 15, near 20.",
+    "Circle the arrow you find there."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer C was given away."
+ },
+ {
+  "id": 10809,
+  "set": {
+   "concrete": [
+    "Take a printed 10 to 20 paper strip.",
+    "Fold it in half. The fold is 15.",
+    "Put a sticky note where the paint is on the slide.",
+    "Read a number under the note."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Point to the middle of the slide's line: 15.",
+    "Point to the paint. It is after the middle, near 20.",
+    "Write a number that could be under the paint."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answers 16 to 19 were given away; fold tool fixed."
+ },
+ {
+  "id": 10810,
+  "set": {
+   "concrete": [
+    "Slide 18 beads on a rekenrek.",
+    "See 10 and 8 more, near the 20 end."
+   ],
+   "visual": [
+    "Point to the blue dashed mark in the middle: 15.",
+    "18 is more than 15.",
+    "Draw your arrow."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Extra Practice answer was given away; concrete mixed two tools; slide already shows the middle mark."
+ },
+ {
+  "id": 10811,
+  "set": {
+   "concrete": [
+    "Take a printed 0 to 20 paper strip.",
+    "Fold it in half.",
+    "Open it. Read the number on the fold."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Point to the line 0 to 20 on the slide.",
+    "Count the marks in from each end, one at a time.",
+    "Stop where your fingers meet."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer 10 was given away; fold tool fixed."
+ },
+ {
+  "id": 10812,
+  "set": {
+   "concrete": [
+    "Slide 10 beads on a rekenrek.",
+    "Slide beads 1 at a time, just past 10.",
+    "Count the beads."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rekenrek",
+     "beads": 20,
+     "show": 10
+    }
+   ],
+   "visual": [
+    "Point to 10 on the slide's line.",
+    "Point to the red arrow. It is just after 10.",
+    "Say a number just after 10."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer 11 was given away."
+ },
+ {
+  "id": 10813,
+  "set": {
+   "concrete": [
+    "Put out counters like the stars: 4 on top, 4 below.",
+    "Touch each counter as you count.",
+    "The last number is how many: 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 8,
+     "color": "red",
+     "rows": 4
+    }
+   ],
+   "visual": [
+    "Touch each star on the slide as you count.",
+    "4 on top and 4 below: 8."
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Counters cannot go on slide stars; K visual points to the slide; ten frame did not show 4 and 4."
+ },
+ {
+  "id": 10814,
+  "set": {
+   "concrete": [
+    "Hold a square, a triangle and a circle block.",
+    "Feel each block for corners.",
+    "No corners: circle."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Touch each corner.",
+    "The shape with no corners is the circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle"
+     ],
+     "show": [
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool",
+   "wording"
+  ],
+  "why": "K visual must point to the slide shapes; sorter tool did not match."
+ },
+ {
+  "id": 10815,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 7,
+     "layout": "line",
+     "parts": [
+      4,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Dot card had n 4 with parts 4 and 3."
+ },
+ {
+  "id": 10816,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 19,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw a number track from 16 to 20.",
+    "Circle 19.",
+    "Jump 1 box right: 20."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Ten frame tool showed 10, not 19; the word for circle was wrong."
+ },
+ {
+  "id": 10817,
+  "set": {
+   "concrete": [
+    "Lay number cards 41 to 46 in a line.",
+    "Turn the card after 43 face down.",
+    "Count along from 41.",
+    "Say the hidden number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numcards",
+     "from": 41,
+     "to": 46,
+     "hide": [
+      44
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the line on the slide.",
+    "Touch each mark and say its number.",
+    "Stop at the empty box. Say the number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer 44 was given away; concrete tool opened turns, not number cards."
+ },
+ {
+  "id": 10818,
+  "set": {
+   "concrete": [
+    "Take a printed 0 to 10 paper strip.",
+    "Fold it in half.",
+    "Open it. Read the number on the fold."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Point to 0 and 10 at the ends of the slide's line.",
+    "Count the marks in from each end, one at a time.",
+    "Stop where your fingers meet."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer 5 was given away; fold tool put the strip on a 0 to 1 line."
+ },
+ {
+  "id": 10819,
+  "set": {
+   "concrete": [
+    "Put a counter on 5 on a printed 0 to 10 number line.",
+    "Slide the counter to 7.",
+    "See which way the counter moved."
+   ],
+   "visual": [
+    "Point to 5 on the slide's line.",
+    "Point to 7 on the slide's line.",
+    "Find which side of 5 the 7 is on."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "k_picture"
+  ],
+  "why": "Check answer was given away; a question and the wrong word for circle were used; K visual points to the slide line."
+ },
+ {
+  "id": 10820,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "doublenumberline",
+     "top": {
+      "from": 0,
+      "to": 10,
+      "step": 1
+     },
+     "bottom": {
+      "from": 20,
+      "to": 30,
+      "step": 1
+     },
+     "pairs": [
+      [
+       4,
+       24
+      ],
+      [
+       9,
+       29
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed one line; the step uses both slide lines."
+ },
+ {
+  "id": 10821,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 30 to 40. A student walks to 32.",
+    "Put a counter on 35, the middle of your desk number line.",
+    "32 is less. Slide the counter left to 32.",
+    "Move to the picture when you are ready."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "A question was in a step."
+ },
+ {
+  "id": 10822,
+  "set": {
+   "concrete": [
+    "Put a counter on 45, the middle of your desk number line, 40 to 50.",
+    "47 is more. Slide the counter right to 47."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "A question was in a step."
+ },
+ {
+  "id": 10823,
+  "set": {
+   "concrete": [
+    "Put a counter on 25, the middle of your desk number line, 20 to 30.",
+    "24 is less. Slide the counter left to 24."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "A question was in a step."
+ },
+ {
+  "id": 10824,
+  "set": {
+   "visual": [
+    "Point to 30, 40 and 50 on the slide's line.",
+    "Point to the arrow. It is right of 40, before the 45 mark.",
+    "Count on from 40: about 42 or 43."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide line already shows 30, 40 and 50 and has no 1s marks."
+ },
+ {
+  "id": 10825,
+  "set": {
+   "visual": [
+    "Point to 30 and 40 on the slide's line.",
+    "Point to the middle mark: 35.",
+    "Point to the arrow. It is right of 35, near 40.",
+    "Count back from 40 to estimate."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 1,
+     "labels": [
+      30,
+      35,
+      40
+     ],
+     "marks": [
+      35
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Card also shows on an Extra Practice slide: 39 was given away; the slide already shows 30 and 40."
+ },
+ {
+  "id": 10826,
+  "set": {
+   "concrete": [
+    "Put a counter on 25, the middle of your desk number line, 20 to 30.",
+    "Slide the counter to 28.",
+    "See which side of 25 it is on."
+   ],
+   "visual": [
+    "Point to Tiny's arrow. It is left of the red mark at 25.",
+    "28 is more than 25.",
+    "Circle where 28 goes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 30,
+     "step": 1,
+     "labels": [
+      20,
+      25,
+      30
+     ],
+     "marks": [
+      25
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Card also shows on an Extra Practice slide: answer given; a question was in a step."
+ },
+ {
+  "id": 10827,
+  "set": {
+   "concrete": [
+    "Put a counter on 45, the middle of your desk number line, 40 to 50.",
+    "Slide the counter to 43.",
+    "See which side of 45 it is on."
+   ],
+   "visual": [
+    "Point to 40 and 50 at the ends of the slide's line.",
+    "Point to the red middle mark: 45.",
+    "Find if 43 is less or more than 45.",
+    "Circle where 43 goes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 50,
+     "step": 1,
+     "labels": [
+      40,
+      45,
+      50
+     ],
+     "marks": [
+      45
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "You Do answer was given away; a question was in a step."
+ },
+ {
+  "id": 10828,
+  "set": {
+   "concrete": [
+    "Put a counter on 35, the middle of your desk number line, 30 to 40.",
+    "Slide the counter to 38.",
+    "See which side of 35 it is on."
+   ],
+   "visual": [
+    "Point to 30 and 40 at the ends of the slide's line.",
+    "Point to the red middle mark: 35.",
+    "Find if 38 is less or more than 35.",
+    "Circle where 38 goes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 1,
+     "labels": [
+      30,
+      35,
+      40
+     ],
+     "marks": [
+      35
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Exit answer was given away; a question was in a step."
+ },
+ {
+  "id": 10829,
+  "set": {
+   "concrete": [
+    "Put a counter on 25, the middle of your desk number line, 20 to 30.",
+    "Slide the counter to 23.",
+    "See which side of 25 it is on."
+   ],
+   "visual": [
+    "Point to 20 and 30 at the ends of the slide's line.",
+    "Point to the red middle mark: 25.",
+    "Find if 23 is less or more than 25.",
+    "Circle where 23 goes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 30,
+     "step": 1,
+     "labels": [
+      20,
+      25,
+      30
+     ],
+     "marks": [
+      25
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given away; a question was in a step."
+ },
+ {
+  "id": 10830,
+  "set": {
+   "concrete": [
+    "Put a counter on 45, the middle of your desk number line, 40 to 50.",
+    "Slide the counter to 48.",
+    "See which side of 45 it is on."
+   ],
+   "visual": [
+    "Point to 40 and 50 at the ends of the slide's line.",
+    "Point to the red middle mark: 45.",
+    "Find if 48 is less or more than 45.",
+    "Circle where 48 goes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 50,
+     "step": 1,
+     "labels": [
+      40,
+      45,
+      50
+     ],
+     "marks": [
+      45
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given away; a question was in a step."
+ },
+ {
+  "id": 10831,
+  "set": {
+   "concrete": [
+    "Find the middle of your desk number line, 20 to 40.",
+    "Put a counter on the middle.",
+    "Read the number under the counter."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 40,
+     "labels": "all"
+    }
+   ],
+   "visual": [
+    "Point to 20 and 40 at the ends of the slide's line.",
+    "Point to the middle mark and the box under it.",
+    "Write the number that is halfway."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 40,
+     "labels": [
+      20,
+      40
+     ],
+     "marks": [
+      {
+       "at": 30,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer 30 was given away."
+ },
+ {
+  "id": 10832,
+  "set": {
+   "concrete": [
+    "Put a counter on 25, the middle of your desk number line, 20 to 30.",
+    "Slide the counter to 22.",
+    "Put a second counter on 27."
+   ],
+   "visual": [
+    "Point to the red middle mark: 25.",
+    "Find if 22 is less or more than 25. Draw its arrow.",
+    "Find if 27 is less or more than 25. Draw its arrow."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 30,
+     "step": 1,
+     "labels": [
+      20,
+      25,
+      30
+     ],
+     "marks": [
+      25
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice arrow places were given away; a question was in a step."
+ },
+ {
+  "id": 10833,
+  "set": {
+   "concrete": [
+    "Put a counter on 30, the middle of your desk number line, 20 to 40.",
+    "Slide the counter to 31."
+   ],
+   "visual": [
+    "Point to Tiny's arrow near 20.",
+    "Point to 20 and 40 at the ends of the line.",
+    "Point to the middle mark: 30.",
+    "Circle where 31 goes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 40,
+     "step": 1,
+     "labels": [
+      20,
+      30,
+      40
+     ],
+     "marks": [
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given away; a question was in a step."
+ },
+ {
+  "id": 10834,
+  "set": {
+   "visual": [
+    "Point to 40 and 50 on the slide's line.",
+    "Point to the middle mark: 45.",
+    "Point to the arrow. It is left of 45, near 40.",
+    "Count on from 40 to estimate."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 50,
+     "step": 1,
+     "labels": [
+      40,
+      45,
+      50
+     ],
+     "marks": [
+      45
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer 41 was given away; the slide already shows 40 and 50."
+ },
+ {
+  "id": 10835,
+  "set": {
+   "concrete": [
+    "Find the middle of your desk number line, 30 to 50: 40.",
+    "Put a counter where each arrow is.",
+    "Read the number under each counter."
+   ],
+   "visual": [
+    "Point to 30 and 50 on the slide's line.",
+    "Point to the middle mark: 40.",
+    "Point to A, B and C. Find each place from 40.",
+    "Estimate each number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 50,
+     "step": 1,
+     "labels": [
+      30,
+      40,
+      50
+     ],
+     "marks": [
+      40
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answers were given away; the slide already shows 30 and 50."
+ },
+ {
+  "id": 10836,
+  "set": {
+   "concrete": [
+    "Put a counter on 45, the middle of your desk number line, 40 to 50.",
+    "Slide the counter to 46."
+   ],
+   "visual": [
+    "Point to 40 and 50 at the ends of the slide's line.",
+    "Point to the middle mark: 45.",
+    "46 is just more than 45.",
+    "Circle the arrow for 46."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 50,
+     "step": 1,
+     "labels": [
+      40,
+      45,
+      50
+     ],
+     "marks": [
+      45
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answer B was given away; a question was in a step."
+ },
+ {
+  "id": 10837,
+  "set": {
+   "concrete": [
+    "Find the middle of your desk number line, 30 to 40: 35.",
+    "Put a counter where each arrow is.",
+    "Read the number under each counter."
+   ],
+   "visual": [
+    "Point to 30 and 40 on the slide's line.",
+    "Point to the middle mark: 35.",
+    "Point to each arrow. Find if it is near 30, 35 or 40.",
+    "Estimate each number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 1,
+     "labels": [
+      30,
+      35,
+      40
+     ],
+     "marks": [
+      35
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answers were given away; the slide already shows 30 and 40."
+ },
+ {
+  "id": 10838,
+  "set": {
+   "concrete": [
+    "Put a counter on 30 on your desk number line, 30 to 40.",
+    "Slide the counter 1 step right.",
+    "Read the number. It is between 30 and 35."
+   ],
+   "visual": [
+    "Point to 30 and the red mark at 35 on the slide's line.",
+    "Count on from 30 in your head.",
+    "Write one number before 35 in the box."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 1,
+     "labels": [
+      30,
+      35,
+      40
+     ],
+     "marks": [
+      35
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answers were listed; a question was in a step."
+ },
+ {
+  "id": 10881,
+  "set": {
+   "concrete": [
+    "Put out 1 counter for each star on the slide.",
+    "Move each counter to a ten frame as you count."
+   ],
+   "visual": [
+    "Point to each star on the slide as you count.",
+    "Say the last number: 6."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "k_picture"
+  ],
+  "why": "Counters cannot go on slide stars; K visual points to the slide."
+ },
+ {
+  "id": 10882,
+  "set": {
+   "visual": [
+    "Point to the cards on the slide: 1, 7, 4.",
+    "Trace the 7 with your finger: across, then down.",
+    "Circle the 7."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "k_picture",
+   "tool"
+  ],
+  "why": "K visual must point to the slide cards; dot tool did not match."
+ },
+ {
+  "id": 10883,
+  "set": {
+   "visual": [
+    "Point to the 8 green cubes on the slide.",
+    "Touch each cube as you count."
+   ],
+   "visual_tool": [
+    {
+     "k": "cube",
+     "n": 8
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide cubes are in a row, not a tower; tool was a ten frame."
+ },
+ {
+  "id": 10884,
+  "set": {
+   "visual": [
+    "Point to the 4 yellow balls on the slide.",
+    "Count them: 1, 2, 3, 4.",
+    "Draw 1 more ball. Count: 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "ball",
+       "n": 4,
+       "color": "yellow"
+      },
+      {
+       "kind": "ball",
+       "n": 1,
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed 4 dots; the step adds 1 more."
+ },
+ {
+  "id": 10885,
+  "set": {
+   "concrete": [
+    "Put 1 real cube on your desk for each cube on the slide.",
+    "Push each cube as you count it.",
+    "Say the last number."
+   ],
+   "visual": [
+    "Point to each green cube on the slide.",
+    "Touch each cube as you count.",
+    "Say the last number."
+   ],
+   "visual_tool": [
+    {
+     "k": "cube",
+     "n": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture",
+   "tool"
+  ],
+  "why": "Check answer 5 was given away; K visual points to the slide cubes."
+ },
+ {
+  "id": 10886,
+  "set": {
+   "concrete": [
+    "Put 1 counter for each ball in box A.",
+    "Put 1 counter for each ball in box B.",
+    "Count each pile.",
+    "Find the pile with 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "countmat",
+     "n": 3,
+     "kind": "counter",
+     "layout": "scatter"
+    },
+    {
+     "k": "countmat",
+     "n": 5,
+     "kind": "counter",
+     "layout": "scatter"
+    }
+   ],
+   "visual": [
+    "Point to box A. Touch each ball as you count.",
+    "Point to box B. Touch each ball as you count.",
+    "Find the box with 3 balls."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 3,
+     "kind": "ball",
+     "layout": "scatter"
+    },
+    {
+     "k": "countmat",
+     "n": 5,
+     "kind": "ball",
+     "layout": "scatter"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "k_picture"
+  ],
+  "why": "Check answer A was given away; balls become counters; tools showed 2 or 3 only."
+ },
+ {
+  "id": 10887,
+  "set": {
+   "concrete": [
+    "Make a row of 2 cubes.",
+    "Make a row of 5 cubes under it, lined up from the left.",
+    "Match each cube with a cube in the other row.",
+    "Find the row with extra cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 2 dots in one row and 5 dots under them.",
+    "Draw a line from each dot to a partner.",
+    "Circle any dots with no partner."
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 2,
+     "b": 5,
+     "kind_a": "counter",
+     "kind_b": "counter",
+     "mode": "objects"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Check answer was given away; the word for circle was wrong; tools did not show 2 and 5."
+ },
+ {
+  "id": 10890,
+  "set": {
+   "visual": [
+    "Draw a cube in Khalid's first 3 boxes to match Mona.",
+    "Draw 1 more cube in the next box.",
+    "The extra cube shows more."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows Khalid's dashed boxes to draw in."
+ },
+ {
+  "id": 10892,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 5,
+     "kind": "ball",
+     "layout": "scatter"
+    },
+    {
+     "k": "countmat",
+     "n": 8,
+     "kind": "ball",
+     "layout": "scatter"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Steps count each box; tool now shows the 5 and 8 balls."
+ },
+ {
+  "id": 10893,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 3,
+     "b": 3,
+     "kind_a": "star",
+     "kind_b": "star",
+     "mode": "objects"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed cubes; the slide shows stars."
+ },
+ {
+  "id": 10894,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6
+    }
+   ],
+   "visual": [
+    "Draw 5 counters in the top row of the frame.",
+    "Draw 1 counter in the row below.",
+    "Count them: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 6
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tools showed 5, not 6; drawing goes in the slide ten frame."
+ },
+ {
+  "id": 10895,
+  "set": {
+   "concrete": [
+    "Make a row of 9 cubes for Khalid.",
+    "Make a row of 6 for Yousef under it, lined up from the left.",
+    "Match each cube with a cube in the other row.",
+    "Find the row with no extra cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 9,
+     "b": 6,
+     "kind_a": "candy",
+     "kind_b": "candy",
+     "mode": "objects"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card also shows on an Extra Practice slide: answer given; tool showed cubes, not candies."
+ },
+ {
+  "id": 10896,
+  "set": {
+   "concrete": [
+    "Make a row of 6 cubes for Ali.",
+    "Make a row of 3 for Sara under it, lined up from the left.",
+    "Match each cube with a cube in the other row.",
+    "Find the row with no extra cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do answer was given away."
+ },
+ {
+  "id": 10897,
+  "set": {
+   "concrete": [
+    "Make a row of 4 cubes for Mona.",
+    "Make a row of 7 for Khalid under it, lined up from the left.",
+    "Match each cube with a cube in the other row.",
+    "Find the row with no extra cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do answer was given away."
+ },
+ {
+  "id": 10898,
+  "set": {
+   "concrete": [
+    "Make a row of 6 cubes for A.",
+    "Make a row of 9 for B under it, lined up from the left.",
+    "Match each cube with a cube in the other row.",
+    "Find the row with no extra cubes."
+   ],
+   "visual": [
+    "Count the balls in box A.",
+    "Count the balls in box B.",
+    "Circle the box with fewer balls."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 6,
+     "kind": "ball",
+     "layout": "scatter"
+    },
+    {
+     "k": "countmat",
+     "n": 9,
+     "kind": "ball",
+     "layout": "scatter"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit answer A was given away; steps count each box, so the tool shows each box."
+ },
+ {
+  "id": 10900,
+  "set": {
+   "concrete": [
+    "Make a row of 4 cubes for A.",
+    "Make a row of 7 for B under it, lined up from the left.",
+    "Match each cube with a cube in the other row.",
+    "Find the row with extra cubes."
+   ],
+   "visual": [
+    "Count the stars in box A.",
+    "Count the stars in box B.",
+    "Circle the box with more stars."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 4,
+     "kind": "star",
+     "layout": "scatter"
+    },
+    {
+     "k": "countmat",
+     "n": 7,
+     "kind": "star",
+     "layout": "scatter"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer B was given away; steps count each box, so the tool shows each box."
+ },
+ {
+  "id": 10901,
+  "set": {
+   "concrete": [
+    "Make a row of 8 cubes for A.",
+    "Make a row of 6 for B under it, lined up from the left.",
+    "Match each cube with a cube in the other row.",
+    "Find the row with no extra cubes."
+   ],
+   "visual": [
+    "Count the apples in box A.",
+    "Count the apples in box B.",
+    "Circle the box with fewer apples."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 8,
+     "kind": "apple",
+     "layout": "scatter"
+    },
+    {
+     "k": "countmat",
+     "n": 6,
+     "kind": "apple",
+     "layout": "scatter"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer B was given away; steps count each box, so the tool shows each box."
+ },
+ {
+  "id": 10899,
+  "set": {
+   "concrete": [
+    "Make a row of 5 cubes for Omar.",
+    "Make a row of 5 for Huda under it, lined up from the left.",
+    "Match each cube with a cube in the other row.",
+    "Look for cubes with no partner."
+   ],
+   "visual": [
+    "Point to Omar's 5 balls and Huda's 5 balls on the slide.",
+    "Match each ball with a finger to a partner.",
+    "Point to any balls with no partner."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer same was given away."
+ },
+ {
+  "id": 10902,
+  "set": {
+   "concrete": [
+    "Make a row of 4 cubes for Ali.",
+    "Make your row: match 4 cubes.",
+    "Add 1 or 2 more cubes to your row.",
+    "Count your cubes."
+   ],
+   "visual": [
+    "Draw a cube in your first 4 boxes to match Ali.",
+    "Draw 1 or more cubes in the next boxes.",
+    "Count your cubes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice answer was given away; the slide shows boxes to draw in."
+ },
+ {
+  "id": 10903,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "matchline",
+     "a": 7,
+     "b": "?",
+     "kind_a": "counter",
+     "kind_b": "counter",
+     "mode": "objects"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 7,
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools were swapped: counters on the match tool, dots for the drawing."
+ },
+ {
+  "id": 10904,
+  "set": {
+   "concrete": [
+    "Put a counter on 3 on a number track.",
+    "Move the counter 1 box at a time.",
+    "Stop before 6.",
+    "Say the numbers you stopped on."
+   ],
+   "visual": [
+    "Point to the 3 green cubes on the slide.",
+    "Draw more cubes after them, 1 at a time.",
+    "Stop before you reach 6 cubes.",
+    "Count your cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "k_picture",
+   "tool"
+  ],
+  "why": "Extra Practice answers 4 and 5 were given away; the word for circle was wrong; K visual uses the slide cubes."
+ },
+ {
+  "id": 10905,
+  "set": {
+   "visual": [
+    "Point to box A. Count the balls.",
+    "Point to box B. Count the balls.",
+    "Point to box C. Count the balls.",
+    "Circle each box with fewer than 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 3,
+     "kind": "ball",
+     "layout": "scatter"
+    },
+    {
+     "k": "countmat",
+     "n": 7,
+     "kind": "ball",
+     "layout": "scatter"
+    },
+    {
+     "k": "countmat",
+     "n": 2,
+     "kind": "ball",
+     "layout": "scatter"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer A and C was given away."
+ },
+ {
+  "id": 10906,
+  "set": {
+   "concrete": [
+    "Make a row of 5 cubes for Ali.",
+    "Make a row of 5 for Sara under it, lined up from the left.",
+    "Match each cube with a cube in the other row.",
+    "Look for cubes with no partner."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer same was given away."
+ },
+ {
+  "id": 10839,
+  "set": {
+   "concrete": [
+    "Build a tower of 6 cubes.",
+    "Build the next tower: 1 more cube.",
+    "Count it: 7."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      6,
+      7
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 4, 5, 6 on the slide's track.",
+    "Point to the empty box after 6.",
+    "Say the next number: 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 4,
+     "to": 7,
+     "hide": [
+      7
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "k_picture",
+   "steps"
+  ],
+  "why": "Tool towers did not match; K visual must point to the slide track."
+ },
+ {
+  "id": 10840,
+  "set": {
+   "concrete": [
+    "Make a row of 6 red counters.",
+    "Make a row of 4 blue counters under it.",
+    "Match them 1 to 1.",
+    "2 red are left over: the red row has more."
+   ],
+   "visual": [
+    "Point to the 6 red dots and 4 blue dots on the slide.",
+    "Match each blue dot to a red dot with your fingers.",
+    "Point to the red dots left over."
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 6,
+     "b": 4,
+     "kind_a": "counter",
+     "kind_b": "counter",
+     "mode": "objects"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "The slide rows are red and blue; visual tool did not match."
+ },
+ {
+  "id": 10841,
+  "set": {
+   "concrete": [
+    "Fill ten frames with 17 counters.",
+    "Fill other ten frames with 12 counters.",
+    "Both have 1 full frame. Compare the rest: 7 and 2."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 17,
+     "frames": 2
+    },
+    {
+     "k": "tenframe",
+     "count": 12,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw a number track from 10 to 20.",
+    "Circle 12 and 17.",
+    "17 is further right. 17 is bigger."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Tool showed only 17; the word for circle was wrong; one action each line."
+ },
+ {
+  "id": 10842,
+  "set": {
+   "concrete": [
+    "Lay 7 ten rods in a line.",
+    "Touch each rod. Count in 10s: 10 to 70."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 7
+    }
+   ],
+   "visual": [
+    "Point to the red arrow on the slide's line.",
+    "Point to each mark from 0. Say 10, 20, 30.",
+    "Stop at the arrow: 70."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "k_picture"
+  ],
+  "why": "Step names ten rods, tool opened bundles; visual points to the slide arrow."
+ },
+ {
+  "id": 10843,
+  "set": {
+   "concrete": [
+    "Put 4 counters in one part of a part-whole mat.",
+    "Put 2 counters in the other part.",
+    "Slide them all into the whole.",
+    "Count the whole."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 6,
+     "parts": [
+      4,
+      2
+     ],
+     "start": "parts"
+    }
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 4 and 2.",
+    "Count on from 4 for the 2. Point to the empty whole."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      4,
+      2
+     ],
+     "answer": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "k_picture",
+   "tool"
+  ],
+  "why": "Check answer 6 was given away; the word for circle was wrong; K visual points to the slide model."
+ },
+ {
+  "id": 10844,
+  "set": {
+   "concrete": [
+    "Put 3 red counters in a row.",
+    "Put 1 yellow counter at the end.",
+    "Count the red. Count on the yellow."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "count2": 1
+    }
+   ],
+   "visual": [
+    "Point to the 3 red dots and 1 yellow dot on the slide.",
+    "Touch each dot as you count them all."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 4,
+     "layout": "line",
+     "parts": [
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer 4 was given away; tools did not match the row of 3 red and 1 yellow."
+ },
+ {
+  "id": 10845,
+  "set": {
+   "concrete": [
+    "Build a tower of 6 cubes.",
+    "Build 5 cubes and 1 cube and join them.",
+    "Stand the towers side by side. Compare them."
+   ],
+   "visual": [
+    "Draw 6 dots.",
+    "Circle 5 of them.",
+    "Circle the 1 left over."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Check answer True was given away; the word for circle was wrong."
+ },
+ {
+  "id": 10846,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Slide shows a ten frame of 4 red and 1 yellow; tool showed a part-whole model."
+ },
+ {
+  "id": 10849,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 10,
+     "parts": [
+      6,
+      4
+     ],
+     "start": "parts"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Step uses counters on a part-whole mat; tool showed number circles."
+ },
+ {
+  "id": 10850,
+  "set": {
+   "concrete": [
+    "Put 5 and 4 counters in the parts of a part-whole mat.",
+    "Slide them into the whole: 9. 9 is the biggest number.",
+    "4 cannot be all of it. 4 is a part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "A question was in a step."
+ },
+ {
+  "id": 10851,
+  "set": {
+   "concrete": [
+    "Put 5 red and 5 yellow counters on a ten frame.",
+    "Swap the colors: it still looks the same.",
+    "Count all the counters.",
+    "Say the facts with 5, 5 and the whole."
+   ],
+   "visual": [
+    "Point to the 5 red and 5 yellow dots on the slide.",
+    "Count them all.",
+    "Swap the parts: 5 and 5 again. Only 2 facts."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture",
+   "tool"
+  ],
+  "why": "Card also shows on an Extra Practice slide: facts given; K visual points to the slide ten frame."
+ },
+ {
+  "id": 10852,
+  "set": {
+   "concrete": [
+    "Put 4 red counters in one part of a part-whole mat.",
+    "Put 2 yellow counters in the other part.",
+    "Swap the 2 parts.",
+    "Push them all into the whole. Count them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do answer was given away."
+ },
+ {
+  "id": 10853,
+  "set": {
+   "concrete": [
+    "Put 2 red counters in one part of a part-whole mat.",
+    "Put 1 yellow counter in the other part.",
+    "Push them all into the whole. Count them.",
+    "Swap the 2 parts. Count the whole again."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 3,
+     "parts": [
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do facts were given away; slide shows a bar model, not circles."
+ },
+ {
+  "id": 10854,
+  "set": {
+   "concrete": [
+    "Put 2 red counters in one part of a part-whole mat.",
+    "Put 1 yellow counter in the other part.",
+    "Push them all into the whole. Count them.",
+    "Swap the 2 parts. Count the whole again."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 3,
+     "parts": [
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do facts were given away; slide shows a bar model, not circles."
+ },
+ {
+  "id": 10855,
+  "set": {
+   "concrete": [
+    "Put 6 red counters in one part of a part-whole mat.",
+    "Put 1 yellow counter in the other part.",
+    "Push them all into the whole. Count them.",
+    "Swap the 2 parts. Count the whole again."
+   ],
+   "visual": [
+    "Draw a part-whole model: 7 on top, 6 and 1 below.",
+    "Draw 6 dots and 1 dot in 2 colors.",
+    "Touch the whole first, then each part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit facts were given away; 1 dots fixed."
+ },
+ {
+  "id": 10856,
+  "set": {
+   "concrete": [
+    "Lay the cards 6, 9 and 3 by a part-whole mat.",
+    "Put the biggest card in the whole.",
+    "Put the other 2 cards in the parts.",
+    "Check with counters: the parts make the whole."
+   ],
+   "visual": [
+    "Point to the 3 cards on the slide.",
+    "Find the biggest number. It is the whole.",
+    "Write the whole first, then the 2 parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      6,
+      3
+     ],
+     "answer": 9
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "k_picture"
+  ],
+  "why": "Extra Practice answer was given away; tool was a ten frame; K visual points to the slide cards."
+ },
+ {
+  "id": 10857,
+  "set": {
+   "concrete": [
+    "Put 3 counters and 2 counters in the parts of a mat.",
+    "Slide them into the whole. Count them.",
+    "Find the number that is all of it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 5,
+     "parts": [
+      3,
+      2
+     ],
+     "start": "parts"
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model.",
+    "Write 5 on top, 3 and 2 below.",
+    "Check if 3 is the whole or a part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given away, with a question; tool showed 3 counters only."
+ },
+ {
+  "id": 10858,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 6,
+     "kind": "bird",
+     "layout": "scatter"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed dots; the step counts the slide birds."
+ },
+ {
+  "id": 10859,
+  "set": {
+   "concrete": [
+    "Hold a triangle, a square and a circle block.",
+    "Run a finger around each block.",
+    "Count the sides of each one."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "square",
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool opened a geoboard, not the slide shapes; round is not US wording."
+ },
+ {
+  "id": 10860,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 3
+    }
+   ],
+   "visual": [
+    "Point to the 9 apples on the slide.",
+    "Count 6 apples. Those were there first.",
+    "Count on the rest: 7, 8, 9."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "kind": "apple",
+     "n": 9,
+     "color": "red"
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool"
+  ],
+  "why": "K visual must point to the 9 slide apples; ten frame showed only 6."
+ },
+ {
+  "id": 10861,
+  "set": {
+   "concrete": [
+    "Make 7 bundles of 10 straws and 9 ones.",
+    "Add 1 more straw.",
+    "Bundle the 10 ones into a new ten.",
+    "Now there are 8 bundles: 80."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 7,
+     "ones": 9
+    }
+   ],
+   "visual": [
+    "Point to 78 and 79 on a hundred chart.",
+    "Point to the next box: 80.",
+    "80 ends the row."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "80 is in the same hundred chart row as 79; bundles tool had 8 ones, not 9."
+ },
+ {
+  "id": 10862,
+  "set": {
+   "concrete": [
+    "Put 7 red counters in one part of a part-whole mat.",
+    "Put 1 yellow counter in the other part.",
+    "Push them together into the whole.",
+    "Count them all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 8,
+     "parts": [
+      7,
+      1
+     ],
+     "start": "parts"
+    }
+   ],
+   "visual": [
+    "Point to the 7 red dots and 1 yellow dot on the slide.",
+    "Count the red: 7.",
+    "Count on the yellow."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 8,
+     "layout": "line",
+     "parts": [
+      7,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture",
+   "tool"
+  ],
+  "why": "Check answer 8 was given away; K visual points to the slide dots."
+ },
+ {
+  "id": 10863,
+  "set": {
+   "concrete": [
+    "Put 10 counters in the whole circle.",
+    "Move 8 into one part.",
+    "Move the rest into the other part. Count them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 10,
+     "parts": [
+      8,
+      "?"
+     ],
+     "start": "whole"
+    }
+   ],
+   "visual": [
+    "Draw a ten frame with 8 dots.",
+    "Count the empty squares."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer 2 was given away."
+ },
+ {
+  "id": 10864,
+  "set": {
+   "concrete": [
+    "Put 7 counters in a row.",
+    "Take 1 counter away.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the 7 counters on the slide.",
+    "Point to the yellow one. It is crossed out.",
+    "Count the red ones left."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 7,
+     "layout": "line",
+     "parts": [
+      6,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check answer 6 was given away."
+ },
+ {
+  "id": 10865,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed dots; the step uses the slide part-whole model."
+ },
+ {
+  "id": 10869,
+  "set": {
+   "concrete": [
+    "Put 4 red and 3 yellow counters on a part-whole mat.",
+    "Cover the red with your hand: 3 are left.",
+    "Cover the yellow: 4 are left."
+   ],
+   "visual": [
+    "Point to the 4 red and 3 yellow dots on the slide.",
+    "Cover the 4 red: 3 are left.",
+    "Cover the 3 yellow: 4 are left."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 7,
+     "parts": [
+      4,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Step said a row but the tool is a part-whole mat; one action each line."
+ },
+ {
+  "id": 10871,
+  "set": {
+   "concrete": [
+    "Put 2 counters and 1 counter in the parts.",
+    "Push them into the whole. Count them.",
+    "Swap the parts. Count again."
+   ],
+   "visual": [
+    "Point to the model on the slide: 3, 2 and 1.",
+    "Touch part, part, whole.",
+    "Write each add fact."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do facts were given away."
+ },
+ {
+  "id": 10872,
+  "set": {
+   "concrete": [
+    "Put 8 counters in the whole.",
+    "Take away 6. Count what is left.",
+    "Put them back. Take away 2. Count what is left."
+   ],
+   "visual": [
+    "Point to the model on the slide: 8, 6 and 2.",
+    "Or draw 8 dots and cross out 6.",
+    "Count the dots left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture"
+  ],
+  "why": "You Do answers 2 and 6 were given away; K visual points to the slide model."
+ },
+ {
+  "id": 10873,
+  "set": {
+   "concrete": [
+    "Put 3 counters. They are the sheep.",
+    "Put 5 counters. They are the cows.",
+    "Push them together. Count them all.",
+    "Cover the sheep. Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "count2": 5
+    }
+   ],
+   "visual": [
+    "Point to the 3 sheep and 5 cows on the slide.",
+    "Count all the animals.",
+    "Cover the 3 sheep. Count the cows left."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "sheep",
+       "n": 3
+      },
+      {
+       "kind": "cow",
+       "n": 5
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture",
+   "tool"
+  ],
+  "why": "You Do answers were given away; K visual points to the slide animals."
+ },
+ {
+  "id": 10874,
+  "set": {
+   "concrete": [
+    "Put 9 counters in the whole.",
+    "Split them: 2 and 7.",
+    "Say the whole first, then the parts.",
+    "Take the 2 away. Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 9,
+     "parts": [
+      2,
+      7
+     ],
+     "start": "whole"
+    }
+   ],
+   "visual": [
+    "Point to the model on the slide: 9, 2 and 7.",
+    "Touch the whole first, then each part.",
+    "Write each fact."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do facts were given away; tool showed loose counters, not the mat."
+ },
+ {
+  "id": 10875,
+  "set": {
+   "concrete": [
+    "Put 9 counters in the whole.",
+    "Cover 6. Count what is left.",
+    "Cover 3. Count what is left.",
+    "Say each fact both ways round the equals sign."
+   ],
+   "visual": [
+    "Point to the model on the slide: 9, 6 and 3.",
+    "Cover the 6 with your finger. Look at the 3.",
+    "Write each subtract fact."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "You Do answers were given away."
+ },
+ {
+  "id": 10876,
+  "set": {
+   "concrete": [
+    "Put 1 counter on the table.",
+    "Try to take away 6. You cannot.",
+    "Start with 6 counters. Take away 1."
+   ],
+   "concrete_tool": [
+    {
+     "k": "countmat",
+     "n": 1,
+     "kind": "counter",
+     "layout": "scatter"
+    }
+   ],
+   "visual": [
+    "Point to the model on the slide: 6 on top, 1 and 5 below.",
+    "6 is the whole. Find where Tiny put the 6.",
+    "Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "You Do answer No was given away; tool showed a star, not counters."
+ },
+ {
+  "id": 10877,
+  "set": {
+   "concrete": [
+    "Put 7 counters in the whole.",
+    "Take away 2. Count what is left.",
+    "Put them back. Take away 5. Count what is left."
+   ],
+   "visual": [
+    "Point to the model on the slide: 7, 2 and 5.",
+    "Cover the 2 with your finger. Look at the other part.",
+    "Cover the 5. Look at the other part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 7,
+     "parts": [
+      2,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture",
+   "tool"
+  ],
+  "why": "Exit answers were given away; K visual points to the slide model."
+ },
+ {
+  "id": 10878,
+  "set": {
+   "concrete": [
+    "Lay out the cards 4, 6 and 10.",
+    "Count out 10 counters: the biggest card is the whole.",
+    "Take away 4. Count what is left.",
+    "Put them back. Take away 6. Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "countmat",
+     "n": 10,
+     "kind": "counter",
+     "layout": "line"
+    }
+   ],
+   "visual": [
+    "Point to the 3 cards on the slide.",
+    "Find the biggest number. It is the whole.",
+    "Write 2 subtract facts. Start with the whole."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 10,
+     "parts": [
+      4,
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "k_picture"
+  ],
+  "why": "Extra Practice answers were given away; card tools ran to 11; K visual points to the slide cards."
+ },
+ {
+  "id": 10879,
+  "set": {
+   "visual": [
+    "Point to the 1 shirt with spots and the 3 plain shirts.",
+    "Count all the shirts.",
+    "Write 4 add facts and 4 subtract facts.",
+    "Check off each fact: 1 to 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      1,
+      3
+     ],
+     "answer": 4
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool"
+  ],
+  "why": "K visual must point to the slide T-shirts; tool gave the whole 4."
+ },
+ {
+  "id": 10880,
+  "set": {
+   "concrete": [
+    "Put 3 counters on the table.",
+    "Try to take away 8. You cannot.",
+    "Start with 8. Take away 3. 5 are left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "countmat",
+     "n": 3,
+     "kind": "counter",
+     "layout": "scatter"
+    }
+   ],
+   "visual": [
+    "Point to the top circle on the slide: 8. 8 is the whole.",
+    "The whole goes first in a subtract fact.",
+    "Look at 3 − 8. Circle True or False."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Extra Practice answer False was given away; tool showed a star."
+ }
+]

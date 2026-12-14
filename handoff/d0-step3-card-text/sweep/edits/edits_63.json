@@ -1,0 +1,2713 @@
+[
+ {
+  "id": 9122,
+  "set": {
+   "concrete": [
+    "Take a printed array of 36 dots in 4 rows.",
+    "Count the dots in one row: 9."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Removed cups that are not in the problem."
+ },
+ {
+  "id": 9124,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide. It has 10 equal parts.",
+    "Count the shaded parts: 7.",
+    "Write 7 over 10: 7/10."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar with 7 of 10 parts shaded."
+ },
+ {
+  "id": 9125,
+  "set": {
+   "concrete": [
+    "Lay a meter stick on the desk.",
+    "Put a counter on 48 cm and a counter on 76 cm.",
+    "Count on from 48 to 76: 28 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "start": 48,
+     "end": 76
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Strips did not match the bar model tool; now a meter stick with the ruler tool."
+ },
+ {
+  "id": 9128,
+  "set": {
+   "concrete": [
+    "Put counters on 100, 200 and 300 on your desk number line, 0 to 1,000.",
+    "Read each number. Each one ends in 00."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was counting talk, now a counter action."
+ },
+ {
+  "id": 9129,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 100 to 200. A student walks to 130.",
+    "Put a counter on 130 on your desk number line, 100 to 200.",
+    "It is before halfway, 150. Slide it to 100.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to 130 on the number line on the slide.",
+    "Point to the red halfway mark, 150.",
+    "Look at the tens digit: 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the number line; one action per line."
+ },
+ {
+  "id": 9130,
+  "set": {
+   "visual": [
+    "Point to 270 on the number line on the slide.",
+    "Point to the halfway mark, 250.",
+    "Look at the tens digit: 7."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it instead of drawing it."
+ },
+ {
+  "id": 9131,
+  "set": {
+   "visual": [
+    "Point to 138 on the number line on the slide.",
+    "Point to the halfway mark, 150.",
+    "Look at the tens digit: 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it instead of drawing it."
+ },
+ {
+  "id": 9132,
+  "set": {
+   "visual": [
+    "Point to 460 on the number line on the slide.",
+    "Point to the halfway mark, 450.",
+    "Look at the tens digit: 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it instead of drawing it."
+ },
+ {
+  "id": 9133,
+  "set": {
+   "visual": [
+    "Point to 384 on the number line on the slide.",
+    "Point to the halfway mark, 350.",
+    "Look at the tens digit: 8."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it instead of drawing it."
+ },
+ {
+  "id": 9134,
+  "set": {
+   "visual": [
+    "Point to 650 on the number line on the slide.",
+    "It is on the halfway mark.",
+    "Look at the tens digit: 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it instead of drawing it."
+ },
+ {
+  "id": 9135,
+  "set": {
+   "visual": [
+    "Point to 31 on the number line on the slide.",
+    "Point to the halfway mark, 50.",
+    "Look at the tens digit: 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it instead of drawing it."
+ },
+ {
+  "id": 9137,
+  "set": {
+   "visual": [
+    "Point to 230 on the number line on the slide.",
+    "Point to the halfway mark, 250.",
+    "Look at the tens digit: 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it instead of drawing it."
+ },
+ {
+  "id": 9138,
+  "set": {
+   "visual": [
+    "Point to 580 on the number line on the slide.",
+    "Point to the halfway mark, 550.",
+    "Look at the tens digit: 8."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it instead of drawing it."
+ },
+ {
+  "id": 9139,
+  "set": {
+   "visual": [
+    "Point to 750 on the number line on the slide.",
+    "It is on the halfway mark.",
+    "Look at the tens digit: 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it instead of drawing it."
+ },
+ {
+  "id": 9140,
+  "set": {
+   "concrete": [
+    "Put a counter on 713 on your desk number line, 700 to 800.",
+    "Look at halfway, 750.",
+    "Slide the counter to the nearer hundred."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit question slide: steps no longer give the answer."
+ },
+ {
+  "id": 9141,
+  "set": {
+   "concrete": [
+    "Use a desk number line for each number, from one hundred to the next.",
+    "Put a counter on 44. Slide it to the nearer hundred.",
+    "Put a counter on 250. Slide it to the nearer hundred."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      50,
+      100
+     ],
+     "marks": [
+      44
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 200,
+     "to": 300,
+     "step": 10,
+     "labels": [
+      200,
+      250,
+      300
+     ],
+     "marks": [
+      250
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 100. Mark 44.",
+    "Draw a number line from 200 to 300. Mark 250.",
+    "Look at the halfway mark on each line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      50,
+      100
+     ],
+     "marks": [
+      44
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 200,
+     "to": 300,
+     "step": 10,
+     "labels": [
+      200,
+      250,
+      300
+     ],
+     "marks": [
+      250
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Exit question slide: removed the answers; visual is now number lines with matching tools."
+ },
+ {
+  "id": 9142,
+  "set": {
+   "concrete": [
+    "Use a desk number line for each number, from one hundred to the next.",
+    "Put a counter on each number.",
+    "Slide each counter to the nearer hundred."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 400,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      400,
+      450,
+      500
+     ],
+     "marks": [
+      432
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      150,
+      200
+     ],
+     "marks": [
+      167
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 800,
+     "to": 900,
+     "step": 10,
+     "labels": [
+      800,
+      850,
+      900
+     ],
+     "marks": [
+      819
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 3 number lines: 400 to 500, 100 to 200, 800 to 900.",
+    "Mark 432, 167 and 819.",
+    "Look at the halfway mark on each line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 400,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      400,
+      450,
+      500
+     ],
+     "marks": [
+      432
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      150,
+      200
+     ],
+     "marks": [
+      167
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 800,
+     "to": 900,
+     "step": 10,
+     "labels": [
+      800,
+      850,
+      900
+     ],
+     "marks": [
+      819
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Question slide: removed the answers; visual is now number lines with matching tools."
+ },
+ {
+  "id": 9143,
+  "set": {
+   "concrete": [
+    "Use a desk number line for each number, from one hundred to the next.",
+    "Put a counter on each number.",
+    "Slide each counter to the nearer hundred."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      50,
+      100
+     ],
+     "marks": [
+      95
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 400,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      400,
+      450,
+      500
+     ],
+     "marks": [
+      450
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 900,
+     "to": 1000,
+     "step": 10,
+     "labels": [
+      900,
+      950,
+      1000
+     ],
+     "marks": [
+      909
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 3 number lines: 0 to 100, 400 to 500, 900 to 1,000.",
+    "Mark 95, 450 and 909.",
+    "Look at the halfway mark on each line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      50,
+      100
+     ],
+     "marks": [
+      95
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 400,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      400,
+      450,
+      500
+     ],
+     "marks": [
+      450
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 900,
+     "to": 1000,
+     "step": 10,
+     "labels": [
+      900,
+      950,
+      1000
+     ],
+     "marks": [
+      909
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Question slide: removed the answers; visual is now number lines with matching tools."
+ },
+ {
+  "id": 9144,
+  "set": {
+   "concrete": [
+    "Build the number with 6 ten rods and 3 cubes.",
+    "Put a counter on it on your desk number line, 0 to 100.",
+    "Look at halfway, 50. Slide the counter to the nearer hundred."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 100. Mark 50.",
+    "Mark your number on the line.",
+    "Look where it is next to 50."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      50,
+      100
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: steps and tool no longer show the number or its rounding."
+ },
+ {
+  "id": 9145,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 300 to 500.",
+    "Put a counter on 400.",
+    "Move a counter down to the smallest number that rounds to 400.",
+    "Move a counter up to the greatest number that rounds to 400."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 300,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      300,
+      400,
+      500
+     ],
+     "marks": [
+      400
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 300 to 500. Mark 400.",
+    "Mark the halfway point on each side of 400.",
+    "Shade the numbers that round to 400."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 300,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      300,
+      400,
+      500
+     ],
+     "marks": [
+      400
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: steps and tools no longer show 350 and 449."
+ },
+ {
+  "id": 9146,
+  "set": {
+   "concrete": [
+    "Put a counter on 40 on your desk number line, 0 to 100.",
+    "Look at halfway, 50.",
+    "Slide the counter to the nearer hundred."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: steps no longer give the answer."
+ },
+ {
+  "id": 9147,
+  "set": {
+   "concrete": [
+    "Make 8 cube sticks of 5 cubes.",
+    "Count in 5s: 5, 10, 15, 20, 25, 30, 35, 40."
+   ],
+   "visual": [
+    "Draw an 8 by 5 array of dots.",
+    "Count row by row."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "40 loose counters is too many; use cube sticks. Fixed 'a 8'."
+ },
+ {
+  "id": 9148,
+  "set": {
+   "concrete": [
+    "Put 2 play QR 1 bills on the table.",
+    "Exchange each bill for 100 dh in coins.",
+    "Count the coins: 200 dh."
+   ],
+   "visual": [
+    "Draw 2 bills. Write 100 dh under each.",
+    "Add: 100 + 100 = 200."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills, one action per line."
+ },
+ {
+  "id": 9154,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 2,000 to 3,000. A student walks to 2,400.",
+    "Put a counter on 2,400 on your desk number line, 2,000 to 3,000.",
+    "It is before halfway, 2,500. Slide it to 2,000.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to 2,400 on the number line on the slide.",
+    "Point to the red halfway mark, 2,500.",
+    "Look at the hundreds digit: 4. Less than 5 rounds down."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the number line; one action per line."
+ },
+ {
+  "id": 9155,
+  "set": {
+   "visual": [
+    "Point to 5,750 on the number line on the slide.",
+    "Point to the halfway mark, 5,500.",
+    "Look at the hundreds digit: 7. 5 or more rounds up."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it."
+ },
+ {
+  "id": 9157,
+  "set": {
+   "visual": [
+    "Point to 7,800 on the number line on the slide.",
+    "Point to the halfway mark, 7,500.",
+    "Look at the hundreds digit: 8. 5 or more rounds up."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it."
+ },
+ {
+  "id": 9161,
+  "set": {
+   "visual": [
+    "Point to 2,700 on the number line on the slide.",
+    "Point to the halfway mark, 2,500.",
+    "Look at the hundreds digit: 7. 5 or more rounds up."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it."
+ },
+ {
+  "id": 9162,
+  "set": {
+   "concrete": [
+    "Use a desk number line for each number, from one thousand to the next.",
+    "Put a counter on each number. Slide it to the nearer thousand.",
+    "3,500 is on halfway. Halfway rounds up: 4,000.",
+    "1,795 → 2,000. 4,591 → 5,000."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed the aside in brackets."
+ },
+ {
+  "id": 9164,
+  "set": {
+   "concrete": [
+    "Put a counter on 5,300 on your desk number line, 5,000 to 6,000.",
+    "Look at halfway, 5,500.",
+    "Slide the counter to the nearer thousand."
+   ],
+   "visual": [
+    "Draw the line in hundreds. Mark 5,000, 5,500 and 6,000.",
+    "Look at the hundreds digit: 3."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit question slide: steps no longer give the answer."
+ },
+ {
+  "id": 9165,
+  "set": {
+   "concrete": [
+    "Build 2,904 with place value counters: 2 thousands, 9 hundreds, 4 ones.",
+    "Nearest 10: look at the ones.",
+    "Nearest 100: look at the tens.",
+    "Nearest 1,000: look at the hundreds."
+   ],
+   "visual": [
+    "Draw 3 short number lines: in tens, in hundreds, in thousands.",
+    "Mark 2,904 on each line.",
+    "Find the nearer end on each line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit question slide: removed the answers; one action per line."
+ },
+ {
+  "id": 9166,
+  "set": {
+   "concrete": [
+    "Put a counter on 9,200 on your desk number line, 9,000 to 10,000.",
+    "Look at halfway, 9,500.",
+    "Slide the counter to the nearer thousand."
+   ],
+   "visual": [
+    "Point to 9,200 on the number line on the slide.",
+    "Point to the halfway mark, 9,500.",
+    "Look at the hundreds digit: 2."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: no answer given; the slide already shows the number line."
+ },
+ {
+  "id": 9167,
+  "set": {
+   "concrete": [
+    "Put a counter on 3,260 on your desk number line, 3,000 to 4,000.",
+    "Look at halfway, 3,500.",
+    "Slide the counter to the nearer thousand."
+   ],
+   "visual": [
+    "Point to the Hundreds column of the chart on the slide.",
+    "Count the 100 counters: 2.",
+    "0 to 4 hundreds: the thousand before. 5 to 9: the next thousand."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: no answer given; visual now uses the chart on the slide."
+ },
+ {
+  "id": 9168,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 8,000 to 10,000.",
+    "Put counters on the halfway marks, 8,500 and 9,500.",
+    "Put a counter on each number on the slide.",
+    "Find the counters between the 2 halfway marks."
+   ],
+   "visual": [
+    "Draw the line from 8,000 to 10,000. Mark 8,500 and 9,500.",
+    "Shade the part between 8,500 and 9,500.",
+    "Mark each number. Circle the numbers in the shading."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: steps no longer give the answer."
+ },
+ {
+  "id": 9169,
+  "set": {
+   "concrete": [
+    "Build 2,463 with place value counters: 2 thousands, 4 hundreds, 6 tens, 3 ones.",
+    "Nearest 10: look at the ones.",
+    "Nearest 100: look at the tens.",
+    "Nearest 1,000: look at the hundreds."
+   ],
+   "visual": [
+    "Draw 3 short number lines: in tens, in hundreds, in thousands.",
+    "Mark 2,463 on each line.",
+    "Find the nearer end on each line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: removed the answers; one action per line."
+ },
+ {
+  "id": 9170,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 2,000 to 4,000.",
+    "Put counters on the halfway marks, 2,500 and 3,500.",
+    "Put a counter on each number on the slide.",
+    "Find the numbers that round to 3,000."
+   ],
+   "visual": [
+    "Draw the line from 2,000 to 4,000. Mark 2,500 and 3,500.",
+    "Shade the numbers that round to 3,000.",
+    "Mark each number. Circle the numbers in the shading."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: steps no longer give the answer."
+ },
+ {
+  "id": 9171,
+  "set": {
+   "concrete": [
+    "Take a printed array: 9 rows of 6 dots.",
+    "Count in 6s: 6, 12, 18, 24, 30, 36, 42, 48, 54."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "54 loose counters is too many; use the printed array the tool shows."
+ },
+ {
+  "id": 9172,
+  "set": {
+   "visual": [
+    "Draw a strip of 10 equal parts. Shade 7.",
+    "Write 0.7 under it."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual named an O t chart but the tool is a tenths strip."
+ },
+ {
+  "id": 9173,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 12
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Step builds 12 ten rods; tool now shows 12 rods."
+ },
+ {
+  "id": 9174,
+  "set": {
+   "concrete": [
+    "Build 500 with 5 flats.",
+    "Break 1 flat into 10 rods. Break 1 rod into 10 cubes.",
+    "Take away 2 flats, 3 rods and 6 cubes.",
+    "Count what is left: 264."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Removed the aside in brackets; exchanges now fit 500 − 236."
+ },
+ {
+  "id": 9177,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "6.7",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool setup now uses the number string shape."
+ },
+ {
+  "id": 9178,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line, 6 to 7 in tenths. A student walks to 6.7.",
+    "Put a counter on 6.7 on your desk number line, 6 to 7.",
+    "It is past halfway, 6.5. Slide it to 7.",
+    "Move to the picture when you are ready."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 9179,
+  "set": {
+   "visual": [
+    "Point to 3.2 on the number line on the slide.",
+    "Point to the halfway mark, 3.5.",
+    "Look at the tenths digit: 2. Less than 5 rounds down."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it."
+ },
+ {
+  "id": 9180,
+  "set": {
+   "visual": [
+    "Point to 9.5 on the number line on the slide.",
+    "It is on the halfway mark.",
+    "Look at the tenths digit: 5. 5 or more rounds up."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it."
+ },
+ {
+  "id": 9181,
+  "set": {
+   "visual": [
+    "Point to the 2 empty boxes at the ends of the number line.",
+    "Write 7 and 8 in the boxes.",
+    "Point to 7.4. It is before 7.5, halfway."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the line with 2 empty end boxes."
+ },
+ {
+  "id": 9184,
+  "set": {
+   "visual": [
+    "Point to 2.4 on the number line on the slide.",
+    "Point to the halfway mark, 2.5.",
+    "Look at the tenths digit: 4. Less than 5 rounds down."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; point to it."
+ },
+ {
+  "id": 9187,
+  "set": {
+   "concrete": [
+    "Use a desk number line for each number.",
+    "Put a counter on 4.2. Slide it to the nearer whole number.",
+    "Put a counter on 13.7. Slide it to the nearer whole number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 4,
+     "to": 5,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      4,
+      4.5,
+      5
+     ],
+     "marks": [
+      4.2
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 13,
+     "to": 14,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      13,
+      13.5,
+      14
+     ],
+     "marks": [
+      13.7
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 4 to 5. Mark 4.2.",
+    "Draw a number line from 13 to 14. Mark 13.7.",
+    "Look at the halfway mark on each line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 4,
+     "to": 5,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      4,
+      4.5,
+      5
+     ],
+     "marks": [
+      4.2
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 13,
+     "to": 14,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      13,
+      13.5,
+      14
+     ],
+     "marks": [
+      13.7
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Exit question slide: removed the answers; visual is now number lines with matching tools."
+ },
+ {
+  "id": 9189,
+  "set": {
+   "concrete": [
+    "Put a counter on 15.8 on your desk number line, 15 to 16.",
+    "Look at halfway, 15.5.",
+    "Slide the counter to the nearer whole number."
+   ],
+   "visual": [
+    "Point to 15.8 on the number line on the slide.",
+    "Point to the blue halfway mark, 15.5.",
+    "Look at the tenths digit: 8."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: no answer given; the slide already shows the number line."
+ },
+ {
+  "id": 9190,
+  "set": {
+   "concrete": [
+    "Use a desk number line for each number.",
+    "Put a counter on 1.8. Slide it to the nearer whole number.",
+    "Put a counter on 4.2. Slide it to the nearer whole number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 1,
+     "to": 2,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      1,
+      1.5,
+      2
+     ],
+     "marks": [
+      1.8
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 4,
+     "to": 5,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      4,
+      4.5,
+      5
+     ],
+     "marks": [
+      4.2
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 1 to 2. Mark 1.8.",
+    "Draw a number line from 4 to 5. Mark 4.2.",
+    "Look at the halfway mark on each line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 1,
+     "to": 2,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      1,
+      1.5,
+      2
+     ],
+     "marks": [
+      1.8
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 4,
+     "to": 5,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      4,
+      4.5,
+      5
+     ],
+     "marks": [
+      4.2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Question slide: removed the answers; visual is now number lines with matching tools."
+ },
+ {
+  "id": 9191,
+  "set": {
+   "concrete": [
+    "Use a desk number line for each number.",
+    "Put a counter on 0.9. Slide it to the nearer whole number.",
+    "Put a counter on 99.8. Slide it to the nearer whole number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      0,
+      0.5,
+      1
+     ],
+     "marks": [
+      0.9
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 99,
+     "to": 100,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      99,
+      99.5,
+      100
+     ],
+     "marks": [
+      99.8
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 1. Mark 0.9.",
+    "Draw a number line from 99 to 100. Mark 99.8.",
+    "Look at the halfway mark on each line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      0,
+      0.5,
+      1
+     ],
+     "marks": [
+      0.9
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 99,
+     "to": 100,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      99,
+      99.5,
+      100
+     ],
+     "marks": [
+      99.8
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Question slide: removed the answers; visual is now number lines with matching tools."
+ },
+ {
+  "id": 9192,
+  "set": {
+   "concrete": [
+    "Make QR 3 and 60 dh with play money.",
+    "Put a counter on QR 3.60 on your desk number line, QR 3 to QR 4.",
+    "Look at halfway, QR 3.50.",
+    "Slide the counter to the nearer riyal."
+   ],
+   "visual": [
+    "Draw the line in dirhams: 300 to 400.",
+    "Mark 350 and 360.",
+    "Look at which side of 350 the 360 is."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: no answer given; removed the aside in brackets."
+ },
+ {
+  "id": 9193,
+  "set": {
+   "concrete": [
+    "Put a counter on 74 on your desk number line, 70 to 80.",
+    "Count the jumps back to 70: 4.",
+    "Count the jumps on to 80: 6.",
+    "Slide the counter to the nearer ten: 70."
+   ],
+   "visual": [
+    "Point to the number line on the slide: 70 to 80.",
+    "Find where 74 goes. Mark it.",
+    "Count the marks to each end: 4 and 6."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture",
+   "wording"
+  ],
+  "why": "Concrete now uses the desk number line the tool shows; the slide already shows the 70 to 80 line."
+ },
+ {
+  "id": 9194,
+  "set": {
+   "concrete": [
+    "Take a printed array: 7 rows of 8 dots.",
+    "Count in 8s: 8, 16, 24 ... 56."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "56 loose counters is too many; use the printed array the tool shows."
+ },
+ {
+  "id": 9195,
+  "set": {
+   "concrete": [
+    "Build 398 with base 10 blocks. It is close to 4 flats.",
+    "Build 205. It is close to 2 flats.",
+    "Count the flats: 4 and 2. About 600."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 398,
+     "b": 205,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Clear build actions; tool now loads both numbers."
+ },
+ {
+  "id": 9196,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 4,
+     "total": 8
+    },
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 4,
+     "total": 12
+    },
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 4,
+     "total": "?"
+    }
+   ],
+   "visual": [
+    "Point to the In and Out table on the slide.",
+    "Draw an arrow from each In number to its Out number.",
+    "Write × 4 on each arrow."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Concrete tool now shows the groups of 4 counters; the slide already shows the table."
+ },
+ {
+  "id": 9197,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 345,
+     "b": 200,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now adds 200 to 345, as the steps do."
+ },
+ {
+  "id": 9199,
+  "set": {
+   "concrete": [
+    "Put 3 ten rods in a row.",
+    "Put 4 more ten rods next to them.",
+    "Count in 10s: 70."
+   ],
+   "visual": [
+    "Point to the bar model on the slide: 30 and 40.",
+    "Point to the ? over both parts. It is the whole.",
+    "Write 70 for the whole."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Named the rods the tool shows; the slide already shows the bar model."
+ },
+ {
+  "id": 9200,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide: 268 and 245.",
+    "Point to the ? over the whole bar.",
+    "Add in columns: 268 + 245."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar model; point to it."
+ },
+ {
+  "id": 9201,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide. 520 is the whole.",
+    "Point to the part 185.",
+    "Point to the ? part. Subtract: 520 − 185."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar model; point to it."
+ },
+ {
+  "id": 9202,
+  "set": {
+   "visual": [
+    "Point to Amal's bar, 450, and Sara's bar, 280.",
+    "Point to the dashed gap with the ?.",
+    "Subtract: 450 − 280 = 170."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 2 bars; point to them."
+ },
+ {
+  "id": 9203,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide: 376 and 158.",
+    "Point to the ? over the whole bar.",
+    "Add in columns: 376 + 158."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar model; point to it."
+ },
+ {
+  "id": 9204,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide. 800 is the whole.",
+    "Point to the part 345. These are the brown chickens.",
+    "Point to the ? part. These are the white chickens: 800 − 345."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar model; point to it."
+ },
+ {
+  "id": 9205,
+  "set": {
+   "concrete": [
+    "Build 625 with base 10 blocks.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 390. Count what is left: 235."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 625,
+     "b": 390,
+     "op": "-",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the red rope bar, 625, and the blue rope bar, 390.",
+    "Point to the gap with the ?.",
+    "Subtract: 625 − 390 = 235."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture",
+   "wording"
+  ],
+  "why": "Paper strips were inexact and did not match the tool; the slide already shows the bars."
+ },
+ {
+  "id": 9206,
+  "set": {
+   "concrete": [
+    "Build 412 and 297 with base 10 blocks.",
+    "Round: 412 is about 4 flats. 297 is about 3 flats.",
+    "4 flats and 3 flats: about 700.",
+    "Compare 609 with 700."
+   ],
+   "visual": [
+    "Draw a number line from 400 to 800 in 100s.",
+    "Mark 609 and 709.",
+    "Circle the number near 700."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed the questions; each line is one action."
+ },
+ {
+  "id": 9207,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide: 135 and 242.",
+    "Point to the ? over the whole bar.",
+    "Add: 135 + 242."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar model; point to it."
+ },
+ {
+  "id": 9208,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide. 304 is the whole.",
+    "Point to the part 178.",
+    "Point to the ? part. Subtract: 304 − 178."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar model; point to it."
+ },
+ {
+  "id": 9209,
+  "set": {
+   "concrete": [
+    "Build 128 and 135 with base 10 blocks.",
+    "Put them together: 263 pens sold.",
+    "Build 450. Take away 263.",
+    "Count what is left: 187."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 128,
+     "b": 135,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 450,
+     "b": 263,
+     "op": "-",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide. 450 is the whole.",
+    "Point to the parts 128 and 135, the pens sold.",
+    "Point to the ? part. Add the sold pens, then subtract."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "picture"
+  ],
+  "why": "Tools now match each step; removed asides in brackets; the slide already shows the bar."
+ },
+ {
+  "id": 9210,
+  "set": {
+   "concrete": [
+    "Build 425 and 238 with base 10 blocks.",
+    "Put them together.",
+    "Exchange 10 ones for 1 ten.",
+    "Count the blocks."
+   ],
+   "visual": [
+    "Point to the bar on the slide: 425 and 238.",
+    "Point to the ? over the whole bar.",
+    "Add in columns."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      425,
+      238
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit question slide: no answer given; the slide already shows the bar."
+ },
+ {
+  "id": 9211,
+  "set": {
+   "concrete": [
+    "Build 760 with base 10 blocks.",
+    "Exchange 1 flat for 10 rods and 1 rod for 10 cubes.",
+    "Take away 385. Count what is left."
+   ],
+   "visual": [
+    "Point to the bar on the slide. 760 is the whole.",
+    "Point to the part 385. These are the adults.",
+    "Point to the ? part. These are the children."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 760,
+     "parts": [
+      385,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit question slide: no answer given; the slide already shows the bar."
+ },
+ {
+  "id": 9212,
+  "set": {
+   "concrete": [
+    "Build 690 with base 10 blocks.",
+    "Take away 250.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the bar on the slide. 690 is the whole.",
+    "Point to the part 250. These seats are full.",
+    "Point to the ? part. These seats are empty."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 690,
+     "parts": [
+      250,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: no answer given; the slide already shows the bar."
+ },
+ {
+  "id": 9213,
+  "set": {
+   "concrete": [
+    "Make Huda's train: 5 cube sticks of 10 and 6 cubes. 1 cube is 10 stickers.",
+    "Make Noor's train: 3 sticks and 4 cubes. Line them up.",
+    "Count the extra cubes. Each cube is 10 stickers."
+   ],
+   "visual": [
+    "Point to Huda's bar, 560, and Noor's bar, 340.",
+    "Point to the gap with the ?.",
+    "Subtract: 560 − 340."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Huda",
+       "value": 560
+      },
+      {
+       "label": "Noor",
+       "value": 340
+      }
+     ],
+     "diff": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: no answer given; the slide already shows the 2 bars."
+ },
+ {
+  "id": 9214,
+  "set": {
+   "concrete": [
+    "Build 837 with base 10 blocks on a place value mat.",
+    "Exchange 1 rod for 10 cubes. Take away 9 cubes.",
+    "Exchange 1 flat for 10 rods. Take away 5 rods.",
+    "Take away 6 flats. Count what is left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: removed the answer and the questions."
+ },
+ {
+  "id": 9215,
+  "set": {
+   "concrete": [
+    "Build 386 with base 10 blocks. This is Ali.",
+    "Build 386 again for Khalid. Add 147 more.",
+    "Count Khalid's blocks."
+   ],
+   "visual": [
+    "Point to Ali's bar: 386.",
+    "Point to the 147 part at the end.",
+    "Point to Khalid's bar with the ?. Add 386 and 147."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Khalid",
+       "value": "?"
+      },
+      {
+       "label": "Ali",
+       "value": 386
+      }
+     ],
+     "diff": 147
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: no answer given; removed brackets; the slide already shows the bars."
+ },
+ {
+  "id": 9216,
+  "set": {
+   "concrete": [
+    "Build 700 with 7 flats.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 3 flats and 5 rods. Count what is left.",
+    "Compare it with 455."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 700,
+     "b": 350,
+     "op": "-",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide. 703 is the whole.",
+    "Point to 348. Round it to 350.",
+    "Draw a number line from 300 to 500. Mark 455 and your estimate."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 300,
+     "to": 500,
+     "step": 50,
+     "labels": "all",
+     "marks": [
+      455
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: no answer given; tools use the rounded numbers; the slide already shows the bar."
+ },
+ {
+  "id": 9217,
+  "set": {
+   "concrete": [
+    "Take a printed array: 4 rows of 9 dots.",
+    "Count in 9s: 9, 18, 27, 36."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "36 loose counters is too many; use the printed array the tool shows."
+ },
+ {
+  "id": 9218,
+  "set": {
+   "concrete": [
+    "Build 345 and 230 with base 10 blocks.",
+    "Push the cubes together: 5 ones.",
+    "Push the rods together: 7 tens. Push the flats together: 5 hundreds.",
+    "Count: 575."
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw dots for 345 and 230 in the columns.",
+    "Count each column: 5 hundreds, 7 tens, 5 ones."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "345 + 230 needs no exchange, so the regroup steps were wrong."
+ },
+ {
+  "id": 9219,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 100
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "total": 100,
+     "groups": 10,
+     "each": 10,
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools now show a cm ruler and a bar of 10 parts of 10 cm, as the steps say."
+ },
+ {
+  "id": 9220,
+  "set": {
+   "concrete": [
+    "Take a printed array of 36 dots in 4 rows.",
+    "Count the dots in one row: 9."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Removed cups that are not in the problem."
+ },
+ {
+  "id": 9221,
+  "set": {
+   "concrete": [
+    "Exchange a QR 1 bill for 2 coins of 50 dh.",
+    "Take away 1 coin: 50 dh left."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 100,
+     "parts": [
+      50,
+      "?"
+     ],
+     "unit": "dh"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "US word bills; visual tool now shows the 100 dh bar."
+ },
+ {
+  "id": 9223,
+  "set": {
+   "concrete": [
+    "Lay 3 groups of QR 2 in play bills.",
+    "Count: 2, 4, 6. QR 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 2,
+     "total": "?"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 3,
+     "each": 2,
+     "total": "?",
+     "unit": "QR"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "US word bills; tools now use QR 2, as the steps do."
+ },
+ {
+  "id": 9224,
+  "set": {
+   "concrete": [
+    "Make each amount with play bills and coins.",
+    "Push them together. Add the riyals, then the dirhams.",
+    "Total: QR 5 and 40 dh."
+   ],
+   "visual": [
+    "Point to the bar on the slide: QR 2 and 40 dh, then QR 3.",
+    "Point to the empty box over both parts. It is the book.",
+    "Add in dirhams: 240 + 300 = 540 dh."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      240,
+      300
+     ],
+     "unit": "dh"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "US word bills; the slide already shows the bar; visual tool now matches the slide's bar."
+ },
+ {
+  "id": 9226,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to each jump: +30 dh, +QR 4, +45 dh.",
+    "Add the jumps: QR 4 and 75 dh."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line with the jumps; point to it."
+ },
+ {
+  "id": 9227,
+  "set": {
+   "concrete": [
+    "Make each amount with play bills and coins.",
+    "Push them together. Add the riyals, then the dirhams.",
+    "Exchange 100 dh for QR 1 if you can. Total: QR 7 and 25 dh."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills."
+ },
+ {
+  "id": 9228,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide: QR 15 and 50 dh.",
+    "Point to the 5 equal parts with ?.",
+    "Write 1,550 dh ÷ 5 = 310 dh in each part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar split into 5; point to it."
+ },
+ {
+  "id": 9229,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      10
+     ],
+     "price": "QR 6.75",
+     "grade": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool now opens play money, as the step says."
+ },
+ {
+  "id": 9231,
+  "set": {
+   "concrete": [
+    "Make each amount with play bills and coins.",
+    "Push them together. Add the riyals, then the dirhams.",
+    "Exchange 100 dh for QR 1 if you can. Total: QR 5 and 75 dh."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word bills."
+ },
+ {
+  "id": 9233,
+  "set": {
+   "concrete": [
+    "Make QR 3 and 70 dh with play money.",
+    "Add 30 dh to reach QR 4.",
+    "Add riyals to reach QR 8. Then add 45 dh.",
+    "Count all the money you added."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit question slide: steps no longer give the answer."
+ },
+ {
+  "id": 9234,
+  "set": {
+   "concrete": [
+    "Make each amount with play bills and coins.",
+    "Push them together. Add the riyals, then the dirhams.",
+    "Exchange 100 dh for QR 1 if you can. Count the total."
+   ],
+   "visual": [
+    "Draw a bar model: QR 1 and 50 dh + QR 1 and 50 dh + QR 4 and 25 dh.",
+    "Write each part in dirhams: 150, 150 and 425.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit question slide: no answer given; US word bills."
+ },
+ {
+  "id": 9235,
+  "set": {
+   "concrete": [
+    "Make QR 10 with play money.",
+    "Take away QR 6 and 40 dh. Exchange first.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      10
+     ],
+     "price": "QR 6.40",
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Draw a bar of 1,000 dh. One part is 640.",
+    "Find the missing part: 1,000 − 640."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: no answer given; concrete tool now opens play money."
+ },
+ {
+  "id": 9236,
+  "set": {
+   "concrete": [
+    "Make QR 1 and 25 dh 4 times with play money.",
+    "Add the riyals. Add the dirhams.",
+    "Exchange 100 dh for QR 1. Count the total."
+   ],
+   "visual": [
+    "Point to the 4 equal bars on the slide.",
+    "Each bar is QR 1 and 25 dh: 125 dh.",
+    "Find 4 × 125 dh."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: no answer given; the slide already shows the 4 bars."
+ },
+ {
+  "id": 9237,
+  "set": {
+   "concrete": [
+    "Make QR 6 and 50 dh with play money.",
+    "Share it into 2 equal piles.",
+    "Count one pile. Compare it with QR 3 and 50 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": "?",
+     "total": 650
+    }
+   ],
+   "visual": [
+    "Draw a bar of 650 dh split into 2 equal parts.",
+    "Find 650 ÷ 2. Compare it with QR 3 and 50 dh."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: no answer given; tool no longer holds the answer."
+ },
+ {
+  "id": 9238,
+  "set": {
+   "concrete": [
+    "Make 2 × QR 4 and 80 dh with play money. Count it.",
+    "Make QR 6 and 50 dh + QR 3 and 75 dh. Count it.",
+    "Make 3 × QR 3 and 20 dh. Count it.",
+    "Put a QR 10 bill next to each total. Compare."
+   ],
+   "visual": [
+    "Draw a number line from 900 to 1,100 dh. Mark 1,000.",
+    "Mark each total in dirhams on the line.",
+    "Circle the totals before 1,000."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 900,
+     "to": 1100,
+     "step": 10,
+     "labels": [
+      900,
+      1000,
+      1100
+     ],
+     "marks": [
+      1000
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Question slide: removed the totals; visual is now a picture step with a matching number line."
+ },
+ {
+  "id": 9239,
+  "set": {
+   "concrete": [
+    "Make QR 15 with play money.",
+    "Take away QR 4 and 75 dh two times.",
+    "Share the money left into 2 equal piles.",
+    "Count one pile."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      10,
+      5
+     ],
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Draw a bar of 1,500 dh.",
+    "Mark 2 parts of 475 dh and the part left.",
+    "Split the part left into 2 equal parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 1500,
+     "parts": [
+      475,
+      475,
+      "?"
+     ],
+     "unit": "dh"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: no answer given; tools no longer hold the answer."
+ },
+ {
+  "id": 9240,
+  "set": {
+   "concrete": [
+    "Build 72 with 7 rods and 2 cubes.",
+    "Break 1 rod into 10 cubes.",
+    "Take away 3 rods and 5 cubes.",
+    "Count what is left: 37."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Removed the aside in brackets; 72 has no hundreds."
+ },
+ {
+  "id": 9241,
+  "set": {
+   "visual": [
+    "Point to the 4 rows of blue dots on the slide.",
+    "Write 5 next to each row.",
+    "Add: 5, 10, 15, 20."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows 4 rows of 5 blue dots; point to them."
+ },
+ {
+  "id": 9242,
+  "set": {
+   "concrete": [
+    "Lay a play QR 1 bill, then a 50 dh coin and a 10 dh coin.",
+    "Count on: 50, 60 dh."
+   ],
+   "visual": [
+    "Point to the QR 1 bill on the slide.",
+    "Point to the 50 dh coin and the 10 dh coin.",
+    "Write QR 1 and 60 dh."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "US word bill; the slide already shows the bill and coins."
+ },
+ {
+  "id": 9243,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the hour hand, just past 8.",
+    "Point to the minute hand on 3: 15 minutes. Write 8:15."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "The slide already shows the clock; removed the aside in brackets."
+ },
+ {
+  "id": 9244,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the hour hand, just past 8.",
+    "Point to the minute hand on 3: 15 minutes. Write 8:15."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the clock; point to it."
+ },
+ {
+  "id": 9245,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide: 3 and 2 sixths.",
+    "Write 3 in one empty circle.",
+    "Write 2 sixths in the other circle."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the part-whole model; point to it."
+ },
+ {
+  "id": 9248,
+  "set": {
+   "visual": [
+    "Point to the 3 whole bars and the bar with 3 fourths shaded.",
+    "Point to the 2 crossed out bars.",
+    "Point to what is left: 1 whole and 3 fourths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bars with 2 crossed out; point to them."
+ },
+ {
+  "id": 9249,
+  "set": {
+   "concrete": [
+    "Make 1 and 9 tenths with printed tenths strips.",
+    "Take away 3 tenths from the 9 tenths.",
+    "What is left: 1 and 6 tenths."
+   ],
+   "visual": [
+    "Point to the 2 bars on the slide.",
+    "Point to the 3 crossed out tenths.",
+    "The whole bar does not change."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Printed tenths strips, not folding; the slide already shows the bars."
+ },
+ {
+  "id": 9250,
+  "set": {
+   "concrete": [
+    "Make 1 and 1 fourth with printed fourths strips.",
+    "There is only 1 fourth. Break the whole into 4 fourths: now 5 fourths.",
+    "Take away 3 fourths: 2 fourths left."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Fixed '1 quarters' and used fourths; one action per line."
+ },
+ {
+  "id": 9251,
+  "set": {
+   "visual": [
+    "Point to the 2 whole bars and the bar with 2 fifths shaded.",
+    "Point to the crossed out bar.",
+    "Point to what is left: 1 whole and 2 fifths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bars with 1 crossed out; point to them."
+ },
+ {
+  "id": 9252,
+  "set": {
+   "concrete": [
+    "Make 1 and 5 sevenths with printed sevenths strips.",
+    "Take away 3 sevenths from the 5 sevenths.",
+    "What is left: 1 and 2 sevenths."
+   ],
+   "visual": [
+    "Point to the 2 bars on the slide.",
+    "Point to the 3 crossed out sevenths.",
+    "The whole bar does not change."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Printed sevenths strips, not folding; the slide already shows the bars."
+ },
+ {
+  "id": 9254,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 3 to 5 in sixths. A student walks to 4 and 2 sixths.",
+    "Put a counter on 4 and 2 sixths on your desk number line.",
+    "Move it back 2 sixths to 4, then 3 more sixths: 3 and 3 sixths.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Count the first 2 jumps back: they reach 4.",
+    "Count 3 more jumps back: 5 sixths in all."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture"
+  ],
+  "why": "Floor line now names where the student walks; the slide already shows the jumps."
+ },
+ {
+  "id": 9255,
+  "set": {
+   "concrete": [
+    "Make 4 and 1 third with 4 whole strips and 1 third piece.",
+    "Take away 2 whole strips.",
+    "What is left: 2 and 1 third."
+   ],
+   "visual": [
+    "Point to the 4 whole bars and the bar with 1 third shaded.",
+    "Point to the 2 crossed out bars.",
+    "Point to what is left: 2 wholes and 1 third."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the bars with 2 crossed out; fixed '1 more parts'."
+ },
+ {
+  "id": 9256,
+  "set": {
+   "visual": [
+    "Point to the 2 whole bars and the bar with 5 eighths shaded.",
+    "Point to the 2 crossed out bars.",
+    "Point to what is left: 5 eighths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bars with 2 crossed out; point to them."
+ },
+ {
+  "id": 9257,
+  "set": {
+   "concrete": [
+    "Make 3 and 5 sevenths with printed sevenths strips.",
+    "Take away 2 sevenths.",
+    "Make 9 and 4 ninths with printed ninths strips.",
+    "Take away 5 whole strips."
+   ],
+   "visual": [
+    "Draw 3 whole bars and a bar with 5 sevenths. Cross out 2 sevenths.",
+    "Draw 9 whole bars and a bar with 4 ninths. Cross out 5 whole bars."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Printed strips for sevenths and ninths; one action per line; no question."
+ },
+ {
+  "id": 9258,
+  "set": {
+   "concrete": [
+    "Make 2 and 2 ninths with printed ninths strips.",
+    "There are only 2 ninths. Break 1 whole into 9 ninths: now 1 whole and 11 ninths.",
+    "Take away 7: 1 and 4 ninths."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide: 7 ninths is 2 ninths and the empty part.",
+    "Draw a number line in ninths. Start at 2 and 2 ninths.",
+    "Jump back 2 to 2, then 5 more."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Printed ninths strips, not folding; visual now uses the slide's part-whole model."
+ },
+ {
+  "id": 9259,
+  "set": {
+   "concrete": [
+    "Make 4 and 5 sixths with sixths strips.",
+    "Take away 3 whole strips. Count what is left.",
+    "Make 4 and 5 sixths again.",
+    "Take away 3 sixths. Count what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit question slide: steps no longer give the answers."
+ },
+ {
+  "id": 9260,
+  "set": {
+   "concrete": [
+    "Make 2 and 7 eighths with eighths strips.",
+    "Take away 4 eighths from the 7 eighths.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the 2 whole bars and the bar with 7 eighths shaded.",
+    "Point to the 4 crossed out eighths.",
+    "The whole bars do not change."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: no answer given; the slide already shows the bars crossed out."
+ },
+ {
+  "id": 9261,
+  "set": {
+   "concrete": [
+    "Make 2 and 3 eighths with eighths strips.",
+    "There are only 3 eighths. Break 1 whole into 8 eighths.",
+    "Take away 6 eighths. Count what is left."
+   ],
+   "visual": [
+    "Point to the bars on the slide: 2 and 3 eighths.",
+    "Cross out the 3 shaded eighths in the last bar.",
+    "Cross out 3 more eighths in the bar above."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: no answer given; visual now uses the slide's bars."
+ },
+ {
+  "id": 9262,
+  "set": {
+   "concrete": [
+    "Make 4 and 2 fifths with printed fifths strips.",
+    "There are only 2 fifths. Break 1 whole into 5 fifths.",
+    "Take away 4 fifths. Count what is left."
+   ],
+   "visual": [
+    "Point to the bars on the slide: 4 and 2 fifths.",
+    "Cross out the 2 shaded fifths in the last bar.",
+    "Cross out 2 more fifths in the bar above."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Question slide: no answer given; printed fifths strips; visual uses the slide's bars."
+ },
+ {
+  "id": 9263,
+  "set": {
+   "concrete": [
+    "Put a counter on 3 and 8 sixteenths on your desk number line.",
+    "Move it back to 3. Count the jumps.",
+    "Move it back to 2 and 15 sixteenths. Count the jumps.",
+    "Add the jumps."
+   ],
+   "visual": [
+    "Draw the line. Mark 3 and 8 sixteenths and 2 and 15 sixteenths.",
+    "Count the jumps between them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: steps no longer give the missing fraction."
+ },
+ {
+  "id": 9264,
+  "set": {
+   "concrete": [
+    "Make 2 and 3 fifths with printed fifths strips.",
+    "There are only 3 fifths. Break 1 whole into 5 fifths.",
+    "Take away 4 fifths. Count what is left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: no answer given; printed fifths strips."
+ }
+]

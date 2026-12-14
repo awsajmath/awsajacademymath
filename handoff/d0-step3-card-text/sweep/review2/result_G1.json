@@ -1,0 +1,486 @@
+[
+ {
+  "id": 456,
+  "slug": "g1-compare-mass",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 2542,
+  "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+  "slide": 7,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 2857,
+  "slug": "g1-use-arrays",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the hidden Check answer 15",
+   "picture": "visual is a number line, the lesson is arrays; no picture on the slide for this box",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Slide 4 is a Check question slide with the answer hidden, and the concrete step counts '5, 10, 15', which gives the answer away.",
+  "suggested": {
+   "concrete": [
+    "Make 3 towers of 5 cubes.",
+    "Touch each tower. Count in 5s."
+   ],
+   "visual": [
+    "Draw 3 rows of 5 dots.",
+    "Count the rows in 5s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      5,
+      5
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": 297,
+  "slug": "g1-block-diagrams",
+  "slide": 22,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the hidden answer: the gap 4",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Extra Practice slide hides the answer, but both lists end with ': 4', which gives away that Tiny is wrong (chart and tools do match: yellow 11, orange 9, red 5, blue 9).",
+  "suggested": {
+   "concrete": [
+    "Build a tower of 9 cubes for orange.",
+    "Build a tower of 5 cubes for red.",
+    "Stand them side by side on the table.",
+    "Count the cubes above the shorter tower."
+   ],
+   "visual": [
+    "Point to the top of red on the block diagram.",
+    "Draw a line across from the top of red.",
+    "Count the orange blocks above the line."
+   ],
+   "concrete_tool": "keep",
+   "visual_tool": "keep"
+  }
+ },
+ {
+  "id": 2821,
+  "slug": "g1-unit-fractions",
+  "slide": 14,
+  "verdict": "fail",
+  "checks": {
+   "math": "'Write 1 over 4' gives the You Do answer",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "partition tools open already cut in 4 with 1 shaded (the finished answer); the concrete step is paper folding, so paperfold fits",
+   "wording": "ok"
+  },
+  "problem": "You Do question slide: the visual ends 'Write 1 over 4' and both tools open the finished answer, so the fraction is given away.",
+  "suggested": {
+   "concrete": [
+    "Fold a paper square in half.",
+    "Fold it in half again.",
+    "Open it. Count the equal parts.",
+    "Shade 1 part."
+   ],
+   "visual": [
+    "Draw a square.",
+    "Draw 1 line down the middle.",
+    "Draw 1 line across the middle.",
+    "Shade 1 part.",
+    "Write the fraction."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "folds": [
+      "half",
+      "half"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4
+    }
+   ]
+  }
+ },
+ {
+  "id": 679,
+  "slug": "g1-count-in-3s",
+  "slide": 21,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 999,
+  "slug": "g1-divide-by-10",
+  "slide": 10,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "the slide already shows the 9 jumps drawn; 'Draw jumps of 10 to 90' should be trace or point",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The number line on the slide already has every jump of 10 drawn, so the visual should have students trace them, not draw them.",
+  "suggested": {
+   "visual": [
+    "Point to 0 on the number line.",
+    "Trace each jump of 10 to 90.",
+    "Count the jumps."
+   ]
+  }
+ },
+ {
+  "id": 318,
+  "slug": "g1-bonds-to-10",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 885,
+  "slug": "g1-count-vertices-on-2d-shapes",
+  "slide": 11,
+  "verdict": "fail",
+  "checks": {
+   "math": "correct (5 + 5 = 10) but shown on Extra Practice slide 16 where the answer is hidden",
+   "picture": "ok",
+   "pedagogy": "building a star from 10 straws is hard for Grade 1; a printed star is easier",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "partwhole opens whole 10 with parts 5 and 5: the hidden answer on slide 16",
+   "wording": "ok"
+  },
+  "problem": "The card also shows on slide 16, the same star as an Extra Practice question with a hidden answer, and it states 5, 5 more and '10 is 5 and 5' with a part-whole tool loaded with 10.",
+  "suggested": {
+   "concrete": [
+    "Put a counter on each outside point of a printed star.",
+    "Put a counter on each inside corner.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to the red circles on the points.",
+    "Circle each inside corner.",
+    "Count all the circles."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 10,
+     "rows": 5
+    }
+   ],
+   "visual_tool": null,
+   "note": "or give slide 16 its own card without the numbers and keep this one for We Do slide 11"
+  }
+ },
+ {
+  "id": 648,
+  "slug": "g1-count-in-2s-5s-and-10s",
+  "slide": 16,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the hidden You Do answer (15, 20)",
+   "picture": "visual ignores the 4 plates of 5 shown on the slide",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "equalgroups shows total 20 and the number line labels the landings: both show the answer",
+   "wording": "ok"
+  },
+  "problem": "You Do question slide hides 'Answer: 15, 20', but the concrete step lists '5, 10, 15, 20' and the equal groups tool shows total 20.",
+  "suggested": {
+   "concrete": [
+    "Put out 4 plates.",
+    "Put 5 counters on each plate.",
+    "Touch each plate. Count in 5s."
+   ],
+   "visual": [
+    "Point to each plate in the picture.",
+    "Count in 5s.",
+    "Write the number under each plate."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 5,
+     "total": "?",
+     "answer": 20
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": 979,
+  "slug": "g1-describe-turns",
+  "slide": 11,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "visual never uses the slide picture (Before pencil, clockwise arrow, After box) or the task of drawing the pencil after",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "fractioncircles (quarter shaded) only loosely matches a turn",
+   "wording": "ok"
+  },
+  "problem": "The visual list draws a separate circle diagram and never points to the slide's Before pencil or has students draw the pencil in the After box.",
+  "suggested": {
+   "visual": [
+    "Point to the Before pencil. It points up.",
+    "Point to the orange arrow. It shows clockwise.",
+    "Draw the pencil in the After box. It points right."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise"
+    }
+   ]
+  }
+ },
+ {
+  "id": 28,
+  "slug": "g1-10s-and-1s-on-the-number-line-to-100",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the hidden Check answer 70 in both lists",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'10, 20 ... 70' uses an ellipsis; 'and on' is unclear"
+  },
+  "problem": "Slide 4 is a Check question slide and the card says '7 rods is 70' and 'Read the mark under the arrow: 70', giving the answer away.",
+  "suggested": {
+   "concrete": [
+    "Lay 10 rods in a row.",
+    "Each rod is 10. Count in 10s along the rods.",
+    "Stop at the rod under the arrow."
+   ],
+   "visual": [
+    "Point to 0, 50 and 100 on the line.",
+    "Count in 10s along the marks.",
+    "Stop at the arrow. Write the number."
+   ],
+   "concrete_tool": "keep",
+   "visual_tool": "keep"
+  }
+ },
+ {
+  "id": 1853,
+  "slug": "g1-measure-in-litres",
+  "slide": 17,
+  "verdict": "minor",
+  "checks": {
+   "math": "'2, 4, 6' and '3rd cube' give the You Do position away",
+   "picture": "ok",
+   "pedagogy": "cube tower stands in for the real measure; capacity should use a real jug and bucket",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Concrete uses a cube tower in place of real liquid measure and counts to the answer position; the visual is fine and matches the labeled bucket.",
+  "suggested": {
+   "concrete": [
+    "Fill a 2 L jug with water.",
+    "Pour it into a bucket. Say 2 L.",
+    "Pour again each time. Count in 2s.",
+    "Stop when you say 6."
+   ],
+   "visual": "keep",
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "value": 0,
+     "max": 10,
+     "step": 2,
+     "unit": "L"
+    }
+   ]
+  }
+ },
+ {
+  "id": 1180,
+  "slug": "g1-estimate-numbers-on-a-number-line",
+  "slide": 10,
+  "verdict": "fail",
+  "checks": {
+   "math": "correct, but the card also shows on Extra Practice slide 28 where the answer is hidden",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The card also shows on slide 28, the same problem as an Extra Practice question, and it says 'closer to 30. It is about 28', which gives the hidden answer away there (it fits We Do slide 10 well).",
+  "suggested": {
+   "concrete": [
+    "Put a printed 0 to 100 number line on your desk.",
+    "Put a counter on 20 and a counter on 30.",
+    "Put a red counter halfway, on 25.",
+    "Look at the slide arrow. Is it before or past the red counter."
+   ],
+   "visual": [
+    "Point to the arrow on the slide.",
+    "Point to the 10 on each side of it: 20 and 30.",
+    "Put a finger halfway, at 25.",
+    "See which 10 the arrow is closer to."
+   ],
+   "note": "or keep the current card for slide 10 and use this answer-free version on slide 28; reword line 4 as a statement if questions are not wanted"
+  }
+ },
+ {
+  "id": 2775,
+  "slug": "g1-the-5-times-table",
+  "slide": 15,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "visual is vague: no line to draw or point to, no numbers",
+   "pedagogy": "5 x 0 is not covered; steps do not say which problem each belongs to",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "no tool; a number line in 5s would fit",
+   "wording": "ok"
+  },
+  "problem": "No answers are given away, but the steps do not name the problems, 5 x 0 is skipped and the visual is one vague line with no tool.",
+  "suggested": {
+   "concrete": [
+    "For 11 × 5: make 11 towers of 5 cubes. Count in 5s.",
+    "For 35: make towers of 5. Count in 5s to 35. Count the towers.",
+    "For 10: count towers in 5s to 10. Count the towers.",
+    "For 5 × 0: put out 0 towers. Count the cubes."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 60 in 5s.",
+    "Draw jumps of 5 for each problem.",
+    "Count the jumps."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 60,
+     "step": 5,
+     "labels": "all"
+    }
+   ]
+  }
+ }
+]

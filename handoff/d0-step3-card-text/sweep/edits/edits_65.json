@@ -1,0 +1,2354 @@
+[
+ {
+  "id": 9409,
+  "set": {
+   "concrete": [
+    "Build 36 and 47 with base 10 blocks: rods and cubes.",
+    "Push the ones together. Trade 10 ones for 1 ten.",
+    "Count: 83."
+   ],
+   "visual": [
+    "Draw a place value chart. Draw dots for 36 and 47.",
+    "Circle 10 dots in the ones column. Draw 1 dot in the tens column.",
+    "Read: 83."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle and a question removed."
+ },
+ {
+  "id": 9410,
+  "set": {
+   "concrete": [
+    "Set a real clock to 3:45.",
+    "Count the minute marks in 5s from 12 to 9: 45."
+   ],
+   "visual": [
+    "Look at the clock in box 2.",
+    "Trace the minute hand path from 12 to 9: 3 quarters of the way round.",
+    "The hour hand is between 3 and 4: 3:45."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows the clock, so point to it; no bracket aside."
+ },
+ {
+  "id": 9411,
+  "set": {
+   "visual": [
+    "Point to the 3 coins: 50 dh, 25 dh and 10 dh.",
+    "Draw jumps on a number line: +50, +25, +10.",
+    "Land on 85 dh."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 90,
+     "step": 10,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       50,
+       "+50"
+      ],
+      [
+       50,
+       75,
+       "+25"
+      ],
+      [
+       75,
+       85,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the coins; visual now names the number line the tool opens."
+ },
+ {
+  "id": 9412,
+  "set": {
+   "visual": [
+    "Point to the array of blue dots in box 4.",
+    "Point to each of the 4 rows: 5 dots.",
+    "Write 4 × 5 = 20."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the array, so point to it."
+ },
+ {
+  "id": 9413,
+  "set": {
+   "visual": [
+    "Look at the clock in box 2.",
+    "Trace the minute hand path from 12 to 9: 3 quarters of the way round.",
+    "The hour hand is between 3 and 4: 3:45."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the clock, so point to it."
+ },
+ {
+  "id": 9414,
+  "set": {
+   "visual": [
+    "Point to the bar in problem 5.",
+    "Count all the parts: 8. Count the blue parts: 4.",
+    "Write 4 eighths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the bar, so point to it."
+ },
+ {
+  "id": 9415,
+  "set": {
+   "visual": [
+    "Point to the bar in problem 6.",
+    "Put a finger on each white part: 2.",
+    "2 out of 5: 2 fifths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the bar, so point to it."
+ },
+ {
+  "id": 9416,
+  "set": {
+   "visual": [
+    "Point to the part-whole model in problem 7.",
+    "Point to 4 eighths and 3 eighths.",
+    "8 eighths − 4 eighths − 3 eighths = 1 eighth."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the part-whole model, so point to it."
+ },
+ {
+  "id": 9417,
+  "set": {
+   "concrete": [
+    "Put 10 counters. They are the flowers.",
+    "Turn 3 counters to red. They are the blue flowers.",
+    "3 of the 10 are blue: 3 tenths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 10,
+     "color": "yellow",
+     "rows": 5
+    }
+   ],
+   "visual": [
+    "Point to the 10 flowers.",
+    "Point to the 3 blue flowers.",
+    "Write 3 tenths."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "flower",
+       "n": 3,
+       "color": "blue"
+      },
+      {
+       "kind": "flower",
+       "n": 7,
+       "color": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Story objects become counters; slide shows the flowers."
+ },
+ {
+  "id": 9418,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the 10 equal parts.",
+    "Point to the 1 yellow part. Write 1 on top, 10 under."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the bar, so point to it."
+ },
+ {
+  "id": 9419,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 1. A student walks to 3 tenths.",
+    "Move a counter on your desk number line, 1 tenth at a time, to 1.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to each mark and say the tenths.",
+    "Write 3 tenths, 6 tenths and 9 tenths in the boxes."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture"
+  ],
+  "why": "Floor line uses the set form; slide shows the line."
+ },
+ {
+  "id": 9420,
+  "set": {
+   "visual": [
+    "Point to pictures A, B, C and D.",
+    "Count the parts in each picture.",
+    "Check that the parts are equal.",
+    "Circle the pictures with 10 equal parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 10,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool now shows equal and unequal tenths; question removed."
+ },
+ {
+  "id": 9421,
+  "set": {
+   "visual": [
+    "Point to ten frame A. Count the counters: 5.",
+    "Point to ten frame B. Count the counters: 5.",
+    "Same number, different places: 5 tenths."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows both ten frames; tool now a ten frame."
+ },
+ {
+  "id": 9422,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the 4 yellow parts and the 6 white parts.",
+    "Write 4 tenths and 6 tenths. 4 + 6 = 10."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the bar, so point to it."
+ },
+ {
+  "id": 9423,
+  "set": {
+   "concrete": [
+    "Put 10 counters. They are Jack's straws.",
+    "Take away 5 for Mo. Take away 2 for Max.",
+    "Count what is left: 3 out of 10 is 3 tenths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 10,
+     "color": "yellow",
+     "rows": 5
+    }
+   ],
+   "visual": [
+    "Point to the 10 straws on the slide.",
+    "Draw a bar of 10 parts. Cross out 5 and 2.",
+    "3 parts are left."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "Story objects become counters; tool now counters."
+ },
+ {
+  "id": 9424,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count all the parts: 10. Count the yellow parts: 8.",
+    "Write 8 on top, 10 under."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the bar, so point to it."
+ },
+ {
+  "id": 9425,
+  "set": {
+   "visual": [
+    "Point to the ten frame on the slide.",
+    "Count the counters: 6.",
+    "Write 6 tenths."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 6
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the ten frame; tool now a ten frame."
+ },
+ {
+  "id": 9426,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide. Count the 10 parts.",
+    "Color 3 parts.",
+    "Count: 3 out of 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 10,
+     "shaded": "?",
+     "bars": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the bar; removed a setup key fractionbar does not have."
+ },
+ {
+  "id": 9428,
+  "set": {
+   "concrete": [
+    "Put 10 counters. They are Kim's pencils.",
+    "Take away 4 for Sam. Take away 1 for Eva.",
+    "Count what is left: 5 out of 10 is 5 tenths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 10,
+     "color": "yellow",
+     "rows": 5
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Story objects become counters; tool now counters."
+ },
+ {
+  "id": 9429,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade the same parts as the bar on the slide.",
+    "Count the shaded parts. Count the white parts."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the yellow parts. Count the white parts.",
+    "Write each as tenths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit answer hidden; slide shows the bar."
+ },
+ {
+  "id": 9430,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 0 to 1 in tenths.",
+    "Put a counter on 0. Count the jumps to each arrow."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "den": 10,
+     "marks": [
+      {
+       "at": "4/10",
+       "show": "?",
+       "answer": "4/10"
+      },
+      {
+       "at": "8/10",
+       "show": "?",
+       "answer": "8/10"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Count the marks from 0 to each arrow.",
+    "Write the tenths in each box."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "den": 10,
+     "marks": [
+      {
+       "at": "4/10",
+       "show": "?",
+       "answer": "4/10"
+      },
+      {
+       "at": "8/10",
+       "show": "?",
+       "answer": "8/10"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "No answer given; slide shows the line; marks use built keys."
+ },
+ {
+  "id": 9431,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip. Shade 4 parts.",
+    "Lay it next to each picture.",
+    "Keep only the pictures with 10 equal parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      10
+     ],
+     "shade": {
+      "10": 4
+     }
+    }
+   ],
+   "visual": [
+    "Point to pictures A, B and C.",
+    "Check that the 10 parts are equal.",
+    "Circle the pictures that show 4 tenths."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 10,
+     "shade": 4,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "No folding into 10; tool shows equal and unequal parts."
+ },
+ {
+  "id": 9432,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip. Shade 2, then 5 in another color.",
+    "Count the white parts."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to 2 tenths and 5 tenths.",
+    "Find what makes 10 tenths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "No answer on a question slide; slide shows the model."
+ },
+ {
+  "id": 9433,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 0 to 1 in tenths.",
+    "Put a counter on 8 tenths. Move it 1 tenth, then 1 more."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 1 with 10 jumps.",
+    "Point to 8 tenths and 9 tenths.",
+    "Find the next mark."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the answer on a question slide."
+ },
+ {
+  "id": 9434,
+  "set": {
+   "concrete": [
+    "Take a printed array: 7 rows of 8 dots.",
+    "Count in 8s, row by row: 8, 16, 24, 32, 40, 48, 56."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "56 loose counters is too many; use a printed array."
+ },
+ {
+  "id": 9436,
+  "set": {
+   "concrete": [
+    "Turn the minute hand of a real clock all the way around.",
+    "Count in 5s on each number: 60."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US wording."
+ },
+ {
+  "id": 9437,
+  "set": {
+   "concrete": [
+    "Build 504 with base 10 blocks: flats, rods and cubes.",
+    "Break 1 hundred into 10 tens. Break 1 ten into 10 ones.",
+    "Take away 238. Count what is left: 266."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside removed; both exchanges named."
+ },
+ {
+  "id": 9441,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 0 to 1, in tenths.",
+    "Move a counter on in tenths from 0, one jump for each mark.",
+    "Write the number at each empty mark: 0.3, 0.6, 0.8."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 0 and 1 at the ends.",
+    "Count the 10 equal jumps. Each one is 0.1."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture"
+  ],
+  "why": "Not the first number-line card, so no floor walk; slide shows the line."
+ },
+ {
+  "id": 9442,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 4 and 5 at the ends.",
+    "Count the 10 equal jumps. Each one is 0.1."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the line, so point to it."
+ },
+ {
+  "id": 9443,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Count the 5 equal jumps from 0 to 1.",
+    "Split 10 tenths into 5 equal jumps: 2 tenths each."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the line, so point to it."
+ },
+ {
+  "id": 9444,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Count the jumps from 2 to the red arrow: 4.",
+    "Each jump is 0.1: 2.4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the line and arrow, so point to them."
+ },
+ {
+  "id": 9445,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 1.5 and 2.5 at the ends.",
+    "Count the 10 equal jumps. Each one is 0.1."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the line, so point to it."
+ },
+ {
+  "id": 9447,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 0 and 1 at the ends.",
+    "Count the 10 equal jumps. Each one is 0.1."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the line, so point to it."
+ },
+ {
+  "id": 9448,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 0.5.",
+    "Count the jumps from 0.5 to the red arrow: 2. Each is 0.1."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the line and arrow, so point to them."
+ },
+ {
+  "id": 9449,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Count the 5 equal jumps from 0 to 1.5.",
+    "Split 15 tenths into 5 equal jumps: 3 tenths each."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the line, so point to it."
+ },
+ {
+  "id": 9450,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 2 to 3, in tenths.",
+    "Put a finger on 2 and a finger on 3. Find the mark halfway.",
+    "Halfway from 2 to 3 is 2.5."
+   ],
+   "visual": [
+    "Point to the red mark on the slide line.",
+    "Count the jumps from 2 to the red mark: 5.",
+    "5 tenths after 2: 2.5."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Step now names the number line the tool opens; slide shows the red mark."
+ },
+ {
+  "id": 9451,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 1 to 2, in tenths.",
+    "Move a counter on in tenths from 1, one jump for each mark.",
+    "Write the number at each empty mark."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 1,
+     "to": 2,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 1.3,
+       "show": "?"
+      },
+      {
+       "at": 1.4,
+       "show": "?"
+      },
+      {
+       "at": 1.5,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 1 and 2 at the ends.",
+    "Count the 10 equal jumps. Each one is 0.1."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 1,
+     "to": 2,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 1.3,
+       "show": "?"
+      },
+      {
+       "at": 1.4,
+       "show": "?"
+      },
+      {
+       "at": 1.5,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit answer hidden; tool marks now ask; slide shows the line."
+ },
+ {
+  "id": 9452,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 6 to 7, in tenths.",
+    "Move a counter on in tenths from 6, one jump for each mark.",
+    "Write the number at each empty mark."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 6 and 7 at the ends.",
+    "Count the 10 equal jumps. Each one is 0.1."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "No answer on a question slide; slide shows the line."
+ },
+ {
+  "id": 9453,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 1 to 4. Put counters on 2 and 3.",
+    "Find each number on the line.",
+    "Check if it is between the 2 counters."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question removed."
+ },
+ {
+  "id": 9454,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 1 to 2, in tenths.",
+    "Move a counter on in tenths from 1, one jump for each mark.",
+    "Stop at 1.6."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 1 and 2 at the ends.",
+    "Count the 10 equal jumps. Each one is 0.1."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Do not give the mark; slide shows the line."
+ },
+ {
+  "id": 9455,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 0 and 1 at the ends.",
+    "Count the 10 equal jumps. Each one is 0.1."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the line, so point to it."
+ },
+ {
+  "id": 9456,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 4 to 5, in tenths.",
+    "Count the tenths from 4 to 5: 10.",
+    "Share the 10 tenths into 5 equal jumps. Move a counter jump by jump."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 4,
+     "to": 5,
+     "step": 0.2,
+     "decimals": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 4.4,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Count the 5 equal jumps from 4 to 5.",
+    "Point to the box on the 2nd mark."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 4,
+     "to": 5,
+     "step": 0.2,
+     "decimals": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 4.4,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "No answer on a question slide; tool mark now asks."
+ },
+ {
+  "id": 9457,
+  "set": {
+   "concrete": [
+    "Take a printed array: 7 rows of 6 dots.",
+    "Count in 6s, row by row: 6, 12, 18, 24, 30, 36, 42."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "42 loose counters is too many; use a printed array."
+ },
+ {
+  "id": 9459,
+  "set": {
+   "concrete": [
+    "Build 462 and 375 with base 10 blocks: flats, rods and cubes.",
+    "Push the ones together: 7 ones.",
+    "Push the tens together: 13 tens. Trade 10 tens for 1 hundred.",
+    "Count: 837."
+   ],
+   "visual": [
+    "Draw a place value chart. Draw dots for 462 and 375.",
+    "Circle 10 dots in the tens column. Draw 1 dot in the hundreds column.",
+    "Read: 837."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "The exchange is in the tens, not the ones; Circle wording."
+ },
+ {
+  "id": 9460,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Point to the rectangle in box 4.",
+    "Point to the 8 cm side and the 3 cm side.",
+    "Write 8, 3, 8, 3 around the sides. Add: 22 cm."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the rectangle; geoboard and grid tools did not match straws or the picture."
+ },
+ {
+  "id": 9462,
+  "set": {
+   "visual": [
+    "Draw 10 dots in the ones. Circle them. Draw 1 dot in the tens.",
+    "10 ones = 1 ten."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle."
+ },
+ {
+  "id": 9464,
+  "set": {
+   "visual": [
+    "Point to the 2 charts.",
+    "Point to the 4 tens and 2 ones. Point to the 4 ones and 2 tenths.",
+    "Same digits, different columns: 42 and 4.2."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "4.2",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows both charts; tool now the place value chart."
+ },
+ {
+  "id": 9465,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "2.6",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 ones counters on the chart.",
+    "Point to the 6 tenths counters.",
+    "Say: 2 ones and 6 tenths."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Tool now the place value chart; slide shows the counters."
+ },
+ {
+  "id": 9466,
+  "set": {
+   "visual": [
+    "Point to the 3 ones counters on the chart.",
+    "Point to the 7 tenths counters.",
+    "Say: 3 ones and 7 tenths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the chart, so point to it."
+ },
+ {
+  "id": 9467,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 2. A student walks to 1.2.",
+    "Move a counter on your desk number line: 0.6, 0.7, 0.8, 0.9.",
+    "Move 1 more tenth: 10 tenths is 1. Then 1.1, 1.2.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to the number track on the slide.",
+    "Read 0.6, 0.7, 0.8, 0.9.",
+    "Write 1, 1.1 and 1.2 in the empty boxes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 2,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2
+     ],
+     "marks": [
+      0.6,
+      0.7,
+      0.8,
+      0.9
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture",
+   "tool"
+  ],
+  "why": "Floor line uses the set form; slide shows the track; tool matches."
+ },
+ {
+  "id": 9470,
+  "set": {
+   "visual": [
+    "Point to the 1 ones counter on the chart.",
+    "Point to the 4 tenths counters.",
+    "Say: 1 one and 4 tenths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the chart, so point to it."
+ },
+ {
+  "id": 9472,
+  "set": {
+   "visual": [
+    "Point to the 2 charts.",
+    "Point to the 5 ones and 3 tenths. Point to the 3 ones and 5 tenths.",
+    "The digits are in different columns."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "3.5",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows both charts; tool now the place value chart."
+ },
+ {
+  "id": 9473,
+  "set": {
+   "concrete": [
+    "Put 3 ones counters and 5 tenths counters in an O t chart.",
+    "Count each column. Write the count under it.",
+    "Put the point after the ones. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "3.5",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the ones counters on the chart.",
+    "Point to the tenths counters.",
+    "Count each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "3.5",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit answer hidden; slide shows the chart."
+ },
+ {
+  "id": 9474,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip. Shade 9: 0.9.",
+    "Shade 1 more. Look at the strip."
+   ],
+   "visual": [
+    "Draw a 0 to 2 line in tenths.",
+    "Find 0.9. Jump 1 tenth more."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 2,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2
+     ],
+     "marks": [
+      0.9,
+      {
+       "at": 1,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit answer hidden; tool mark now asks."
+ },
+ {
+  "id": 9475,
+  "set": {
+   "concrete": [
+    "Put 5 ones counters and 2 tenths counters in an O t chart.",
+    "Count each column. Write the count under it.",
+    "Put the point after the ones. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "5.2",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the answer on a question slide."
+ },
+ {
+  "id": 9478,
+  "set": {
+   "concrete": [
+    "Count out 13 tenths counters.",
+    "Trade 10 tenths for 1 ones counter.",
+    "Count each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "1.3",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the 13 tenths counters on the chart.",
+    "Count 10 of them. Draw 1 counter in the ones.",
+    "Count the tenths that are left."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "1.3",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "No answer on a question slide; slide shows the counters; tool matches."
+ },
+ {
+  "id": 9479,
+  "set": {
+   "visual": [
+    "Draw 2.4 in the chart.",
+    "Circle the cards that match the chart."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the answer on a question slide."
+ },
+ {
+  "id": 9480,
+  "set": {
+   "concrete": [
+    "Take 7 ten rods.",
+    "Touch each rod and count: 10, 20 ... 70."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete needs 2 lines; visual tool now shows rods."
+ },
+ {
+  "id": 9481,
+  "set": {
+   "concrete": [
+    "Make 62 with base 10 blocks: 6 rods and 2 cubes.",
+    "Trade 1 rod for 10 cubes.",
+    "Take away 2 rods and 8 cubes: 34."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 62,
+     "b": 28,
+     "op": "-",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool now shows the base 10 blocks the step names."
+ },
+ {
+  "id": 9482,
+  "set": {
+   "concrete": [
+    "Put out a QR 1 bill, a 25 dh coin and a 10 dh coin.",
+    "Count the coins: 25, 35.",
+    "Total: QR 1 and 35 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1
+     ],
+     "coins": [
+      25,
+      10
+     ],
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Point to the QR 1 bill and the 2 coins in box 3.",
+    "Count the coins: 25, 35.",
+    "Write QR 1 and 35 dh."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1
+     ],
+     "coins": [
+      25,
+      10
+     ],
+     "grade": 3
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Bills not notes; slide shows the money; tool matches."
+ },
+ {
+  "id": 9483,
+  "set": {
+   "concrete": [
+    "Make 45 with base 10 blocks: 4 rods and 5 cubes.",
+    "Add 3 ten rods.",
+    "Count: 75."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "b": 30,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now adds the 3 rods; material named."
+ },
+ {
+  "id": 9485,
+  "set": {
+   "concrete": [
+    "Make 12 with 1 rod and 2 cubes. Make it again.",
+    "Put them together: 24."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 12,
+     "b": 12,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows the rods and cubes the step names."
+ },
+ {
+  "id": 9486,
+  "set": {
+   "visual": [
+    "Shade the 3s on a hundred square.",
+    "Find 18. Check that it is shaded."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question removed."
+ },
+ {
+  "id": 9487,
+  "set": {
+   "concrete": [
+    "Make 4 cube sticks of 3: 12.",
+    "Add a stick of 3 to each: 4 sticks of 6 = 24.",
+    "Add another stick of 3 to each: 4 sticks of 9 = 36."
+   ],
+   "visual": [
+    "Point to the 3s, 6s and 9s tracks.",
+    "Point to the 4th box in each track.",
+    "Read down: 12, 24, 36."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "36 loose counters is too many; slide shows the tracks."
+ },
+ {
+  "id": 9488,
+  "set": {
+   "concrete": [
+    "Take a printed array: 4 rows of 9 dots.",
+    "Put a ruler after 6 columns.",
+    "Count each part: 24 and 12. Add: 36."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 9,
+     "split": 6,
+     "showTotal": true
+    }
+   ],
+   "visual": [
+    "Point to the array: 4 rows of 9 dots.",
+    "Point to the 6 red columns and the 3 blue columns.",
+    "Write 6 × 4 and 3 × 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 9,
+     "split": 6,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "36 loose counters is too many; slide shows the split array."
+ },
+ {
+  "id": 9489,
+  "set": {
+   "concrete": [
+    "Make 5 cube sticks of 3: 15.",
+    "Add a stick of 3 to each: 5 sticks of 6 = 30.",
+    "Add another stick of 3 to each: 5 sticks of 9 = 45."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "45 loose counters is too many; use cube sticks."
+ },
+ {
+  "id": 9491,
+  "set": {
+   "concrete": [
+    "Take 12 counters. Make groups of 6.",
+    "Do the same with 15, then 24, then 27.",
+    "None left over: a multiple of 6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "78 loose counters at once is too many."
+ },
+ {
+  "id": 9494,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 3: 21.",
+    "Add a stick of 3 to each: 7 sticks of 6 = 42.",
+    "Make 3 cube sticks of 9: 27."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 7,
+     "each": 6,
+     "total": "?",
+     "answer": 42
+    }
+   ],
+   "visual": [
+    "Draw a counting stick in 6s. Count 7 jumps.",
+    "Draw a counting stick in 9s. Count 3 jumps."
+   ],
+   "visual_tool": [
+    {
+     "k": "countingstick",
+     "step": 6
+    },
+    {
+     "k": "countingstick",
+     "step": 9
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Too many loose counters; tools now match the steps."
+ },
+ {
+  "id": 9495,
+  "set": {
+   "concrete": [
+    "Make 10 cube sticks of 3: 30.",
+    "Add a stick of 3 to each: 10 sticks of 6 = 60.",
+    "Add another stick of 3 to each: 10 sticks of 9 = 90."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "90 loose counters is too many; use cube sticks."
+ },
+ {
+  "id": 9496,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "multchart",
+     "col": 6,
+     "hit": [
+      6,
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now opens the multiplication chart the step names."
+ },
+ {
+  "id": 9498,
+  "set": {
+   "concrete": [
+    "Take a printed array: 6 rows of 6. Count: 36.",
+    "Take a printed array: 4 rows of 9. Count: 36, not 32.",
+    "Make 27 with cube sticks of 3, then with sticks of 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 9,
+     "showTotal": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "multchart",
+     "col": 9,
+     "hit": [
+      4,
+      9
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Tools now match the steps; bracket aside removed."
+ },
+ {
+  "id": 9499,
+  "set": {
+   "concrete": [
+    "Put 7 cube sticks of 6. They are the boxes of muffins.",
+    "Count in 6s: 42.",
+    "Break off 12 cubes. Count what is left: 30."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "42 loose counters is too many; use cube sticks."
+ },
+ {
+  "id": 9500,
+  "set": {
+   "concrete": [
+    "Make 9 cube sticks of 3: 27.",
+    "Add a stick of 3 to each. Count the cubes.",
+    "Add another stick of 3 to each. Count again."
+   ],
+   "visual": [
+    "Draw the 3s, 6s and 9s tracks.",
+    "Find the 9th box in each track.",
+    "Read down the column."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit answer hidden; too many loose counters."
+ },
+ {
+  "id": 9501,
+  "set": {
+   "concrete": [
+    "Take 18 counters. Make groups of 6.",
+    "Count the groups.",
+    "Take a printed array of 72 dots, rows of 9. Count the rows."
+   ],
+   "visual_tool": [
+    {
+     "k": "multchart",
+     "col": 6
+    },
+    {
+     "k": "multchart",
+     "col": 9
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit answer hidden; bracket aside removed."
+ },
+ {
+  "id": 9502,
+  "set": {
+   "concrete": [
+    "Make 8 cube sticks of 3: 24.",
+    "Add a stick of 3 to each: 8 sticks of 6.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "No answer on a question slide; too many loose counters."
+ },
+ {
+  "id": 9503,
+  "set": {
+   "visual": [
+    "Draw 6 rows of 8 dots.",
+    "Circle 5 rows: 40. 1 more row: 48."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle."
+ },
+ {
+  "id": 9504,
+  "set": {
+   "concrete": [
+    "Put out 425 dh: 4 bills of QR 1 and a 25 dh coin.",
+    "Put out 250 dh: 2 bills of QR 1 and a 50 dh coin.",
+    "Count the bills: 600 dh. Count the coins: 75 dh."
+   ],
+   "visual": [
+    "Draw the bills and coins.",
+    "Circle the bills, then the coins.",
+    "Write 675 dh."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bills not notes; Circle wording."
+ },
+ {
+  "id": 9505,
+  "set": {
+   "visual": [
+    "Point to the bar in box 3.",
+    "Count the 5 equal parts. Count the 3 shaded parts.",
+    "Write 3 over 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the bar, so point to it."
+ },
+ {
+  "id": 9506,
+  "set": {
+   "visual": [
+    "Look at the clock in box 4.",
+    "Point to the hour hand: just past 7.",
+    "Count the minute hand in 5s to 8: 40.",
+    "Write 7:40."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the clock, so point to it."
+ },
+ {
+  "id": 9507,
+  "set": {
+   "visual": [
+    "Point to the 10 counters in problem 5. Each says 10.",
+    "Touch each one and count: 10, 20 … 100.",
+    "Count the counters: 10 tens."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows 10 ten counters, so point to them."
+ },
+ {
+  "id": 9509,
+  "set": {
+   "visual": [
+    "Point to the 4 hundred flats in problem 7.",
+    "Touch each flat and count: 100, 200, 300, 400.",
+    "Count the flats: 4 hundreds."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the 4 flats, so point to them."
+ },
+ {
+  "id": 9510,
+  "set": {
+   "concrete": [
+    "Put 7 counters in a row. They are the jars.",
+    "Each counter is 1,000 candies.",
+    "Touch each counter and count: 1,000 … 7,000.",
+    "Write 7,000 and seven thousand."
+   ],
+   "visual": [
+    "Point to the 7 jars. Each says 1,000.",
+    "Touch each jar and count in 1,000s.",
+    "Write 7,000 with a comma."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Story objects become counters; slide shows the jars."
+ },
+ {
+  "id": 9511,
+  "set": {
+   "visual": [
+    "Point to the 5 thousand cubes.",
+    "Touch each cube and count: 1,000 … 5,000.",
+    "Draw 1 more cube next to them: the next multiple is 6,000."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the 5 cubes, so point to them."
+ },
+ {
+  "id": 9512,
+  "set": {
+   "visual": [
+    "Point to the 10 counters on the slide. Each is 100.",
+    "Touch each one and count in 100s to 1,000.",
+    "10 hundreds = 1 thousand."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the 10 hundred counters, so point to them."
+ },
+ {
+  "id": 9515,
+  "set": {
+   "visual": [
+    "Point to the 4 frames on the slide.",
+    "Each frame is 10 hundreds.",
+    "Count: 10, 20, 30, 40 hundreds = 4 thousands."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the 4 frames, so point to them."
+ },
+ {
+  "id": 9516,
+  "set": {
+   "concrete": [
+    "Make A with 4 hundreds counters. Make C with 4 thousands counters.",
+    "Put each on a place value chart.",
+    "Point to the counters in the thousands column."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question removed; one action each."
+ },
+ {
+  "id": 9517,
+  "set": {
+   "visual": [
+    "Point to the 3 thousand cubes.",
+    "Touch each cube and count in 1,000s.",
+    "Write 3,000."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the 3 cubes, so point to them."
+ },
+ {
+  "id": 9520,
+  "set": {
+   "concrete": [
+    "Put out 8 thousands counters.",
+    "Take away 1 counter at a time. Say each number."
+   ],
+   "visual": [
+    "Draw a number line in 1,000s that ends at 8,000.",
+    "Jump back 1,000 three times."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit answer is hidden, so do not give it."
+ },
+ {
+  "id": 9521,
+  "set": {
+   "concrete": [
+    "Put out 7 thousands counters for 7,000.",
+    "Each thousands counter is 10 hundreds.",
+    "Count the hundreds in 10s, 1 counter at a time."
+   ],
+   "visual": [
+    "Draw 7 boxes. Write 10 hundreds in each box.",
+    "Count the hundreds in 10s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Too many loose counters and the Exit answer was given."
+ },
+ {
+  "id": 9522,
+  "set": {
+   "concrete": [
+    "Put 6 counters in a row. They are the jars.",
+    "Each counter is 1,000 beads.",
+    "Touch each counter and count in 1,000s."
+   ],
+   "visual": [
+    "Point to the jars. Each says 1,000.",
+    "Touch each jar and count in 1,000s.",
+    "Write the number and the word."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "No answer on a question slide; slide shows the jars."
+ },
+ {
+  "id": 9523,
+  "set": {
+   "concrete": [
+    "Make 2,000 with 2 thousands counters.",
+    "Add 1 counter at a time. Say each number."
+   ],
+   "visual": [
+    "Draw a number line from 2,000 to 6,000.",
+    "Jump 1,000 each time. Write the missing numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the answer on a question slide."
+ },
+ {
+  "id": 9524,
+  "set": {
+   "concrete": [
+    "Make 3 ten frames of hundreds counters.",
+    "Trade each full frame for 1 thousands counter.",
+    "Count the thousands counters."
+   ],
+   "visual": [
+    "Point to the 3 frames on the slide.",
+    "Each frame is 10 hundreds.",
+    "Count the frames: that many thousands."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "No answer on a question slide; slide shows the frames."
+ },
+ {
+  "id": 9525,
+  "set": {
+   "concrete": [
+    "Put 9 counters. They are Dexter's stickers.",
+    "Each counter is 1,000 points. Count in 1,000s.",
+    "Take away 4 counters for Amir. Count in 1,000s again."
+   ],
+   "visual": [
+    "Draw 9 boxes for Dexter's stickers. Write 1,000 on each.",
+    "Draw 4 fewer boxes for Amir.",
+    "Count each row in 1,000s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Story objects become counters; no answer on a question slide."
+ },
+ {
+  "id": 9526,
+  "set": {
+   "concrete": [
+    "Put 6 thousands counters on your mat. Each is 10 hundreds.",
+    "Count the hundreds in 10s.",
+    "Do the same with 8 thousands counters.",
+    "For 50 hundreds, trade each 10 hundreds for 1 thousands counter."
+   ],
+   "visual": [
+    "Draw a thousand as a box of 10 hundreds.",
+    "Draw 6 boxes. Count the hundreds in 10s.",
+    "Draw boxes for 8,000. Count again."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the answers on a question slide."
+ },
+ {
+  "id": 9527,
+  "set": {
+   "concrete": [
+    "Take a printed array: 6 rows of 7 dots.",
+    "Count 5 rows: 35.",
+    "Count 1 more row: 42."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "42 loose counters is too many; bracket aside removed."
+ },
+ {
+  "id": 9528,
+  "set": {
+   "concrete": [
+    "Take a printed array of 72 dots in 8 rows.",
+    "Each row is 1 group.",
+    "Count the dots in 1 row: 9."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Each row is a group, not a cup."
+ },
+ {
+  "id": 9531,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a grid mat.",
+    "Slide it 4 squares across.",
+    "Slide it 3 squares up. This is A."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "No floor walk on a Check card; use a grid mat."
+ },
+ {
+  "id": 9533,
+  "set": {
+   "concrete": [
+    "Slide a book across the desk.",
+    "Turn a book. Flip a book.",
+    "Say which one is a slide."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question removed."
+ },
+ {
+  "id": 9534,
+  "set": {
+   "visual": [
+    "Point to the dot at (2, 4) on the slide grid.",
+    "Trace the red line 4 squares right.",
+    "Point to where it ends: (6, 4)."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the point and the red move."
+ },
+ {
+  "id": 9535,
+  "set": {
+   "visual": [
+    "Point to the dot at (2, 4) on the slide grid.",
+    "Trace the red line 3 squares down.",
+    "Point to where it ends: (2, 1)."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the point and the red move."
+ },
+ {
+  "id": 9536,
+  "set": {
+   "concrete": [
+    "Cut out a 3 by 2 rectangle from grid paper.",
+    "Slide it 2 right and 3 up. Do not turn it.",
+    "Trace around it."
+   ],
+   "visual": [
+    "Point to each vertex of the blue rectangle.",
+    "Count 2 right and 3 up from each vertex. Mark it.",
+    "Join the new vertices."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows the rectangle; US wording."
+ },
+ {
+  "id": 9537,
+  "set": {
+   "visual": [
+    "Point to B at (2, 4) on the slide grid.",
+    "Trace 2 squares right, then 3 squares down.",
+    "Mark the new point."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows B on the grid."
+ },
+ {
+  "id": 9538,
+  "set": {
+   "concrete": [
+    "Cut out a copy of the triangle from grid paper.",
+    "Slide it 4 right. Do not turn it.",
+    "Trace around it."
+   ],
+   "visual": [
+    "Point to each vertex of the blue triangle.",
+    "Count 4 right from each vertex. Mark it.",
+    "Join the new vertices."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows the triangle; US wording."
+ },
+ {
+  "id": 9539,
+  "set": {
+   "visual": [
+    "Point to A and B on the slide grid.",
+    "Trace from A 5 squares right.",
+    "Trace 3 squares up to B."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows A and B."
+ },
+ {
+  "id": 9540,
+  "set": {
+   "concrete": [
+    "Cut out a copy of the blue square.",
+    "Slide it 3 right.",
+    "Lay it on the yellow shape. It does not cover it: the yellow shape is wider."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question removed."
+ },
+ {
+  "id": 9541,
+  "set": {
+   "visual": [
+    "Point to the dot at (1, 3) on the slide grid.",
+    "Trace 3 squares right with your finger.",
+    "Mark the new point."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the point on a grid."
+ },
+ {
+  "id": 9542,
+  "set": {
+   "visual": [
+    "Point to the dot at (1, 2) on the slide grid.",
+    "Trace 5 squares right, then 2 squares up.",
+    "Mark the new point."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the point on a grid."
+ },
+ {
+  "id": 9544,
+  "set": {
+   "concrete": [
+    "Put a counter on (2, 5) on a grid mat.",
+    "Slide it 4 right, then 2 down. Count each jump aloud.",
+    "Read where it lands."
+   ],
+   "visual": [
+    "Point to the dot at (2, 5) on the slide grid.",
+    "Trace 4 squares right, then 2 squares down.",
+    "Mark the new point."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "floor"
+  ],
+  "why": "Exit answer hidden; slide shows the grid; no floor work on Exit."
+ },
+ {
+  "id": 9545,
+  "set": {
+   "concrete": [
+    "Put a counter on (1, 1) on a grid mat. This is A.",
+    "Slide it to (4, 3). This is B.",
+    "Count the squares across, then up."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Box 2 has no A drawn, so place A on a grid mat."
+ },
+ {
+  "id": 9546,
+  "set": {
+   "concrete": [
+    "Put a counter on (3, 1) on a grid mat.",
+    "Slide it 2 up. Count each jump aloud.",
+    "Read where it lands."
+   ],
+   "visual": [
+    "Point to the dot at (3, 1) on the slide grid.",
+    "Trace 2 squares up with your finger.",
+    "Mark the new point."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "floor"
+  ],
+  "why": "No answer on a question slide; slide shows the grid."
+ },
+ {
+  "id": 9547,
+  "set": {
+   "concrete": [
+    "Put a counter on (5, 1) on a grid mat.",
+    "Slide it 2 left. Count each jump aloud.",
+    "Read where it lands."
+   ],
+   "visual": [
+    "Point to the dot at (5, 1) on the slide grid.",
+    "Trace 2 squares left with your finger.",
+    "Circle the matching coordinates."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "floor"
+  ],
+  "why": "No answer on a question slide; slide shows the grid."
+ },
+ {
+  "id": 9548,
+  "set": {
+   "concrete": [
+    "Cut out a 2 by 2 square from grid paper.",
+    "Slide it 3 right and 1 down. Do not turn it.",
+    "Trace around it."
+   ],
+   "visual": [
+    "Point to each vertex of the blue square.",
+    "Count 3 right and 1 down from each vertex. Mark it.",
+    "Join the new vertices."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows the square; US wording."
+ },
+ {
+  "id": 9549,
+  "set": {
+   "concrete": [
+    "Put a counter on A at (6, 5) on a grid mat.",
+    "Slide it left until it is above B. Count the jumps.",
+    "Slide it down to B. Count the jumps."
+   ],
+   "visual": [
+    "Point to A and B on the slide grid.",
+    "Trace left from A until you are above B. Count the squares.",
+    "Trace down to B. Count the squares."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "floor"
+  ],
+  "why": "No answer on a question slide; slide shows A and B."
+ }
+]

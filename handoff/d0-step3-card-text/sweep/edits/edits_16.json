@@ -1,0 +1,3514 @@
+[
+ {
+  "id": 2343,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 5,
+     "to": 15,
+     "jumps": [
+      [
+       14,
+       10,
+       "−4"
+      ],
+      [
+       10,
+       8,
+       "−2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool line now runs 5 to 15 like the step."
+ },
+ {
+  "id": 2344,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool starts at 34 so students add the rod."
+ },
+ {
+  "id": 2345,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cube",
+     "show": [
+      "net"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool shows the net the step draws."
+ },
+ {
+  "id": 2346,
+  "set": {
+   "concrete": [
+    "Put 10 counters in pairs: 5 rows of 2.",
+    "Count each pair: 2, 4, 6, 8, 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 12,
+     "jumps": [
+      [
+       0,
+       2,
+       "+2"
+      ],
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       10,
+       "+2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete names the counters the tool shows; line shows all jumps of 2."
+ },
+ {
+  "id": 2347,
+  "set": {
+   "visual": [
+    "Point to bar A and bar B.",
+    "Put a ruler under each part of bar A: all the same length.",
+    "Put a ruler under each part of bar B: different lengths."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows both bars; removed the question."
+ },
+ {
+  "id": 2348,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 1
+    }
+   ],
+   "visual": [
+    "Point to circle A.",
+    "Count its equal parts: 4.",
+    "Count the shaded part: 1. That is one fourth.",
+    "Point to circle B: half is shaded."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the circles; tools now show a circle, not a strip or bar."
+ },
+ {
+  "id": 2349,
+  "set": {
+   "visual": [
+    "Point to the bar.",
+    "Touch each of the 4 equal parts.",
+    "Count the shaded parts: 2 fourths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar; point to it."
+ },
+ {
+  "id": 2350,
+  "set": {
+   "visual": [
+    "Point to the bar.",
+    "Touch each of the 4 equal parts.",
+    "Count the shaded parts: 3 fourths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar; point to it."
+ },
+ {
+  "id": 2351,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 3
+    }
+   ],
+   "visual": [
+    "Point to the circle.",
+    "Touch each of the 4 equal parts.",
+    "Count the shaded parts: 3 of 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the circle; tools now show a circle."
+ },
+ {
+  "id": 2352,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "shade": 3,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows the unequal non-example too."
+ },
+ {
+  "id": 2353,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "cols": 2,
+     "rows": 2
+    }
+   ],
+   "visual": [
+    "Point to the square.",
+    "Touch each of the 4 equal parts.",
+    "Count the shaded parts: 3 fourths."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the square; tools now show a square."
+ },
+ {
+  "id": 2354,
+  "set": {
+   "visual": [
+    "Point to the empty bar.",
+    "Touch each of the 4 equal parts.",
+    "Color 3 parts: one fourth, two fourths, three fourths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar to color."
+ },
+ {
+  "id": 2355,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Color 2 parts, like Tiny's bar.",
+    "Count the colored parts: 2 fourths, not 3."
+   ],
+   "visual": [
+    "Point to Tiny's bar.",
+    "Write 1, 2 on the shaded parts.",
+    "Say: 2 fourths, not three fourths."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows the bar; one action per line."
+ },
+ {
+  "id": 2356,
+  "set": {
+   "visual": [
+    "Point to the 4 cubes.",
+    "Touch the 3 red cubes: 1, 2, 3.",
+    "Touch the 1 blue cube."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "cube",
+       "n": 3,
+       "color": "red"
+      },
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the cubes; tool shows cubes, not a bar."
+ },
+ {
+  "id": 2357,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "cols": 2,
+     "rows": 2
+    }
+   ],
+   "visual": [
+    "Draw a square with 4 equal parts.",
+    "Shade 3 parts.",
+    "Write 3 of 4 under it."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools show a square; one action per line."
+ },
+ {
+  "id": 2358,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Color 3 parts: this is three fourths.",
+    "Hold it next to each shape in the book.",
+    "Keep the shapes with 4 equal parts and 3 colored."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4,
+     "shade": 3
+    }
+   ],
+   "visual": [
+    "Point to shape A in the book.",
+    "Write how many parts are shaded and how many in all.",
+    "Do the same for B, C and D.",
+    "Circle the shapes with 4 equal parts and 3 shaded."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "shade": 3,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete is now a real action; tools match the steps."
+ },
+ {
+  "id": 2359,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Color 3 parts.",
+    "Count the white part: 1.",
+    "Put a finger on it: one fourth."
+   ],
+   "visual": [
+    "Draw a bar with 4 equal parts.",
+    "Shade 3 parts.",
+    "Write 1 on the white part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 2360,
+  "set": {
+   "visual": [
+    "Point to the bar.",
+    "Touch each of the 4 equal parts.",
+    "Count the shaded parts: 4 of 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar."
+ },
+ {
+  "id": 2361,
+  "set": {
+   "concrete": [
+    "Make a big triangle with 4 green pattern block triangles.",
+    "Lay them on top of each other: same size.",
+    "Put a counter on 3 of them, like the slide."
+   ],
+   "concrete_tool": [
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "triangle",
+      "triangle",
+      "triangle",
+      "triangle"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the big triangle.",
+    "Touch each of the 4 small triangles.",
+    "Count the shaded ones: 3 of 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "triangle",
+     "parts": 4,
+     "cut": "triangle",
+     "shade": 3
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "math"
+  ],
+  "why": "Folding a triangle twice does not give these 4 parts; slide shows the triangle; no answer given."
+ },
+ {
+  "id": 2362,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half, then in half again.",
+    "Color 3 parts.",
+    "Count the white parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 3
+    }
+   ],
+   "visual": [
+    "Point to the circle.",
+    "Touch the 3 shaded parts.",
+    "Touch the white part and count it."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the circle; tools show a circle; one action per line."
+ },
+ {
+  "id": 2363,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 9
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool starts with 9 so students add the 1."
+ },
+ {
+  "id": 2364,
+  "set": {
+   "visual": [
+    "Draw 39: 3 sticks and 9 dots.",
+    "Draw 93: 9 sticks and 3 dots.",
+    "Compare the sticks: 9 tens is more."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 39,
+     "b": 93,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool shows tens and ones like the sticks; one action per line."
+ },
+ {
+  "id": 2365,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 16,
+     "count2": 4,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 15,
+     "to": 20,
+     "jumps": [
+      [
+       16,
+       20,
+       "+4"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools show 16 and 4 and the line 15 to 20 the steps name."
+ },
+ {
+  "id": 2366,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 8,
+     "layout": "frame",
+     "parts": [
+      5,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Dot card shows the 5 and 3 parts."
+ },
+ {
+  "id": 2367,
+  "set": {
+   "visual": [
+    "Point to the 4 rods.",
+    "Touch each rod: 10, 20, 30, 40."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 4 rods."
+ },
+ {
+  "id": 2369,
+  "set": {
+   "concrete": [
+    "Make 3 cubes and 5 cubes: 8 ones.",
+    "Put a ten rod on each cube: 3 rods and 5 rods.",
+    "Count the rods in tens: 10, 20 ... 80."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 50,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool shows the rods the step names; one action per line."
+ },
+ {
+  "id": 2370,
+  "set": {
+   "concrete": [
+    "Make 7 cubes.",
+    "Take away 1 cube: 6 left.",
+    "Make 7 ten rods.",
+    "Take away 1 rod: 6 rods is 60."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 7
+    },
+    {
+     "k": "base10",
+     "a": 70,
+     "b": 10,
+     "op": "-",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the part-whole model for 7.",
+    "Write 6 in the empty part.",
+    "Point to the model for 70.",
+    "Write 60 in the empty part."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows both part-whole models; tool adds the rods; fixed grammar."
+ },
+ {
+  "id": 2371,
+  "set": {
+   "concrete": [
+    "Make 1 cube and 7 cubes: 8 ones.",
+    "Make 1 ten rod and 7 ten rods.",
+    "Count the rods in tens: 8 tens is 80."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      1,
+      7
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 10,
+     "b": 70,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the model with 1 and 7.",
+    "Write 8 in the whole.",
+    "Point to the model with 10 and 70.",
+    "Write 80 in the whole."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows both part-whole models; tool adds the rods; fixed grammar."
+ },
+ {
+  "id": 2372,
+  "set": {
+   "concrete": [
+    "Make 1 cube and 8 cubes: 9 ones.",
+    "Make 8 ten rods and 1 ten rod.",
+    "Count the rods in tens: 9 tens is 90."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 80,
+     "b": 10,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model: 1 and 8 make 9.",
+    "Draw the same model with tens: 80 and 10 make 90.",
+    "Write 80 + 10 = 90."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math",
+   "wording"
+  ],
+  "why": "Matches the slide's 80 + 10 = 90; tool shows rods; fixed grammar."
+ },
+ {
+  "id": 2373,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 6,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows 7 red and 6 yellow like the steps."
+ },
+ {
+  "id": 2374,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 10,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 4,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools show 3 rods and 1 rod, and 4 tens in all."
+ },
+ {
+  "id": 2375,
+  "set": {
+   "concrete": [
+    "Make 4 cubes and 2 cubes: 6 ones.",
+    "Put a ten rod on each cube: 4 rods and 2 rods.",
+    "Count the rods in tens: 6 tens is 60."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "b": 20,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool shows the rods the step names; one action per line."
+ },
+ {
+  "id": 2376,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 8,
+     "count2": 7,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows 8 red and 7 yellow like the steps."
+ },
+ {
+  "id": 2377,
+  "set": {
+   "concrete": [
+    "Put 3 rods. They are Sara's 30 dates.",
+    "Add 5 rods from Ali: 8 rods is 80.",
+    "Take away 1 rod for the 10 dates she eats.",
+    "Count in tens: 70."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 50,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 80,
+     "parts": [
+      30,
+      50
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete tool shows rods; the bar model moves to the bar step."
+ },
+ {
+  "id": 2378,
+  "set": {
+   "concrete": [
+    "Make 6 cubes and 3 cubes.",
+    "Count all the cubes.",
+    "Put a ten rod on each cube.",
+    "Count the rods in tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 60,
+     "b": 30,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model with parts 6 and 3.",
+    "Draw the same model with parts 60 and 30.",
+    "Write each whole."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      60,
+      30
+     ],
+     "answer": 90
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit answer no longer given away; tool shows rods."
+ },
+ {
+  "id": 2379,
+  "set": {
+   "concrete": [
+    "Make 5 ten rods.",
+    "Take away 3 rods.",
+    "Count the rods left in tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 30,
+     "op": "-",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 5 sticks for 5 tens.",
+    "Cross out 3 sticks.",
+    "Count the sticks left in tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Question slide answer no longer given; tools match rods and sticks."
+ },
+ {
+  "id": 2380,
+  "set": {
+   "concrete": [
+    "Make 4 cubes and 5 cubes: 9 cubes.",
+    "Make 4 rods and 5 rods.",
+    "Count the rods in tens.",
+    "Find the choice that matches."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "b": 50,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 4 sticks and 5 sticks.",
+    "Count the sticks in tens.",
+    "Circle the fact that matches."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 4,
+     "ones": 0
+    },
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide answer no longer given; tools show 40 and 50."
+ },
+ {
+  "id": 2381,
+  "set": {
+   "concrete": [
+    "Make 20 + 70 with 2 rods and 7 rods.",
+    "Make 60 − 20: 6 rods, take away 2.",
+    "Make 80 − 30: 8 rods, take away 3.",
+    "Count the rods in tens for each fact."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 20,
+     "b": 70,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 60,
+     "b": 20,
+     "op": "-",
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 80,
+     "b": 30,
+     "op": "-",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 2 sticks and 7 sticks for 20 + 70.",
+    "Draw 6 sticks and cross out 2 for 60 − 20.",
+    "Draw 8 sticks and cross out 3 for 80 − 30.",
+    "Count the sticks in tens for each fact."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 2,
+     "ones": 0
+    },
+    {
+     "k": "bundles",
+     "tens": 7,
+     "ones": 0
+    },
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 0
+    },
+    {
+     "k": "bundles",
+     "tens": 8,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Question slide answer no longer given; visual is now a picture step; tools cover all 3 facts."
+ },
+ {
+  "id": 2382,
+  "set": {
+   "concrete": [
+    "Put 4 red counters on 2 ten frames.",
+    "Add yellow counters until there are 11.",
+    "Count the yellow counters.",
+    "Take the 4 red away and count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw a number line 3 to 12.",
+    "Jump from 4 to 10.",
+    "Jump from 10 to 11.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide answer no longer given; tool starts at 4 red."
+ },
+ {
+  "id": 2383,
+  "set": {
+   "concrete": [
+    "Make 6 cubes and 2 cubes.",
+    "Count all the cubes.",
+    "Make 6 rods and 2 rods.",
+    "Count the rods in tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      6,
+      2
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 60,
+     "b": 20,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the model with 6 and 2.",
+    "Write the whole in the top circle.",
+    "Point to the model with 60 and 20.",
+    "Write the whole in the top circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      60,
+      20
+     ],
+     "answer": 80
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide answer no longer given; slide already shows the models."
+ },
+ {
+  "id": 2384,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 6,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows 7 and 6 like the steps."
+ },
+ {
+  "id": 2385,
+  "set": {
+   "visual": [
+    "Point to the clock.",
+    "Trace the long hand: it points to 6.",
+    "Trace the short hand: it is between 9 and 10."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the clock; one action per line."
+ },
+ {
+  "id": 2386,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 1
+    }
+   ],
+   "visual": [
+    "Point to the circle.",
+    "Touch each of the 4 equal parts.",
+    "Touch the 1 blue part: 1 fourth."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the circle; tools show a circle."
+ },
+ {
+  "id": 2387,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows the 5 tens the step draws."
+ },
+ {
+  "id": 2388,
+  "set": {
+   "concrete": [
+    "Hold a cut-out arrow pointing up, like the gray arrow.",
+    "Mark its top with a dot.",
+    "Turn it 2 quarter turns: it points down, like the red arrow.",
+    "2 quarter turns make a half turn."
+   ],
+   "visual": [
+    "Point to the gray arrow and the red arrow.",
+    "Trace the blue curved arrow with a finger.",
+    "The red arrow points the opposite way: a half turn."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "half",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the bracket aside and the question; visual now uses the slide pictures; tools show the turn."
+ },
+ {
+  "id": 2389,
+  "set": {
+   "concrete": [
+    "Hold a cut-out arrow pointing up.",
+    "Turn it the way clock hands go.",
+    "Match it to picture A or B."
+   ],
+   "visual": [
+    "Point to circle A and circle B.",
+    "Trace each blue curved arrow with a finger.",
+    "Find the one that goes the way clock hands go: A."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the bracket aside and the question; visual now uses the slide pictures; tools show the turn."
+ },
+ {
+  "id": 2390,
+  "set": {
+   "concrete": [
+    "Lay shape cards: triangle, arrow, triangle.",
+    "Say the pattern aloud.",
+    "Pick the next card: arrow."
+   ],
+   "visual": [
+    "Point to the triangle, the arrow and the triangle.",
+    "Write A under each triangle and B under the arrow.",
+    "A, B, A, so B is next: an arrow."
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "AB",
+     "items": "shapes",
+     "blanks": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the shapes; visual tool shows the shape pattern, not actions."
+ },
+ {
+  "id": 2391,
+  "set": {
+   "concrete": [
+    "Put 2 cut-out houses pointing up, like the first picture.",
+    "Turn one house a quarter turn counterclockwise.",
+    "Turn the other house 3 quarter turns clockwise.",
+    "Both point left, like the next picture: both are right."
+   ],
+   "visual": [
+    "Point to the first house and the next house.",
+    "Draw a short curved arrow counterclockwise between them.",
+    "Draw a long curved arrow clockwise, 3 quarters round.",
+    "Both arrows end at the same house."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Visual uses the slide houses; one action per line; no bracket aside."
+ },
+ {
+  "id": 2392,
+  "set": {
+   "concrete": [
+    "Put a cut-out triangle on a paper clock face, like the first picture.",
+    "Mark its top with a dot.",
+    "Turn it 2 quarter turns: it matches the next picture.",
+    "Turn it 2 quarter turns again to make the next one."
+   ],
+   "visual": [
+    "Point to the first triangle and the next triangle.",
+    "Draw a curved arrow between them to show the turn.",
+    "Draw the next triangle in the empty box."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "half",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the bracket aside and the question; visual now uses the slide pictures; tools show the turn."
+ },
+ {
+  "id": 2393,
+  "set": {
+   "concrete": [
+    "Put a cut-out house on a paper clock face, like the first picture.",
+    "Mark its top with a dot.",
+    "Turn it a quarter turn clockwise: it matches the next picture.",
+    "Turn it a quarter turn clockwise again to make the next one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "end": true
+    }
+   ],
+   "visual": [
+    "Point to the first house and the next house.",
+    "Draw a curved arrow between them to show the turn.",
+    "Point to the house in A, B or C that comes next."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the bracket aside and the question; visual now uses the slide pictures; tools show the turn. The first house points up."
+ },
+ {
+  "id": 2394,
+  "set": {
+   "concrete": [
+    "Put a cut-out flag on a paper clock face, like the first picture.",
+    "Mark its top with a dot.",
+    "Turn it a quarter turn counterclockwise: it matches the next picture.",
+    "Turn it a quarter turn counterclockwise again to make the next one."
+   ],
+   "visual": [
+    "Point to the first flag and the next flag.",
+    "Draw a curved arrow between them to show the turn.",
+    "Say the turn: a quarter turn counterclockwise."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "counterclockwise",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the bracket aside and the question; visual now uses the slide pictures; tools show the turn."
+ },
+ {
+  "id": 2395,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The first arrow points up."
+ },
+ {
+  "id": 2396,
+  "set": {
+   "concrete": [
+    "Put a cut-out arrow on a paper clock face, like the first picture.",
+    "Mark its top with a dot.",
+    "Turn it 2 quarter turns: it matches the next picture.",
+    "Turn it 2 quarter turns again to make the next one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "half",
+     "end": true
+    }
+   ],
+   "visual": [
+    "Point to the first arrow and the next arrow.",
+    "Draw a curved arrow between them to show the turn.",
+    "Draw the next arrow in the empty box."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "half",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the bracket aside and the question; visual now uses the slide pictures; tools show the turn. The first arrow points up."
+ },
+ {
+  "id": 2397,
+  "set": {
+   "concrete": [
+    "Put a cut-out triangle on a paper clock face, like the first picture.",
+    "Mark its top with a dot.",
+    "Turn it a quarter turn clockwise: it matches the next picture.",
+    "Turn it a quarter turn clockwise again to make the next one."
+   ],
+   "visual": [
+    "Point to the first triangle and the next triangle.",
+    "Draw a curved arrow between them to show the turn.",
+    "Say the turn: a quarter turn clockwise."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the bracket aside and the question; visual now uses the slide pictures; tools show the turn."
+ },
+ {
+  "id": 2398,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      {
+       "name": "square",
+       "rotate": 90
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows a square before and after a quarter turn, like the drawing."
+ },
+ {
+  "id": 2399,
+  "set": {
+   "concrete": [
+    "Put a cut-out half circle on a paper clock face, like the first picture.",
+    "Mark its top with a dot.",
+    "Turn it counterclockwise until it matches the next picture.",
+    "Count the quarter turns."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "counterclockwise",
+     "end": true,
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the first half circle and the next half circle.",
+    "Draw a curved arrow between them to show the turn.",
+    "Draw the next half circle in the empty box."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "counterclockwise",
+     "end": true,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit answer no longer given; visual uses the slide pictures; the first half circle points up."
+ },
+ {
+  "id": 2400,
+  "set": {
+   "concrete": [
+    "Put a cut-out half circle on a paper clock face, like the first picture.",
+    "Mark its top with a dot.",
+    "Turn it a quarter turn clockwise: it matches the next picture.",
+    "Turn it a quarter turn clockwise again to make the next one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "end": true
+    }
+   ],
+   "visual": [
+    "Point to the first half circle and the next half circle.",
+    "Draw a curved arrow between them to show the turn.",
+    "Point to the half circle in A, B or C that comes next."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the bracket aside and the question; visual now uses the slide pictures; tools show the turn. The first half circle points up."
+ },
+ {
+  "id": 2401,
+  "set": {
+   "concrete": [
+    "Put a cut-out house on a paper clock face, like the first picture.",
+    "Mark its top with a dot.",
+    "Turn it until it matches the next picture.",
+    "Count the quarter turns."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "half",
+     "end": true,
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to the first house and the next house.",
+    "Draw a curved arrow between them to show the turn.",
+    "Circle the turn word that matches."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "half",
+     "end": true,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; visual uses the slide houses."
+ },
+ {
+  "id": 2402,
+  "set": {
+   "concrete": [
+    "Put a cut-out flag on a paper clock face, like the first picture.",
+    "Mark its top with a dot.",
+    "Turn it a quarter turn clockwise: it matches the next picture.",
+    "Turn it a quarter turn clockwise again to make the next one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "end": true
+    }
+   ],
+   "visual": [
+    "Point to the first flag and the next flag.",
+    "Draw a curved arrow between them to show the turn.",
+    "Draw the next 2 flags in the empty boxes."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the bracket aside and the question; visual now uses the slide pictures; tools show the turn. The first flag points up."
+ },
+ {
+  "id": 2403,
+  "set": {
+   "concrete": [
+    "Hold 2 cut-out arrows pointing up.",
+    "Turn one arrow 3 quarter turns clockwise.",
+    "Turn the other arrow to try each choice.",
+    "Find the choice that ends the same way."
+   ],
+   "visual": [
+    "Draw a clock face with an arrow to 12.",
+    "Trace 3 quarter turns clockwise with a finger.",
+    "Trace each choice from 12.",
+    "Circle the choice that ends at the same place."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "three-quarter",
+     "dir": "clockwise",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; tool shows the turn."
+ },
+ {
+  "id": 2404,
+  "set": {
+   "concrete": [
+    "Hold 2 cut-out arrows pointing up.",
+    "Turn one arrow a quarter turn counterclockwise.",
+    "Turn the other arrow to try each choice.",
+    "Find the choice that ends the same way."
+   ],
+   "visual": [
+    "Draw a clock face with an arrow to 12.",
+    "Trace a quarter turn counterclockwise with a finger.",
+    "Trace each choice from 12.",
+    "Circle the choice that ends at the same place."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "counterclockwise",
+     "end": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; tool shows the turn."
+ },
+ {
+  "id": 2405,
+  "set": {
+   "visual": [
+    "Draw a ten frame.",
+    "Draw 6 dots, then 4 more dots.",
+    "Count the dots: 10."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 2406,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 4,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Point to the full ten frame: 10.",
+    "Point to the 4 dots on the second frame.",
+    "Count on: 11, 12, 13, 14."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 4,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the ten frames; tools show 2 frames."
+ },
+ {
+  "id": 2407,
+  "set": {
+   "concrete": [
+    "Make a triangle with 3 craft sticks.",
+    "Count the sticks: 3."
+   ],
+   "visual": [
+    "Point to the triangle.",
+    "Trace each side with a finger: 1, 2, 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "triangle",
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the triangle; US word for sticks; tool matches."
+ },
+ {
+  "id": 2408,
+  "set": {
+   "concrete": [
+    "Put 2 red counters and 3 red counters in the top row: 5.",
+    "Put 5 yellow counters in the bottom row.",
+    "Count the full frame: 10."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Steps now use the 2 colors the tool shows."
+ },
+ {
+  "id": 2409,
+  "set": {
+   "visual": [
+    "Point to the part-whole circles: 9 on top, 5 below.",
+    "Point to the empty circle.",
+    "Count on from 5 to 9 on fingers: 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole circles."
+ },
+ {
+  "id": 2410,
+  "set": {
+   "concrete": [
+    "Put 8 red counters on a ten frame.",
+    "Add 2 yellow counters to fill it: 10.",
+    "Put 3 more yellow counters on a second frame: 13."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 8,
+     "count2": 5,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool has 2 frames for 13; one action per line."
+ },
+ {
+  "id": 2411,
+  "set": {
+   "concrete": [
+    "Put 12 counters on 2 ten frames: 10 and 2.",
+    "Take away the 2 on the second frame.",
+    "Take away 2 more from the full frame.",
+    "Count what is left: 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 2,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "No bracket aside; one action per line; tool has 2 frames."
+ },
+ {
+  "id": 2412,
+  "set": {
+   "concrete": [
+    "Make a tower of 8 red cubes. They are the red pens.",
+    "Make a tower of 5 blue cubes. They are the blue pens.",
+    "Put the towers end to end: the whole bar.",
+    "Count all the cubes: 13."
+   ],
+   "visual": [
+    "Point to the bar: 8 and 5 below, ? on top.",
+    "Draw a number line: start at 8, jump 5 to 13."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the bar; no bracket asides."
+ },
+ {
+  "id": 2413,
+  "set": {
+   "visual": [
+    "Point to the bar: 15 on top, 6 and ? below.",
+    "Draw a number line: start at 15, jump back 6 to 9."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar."
+ },
+ {
+  "id": 2414,
+  "set": {
+   "concrete": [
+    "Make a tower of 7 cubes for Mona.",
+    "Make a tower of 12 cubes for Omar.",
+    "Stand them side by side, bottoms lined up.",
+    "Count the extra cubes on Omar's tower: 5."
+   ],
+   "visual": [
+    "Point to Mona's bar and Omar's bar.",
+    "Point to the ? box after Mona's 7.",
+    "Count on from 7 to 12: 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the bars; no bracket asides."
+ },
+ {
+  "id": 2415,
+  "set": {
+   "concrete": [
+    "Make a tower of 9 red cubes. They are the children on the bus.",
+    "Make a tower of 7 blue cubes. They are the children who get on.",
+    "Put the towers end to end: the whole bar.",
+    "Count all the cubes: 16."
+   ],
+   "visual": [
+    "Point to the bar: 9 and 7 below, ? on top.",
+    "Draw a number line: start at 9, jump 7 to 16."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the bar; no bracket asides."
+ },
+ {
+  "id": 2416,
+  "set": {
+   "visual": [
+    "Point to the bar: 14 on top, 5 and ? below.",
+    "Draw a number line: start at 14, jump back 5 to 9."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar."
+ },
+ {
+  "id": 2417,
+  "set": {
+   "visual": [
+    "Point to the bar: 11 on top, 6 and ? below.",
+    "Draw a number line: jump from 6 to 11. The jump is 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar."
+ },
+ {
+  "id": 2418,
+  "set": {
+   "concrete": [
+    "Make a tower of 10 cubes for Ben.",
+    "Make a tower of 10 cubes for Sam.",
+    "Add 4 more cubes to Sam's tower.",
+    "Count Sam's tower: 14."
+   ],
+   "visual": [
+    "Point to Ben's bar: 10.",
+    "Point to the dashed box: 4 more.",
+    "Point to Sam's bar: 10 and 4 more.",
+    "Count on 4 from 10: 11, 12, 13, 14."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the bars; one action per line."
+ },
+ {
+  "id": 2419,
+  "set": {
+   "concrete": [
+    "Make a tower of 7 red cubes. They are the green apples.",
+    "Make a tower of 6 blue cubes. They are the red apples.",
+    "Put the towers end to end: the whole bar.",
+    "Count all the cubes: 13."
+   ],
+   "visual": [
+    "Point to the bar: 7 and 6 below, ? on top.",
+    "Draw a number line: start at 7, jump 6 to 13."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the bar; no bracket asides."
+ },
+ {
+  "id": 2420,
+  "set": {
+   "visual": [
+    "Point to the bar: 12 on top, 4 and ? below.",
+    "Draw a number line: start at 12, jump back 4 to 8."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar."
+ },
+ {
+  "id": 2421,
+  "set": {
+   "visual": [
+    "Point to the bar: 17 on top, 8 and ? below.",
+    "Draw a number line: start at 17, jump back 8 to 9."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar."
+ },
+ {
+  "id": 2422,
+  "set": {
+   "concrete": [
+    "Put 13 counters in a box. They are all the fish now.",
+    "Take out the 6 that went in last.",
+    "Count the fish left: 7. They were there at first."
+   ],
+   "visual": [
+    "Point to the bar: 13 on top, ? and 6 below.",
+    "Draw a number line: jump back 6 from 13 to 7."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the bar; no bracket aside."
+ },
+ {
+  "id": 2423,
+  "set": {
+   "concrete": [
+    "Make a tower of 11 red cubes. They are the pencils.",
+    "Make a tower of 3 blue cubes. They are the pencils Ali brings.",
+    "Put the towers end to end: the whole bar.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Point to the empty bar model.",
+    "Find the 2 parts in the story.",
+    "Write the parts and the whole in the bar.",
+    "Draw a number line: start at 11, jump 3."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Exit answer no longer given; slide already shows the empty bar."
+ },
+ {
+  "id": 2424,
+  "set": {
+   "concrete": [
+    "Make a tower of 5 red cubes. They are the red cubes.",
+    "Make a tower of 9 blue cubes. They are the blue cubes.",
+    "Put the towers end to end: the whole bar.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Point to the bar: 5 and 9 below, ? on top.",
+    "Draw a number line: start at 9, jump 5."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; slide already shows the bar."
+ },
+ {
+  "id": 2425,
+  "set": {
+   "concrete": [
+    "Make a tower of 9 cubes for Lin.",
+    "Make a tower of 16 cubes for Ana.",
+    "Stand them side by side, bottoms lined up.",
+    "Count the extra cubes on Ana's tower."
+   ],
+   "visual": [
+    "Point to Lin's bar and Ana's bar.",
+    "Point to the ? box after Lin's 9.",
+    "Count on from 9 to 16."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; slide already shows the bars."
+ },
+ {
+  "id": 2426,
+  "set": {
+   "concrete": [
+    "Make a tower of 7 red cubes. They are the red cars.",
+    "Make a tower of 8 blue cubes. They are the blue cars.",
+    "Put the towers end to end: the whole bar.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Point to the empty bar model.",
+    "Find the 2 parts in the story.",
+    "Write the parts and the whole in the bar.",
+    "Draw a number line: start at 8, jump 7."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; slide already shows the empty bar."
+ },
+ {
+  "id": 2427,
+  "set": {
+   "concrete": [
+    "Make a tower of 18 cubes. They are all the cookies.",
+    "Take away 9 cubes: they are eaten.",
+    "Count what is left.",
+    "Compare it with Tiny's 27."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 18
+    }
+   ],
+   "visual": [
+    "Point to the bar: 18 on top, 9 and ? below.",
+    "Point to the ?: it is a part, so it is less than 18.",
+    "Draw a number line: start at 18, jump back 9."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; slide already shows the bar."
+ },
+ {
+  "id": 2428,
+  "set": {
+   "concrete": [
+    "Make a tower of 16 cubes. They are the cups.",
+    "Break off 7 cubes: they break.",
+    "Count the cubes still there."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 16
+    }
+   ],
+   "visual": [
+    "Point to the bar: 16 on top, 7 and ? below.",
+    "Draw a number line: start at 16, jump back 7."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide answer no longer given; slide already shows the bar."
+ },
+ {
+  "id": 2429,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 6
+    }
+   ],
+   "visual": [
+    "Draw a ten frame.",
+    "Draw 4 dots and 6 crosses.",
+    "Count them all: 10."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool shows 4 and 6; one action per line."
+ },
+ {
+  "id": 2430,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 7
+    }
+   ],
+   "visual": [
+    "Point to the 7 rods.",
+    "Touch each rod: 10, 20 ... 70."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 7 rods; tools show rods."
+ },
+ {
+  "id": 2431,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 1,
+     "ones": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows 1 ten and 5 ones like the drawing."
+ },
+ {
+  "id": 2434,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "kite"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows the kite the student traces."
+ },
+ {
+  "id": 2435,
+  "set": {
+   "concrete": [
+    "Hold a pentagon tile.",
+    "Pinch each vertex: where 2 sides meet.",
+    "Count the vertices: 5."
+   ],
+   "visual": [
+    "Trace the shape.",
+    "Draw a dot on each vertex.",
+    "Count the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "show": [
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "No bracket aside; one action per line; tool shows the pentagon."
+ },
+ {
+  "id": 2436,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table: triangles and squares.",
+    "Pick up a tile and count its sides with a finger.",
+    "Put it in the hoop that fits.",
+    "Check each hoop: every shape fits its rule."
+   ],
+   "visual": [
+    "Point to shapes A, B, C and D.",
+    "Write the number of sides next to each shape.",
+    "Write each letter in the hoop that fits."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      {
+       "name": "square",
+       "rotate": 20
+      },
+      "isosceles triangle",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "No bracket aside; one action per line; tool shows the 4 shapes."
+ },
+ {
+  "id": 2437,
+  "set": {
+   "visual": [
+    "Write the number of sides under each shape.",
+    "Say the number that is the same in each hoop: 3 and 4."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed the question."
+ },
+ {
+  "id": 2439,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table: triangle and not a triangle.",
+    "Pick up a tile and count its sides with a finger.",
+    "Put it in the hoop that fits.",
+    "Check each hoop: every shape fits its rule."
+   ],
+   "visual": [
+    "Point to shapes A to E.",
+    "Write the number of sides next to each shape.",
+    "Write each letter in the hoop that fits."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      {
+       "name": "pentagon",
+       "regular": false
+      },
+      {
+       "name": "triangle",
+       "regular": false
+      },
+      "square",
+      "right triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "No bracket aside; one action per line; tool shows the 5 shapes."
+ },
+ {
+  "id": 2440,
+  "set": {
+   "concrete": [
+    "Line up the 4 tiles.",
+    "Count the sides of each tile.",
+    "Put a number card under each tile.",
+    "Move the tiles in order: 3, 4, 5, 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon",
+      "triangle",
+      "pentagon",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "One action per line; tool shows all 4 shapes."
+ },
+ {
+  "id": 2441,
+  "set": {
+   "concrete": [
+    "Run a finger round each tile.",
+    "Put tiles with a curve in the curved hoop.",
+    "Put tiles with only straight sides in the straight hoop."
+   ],
+   "visual": [
+    "Trace each edge: straight sides in blue, curves in red.",
+    "Shapes with red go in curved."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "square",
+      "semicircle",
+      "triangle",
+      "oval"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Removed questions; tool shows the 5 shapes."
+ },
+ {
+  "id": 2442,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table: triangles and pentagons.",
+    "Pick up a tile and count its sides with a finger.",
+    "Put it in the hoop that fits.",
+    "Check each hoop: every shape fits its rule."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside; one action per line."
+ },
+ {
+  "id": 2445,
+  "set": {
+   "concrete": [
+    "Find a tile that matches the shape.",
+    "Turn it to match the slide.",
+    "Count its sides with a finger."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to the shape.",
+    "Trace each side with a finger.",
+    "Count the sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit answer no longer given; tools hide the shape names."
+ },
+ {
+  "id": 2446,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table: 4 sides and not 4 sides.",
+    "Pick up a tile and count its sides with a finger.",
+    "Put it in the hoop that fits.",
+    "Check each hoop: every shape fits its rule."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle",
+      "triangle",
+      "kite",
+      "hexagon",
+      "parallelogram",
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "No bracket aside; tool shows the 6 shapes."
+ },
+ {
+  "id": 2447,
+  "set": {
+   "concrete": [
+    "Put the tiles of each hoop in 2 piles.",
+    "Look at pile 1: find what is the same.",
+    "Look at pile 2: find what is the same.",
+    "Say a name for each pile."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      {
+       "name": "square",
+       "rotate": 30
+      },
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      {
+       "name": "square",
+       "rotate": 30
+      },
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; tools hide names; no questions."
+ },
+ {
+  "id": 2448,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon",
+      "parallelogram",
+      "octagon",
+      "triangle",
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shows the 5 shapes, not a geoboard."
+ },
+ {
+  "id": 2449,
+  "set": {
+   "concrete": [
+    "Stretch a band round 4 pegs on a geoboard.",
+    "Stretch a second band round 4 other pegs: a different shape.",
+    "Count the sides and vertices of each."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the grid.",
+    "Join 4 grid points to make a shape.",
+    "Join 4 other points to make a different shape.",
+    "Count the vertices."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording",
+   "math"
+  ],
+  "why": "Slide shows a square grid, not dots; no bracket aside; tool no longer shows sample answers."
+ },
+ {
+  "id": 2451,
+  "set": {
+   "concrete": [
+    "Put a printed copy of Kay's hoops on the desk.",
+    "Lay a craft stick along each side of a shape and count.",
+    "Do this for every shape.",
+    "Check each shape fits its hoop label."
+   ],
+   "visual": [
+    "Point to each shape in the 2 hoops.",
+    "Write the side count next to each shape.",
+    "Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide answer no longer given; the odd 6-sided shapes are not tiles."
+ },
+ {
+  "id": 2452,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 counters.",
+    "Take 4 counters off.",
+    "Count what is left: 6."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 2453,
+  "set": {
+   "visual": [
+    "Point to the shape.",
+    "Trace each side with a finger: 1, 2, 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "isosceles triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the triangle; tool shows it."
+ },
+ {
+  "id": 2454,
+  "set": {
+   "concrete": [
+    "Put a counter on 30 on a printed number line.",
+    "Jump the counter 5 to 35.",
+    "Jump 5 more to 40."
+   ],
+   "visual": [
+    "Find 30 on a hundred chart.",
+    "Color 35 and 40.",
+    "Say the pattern: the ones go 0, 5, 0."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete is now a hands-on number line action; visual uses the hundred chart the tool shows."
+ },
+ {
+  "id": 2456,
+  "set": {
+   "visual": [
+    "Point to A, B and C.",
+    "Trace the round base and the point of B.",
+    "B is the cone."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder",
+      "cone",
+      "square pyramid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the shapes; tool shows them."
+ },
+ {
+  "id": 2457,
+  "set": {
+   "visual": [
+    "Point to the cube.",
+    "Count the faces you can see: 3.",
+    "3 more are at the back: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ],
+     "show": [
+      "faces"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the cube; tool shows a cube."
+ },
+ {
+  "id": 2458,
+  "set": {
+   "concrete": [
+    "Hold a square-based pyramid.",
+    "Put a dot sticker on each vertex.",
+    "Count: 4 at the bottom, 1 at the top: 5."
+   ],
+   "visual": [
+    "Point to the pyramid.",
+    "Touch each vertex: 4 at the bottom, 1 at the top.",
+    "Count: 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the pyramid; no bracket."
+ },
+ {
+  "id": 2459,
+  "set": {
+   "concrete": [
+    "Put out 5 solid shapes like the slide.",
+    "Try to roll each one.",
+    "Put it in a hoop: curved surface or no curved surface."
+   ],
+   "visual": [
+    "Point to shapes A to E.",
+    "Trace the curved surface on each shape that has one.",
+    "Write each letter in its hoop."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the hoops; removed the question."
+ },
+ {
+  "id": 2460,
+  "set": {
+   "concrete": [
+    "Put out 3 cylinders and 1 cuboid.",
+    "Roll each one: 3 roll on a curved surface.",
+    "The cuboid has only flat faces: it is the odd one out."
+   ],
+   "visual": [
+    "Point to shapes A, B, C and D.",
+    "Trace the curved surface on each cylinder.",
+    "Circle B: it has only flat faces."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder",
+      "cuboid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Visual uses the slide shapes; one action per line; built tool."
+ },
+ {
+  "id": 2461,
+  "set": {
+   "visual": [
+    "Point to shapes A to F.",
+    "Trace any curved surface with a finger.",
+    "Write each letter in its hoop."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the hoops."
+ },
+ {
+  "id": 2463,
+  "set": {
+   "visual": [
+    "Point to shapes A to E.",
+    "Count the faces of each shape.",
+    "Write each letter in its hoop."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "square pyramid",
+      "cuboid",
+      "triangular pyramid",
+      "triangular prism"
+     ],
+     "show": [
+      "faces"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the hoops; tool shows the 3D shapes."
+ },
+ {
+  "id": 2464,
+  "set": {
+   "concrete": [
+    "Hold a ball and a cylinder: both have a curved surface.",
+    "Feel a square pyramid, a cone and a triangular pyramid.",
+    "Find the one with a curved surface: the cone."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid",
+      "cone",
+      "triangular pyramid"
+     ],
+     "show": [
+      "faces"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the ball and the cylinder in the group.",
+    "Trace any curved surface on A, B and C.",
+    "Put a check mark on B, the cone."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "The group rule is a curved surface, not a point; removed the question."
+ },
+ {
+  "id": 2465,
+  "set": {
+   "concrete": [
+    "Put out 3 pyramids and 1 cone.",
+    "Feel each one for a curved surface.",
+    "The cone has a curved surface: it is the odd one out."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid",
+      "cone"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "One action per line; built tool for the shapes."
+ },
+ {
+  "id": 2466,
+  "set": {
+   "concrete": [
+    "Hold a cylinder, a ball and a cone.",
+    "Roll each one.",
+    "Feel the curved surface on each one."
+   ],
+   "visual": [
+    "Write what each shape has under it.",
+    "Circle the rule: curved surface."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder",
+      "sphere",
+      "cone"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed the question; built tool for the shapes."
+ },
+ {
+  "id": 2467,
+  "set": {
+   "concrete": [
+    "Put out the 6 shapes.",
+    "Pick a rule, like has a triangle face.",
+    "Test each shape and sort it."
+   ],
+   "visual": [
+    "Write your rule on one hoop label.",
+    "Write not and your rule on the other label.",
+    "Write each letter in its hoop."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed the questions; one action per line."
+ },
+ {
+  "id": 2468,
+  "set": {
+   "concrete": [
+    "Put out a cube, a cuboid and a ball.",
+    "Try to roll each one.",
+    "Feel each one for a curved surface.",
+    "Find the one that is different."
+   ],
+   "visual": [
+    "Point to A, B and C.",
+    "Touch the flat faces on each shape.",
+    "Circle the one that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid",
+      "sphere"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit answer no longer given; built tool."
+ },
+ {
+  "id": 2469,
+  "set": {
+   "concrete": [
+    "Put out 2 cubes and a ball.",
+    "Try to roll each one.",
+    "Find the one that is different."
+   ],
+   "visual": [
+    "Point to A, B and C.",
+    "Touch the flat faces on each shape.",
+    "Circle the one that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "sphere"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide answer no longer given; built tool."
+ },
+ {
+  "id": 2470,
+  "set": {
+   "concrete": [
+    "Hold each shape.",
+    "Try to roll it.",
+    "Feel for a curved part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given."
+ },
+ {
+  "id": 2471,
+  "set": {
+   "concrete": [
+    "Put out the shapes in Kay's groups.",
+    "Push each shape gently.",
+    "Watch which ones roll.",
+    "Find the shape in the wrong group."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere",
+      "cylinder",
+      "cube",
+      "square pyramid",
+      "cuboid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Question slide answer no longer given; removed the question; built tool."
+ },
+ {
+  "id": 2472,
+  "set": {
+   "concrete": [
+    "Hold a cube and a cuboid.",
+    "Put a sticky note on each face and count.",
+    "Put a dot sticker on each vertex and count."
+   ],
+   "visual": [
+    "Point to the cube and the rectangular prism.",
+    "Write the number of faces under each.",
+    "Write the number of vertices under each."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ],
+     "show": [
+      "faces",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide answer no longer given; slide shows both shapes."
+ },
+ {
+  "id": 2473,
+  "set": {
+   "concrete": [
+    "Push each shape on the table.",
+    "Watch which one rolls."
+   ],
+   "visual": [
+    "Point to A, B and C.",
+    "Color any curved part."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid",
+      "cylinder",
+      "square pyramid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide answer no longer given; built tool."
+ },
+ {
+  "id": 2474,
+  "set": {
+   "concrete": [
+    "Hold a triangular prism.",
+    "Put a dot sticker on each vertex.",
+    "Count the dots."
+   ],
+   "visual": [
+    "Point to the prism.",
+    "Touch each vertex and count.",
+    "Circle the group that fits."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; slide already shows the prism; no bracket aside."
+ },
+ {
+  "id": 2480,
+  "set": {
+   "visual": [
+    "Point to the part-whole: 8 on top, 6 in one part.",
+    "Write 2 in the empty part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model."
+ },
+ {
+  "id": 2482,
+  "set": {
+   "concrete": [
+    "Build 45: 4 rods and 5 cubes.",
+    "Take away the 5 cubes: 40 is left.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 cubes: 37 is left."
+   ],
+   "visual": [
+    "Draw a part-whole: 8 split into 5 and 3.",
+    "Point to the number line: 40 is circled.",
+    "Trace the jump back 5 from 45 to 40.",
+    "Trace the jump back 3 from 40 to 37."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the line, jumps and circled 40; Circle not the other word; one action per line."
+ },
+ {
+  "id": 2483,
+  "set": {
+   "visual": [
+    "Point to the Tens and Ones chart.",
+    "Point to the crossed-out rod: it became 10 ones.",
+    "Count all the ones: 13.",
+    "Count the ones not crossed out: 6. 1 ten and 6 is 16."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the chart with the exchange and crossed-out ones."
+ },
+ {
+  "id": 2484,
+  "set": {
+   "concrete": [
+    "Build 43: 4 rods and 3 cubes.",
+    "Take away the 3 cubes: 40 is left.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 4 cubes: 36 is left."
+   ],
+   "visual": [
+    "Draw a part-whole: 7 split into 3 and 4.",
+    "Point to 43 on the number line.",
+    "Draw a jump back 3 to the circled 40.",
+    "Draw a jump back 4 to 36."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the line with 40 circled; Circle not the other word; one action per line."
+ },
+ {
+  "id": 2485,
+  "set": {
+   "visual": [
+    "Point to 32 on the number line.",
+    "Draw a jump back 2 to 30.",
+    "Draw a jump back 3 more to 27."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the number line."
+ },
+ {
+  "id": 2487,
+  "set": {
+   "concrete": [
+    "Build 31: 3 rods and 1 cube.",
+    "Exchange 1 rod for 10 cubes: 2 rods and 11 cubes.",
+    "Take away 4 cubes.",
+    "Count what is left: 2 rods and 7 cubes, 27."
+   ],
+   "visual": [
+    "Draw 3 sticks and 1 dot.",
+    "Cross out 1 stick and draw 10 dots for it.",
+    "Cross out 4 dots.",
+    "Count what is left: 27."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 2488,
+  "set": {
+   "concrete": [
+    "Build 34: 3 rods and 4 cubes.",
+    "Take away 4 cubes: 30.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 cubes: 27, not 33."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 2489,
+  "set": {
+   "concrete": [
+    "Build 36: 3 rods and 6 cubes.",
+    "Take away the 6 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 2 cubes and count what is left."
+   ],
+   "visual": [
+    "Draw a part-whole for 8.",
+    "Point to 36 on the number line.",
+    "Jump back to the circled 30.",
+    "Jump back the rest of 8 and read where you land."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Exit answer no longer given; slide already shows the line with 30 circled; Circle not the other word."
+ },
+ {
+  "id": 2490,
+  "set": {
+   "concrete": [
+    "Build 12: 1 rod and 2 cubes.",
+    "Take away the 2 cubes.",
+    "Exchange the rod for 10 cubes.",
+    "Take away 7 cubes and count what is left."
+   ],
+   "visual": [
+    "Point to the part-whole: 9 is 2 and one more part.",
+    "Write the other part.",
+    "Draw a number line 2 to 13 and circle 10.",
+    "Jump back 2 to 10, then jump back the other part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; slide shows the part-whole; Circle not the other word; grammar."
+ },
+ {
+  "id": 2491,
+  "set": {
+   "concrete": [
+    "Build 31: 3 rods and 1 cube.",
+    "Take away the 1 cube: 30 is left.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 6 cubes and count what is left."
+   ],
+   "visual": [
+    "Draw a part-whole: 7 split into 1 and 6.",
+    "Draw a number line 23 to 32 and circle 30.",
+    "Jump back 1 to 30, then jump back 6."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; Circle not the other word; grammar."
+ },
+ {
+  "id": 2492,
+  "set": {
+   "concrete": [
+    "Build 46: 4 rods and 6 cubes.",
+    "Take away the 6 cubes: 40 is left.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 cubes and count what is left."
+   ],
+   "visual": [
+    "Draw a part-whole: 9 split into 6 and 3.",
+    "Draw a number line 36 to 47 and circle 40.",
+    "Jump back 6 to 40, then jump back 3."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide answer no longer given; Circle not the other word."
+ }
+]

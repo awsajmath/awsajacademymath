@@ -1,0 +1,973 @@
+[
+ {
+  "fid": 1402,
+  "set": {
+   "concrete": [
+    "Build the picture with rods and cubes.",
+    "Touch each ten and count in tens.",
+    "Count on the ones.",
+    "Put the tens under T and the ones under O on a chart."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "\"ten rods and one cubes\" reads as 10 rods and 1 cube."
+ },
+ {
+  "fid": 1405,
+  "set": {
+   "concrete": [
+    "Build the picture with rods and cubes.",
+    "Touch each ten and count in tens.",
+    "Count on the ones.",
+    "Put the tens under T and the ones under O on a chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 72,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual steps draw sticks and squares for rods and cubes, but the tool opened straw bundles; fixed \"ten rods and one cubes\"."
+ },
+ {
+  "fid": 1406,
+  "set": {
+   "concrete": [
+    "Build the picture with rods and cubes.",
+    "Touch each ten and count in tens.",
+    "Count on the ones.",
+    "Put the tens under T and the ones under O on a chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual steps draw sticks and squares for rods and cubes, but the tool opened straw bundles; fixed \"ten rods and one cubes\"."
+ },
+ {
+  "fid": 1407,
+  "set": {
+   "concrete": [
+    "Build the picture with rods and cubes.",
+    "Touch each ten and count in tens.",
+    "Count on the ones.",
+    "Put the tens under T and the ones under O on a chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 56,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual steps draw sticks and squares for rods and cubes, but the tool opened straw bundles; fixed \"ten rods and one cubes\"."
+ },
+ {
+  "fid": 1425,
+  "set": {
+   "concrete": [
+    "Cut 2 same-size paper circles: halves and fourths.",
+    "Color 1 half and 2 fourths.",
+    "Lay the circles on top of each other.",
+    "Compare the colored parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "\"Lay them on top of each other. Compare.\" was two actions on one line."
+ },
+ {
+  "fid": 1432,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "shade": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The fraction bar shows a 2/4 label beside the bar, which gives the asked count."
+ },
+ {
+  "fid": 1433,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The fraction bar showed a 3/4 label, and both tools shaded the first 3 parts when the slide shades parts 1, 3 and 4."
+ },
+ {
+  "fid": 1435,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "shade": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The fraction bar shows a 2/4 label, which settles Tiny's claim."
+ },
+ {
+  "fid": 1442,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "shade": 4
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The fraction bar shows a 4/4 label, which gives one whole."
+ },
+ {
+  "fid": 1443,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Partition cuts a triangle into 4 slivers from the top, not the 4 small triangles on the slide."
+ },
+ {
+  "fid": 1445,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "A ten frame loaded with 5 and 3 shows the total 8 in its counter box."
+ },
+ {
+  "fid": 1451,
+  "set": {
+   "concrete": [
+    "Put 8 red counters on 2 ten frames.",
+    "Add yellow counters until there are 15.",
+    "Count the yellow counters.",
+    "Take away the 8 red counters. The yellow ones are left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 5 lines."
+ },
+ {
+  "fid": 1465,
+  "set": {
+   "concrete": [
+    "Put a cut-out triangle on a paper clock face, like the first picture.",
+    "Turn it until it matches the next picture.",
+    "Count the quarter turns.",
+    "Say which way it turned."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 5 lines."
+ },
+ {
+  "fid": 1475,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 8,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "A ten frame loaded with 8 and 5 shows the total 13 in its counter box; start from the 8 red counters as the steps do."
+ },
+ {
+  "fid": 1482,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "barbuilder",
+     "story": "There are 11 pencils. Ali brings 3 more. Find how many pencils there are now.",
+     "target": {
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       11,
+       3
+      ]
+     },
+     "start": "bars"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The task is to write the numbers in the empty bar model, but the tool showed it filled in with 11 and 3."
+ },
+ {
+  "fid": 1485,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "barbuilder",
+     "story": "There are 7 red cars and 8 blue cars. Find how many cars in all.",
+     "target": {
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       7,
+       8
+      ]
+     },
+     "start": "bars"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The task is to write the numbers in the empty bar model, but the tool showed it filled in with 7 and 8."
+ },
+ {
+  "fid": 1489,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "kite"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "kite"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show sides numbers every side 1 to 4, which counts to the answer."
+ },
+ {
+  "fid": 1490,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show vertices numbers every vertex 1 to 5, which counts to the answer."
+ },
+ {
+  "fid": 1492,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "kite",
+      "right triangle"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "kite",
+      "right triangle",
+      "pentagon",
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Side numbers showed the kite's 4 sides and the name Kite, giving the blank and the odd one out."
+ },
+ {
+  "fid": 1496,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      {
+       "name": "square",
+       "rotate": 30
+      },
+      "square",
+      "circle",
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      {
+       "name": "square",
+       "rotate": 30
+      },
+      "square",
+      "circle",
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide shows 3 squares and 2 circles; the tool had 2 squares and 1 circle."
+ },
+ {
+  "fid": 1497,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon",
+      "parallelogram",
+      "octagon",
+      "triangle",
+      "circle"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon",
+      "parallelogram",
+      "octagon",
+      "triangle",
+      "circle"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show sides numbered every side, showing the counts 5, 4, 8, 3 and 0 from the answer."
+ },
+ {
+  "fid": 1499,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "square",
+      "right triangle",
+      "rectangle",
+      {
+       "name": "triangle",
+       "regular": false
+      },
+      "kite"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The steps spread out 6 tiles and the slide shows 6 shapes, but the tool had 5."
+ },
+ {
+  "fid": 1500,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "hexagon",
+      {
+       "name": "hexagon",
+       "regular": false
+      }
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "right triangle",
+      {
+       "name": "triangle",
+       "regular": false
+      },
+      "hexagon",
+      {
+       "name": "hexagon",
+       "regular": false
+      },
+      {
+       "name": "hexagon",
+       "regular": false
+      }
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Shape names and side numbers labeled every shape triangle or hexagon, which answers whether Kay is right."
+ },
+ {
+  "fid": 1502,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show faces numbers all 6 faces, which counts to the answer."
+ },
+ {
+  "fid": 1503,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show vertices numbers all 5 vertices, which counts to the answer."
+ },
+ {
+  "fid": 1506,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid",
+      "square pyramid",
+      "square pyramid",
+      "cone"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid",
+      "square pyramid",
+      "square pyramid",
+      "cone"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The book and the steps have 3 pyramids and 1 cone; the tool had 1 of each."
+ },
+ {
+  "fid": 1509,
+  "set": {
+   "concrete": [
+    "Put out a cube, a rectangular prism and a ball.",
+    "Try to roll each one.",
+    "Feel each one for a curved surface.",
+    "Find the one that is different."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use the US name shown on the slide: rectangular prism, not cuboid."
+ },
+ {
+  "fid": 1510,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cube",
+      "sphere"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cube",
+      "sphere"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide shows 2 cubes and a sphere; the tool had 1 cube."
+ },
+ {
+  "fid": 1513,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show faces and vertices numbered 6 faces and 8 vertices, the two answers."
+ },
+ {
+  "fid": 1515,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular prism"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show vertices numbered the prism's 6 vertices, which gives the group."
+ },
+ {
+  "fid": 1521,
+  "set": {
+   "concrete": [
+    "Build 34: 3 rods and 4 cubes.",
+    "Take away 4 cubes: 30.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 more cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 5 lines."
+ },
+ {
+  "fid": 1522,
+  "set": {
+   "concrete": [
+    "Build 36: 3 rods and 6 cubes.",
+    "Take away the loose cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away the rest of the 8 cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 5 lines."
+ },
+ {
+  "fid": 1523,
+  "set": {
+   "concrete": [
+    "Build 12: 1 rod and 2 cubes.",
+    "Take away the 2 cubes.",
+    "Exchange the rod for 10 cubes.",
+    "Take away the rest of the 9 cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 5 lines."
+ },
+ {
+  "fid": 1534,
+  "set": {
+   "concrete": [
+    "Show the top number with cubes or counters.",
+    "Add or take away the bottom number.",
+    "For 17 − 9, take away 7, then 2 more.",
+    "Count what you have."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each line packed a label and two actions together."
+ },
+ {
+  "fid": 1545,
+  "set": {
+   "concrete": [
+    "Fill 2 ten frames: 20.",
+    "Take away 2 from one frame.",
+    "Count what is left.",
+    "Do the same for 20 − 8."
+   ],
+   "visual": [
+    "Point to the 2 full ten frames.",
+    "Cross out 2 counters.",
+    "Count what is left.",
+    "Do the same for 20 − 8."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines and visual had 5."
+ },
+ {
+  "fid": 1546,
+  "set": {
+   "concrete": [
+    "Build 40 with 3 rods and 10 cubes.",
+    "Take away 1 cube.",
+    "Count what is left.",
+    "Do the same for 40 − 4."
+   ],
+   "visual": [
+    "Point to the number line from 35 to 40.",
+    "Jump back 1 from 40.",
+    "Read where you land.",
+    "Do the same for 40 − 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 7 lines and visual had 5."
+ },
+ {
+  "fid": 1551,
+  "set": {
+   "concrete": [
+    "Build 30 with 2 rods and 10 cubes.",
+    "Take away 9 cubes.",
+    "Count the rods and cubes left.",
+    "Compare it with 39."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 5 lines."
+ },
+ {
+  "fid": 1559,
+  "set": {
+   "concrete": [
+    "Build 43 with 4 rods and 3 cubes.",
+    "Check if there are enough cubes to take away 5.",
+    "Exchange 1 rod for 10 cubes if you need to.",
+    "Take away 5 cubes and 2 rods."
+   ],
+   "visual": [
+    "Draw 43 as sticks and dots.",
+    "Check if there are enough dots to cross out 5.",
+    "Break 1 stick into 10 dots if you need to.",
+    "Cross out 5 dots and 2 sticks."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Both lists had 5 lines and took 5 ones from 3 with no exchange."
+ },
+ {
+  "fid": 1565,
+  "set": {
+   "concrete": [
+    "Build Mo's 33 and Kim's 19 with rods and cubes.",
+    "Push them together.",
+    "Count all the rods and cubes.",
+    "Line them up to find how many more Mo has."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 1568,
+  "set": {
+   "visual": [
+    "Draw a number line 30 to 60.",
+    "Jump back 10 from 58, then 10 again."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The jumps had no starting number."
+ },
+ {
+  "fid": 1571,
+  "set": {
+   "concrete": [
+    "Build the base 10 on the mat with rods and cubes.",
+    "Count the rods and cubes: the whole.",
+    "Take away the blocks that are crossed out.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 5 lines."
+ },
+ {
+  "fid": 1580,
+  "set": {
+   "concrete": [
+    "Build Jo's 25 with 2 rods and 5 cubes.",
+    "Build Tom's balloons with 1 rod and 1 cube fewer than Jo's.",
+    "Count Tom's rods and cubes.",
+    "Count Jo's and Tom's blocks together."
+   ],
+   "visual": [
+    "Draw 2 bars: Jo 25, Tom shorter by 11.",
+    "Write Tom's number on Tom's bar.",
+    "Add the 2 bars."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 1586,
+  "set": {
+   "concrete": [
+    "Build cube towers 7, 4, 9 and 5.",
+    "Join 7 and 4: 11.",
+    "Add 9: 20.",
+    "Add the 5."
+   ],
+   "visual": [
+    "Draw a part-whole model with 4 parts: 7, 4, 9, 5.",
+    "Add the parts one at a time."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Concrete had 5 lines; \"Look for 10\" cannot be done, as no 2 of 7, 4, 9, 5 make 10."
+ },
+ {
+  "fid": 1589,
+  "set": {
+   "concrete": [
+    "Put out a shape block for each picture.",
+    "Sort them into 2 piles: stars and circles.",
+    "Count each pile.",
+    "Write the number in its row."
+   ],
+   "visual": [
+    "Cross off each picture as you count it.",
+    "Make a tally mark for each one.",
+    "Count the tally marks."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line in each list."
+ }
+]

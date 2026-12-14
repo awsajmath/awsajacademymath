@@ -1,0 +1,257 @@
+[
+ {
+  "id": 15,
+  "slug": "g1-compare-number-sentences",
+  "slide": 8,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "towers [21,23] and bar values 21/23 are not the numbers in the steps (14, +7, +9); totals shown on a 'do not work it out' problem",
+   "wording": "ok"
+  },
+  "problem": "Both tools open the worked-out totals (towers of 21 and 23, bars valued 21 and 23) while the text says start with 2 towers/bars of 14 and the slide says 'Do not work it out'; the shared 14 is no longer visible.",
+  "suggested": "concrete_tool: {k:'cubes', towers:[14,14]} (students add 7 and 9 as the steps say). visual_tool: bar model showing each bar as 14 plus a part (parts [14,7] and [14,9], totals hidden), like the slide picture. Visual line 1 could be 'Look at the 2 bars. Both start with 14.'"
+ },
+ {
+  "id": 16,
+  "slug": "g1-flexibly-partition-numbers-to-100",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 17,
+  "slug": "g1-temperature",
+  "slide": 19,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "thermometer is horizontal; 'up' should be 'along'",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual marks:[60] shows the answer before the student jumps",
+   "wording": "ok"
+  },
+  "problem": "The visual tool opens with the mark already on 60, which gives away the You Do answer; also the slide thermometer lies sideways, so 'Run a finger up' does not match the picture.",
+  "suggested": "concrete line 3: 'Run a finger along in 10s to the end of the red line: 60.' visual_tool: {k:'numberline',from:0,to:100,step:10,labels:'all',marks:[{at:60,show:'?'}]} (or no mark, so the student marks it)."
+ },
+ {
+  "id": 18,
+  "slug": "g1-make-tally-charts",
+  "slide": 18,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 19,
+  "slug": "g1-count-in-3s",
+  "slide": 19,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "concrete has no object to move; one vague step",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "number line may show 72 and 75 (the answers); hundred square hides them but the line does not",
+   "wording": "ok"
+  },
+  "problem": "Concrete is one line with no hands-on action (no counter), and the visual number line 63 to 78 will likely label 72 and 75, the missing numbers.",
+  "suggested": "concrete: 'Put a counter on 63 on a 100 square.' 'Jump it 3 each time: 66, 69.' 'Say the next 2 numbers.' visual_tool: add hide:[72,75] to the number line."
+ },
+ {
+  "id": 20,
+  "slug": "g1-block-diagrams",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 21,
+  "slug": "g1-calculate-with-money",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Stop at 60' tells the answer; does not say to match the arrow"
+  },
+  "problem": "The desk number line step is fine for the floor rule, but 'Stop at 60' gives the answer without linking to the slide's arrow.",
+  "suggested": "concrete: 'Put a counter on 0 on your desk number line, 0 to 100.' 'Look at the arrow on the slide.' 'Move the counter in jumps of 10 to the same place: 60.'"
+ },
+ {
+  "id": 22,
+  "slug": "g1-recognise-a-half",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Stop at 70' tells the answer; does not say to match the arrow"
+  },
+  "problem": "Same as item 21: 'Stop at 70' gives the answer without linking to the slide's arrow.",
+  "suggested": "concrete: 'Put a counter on 0 on your desk number line, 0 to 100.' 'Look at the arrow on the slide.' 'Move the counter in jumps of 10 to the same place: 70.'"
+ },
+ {
+  "id": 23,
+  "slug": "g1-describe-movement",
+  "slide": 13,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 24,
+  "slug": "g1-measure-in-grams",
+  "slide": 19,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "real object will not read 30; step mixes the real scale with the slide's reading",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "A random classroom object will not weigh 30 g, so 'Follow the pointer to the number: 30' will not match the real scale.",
+  "suggested": "concrete: 'Put cubes on a kitchen scale, one at a time.' 'Stop when the pointer is on 30.' 'Write the unit: 30 g.'"
+ },
+ {
+  "id": 25,
+  "slug": "g1-introduction-to-parts-and-whole",
+  "slide": 9,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "touching a printed picture is barely hands-on; sorting word cards onto it would be",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "part-whole model does not match 'draw a big loop' text",
+   "wording": "ok"
+  },
+  "problem": "The visual text says draw a loop with parts inside, but the tool opens a part-whole model; a printed picture is a weak hands-on step.",
+  "suggested": "visual: 'Write tree in the whole.' 'Write leaf and trunk in the parts.' 'The bird is not in the tree. Leave it out.' (keeps the partwhole tool). Concrete could use word cards: 'Put the leaf and trunk cards on the tree picture. Leave the bird and cloud cards off.'"
+ },
+ {
+  "id": 26,
+  "slug": "g1-make-equal-groups-grouping",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 27,
+  "slug": "g1-divide-by-10",
+  "slide": 17,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "sibling card 2: 100 loose 'stickers' snapped into towers (over 30 pieces, story object not turned into rods/counters)",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The rewritten card 1 (ten rods for 50) is good, but card 2 on the same slide still says 'Count out 100 stickers. Snap them into towers of 10': 100 loose pieces, a story object, and stickers cannot snap.",
+  "suggested": "card 2 concrete: 'Build 100 with ten rods. They are the stickers.' 'Each rod is 1 page of 10.' 'Count the rods: 10 pages.' Card 1: no change."
+ },
+ {
+  "id": 28,
+  "slug": "g1-count-in-fractions-up-to-a-whole",
+  "slide": 22,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "cannot uncolor a colored paper strip; use counters on the strip",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Uncolor' is not plain English"
+  },
+  "problem": "'Uncolor' is not a real action on paper and not a plain word for ELL students.",
+  "suggested": "concrete: 'Take the printed fifths strip.' 'Put 1 counter on each part: 5 fifths.' 'Take 1 counter off each time: 4, 3, 2 fifths.'"
+ },
+ {
+  "id": 29,
+  "slug": "g1-draw-pictograms-2-5-and-10",
+  "slide": 22,
+  "verdict": "fail",
+  "checks": {
+   "math": "visual steps give 4 circles, not 3 and a half",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Concrete is right, but the visual 'Draw a circle above each jump' on a line in 10s to 35 gives 4 circles (the last jump is only 5), which does not lead to 3 and a half circles.",
+  "suggested": "visual: 'Draw 3 circles. Count in 10s: 10, 20, 30.' 'Draw half a circle for 5 more: 35.' 'Count: 3 and a half circles.' Teacher words: '1 circle is 10. Half a circle is 5.'"
+ }
+]

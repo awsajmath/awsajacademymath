@@ -1,0 +1,3233 @@
+[
+ {
+  "id": 3362,
+  "set": {
+   "visual": [
+    "Draw 2 ten frames: 8 dots and 7 dots.",
+    "Circle 2 of the 7 dots to fill the first frame.",
+    "Read 10 and 5: 15."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Visual line had two actions and moved dots in a drawing."
+ },
+ {
+  "id": 3363,
+  "set": {
+   "concrete": [
+    "Make a row of 6 red cubes for Red.",
+    "Make a row of 4 blue cubes for Blue.",
+    "Line up the rows. Count the extra red cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      6,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the red row and the blue row.",
+    "Draw a line from each blue circle to a red circle.",
+    "Count the red circles with no line."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "Red",
+      "Blue"
+     ],
+     "vals": [
+      6,
+      4
+     ],
+     "key": 1,
+     "unit": "child"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete tool used barchart keys not in the kit and the cube step had no numbers."
+ },
+ {
+  "id": 3364,
+  "set": {
+   "visual": [
+    "Draw a number line from 50 to 75.",
+    "Draw a jump of 25 from 50.",
+    "Land on 75."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual step drew coins but the tool is a number line."
+ },
+ {
+  "id": 3365,
+  "set": {
+   "concrete": [
+    "Build 46: 4 rods and 6 cubes.",
+    "Build 27: 2 rods and 7 cubes.",
+    "Trade 10 cubes for 1 rod.",
+    "Count 7 rods and 3 cubes: 73."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "b": 27,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 46 and 27 with sticks and dots.",
+    "Circle 10 dots. They make 1 new stick.",
+    "Count the sticks and dots: 73."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "b": 27,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "wording"
+  ],
+  "why": "Extra pvchart tool, UK word for circle, and a visual tool loaded with the answer."
+ },
+ {
+  "id": 3366,
+  "set": {
+   "concrete": [
+    "Lay 5 craft sticks: 4 up and 1 across.",
+    "Lay 5 more the same way.",
+    "Lay 1 more stick.",
+    "Count: 5, 10, 11."
+   ],
+   "visual": [
+    "Point to the first group of 5 marks.",
+    "Point to the next group of 5 marks.",
+    "Point to the 1 mark left.",
+    "Count: 5, 10, 11."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "n": 11,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the marks; UK stick and circle words; number line tool did not match."
+ },
+ {
+  "id": 3368,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "Red",
+      "Blue"
+     ],
+     "vals": [
+      4,
+      6
+     ],
+     "key": 1,
+     "unit": "child"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool used barchart with keys not in the kit."
+ },
+ {
+  "id": 3369,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "square",
+      "circle",
+      "triangle"
+     ],
+     "counts": [
+      5,
+      3,
+      4
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was an empty objects tool with no setup."
+ },
+ {
+  "id": 3370,
+  "set": {
+   "concrete": [
+    "Make a row of 4 cubes for Red.",
+    "Make a row of 2 cubes for Blue.",
+    "Make a row of 3 cubes for Green.",
+    "Each cube is 1 child."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      4,
+      2,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 1 circle for each child in each row.",
+    "Line up the circles at the left."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "Red",
+      "Blue",
+      "Green"
+     ],
+     "vals": [
+      4,
+      2,
+      3
+     ],
+     "key": 1,
+     "unit": "child"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Tools did not match cubes and drawn circles; unclear concrete line."
+ },
+ {
+  "id": 3371,
+  "set": {
+   "concrete": [
+    "Make each row with craft sticks.",
+    "Count each group of 5 sticks.",
+    "Count on the 1s."
+   ],
+   "visual": [
+    "Circle each group of 5 marks on the slide.",
+    "Count in 5s, then count on the 1s.",
+    "Write the total."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "Cat",
+      "Dog",
+      "Fish",
+      "Bird"
+     ],
+     "counts": [
+      7,
+      5,
+      0,
+      3
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "UK stick, gate and circle words; number line tool did not match."
+ },
+ {
+  "id": 3372,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      5,
+      3,
+      6
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 1 circle for each child.",
+    "Start each row at the line."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "Swim",
+      "Run",
+      "Jump"
+     ],
+     "vals": [
+      5,
+      3,
+      6
+     ],
+     "key": 1,
+     "unit": "child"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Grid and barchart tools did not match cubes and the picture graph."
+ },
+ {
+  "id": 3373,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      5,
+      3,
+      6
+     ]
+    }
+   ],
+   "visual": [
+    "Count all the circles.",
+    "Match the Run and Jump circles.",
+    "Count the Jump circles with no match."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "Swim",
+      "Run",
+      "Jump"
+     ],
+     "vals": [
+      5,
+      3,
+      6
+     ],
+     "key": 1,
+     "unit": "child"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools did not match the cubes and the picture graph; a line had two actions."
+ },
+ {
+  "id": 3374,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the key: 1 circle is 1 child.",
+    "Point to the 3 blue circles for Bus.",
+    "Point to the 5 orange circles for Car.",
+    "Both rows use the same key."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "Bus",
+      "Car"
+     ],
+     "vals": [
+      3,
+      5
+     ],
+     "key": 1,
+     "unit": "child"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the graph; barchart keys not in the kit."
+ },
+ {
+  "id": 3375,
+  "set": {
+   "concrete": [
+    "Count out 8 craft sticks.",
+    "Lay 4 sticks up and 1 across.",
+    "Lay the other sticks up next to them."
+   ],
+   "visual": [
+    "Draw 4 marks.",
+    "Draw 1 mark across them.",
+    "Draw the marks left to make 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "n": 8,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "UK stick word, crowded lines, and a number line tool that did not match."
+ },
+ {
+  "id": 3376,
+  "set": {
+   "concrete": [
+    "Make each row with craft sticks.",
+    "Count the group of 5 sticks.",
+    "Count on the 1s."
+   ],
+   "visual": [
+    "Circle each group of 5 marks on the slide.",
+    "Count on the marks left."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "Apple",
+      "Pear"
+     ],
+     "counts": [
+      6,
+      9
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete count gave the You Do totals; UK stick and circle words; tool mismatch."
+ },
+ {
+  "id": 3377,
+  "set": {
+   "concrete": [
+    "Put a counter on each blue circle.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to the blue row only.",
+    "Touch each blue circle once."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "Red",
+      "Blue",
+      "Green"
+     ],
+     "vals": [
+      3,
+      5,
+      2
+     ],
+     "key": 1,
+     "unit": "child"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete gave the You Do answer; barchart keys not in the kit."
+ },
+ {
+  "id": 3378,
+  "set": {
+   "concrete": [
+    "Make a row of 4 cubes for Bus.",
+    "Make a row of 6 cubes for Car.",
+    "Make a row of 2 cubes for Walk."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      4,
+      6,
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 1 circle for each child in each row.",
+    "Line up the circles at the left."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Grid tool did not match cubes and the visual tool showed the finished You Do graph."
+ },
+ {
+  "id": 3379,
+  "set": {
+   "concrete": [
+    "Make a row of cubes for each color: 6, 7, 5, 2.",
+    "Line up the rows at the left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      6,
+      7,
+      5,
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 1 circle for each vote in each row.",
+    "Line up the circles at the left."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 7,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Grid tool did not match cubes and the visual tool showed the finished You Do graph."
+ },
+ {
+  "id": 3380,
+  "set": {
+   "concrete": [
+    "Count out 13 craft sticks.",
+    "Make a group of 5: 4 up and 1 across.",
+    "Make groups of 5 until you cannot.",
+    "Lay the sticks left up."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tally",
+     "n": 0
+    }
+   ],
+   "visual": [
+    "Draw a group of 5 marks.",
+    "Draw another group of 5 marks.",
+    "Draw the marks left to make 13."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "n": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit tools showed the finished tally; UK stick word and gate wording; number line tool mismatch."
+ },
+ {
+  "id": 3381,
+  "set": {
+   "concrete": [
+    "Put out 1 cube for each child: 5 children.",
+    "Count the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 5
+    }
+   ],
+   "visual": [
+    "Draw 1 circle for each child.",
+    "Count your circles."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "Children"
+     ],
+     "vals": [
+      5
+     ],
+     "key": 1,
+     "unit": "child"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "Barchart keys not in the kit; visual gave the Exit answer."
+ },
+ {
+  "id": 3382,
+  "set": {
+   "concrete": [
+    "Give out shape cards to match the picture.",
+    "Sort the cards into circles and stars.",
+    "Make a tally mark for each card."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "circle",
+      "star"
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "circle",
+      "star"
+     ],
+     "counts": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Concrete and tool gave the hidden totals; counters tool did not match."
+ },
+ {
+  "id": 3383,
+  "set": {
+   "concrete": [
+    "Make rows of cubes: 4 Cat, 7 Dog, 2 Fish.",
+    "Push all the cubes together and count.",
+    "Line up the Cat and Dog rows.",
+    "Count the extra Dog cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      4,
+      7,
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Count all the circles.",
+    "Match the Cat and Dog circles.",
+    "Count the Dog circles with no match."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "Cat",
+      "Dog",
+      "Fish"
+     ],
+     "vals": [
+      4,
+      7,
+      2
+     ],
+     "key": 1,
+     "unit": "child"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Concrete gave the hidden answers; barchart keys and number line tool did not match."
+ },
+ {
+  "id": 3384,
+  "set": {
+   "concrete": [
+    "Make rows of cubes: 6, 7, 5, 2.",
+    "Push all the cubes together and count.",
+    "Line up the Yellow and Red rows.",
+    "Count the extra Yellow cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      6,
+      7,
+      5,
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Count all the circles.",
+    "Match the Red and Yellow circles.",
+    "Count the Yellow circles with no match."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "Blue",
+      "Yellow",
+      "Green",
+      "Red"
+     ],
+     "vals": [
+      6,
+      7,
+      5,
+      2
+     ],
+     "key": 1,
+     "unit": "vote"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Concrete gave the hidden answers; barchart keys and number line tool did not match."
+ },
+ {
+  "id": 3387,
+  "set": {
+   "visual": [
+    "Draw a place value chart: H, T, O.",
+    "Write 3, 4, 7 in the chart.",
+    "Circle the 4 under T: 4 tens is 40."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Last visual line was a statement, not an action."
+ },
+ {
+  "id": 3389,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count all 7 equal parts.",
+    "Count the 3 shaded parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar in 7 parts with 3 shaded."
+ },
+ {
+  "id": 3390,
+  "set": {
+   "concrete": [
+    "Fold a strip into 8 equal parts.",
+    "Shade 5 parts.",
+    "Put a 5 card on top and an 8 card below."
+   ],
+   "visual": [
+    "Draw a bar in 8 equal parts.",
+    "Shade 5 parts.",
+    "Point to the 5 shaded parts: 5 is the numerator."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "id": 3391,
+  "set": {
+   "concrete": [
+    "Fold one strip into 4 parts and one into 6 parts.",
+    "Shade 1 part on each.",
+    "Lay them together: which is longer?"
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar: 1 parts."
+ },
+ {
+  "id": 3392,
+  "set": {
+   "visual": [
+    "Point to the 4 blue parts on the top bar.",
+    "Point to the 2 orange parts on the bottom bar.",
+    "The longer shading is the greater fraction."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3393,
+  "set": {
+   "visual": [
+    "Point to the 3 blue parts on the eighths bar.",
+    "Point to the 3 orange parts on the fifths bar.",
+    "Fifths are bigger parts, so the orange shading is longer."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3394,
+  "set": {
+   "visual": [
+    "Point to the 5 blue parts on the top bar.",
+    "Point to the 7 orange parts on the bottom bar.",
+    "Compare where the 2 shadings end."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3395,
+  "set": {
+   "visual": [
+    "Point to the 2 bars on the slide.",
+    "Shade 2 of the 3 parts on the top bar.",
+    "Shade 2 of the 5 parts on the bottom bar.",
+    "Compare where the 2 shadings end."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the empty bars to shade."
+ },
+ {
+  "id": 3396,
+  "set": {
+   "visual": [
+    "Point to the 5 blue parts on the eighths bar.",
+    "Point to the 5 orange parts on the sixths bar.",
+    "Compare where the 2 shadings end."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3397,
+  "set": {
+   "visual": [
+    "Draw a 0 to 1 number line in tenths.",
+    "Mark 1, 3, 7 and 9 tenths.",
+    "Read them left to right."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Garbled spacing in the fraction list."
+ },
+ {
+  "id": 3398,
+  "set": {
+   "concrete": [
+    "Take 2 paper strips of the same length.",
+    "Fold each strip into 6 equal parts.",
+    "Shade 4 parts on one and 1 part on the other.",
+    "Lay them together: which is longer?"
+   ],
+   "visual": [
+    "Point to the 4 blue parts on the top bar.",
+    "Point to the 1 orange parts on the bottom bar.",
+    "Compare where the 2 shadings end."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "steps"
+  ],
+  "why": "Slide already shows the shaded bars; grammar 1 parts."
+ },
+ {
+  "id": 3399,
+  "set": {
+   "visual": [
+    "Point to the 2 blue parts on the top bar.",
+    "Point to the 4 orange parts on the bottom bar.",
+    "Compare where the 2 shadings end."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3400,
+  "set": {
+   "concrete": [
+    "Shade 5 parts and 2 parts on 2 printed sevenths strips.",
+    "Lay them together and compare.",
+    "Shade 3 parts on each of 2 printed eighths strips.",
+    "Lay them together and compare."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Lines had several actions and gave away the = answer."
+ },
+ {
+  "id": 3401,
+  "set": {
+   "visual": [
+    "Point to the 2 bars on the slide.",
+    "Shade 3 of the 4 parts on the top bar.",
+    "Shade 3 of the 8 parts on the bottom bar.",
+    "Compare where the 2 shadings end."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the empty bars to shade."
+ },
+ {
+  "id": 3402,
+  "set": {
+   "concrete": [
+    "Shade 2 parts on printed ninths and fifths strips.",
+    "Lay them together and compare.",
+    "Shade 4 parts on printed sevenths and twelfths strips.",
+    "Lay them together and compare."
+   ],
+   "visual": [
+    "Draw same-length bars for each pair.",
+    "Shade the parts on each bar.",
+    "Compare the shaded lengths."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "id": 3404,
+  "set": {
+   "concrete": [
+    "Shade 6 parts and 3 parts on 2 printed eighths strips.",
+    "Lay them together and compare.",
+    "Shade 4 parts on each of 2 printed ninths strips.",
+    "Lay them together and compare."
+   ],
+   "visual": [
+    "Draw 2 same-length bars for each pair.",
+    "Shade each fraction.",
+    "Compare the shaded lengths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions; visual had no shading step."
+ },
+ {
+  "id": 3405,
+  "set": {
+   "concrete": [
+    "Shade 3 parts on a printed eighths strip.",
+    "Shade 5, 1, 7 and 2 parts on 4 more eighths strips.",
+    "Keep the strips longer than the 3 eighths strip."
+   ],
+   "visual": [
+    "Draw a bar in 8 equal parts.",
+    "Shade 3 parts.",
+    "Look for the fractions with more than 3 parts."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Garbled fraction spacing and two actions per line."
+ },
+ {
+  "id": 3406,
+  "set": {
+   "visual": [
+    "Point to the 5 blue parts on the sixths bar.",
+    "Point to the 5 orange parts on the ninths bar.",
+    "Compare where the 2 shadings end."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3409,
+  "set": {
+   "visual": [
+    "Point to each coin on the slide.",
+    "Say the count for each coin: 50, 60, 70, 75."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the coins."
+ },
+ {
+  "id": 3412,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count all 4 equal parts.",
+    "Point to the 1 shaded part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar with 1 of 4 shaded."
+ },
+ {
+  "id": 3413,
+  "set": {
+   "concrete": [
+    "Put 5 cubes on one side of a balance. They are the 5 kg.",
+    "Put 2 cubes on the other side. They are the 2 kg.",
+    "The 5 side goes down. It is heavier.",
+    "Make the sign open to the 5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside and a cube is not 1 kg."
+ },
+ {
+  "id": 3414,
+  "set": {
+   "concrete": [
+    "Fold a strip into 6 equal parts.",
+    "Open the strip.",
+    "Touch each part and count."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Touch each part and count: 6."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the bar; lines had two actions."
+ },
+ {
+  "id": 3415,
+  "set": {
+   "visual": [
+    "Point to the 1 blue part on the sixths bar.",
+    "Point to the 1 orange part on the fifths bar.",
+    "The sixth is the smaller part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3416,
+  "set": {
+   "visual": [
+    "Point to the 1 blue part on the fourths bar.",
+    "Point to the 1 orange part on the thirds bar.",
+    "The fourth is the smaller part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3417,
+  "set": {
+   "visual": [
+    "Point to the 1 blue part on the sevenths bar.",
+    "Point to the 1 orange part on the fifths bar.",
+    "Compare the 2 shaded parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3418,
+  "set": {
+   "visual": [
+    "Point to the 2 bars on the slide.",
+    "Shade 1 part of the halves bar.",
+    "Shade 1 part of the fourths bar.",
+    "Compare the 2 shaded parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the empty bars to shade."
+ },
+ {
+  "id": 3419,
+  "set": {
+   "visual": [
+    "Point to the 1 blue part on the eighths bar.",
+    "Point to the 1 orange part on the thirds bar.",
+    "Compare the 2 shaded parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3421,
+  "set": {
+   "visual": [
+    "Point to the 1 blue part on the thirds bar.",
+    "Point to the 1 orange part on the sixths bar.",
+    "Compare the 2 shaded parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3422,
+  "set": {
+   "visual": [
+    "Point to the 1 blue part on the ninths bar.",
+    "Point to the 1 orange part on the fourths bar.",
+    "Compare the 2 shaded parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3423,
+  "set": {
+   "concrete": [
+    "Shade 1 part on printed fifths and eighths strips.",
+    "Lay them together and compare.",
+    "Shade 1 part on printed tenths and sevenths strips.",
+    "Lay them together and compare."
+   ],
+   "visual": [
+    "Draw 2 same-length bars for fifths and eighths.",
+    "Draw 2 same-length bars for tenths and sevenths.",
+    "Shade 1 part of each bar."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "id": 3424,
+  "set": {
+   "concrete": [
+    "Take the 11 and 12 strips from a fraction strip set.",
+    "Shade 1 part of each.",
+    "Lay them together and compare."
+   ],
+   "visual": [
+    "Draw 2 long bars the same length.",
+    "Split one into 11 parts and one into 12 parts.",
+    "Shade 1 part of each and compare."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the You Do answer."
+ },
+ {
+  "id": 3425,
+  "set": {
+   "visual": [
+    "Draw bars for 5, 6, 7 and 8 parts under each other.",
+    "Shade 1 part of each.",
+    "Find the parts between the fifth and the eighth."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave away the You Do answer."
+ },
+ {
+  "id": 3426,
+  "set": {
+   "concrete": [
+    "Shade 1 part on printed sevenths and eighths strips.",
+    "Lay them together and compare.",
+    "Shade 1 part on printed tenths and eighths strips.",
+    "Lay them together and compare."
+   ],
+   "visual": [
+    "Draw same-length bars for 7, 8 and 10 parts.",
+    "Shade 1 part of each.",
+    "Compare the shaded parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Terse lines with no clear action."
+ },
+ {
+  "id": 3427,
+  "set": {
+   "visual": [
+    "Draw a bar in 4 parts and shade 1.",
+    "Draw bars for 3, 6, 2 and 10 parts under it.",
+    "Shade 1 part of each.",
+    "Find the shaded parts that are shorter."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual ended with a question and had two actions in a line."
+ },
+ {
+  "id": 3428,
+  "set": {
+   "visual": [
+    "Point to the 1 blue part on the tenths bar.",
+    "Point to the 1 orange part on the sixths bar.",
+    "Compare the 2 shaded parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw-bar step but the slide already shows the shaded bars; point to them."
+ },
+ {
+  "id": 3431,
+  "set": {
+   "concrete": [
+    "Build 45 twice: 4 rods and 5 cubes each.",
+    "Trade 10 cubes for 1 rod.",
+    "Count 9 rods: 90."
+   ],
+   "visual": [
+    "Draw 45 twice with sticks and dots.",
+    "Circle 10 dots. They make 1 new stick.",
+    "Count the sticks: 90."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "UK word for circle and lines with two actions."
+ },
+ {
+  "id": 3435,
+  "set": {
+   "concrete": [
+    "Build 34: 3 rods and 4 cubes.",
+    "Build 43: 4 rods and 3 cubes.",
+    "Compare the rods: 3 and 4."
+   ],
+   "visual": [
+    "Find 34 and 43 on a hundred chart.",
+    "Point to the number further on."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Hundred square is not US wording; material not named."
+ },
+ {
+  "id": 3436,
+  "set": {
+   "visual": [
+    "Point to the angle and its orange arc.",
+    "Draw a square corner at the point of the angle.",
+    "Smaller than the square corner is acute."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the angle; lines had two actions."
+ },
+ {
+  "id": 3437,
+  "set": {
+   "visual": [
+    "Point to the angle and its orange arc.",
+    "Draw a square corner at the point of the angle.",
+    "Bigger than the square corner is obtuse."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the angle; lines had two actions."
+ },
+ {
+  "id": 3438,
+  "set": {
+   "visual": [
+    "Point to angle A and angle B.",
+    "Compare the 2 orange arcs.",
+    "The opening is the same."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows both angles."
+ },
+ {
+  "id": 3439,
+  "set": {
+   "concrete": [
+    "Fold a paper corner to make a right-angle checker.",
+    "Hold it on each angle.",
+    "Put a counter on each angle that fits inside."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Mark A or O clashed with the angle letters; two actions in a line."
+ },
+ {
+  "id": 3440,
+  "set": {
+   "concrete": [
+    "Make each angle with 2 straws.",
+    "Lay them on top of each other at the corner.",
+    "Line them up: smallest opening first."
+   ],
+   "visual": [
+    "Point to angles A, B and C.",
+    "Hold the checker on each angle.",
+    "Write acute, right or obtuse under each."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was a one-line instruction with no picture step."
+ },
+ {
+  "id": 3441,
+  "set": {
+   "visual": [
+    "Point to the 2 hands on the clock.",
+    "Trace a square corner from 12 to 3.",
+    "The blue hand is inside the corner."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the clock hands."
+ },
+ {
+  "id": 3442,
+  "set": {
+   "concrete": [
+    "Make both angles with straws.",
+    "Lay them on top at the corner.",
+    "Compare the openings."
+   ],
+   "visual": [
+    "Point to angle A and angle B.",
+    "Hold the checker on each angle.",
+    "Compare the 2 orange arcs."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Concrete gave away the You Do answer; visual had no picture step."
+ },
+ {
+  "id": 3443,
+  "set": {
+   "visual": [
+    "Draw a square corner first.",
+    "Draw one angle inside the corner.",
+    "Draw one angle wider than the corner."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Line had two actions."
+ },
+ {
+  "id": 3444,
+  "set": {
+   "concrete": [
+    "Set a clock to 10:00.",
+    "Hold the checker on the hands.",
+    "Check if the hands fit inside the corner."
+   ],
+   "visual": [
+    "Point to the 2 hands on the clock.",
+    "Trace a square corner from 9 to 12.",
+    "Look where the blue hand is."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Concrete gave the Exit answer; the slide already shows the clock."
+ },
+ {
+  "id": 3445,
+  "set": {
+   "concrete": [
+    "Hold a paper corner (a right-angle checker) on each angle.",
+    "Mark the angles that go past the corner."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Line had two actions."
+ },
+ {
+  "id": 3446,
+  "set": {
+   "concrete": [
+    "Set a clock to 4:00.",
+    "Hold the checker on the hands.",
+    "Check if a hand goes past the corner."
+   ],
+   "visual": [
+    "Point to the 2 hands on the clock.",
+    "Trace a square corner from 12 to 3.",
+    "Look where the blue hand is."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Concrete gave the hidden answer; the slide already shows the clock."
+ },
+ {
+  "id": 3448,
+  "set": {
+   "concrete": [
+    "Make each angle with 2 straws.",
+    "Lay them on top of each other at the corner.",
+    "Line them up from the smallest opening."
+   ],
+   "visual": [
+    "Point to angles A, B, C and D.",
+    "Hold the checker on each angle.",
+    "Compare the orange arcs."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was a one-line instruction with no picture step; two actions in a line."
+ },
+ {
+  "id": 3451,
+  "set": {
+   "visual": [
+    "Draw a number line from 56.",
+    "Jump 30 to 86.",
+    "Jump 2 to 88."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Vague line and two jumps in one line."
+ },
+ {
+  "id": 3452,
+  "set": {
+   "concrete": [
+    "Make a 5 cm by 3 cm rectangle on cm grid paper.",
+    "Trace around the edge with a finger.",
+    "Count each cm: 16."
+   ],
+   "visual": [
+    "Point to the rectangle on the slide.",
+    "Write the length on all 4 sides.",
+    "Add the 4 sides: 5, 3, 5, 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "steps"
+  ],
+  "why": "The slide already shows the rectangle; round is not US wording."
+ },
+ {
+  "id": 3455,
+  "set": {
+   "concrete": [
+    "Fill a 1 liter jug with a 100 mL cup.",
+    "Count the cups: 10.",
+    "10 cups of 100 mL is 1,000 mL."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Line had two actions."
+ },
+ {
+  "id": 3456,
+  "set": {
+   "visual": [
+    "Point to the jug on the slide.",
+    "Point to each long mark from 0 to 500.",
+    "Count the marks in 100s up to the water line."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the jug; point to it instead of drawing it."
+ },
+ {
+  "id": 3457,
+  "set": {
+   "visual": [
+    "Point to the jug on the slide.",
+    "Circle the top mark: 1,000 is the capacity.",
+    "Circle the water line: 600 is the volume."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "UK word for circle; the slide already shows the jug."
+ },
+ {
+  "id": 3458,
+  "set": {
+   "concrete": [
+    "Fill a jug to 400 mL and another to 700 mL.",
+    "Stand them side by side on the table.",
+    "Read the numbers: 400 mL < 700 mL."
+   ],
+   "visual": [
+    "Point to jug A and jug B on the slide.",
+    "Read the water line in A: 400 mL.",
+    "Read the water line in B: 700 mL."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside; the slide already shows the 2 jugs."
+ },
+ {
+  "id": 3459,
+  "set": {
+   "concrete": [
+    "Fill 3 one-liter jugs: 3,000 mL.",
+    "Fill one jug to 300 mL.",
+    "Stand them side by side on the table.",
+    "Read the numbers: 3,000 mL > 300 mL."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Line had two actions."
+ },
+ {
+  "id": 3460,
+  "set": {
+   "visual": [
+    "Point to the jug on the slide.",
+    "Point to the small mark between 200 and 300.",
+    "Count the marks in 50s up to the water line."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the jug; point to it instead of drawing it."
+ },
+ {
+  "id": 3461,
+  "set": {
+   "concrete": [
+    "Fill a jug to 600 mL and another to 400 mL.",
+    "Stand them side by side on the table.",
+    "Read the numbers: 600 mL > 400 mL."
+   ],
+   "visual": [
+    "Point to jug A and jug B on the slide.",
+    "Read the scale of each jug.",
+    "Read the water line in each jug."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside; the slide already shows the 2 jugs."
+ },
+ {
+  "id": 3462,
+  "set": {
+   "concrete": [
+    "Show a 1 liter jug: it holds 1,000 mL.",
+    "Fill a jug to 500 mL and another to 1,000 mL.",
+    "Stand them side by side on the table.",
+    "Read the numbers: 500 mL < 1,000 mL."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside about jug pictures the slide does not have."
+ },
+ {
+  "id": 3464,
+  "set": {
+   "concrete": [
+    "Pour water into a 500 mL jug to match the slide.",
+    "Put a sticky note on the water line.",
+    "Read the number by the note."
+   ],
+   "visual": [
+    "Point to the jug on the slide.",
+    "Point to each long mark from 0 to 500.",
+    "Count the marks in 100s up to the water line."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "Steps gave the You Do answer; the slide already shows the jug."
+ },
+ {
+  "id": 3465,
+  "set": {
+   "concrete": [
+    "Fill 2 jugs to match jugs A and B on the slide.",
+    "Stand them side by side on the table.",
+    "Read each jug's scale and compare."
+   ],
+   "visual": [
+    "Point to jug A and jug B on the slide.",
+    "Read the scale of each jug.",
+    "Read the water line in each jug."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture"
+  ],
+  "why": "Steps gave the You Do readings; bracket aside; the slide already shows the jugs."
+ },
+ {
+  "id": 3466,
+  "set": {
+   "concrete": [
+    "Fill a 1 liter jug with water.",
+    "Pour half into a second jug.",
+    "Fill a third jug to 600 mL.",
+    "Compare the second and third jugs."
+   ],
+   "visual": [
+    "Draw a jug scale from 0 to 1,000 mL.",
+    "Mark half of the jug.",
+    "Mark 600 mL.",
+    "Compare the 2 marks."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answer; lines had two actions."
+ },
+ {
+  "id": 3467,
+  "set": {
+   "concrete": [
+    "Show a 1 liter jug: it holds 1,000 mL.",
+    "Line up 5 full one-liter jugs.",
+    "Fill one more jug to 200 mL.",
+    "Compare the 5 jugs and the 200 mL jug."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Concrete gave the Exit answer; a line had two actions."
+ },
+ {
+  "id": 3468,
+  "set": {
+   "concrete": [
+    "Fill a 1 liter jug with water.",
+    "Pour half into a second jug.",
+    "Fill a third jug to 400 mL.",
+    "Compare the second and third jugs."
+   ],
+   "visual": [
+    "Draw a jug scale from 0 to 1,000 mL.",
+    "Mark half of the jug.",
+    "Mark 400 mL.",
+    "Compare the 2 marks."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the Exit answer; lines had two actions."
+ },
+ {
+  "id": 3469,
+  "set": {
+   "concrete": [
+    "Fill a jug to 200 mL and another to 500 mL.",
+    "Stand them side by side on the table.",
+    "Compare the water in the 2 jugs."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Bracket aside; concrete gave the hidden answer."
+ },
+ {
+  "id": 3470,
+  "set": {
+   "concrete": [
+    "Show a 500 mL jug with some water in it.",
+    "Run a finger up the scale to the top mark.",
+    "Read the number at the top mark."
+   ],
+   "visual": [
+    "Point to the jug on the slide.",
+    "Point to the water line: that is the volume.",
+    "Point to the top mark: that is the capacity."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps read the water line, not the capacity, and gave the answer; the slide already shows the jug."
+ },
+ {
+  "id": 3471,
+  "set": {
+   "concrete": [
+    "Show a 1 liter jug: it holds 1,000 mL.",
+    "Fill a second jug to 900 mL.",
+    "Stand them side by side on the table.",
+    "Compare the water in the 2 jugs."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Bracket aside; concrete gave the hidden answer."
+ },
+ {
+  "id": 3473,
+  "set": {
+   "concrete": [
+    "Show 2 full one-liter jugs: 2,000 mL.",
+    "Show 4 full one-liter jugs: 4,000 mL.",
+    "Show a jug with 400 mL.",
+    "Compare the jugs."
+   ],
+   "visual": [
+    "Draw 2 jugs of 1,000 mL each.",
+    "Draw 4 jugs of 1,000 mL each.",
+    "Draw a small jug of 400 mL.",
+    "Compare the drawings."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Visual only wrote number sentences; concrete gave the answer."
+ },
+ {
+  "id": 3474,
+  "set": {
+   "concrete": [
+    "Make 90 with 9 rods.",
+    "Take away 4 rods.",
+    "Trade 1 rod for 10 cubes.",
+    "Take away 5 cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 90,
+     "b": 45,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw 9 sticks.",
+    "Cross out 4 sticks.",
+    "Change 1 stick into 10 dots.",
+    "Cross out 5 dots."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Visual crossed out dots that were not drawn; extra pvchart tool; crowded line."
+ },
+ {
+  "id": 3475,
+  "set": {
+   "visual": [
+    "Draw 2 lines: cm on top, mm below.",
+    "Match 1 cm with 10 mm.",
+    "Count in 10s to 6 cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "doublenumberline",
+     "top": {
+      "from": 0,
+      "to": 6,
+      "step": 1,
+      "label": "cm"
+     },
+     "bottom": {
+      "from": 0,
+      "to": 60,
+      "step": 10,
+      "label": "mm"
+     },
+     "pairs": [
+      [
+       1,
+       10
+      ],
+      [
+       6,
+       "?"
+      ]
+     ],
+     "answers": [
+      60
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual convert table did not match the drawing step."
+ },
+ {
+  "id": 3476,
+  "set": {
+   "concrete": [
+    "Build 405: 4 flats and 5 cubes.",
+    "Build 450: 4 flats and 5 rods.",
+    "Match the flats. Compare the rods: 0 and 5."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 405,
+     "b": 450,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a place value chart for 405 and 450.",
+    "Circle the tens digits: 0 and 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "405"
+    },
+    {
+     "k": "pvchart",
+     "digits": "450"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools showed only 405 plus an extra pvchart; UK word for circle."
+ },
+ {
+  "id": 3477,
+  "set": {
+   "concrete": [
+    "Build 47: 4 rods and 7 cubes.",
+    "Take away 5 cubes.",
+    "Take away 2 rods.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 47,
+     "b": 25,
+     "op": "-"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Extra pvchart tool; a line had two actions."
+ },
+ {
+  "id": 3478,
+  "set": {
+   "concrete": [
+    "Lay 10 ten rods along a meter stick.",
+    "Count in 10s: 10, 20 ... 100."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "100 loose cubes is too many; ruler and convert tools did not match."
+ },
+ {
+  "id": 3479,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Convert table did not match the drawn marks."
+ },
+ {
+  "id": 3480,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "unitmeasure",
+     "items": [
+      {
+       "name": "A",
+       "len": 6,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 9,
+       "color": "orange"
+      }
+     ],
+     "unit": "cubes"
+    }
+   ],
+   "visual": [
+    "Point to the dashed start line.",
+    "Point to blue bar A and orange bar B.",
+    "Circle the bar that goes further."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "items": [
+      {
+       "name": "A",
+       "len": 6,
+       "color": "blue"
+      },
+      {
+       "name": "B",
+       "len": 9,
+       "color": "orange"
+      }
+     ],
+     "unit": "cubes"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the bars; tool colors were wrong; ruler tool mismatch; UK word for circle."
+ },
+ {
+  "id": 3481,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips: 120 cm and 2 m.",
+    "Line up the ends at one start line.",
+    "Compare where the 2 strips end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "120 cm",
+       "value": 120
+      },
+      {
+       "label": "2 m",
+       "value": 200
+      }
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual": [
+    "Point to blue bar A: 120 cm.",
+    "Point to orange bar B: 2 m.",
+    "Change 2 m to 200 cm.",
+    "Compare 120 cm and 200 cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "120 cm",
+       "value": 120
+      },
+      {
+       "label": "2 m",
+       "value": 200
+      }
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the bars; diff 80 and extra tools did not match."
+ },
+ {
+  "id": 3482,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips: 100 mm and 1 m.",
+    "Line up the ends at one start line.",
+    "Compare where the 2 strips end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "100 mm",
+       "value": 10
+      },
+      {
+       "label": "1 m",
+       "value": 100
+      }
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "100 mm",
+       "value": 10
+      },
+      {
+       "label": "1 m",
+       "value": 100
+      }
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Question line misleads on equal cases; diff answer and second tools did not match the bar steps."
+ },
+ {
+  "id": 3483,
+  "set": {
+   "concrete": [
+    "Cut a paper strip for each height in cm.",
+    "Line them up at one start line.",
+    "Put them in order, shortest first."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Ali",
+       "value": 112
+      },
+      {
+       "label": "Sara",
+       "value": 98
+      },
+      {
+       "label": "Omar",
+       "value": 109
+      }
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual": [
+    "Write each height in cm: 112, 98, 109.",
+    "Mark 98, 109 and 112 on a number line.",
+    "Read the marks from left to right."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 90,
+     "to": 120,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      98,
+      109,
+      112
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Bracket aside; tools did not match the strip and bar steps."
+ },
+ {
+  "id": 3484,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips: 250 mm and 20 cm.",
+    "Line up the ends at one start line.",
+    "Compare where the 2 strips end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "250 mm",
+       "value": 25
+      },
+      {
+       "label": "20 cm",
+       "value": 20
+      }
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "250 mm",
+       "value": 25
+      },
+      {
+       "label": "20 cm",
+       "value": 20
+      }
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Question line misleads on equal cases; diff answer and second tools did not match the bar steps."
+ },
+ {
+  "id": 3485,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips: 3 m and 300 cm.",
+    "Line up the ends at one start line.",
+    "Compare where the 2 strips end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "3 m",
+       "value": 300
+      },
+      {
+       "label": "300 cm",
+       "value": 300
+      }
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "3 m",
+       "value": 300
+      },
+      {
+       "label": "300 cm",
+       "value": 300
+      }
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "math"
+  ],
+  "why": "Question line misleads on equal cases; diff answer and second tools did not match the bar steps."
+ },
+ {
+  "id": 3486,
+  "set": {
+   "concrete": [
+    "Hold a meter stick: 100 cm.",
+    "Cut a strip for each length.",
+    "Hold each strip next to the stick.",
+    "Circle the lengths past the end of the stick."
+   ],
+   "visual": [
+    "Draw a number line from 80 to 160.",
+    "Mark 100 cm with a big line.",
+    "Mark 85, 110, 150 and 99.",
+    "Find the marks past 100."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Steps ended with questions."
+ },
+ {
+  "id": 3487,
+  "set": {
+   "concrete": [
+    "Put the ruler at 0 on one end of the book.",
+    "Measure the long side, then the short side.",
+    "Cut a strip for each side.",
+    "Lay them together and measure the extra part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Lines had two actions and a question."
+ },
+ {
+  "id": 3488,
+  "set": {
+   "concrete": [
+    "Lay 5 meter sticks end to end: 5 m.",
+    "Lay a 50 cm strip next to them.",
+    "Line up the ends at one start line.",
+    "Compare where the 2 strips end."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "5 m",
+       "value": 500
+      },
+      {
+       "label": "50 cm",
+       "value": 50
+      }
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Diff answer 450 not asked; crowded line and a question."
+ },
+ {
+  "id": 3489,
+  "set": {
+   "concrete": [
+    "Cut a paper strip for each length in cm.",
+    "Line them up at one start line.",
+    "Put them in order, shortest first."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "1 m 5 cm",
+       "value": 105
+      },
+      {
+       "label": "130 cm",
+       "value": 130
+      },
+      {
+       "label": "1 m",
+       "value": 100
+      }
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual": [
+    "Write each length in cm.",
+    "Mark the 3 lengths on a number line.",
+    "Read the marks from left to right."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 140,
+     "step": 5,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "math"
+  ],
+  "why": "Bracket aside; number line tool showed the You Do order; convert tool mismatch."
+ },
+ {
+  "id": 3490,
+  "set": {
+   "concrete": [
+    "Cut a 9 cm strip with a ruler.",
+    "Cut an 85 mm strip with a ruler.",
+    "Line up the ends at one start line.",
+    "Compare where the 2 strips end."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "9 cm",
+       "value": 90
+      },
+      {
+       "label": "85 mm",
+       "value": 85
+      }
+     ],
+     "unit": "mm"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps named strips that were never made; diff answer not asked."
+ },
+ {
+  "id": 3491,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips: 170 cm and 2 m.",
+    "Line up the ends at one start line.",
+    "Compare where the 2 strips end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "170 cm",
+       "value": 170
+      },
+      {
+       "label": "2 m",
+       "value": 200
+      }
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "170 cm",
+       "value": 170
+      },
+      {
+       "label": "2 m",
+       "value": 200
+      }
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Question line misleads on equal cases; diff answer and second tools did not match the bar steps."
+ },
+ {
+  "id": 3492,
+  "set": {
+   "concrete": [
+    "Cut a paper strip for each length in mm.",
+    "Line them up at one start line.",
+    "Put them in order, longest first."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "60 mm",
+       "value": 60
+      },
+      {
+       "label": "8 cm",
+       "value": 80
+      },
+      {
+       "label": "7 cm",
+       "value": 70
+      }
+     ],
+     "unit": "mm"
+    }
+   ],
+   "visual": [
+    "Write each length in mm.",
+    "Mark the 3 lengths on a number line.",
+    "Read the marks from right to left."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 90,
+     "step": 10,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "math"
+  ],
+  "why": "Bracket aside; number line tool showed the Exit order; convert tool mismatch."
+ },
+ {
+  "id": 3493,
+  "set": {
+   "concrete": [
+    "Cut a 40 mm strip with a ruler.",
+    "Cut a 4 cm strip with a ruler.",
+    "Line up the ends at one start line.",
+    "Compare where the 2 strips end."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "40 mm",
+       "value": 40
+      },
+      {
+       "label": "4 cm",
+       "value": 40
+      }
+     ],
+     "unit": "mm"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording",
+   "math"
+  ],
+  "why": "Steps named strips never made and said one is longer for an = problem."
+ },
+ {
+  "id": 3494,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips: 2 m and 150 cm.",
+    "Line up the ends at one start line.",
+    "Compare where the 2 strips end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "2 m",
+       "value": 200
+      },
+      {
+       "label": "150 cm",
+       "value": 150
+      }
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "2 m",
+       "value": 200
+      },
+      {
+       "label": "150 cm",
+       "value": 150
+      }
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Question line misleads on equal cases; diff answer and second tools did not match the bar steps."
+ },
+ {
+  "id": 3495,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips: 390 mm and 1 m.",
+    "Line up the ends at one start line.",
+    "Compare where the 2 strips end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "390 mm",
+       "value": 39
+      },
+      {
+       "label": "1 m",
+       "value": 100
+      }
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "390 mm",
+       "value": 39
+      },
+      {
+       "label": "1 m",
+       "value": 100
+      }
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Question line misleads on equal cases; diff answer and second tools did not match the bar steps."
+ },
+ {
+  "id": 3496,
+  "set": {
+   "concrete": [
+    "Put a meter stick at the end of the desk, at 0.",
+    "Read the long side.",
+    "Read the short side.",
+    "Cut the short length from a long strip. Measure what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 100,
+     "object": "meter stick"
+    }
+   ],
+   "visual": [
+    "Draw a bar for the length and a bar for the width.",
+    "Circle the extra part of the long bar: that is the difference."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Ruler tool was 30 cm, not the meter stick; UK word for circle."
+ },
+ {
+  "id": 3497,
+  "set": {
+   "concrete": [
+    "Cut a red strip 200 cm long. That is 2 m.",
+    "Cut a blue strip 145 cm long.",
+    "Line them up at one end.",
+    "Measure the extra red part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "red",
+       "value": 200
+      },
+      {
+       "label": "blue",
+       "value": 145
+      }
+     ],
+     "diff": "?",
+     "unit": "cm"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 140 to 200.",
+    "Jump from 145 to 150: 5.",
+    "Jump from 150 to 200: 50.",
+    "Add the 2 jumps."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "math"
+  ],
+  "why": "Tool held the hidden answer; visual said bars but the tool is a number line."
+ },
+ {
+  "id": 3499,
+  "set": {
+   "visual": [
+    "Draw an open number line.",
+    "Jump back 30 from 75 to 45.",
+    "Jump back 2 from 45 to 43."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "First line was not an action."
+ },
+ {
+  "id": 3500,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 15.",
+    "Jump in 3s to 12."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "First line was not an action."
+ },
+ {
+  "id": 3502,
+  "set": {
+   "visual": [
+    "Point to the balance on the slide.",
+    "Point to the side that went down.",
+    "Circle the heavier one."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the balance."
+ },
+ {
+  "id": 3504,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 400.",
+    "Mark 100 and 300.",
+    "Point to the mark further along."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "First line was not an action."
+ },
+ {
+  "id": 3505,
+  "set": {
+   "visual": [
+    "Point to the balance on the slide.",
+    "Point to the book side: it went down.",
+    "Circle heavier."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the balance."
+ },
+ {
+  "id": 3506,
+  "set": {
+   "concrete": [
+    "Build a tower of 3 cubes and a tower of 6 cubes.",
+    "Each cube stands for 1 kg.",
+    "The 6 tower is taller, so 6 kg is heavier."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 10.",
+    "Mark 3 and 6.",
+    "3 comes first: 3 kg < 6 kg."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "A cube is not 1 kg; lines had two actions."
+ },
+ {
+  "id": 3507,
+  "set": {
+   "visual": [
+    "Point to the 100 g weight and the 100 kg weight.",
+    "Point to the units: g and kg.",
+    "1 kg is much heavier than 1 g."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 2 weights."
+ },
+ {
+  "id": 3508,
+  "set": {
+   "visual": [
+    "Point to the dial on the slide.",
+    "Count the long marks in 100s to the pointer."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the dial."
+ },
+ {
+  "id": 3509,
+  "set": {
+   "visual": [
+    "Draw 1 big bag for 1 kg.",
+    "Draw a small part of a bag for 750 g.",
+    "50 kg is 50 big bags: much heavier."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Visual was a chart with a bar symbol, not a picture step."
+ },
+ {
+  "id": 3510,
+  "set": {
+   "concrete": [
+    "Write each mass on a card.",
+    "Cover the 12 kg on both cards: they match.",
+    "Build 750 and 600 with flats and rods.",
+    "Compare the flats: 7 and 6."
+   ],
+   "visual": [
+    "Point to bag A and bag B on the slide.",
+    "Point to 12 kg on each bag: the same.",
+    "Circle the grams: 750 g and 600 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "24 one-kilogram blocks is not workable; the slide already shows the bags."
+ },
+ {
+  "id": 3511,
+  "set": {
+   "concrete": [
+    "Put a 1 kg bag of sugar on one side of a balance.",
+    "Put 900 g of gram weights on the other side.",
+    "Watch which side goes down."
+   ],
+   "visual": [
+    "Draw a number line from 0 g to 1,000 g.",
+    "Mark 900 g and 1,000 g.",
+    "Point to the mark further along."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "900 g of rice is not a known mass; first visual line was not an action."
+ },
+ {
+  "id": 3512,
+  "set": {
+   "concrete": [
+    "Put an apple and a melon on a balance.",
+    "Watch which side goes up."
+   ],
+   "visual": [
+    "Point to the balance on the slide.",
+    "Point to the side that is up.",
+    "Circle the lighter one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Concrete gave the You Do answer; the slide already shows the balance."
+ },
+ {
+  "id": 3513,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes and a tower of 2 cubes.",
+    "Each cube stands for 1 kg.",
+    "Compare the 2 towers."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 10.",
+    "Mark 2 and 5.",
+    "Point to the mark further along."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 3514,
+  "set": {
+   "concrete": [
+    "Hold a 1 g paper clip in one hand and a 1 kg bag of sugar in the other.",
+    "Feel which is heavier.",
+    "Say: 3 kg is 3 bags and 300 g is 300 paper clips."
+   ],
+   "visual": [
+    "Point to the 300 g weight and the 3 kg weight.",
+    "Change 3 kg to grams: 3 groups of 1,000 g.",
+    "Compare the grams."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the You Do answer; the slide already shows the weights."
+ },
+ {
+  "id": 3515,
+  "set": {
+   "concrete": [
+    "Write 1 kg, 400 g and 3 kg on cards.",
+    "Find the card in grams.",
+    "Put the 2 kg cards in order.",
+    "Lay all 3 cards from lightest to heaviest."
+   ],
+   "visual": [
+    "Draw a line from light to heavy.",
+    "Mark 1 kg and 3 kg on the line.",
+    "Mark 400 g on the line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do order."
+ },
+ {
+  "id": 3516,
+  "set": {
+   "concrete": [
+    "Put a 1 kg bag of sugar on one side of a balance.",
+    "Put 900 g of gram weights on the other side.",
+    "Watch which side goes down."
+   ],
+   "visual": [
+    "Draw a number line from 0 g to 1,000 g.",
+    "Mark 900 g and 1,000 g.",
+    "Point to the mark further along."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the Exit answer."
+ },
+ {
+  "id": 3517,
+  "set": {
+   "concrete": [
+    "Write each mass on a card.",
+    "Cover the 300 g on both cards: they match.",
+    "Put out 1 cube and 3 cubes for the kilograms.",
+    "Compare the cubes."
+   ],
+   "visual": [
+    "Draw 1 big bag and 1 small bag for 1 kg 300 g.",
+    "Draw 3 big bags and 1 small bag for 3 kg 300 g.",
+    "Compare the big bags."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Line was not an action; visual was a chart, not a picture step."
+ },
+ {
+  "id": 3518,
+  "set": {
+   "concrete": [
+    "Put a bag of rice on a kitchen scale.",
+    "Find 0 on the dial.",
+    "Count the long marks in 100s to the pointer."
+   ],
+   "visual": [
+    "Point to the dial on the slide.",
+    "Count the long marks in 100s to the pointer."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the hidden answer; the slide already shows the dial."
+ },
+ {
+  "id": 3519,
+  "set": {
+   "concrete": [
+    "Put 2 parcels on 2 kitchen scales.",
+    "Read each pointer.",
+    "Compare the 2 numbers."
+   ],
+   "visual": [
+    "Point to dial A and dial B on the slide.",
+    "Read the number at each pointer.",
+    "Circle the parcel with the greater mass."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the hidden answer; the slide already shows the dials."
+ },
+ {
+  "id": 3520,
+  "set": {
+   "concrete": [
+    "Write each mass on a card.",
+    "Cover the 2 kg on both cards: they match.",
+    "Build 400 and 900 with flats.",
+    "Compare the flats."
+   ],
+   "visual": [
+    "Draw 2 big bags and a small bag for 2 kg 400 g.",
+    "Draw 2 big bags and a small bag for 2 kg 900 g.",
+    "Compare the big bags, then the small bags."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Concrete gave the hidden answer; visual was a chart, not a picture step."
+ },
+ {
+  "id": 3521,
+  "set": {
+   "concrete": [
+    "Hold a 1 g paper clip in one hand and a 1 kg bag of sugar in the other.",
+    "Feel which is heavier.",
+    "Say: 50 kg is 50 bags of sugar."
+   ],
+   "visual": [
+    "Draw 1 big bag for 1 kg.",
+    "Write 50 under it for 50 bags.",
+    "Draw a small part of a bag for 750 g."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave the hidden words; visual was a chart, not a picture step."
+ }
+]

@@ -1,0 +1,1662 @@
+[
+ {
+  "id": 1328,
+  "set": {
+   "visual": [
+    "Point to the 2 plates.",
+    "Count the dots on 1 plate: 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 10,
+     "groups": 2,
+     "mode": "share"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the 2 plates of 5; visual now points to them and the tool matches."
+ },
+ {
+  "id": 1329,
+  "set": {
+   "concrete": [
+    "Build 45: 4 rods and 5 cubes.",
+    "Add 1 rod. Count: 55."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete now names the rods and cubes."
+ },
+ {
+  "id": 1331,
+  "set": {
+   "visual": [
+    "Point to the 8 dots and the 4 circles.",
+    "Draw 1 dot in each circle, again and again, until 8.",
+    "Count 1 circle: 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 8,
+     "groups": 4,
+     "mode": "share"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 8 dots and 4 circles; tool now shares 8 into 4."
+ },
+ {
+  "id": 1332,
+  "set": {
+   "visual": [
+    "Point to the bar.",
+    "Count the parts: 4.",
+    "Count the shaded parts: 3 fourths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded bar; visual points to it."
+ },
+ {
+  "id": 1333,
+  "set": {
+   "concrete": [
+    "Put out 4 cups.",
+    "Put 3, 3, 2 and 4 counters in the cups.",
+    "Line up each cup's counters in a row.",
+    "The rows are not the same length: not equal."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 12,
+     "groups": 4,
+     "start": [
+      3,
+      3,
+      2,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 4 groups.",
+    "Count the dots in each group: 3, 3, 2, 4.",
+    "The groups are not the same: not equal."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 12,
+     "groups": 4,
+     "start": [
+      3,
+      3,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Groups are 3, 3, 2 and 4; old tool made 4 equal rows of 3."
+ },
+ {
+  "id": 1335,
+  "set": {
+   "visual": [
+    "Point to the bar of 12.",
+    "Point to the 3 in each part.",
+    "Count the 3 shaded parts: 3 + 3 + 3 = 9."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded bar of 12; visual points to it."
+ },
+ {
+  "id": 1336,
+  "set": {
+   "visual": [
+    "Point to the array: 4 rows of 4.",
+    "Point to the 3 rows inside the orange line.",
+    "Count the dots in those 3 rows: 12."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide array already has 3 rows inside an orange line; uses Circle."
+ },
+ {
+  "id": 1337,
+  "set": {
+   "visual": [
+    "Point to the bar of 20.",
+    "Write 5 in each part.",
+    "Shade 3 parts: 15."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar of 20; visual points to it."
+ },
+ {
+  "id": 1339,
+  "set": {
+   "visual": [
+    "Point to the bar of 24.",
+    "Write 6 in each part.",
+    "Shade 3 parts: 18."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar of 24; visual points to it."
+ },
+ {
+  "id": 1340,
+  "set": {
+   "concrete": [
+    "Put out 4 rods. That is 40.",
+    "Share them into 4 cups: 1 rod in each. 1 rod is 10.",
+    "Put 3 cups together: 10 + 10 + 10 = 30."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    }
+   ],
+   "visual": [
+    "Point to the bar of 40. 1 part shows 10.",
+    "Write 10 in the other parts.",
+    "Shade 3 parts: 30."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "40 as rods, no number asides in brackets, tool opens rods."
+ },
+ {
+  "id": 1341,
+  "set": {
+   "visual": [
+    "Point to the array: 4 rows of 3.",
+    "Point to the 3 rows inside the orange line.",
+    "Count the dots in those 3 rows: 9."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide array already has 3 rows inside an orange line; uses Circle."
+ },
+ {
+  "id": 1343,
+  "set": {
+   "concrete": [
+    "Share 12 counters into 4 cups. Put 3 cups together: 9.",
+    "Share 12 counters into 2 cups. Take 1 cup: 6.",
+    "9 is more than 6."
+   ],
+   "visual": [
+    "Point to the bar of 12 with 3 in each part.",
+    "Shade 3 parts: 9.",
+    "Draw a bar of 12 in 2 equal parts. Shade 1 part: 6.",
+    "Compare: 9 is more than 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows one bar of 12 with 3 in each part; visual uses it."
+ },
+ {
+  "id": 1344,
+  "set": {
+   "concrete": [
+    "Put 16 counters. They are the dates.",
+    "Share them into 4 cups: 4 in each.",
+    "Move 3 cups away. Sara eats 4 + 4 + 4 = 12.",
+    "Count the counters left: 4."
+   ],
+   "visual": [
+    "Draw a bar of 16 in 4 equal parts.",
+    "Write 4 in each part.",
+    "Shade 3 parts. Sara eats 12.",
+    "The part not shaded is left: 4."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Dates become counters and the left-over step is added."
+ },
+ {
+  "id": 1345,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 6,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 7,
+     "to": 13,
+     "jumps": [
+      [
+       7,
+       10,
+       "+3"
+      ],
+      [
+       10,
+       13,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now matches the 7 to 13 line and 2 frames."
+ },
+ {
+  "id": 1346,
+  "set": {
+   "visual": [
+    "Draw 2 rows of 8 dots.",
+    "Circle 10 dots.",
+    "Count on the rest: 16."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle."
+ },
+ {
+  "id": 1347,
+  "set": {
+   "visual": [
+    "Point to the 2 rods and 5 cubes.",
+    "Count 10, 20, then the cubes: 21, 22, 23, 24, 25."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 25,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 2 rods and 5 cubes; point to them."
+ },
+ {
+  "id": 1348,
+  "set": {
+   "visual": [
+    "Point to the clock.",
+    "Trace the long hand's path from 12 to 6.",
+    "That is half way round: half past 9."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; visual points to it."
+ },
+ {
+  "id": 1349,
+  "set": {
+   "visual": [
+    "Point to the 4 rods. Count 10, 20, 30, 40.",
+    "Point to the 5 cubes. Count 5 ones.",
+    "Write 4 tens and 5 ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 4 rods and 5 cubes; tool now opens rods and cubes."
+ },
+ {
+  "id": 1351,
+  "set": {
+   "visual": [
+    "Point to the 3 rods. Count 10, 20, 30.",
+    "Point to the 2 cubes. Count on 31, 32.",
+    "Write 32: tens first."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 32,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 3 rods and 2 cubes; tool now opens rods and cubes."
+ },
+ {
+  "id": 1352,
+  "set": {
+   "visual": [
+    "Point to the part-whole model: 35 on top, 30 in one part.",
+    "Write 5 in the empty part.",
+    "Check: 30 + 5 = 35."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model; visual points to it."
+ },
+ {
+  "id": 1353,
+  "set": {
+   "visual": [
+    "Point to the part-whole model: 35 on top, 20 in one part.",
+    "Write 15 in the empty part.",
+    "Check: 20 + 15 = 35."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model; visual points to it."
+ },
+ {
+  "id": 1354,
+  "set": {
+   "visual": [
+    "Point to the part-whole model: 46 on top, 30 in one part.",
+    "Write 16 in the empty part.",
+    "Check: 30 + 16 = 46."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model; visual points to it."
+ },
+ {
+  "id": 1357,
+  "set": {
+   "visual": [
+    "Point to the part-whole model: 64 on top, 50 in one part.",
+    "Write 14 in the empty part.",
+    "Check: 50 + 14 = 64."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model; visual points to it."
+ },
+ {
+  "id": 1363,
+  "set": {
+   "visual": [
+    "Point to the part-whole model: 38 on top, 20 in one part.",
+    "Write 18 in the empty part.",
+    "Check: 20 + 18 = 38."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model; visual points to it."
+ },
+ {
+  "id": 1355,
+  "set": {
+   "visual": [
+    "Point to the part-whole model: 47 on top, 30 in one part.",
+    "Write 17 in the empty part.",
+    "Check: 30 + 17 = 47."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model; visual points to it."
+ },
+ {
+  "id": 1359,
+  "set": {
+   "concrete": [
+    "Build 27 with 2 ten rods and 7 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Count: 1 rod = 10, 17 cubes = 17. Still 27."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Fix 1 rods to 1 rod."
+ },
+ {
+  "id": 1362,
+  "set": {
+   "visual": [
+    "Draw 7 long lines for 7 tens.",
+    "Count in 10s: 70."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now shows 7 rods for the 7 drawn tens."
+ },
+ {
+  "id": 1364,
+  "set": {
+   "visual": [
+    "Draw 2 part-whole models with 45 on top.",
+    "Write 40 and 5 in the first.",
+    "Write 30 and 15 in the second."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 45,
+     "parts": [
+      40,
+      5
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": 45,
+     "parts": [
+      30,
+      15
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool now shows the 2 part-whole models; full sentences."
+ },
+ {
+  "id": 1365,
+  "set": {
+   "visual": [
+    "Draw 2 part-whole models with 63 on top.",
+    "Write 50 and 13 in the first.",
+    "Write 40 and 23 in the second."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 63,
+     "parts": [
+      50,
+      13
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": 63,
+     "parts": [
+      40,
+      23
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool now shows the 2 part-whole models; full sentences."
+ },
+ {
+  "id": 1366,
+  "set": {
+   "visual": [
+    "Draw 40 + 12 as 4 long lines and 12 dots.",
+    "Circle 10 dots: 5 tens and 2 ones is 52.",
+    "Draw each card the same way. Circle every 52."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a picture step that fits the bundles tool."
+ },
+ {
+  "id": 1367,
+  "set": {
+   "visual": [
+    "Draw 2 long lines and 15 dots.",
+    "Circle 10 dots: 1 more ten.",
+    "Count: 3 tens and 5 ones."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle."
+ },
+ {
+  "id": 1369,
+  "set": {
+   "visual": [
+    "Point to the 2 rods and 13 cubes.",
+    "Circle 10 cubes: 1 more ten.",
+    "Count: 3 tens and 3 ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 33,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Slide already shows 2 rods and 13 cubes; uses Circle."
+ },
+ {
+  "id": 1371,
+  "set": {
+   "concrete": [
+    "Make cube trains of 6, 3 and 8. They are A, B and C.",
+    "Line up the ends at one start.",
+    "Find the train that stops first: B."
+   ],
+   "visual": [
+    "Point to the dashed start line.",
+    "Point to lines A, B and C.",
+    "Find the line that stops first: B."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows lines A, B, C from a dashed start line; no question."
+ },
+ {
+  "id": 1372,
+  "set": {
+   "visual": [
+    "Point to the boxes: 5, 10, 15.",
+    "Point to the empty box.",
+    "Count on 5 more: 20."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows boxes 5, 10, 15 and an empty box; visual points to them."
+ },
+ {
+  "id": 1377,
+  "set": {
+   "concrete": [
+    "Lay 5 ten rods in a line. That is 50 cm.",
+    "Lay 3 ten rods after them. That is 30 cm.",
+    "Count the rods in 10s: 80 cm."
+   ],
+   "visual": [
+    "Point to the bar model: 50 and 30.",
+    "Point to the ? over the whole bar.",
+    "The whole is 50 + 30 = 80."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside; ten rods are 10 cm each. Slide already shows the bar model."
+ },
+ {
+  "id": 1384,
+  "set": {
+   "concrete": [
+    "Lay 2 ten rods in a line. That is 20 cm.",
+    "Lay 4 ten rods after them. That is 40 cm.",
+    "Count the rods in 10s: 60 cm."
+   ],
+   "visual": [
+    "Point to the bar model: 20 and 40.",
+    "Point to the ? over the whole bar.",
+    "The whole is 20 + 40 = 60."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside; ten rods are 10 cm each. Slide already shows the bar model."
+ },
+ {
+  "id": 1387,
+  "set": {
+   "concrete": [
+    "Lay 4 ten rods and 5 cubes in a line. That is 45 cm.",
+    "Lay 3 ten rods after them. That is 30 cm.",
+    "Count in 10s, then count on the cubes: 75 cm."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside; ten rods and cubes measure 45 and 30."
+ },
+ {
+  "id": 1378,
+  "set": {
+   "concrete": [
+    "Build a tower of 7 cubes. This is A.",
+    "Build a tower of 3 cubes. This is B.",
+    "Stand them side by side. 1 cube is 1 cm.",
+    "Count the extra cubes on A: 4 cm."
+   ],
+   "visual": [
+    "Point to bar B: 3 cm.",
+    "Point to bar A: 7 cm.",
+    "Point to the dashed box with the ?. It is the gap: 4 cm."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside. Slide already shows the 2 bars."
+ },
+ {
+  "id": 1380,
+  "set": {
+   "concrete": [
+    "Make a cube train of 10 for A and 6 for B. 1 cube is 1 cm.",
+    "Line up the ends.",
+    "Count the extra cubes: 4."
+   ],
+   "visual": [
+    "Point to bar B: 6 cm.",
+    "Point to bar A: 10 cm.",
+    "Point to the dashed box with the ?. It is the gap: 4 cm."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside. Slide already shows the 2 bars."
+ },
+ {
+  "id": 1388,
+  "set": {
+   "concrete": [
+    "Make a cube train of 15 for A and 9 for B. 1 cube is 1 cm.",
+    "Line up the ends.",
+    "Count the extra cubes: 6."
+   ],
+   "visual": [
+    "Point to bar B: 9 cm.",
+    "Point to bar A: 15 cm.",
+    "Point to the dashed box with the ?. It is the gap: 6 cm."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside. Slide already shows the 2 bars."
+ },
+ {
+  "id": 1390,
+  "set": {
+   "concrete": [
+    "Make a cube train of 20 for Sara's stick and 12 for Ali's stick. 1 cube is 1 cm.",
+    "Line up the ends.",
+    "Count the extra cubes: 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside."
+ },
+ {
+  "id": 1393,
+  "set": {
+   "concrete": [
+    "Make a cube train of 20 for A and 14 for B. 1 cube is 1 cm.",
+    "Line up the ends.",
+    "Count the extra cubes: 6."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside."
+ },
+ {
+  "id": 1379,
+  "set": {
+   "visual": [
+    "Point to the tower of 3 cubes.",
+    "Write 5 cm on each cube.",
+    "Count in 5s: 5, 10, 15 cm."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the tower of 3 cubes."
+ },
+ {
+  "id": 1381,
+  "set": {
+   "concrete": [
+    "Make a train of 12 cubes. It is Dan's card.",
+    "Break it into 2 equal trains: 6 and 6.",
+    "Max's card is 1 of them: 6 cm."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside."
+ },
+ {
+  "id": 1383,
+  "set": {
+   "visual": [
+    "Point to the wall of 6 equal blocks.",
+    "The wall is 12 cm. Write 2 cm on each block.",
+    "Count in 2s: 2, 4, 6, 8, 10, 12."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the wall of 6 blocks."
+ },
+ {
+  "id": 1396,
+  "set": {
+   "visual": [
+    "Draw 12 dots in 2 rows of 6.",
+    "Circle 1 row: 6."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle."
+ },
+ {
+  "id": 1398,
+  "set": {
+   "concrete": [
+    "Put 7 masses of 10 g on a kitchen scale.",
+    "Read where the arrow points: count in 10s to 70 g."
+   ],
+   "visual": [
+    "Point to the scale with the apple.",
+    "Count the marks in 10s to the arrow: 70 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "An apple will not weigh exactly 70 g; use 10 g masses. Slide already shows the dial."
+ },
+ {
+  "id": 1400,
+  "set": {
+   "visual": [
+    "Draw 24 as 2 sticks and 4 dots.",
+    "Draw 12 as 1 stick and 2 dots.",
+    "Count the sticks in 10s, then the dots: 36."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a picture step, not a written sum."
+ },
+ {
+  "id": 1401,
+  "set": {
+   "concrete": [
+    "Use cubes. 1 cube stands for 10 g.",
+    "Make a tower of 4 cubes for the car: 40 g.",
+    "Make a tower of 2 cubes for the eraser: 20 g.",
+    "Join the towers. Count in 10s: 60 g."
+   ],
+   "visual": [
+    "Point to the car scale. Read it: 40 g.",
+    "Point to the eraser scale. Read it: 20 g.",
+    "Draw a bar model with parts 40 and 20.",
+    "The whole is 40 + 20 = 60."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket asides. Slide already shows the 2 scales."
+ },
+ {
+  "id": 1404,
+  "set": {
+   "concrete": [
+    "Use cubes. 1 cube stands for 10 g.",
+    "Make a tower of 3 cubes for the spoon: 30 g.",
+    "Make a tower of 5 cubes for the cup: 50 g.",
+    "Join the towers. Count in 10s: 80 g."
+   ],
+   "visual": [
+    "Point to the spoon scale. Read it: 30 g.",
+    "Point to the cup scale. Read it: 50 g.",
+    "Draw a bar model with parts 30 and 50.",
+    "The whole is 30 + 50 = 80."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket asides. Slide already shows the 2 scales."
+ },
+ {
+  "id": 1408,
+  "set": {
+   "concrete": [
+    "Use cubes. 1 cube stands for 10 g.",
+    "Make a tower of 1 cubes for the pencil: 10 g.",
+    "Make a tower of 7 cubes for the apple: 70 g.",
+    "Join the towers. Count in 10s: 80 g."
+   ],
+   "visual": [
+    "Point to the pencil scale. Read it: 10 g.",
+    "Point to the apple scale. Read it: 70 g.",
+    "Draw a bar model with parts 10 and 70.",
+    "The whole is 10 + 70 = 80."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket asides. Slide already shows the 2 scales."
+ },
+ {
+  "id": 1411,
+  "set": {
+   "concrete": [
+    "Use cubes. 1 cube stands for 10 g.",
+    "Make a tower of 4 cubes for the car: 40 g.",
+    "Make a tower of 5 cubes for the bus: 50 g.",
+    "Join the towers. Count in 10s: 90 g."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket asides."
+ },
+ {
+  "id": 1402,
+  "set": {
+   "concrete": [
+    "Use cubes. 1 cube stands for 10 g.",
+    "Make a tower of 4 cubes for the car and 2 cubes for the eraser.",
+    "Stand them side by side.",
+    "Count the extra cubes: 2 cubes = 20 g."
+   ],
+   "visual": [
+    "Point to the 2 scales: car 40 g, eraser 20 g.",
+    "Draw 2 bars, one under the other.",
+    "Circle the gap: 40 − 20 = 20."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket asides; uses Circle; slide shows the 2 scales."
+ },
+ {
+  "id": 1405,
+  "set": {
+   "concrete": [
+    "Use cubes. 1 cube stands for 10 g.",
+    "Make a tower of 5 cubes for the cup and 3 cubes for the spoon.",
+    "Stand them side by side.",
+    "Count the extra cubes: 2 cubes = 20 g."
+   ],
+   "visual": [
+    "Point to the 2 scales: cup 50 g, spoon 30 g.",
+    "Draw 2 bars, one under the other.",
+    "Circle the gap: 50 − 30 = 20."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket asides; uses Circle; slide shows the 2 scales."
+ },
+ {
+  "id": 1413,
+  "set": {
+   "concrete": [
+    "Use cubes. 1 cube stands for 10 g.",
+    "Make a tower of 5 cubes for the car and 2 cubes for the spoon.",
+    "Stand them side by side.",
+    "Count the extra cubes: 3 cubes = 30 g."
+   ],
+   "visual": [
+    "Point to the 2 scales: car 50 g, spoon 20 g.",
+    "Draw 2 bars, one under the other.",
+    "Circle the gap: 50 − 20 = 30."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket asides; uses Circle; slide shows the 2 scales."
+ },
+ {
+  "id": 1403,
+  "set": {
+   "concrete": [
+    "Put out 4 cups. They are the bags.",
+    "Put 5 cubes in each cup. 1 cube stands for 1 kg.",
+    "Count in 5s, touching each cup: 5, 10, 15, 20."
+   ],
+   "visual": [
+    "Point to the 4 bags. Each says 5 kg.",
+    "Touch each one and count in 5s: 5, 10, 15, 20 kg."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside. Slide already shows the bags."
+ },
+ {
+  "id": 1412,
+  "set": {
+   "concrete": [
+    "Put out 6 cups. They are the bags.",
+    "Put 2 cubes in each cup. 1 cube stands for 1 kg.",
+    "Count in 2s, touching each cup: 2, 4, 6, 8, 10, 12."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside."
+ },
+ {
+  "id": 1414,
+  "set": {
+   "concrete": [
+    "Put out 5 cups. They are the bags.",
+    "Put 2 cubes in each cup. 1 cube stands for 1 kg.",
+    "Count in 2s, touching each cup: 2, 4, 6, 8, 10."
+   ],
+   "visual": [
+    "Point to the 5 bags. Each says 2 kg.",
+    "Touch each one and count in 2s: 2, 4, 6, 8, 10 kg."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside. Slide already shows the bags."
+ },
+ {
+  "id": 1406,
+  "set": {
+   "concrete": [
+    "Count out 30 counters. 1 counter stands for 1 g.",
+    "Deal them onto 5 plates.",
+    "Count 1 plate: 6 g."
+   ],
+   "visual": [
+    "Point to the 30 g bar cut into 5 equal parts.",
+    "Write 6 in each part.",
+    "Count in 6s: 6, 12, 18, 24, 30."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside; slide already shows the 30 g bar in 5 parts."
+ },
+ {
+  "id": 1407,
+  "set": {
+   "concrete": [
+    "Build 64 with 6 rods and 4 cubes.",
+    "Take away 2 rods and 3 cubes. Noor eats 23 g.",
+    "Count what is left: 4 rods, 1 cube: 41."
+   ],
+   "visual": [
+    "Draw 64 as 6 sticks and 4 dots.",
+    "Cross out 2 sticks and 3 dots.",
+    "Count what is left: 4 sticks and 1 dot, 41 g."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "No bracket aside; visual is a picture step."
+ },
+ {
+  "id": 1409,
+  "set": {
+   "visual": [
+    "Draw 45 as 4 sticks and 5 dots.",
+    "Draw 32 as 3 sticks and 2 dots.",
+    "Count the sticks in 10s, then the dots: 77."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a picture step, not a written sum."
+ },
+ {
+  "id": 1410,
+  "set": {
+   "concrete": [
+    "Make a tower of 8 cubes for the apples. 1 cube is 1 kg.",
+    "Make the oranges tower 3 cubes shorter: 5.",
+    "Join both towers: 13."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside."
+ },
+ {
+  "id": 1415,
+  "set": {
+   "concrete": [
+    "Make a tower of 12 cubes. 1 cube is 1 kg.",
+    "Make a second tower 5 cubes taller.",
+    "Count it: 17."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside."
+ },
+ {
+  "id": 1416,
+  "set": {
+   "visual": [
+    "Point to the 40 g bar cut into 4 equal parts.",
+    "Write 10 in each part.",
+    "Count in 10s: 10, 20, 30, 40."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 40 g bar in 4 parts."
+ },
+ {
+  "id": 1417,
+  "set": {
+   "concrete": [
+    "Put 3 sticks of 5 cubes on one side of a pan balance.",
+    "Put a stick of 12 cubes and a stick of 8 cubes on the other side.",
+    "Add 1 more stick of 5 cubes.",
+    "It balances: 20 and 20."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "40 loose cubes is too many; use cube sticks, one action per line."
+ },
+ {
+  "id": 1419,
+  "set": {
+   "visual": [
+    "Point to the thermometer.",
+    "Count the lines in 10s from 0.",
+    "Stop where the red line stops: 30."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the thermometer."
+ },
+ {
+  "id": 1422,
+  "set": {
+   "concrete": [
+    "Pour water into a measuring jug up to the 40 mL line.",
+    "Put a finger on each line from the bottom: 10, 20, 30, 40."
+   ],
+   "visual": [
+    "Point to the beaker.",
+    "Touch each line from 0: 10, 20, 30, 40.",
+    "The water stops at 40 mL."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "Jug filled to 40 mL; slide already shows the beaker."
+ },
+ {
+  "id": 1426,
+  "set": {
+   "visual": [
+    "Draw 2 bars, one under the other.",
+    "Circle the gap: 40 − 25 = 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle."
+ },
+ {
+  "id": 1437,
+  "set": {
+   "visual": [
+    "Draw 2 bars, one under the other.",
+    "Circle the gap: 70 − 20 = 50."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle."
+ },
+ {
+  "id": 1427,
+  "set": {
+   "concrete": [
+    "Put out 3 bottles.",
+    "Put 2 cubes by each bottle. 1 cube stands for 1 L.",
+    "Count in 2s, touching each bottle: 2, 4, 6."
+   ],
+   "visual": [
+    "Point to the 3 bottles. Each says 2 L.",
+    "Touch each bottle and count in 2s: 2, 4, 6 L."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside. Slide already shows the bottles."
+ },
+ {
+  "id": 1429,
+  "set": {
+   "concrete": [
+    "Put out 4 bottles.",
+    "Put 5 cubes by each bottle. 1 cube stands for 1 L.",
+    "Count in 5s, touching each bottle: 5, 10, 15, 20."
+   ],
+   "visual": [
+    "Point to the 4 bottles. Each says 5 L.",
+    "Touch each bottle and count in 5s: 5, 10, 15, 20 L."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside. Slide already shows the bottles."
+ },
+ {
+  "id": 1436,
+  "set": {
+   "concrete": [
+    "Put out 4 bottles.",
+    "Put 2 cubes by each bottle. 1 cube stands for 1 L.",
+    "Count in 2s, touching each bottle: 2, 4, 6, 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside."
+ },
+ {
+  "id": 1438,
+  "set": {
+   "concrete": [
+    "Put out 10 bottles.",
+    "Put 2 cubes by each bottle. 1 cube stands for 1 L.",
+    "Count in 2s, touching each bottle: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20."
+   ],
+   "visual": [
+    "Point to the 10 bottles. Each says 2 L.",
+    "Touch each bottle and count in 2s: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20 L."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside. Slide already shows the bottles."
+ },
+ {
+  "id": 1433,
+  "set": {
+   "visual": [
+    "Point to 45 and 32 in the place value grid.",
+    "Draw 4 sticks and 5 dots, then 3 sticks and 2 dots.",
+    "Count the dots, then the sticks: 7 ones and 7 tens."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows 45 and 32 in the grid; visual is a picture step."
+ },
+ {
+  "id": 1440,
+  "set": {
+   "concrete": [
+    "Make each card with cubes. 1 cube stands for 1 L.",
+    "Count each pile: 20, 20, 20, 25."
+   ],
+   "visual": [
+    "Draw 4 groups of 5 dots and 10 groups of 2 dots.",
+    "Draw 15 dots and 5 more. Draw 30 dots and cross out 5.",
+    "Count each picture. Circle every 20."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "No bracket aside; visual is a picture step."
+ },
+ {
+  "id": 1441,
+  "set": {
+   "concrete": [
+    "Make a tower of 12 cubes. 1 cube is 1 L.",
+    "Take 7 cubes away: 5.",
+    "Add 6 cubes: 11, not 13."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside."
+ },
+ {
+  "id": 1443,
+  "set": {
+   "visual": [
+    "Point to the clock.",
+    "Touch each number and count in 5s: 5, 10 ... 60.",
+    "All the way round is 60 minutes."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock with 5 to 60."
+ },
+ {
+  "id": 1444,
+  "set": {
+   "concrete": [
+    "Put a counter on 18 on a desk number line.",
+    "Jump 2 to 20, then 2 to 22.",
+    "Jump 2 more: 24."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 18,
+     "to": 24,
+     "jumps": [
+      [
+       18,
+       20,
+       "+2"
+      ],
+      [
+       20,
+       22,
+       "+2"
+      ],
+      [
+       22,
+       24,
+       "+2"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the boxes on the slide: 18, 20, 22.",
+    "Find them on a hundred square.",
+    "Count on 2 more and shade 24."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Concrete now uses the desk number line its tool opens; visual uses the slide boxes and the hundred square."
+ },
+ {
+  "id": 1446,
+  "set": {
+   "visual": [
+    "Point to the clock.",
+    "Point to the short hand: 8.",
+    "Point to the long hand: 12. It is 8 o'clock."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock at 8."
+ },
+ {
+  "id": 1448,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools did not match the sun and moon steps."
+ },
+ {
+  "id": 1449,
+  "set": {
+   "visual": [
+    "Point to clock A and clock B.",
+    "Write 12 hours under each clock.",
+    "12 + 12 = 24 hours."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows clocks A and B."
+ },
+ {
+  "id": 1450,
+  "set": {
+   "visual": [
+    "Point to the clock: 8 o'clock.",
+    "Draw a sun next to it for 8 in the morning.",
+    "Draw a moon next to it for 8 at night."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "8:00"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the 8 o'clock clock; a 24-hour line with 20 is not Grade 1."
+ },
+ {
+  "id": 1453,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 24
+    }
+   ],
+   "visual": [
+    "Point to the bar: 1 day = 24 hours.",
+    "Point to sleep 10 hours and school 7 hours.",
+    "Count on from 17 to 24: the ? is 7."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the bar; concrete tool now opens cubes."
+ },
+ {
+  "id": 1458,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 24
+    }
+   ],
+   "visual": [
+    "Point to the bar: 1 day = 24 hours.",
+    "Point to sleep 11 hours and school 6 hours.",
+    "Count on from 17 to 24: the ? is 7."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the bar; concrete tool now opens cubes."
+ },
+ {
+  "id": 1454,
+  "set": {
+   "concrete": [
+    "Clap 1 time. That takes 1 second.",
+    "Sing a short song. That takes minutes.",
+    "A night of sleep takes hours. It is the longest."
+   ],
+   "concrete_tool": [
+    {
+     "k": "timer"
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "No bracket asides or question; timer has no label key; visual tool did not match."
+ },
+ {
+  "id": 1457,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      12,
+      12
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "jumps": [
+      [
+       12,
+       24,
+       "+12"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools now show 2 trains of 12 and the jump of 12."
+ },
+ {
+  "id": 1461,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "timer"
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Timer has no label key; clock did not match the bars."
+ },
+ {
+  "id": 1462,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 2 o'clock.",
+    "Say: 2 at night, I am asleep. 2 in the day, I am awake.",
+    "Set it to half past 10. Say it for night and for day."
+   ],
+   "visual": [
+    "Point to clock A and clock B.",
+    "Draw a moon next to each night time.",
+    "Circle the night times: a) and c)."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "2:00"
+    },
+    {
+     "k": "clock",
+     "time": "10:30"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "No question; slide shows clocks A and B; no 22.5 on a day line."
+ },
+ {
+  "id": 1463,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Timer and number line did not match the act-out and bars."
+ }
+]

@@ -1,0 +1,2355 @@
+[
+ {
+  "lid": 4266,
+  "set": {
+   "concrete": [
+    "Take a paper strip.",
+    "Fold it into equal parts like the bar on the slide.",
+    "Shade the parts the slide shades.",
+    "Count all the parts.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 3 parts with 2 shaded, which gives the 2/3 answer."
+ },
+ {
+  "lid": 4283,
+  "set": {
+   "concrete": [
+    "Build the slide rectangle with square tiles.",
+    "Count the rows.",
+    "Count the tiles in 1 row.",
+    "Count the tiles row by row."
+   ],
+   "visual": [
+    "Point to the blue rectangle on the slide.",
+    "Count the rows.",
+    "Count the squares in 1 row.",
+    "Write that number at the end of each row.",
+    "Add the rows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named 2 rows of 6, the answers to the blanks."
+ },
+ {
+  "lid": 4284,
+  "set": {
+   "concrete": [
+    "Put a square tile on each whole square.",
+    "Cut paper squares corner to corner into halves.",
+    "Put a half on each half square.",
+    "Push 2 halves together to make 1 square.",
+    "Count all the squares."
+   ],
+   "visual": [
+    "Point to each whole square on the slide.",
+    "Count the whole squares.",
+    "Count the half squares.",
+    "Pair the halves to make whole squares."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card named 2 half squares, an answer, and had two actions on a line."
+ },
+ {
+  "lid": 4297,
+  "set": {
+   "concrete": [
+    "Put a counter on G.",
+    "Count the lines across, then up.",
+    "Put a counter on H.",
+    "Count the lines across, then up."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4303,
+  "set": {
+   "concrete": [
+    "Put a counter on X.",
+    "Slide it right 1 square at a time until it is under Y.",
+    "Count the squares.",
+    "Slide it up until it is on Y.",
+    "Count the squares."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 4 right and 2 up, the answer."
+ },
+ {
+  "lid": 4306,
+  "set": {
+   "concrete": [
+    "Put a counter on E.",
+    "Slide it right 1 square at a time until it is under F.",
+    "Count the squares.",
+    "Slide it up until it is on F.",
+    "Count the squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4307,
+  "set": {
+   "concrete": [
+    "Put a counter on G.",
+    "Slide it left 1 square at a time until it is above H.",
+    "Count the squares.",
+    "Slide it down until it is on H.",
+    "Count the squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4308,
+  "set": {
+   "concrete": [
+    "Put a counter on X.",
+    "Slide it to Y: across first, then up.",
+    "Count the squares.",
+    "Slide it back from Y to X.",
+    "Count the squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4310,
+  "set": {
+   "concrete": [
+    "Put a counter on a corner of rectangle A.",
+    "Slide it left 1 square at a time until it is above the same corner of rectangle B.",
+    "Count the squares.",
+    "Slide it down until it is on that corner.",
+    "Count the squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4312,
+  "set": {
+   "concrete": [
+    "Put a counter on M.",
+    "Slide it right, then up, to (5, 3).",
+    "Count the squares right, then up.",
+    "Move each other corner the same way."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4313,
+  "set": {
+   "concrete": [
+    "Put a counter on X.",
+    "Slide it right until it is under Y.",
+    "Count the squares.",
+    "Slide it up to Y.",
+    "Count the squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4316,
+  "set": {
+   "visual": [
+    "Draw a number line.",
+    "Jump 10 from 24.",
+    "Jump 8 more.",
+    "Read where you land."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4317,
+  "set": {
+   "concrete": [
+    "Build part A: 3 rows of 4 square tiles.",
+    "Build part B next to it: 3 rows of 2 tiles.",
+    "Count the tiles in A, then in B.",
+    "Push A and B together.",
+    "Add the 2 counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4320,
+  "set": {
+   "concrete": [
+    "Build the shape with tiles.",
+    "Try a split: lift off a rectangle.",
+    "Count the tiles in each part.",
+    "Add the 2 counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4321,
+  "set": {
+   "concrete": [
+    "Build part A: 4 rows of 5 square tiles.",
+    "Build part B next to it: 4 rows of 3 tiles.",
+    "Count the tiles in A, then in B.",
+    "Push A and B together.",
+    "Add the 2 counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4323,
+  "set": {
+   "concrete": [
+    "Build part A: 2 rows of 5 square tiles.",
+    "Build part B next to it: 2 rows of 4 tiles.",
+    "Count the tiles in A, then in B.",
+    "Push A and B together.",
+    "Add the 2 counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4327,
+  "set": {
+   "concrete": [
+    "Build 30 with 3 ten rods.",
+    "Exchange each rod for 10 cubes: 30 cubes.",
+    "Share the 30 cubes into 10 equal groups.",
+    "Count 1 group."
+   ],
+   "visual": [
+    "Draw a T O chart with 3 in the tens.",
+    "Divide by 10: move the 3 one place right.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated the answer 3."
+ },
+ {
+  "lid": 4328,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Lay it under a whole strip.",
+    "Count the tenths that fill the whole."
+   ],
+   "visual": [
+    "Draw a bar for 1 whole.",
+    "Split it into tenths.",
+    "Shade all the tenths.",
+    "Count the tenths."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 10 tenths = 1, the answer."
+ },
+ {
+  "lid": 4329,
+  "set": {
+   "concrete": [
+    "Build 300 with 3 hundred flats.",
+    "Exchange each flat for 10 ten rods.",
+    "Share the tens into 10 equal groups.",
+    "Count the tens in 1 group."
+   ],
+   "visual": [
+    "Draw an H T O chart with 300.",
+    "Divide by 10: move each digit 1 place right.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated the answer 30."
+ },
+ {
+  "lid": 4330,
+  "set": {
+   "concrete": [
+    "Put 6 one counters in the ones column.",
+    "Divide by 10: each one counter becomes 1 tenth counter.",
+    "Swap them for tenth counters in the tenths column.",
+    "Read the chart."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 6 tenth counters, the Exit answer 6 tenths."
+ },
+ {
+  "lid": 4331,
+  "set": {
+   "concrete": [
+    "Put 2 one counters in a place value chart.",
+    "Exchange each one for 10 tenths: 20 tenths.",
+    "Share the 20 tenths into 10 equal groups.",
+    "Count the tenths in 1 group."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 2 tenths and 2 ÷ 10 = 0.2."
+ },
+ {
+  "lid": 4332,
+  "set": {
+   "visual": [
+    "Draw an O t chart.",
+    "Write 7 in the ones.",
+    "Draw an arrow 1 place right.",
+    "Write the 7 there.",
+    "Write 8 in the tenths.",
+    "Draw an arrow 1 place left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4334,
+  "set": {
+   "visual": [
+    "Draw the O t chart.",
+    "Move 7 one place right.",
+    "Move 0.8 one place left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4335,
+  "set": {
+   "concrete": [
+    "Put 9 one counters in the ones column.",
+    "Divide by 10: each one counter becomes 1 tenth counter.",
+    "Swap them for tenth counters in the tenths column.",
+    "Read the chart."
+   ],
+   "visual": [
+    "Draw an O t chart.",
+    "Write 9 in the ones.",
+    "Move the 9 one place right.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 9 tenths and 9 in the tenths, the answers."
+ },
+ {
+  "lid": 4336,
+  "set": {
+   "concrete": [
+    "Put 4 one counters in the ones column.",
+    "Divide by 10: move them 1 place right.",
+    "Read the number.",
+    "Do the same with 6 and with 1.",
+    "Check each card."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4338,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar for 4 kg and 3 kg.",
+    "Split the whole bar into 10 equal bags.",
+    "Shade 1 bag.",
+    "Find its mass in tenths."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Place value chart loaded 7, the answer to part 1."
+ },
+ {
+  "lid": 4339,
+  "set": {
+   "concrete": [
+    "Build 40 with 4 ten rods on a T O mat.",
+    "Divide by 10: each rod becomes 1 cube.",
+    "Swap each rod for 1 cube in the ones.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Draw a T O chart with 40.",
+    "Move the 4 one place right.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 40 ÷ 10 = 4."
+ },
+ {
+  "lid": 4340,
+  "set": {
+   "concrete": [
+    "Put 4 one counters in the ones column.",
+    "Divide by 10: move them 1 place right to the tenths.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw an O t chart with 4 in the ones.",
+    "Move the 4 one place right.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated the answer 0.4."
+ },
+ {
+  "lid": 4341,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 7,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw an O t h chart.",
+    "Write 7 in the hundredths.",
+    "Write 0 in each empty place.",
+    "Read the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.07",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools showed 0.07, the answer."
+ },
+ {
+  "lid": 4343,
+  "set": {
+   "concrete": [
+    "Put 5 tenth counters in the tenths column.",
+    "Multiply by 100: move them 2 places left.",
+    "Read the number.",
+    "Put 2 tenth counters and 9 hundredth counters.",
+    "Move them 2 places left.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw a T O t h chart.",
+    "Write 0.5 in it.",
+    "Draw arrows 2 places left from each digit.",
+    "Do the same for 0.29."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4345,
+  "set": {
+   "visual": [
+    "Draw a T O t h chart.",
+    "Write 4 and 5 in the tens and ones.",
+    "Draw arrows: move each digit 2 places right.",
+    "Write the new number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4348,
+  "set": {
+   "concrete": [
+    "Build 86 with counters: 8 tens and 6 ones.",
+    "Divide by 10: move the counters 1 place right.",
+    "Divide by 10 again: move them 1 more place right.",
+    "Read the chart.",
+    "Circle the matching answer."
+   ],
+   "visual": [
+    "Draw a T O t h chart.",
+    "Write 8 and 6 in the tens and ones.",
+    "Draw arrows: move each digit 2 places right.",
+    "Circle the matching answer."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4349,
+  "set": {
+   "concrete": [
+    "Put 7 one counters in the ones column.",
+    "Divide by 100: move them 2 places right.",
+    "Read the number.",
+    "Do the same with 45 and with 60.",
+    "Check each card."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4350,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "grid": 100,
+     "shaded": 23,
+     "shaded2": 35,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Decimal grid showed 0.58, the answer, at once."
+ },
+ {
+  "lid": 4351,
+  "set": {
+   "concrete": [
+    "Build 40 with 4 ten rods on a T O mat.",
+    "Divide by 10: each rod becomes 1 cube.",
+    "Swap each rod for 1 cube in the ones.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Draw a T O chart with 40.",
+    "Move the 4 one place right.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 40 ÷ 10 = 4."
+ },
+ {
+  "lid": 4352,
+  "set": {
+   "concrete": [
+    "Build 37 with 3 ten rods and 7 cubes.",
+    "Take away the 3 rods: that is 30.",
+    "Count the cubes left."
+   ],
+   "visual": [
+    "Point to the 37 circle and the 30 circle.",
+    "Point to the empty circle: it holds the ones.",
+    "Count the ones in 37."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated the missing part 7."
+ },
+ {
+  "lid": 4353,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Lay it under a whole strip.",
+    "Count the tenths that fill the whole."
+   ],
+   "visual": [
+    "Draw a bar for 1 whole.",
+    "Split it into tenths.",
+    "Shade all the tenths.",
+    "Count the tenths."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 10 tenths = 1, the answer."
+ },
+ {
+  "lid": 4354,
+  "set": {
+   "concrete": [
+    "Build 56 with counters on a T O t chart.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart."
+   ],
+   "visual": [
+    "Point to 56 split into 50 and 6.",
+    "Divide each part by 10.",
+    "Add the 2 new parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 56 ÷ 10 = 5.6."
+ },
+ {
+  "lid": 4355,
+  "set": {
+   "concrete": [
+    "Build 37 with counters on a T O t chart.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart."
+   ],
+   "visual": [
+    "Point to the 3 tens and the 7 ones on the chart.",
+    "Follow the arrow: each digit moves 1 place right.",
+    "Read the new number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 37 ÷ 10 = 3.7."
+ },
+ {
+  "lid": 4356,
+  "set": {
+   "concrete": [
+    "Put 8 ten counters in the tens column.",
+    "Divide by 10: move them 1 place right.",
+    "Read the number.",
+    "Put 8 one counters in the ones column.",
+    "Divide by 10: move them 1 place right.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4357,
+  "set": {
+   "concrete": [
+    "Build 24 with counters on a T O t chart.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 24 ÷ 10 = 2.4."
+ },
+ {
+  "lid": 4358,
+  "set": {
+   "concrete": [
+    "Build 37 with counters on a T O t chart.",
+    "Move every counter 1 place right.",
+    "Read the number.",
+    "Do the same with 48 and with 99."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4360,
+  "set": {
+   "concrete": [
+    "Build 52 with counters on a T O t chart.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 5 ones and 2 tenths, the answer 5.2."
+ },
+ {
+  "lid": 4361,
+  "set": {
+   "concrete": [
+    "Build 71 with counters on a T O t chart.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 7 ones and 1 tenth, the answer 7.1."
+ },
+ {
+  "lid": 4362,
+  "set": {
+   "concrete": [
+    "Put 6 one counters and 3 tenth counters.",
+    "Multiply by 10: move them 1 place left.",
+    "Read the number.",
+    "Build 29 with 2 tens and 9 ones.",
+    "Divide by 10: move them 1 place right.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw a T O t chart.",
+    "Write 6.3 in it.",
+    "Draw arrows 1 place left from each digit.",
+    "Write 29.",
+    "Draw arrows 1 place right."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4363,
+  "set": {
+   "concrete": [
+    "Build 11: 1 ten counter and 1 one counter.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart.",
+    "Check the card."
+   ],
+   "visual": [
+    "Draw a part-whole model: 11 = 10 + 1.",
+    "Divide each part by 10.",
+    "Add the parts.",
+    "Check the card."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4365,
+  "set": {
+   "concrete": [
+    "Build 47 with counters on a T O t chart.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart.",
+    "Say where the 7 went."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4366,
+  "set": {
+   "concrete": [
+    "Build 84 with ten and one counters.",
+    "Move the tens to one side: 80.",
+    "Count the ones left."
+   ],
+   "visual": [
+    "Point to 84, 80 and the empty circle.",
+    "Draw 84 with tens sticks and ones dots.",
+    "Circle the sticks for 80.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated the missing part 4."
+ },
+ {
+  "lid": 4367,
+  "set": {
+   "concrete": [
+    "Put 8 ten counters on the table.",
+    "Share them into 4 rows, one at a time.",
+    "Count the tens in 1 row."
+   ],
+   "visual": [
+    "Draw 4 circles.",
+    "Draw 8 tens, one in each circle in turn.",
+    "Count the tens in 1 circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": "?",
+     "total": 80
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tool gave 20, the answer."
+ },
+ {
+  "lid": 4368,
+  "set": {
+   "concrete": [
+    "Put 1 ten rod on the table.",
+    "Line up one cubes next to it until they are the same length.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Draw a ten frame.",
+    "Fill it with dots.",
+    "Count the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tool gave 10 ones, the answer."
+ },
+ {
+  "lid": 4369,
+  "set": {
+   "concrete": [
+    "Build 86: 8 tens and 6 ones.",
+    "Deal into 2 rows.",
+    "Count the tens and ones in 1 row."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4 tens and 3 ones, the answer 43."
+ },
+ {
+  "lid": 4370,
+  "set": {
+   "visual": [
+    "Point to the circled row.",
+    "Count the tens and ones in it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 1 ten and 2 ones, the answer 12."
+ },
+ {
+  "lid": 4371,
+  "set": {
+   "concrete": [
+    "Build 69.",
+    "Split it into tens and ones.",
+    "Deal each part into 3 rows."
+   ],
+   "visual": [
+    "Write the tens and the ones of 69 in the 2 empty circles.",
+    "Divide each part by 3.",
+    "Add the 2 answers."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 69,
+     "parts": [
+      "?",
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tool gave the asked partition 60 and 9."
+ },
+ {
+  "lid": 4372,
+  "set": {
+   "concrete": [
+    "Build 72.",
+    "Deal the 7 tens into 3 rows: 1 ten is left.",
+    "Exchange it for 10 ones: 12 ones.",
+    "Deal the 12 ones into the 3 rows.",
+    "Count one row."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 4 each and 24, the answer."
+ },
+ {
+  "lid": 4373,
+  "set": {
+   "concrete": [
+    "Build 92: 9 tens and 2 ones.",
+    "Deal the 9 tens into 4 rows: 1 ten is left.",
+    "Exchange it for 10 ones: 12 ones.",
+    "Deal the 12 ones into the 4 rows.",
+    "Read one row."
+   ],
+   "visual": [
+    "Draw the chart with 4 rows.",
+    "Draw the tens into the rows, one at a time.",
+    "Exchange the ten left for 10 ones.",
+    "Draw the ones into the rows, one at a time.",
+    "Read one row."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 2 tens and 3 ones in each row, the answer 23."
+ },
+ {
+  "lid": 4374,
+  "set": {
+   "concrete": [
+    "Build 90 with 9 ten counters.",
+    "Deal them into 6 rows.",
+    "Exchange the 3 tens left for 30 ones.",
+    "Deal the ones into the 6 rows.",
+    "Read one row.",
+    "Build 64.",
+    "Deal it into 4 rows.",
+    "Read one row.",
+    "Compare the 2 rows."
+   ],
+   "visual": [
+    "Draw two part-whole models: 90 = 60 + 30 and 64 = 40 + 24.",
+    "Divide each part.",
+    "Add the parts for each.",
+    "Compare the 2 answers."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 15, 16 and the comparison, the answers."
+ },
+ {
+  "lid": 4375,
+  "set": {
+   "concrete": [
+    "Build 63.",
+    "Split it into tens and ones.",
+    "Deal each part into 3 rows.",
+    "Read one row."
+   ],
+   "visual": [
+    "Write the tens and the ones of 63 in the 2 empty circles.",
+    "Divide each part by 3.",
+    "Add the 2 answers."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 63,
+     "parts": [
+      "?",
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tool gave the asked partition 60 and 3."
+ },
+ {
+  "lid": 4376,
+  "set": {
+   "concrete": [
+    "Make 84 beads: 8 ten rods and 4 cubes.",
+    "Share 6 rods onto 6 plates.",
+    "Swap the 2 rods left for 20 cubes: 24 cubes.",
+    "Share the 24 cubes onto the 6 plates.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Split 84 into 2 parts you can divide by 6.",
+    "Write them in the 2 empty circles.",
+    "Divide each part by 6.",
+    "Add the 2 answers."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 84,
+     "parts": [
+      "?",
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card and tool filled the partition 60 and 24 from the hidden answer."
+ },
+ {
+  "lid": 4378,
+  "set": {
+   "concrete": [
+    "Build 30 with 3 ten counters.",
+    "Deal them into 3 rows.",
+    "Put 24 one counters.",
+    "Deal them into the 3 rows.",
+    "Count one row."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4379,
+  "set": {
+   "concrete": [
+    "Build 72 with 7 tens and 2 ones.",
+    "Share the tens into 3 rows: 1 ten is left.",
+    "Exchange the 1 ten for 10 ones: 12 ones.",
+    "Share the 12 ones into the 3 rows.",
+    "Read one row."
+   ],
+   "visual": [
+    "Draw 3 rows.",
+    "Draw tens as sticks and ones as dots, one at a time.",
+    "Cross out each piece as you share it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 72 ÷ 3 = 24."
+ },
+ {
+  "lid": 4380,
+  "set": {
+   "concrete": [
+    "Take 1 ten rod.",
+    "Break it into cubes.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Draw 1 ten stick.",
+    "Split the stick into ones.",
+    "Count the ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 1 ten = 10 ones, the answer."
+ },
+ {
+  "lid": 4381,
+  "set": {
+   "concrete": [
+    "Build 73 with 7 tens and 3 ones.",
+    "Take 1 ten.",
+    "Break it into 10 ones.",
+    "Count the ones."
+   ],
+   "visual": [
+    "Draw a part-whole model with 73, 60 and an empty part.",
+    "Count on from 60 to 73.",
+    "Write the number in the empty part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 13, the answer."
+ },
+ {
+  "lid": 4382,
+  "set": {
+   "concrete": [
+    "Count out 17 cubes.",
+    "Make groups of 5 until you cannot.",
+    "Count the groups.",
+    "Count the cubes left over."
+   ],
+   "visual": [
+    "Point to the circled groups of 5.",
+    "Count the groups.",
+    "Point to the red cubes left over.",
+    "Count them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 17 ÷ 5 = 3 r 2."
+ },
+ {
+  "lid": 4383,
+  "set": {
+   "concrete": [
+    "Build 60 with 6 ten counters.",
+    "Share them into 3 groups.",
+    "Put 14 one counters.",
+    "Share them into the 3 groups.",
+    "Count 1 group and the counters left."
+   ],
+   "visual": [
+    "Point to 74 split into 60 and 14.",
+    "Divide each part by 3.",
+    "Add the answers.",
+    "Keep the remainder."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 20, 4 r 2 and 24 r 2."
+ },
+ {
+  "lid": 4384,
+  "set": {
+   "concrete": [
+    "Take a printed sheet of 75 dots in rows of 6. The dots are eggs.",
+    "Count the full rows.",
+    "Count the dots left."
+   ],
+   "visual": [
+    "Draw a part-whole model: 75 = 60 + 15.",
+    "Divide each part by 6.",
+    "Add the answers.",
+    "Keep the remainder."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 12 boxes and 3 left, the answer."
+ },
+ {
+  "lid": 4385,
+  "set": {
+   "concrete": [
+    "Build 47 with 4 tens and 7 ones.",
+    "Share the tens into 3 rows: 1 ten is left.",
+    "Exchange the 1 ten for 10 ones: 17 ones.",
+    "Share the 17 ones.",
+    "Read one row and the left over."
+   ],
+   "visual": [
+    "Draw 3 rows.",
+    "Draw tens as sticks and ones as dots, one at a time.",
+    "Cross out each piece as you share it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card gave the tens digit of 15 r 2 and had two actions on a line."
+ },
+ {
+  "lid": 4387,
+  "set": {
+   "concrete": [
+    "Build 79 with 7 tens and 9 ones.",
+    "Share the tens into 3 rows: 2 in each, 1 ten left.",
+    "Exchange the 1 ten for 10 ones: 19 ones.",
+    "Share the 19 ones.",
+    "Read one row and the left over."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4388,
+  "set": {
+   "concrete": [
+    "Build 65 with 6 tens and 5 ones.",
+    "Share the tens into 2 rows.",
+    "Share the 5 ones into the 2 rows.",
+    "Read one row and the left over."
+   ],
+   "visual": [
+    "Draw 2 rows.",
+    "Draw tens as sticks and ones as dots, one at a time.",
+    "Cross out each piece as you share it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card gave the tens digit of 32 r 1."
+ },
+ {
+  "lid": 4389,
+  "set": {
+   "concrete": [
+    "Build 89 with 8 tens and 9 ones.",
+    "Share the tens into 4 rows.",
+    "Share the 9 ones into the 4 rows.",
+    "Read one row and the left over."
+   ],
+   "visual": [
+    "Draw 4 rows.",
+    "Draw tens as sticks and ones as dots, one at a time.",
+    "Cross out each piece as you share it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card gave the tens digit of 22 r 1."
+ },
+ {
+  "lid": 4391,
+  "set": {
+   "concrete": [
+    "Make 29 cubes into sticks of 4.",
+    "Count the sticks and the cubes left.",
+    "Build 38 with 3 cube sticks of 10 and 8 cubes.",
+    "Break them into sticks of 5.",
+    "Count the sticks and the cubes left.",
+    "Check each card."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 40.",
+    "Jump in 5s until the next jump passes 38.",
+    "Count the jumps and what is left.",
+    "Check the card."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4392,
+  "set": {
+   "concrete": [
+    "Take 8 ten rods.",
+    "Share them into 4 groups.",
+    "Count the tens in 1 group."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 2 tens = 20, the answer."
+ },
+ {
+  "lid": 4393,
+  "set": {
+   "concrete": [
+    "Take 6 hundred flats.",
+    "Share them into 3 groups.",
+    "Count the hundreds in 1 group."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 2 hundreds = 200, the answer."
+ },
+ {
+  "lid": 4394,
+  "set": {
+   "concrete": [
+    "Make 844 with base 10: 8 flats, 4 rods, 4 cubes.",
+    "Push each place apart.",
+    "Say the value of each pile."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 800, 40, 4, the answer."
+ },
+ {
+  "lid": 4395,
+  "set": {
+   "concrete": [
+    "Make 486 with base 10: 4 flats, 8 rods, 6 cubes.",
+    "Share each place into 2 equal groups: flats, then rods, then cubes.",
+    "Count 1 group."
+   ],
+   "visual": [
+    "Split 486 into hundreds, tens and ones in the 3 empty circles.",
+    "Divide each part by 2.",
+    "Add the answers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 243 and filled the partition from the hidden answer."
+ },
+ {
+  "lid": 4397,
+  "set": {
+   "concrete": [
+    "Make 525 with base 10: 5 flats, 2 rods, 5 cubes.",
+    "Exchange the 2 rods for 20 cubes: 25 cubes.",
+    "Share the 5 flats into 5 groups.",
+    "Share the 25 cubes into the 5 groups.",
+    "Count 1 group."
+   ],
+   "visual": [
+    "Draw a part-whole model: 500 + 25.",
+    "Write ÷ 5 under each part.",
+    "Add the answers."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 100, 5 and 1 flat and 5 cubes, the answers."
+ },
+ {
+  "lid": 4398,
+  "set": {
+   "concrete": [
+    "Make 728 with base 10: 7 flats, 2 rods, 8 cubes.",
+    "Share the 7 flats into 7 groups.",
+    "Exchange the 2 rods for 20 cubes: 28 cubes.",
+    "Share the 28 cubes into the 7 groups.",
+    "Count 1 group."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 1 flat, 0 rods, 4 cubes, the answer 104."
+ },
+ {
+  "lid": 4399,
+  "set": {
+   "concrete": [
+    "Make 365 with base 10: 3 flats, 6 rods, 5 cubes. They are the pencils.",
+    "Exchange the 3 flats for 30 rods: 36 rods.",
+    "Share the rods into 5 cups: 1 rod is left.",
+    "Exchange the rod for 10 cubes: 15 cubes.",
+    "Share the cubes into the 5 cups.",
+    "Count 1 cup.",
+    "Take 20 away from 1 cup.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a bar of 365 with 5 equal parts.",
+    "Divide 365 by 5 to find 1 part.",
+    "Draw 1 part and cross out 20.",
+    "Find what is left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 7 each, 3 each and parts of 73, the answer."
+ },
+ {
+  "lid": 4400,
+  "set": {
+   "concrete": [
+    "Make 636 with base 10: 6 flats, 3 rods, 6 cubes.",
+    "Share the 6 flats into 6 groups.",
+    "Exchange the 3 rods for 30 cubes: 36 cubes.",
+    "Share the 36 cubes.",
+    "Count 1 group."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4402,
+  "set": {
+   "concrete": [
+    "Make 862 with base 10.",
+    "Share it into 2 groups.",
+    "Count 1 group.",
+    "Do the same for 369 in 3 groups.",
+    "Do the same for 408 in 4 groups.",
+    "Check each card."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with three actions."
+ },
+ {
+  "lid": 4403,
+  "set": {
+   "concrete": [
+    "Make 375 with base 10: 3 flats, 7 rods, 5 cubes.",
+    "Share the flats into 3 groups.",
+    "Share 6 rods into the 3 groups.",
+    "Exchange the last rod for 10 cubes: 15 cubes.",
+    "Share the 15 cubes.",
+    "Count 1 group."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 1 each and 2 each, the answers 100 and 20."
+ },
+ {
+  "lid": 4404,
+  "set": {
+   "concrete": [
+    "Make 5 groups of 63 with place value counters.",
+    "Count all the counters.",
+    "Add 2 more.",
+    "Compare with 317."
+   ],
+   "visual": [
+    "Draw a bar of 5 parts of 63 and a small part of 2.",
+    "Find the whole.",
+    "Compare with 317."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4405,
+  "set": {
+   "concrete": [
+    "Put 8 counters in 1 hoop.",
+    "Count the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": 8,
+     "total": "?"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 1,
+     "cols": 8
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 8 and tools loaded 8 as the total."
+ },
+ {
+  "lid": 4406,
+  "set": {
+   "concrete": [
+    "Take 6 counters.",
+    "Put 2 in each hoop.",
+    "Count the hoops."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 2,
+     "total": 6
+    }
+   ],
+   "visual": [
+    "Point to the circles on the slide.",
+    "Point to the 2 dots in each circle.",
+    "Count the circles."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 2,
+     "total": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted 3 hoops and tools loaded 3 groups, the answer."
+ },
+ {
+  "lid": 4407,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 4 counters.",
+    "Count the rows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated the answer 3."
+ },
+ {
+  "lid": 4408,
+  "set": {
+   "concrete": [
+    "Take 5 counters. They are the cookies.",
+    "Put 1 on each plate.",
+    "Count the plates."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 1,
+     "total": 5
+    }
+   ],
+   "visual": [
+    "Point to the circles on the slide. Each circle is a plate.",
+    "Point to the 1 cookie in each circle.",
+    "Count the plates."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 1,
+     "total": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 5 plates and tools loaded 5 groups, the answer."
+ },
+ {
+  "lid": 4409,
+  "set": {
+   "concrete": [
+    "Take 11 counters.",
+    "Make groups of 11.",
+    "Count the groups."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 11,
+     "total": 11
+    }
+   ],
+   "visual": [
+    "Draw 11 dots.",
+    "Circle them all in 1 circle.",
+    "Count the circles."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 11,
+     "total": 11
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools gave 1 group, the answer."
+ },
+ {
+  "lid": 4410,
+  "set": {
+   "concrete": [
+    "Take 13 counters.",
+    "Put them all on 1 plate.",
+    "Count the counters on the plate."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": "?",
+     "total": 13
+    }
+   ],
+   "visual": [
+    "Draw 1 big circle.",
+    "Draw 13 dots in it.",
+    "Count the dots in the circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": "?",
+     "total": 13
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card wrote 13 ÷ 1 = 13 and tools loaded 13 in each."
+ },
+ {
+  "lid": 4411,
+  "set": {
+   "concrete": [
+    "Take 8 counters.",
+    "Make groups of 8.",
+    "Count the groups.",
+    "Take 9 counters.",
+    "Make groups of 9.",
+    "Count the groups.",
+    "Compare the 2 counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 8,
+     "total": 8
+    },
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 9,
+     "total": 9
+    }
+   ],
+   "visual": [
+    "Draw 8 dots.",
+    "Circle groups of 8.",
+    "Draw 9 dots.",
+    "Circle groups of 9.",
+    "Count the circles in each drawing."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and compare tool showed 1 = 1, the answer."
+ },
+ {
+  "lid": 4412,
+  "set": {
+   "concrete": [
+    "Put 30 counters on 1 plate: 30.",
+    "Share the 30 onto 6 plates.",
+    "Count 1 plate."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 6,
+     "each": "?",
+     "total": 30
+    }
+   ],
+   "visual": [
+    "Draw a bar of 30 split into 6 equal parts.",
+    "Find the number in each part."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "group",
+     "total": 30,
+     "groups": 6,
+     "each": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools gave 5 each, the answer."
+ },
+ {
+  "lid": 4413,
+  "set": {
+   "concrete": [
+    "Put 20 counters on 1 plate.",
+    "Count them.",
+    "Take 9 counters.",
+    "Make groups of 9.",
+    "Count the groups."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4414,
+  "set": {
+   "concrete": [
+    "Put 5 counters on 1 plate.",
+    "Count them.",
+    "Take 1 counter and 5 plates.",
+    "Try to share the 1 counter onto the 5 plates.",
+    "Compare the 2 plates."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4415,
+  "set": {
+   "concrete": [
+    "Take 1 plate.",
+    "Put counters on it until it holds 18.",
+    "Count all the counters.",
+    "Take 15 counters.",
+    "Find the group size that makes 1 group."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": 18,
+     "total": "?"
+    }
+   ],
+   "visual": [
+    "Draw 1 circle with 18 dots.",
+    "Count all the dots.",
+    "Draw 15 dots.",
+    "Circle them to make 1 group.",
+    "Count the dots in the group."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": 18,
+     "total": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card said groups of 15 make 1 group, giving the missing 15."
+ },
+ {
+  "lid": 4416,
+  "set": {
+   "visual": [
+    "Draw 16 dots for the cards.",
+    "Draw a circle around each dot.",
+    "Count the circles in 2s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card drew 16 circles, the answer 16 children."
+ },
+ {
+  "lid": 4417,
+  "set": {
+   "concrete": [
+    "Take 14 counters. They are the cards.",
+    "Give 1 counter to each child.",
+    "Count the children.",
+    "Point to the whole: the number you started with."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 1,
+     "total": 14
+    }
+   ],
+   "visual": [
+    "Draw 14 dots, 1 in each circle.",
+    "Count the circles.",
+    "Find the whole in Noor's sentence."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 1,
+     "total": 14
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card wrote 14 ÷ 1, the hidden answer, and tools loaded 14 groups."
+ },
+ {
+  "lid": 4418,
+  "set": {
+   "concrete": [
+    "Take a hundred flat and some ten rods.",
+    "Lay ten rods on the flat until it is covered.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw a hundred square.",
+    "Circle each row of 10.",
+    "Count the rows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 10 tens, the answer."
+ },
+ {
+  "lid": 4419,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 10 counters.",
+    "Count in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 40, the answer."
+ },
+ {
+  "lid": 4420,
+  "set": {
+   "concrete": [
+    "Take 40 straws in bundles of 10.",
+    "Count the bundles."
+   ],
+   "visual": [
+    "Draw 40 dots in rows of 10.",
+    "Count the rows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4 bundles and drew 4 rows, the answer."
+ },
+ {
+  "lid": 4421,
+  "set": {
+   "concrete": [
+    "Make 250 with 2 hundred flats and 5 ten rods.",
+    "Exchange each flat for 10 rods.",
+    "Count all the rods."
+   ],
+   "visual": [
+    "Point to 250 in the chart.",
+    "Point to Tiny's row: 2, 0, 5.",
+    "Move every digit of 250 one place right.",
+    "Read the new number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 250 ÷ 10 = 25."
+ },
+ {
+  "lid": 4422,
+  "set": {
+   "concrete": [
+    "Make 130 with 1 flat and 3 rods.",
+    "Exchange the flat for 10 rods.",
+    "Each rod is 1 bag of 10.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Count in 10s to 130.",
+    "Draw 1 bag for each 10 you count.",
+    "Count the bags."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated and drew 13 bags, the answer."
+ },
+ {
+  "lid": 4423,
+  "set": {
+   "concrete": [
+    "Make 30 with ten rods.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw 30 as ten rods.",
+    "Count the rods."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 3 rods, the answer."
+ },
+ {
+  "lid": 4424,
+  "set": {
+   "concrete": [
+    "Make 410 with 4 hundred flats and 1 ten rod.",
+    "Exchange each flat for 10 rods.",
+    "Count all the rods."
+   ],
+   "visual": [
+    "Point to 4, 1, 0 in the place value chart.",
+    "Trace the arrow from the 4 one place right.",
+    "Move the 1 one place right too.",
+    "Read the new number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 410 ÷ 10 = 41."
+ },
+ {
+  "lid": 4425,
+  "set": {
+   "concrete": [
+    "Put down 3 QR 1 bills and 4 coins of 10 dh.",
+    "Swap each QR 1 bill for 10 coins of 10 dh.",
+    "Count all the 10 dh coins."
+   ],
+   "visual": [
+    "Draw 3 squares for the QR 1 bills and 4 circles for the 10 dh coins.",
+    "Split each square into 10 coins of 10 dh.",
+    "Count all the 10 dh coins."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 34 coins, the answer."
+ },
+ {
+  "lid": 4428,
+  "set": {
+   "concrete": [
+    "Make 50 with cube sticks of 10.",
+    "Lay them in rows like the array.",
+    "Count the sticks."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 5 sticks, the answer."
+ },
+ {
+  "lid": 4429,
+  "set": {
+   "concrete": [
+    "Make 230 with hundred flats and ten rods.",
+    "Exchange each flat for 10 rods.",
+    "Count all the rods."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 2 hundreds and 3 tens, the answers to the blanks."
+ },
+ {
+  "lid": 4431,
+  "set": {
+   "concrete": [
+    "Put out 52 rods.",
+    "Exchange 50 rods for 5 flats.",
+    "Read the number.",
+    "Put out 9 rods.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4432,
+  "set": {
+   "concrete": [
+    "Make 360 with 3 hundred flats and 6 ten rods.",
+    "Exchange each flat for 10 rods.",
+    "Count the rods.",
+    "Build that number with rods and cubes.",
+    "Share them into 3 groups.",
+    "Count 1 group."
+   ],
+   "visual": [
+    "Write 360 on a place value chart.",
+    "Move each digit one place right.",
+    "Draw 3 circles.",
+    "Share that many dots into them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 4433,
+  "set": {
+   "concrete": [
+    "Put 1 thousand counter on a place value chart.",
+    "Exchange it for hundred counters.",
+    "Count the hundred counters."
+   ],
+   "visual": [
+    "Draw 1,000 in a Th H T O chart.",
+    "Exchange the thousand for hundreds.",
+    "Count the hundreds."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 10 hundreds, the answer."
+ },
+ {
+  "lid": 4434,
+  "set": {
+   "concrete": [
+    "Build 300 with 3 hundred flats.",
+    "Exchange each flat for 10 ten rods.",
+    "Share the tens into 10 groups.",
+    "Count the tens in 1 group."
+   ],
+   "visual": [
+    "Draw 300 in the chart.",
+    "Divide by 10: move each digit 1 place right.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 300 ÷ 10 = 30."
+ },
+ {
+  "lid": 4435,
+  "set": {
+   "concrete": [
+    "Build 800 with hundred flats.",
+    "Count the flats."
+   ],
+   "visual": [
+    "Draw 800 in the chart.",
+    "Read the digit in the hundreds."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 8 hundreds, the answer."
+ },
+ {
+  "lid": 4436,
+  "set": {
+   "concrete": [
+    "Build 1,600 with place value counters.",
+    "Exchange the thousand for 10 hundreds.",
+    "Count the hundreds."
+   ],
+   "visual": [
+    "Draw 1,600 in a Th H T O chart.",
+    "Move every digit 2 places right.",
+    "Read the new number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 16, the answer."
+ },
+ {
+  "lid": 4437,
+  "set": {
+   "concrete": [
+    "Build 500 with place value counters.",
+    "Count the hundreds."
+   ],
+   "visual": [
+    "Draw 500 in a Th H T O chart.",
+    "Divide by 100: every digit moves 2 places right.",
+    "Read the new number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 500 ÷ 100 = 5."
+ },
+ {
+  "lid": 4438,
+  "set": {
+   "concrete": [
+    "Build 8,000 with place value counters: 8 thousands.",
+    "Exchange each thousand for 10 hundreds.",
+    "Count the hundreds."
+   ],
+   "visual": [
+    "Draw 8,000 in a Th H T O chart.",
+    "Divide by 100: every digit moves 2 places right.",
+    "Read the new number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 8,000 ÷ 100 = 80."
+ },
+ {
+  "lid": 4439,
+  "set": {
+   "concrete": [
+    "Build 1,300 with place value counters.",
+    "Exchange each thousand for 10 hundreds.",
+    "Count the hundreds."
+   ],
+   "visual": [
+    "Draw 1,300 in a Th H T O chart.",
+    "Divide by 100: every digit moves 2 places right.",
+    "Read the new number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 13 hundreds and 1,300 ÷ 100 = 13."
+ },
+ {
+  "lid": 4440,
+  "set": {
+   "concrete": [
+    "Build each number with place value counters.",
+    "Count its hundreds.",
+    "Check each card."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 3,000 is 30 hundreds, giving the False answer."
+ },
+ {
+  "lid": 4441,
+  "set": {
+   "concrete": [
+    "Build 7,000 with place value counters: 7 thousands.",
+    "Exchange each thousand for 10 hundreds.",
+    "Count the hundreds."
+   ],
+   "visual": [
+    "Draw 7,000 in a Th H T O chart.",
+    "Divide by 100: every digit moves 2 places right.",
+    "Read the new number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 7,000 ÷ 100 = 70."
+ },
+ {
+  "lid": 4445,
+  "set": {
+   "concrete": [
+    "Put out 52 hundred counters.",
+    "Exchange 50 hundreds for 5 thousands.",
+    "Read the number.",
+    "Build 1,800.",
+    "Count its hundreds."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 4446,
+  "set": {
+   "concrete": [
+    "Build 4,300 with place value counters.",
+    "Exchange the thousands for hundreds.",
+    "Count the hundreds.",
+    "Count the hundreds in 800.",
+    "Add the 2 numbers of gems."
+   ],
+   "visual": [
+    "Draw both numbers in the chart.",
+    "Divide each number by 100.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Split lines with two actions and wrote the last step as a sentence."
+ }
+]

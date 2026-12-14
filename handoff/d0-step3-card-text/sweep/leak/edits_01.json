@@ -1,0 +1,1119 @@
+[
+ {
+  "lid": 297,
+  "set": {
+   "concrete": [
+    "Build 45 with rods and cubes.",
+    "Count the rods.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Point to the rods and cubes in the picture.",
+    "Count the rods. Write the number under T.",
+    "Count the cubes. Write the number under O."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer 4 tens 5 ones."
+ },
+ {
+  "lid": 298,
+  "set": {
+   "concrete": [
+    "Put a counter on 30 on a printed number track.",
+    "Count the marks from 30 to the arrow on the slide.",
+    "Move the counter that many boxes. Read the number."
+   ],
+   "visual": [
+    "Write every number under the marks.",
+    "Read the mark under the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer 33."
+ },
+ {
+  "lid": 310,
+  "set": {
+   "concrete": [
+    "Build 8 tens: 8 rods.",
+    "Build 9 ones: 9 cubes.",
+    "Build 30 ones. Exchange each 10 cubes for a rod.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw 8 tens as 8 rods and 9 ones as 9 dots.",
+    "Draw 30 dots. Circle groups of 10.",
+    "Count the groups."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps showed 30 ones as 3 tens, the answer; removed an aside in brackets."
+ },
+ {
+  "lid": 312,
+  "set": {
+   "concrete": [
+    "Lay down 9 rods. Lay down 9 cubes.",
+    "Count the rods in 10s. Count the cubes in 1s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the answers 90 and 9."
+ },
+ {
+  "lid": 313,
+  "set": {
+   "concrete": [
+    "Build 2 rods and 13 cubes.",
+    "Exchange 10 cubes for 1 rod. Count the rods and cubes.",
+    "Build 3 tens next to it. Compare the rods and cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the total 33."
+ },
+ {
+  "lid": 314,
+  "set": {
+   "concrete": [
+    "Build each side with rods and cubes.",
+    "50 + 7: 5 rods and 7 cubes. Count them.",
+    "10 + 16: 1 rod, then 1 rod and 6 cubes. Count them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 7,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 7,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tools gave the totals 57 and 26."
+ },
+ {
+  "lid": 315,
+  "set": {
+   "concrete": [
+    "Build 48 with rods and cubes. Take some away: any number left is less.",
+    "Build 6 rods. Count them in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 60,
+     "step": 10,
+     "labels": "all",
+     "marks": [
+      15,
+      48
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Step and tool mark gave the answer 60."
+ },
+ {
+  "lid": 316,
+  "set": {
+   "concrete": [
+    "Build 3 tens and 4 ones: 3 rods and 4 cubes.",
+    "Count the rods in 10s: 10, 20, 30.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to the 3 rods and 4 cubes in the picture.",
+    "Count the rods. Write the number under T.",
+    "Count the cubes. Write the number under O."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer 34."
+ },
+ {
+  "lid": 317,
+  "set": {
+   "concrete": [
+    "Fill 2 ten frames with counters: 10, 20.",
+    "Put 8 on the third frame.",
+    "Count on from 20."
+   ],
+   "visual": [
+    "Circle each full ten frame on the slide. Write 10 next to it.",
+    "Count on the rest from 20."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer 28."
+ },
+ {
+  "lid": 318,
+  "set": {
+   "concrete": [
+    "Lay down rods while counting: 10, 20, 30, 40, 50.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw a number line in 10s to 50.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer 5."
+ },
+ {
+  "lid": 322,
+  "set": {
+   "concrete": [
+    "Build 16 with rods and cubes.",
+    "Build 12 with rods and cubes.",
+    "Line up the rods side by side. Then line up the cubes."
+   ],
+   "visual": [
+    "Draw 16: a line for each ten and a dot for each one.",
+    "Draw 12 the same way.",
+    "Compare the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the drawing the slide asks for."
+ },
+ {
+  "lid": 323,
+  "set": {
+   "concrete": [
+    "Build A: 1 rod. Build B: 7 cubes.",
+    "Line up the 7 cubes next to the rod.",
+    "Find the longer one."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave 10 is more than 7."
+ },
+ {
+  "lid": 325,
+  "set": {
+   "concrete": [
+    "Build A: 1 rod and 5 cubes. Build B: 1 rod and 5 cubes.",
+    "Line up the rods side by side. Then line up the cubes.",
+    "Compare the rods, then the cubes."
+   ],
+   "visual": [
+    "Write both numbers in a tens and ones chart.",
+    "Compare the tens, then the ones."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Step said they are equal; the number line step did not fit two equal numbers."
+ },
+ {
+  "lid": 329,
+  "set": {
+   "concrete": [
+    "Build 11 with rods and cubes.",
+    "Build 21 with rods and cubes.",
+    "Line up the rods side by side."
+   ],
+   "visual": [
+    "Draw 11: a line for each ten and a dot for each one.",
+    "Draw 21 the same way.",
+    "Compare the lines."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the drawing the slide asks for."
+ },
+ {
+  "lid": 332,
+  "set": {
+   "concrete": [
+    "Build 2 tens 5 ones and 5 tens 2 ones with rods and cubes.",
+    "Build 4 rods. Build 40 ones as sticks of 10 cubes.",
+    "Count the sticks of 10."
+   ],
+   "visual": [
+    "Draw 2 tens 5 ones and 5 tens 2 ones: a line for each ten, a dot for each one.",
+    "Draw 40 dots. Circle groups of 10.",
+    "Count the groups."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps showed 40 ones is 4 tens, the answer."
+ },
+ {
+  "lid": 333,
+  "set": {
+   "visual": [
+    "Point to glass A and glass B.",
+    "Trace the water in each glass. Find the one filled to the top."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step said A is full."
+ },
+ {
+  "lid": 334,
+  "set": {
+   "visual": [
+    "Point to the water in glass A and in glass B.",
+    "Trace the top of each water line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step said B has more."
+ },
+ {
+  "lid": 335,
+  "set": {
+   "concrete": [
+    "Build a tower of 7 cubes and a tower of 4.",
+    "Stand them side by side.",
+    "Find the taller tower."
+   ],
+   "visual": [
+    "Draw 7 dots and 4 dots in rows.",
+    "Match them 1 to 1.",
+    "Find the row with dots left over."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave 7 > 4."
+ },
+ {
+  "lid": 337,
+  "set": {
+   "concrete": [
+    "Show 3 cups like the ones on the slide.",
+    "Tip each one.",
+    "Find the cup that nothing comes out of."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said B is empty."
+ },
+ {
+  "lid": 338,
+  "set": {
+   "concrete": [
+    "Fill 2 same cups like A and B on the slide.",
+    "Hold a ruler across the tops of the water.",
+    "Check if the ruler is level."
+   ],
+   "visual": [
+    "Draw 2 same cups.",
+    "Draw a line from the top of the water in A across to B."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said the cups are equal."
+ },
+ {
+  "lid": 339,
+  "set": {
+   "concrete": [
+    "Fill a spoon, pour it into a cup.",
+    "Fill the cup, pour it into a bucket.",
+    "Put them in order, smallest first."
+   ],
+   "visual": [
+    "Draw the 3 containers in a row.",
+    "Number them from the one that holds the least."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the order spoon, cup, bucket."
+ },
+ {
+  "lid": 348,
+  "set": {
+   "concrete": [
+    "Hold a hexagon pattern block.",
+    "Put a counter on each side.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Mark the side where you start.",
+    "Draw a tally for each side. Count the tallies."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer 6."
+ },
+ {
+  "lid": 350,
+  "set": {
+   "concrete": [
+    "Take a paper rectangle.",
+    "Fold it different ways. Find a fold that makes 2 pieces with 3 sides each.",
+    "Draw a line on that fold. Cut on the line."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "free": true
+    }
+   ],
+   "visual": [
+    "Draw a rectangle.",
+    "Draw 1 straight line. Count the sides of each piece.",
+    "Try again until each piece has 3 sides."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the tool showed the corner to corner line."
+ },
+ {
+  "lid": 351,
+  "set": {
+   "concrete": [
+    "Hold 2 square blocks.",
+    "Join them on 1 side.",
+    "Run a finger round the outside of the new shape."
+   ],
+   "visual": [
+    "Draw 2 squares touching.",
+    "Trace round the outside.",
+    "Count the sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the tool named the rectangle."
+ },
+ {
+  "lid": 352,
+  "set": {
+   "concrete": [
+    "Fold a paper square corner to corner, then the other way.",
+    "Open it and cut on the folds.",
+    "Count the pieces."
+   ],
+   "visual": [
+    "Color each triangle a different color.",
+    "Count the colors."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer 4."
+ },
+ {
+  "lid": 353,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half, then in half again.",
+    "Cut on the folds: 4 quarter circles.",
+    "Join 2 quarter circles on a straight side.",
+    "Look at the new shape."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 4
+    }
+   ],
+   "visual": [
+    "Draw the 2 quarter circles touching.",
+    "Trace round the outside. Count the straight sides and the curves."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Steps and tools showed the half circle."
+ },
+ {
+  "lid": 354,
+  "set": {
+   "concrete": [
+    "Cut 2 paper squares corner to corner: 4 triangles.",
+    "Join 2 triangles: a square. Join the other 2: a square.",
+    "Push the 2 squares together. Look at the new shape."
+   ],
+   "visual": [
+    "Point to the yellow square and the orange square.",
+    "Draw the 2 squares pushed together.",
+    "Trace round the outside. Count the sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle",
+      "square"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the tool showed the rectangle."
+ },
+ {
+  "lid": 355,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The tool showed the square answer."
+ },
+ {
+  "lid": 356,
+  "set": {
+   "concrete": [
+    "Build the same shape with real cubes.",
+    "Take it apart. Put the cubes in a line.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Step gave the answer 5."
+ },
+ {
+  "lid": 360,
+  "set": {
+   "concrete": [
+    "Cut a paper square corner to corner: 2 triangles.",
+    "Join them one way: a square.",
+    "Join them another way. Look at the new shape."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step showed the big triangle, the answer."
+ },
+ {
+  "lid": 361,
+  "set": {
+   "concrete": [
+    "Build the same shape with real cubes.",
+    "Take it apart. Put the cubes in a line.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave the answer 4."
+ },
+ {
+  "lid": 362,
+  "set": {
+   "concrete": [
+    "Hold a box. It is a cuboid.",
+    "Put a sticky note on each flat face.",
+    "Count the notes."
+   ],
+   "visual": [
+    "Point to the blue cuboid.",
+    "Count the faces you can see.",
+    "Count the faces at the back. Add them."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the answer 6; removed an aside in brackets."
+ },
+ {
+  "lid": 363,
+  "set": {
+   "concrete": [
+    "Hold a cone and a cylinder.",
+    "Roll them. Feel the point.",
+    "Find the one with a point."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder",
+      "cone"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to A and B on the slide.",
+    "Find the shape with a point at the top."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder",
+      "cone"
+     ],
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Visual steps circled B and the tools named the cone."
+ },
+ {
+  "lid": 364,
+  "set": {
+   "concrete": [
+    "Hold a cube and a cylinder.",
+    "Try to roll each one.",
+    "Find the one that rolls."
+   ],
+   "visual": [
+    "Point to A and B on the slide.",
+    "Trace the sides of each one with a finger.",
+    "Find the one with a curved side."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said the cylinder and circled B."
+ },
+ {
+  "lid": 365,
+  "set": {
+   "concrete": [
+    "Put a sticker on each edge of a triangle-based pyramid.",
+    "Count the stickers on the bottom.",
+    "Count the stickers going up.",
+    "Add them."
+   ],
+   "visual": [
+    "Point to the blue bottom edges. Count them.",
+    "Point to the green side edges. Count them.",
+    "Add the two numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave 3 + 3 = 6."
+ },
+ {
+  "lid": 366,
+  "set": {
+   "concrete": [
+    "Hold a can. It is a cylinder.",
+    "Run a finger around the top rim, then the bottom rim.",
+    "Count the curved edges."
+   ],
+   "visual": [
+    "Point to the teal cylinder.",
+    "Trace the top circle edge with a finger.",
+    "Trace the bottom circle edge. Count the curved edges."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the answer 2; removed an aside in brackets."
+ },
+ {
+  "lid": 367,
+  "set": {
+   "concrete": [
+    "Hold a cube.",
+    "Count the top edges, the bottom edges and the side edges.",
+    "Add them all."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the answer 12."
+ },
+ {
+  "lid": 368,
+  "set": {
+   "concrete": [
+    "Hold a tall box. It is a cuboid.",
+    "Count the top edges, the bottom edges and the side edges.",
+    "Add them all."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Step gave the answer 12; removed an aside in brackets."
+ },
+ {
+  "lid": 369,
+  "set": {
+   "concrete": [
+    "Hold a ball. It is a sphere.",
+    "Feel all around it.",
+    "Look for a line where faces meet. Count the edges."
+   ],
+   "visual": [
+    "Point to the red sphere.",
+    "Trace around it with a finger.",
+    "Look for a line where faces meet. Count the edges."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the answer 0 edges; removed an aside in brackets."
+ },
+ {
+  "lid": 370,
+  "set": {
+   "concrete": [
+    "Hold a cube and a box.",
+    "Count the edges of each.",
+    "Compare the two numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave 12 and 12."
+ },
+ {
+  "lid": 371,
+  "set": {
+   "concrete": [
+    "Hold a square-based pyramid.",
+    "Count the faces: 5.",
+    "Count the edges at the bottom and the edges going up.",
+    "Add them."
+   ],
+   "visual": [
+    "Point to the pink pyramid.",
+    "Trace the 4 bottom edges.",
+    "Trace the 4 edges going up to the top. Count them all."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer 8."
+ },
+ {
+  "lid": 372,
+  "set": {
+   "concrete": [
+    "Hold a triangular prism.",
+    "Count the edges of the front triangle, the back triangle and the long edges.",
+    "Add them all."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the answer 9."
+ },
+ {
+  "lid": 377,
+  "set": {
+   "concrete": [
+    "Hold a cube and a box.",
+    "Put one face of each on paper. Trace around it.",
+    "Find the shape where every face is the same square."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ],
+     "show": [
+      "faces2d"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to A and B on the slide.",
+    "Look at the faces of each one.",
+    "Find the shape where every face is the same square."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ],
+     "show": [
+      "faces2d"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Visual steps circled A and the tools named the cube."
+ },
+ {
+  "lid": 378,
+  "set": {
+   "concrete": [
+    "Make a triangle and a hexagon with straws.",
+    "Count the straws in each shape."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to A and B on the slide.",
+    "Count the sides of each shape.",
+    "Find the shape with 6 sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Visual steps circled B and the tools named the hexagon."
+ },
+ {
+  "lid": 379,
+  "set": {
+   "concrete": [
+    "Make a pentagon with straws, like the one on the slide.",
+    "Put a counter on each straw.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to the purple pentagon.",
+    "Touch each side and count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer 5."
+ },
+ {
+  "lid": 380,
+  "set": {
+   "concrete": [
+    "Hold a tin.",
+    "Put a flat hand on each part. Find the flat faces.",
+    "Roll the tin. Find the curved surface.",
+    "Count each kind."
+   ],
+   "visual": [
+    "Point to the top and the bottom of the teal cylinder.",
+    "Trace the side with a finger.",
+    "Count the flat faces. Count the curved surfaces."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave 2 flat faces and 1 curved surface."
+ },
+ {
+  "lid": 381,
+  "set": {
+   "concrete": [
+    "Hold a ball, a cone and a tin.",
+    "Stand each on paper. Trace around the flat faces.",
+    "Count the circles you traced for each."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere",
+      "cone",
+      "cylinder"
+     ],
+     "show": [
+      "faces",
+      "faces2d"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to A, B and C on the slide.",
+    "Count the circle faces on each one.",
+    "Find the one with 1 circle face and 1 curved surface."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere",
+      "cone",
+      "cylinder"
+     ],
+     "show": [
+      "faces",
+      "faces2d"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps named B, the cone."
+ },
+ {
+  "lid": 382,
+  "set": {
+   "concrete": [
+    "Hold the real cube.",
+    "Put a sticky dot on each face.",
+    "Turn it and keep going.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the answer 6."
+ },
+ {
+  "lid": 383,
+  "set": {
+   "concrete": [
+    "Hold the real tall box.",
+    "Put a sticky dot on each face.",
+    "Turn it and keep going.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the answer 6."
+ },
+ {
+  "lid": 384,
+  "set": {
+   "concrete": [
+    "Hold the real triangular pyramid.",
+    "Put a sticky dot on each face.",
+    "Turn it and keep going.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the answer 4."
+ },
+ {
+  "lid": 385,
+  "set": {
+   "concrete": [
+    "Put a sticky dot on each face of a box.",
+    "Count the dots.",
+    "Do the same with a cube. Compare the two numbers."
+   ],
+   "visual": [
+    "Point to the cube picture. Count its faces.",
+    "Look at a box picture. Count its faces.",
+    "Compare the two numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said both have 6 faces."
+ },
+ {
+  "lid": 386,
+  "set": {
+   "concrete": [
+    "Hold a cone, a tin and a ball.",
+    "Count the circle faces on each one.",
+    "For each shape, count its circle faces 5 times.",
+    "Find the shape that makes 10."
+   ],
+   "visual": [
+    "Draw 5 boxes, one for each shape.",
+    "Put 1 dot in each box. Count the dots.",
+    "Put 1 more dot in each box. Count again.",
+    "Stop when you reach 10. Count the dots in one box."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": "?",
+     "total": 10,
+     "item": "circle faces"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the tool gave the shape as tins with 2 faces each."
+ },
+ {
+  "lid": 387,
+  "set": {
+   "concrete": [
+    "Hold a box and a tin.",
+    "Put a dot on each flat face.",
+    "Count the dots on each. The curved side of the tin is not a face."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the answers 6 and 2."
+ }
+]

@@ -1,0 +1,2368 @@
+[
+ {
+  "id": 8177,
+  "set": {
+   "concrete": [
+    "Build a rectangle with square tiles: 5 tiles in each row.",
+    "Make 4 rows.",
+    "Count the tiles: 20."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was one line; split into hands-on actions."
+ },
+ {
+  "id": 8178,
+  "set": {
+   "concrete": [
+    "Cut 4 paper strips: 6 cm, 2 cm, 6 cm and 2 cm.",
+    "Make a rectangle with the strips.",
+    "Lay the strips end to end and measure: 16 cm."
+   ],
+   "visual": [
+    "Draw the rectangle on grid paper: 6 squares by 2 squares.",
+    "Write 6 cm and 2 cm on every side.",
+    "Add: 6 + 2 + 6 + 2 = 16."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A string around the screen picture is not 16 cm; use real strips and match the grid tool."
+ },
+ {
+  "id": 8179,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 10 cubes: 70.",
+    "Take 1 cube off each stick.",
+    "Count what is left: 63."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw 7 rows of 10 dots.",
+    "Cross out the last dot in each row.",
+    "Count: 70 take away 7 is 63."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "70 loose counters is too many; use cube sticks, and the visual now matches the 7 by 10 array tool."
+ },
+ {
+  "id": 8180,
+  "set": {
+   "concrete": [
+    "Put down 1 hundred flat: 100.",
+    "Add 1 more flat: 200.",
+    "Add 1 more flat and count on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "flat"
+    }
+   ],
+   "visual": [
+    "Draw a number line in 100s.",
+    "Jump 100 each time from 100."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete was one line with a number line tool; now hundred flats with the flat tool."
+ },
+ {
+  "id": 8181,
+  "set": {
+   "concrete": [
+    "Put down 1 hundred flat: 100.",
+    "Add 5 rods (tens).",
+    "Count on in tens: 150."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 100,
+     "b": 50,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "100 dh plus a coin is not a real model and the tool was a number line; use base 10."
+ },
+ {
+  "id": 8182,
+  "set": {
+   "concrete": [
+    "Hold an apple in one hand and a melon in the other.",
+    "Feel which hand goes down.",
+    "Put them on a pan balance to check."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the red apple, A, and the green melon, B.",
+    "Draw a balance.",
+    "Put the heavier one on the low side."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "The slide shows an apple and a melon; the tools showed a ball and a kg number line."
+ },
+ {
+  "id": 8183,
+  "set": {
+   "concrete": [
+    "Put four 100 g masses on a kitchen scale.",
+    "Count the long lines in 100s with a finger.",
+    "Stop at the pointer: 400 g."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was a generic scale or jug line; now known masses on a kitchen scale."
+ },
+ {
+  "id": 8184,
+  "set": {
+   "concrete": [
+    "Pour water into a 1 liter measuring jug up to the 600 line.",
+    "Count the lines in 100s from the bottom with a finger.",
+    "Stop at the top of the water: 600 mL."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was a generic scale or jug line; now a real measuring jug."
+ },
+ {
+  "id": 8185,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a number line, not the cup and bucket drawing."
+ },
+ {
+  "id": 8186,
+  "set": {
+   "concrete": [
+    "Put three 1 kg bags of rice on a bathroom scale.",
+    "Count the long lines in 1s with a finger.",
+    "Stop at the pointer: 3 kg."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was a generic scale or jug line; now known masses on a scale."
+ },
+ {
+  "id": 8187,
+  "set": {
+   "concrete": [
+    "Pour water into a measuring jug up to the 350 line.",
+    "Count the long lines in 100s from the bottom.",
+    "Count 1 small line more: 350 mL."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was a generic scale or jug line; now a real measuring jug."
+ },
+ {
+  "id": 8188,
+  "set": {
+   "concrete": [
+    "Hold a paper clip: very light.",
+    "Put it on a kitchen scale: the pointer hardly moves.",
+    "Lift a bag of rice: heavy."
+   ],
+   "visual": [
+    "Draw a paper clip and a bag of rice.",
+    "Write g by the clip and kg by the bag."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Tools did not match the steps; the visual had no pictures to sort."
+ },
+ {
+  "id": 8189,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "dial",
+     "value": 8,
+     "max": 10,
+     "step": 1,
+     "minor": 2,
+     "unit": "kg"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete puts bags on a scale but the tool was a bar model."
+ },
+ {
+  "id": 8190,
+  "set": {
+   "concrete": [
+    "Put two 100 g masses on a kitchen scale.",
+    "Count the long lines in 100s with a finger.",
+    "Stop at the pointer: 200 g."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was a generic scale or jug line; now known masses on a kitchen scale."
+ },
+ {
+  "id": 8191,
+  "set": {
+   "concrete": [
+    "Put seven 100 g masses and one 50 g mass on a kitchen scale.",
+    "Count the long lines in 100s to 700 with a finger.",
+    "Count 1 small line more: 750 g."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was a generic scale or jug line; now known masses on a kitchen scale."
+ },
+ {
+  "id": 8192,
+  "set": {
+   "concrete": [
+    "Put 4 cups with 2 counters in each. They are the bags of flour.",
+    "Count all the counters: 8 kg.",
+    "Take away 3 counters.",
+    "Count what is left: 5 kg."
+   ],
+   "visual": [
+    "Point to the 4 bags of 2 kg.",
+    "Draw a bar with 4 parts of 2 kg.",
+    "Cross out 3 kg.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "2 kg bags cannot have 3 kg taken off; use counters and point to the 4 bags on the slide."
+ },
+ {
+  "id": 8193,
+  "set": {
+   "concrete": [
+    "Put four 100 g masses on a kitchen scale: 400 g.",
+    "Add one 50 g mass.",
+    "Read where the pointer stops."
+   ],
+   "visual": [
+    "Draw the scale as a number line from 0 to 500.",
+    "Mark every 50.",
+    "Mark where the pointer is."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit question slide: the card gave away 450 g and used a generic scale or jug line."
+ },
+ {
+  "id": 8194,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Point to the melon.",
+    "Draw 2 paper clips next to it.",
+    "Circle the heavier one."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tools showed 2 kg and a number line, not the steps; point to the melon on the slide."
+ },
+ {
+  "id": 8195,
+  "set": {
+   "concrete": [
+    "Pour water into a 1 liter measuring jug to match the slide.",
+    "Count the lines in 100s from the bottom with a finger.",
+    "Stop at the top of the water."
+   ],
+   "visual": [
+    "Draw the scale as a number line from 0.",
+    "Mark every 200.",
+    "Mark the top of the liquid."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Extra Practice question slide: the card gave away 800 mL and used a generic line."
+ },
+ {
+  "id": 8196,
+  "set": {
+   "concrete": [
+    "Show 1 mL with a dropper: a few drops.",
+    "Show 10 mL with a spoon.",
+    "Hold a big full water bottle: much more."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the big bottle.",
+    "Cross out the choices that are too small or too big."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: the card and tools gave away 1 L; point to the bottle the slide shows."
+ },
+ {
+  "id": 8197,
+  "set": {
+   "concrete": [
+    "Hold 3 paper clips: about 3 g.",
+    "Put them on a kitchen scale: the pointer hardly moves.",
+    "Lift a school bag: much heavier."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "dial",
+     "value": 3,
+     "max": 1000,
+     "step": 100,
+     "minor": 2,
+     "unit": "g"
+    }
+   ],
+   "visual": [
+    "Point to the school bag.",
+    "Draw 3 paper clips next to it.",
+    "Circle the heavier one."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "math"
+  ],
+  "why": "Tools gave away 3 kg; the slide already shows the bag."
+ },
+ {
+  "id": 8198,
+  "set": {
+   "concrete": [
+    "Pour 900 mL of water into a measuring jug.",
+    "Pour out 350 mL into a cup.",
+    "Read the jug."
+   ],
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "value": 900,
+     "max": 1000,
+     "step": 100,
+     "unit": "mL"
+    }
+   ],
+   "visual": [
+    "Point to the bar: 900 mL.",
+    "Point to the part: 350.",
+    "Find the other part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: gave away 550; concrete tool was a bar model; the slide shows the bar."
+ },
+ {
+  "id": 8199,
+  "set": {
+   "concrete": [
+    "Put 20 counters. They are the liters.",
+    "Share them into 4 cups, one at a time.",
+    "Count the counters in 1 cup."
+   ],
+   "visual": [
+    "Draw a bar of 20 in 4 equal parts.",
+    "Write the same number in each part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: gave away 5; bracket aside."
+ },
+ {
+  "id": 8229,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end: 3.",
+    "Fold a 1 inch paper strip into 2 equal parts.",
+    "Lay it after 3: the pencil covers 1 half."
+   ],
+   "visual": [
+    "Point to the end of the pencil on the ruler.",
+    "Find the inch mark before it: 3.",
+    "Count the half spaces after 3: 1."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "A real pencil is not this length and the slide already shows the ruler; use a cut strip and point to the picture."
+ },
+ {
+  "id": 8230,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end: 2.",
+    "Fold a 1 inch paper strip into 4 equal parts.",
+    "Lay it after 2: the pencil covers 1 fourth."
+   ],
+   "visual": [
+    "Point to the end of the pencil on the ruler.",
+    "Find the inch mark before it: 2.",
+    "Count the fourth spaces after 2: 1."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real pencil is not this length and the slide already shows the ruler; use a cut strip and point to the picture."
+ },
+ {
+  "id": 8231,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the crayon on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end: 4.",
+    "Fold a 1 inch paper strip into 4 equal parts.",
+    "Lay it after 4: the crayon covers 3 fourths."
+   ],
+   "visual": [
+    "Point to the end of the crayon on the ruler.",
+    "Find the inch mark before it: 4.",
+    "Count the fourth spaces after 4: 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real pencil is not this length and the slide already shows the ruler; use a cut strip and point to the picture."
+ },
+ {
+  "id": 8232,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end: 1.",
+    "Fold a 1 inch paper strip into 2 equal parts.",
+    "Lay it after 1: the pencil covers 1 half."
+   ],
+   "visual": [
+    "Point to the end of the pencil on the ruler.",
+    "Find the inch mark before it: 1.",
+    "Count the half spaces after 1: 1."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "A real pencil is not this length and the slide already shows the ruler; use a cut strip and point to the picture."
+ },
+ {
+  "id": 8233,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end: 3.",
+    "Fold a 1 inch paper strip into 4 equal parts.",
+    "Lay it after 3: the pencil covers 1 fourth."
+   ],
+   "visual": [
+    "Point to the end of the pencil on the ruler.",
+    "Find the inch mark before it: 3.",
+    "Count the fourth spaces after 3: 1."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real pencil is not this length and the slide already shows the ruler; use a cut strip and point to the picture."
+ },
+ {
+  "id": 8236,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end: 4.",
+    "Fold a 1 inch paper strip into 2 equal parts.",
+    "Lay it after 4: the pencil covers 1 half."
+   ],
+   "visual": [
+    "Point to the end of the pencil on the ruler.",
+    "Find the inch mark before it: 4.",
+    "Count the half spaces after 4: 1."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "A real pencil is not this length and the slide already shows the ruler; use a cut strip and point to the picture."
+ },
+ {
+  "id": 8237,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end: 2.",
+    "Fold a 1 inch paper strip into 4 equal parts.",
+    "Lay it after 2: the pencil covers 2 fourths, 1 half."
+   ],
+   "visual": [
+    "Point to the end of the pencil on the ruler.",
+    "Find the inch mark before it: 2.",
+    "Count the fourth spaces after 2: 2."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real pencil is not this length and the slide already shows the ruler; use a cut strip and point to the picture."
+ },
+ {
+  "id": 8239,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the crayon on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end: 3.",
+    "Fold a 1 inch paper strip into 4 equal parts.",
+    "Lay it after 3: the crayon covers 3 fourths."
+   ],
+   "visual": [
+    "Point to the end of the crayon on the ruler.",
+    "Find the inch mark before it: 3.",
+    "Count the fourth spaces after 3: 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real pencil is not this length and the slide already shows the ruler; use a cut strip and point to the picture."
+ },
+ {
+  "id": 8240,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end: 5.",
+    "Fold a 1 inch paper strip into 4 equal parts.",
+    "Lay it after 5: the pencil covers 1 fourth."
+   ],
+   "visual": [
+    "Point to the end of the pencil on the ruler.",
+    "Find the inch mark before it: 5.",
+    "Count the fourth spaces after 5: 1."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real pencil is not this length and the slide already shows the ruler; use a cut strip and point to the picture."
+ },
+ {
+  "id": 8222,
+  "set": {
+   "concrete": [
+    "Take a printed array of 63 dots in 7 rows.",
+    "Each row is 1 group: 7 equal groups.",
+    "Count 1 row: 9."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Each row is 1 group, not 1 cup."
+ },
+ {
+  "id": 8223,
+  "set": {
+   "concrete": [
+    "Put a QR 5 bill, a QR 1 bill and a 50 dh coin on the table.",
+    "Count the bills: QR 6.",
+    "Add the coin: QR 6 and 50 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "money",
+     "bills": [
+      5,
+      1
+     ],
+     "coins": [
+      50
+     ],
+     "total": true
+    }
+   ],
+   "visual": [
+    "Point to the QR 5 bill, the QR 1 bill and the 50 dh coin.",
+    "Jump on a dh number line: 500, then 600, then 650.",
+    "650 dh is QR 6 and 50 dh."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Use bills, point to the bills and coin the slide shows, and match the number line tool."
+ },
+ {
+  "id": 8224,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a minutes number line, not the time line in the step."
+ },
+ {
+  "id": 8225,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 8 square tiles.",
+    "Count in 8s: 8, 16, 24."
+   ],
+   "visual": [
+    "Point to the 3 rows of squares.",
+    "Write 8 next to each row.",
+    "Add: 8 + 8 + 8 = 24."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The slide already shows the 3 rows of squares; tiles cannot cover a screen picture."
+ },
+ {
+  "id": 8226,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half.",
+    "Fold it in half again.",
+    "Open it and count the parts: 4."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The tool folds a strip, not a square; one action each line."
+ },
+ {
+  "id": 8227,
+  "set": {
+   "concrete": [
+    "Put 4 fourth tiles in a row: 1 whole.",
+    "Put a counter on 3 of the tiles.",
+    "Count: 3 of the 4 parts."
+   ],
+   "visual": [
+    "Point to the 4 equal parts of the bar.",
+    "Count the 3 blue parts."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The slide already shows the bar with 3 parts shaded; point to it."
+ },
+ {
+  "id": 8228,
+  "set": {
+   "concrete": [
+    "Take a paper strip cut as long as the pencil.",
+    "Put its end on 0 of an inch ruler.",
+    "Read the mark at the other end: 3."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A real pencil is not 3 inches; use a strip cut as long as the pencil."
+ },
+ {
+  "id": 8234,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on a ruler from 1 to 4.",
+    "Slide it so its end is on 0.",
+    "Read the other end: 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       1,
+       2,
+       "+1"
+      ],
+      [
+       2,
+       3,
+       "+1"
+      ],
+      [
+       3,
+       4,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Use a cut strip, and the number line tool now shows the jumps from 1 to 4."
+ },
+ {
+  "id": 8235,
+  "set": {
+   "concrete": [
+    "Put a counter at 2 on a printed number line in fourths.",
+    "Move it 1 fourth mark at a time: 3 moves.",
+    "Read the mark: 2 3/4."
+   ],
+   "visual": [
+    "Point to the arrow under the ruler.",
+    "Draw the inch from 2 to 3 as a bar.",
+    "Split the bar into 4 equal parts.",
+    "Shade 3 parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "wording"
+  ],
+  "why": "A real ruler has no arrow; use a counter on a printed number line and point to the slide arrow."
+ },
+ {
+  "id": 8238,
+  "set": {
+   "concrete": [
+    "Put a counter at 1 on a printed number line in halves.",
+    "Move it 1 half mark.",
+    "Read the mark: 1 1/2."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 3,
+     "den": 2,
+     "marks": [
+      "1 1/2"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the arrow under the ruler.",
+    "Draw the inch from 1 to 2 as a bar.",
+    "Split the bar into 2 equal parts.",
+    "Shade 1 part."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 2,
+     "shaded": 0,
+     "labelParts": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "A real ruler has no arrow; tools now use halves to match the steps."
+ },
+ {
+  "id": 8241,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the crayon on a ruler from 1 to 3 1/2.",
+    "Slide it so its end is on 0.",
+    "Read the other end: 2 1/2."
+   ],
+   "visual": [
+    "Point to where the crayon starts: 1.",
+    "Point to where it ends: 3 1/2.",
+    "Jump 1 inch, 1 inch, then 1 half.",
+    "Add the jumps: 2 1/2."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 6,
+     "den": 2,
+     "labels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "marks": [
+      1,
+      "3 1/2"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Use a cut strip; the number line now marks where the crayon starts and ends."
+ },
+ {
+  "id": 8242,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end.",
+    "Count the half spaces after it."
+   ],
+   "visual": [
+    "Point to the end of the pencil on the ruler.",
+    "Find the inch mark before it.",
+    "Count the half marks after it."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 0,
+     "end": "5 1/2",
+     "marks": 2,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One-line steps; the visual tool now shows the ruler the step points to."
+ },
+ {
+  "id": 8243,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the crayon on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end.",
+    "Count the fourth spaces after it."
+   ],
+   "visual": [
+    "Point to the end of the crayon on the ruler.",
+    "Find the inch mark before it.",
+    "Count the fourth marks after it."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 0,
+     "end": "1 3/4",
+     "marks": 4,
+     "object": "crayon"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One-line steps; the visual tool now shows the ruler the step points to."
+ },
+ {
+  "id": 8244,
+  "set": {
+   "concrete": [
+    "Find the inch mark before the arrow.",
+    "Put a counter there on a printed number line in fourths.",
+    "Count the fourth marks to the arrow."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 4,
+     "den": 4,
+     "marks": [
+      {
+       "at": "3 1/4",
+       "show": "?",
+       "answer": "3 1/4"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the arrow under the ruler.",
+    "Draw the inch before the arrow as a bar.",
+    "Split the bar into 4 equal parts.",
+    "Shade the parts up to the arrow."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: the tool showed 3 1/4; a real ruler has no arrow."
+ },
+ {
+  "id": 8245,
+  "set": {
+   "concrete": [
+    "Take paper strips cut as long as the pencil and the crayon.",
+    "Put both on a ruler with their ends on 0.",
+    "Measure the gap between the other ends."
+   ],
+   "visual": [
+    "Point to the pencil and the crayon on the rulers.",
+    "Draw them as 2 bars from 0 on one ruler.",
+    "Shade the gap.",
+    "Count the inches in the gap."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: gave away 2 inches; use cut strips and point to the pictures."
+ },
+ {
+  "id": 8130,
+  "set": {
+   "concrete": [
+    "Build 62 with base 10: 6 rods and 2 cubes.",
+    "Exchange 1 rod for 10 cubes: 5 rods and 12 cubes.",
+    "Take away 2 rods and 8 cubes.",
+    "Count what is left: 34."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 62,
+     "b": 28,
+     "op": "-",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete builds with tens and ones but the tool opened place value counters."
+ },
+ {
+  "id": 8132,
+  "set": {
+   "concrete": [
+    "Lay out play bills: QR 5, QR 1, QR 1.",
+    "Say 5, then count on 6, 7.",
+    "Write QR 7."
+   ],
+   "visual": [
+    "Point to the QR 5 bill and the 2 QR 1 bills.",
+    "Write the running total under each bill: 5, 6, 7."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Use bills; the slide already shows the bills; the visual tool was a QR and dh number line."
+ },
+ {
+  "id": 8133,
+  "set": {
+   "visual": [
+    "Circle each row of dots.",
+    "Write 6 next to each circle.",
+    "Count 6, 12, 18."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use the word Circle."
+ },
+ {
+  "id": 8136,
+  "set": {
+   "visual": [
+    "Point to the strip on the slide.",
+    "Number the parts 1 to 10."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the tenths strip; one action each line."
+ },
+ {
+  "id": 8137,
+  "set": {
+   "concrete": [
+    "Put 7 counters labeled 1 in a ten frame.",
+    "Add 3 to fill it: 10.",
+    "Swap in counters labeled 0.1: 7 tenths and 3 tenths.",
+    "10 tenths is 1 whole."
+   ],
+   "visual": [
+    "Point to ten frame A: 7 counters labeled 1.",
+    "Point to ten frame B: 7 counters labeled 0.1.",
+    "Count the empty squares in each frame: 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows ten frames A and B; one action each line."
+ },
+ {
+  "id": 8138,
+  "set": {
+   "visual": [
+    "Point to the 3 yellow columns.",
+    "Count the white columns: 7.",
+    "Write 0.3 on the yellow part and 0.7 on the white part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 3 shaded columns; point to them."
+ },
+ {
+  "id": 8139,
+  "set": {
+   "visual": [
+    "Point to the 3 rows of beads on the left.",
+    "Point to the 7 rows of beads on the right.",
+    "Say: 3 tenths and 7 tenths."
+   ],
+   "visual_tool": [
+    {
+     "k": "rekenrek",
+     "beads": 100,
+     "show": 30
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "The slide already shows the 100 beads; Circle wording; visual tool matched to the beads."
+ },
+ {
+  "id": 8140,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed 10 counters of one color; the step uses 6 yellow and 4 blue."
+ },
+ {
+  "id": 8141,
+  "set": {
+   "visual": [
+    "Draw a bar of 10 parts.",
+    "Color 1 part.",
+    "Color the other 9 parts in two colors: 4 and 5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action each line."
+ },
+ {
+  "id": 8142,
+  "set": {
+   "concrete": [
+    "Take a printed square split into 10 equal strips.",
+    "Color 2 strips.",
+    "Count: 2 tenths colored and 8 tenths white."
+   ],
+   "visual": [
+    "Point to the 2 yellow columns.",
+    "Write 0.2 under the yellow part.",
+    "Write 0.8 under the white part."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the 2 shaded columns; one action each line."
+ },
+ {
+  "id": 8143,
+  "set": {
+   "visual": [
+    "Point to the 8 counters in the ten frame.",
+    "Count the empty squares: 2 tenths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the ten frame with 8 counters; point to it."
+ },
+ {
+  "id": 8144,
+  "set": {
+   "concrete": [
+    "Put 4 counters in a ten frame.",
+    "Count the empty squares: 6 tenths is 0.6.",
+    "Clear the frame and put 1 counter.",
+    "Count the empty squares: 9 tenths is 0.9."
+   ],
+   "visual": [
+    "Draw a bar of 10 parts.",
+    "Shade 4 parts: 6 white parts is 0.6.",
+    "Draw a new bar and shade 1 part.",
+    "Count the white parts: 9 is 0.9."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action each line."
+ },
+ {
+  "id": 8146,
+  "set": {
+   "concrete": [
+    "Take a printed square split into 10 equal strips.",
+    "Color 1 strip.",
+    "Count the white strips.",
+    "Write the white part as a decimal and as a fraction."
+   ],
+   "visual": [
+    "Point to the 1 yellow column.",
+    "Count the white columns.",
+    "Write the white part in tenths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit question slide: the card gave away 0.9; the slide already shows the shaded square."
+ },
+ {
+  "id": 8147,
+  "set": {
+   "concrete": [
+    "Take a printed square split into 10 equal strips.",
+    "Color 4 strips.",
+    "Count the colored strips and the white strips."
+   ],
+   "visual": [
+    "Point to the yellow columns.",
+    "Count the yellow columns and the white columns.",
+    "Write each part in tenths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: the card gave away 0.4 and 0.6; the slide already shows the shaded square."
+ },
+ {
+  "id": 8148,
+  "set": {
+   "concrete": [
+    "Put 5 counters in a ten frame.",
+    "Count the empty squares.",
+    "Clear the frame and put 9 counters.",
+    "Count the empty squares."
+   ],
+   "visual": [
+    "Shade 5 columns of a 10-column square.",
+    "Count the white columns.",
+    "Shade 9 columns of a new square.",
+    "Count the white columns."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: the card gave away 0.5 and 0.1."
+ },
+ {
+  "id": 8149,
+  "set": {
+   "concrete": [
+    "Color 3 parts of a printed tenths strip.",
+    "Count the white parts.",
+    "Color 6 parts of a new strip.",
+    "Count the white parts."
+   ],
+   "visual": [
+    "Draw a bar of 10 tenths.",
+    "Shade 3 tenths.",
+    "Count the white tenths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: the card gave away 7 and 4."
+ },
+ {
+  "id": 8150,
+  "set": {
+   "concrete": [
+    "Build each pair on a ten frame with 0.1 counters.",
+    "Check if the frame is full.",
+    "A full frame makes 1 whole."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No questions in the steps."
+ },
+ {
+  "id": 8151,
+  "set": {
+   "concrete": [
+    "Put 2 counters in a ten frame.",
+    "Add 2 more counters.",
+    "Count the empty squares."
+   ],
+   "visual": [
+    "Point to the circles: 1 whole, 0.2 and 0.2.",
+    "Shade 2 columns, then 2 more, on a 10-column square.",
+    "Count the white columns."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: the card gave away 0.6; point to the part-whole circles on the slide."
+ },
+ {
+  "id": 8152,
+  "set": {
+   "concrete": [
+    "Put 9 counters labeled 0.1 in a ten frame.",
+    "Add 1 more counter.",
+    "Check if the frame is full."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 9,
+     "count2": 1
+    }
+   ],
+   "visual": [
+    "Shade 9 columns of a 10-column square.",
+    "Shade 1 more column.",
+    "Check how much of the square is shaded."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: the card gave away the answer; the tool showed 10 instead of 9 and 1."
+ },
+ {
+  "id": 8154,
+  "set": {
+   "concrete": [
+    "Build 34 twice with base 10: 3 rods and 4 cubes each.",
+    "Push the rods together: 6 tens.",
+    "Push the cubes together: 8 ones.",
+    "Read the number: 68."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "b": 34,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The tool showed the answer 68, not 34 twice; one action each line."
+ },
+ {
+  "id": 8155,
+  "set": {
+   "concrete": [
+    "Take a printed array of 40 dots: 5 rows of 8.",
+    "Circle the rows: 5 equal groups.",
+    "Count one row: 8. So 40 ÷ 5 = 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use the word Circle."
+ },
+ {
+  "id": 8156,
+  "set": {
+   "concrete": [
+    "Build 406 with base 10: 4 flats and 6 cubes.",
+    "Break 1 flat into 10 rods.",
+    "Break 1 rod into 10 cubes.",
+    "Take away 158 and count what is left: 248."
+   ],
+   "visual": [
+    "Draw 406 on a place value chart.",
+    "Exchange where needed.",
+    "Cross out 158.",
+    "Read what is left: 248."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket aside removed; one action each line, naming the base 10 pieces."
+ },
+ {
+  "id": 8157,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 4 counters.",
+    "Count in 4s: 4, 8, 12."
+   ],
+   "visual": [
+    "Draw 3 rows of 4 dots.",
+    "Write 4 by each row.",
+    "Add: 4 + 4 + 4 = 12."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The step used cube towers but the tool is an array; one action each line."
+ },
+ {
+  "id": 8158,
+  "set": {
+   "visual": [
+    "Point to the 3 rows of 4 squares.",
+    "Count row by row: 4, 8, 12."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows 3 rows of 4 squares; point to them."
+ },
+ {
+  "id": 8160,
+  "set": {
+   "visual": [
+    "Point to the 5 blue squares on the grid.",
+    "Number each blue square: 1 to 5.",
+    "The area is 5 square units."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 5 shaded squares; point to them."
+ },
+ {
+  "id": 8163,
+  "set": {
+   "visual": [
+    "Point to the 4 squares: they touch only at corners.",
+    "Draw 4 squares that share full sides."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 4 squares touching at corners; point to them."
+ },
+ {
+  "id": 8164,
+  "set": {
+   "concrete": [
+    "Build each shape with tiles.",
+    "Count the tiles in each shape.",
+    "a 10, b 8, c 10, d 9."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action each line."
+ },
+ {
+  "id": 8167,
+  "set": {
+   "concrete": [
+    "Build each shape with tiles.",
+    "Count the tiles in each shape.",
+    "a, b and d have 8. c has 7."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action each line."
+ },
+ {
+  "id": 8168,
+  "set": {
+   "concrete": [
+    "Build Dora's shape with 6 tiles.",
+    "Pick it up and turn it.",
+    "It now looks like Tommy's shape: the same shape."
+   ],
+   "visual": [
+    "Trace Dora's shape on paper.",
+    "Turn the paper.",
+    "Lay it on Tommy's shape: it fits."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action each line."
+ },
+ {
+  "id": 8169,
+  "set": {
+   "concrete": [
+    "Put a tile on each of the 3 shaded squares.",
+    "Add tiles along full sides until there are 8.",
+    "Count the tiles you added."
+   ],
+   "visual": [
+    "Point to the 3 blue squares.",
+    "Shade squares next to them: count on 4, 5, 6, 7, 8.",
+    "Count the squares you shaded."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit question slide: the card gave away 5 more squares."
+ },
+ {
+  "id": 8170,
+  "set": {
+   "concrete": [
+    "Put a tile on each of the 4 shaded squares.",
+    "Add tiles along full sides until there are 9.",
+    "Count the tiles you added."
+   ],
+   "visual": [
+    "Point to the 4 blue squares.",
+    "Shade squares next to them: count on 5, 6, 7, 8, 9.",
+    "Count the squares you shaded."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: the card gave away 5 more squares."
+ },
+ {
+  "id": 8171,
+  "set": {
+   "concrete": [
+    "Build the shape with square tiles.",
+    "Count the tiles."
+   ],
+   "visual": [
+    "Number each orange square.",
+    "The last number is the area."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: the card gave away 8; tiles cannot cover a screen picture."
+ },
+ {
+  "id": 8172,
+  "set": {
+   "concrete": [
+    "Take 12 square tiles.",
+    "Make a rectangle with all 12 tiles.",
+    "Make a different rectangle with the 12 tiles."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 12,
+     "rows": 4
+    }
+   ],
+   "visual": [
+    "Draw 2 rectangles on the grid.",
+    "Count the squares in each: 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 12,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: the card and tool gave away a 3 by 4 rectangle."
+ },
+ {
+  "id": 8173,
+  "set": {
+   "concrete": [
+    "Put tiles on the 5 shaded squares.",
+    "Add tiles to make 3 rows of 3.",
+    "Count the tiles you added."
+   ],
+   "visual": [
+    "Point to the 5 orange squares.",
+    "Shade the corner squares to make a square.",
+    "Count rows × squares in a row."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Question slide: the card gave away 4 tiles and area 9."
+ },
+ {
+  "id": 8174,
+  "set": {
+   "concrete": [
+    "Take 9 tiles.",
+    "Make 3 rows of 3.",
+    "Check if 9 is odd."
+   ],
+   "visual": [
+    "Draw a 3 by 3 square on the grid.",
+    "Count the squares.",
+    "Try 1 square and 25 squares too."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: the card gave away the answer."
+ },
+ {
+  "id": 8248,
+  "set": {
+   "concrete": [
+    "Build 468 and 486 with base 10: flats, rods and cubes.",
+    "Compare the hundreds: 4 and 4.",
+    "Compare the tens: 6 and 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 468,
+     "b": 486,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The step builds both numbers but the tools showed only 486."
+ },
+ {
+  "id": 8249,
+  "set": {
+   "visual": [
+    "Point to the short blue hour hand: just past 4.",
+    "Point to the long red minute hand.",
+    "Count in 5s to the minute hand: 5, 10, 15, 20, 25."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the clock; point to its hands."
+ },
+ {
+  "id": 8251,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The step builds cube towers but the tool opened equal groups."
+ },
+ {
+  "id": 8252,
+  "set": {
+   "visual": [
+    "Draw 12 dots.",
+    "Circle groups of 3.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use the word Circle."
+ },
+ {
+  "id": 8253,
+  "set": {
+   "visual": [
+    "Point to the 4 groups of 3 dots.",
+    "Count in 3s under the groups: 3, 6, 9, 12."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 4 groups of 3 dots; point to them."
+ },
+ {
+  "id": 8254,
+  "set": {
+   "concrete": [
+    "Take a printed array of 19 rows of 3.",
+    "Draw a line after 10 rows.",
+    "Count 10 rows of 3: 30. Count 9 rows of 3: 27.",
+    "Add: 30 + 27 = 57."
+   ],
+   "visual": [
+    "Point to 19 and its 2 parts, 10 and 9.",
+    "Draw 10 rows of 3 dots and 9 rows of 3 dots.",
+    "Add the parts: 30 + 27 = 57."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "57 loose cubes is too many; use a printed array and point to the split on the slide."
+ },
+ {
+  "id": 8255,
+  "set": {
+   "visual": [
+    "Point to each +3 jump.",
+    "Write the number in each empty box."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the jumps of 3; point to them."
+ },
+ {
+  "id": 8256,
+  "set": {
+   "visual": [
+    "Color every third square on the grid."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      1,
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual tool was a counting stick, not the number grid."
+ },
+ {
+  "id": 8257,
+  "set": {
+   "concrete": [
+    "Take a printed strip of 33 dots.",
+    "Circle groups of 3.",
+    "Count the groups: 11."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "33 loose counters is too many; use a printed strip of dots."
+ },
+ {
+  "id": 8258,
+  "set": {
+   "concrete": [
+    "Put out QR 3 in QR 1 bills for each week, 5 times.",
+    "Count the bills in 3s: 3, 6, 9, 12, 15."
+   ],
+   "visual": [
+    "Point to the 5 QR 3 boxes in the bar.",
+    "Count in 3s: 3, 6, 9, 12, 15."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Use bills; the slide already shows the 5 QR 3 boxes."
+ },
+ {
+  "id": 8259,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The step builds cube towers but the tool opened equal groups."
+ },
+ {
+  "id": 8260,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The step builds cube towers but the tool opened equal groups."
+ },
+ {
+  "id": 8261,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 3,
+     "remainder": 1,
+     "total": 16
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool total 16 did not match 5 groups of 3; show the 1 left over."
+ },
+ {
+  "id": 8262,
+  "set": {
+   "concrete": [
+    "Make 4 towers of 3 cubes.",
+    "Add 1 more tower of 3.",
+    "Count in 3s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 4 circles of 3 dots.",
+    "Draw 1 more circle of 3 dots.",
+    "Count in 3s."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 3,
+     "total": "?",
+     "answer": 15
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit question slide: the card and tools gave away 15."
+ },
+ {
+  "id": 8263,
+  "set": {
+   "concrete": [
+    "Take 27 counters.",
+    "Make groups of 3.",
+    "Check if any are left over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 27,
+     "each": 3,
+     "mode": "group"
+    }
+   ],
+   "visual": [
+    "Jump in 3s on a number line from 0.",
+    "Check if you land on 27."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "step": 3,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit question slide: the card gave away the answer; the visual tool did not match the number line step."
+ },
+ {
+  "id": 8264,
+  "set": {
+   "concrete": [
+    "Put a counter on 21 on your desk number line.",
+    "Move it in jumps of 3.",
+    "Say each number you land on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 21,
+     "to": 36,
+     "step": 3,
+     "labels": [
+      21,
+      24,
+      30,
+      36
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: the card and tool gave away 27 and 33."
+ },
+ {
+  "id": 8265,
+  "set": {
+   "visual": [
+    "Count in 3s on a hundred square.",
+    "Color each number you land on.",
+    "Circle the slide numbers that are colored."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      1,
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: the visual tool showed the multiples of 3."
+ },
+ {
+  "id": 8266,
+  "set": {
+   "concrete": [
+    "Take a printed array of 15 rows of 3.",
+    "Draw a line after 10 rows.",
+    "Count each part in 3s.",
+    "Add the 2 parts."
+   ],
+   "visual": [
+    "Point to 15 and its 2 parts, 10 and 5.",
+    "Draw 10 rows of 3 dots and 5 rows of 3 dots.",
+    "Find each part, then add."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: gave away 45; 45 loose cubes is too many."
+ },
+ {
+  "id": 8267,
+  "set": {
+   "concrete": [
+    "Make 8 towers of 3 cubes and count them in 3s.",
+    "Count 12 rows of 3 on a printed array.",
+    "Count 21 rows of 3 on a printed array.",
+    "Check each total against the slide."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "k": "array",
+     "rows": 12,
+     "cols": 3,
+     "split": 10
+    },
+    {
+     "k": "array",
+     "rows": 21,
+     "cols": 3,
+     "split": 20
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Question slide: gave away the totals; 36 loose cubes is too many."
+ },
+ {
+  "id": 8268,
+  "set": {
+   "concrete": [
+    "Build a tower of 7 cubes for Omar.",
+    "Build 3 towers of 7 and stack them for Mariam.",
+    "Stand the towers side by side.",
+    "Count the extra cubes."
+   ],
+   "visual": [
+    "Point to Omar's bar and Mariam's bar.",
+    "Mark the extra part of Mariam's bar.",
+    "Find the extra part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: gave away 21 and 14; the slide already shows the 2 bars."
+ },
+ {
+  "id": 8200,
+  "set": {
+   "concrete": [
+    "Make 6 cube sticks of 10 cubes: 60.",
+    "Take 1 cube off each stick.",
+    "Count what is left: 54."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "60 loose counters is too many; use cube sticks."
+ },
+ {
+  "id": 8206,
+  "set": {
+   "concrete": [
+    "Hold up a ruler: cm are short.",
+    "Hold up a meter stick: m are medium.",
+    "Point out of the window to a far place: km are very long.",
+    "Lay a pencil on the ruler: it fits."
+   ],
+   "visual": [
+    "Draw 3 boxes: cm, m and km.",
+    "Write short, medium and very long under the boxes.",
+    "Draw a pencil in the right box."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Several actions in one line, a question, and bracket asides."
+ },
+ {
+  "id": 8209,
+  "set": {
+   "concrete": [
+    "Hold up a ruler: cm are short.",
+    "Hold up a meter stick: m are medium.",
+    "Point out of the window to a far place: km are very long.",
+    "Think of the road from Doha to Al Khor: very long."
+   ],
+   "visual": [
+    "Draw 3 boxes: cm, m and km.",
+    "Write short, medium and very long under the boxes.",
+    "Draw the road from Doha to Al Khor in the right box."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Several actions in one line, a question, and bracket asides."
+ },
+ {
+  "id": 8218,
+  "set": {
+   "concrete": [
+    "Hold up a ruler: cm are short.",
+    "Hold up a meter stick: m are medium.",
+    "Point out of the window to a far place: km are very long.",
+    "Think of a football field and choose the unit."
+   ],
+   "visual": [
+    "Draw 3 boxes: cm, m and km.",
+    "Write short, medium and very long under the boxes.",
+    "Draw a football field in the right box."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Several actions in one line, a question, and bracket asides."
+ },
+ {
+  "id": 8208,
+  "set": {
+   "visual": [
+    "Point to the road: 4 km and 800 m.",
+    "Write 4,000 m under 4 km.",
+    "Add: 4,000 + 800 = 4,800 m."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the road; bracket aside removed."
+ },
+ {
+  "id": 8210,
+  "set": {
+   "visual": [
+    "Draw a road bar with 2 parts.",
+    "Write 7 km = 7,000 m in the first part.",
+    "Write 350 m in the second part.",
+    "Add: 7,000 + 350 = 7,350 m."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket asides removed; one action each line."
+ },
+ {
+  "id": 8213,
+  "set": {
+   "visual": [
+    "Point to the road: 2 km and 400 m.",
+    "Write 2,000 m under 2 km.",
+    "Add: 2,000 + 400 = 2,400 m."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the road; bracket aside removed."
+ },
+ {
+  "id": 8216,
+  "set": {
+   "concrete": [
+    "Lay a meter stick on the floor: 1 m.",
+    "Show 10 hundreds counters: each is 100 m.",
+    "Exchange them for 1 thousands counter: 1 km."
+   ],
+   "visual": [
+    "Draw a bar of 1 km split into 10 parts of 100 m.",
+    "Count the meters in 100s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit question slide: the card gave away 1,000."
+ },
+ {
+  "id": 8217,
+  "set": {
+   "concrete": [
+    "Build 5 km 600 m with place value counters: 5 thousands and 6 hundreds.",
+    "Build 5,060 m next to it.",
+    "Compare the counters place by place."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit question slide: the card gave away which is greater."
+ },
+ {
+  "id": 8219,
+  "set": {
+   "concrete": [
+    "Exchange 1 thousands counter for hundreds counters.",
+    "Count the hundreds counters in 100s.",
+    "Check each line with the counters."
+   ],
+   "visual": [
+    "Draw a bar for 1 km.",
+    "Split it into 10 parts of 100 m.",
+    "Draw 1,500 m on the same bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: the card gave away 1 km = 1,000 m."
+ },
+ {
+  "id": 8221,
+  "set": {
+   "concrete": [
+    "Put a counter on 650 on a printed number line from 600 to 1,000.",
+    "Move it to 700 and count the jump.",
+    "Move it to 1,000 and count the jump.",
+    "Add the 2 jumps."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "math",
+   "wording"
+  ],
+  "why": "No floor walk on You Do; gave away 350; bracket asides."
+ }
+]

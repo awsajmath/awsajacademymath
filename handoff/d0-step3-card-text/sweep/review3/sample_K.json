@@ -1,0 +1,1302 @@
+[
+ {
+  "id": "k-ordinal-numbers|22|1",
+  "slug": "k-ordinal-numbers",
+  "slide": 22,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 22,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Ordinal numbers 4 ★★★ Tiny says: “3rd means 3 cubes.” Circle True or False. Explain why. front True False",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Line up 4 cubes behind a flag: red, blue, yellow, green.",
+    "Point to the 3rd cube.",
+    "Now pick up 3 cubes.",
+    "Look: 1 cube, then 3 cubes."
+   ],
+   "visual": [
+    "Point to the 3rd cube on the slide: yellow.",
+    "Point to the first 3 cubes on the slide.",
+    "Count the cubes you pointed to each time."
+   ],
+   "concrete_tool": [
+    {
+     "k": "seqcards",
+     "set": "lineup",
+     "items": [
+      {
+       "kind": "cube",
+       "color": "red"
+      },
+      {
+       "kind": "cube",
+       "color": "blue"
+      },
+      {
+       "kind": "cube",
+       "color": "yellow"
+      },
+      {
+       "kind": "cube",
+       "color": "green"
+      }
+     ],
+     "front": "left",
+     "marker": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "cube",
+       "color": "red",
+       "n": 1
+      },
+      {
+       "kind": "cube",
+       "color": "blue",
+       "n": 1
+      },
+      {
+       "kind": "cube",
+       "color": "yellow",
+       "n": 1
+      },
+      {
+       "kind": "cube",
+       "color": "green",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Line up 4 cubes behind a flag: red, blue, yellow, green.",
+     "Point to the 3rd cube.",
+     "Now pick up 3 cubes.",
+     "Look: 1 cube, then 3 cubes."
+    ],
+    "visual": [
+     "Point to the 3rd cube on the slide: yellow.",
+     "Point to the first 3 cubes on the slide.",
+     "Count the cubes you pointed to each time."
+    ],
+    "concrete_tool": [
+     {
+      "k": "seqcards",
+      "set": "lineup",
+      "items": [
+       {
+        "kind": "cube",
+        "color": "red"
+       },
+       {
+        "kind": "cube",
+        "color": "blue"
+       },
+       {
+        "kind": "cube",
+        "color": "yellow"
+       },
+       {
+        "kind": "cube",
+        "color": "green"
+       }
+      ],
+      "front": "left",
+      "marker": 3
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cube",
+        "color": "red",
+        "n": 1
+       },
+       {
+        "kind": "cube",
+        "color": "blue",
+        "n": 1
+       },
+       {
+        "kind": "cube",
+        "color": "yellow",
+        "n": 1
+       },
+       {
+        "kind": "cube",
+        "color": "green",
+        "n": 1
+       }
+      ]
+     },
+     {
+      "k": "cube",
+      "n": 3
+     }
+    ],
+    "teacher": "“3rd is a place: 1 cube. 3 is how many. Tiny is wrong.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-ordinal-numbers_s22.png"
+ },
+ {
+  "id": "k-subtraction-counting-back|22|1",
+  "slug": "k-subtraction-counting-back",
+  "slide": 22,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 22,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Subtraction - counting back 3 ★★ Circle the start. Draw the jumps back. Complete. 3 4 5 6 7 8 9 10 9 − 5 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put a counter on 9 on your desk number line.",
+    "Move it back 5 jumps.",
+    "Count each jump.",
+    "Say the number you land on."
+   ],
+   "visual": [
+    "Circle 9 on the line.",
+    "Draw 5 small jumps to the left.",
+    "Write the number you land on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "labels": "all",
+     "marks": [
+      9
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 3,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      9
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put a counter on 9 on your desk number line.",
+     "Move it back 5 jumps.",
+     "Count each jump.",
+     "Say the number you land on."
+    ],
+    "visual": [
+     "Circle 9 on the line.",
+     "Draw 5 small jumps to the left.",
+     "Write the number you land on."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "labels": "all",
+      "marks": [
+       9
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 3,
+      "to": 10,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       9
+      ]
+     }
+    ],
+    "teacher": "“Start at 9. Count back 5. I land on 4.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-subtraction-counting-back_s22.png"
+ },
+ {
+  "id": "k-count-in-2s|13|1",
+  "slug": "k-count-in-2s",
+  "slide": 13,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 16,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Count in 2s 1 ★ How many eyes? There are eyes in all.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make a tower of 2 cubes for each pair of eyes.",
+    "Touch one tower at a time.",
+    "Count in 2s.",
+    "Say one number for each tower.",
+    "Check: count every cube in 1s."
+   ],
+   "visual": [
+    "Point to each blue box: 1 face, 1 pair of eyes.",
+    "Count in 2s as you point.",
+    "Show the jumps of 2 on a printed number line."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 2,
+     "labels": "all"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make a tower of 2 cubes for each pair of eyes.",
+     "Touch one tower at a time.",
+     "Count in 2s.",
+     "Say one number for each tower.",
+     "Check: count every cube in 1s."
+    ],
+    "visual": [
+     "Point to each blue box: 1 face, 1 pair of eyes.",
+     "Count in 2s as you point.",
+     "Show the jumps of 2 on a printed number line."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       2,
+       2,
+       2,
+       2
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "step": 2,
+      "labels": "all"
+     }
+    ],
+    "teacher": "“Each pair is 2 eyes, so each pair is 2 more. 4 pairs make 8 eyes.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-count-in-2s_s13.png"
+ },
+ {
+  "id": "k-patterns-with-2d-and-3d-shapes|13|1",
+  "slug": "k-patterns-with-2d-and-3d-shapes",
+  "slide": 13,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 17,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Patterns with 2D and 3D shapes 1 ★ Draw the next 2 shapes.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Lay counters in a row: blue, yellow, blue, yellow.",
+    "Put a string round each blue, yellow pair.",
+    "Say it again. Add the next 2 counters."
+   ],
+   "visual": [
+    "Point to each circle on the slide. Say: blue, yellow, blue, yellow.",
+    "Say what comes next.",
+    "Draw the next 2 circles in the dashed boxes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 6,
+     "rows": 6
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "AB",
+     "items": "colors",
+     "blanks": 2
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay counters in a row: blue, yellow, blue, yellow.",
+     "Put a string round each blue, yellow pair.",
+     "Say it again. Add the next 2 counters."
+    ],
+    "visual": [
+     "Point to each circle on the slide. Say: blue, yellow, blue, yellow.",
+     "Say what comes next.",
+     "Draw the next 2 circles in the dashed boxes."
+    ],
+    "concrete_tool": [
+     {
+      "k": "counters",
+      "n": 6,
+      "rows": 6
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "blanks": 2
+     }
+    ],
+    "teacher": "“Blue, yellow repeats, so we can say what comes next: blue, then yellow.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-patterns-with-2d-and-3d-shapes_s13.png"
+ },
+ {
+  "id": "k-sort-2d-shapes|14|1",
+  "slug": "k-sort-2d-shapes",
+  "slide": 14,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 14,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 15,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Sort 2D shapes 2 ★★ Circle how the shapes are sorted. by color by shape",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Copy the groups with colored tiles.",
+    "Look at the colors in each group.",
+    "Look at the shapes in each group."
+   ],
+   "visual": [
+    "Point to each group on the slide.",
+    "Say the color of each shape.",
+    "Circle the rule that fits."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "yellow square",
+      "yellow triangle",
+      "yellow circle",
+      "red rectangle",
+      "red triangle",
+      "red square"
+     ],
+     "groups": [
+      "group 1",
+      "group 2"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle",
+      "rectangle",
+      "right triangle",
+      {
+       "name": "square",
+       "rotate": 20
+      }
+     ],
+     "show": []
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Copy the groups with colored tiles.",
+     "Look at the colors in each group.",
+     "Look at the shapes in each group."
+    ],
+    "visual": [
+     "Point to each group on the slide.",
+     "Say the color of each shape.",
+     "Circle the rule that fits."
+    ],
+    "concrete_tool": [
+     {
+      "k": "sorter",
+      "items": [
+       "yellow square",
+       "yellow triangle",
+       "yellow circle",
+       "red rectangle",
+       "red triangle",
+       "red square"
+      ],
+      "groups": [
+       "group 1",
+       "group 2"
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square",
+       "triangle",
+       "circle",
+       "rectangle",
+       "right triangle",
+       {
+        "name": "square",
+        "rotate": 20
+       }
+      ],
+      "show": []
+     }
+    ],
+    "teacher": "“The shapes are mixed. The colors are the same: sorted by color.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-sort-2d-shapes_s14.png"
+ },
+ {
+  "id": "k-describe-turns|16|1",
+  "slug": "k-describe-turns",
+  "slide": 16,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 16,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 17,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Describe turns 4 ★★ What turn is it? a) quarter turn b) half turn c) three-quarter turn",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put a paper arrow on the desk, pointing up.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count each quarter turn. Stop when it points left.",
+    "Say the turn."
+   ],
+   "visual": [
+    "Point to the gray start arrow on the slide.",
+    "Follow the blue arrow with your finger.",
+    "Point to the red end arrow: left.",
+    "Count the quarter turns."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 3,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 3,
+     "dir": "clockwise",
+     "end": true,
+     "hide": true
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put a paper arrow on the desk, pointing up.",
+     "Turn it clockwise a quarter turn at a time.",
+     "Count each quarter turn. Stop when it points left.",
+     "Say the turn."
+    ],
+    "visual": [
+     "Point to the gray start arrow on the slide.",
+     "Follow the blue arrow with your finger.",
+     "Point to the red end arrow: left.",
+     "Count the quarter turns."
+    ],
+    "concrete_tool": [
+     {
+      "k": "turns",
+      "start": "up",
+      "turn": 3,
+      "dir": "clockwise",
+      "hide": true
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "turns",
+      "start": "up",
+      "turn": 3,
+      "dir": "clockwise",
+      "end": true,
+      "hide": true
+     }
+    ],
+    "teacher": "“Start up. End left. That is a three-quarter turn.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-describe-turns_s16.png"
+ },
+ {
+  "id": "k-before-and-after|7|1",
+  "slug": "k-before-and-after",
+  "slide": 7,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 7,
+    "title": "I Do",
+    "question_slide": false
+   },
+   {
+    "n": 9,
+    "title": "We Do",
+    "question_slide": false
+   },
+   {
+    "n": 17,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "I Do Before and after 1 Circle what happens before school. breakfast school breakfast school",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Give 2 picture cards: eat breakfast and go to school.",
+    "Act out your morning.",
+    "Put the cards in the order you did them, left to right.",
+    "Read the sentence with before, then with after."
+   ],
+   "visual": [
+    "Point to the breakfast picture.",
+    "Point to the school picture.",
+    "Find which one you do first.",
+    "Circle the word that makes the sentence true."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Give 2 picture cards: eat breakfast and go to school.",
+     "Act out your morning.",
+     "Put the cards in the order you did them, left to right.",
+     "Read the sentence with before, then with after."
+    ],
+    "visual": [
+     "Point to the breakfast picture.",
+     "Point to the school picture.",
+     "Find which one you do first.",
+     "Circle the word that makes the sentence true."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“I eat breakfast earlier, so it is before. I go to school later, so it is after.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-before-and-after_s7.png"
+ },
+ {
+  "id": "k-addition-problems|19|1",
+  "slug": "k-addition-problems",
+  "slide": 19,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 19,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Addition problems 1 ★★ Dan has 2 pens. Kay has 3 more than Dan. How many in total? Dan Kay ? Kay has + =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 2 counters. They are Dan's pens.",
+    "Put 2 counters and 3 more for Kay.",
+    "Put them all together.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to Dan's 2 pens.",
+    "Point to Kay's box with the question mark.",
+    "Kay has 2 and 3 more.",
+    "Count all the pens."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 2 counters. They are Dan's pens.",
+     "Put 2 counters and 3 more for Kay.",
+     "Put them all together.",
+     "Count all the counters."
+    ],
+    "visual": [
+     "Point to Dan's 2 pens.",
+     "Point to Kay's box with the question mark.",
+     "Kay has 2 and 3 more.",
+     "Count all the pens."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“Kay has the same as Dan and 3 more: 5. Together: 2 and 5 is 7.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-addition-problems_s19.png"
+ },
+ {
+  "id": "k-recognise-a-quarter-of-a-quantity|4|1",
+  "slug": "k-recognise-a-quarter-of-a-quantity",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "question_slide": true
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Check: what do I already know? Recognize a fourth of a quantity 5 Are the 2 groups halves? 6 Half of 8 is 7 How many groups are circled?",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 3 counters in one hoop and 3 in another.",
+    "Line them up 1 to 1.",
+    "Look for any left over."
+   ],
+   "visual": [
+    "Point to the 2 groups on the slide: 3 and 3.",
+    "Match 1 to 1: point to one in each group at a time."
+   ],
+   "concrete_tool": [
+    {
+     "k": "matchline",
+     "a": 3,
+     "b": 3,
+     "kind_a": "counter",
+     "kind_b": "counter",
+     "spread": "even"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 3,
+     "total": 6,
+     "item": "counters"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 3 counters in one hoop and 3 in another.",
+     "Line them up 1 to 1.",
+     "Look for any left over."
+    ],
+    "visual": [
+     "Point to the 2 groups on the slide: 3 and 3.",
+     "Match 1 to 1: point to one in each group at a time."
+    ],
+    "concrete_tool": [
+     {
+      "k": "matchline",
+      "a": 3,
+      "b": 3,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "spread": "even"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 3,
+      "total": 6,
+      "item": "counters"
+     }
+    ],
+    "teacher": "“2 equal groups are halves.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-recognise-a-quarter-of-a-quantity_s4.png"
+ },
+ {
+  "id": "k-fact-families-the-eight-facts|8|1",
+  "slug": "k-fact-families-the-eight-facts",
+  "slide": 8,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 8,
+    "title": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Fact families - the eight facts 2 The whole is 9. The parts are 5 and 4. Write all 8 facts. 5 + 4 = 9 − 5 = 4 + = 9 9 − = 5 9 = 5 + = 9 − 5 9 = + 5 5 = 9 −",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 9 counters on a part-whole mat: 5 in one part, 4 in the other.",
+    "Say each fact as you move them.",
+    "Lay 8 fact cards in 2 columns. Count: 8."
+   ],
+   "visual": [
+    "Draw the model: 9 on top, 5 and 4 below.",
+    "Write 4 add facts on the left, 4 subtract facts on the right.",
+    "Check off each fact: 1 to 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 9,
+     "parts": [
+      5,
+      4
+     ],
+     "start": "whole"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 9,
+     "parts": [
+      5,
+      4
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 9 counters on a part-whole mat: 5 in one part, 4 in the other.",
+     "Say each fact as you move them.",
+     "Lay 8 fact cards in 2 columns. Count: 8."
+    ],
+    "visual": [
+     "Draw the model: 9 on top, 5 and 4 below.",
+     "Write 4 add facts on the left, 4 subtract facts on the right.",
+     "Check off each fact: 1 to 8."
+    ],
+    "concrete_tool": [
+     {
+      "k": "partmat",
+      "whole": 9,
+      "parts": [
+       5,
+       4
+      ],
+      "start": "whole"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "partwhole",
+      "whole": 9,
+      "parts": [
+       5,
+       4
+      ]
+     }
+    ],
+    "teacher": "“Same 3 numbers, 8 facts. 4 add and 4 subtract.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-fact-families-the-eight-facts_s8.png"
+ },
+ {
+  "id": "k-find-and-make-number-bonds-to-20|1|1",
+  "slug": "k-find-and-make-number-bonds-to-20",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Find and make number bonds to 20 1 Counting Count the counters. 2 Doubles Double 4 is 3 Compare Circle the greater number: 17, 13. 4 Shape Circle the square.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 8 counters on a ten frame.",
+    "Touch each counter as you count.",
+    "Say the last number: 8."
+   ],
+   "visual": [
+    "Point to the ten frame on the slide.",
+    "Touch each red counter as you count: 1 to 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 8 counters on a ten frame.",
+     "Touch each counter as you count.",
+     "Say the last number: 8."
+    ],
+    "visual": [
+     "Point to the ten frame on the slide.",
+     "Touch each red counter as you count: 1 to 8."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 8
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 8
+     }
+    ],
+    "teacher": "“The last number tells how many: 8.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-find-and-make-number-bonds-to-20_s1.png"
+ },
+ {
+  "id": "k-near-doubles|1|1",
+  "slug": "k-near-doubles",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Near doubles 1 Counting Count the counters. 2 Shape Circle the circle. 3 Count to 100 What comes after 89? 87, 88, 89, 87 88 89 4 Compare Circle the bigger number: 15, 51.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 8 counters in 2 rows of 4.",
+    "Touch and count each."
+   ],
+   "visual": [
+    "Point to each counter on the slide.",
+    "Count: 1 to 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 8,
+     "rows": 4
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 8 counters in 2 rows of 4.",
+     "Touch and count each."
+    ],
+    "visual": [
+     "Point to each counter on the slide.",
+     "Count: 1 to 8."
+    ],
+    "concrete_tool": [
+     {
+      "k": "counters",
+      "n": 8,
+      "rows": 4
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 8
+     }
+    ],
+    "teacher": "“The last number tells how many.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-near-doubles_s1.png"
+ },
+ {
+  "id": "k-add-by-counting-on-within-20|9|1",
+  "slug": "k-add-by-counting-on-within-20",
+  "slide": 9,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 9,
+    "title": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Add by counting on within 10 3 Ali has 6 marbles. Then Ali gets 3 more. How many now? 6 6 + 3 = Answer: 9",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make a stick of 6 cubes.",
+    "Put 3 loose cubes beside it.",
+    "Touch the stick and say 6.",
+    "Touch each loose cube: 7, 8, 9."
+   ],
+   "visual": [
+    "Point to the blue bar with 6.",
+    "Point to the 3 yellow boxes. They are the 3 more marbles.",
+    "Count on: 7, 8, 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 6
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      6,
+      3
+     ],
+     "answer": 9
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make a stick of 6 cubes.",
+     "Put 3 loose cubes beside it.",
+     "Touch the stick and say 6.",
+     "Touch each loose cube: 7, 8, 9."
+    ],
+    "visual": [
+     "Point to the blue bar with 6.",
+     "Point to the 3 yellow boxes. They are the 3 more marbles.",
+     "Count on: 7, 8, 9."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "n": 6
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       6,
+       3
+      ],
+      "answer": 9
+     }
+    ],
+    "teacher": "“The long bar is 6. We count on the 3 more.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-add-by-counting-on-within-20_s9.png"
+ },
+ {
+  "id": "k-fewer-more-same|10|1",
+  "slug": "k-fewer-more-same",
+  "slide": 10,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 10,
+    "title": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "We Do Fewer, more, same 1 Noor has 6 cubes. Rami has 4 cubes. Circle the word. Noor Rami Noor has more. Rami has ... fewer more",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make a row of 6 cubes for Noor and a row of 4 for Rami, lined up from the left.",
+    "Match each cube with a cube in the other row.",
+    "Noor has 2 extra: Noor has more. Rami has fewer."
+   ],
+   "visual": [
+    "Point to Noor's 6 cubes and Rami's 4 cubes on the slide.",
+    "Match each cube with a finger to a partner.",
+    "Point to any cubes with no partner."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      6,
+      4
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 6,
+     "b": 4,
+     "kind_a": "cube",
+     "kind_b": "cube",
+     "mode": "objects"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make a row of 6 cubes for Noor and a row of 4 for Rami, lined up from the left.",
+     "Match each cube with a cube in the other row.",
+     "Noor has 2 extra: Noor has more. Rami has fewer."
+    ],
+    "visual": [
+     "Point to Noor's 6 cubes and Rami's 4 cubes on the slide.",
+     "Match each cube with a finger to a partner.",
+     "Point to any cubes with no partner."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       4
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "matchline",
+      "a": 6,
+      "b": 4,
+      "kind_a": "cube",
+      "kind_b": "cube",
+      "mode": "objects"
+     }
+    ],
+    "teacher": "“Noor has extra, so Noor has more. Rami has fewer.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-fewer-more-same_s10.png"
+ },
+ {
+  "id": "k-compare-numbers|1|3",
+  "slug": "k-compare-numbers",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Compare numbers 1 Counting Count the balls. 2 Shape Circle the circle. 3 1 more 4 frogs. 1 more frog comes. How many now? +1 4 Number line What number is the arrow on? 10 11 12 13 14 15 16 17 18 19 20",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 4 counters for the frogs.",
+    "Add 1 more counter. Count: 5."
+   ],
+   "visual": [
+    "Point to the 4 frogs on the slide. Then the 1 more frog.",
+    "Count all: 5."
+   ],
+   "concrete_tool": [
+    {
+     "k": "countmat",
+     "n": 4,
+     "kind": "counter",
+     "layout": "scatter"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 5,
+     "kind": "frog",
+     "layout": "line"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 4 counters for the frogs.",
+     "Add 1 more counter. Count: 5."
+    ],
+    "visual": [
+     "Point to the 4 frogs on the slide. Then the 1 more frog.",
+     "Count all: 5."
+    ],
+    "concrete_tool": [
+     {
+      "k": "countmat",
+      "n": 4,
+      "kind": "counter",
+      "layout": "scatter"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "countmat",
+      "n": 5,
+      "kind": "frog",
+      "layout": "line"
+     }
+    ],
+    "teacher": "“1 more than 4 is 5.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/k-compare-numbers_s1.png"
+ }
+]

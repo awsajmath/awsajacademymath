@@ -1,0 +1,3015 @@
+[
+ {
+  "id": 11059,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 6,
+     "kind": "ball",
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed dots, not the balls on the slide."
+ },
+ {
+  "id": 11060,
+  "set": {
+   "visual": [
+    "Point to the circle on the slide.",
+    "Run a finger around it.",
+    "It has no corners."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool was a sorter; step uses British 'round'."
+ },
+ {
+  "id": 11061,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a track 0 to 10.",
+    "Circle 4 and 7.",
+    "7 comes later. 7 is bigger."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete tool showed one tower, not 7 and 4; ring-for-circle wording."
+ },
+ {
+  "id": 11062,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 5,
+     "layout": "line",
+     "parts": [
+      3,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Dot card total was 3, not 5."
+ },
+ {
+  "id": 11063,
+  "set": {
+   "visual": [
+    "Point to the full ten frame on the slide.",
+    "Point to the 4 counters in the next frame.",
+    "Say 10. Count on: 11, 12, 13, 14."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 4,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows counters in 2 frames; tool had only 4."
+ },
+ {
+  "id": 11064,
+  "set": {
+   "visual": [
+    "Open the hundred chart.",
+    "Point to 38, then 39.",
+    "Go to the next row: 40."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide has no hundred chart; 'hundred square' is not US."
+ },
+ {
+  "id": 11065,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete step names rods but tool opened straw bundles."
+ },
+ {
+  "id": 11066,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 2,
+     "ones": 8
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed rods, not pencil packs."
+ },
+ {
+  "id": 11068,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 3,
+     "ones": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed rods, not pencil packs."
+ },
+ {
+  "id": 11069,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 35,
+     "frames": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed rods, not ten frames."
+ },
+ {
+  "id": 11070,
+  "set": {
+   "visual": [
+    "Point to Aisha's 2 full frames on the slide.",
+    "Point to Amir's 3 counters.",
+    "Write 2 for the tens and 3 for the ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 23,
+     "frames": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Amir's ones are counters; tool showed rods."
+ },
+ {
+  "id": 11072,
+  "set": {
+   "concrete": [
+    "Build 23: 2 rods and 3 cubes.",
+    "Put them in your drawing box.",
+    "Trace around each rod and cube."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 23,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete step names rods but tool opened bundles; 'Draw round' wording."
+ },
+ {
+  "id": 11074,
+  "set": {
+   "concrete": [
+    "Make 2 bundles of 10 straws and 4 single straws.",
+    "Count the bundles in 10s: 10, 20.",
+    "Count on the single straws.",
+    "Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete step said the hidden Exit answer 24."
+ },
+ {
+  "id": 11077,
+  "set": {
+   "concrete": [
+    "Make 4 bundles of 10 straws and 3 single straws.",
+    "Count the bundles in 10s: 10, 20, 30, 40.",
+    "Count on the single straws.",
+    "Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete step said the hidden answer 43."
+ },
+ {
+  "id": 11078,
+  "set": {
+   "concrete": [
+    "Make 3 bundles of 10 straws and 9 single straws.",
+    "Count the bundles in 10s: 10, 20, 30.",
+    "Count on the single straws.",
+    "Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete step said the hidden answer 39."
+ },
+ {
+  "id": 11079,
+  "set": {
+   "concrete": [
+    "Make 2 bundles of 10 straws and 10 single straws.",
+    "Band the 10 single straws: a new bundle.",
+    "Count the bundles in 10s."
+   ],
+   "visual": [
+    "Point to the 2 rods and 10 cubes on the slide.",
+    "Circle the 10 cubes: 1 more ten.",
+    "Count the tens in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 2
+    },
+    {
+     "k": "cube",
+     "n": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps and tool gave the hidden answer 30; ring-for-circle wording."
+ },
+ {
+  "id": 11080,
+  "set": {
+   "concrete": [
+    "Make 2 bundles of 10 straws and 9 single straws.",
+    "Count the bundles in 10s: 10, 20.",
+    "Count on the single straws.",
+    "Say the number."
+   ],
+   "visual": [
+    "Point to Fatima's 2 rods on the slide: 2 tens.",
+    "Draw 9 small squares for Rami's 9 ones.",
+    "Count the rods in 10s. Count on the squares."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said the hidden answer 29."
+ },
+ {
+  "id": 11081,
+  "set": {
+   "concrete": [
+    "Build 32: 3 rods and 2 cubes.",
+    "Put them in your drawing box.",
+    "Trace around each rod and cube."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 32,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete step names rods but tool opened bundles; 'Draw round' wording."
+ },
+ {
+  "id": 11082,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      2
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 4,
+     "layout": "domino",
+     "parts": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed one tower of 2 and a dot card of 2, not 2 and 2."
+ },
+ {
+  "id": 11083,
+  "set": {
+   "concrete": [
+    "Put a counter on 47 on a number track.",
+    "Move it 1 box at a time: 48, 49.",
+    "Move it 1 more box. Say the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 40,
+     "to": 50,
+     "hide": [
+      50
+     ],
+     "marker": 47
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 47,
+     "to": 50,
+     "hide": [
+      50
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows a number track 47 to 50; tools started at 45 and 41."
+ },
+ {
+  "id": 11084,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 6,
+     "kind": "ball",
+     "layout": "array"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed dots, not 6 balls."
+ },
+ {
+  "id": 11086,
+  "set": {
+   "concrete": [
+    "Hold a real melon in one hand and a paper clip in the other.",
+    "Feel which pulls your hand down: the melon.",
+    "Put both on a real balance scale: the melon side goes down."
+   ],
+   "visual": [
+    "Point to the melon on the slide. It is A.",
+    "Point to the clip. It is B.",
+    "The melon is heavy: A."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket asides in the steps."
+ },
+ {
+  "id": 11087,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "matchline",
+     "a": 5,
+     "b": 3,
+     "kind_a": "counter",
+     "kind_b": "counter"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 5,
+     "b": 3,
+     "kind_a": "counter",
+     "kind_b": "counter"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed towers and 8 loose counters, not 2 rows to match."
+ },
+ {
+  "id": 11088,
+  "set": {
+   "visual": [
+    "Point to the book on the slide. It is A.",
+    "Point to the pencil. It is B.",
+    "The pencil is light: B."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket labels in the visual step."
+ },
+ {
+  "id": 11089,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual sorter had a feather, not the slide's objects."
+ },
+ {
+  "id": 11090,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual sorter had a feather, not the slide's objects."
+ },
+ {
+  "id": 11092,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual sorter had a feather, not the slide's objects."
+ },
+ {
+  "id": 11093,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual sorter had a ball and did not match the balance step."
+ },
+ {
+  "id": 11094,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual sorter had a feather, not the slide's objects."
+ },
+ {
+  "id": 11096,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual sorter had a feather, not the slide's objects."
+ },
+ {
+  "id": 11097,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual sorter had a feather, not the slide's objects."
+ },
+ {
+  "id": 11095,
+  "set": {
+   "concrete": [
+    "Lay out 4 word cards: heavy, light, large, small.",
+    "Push a heavy table. A real car is heavier.",
+    "Pick the cards for a real car: heavy, large."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "heavy",
+      "light",
+      "large",
+      "small"
+     ],
+     "groups": [
+      "fits the car",
+      "does not fit"
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete was questions, not a hands-on action; tools were fingers and a scale."
+ },
+ {
+  "id": 11098,
+  "set": {
+   "concrete": [
+    "Put 3 cubes on one side of a real balance. They are the car.",
+    "Put 1 cube on the other side. It is the ball.",
+    "Look: the car side goes down."
+   ],
+   "visual_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "car"
+     ],
+     "right": [
+      "ball"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Bracket aside; a bottle stood in for the car; visual sorter had a book and pencil."
+ },
+ {
+  "id": 11099,
+  "set": {
+   "concrete": [
+    "Hold a real bucket of sand in one hand and a ball in the other.",
+    "Feel which pulls your hand down: the bucket.",
+    "Put both on a real balance scale: the bucket side goes down."
+   ],
+   "visual": [
+    "Point to the balance on the slide.",
+    "Point to the bucket on the low end and the ball on the high end.",
+    "Point to the side that went down."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Visual said the hidden Exit answer; bracket aside; sorter had a feather."
+ },
+ {
+  "id": 11100,
+  "set": {
+   "concrete": [
+    "Put 3 cubes on each side of a real balance.",
+    "Look: the beam is flat.",
+    "Touch each side."
+   ],
+   "visual": [
+    "Point to the flat balance on the slide. Or draw it.",
+    "Point to each side: 3 red cubes.",
+    "Look: neither side goes down."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said the hidden answer 'the same'."
+ },
+ {
+  "id": 11101,
+  "set": {
+   "concrete": [
+    "Stand with arms out like a scale.",
+    "Hold a ball in one hand and a bottle of water in the other.",
+    "Let the bottle hand drop. The ball hand goes up."
+   ],
+   "visual": [
+    "Point to the ball and the bottle in each picture on the slide.",
+    "Find the picture with the ball high and the bottle low."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said the hidden answer A."
+ },
+ {
+  "id": 11102,
+  "set": {
+   "concrete": [
+    "Hold a real big empty bag in one hand and a full can in the other.",
+    "Feel which hand goes down.",
+    "Put both on a real balance scale. Look at which side goes down."
+   ],
+   "visual": [
+    "Point to the balance on the slide. Or draw it.",
+    "Point to the bag and the can.",
+    "Find the side that is down."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the hidden answer; visual sorter did not match the balance step."
+ },
+ {
+  "id": 11103,
+  "set": {
+   "concrete": [
+    "Hold a real paper clip.",
+    "Lift it. Feel how heavy it is.",
+    "Put it next to your hand. See how big it is.",
+    "Pick the word cards that fit."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "heavy",
+      "light",
+      "large",
+      "small"
+     ],
+     "groups": [
+      "fits the clip",
+      "does not fit"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the paper clip on the slide. Or draw it.",
+    "Read each word: heavy, light, large, small.",
+    "Circle the words that fit."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps were questions and gave the hidden answer; tools were fingers and a scale."
+ },
+ {
+  "id": 11104,
+  "set": {
+   "concrete": [
+    "Hold a real melon.",
+    "Lift it. Feel how heavy it is.",
+    "Put it next to your hand. See how big it is.",
+    "Pick the word cards that fit."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "heavy",
+      "light",
+      "large",
+      "small"
+     ],
+     "groups": [
+      "fits the melon",
+      "does not fit"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the melon on the slide. Or draw it.",
+    "Read each word: heavy, light, large, small.",
+    "Circle the words that fit."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps were questions and gave the hidden answer; bracket asides; tools were fingers and a scale."
+ },
+ {
+  "id": 11105,
+  "set": {
+   "visual": [
+    "Point to picture A and picture B on the slide.",
+    "Find the book in each picture.",
+    "Circle the picture with the book low."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Visual said the hidden answer A; sorter did not match the picture step."
+ },
+ {
+  "id": 11106,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 7,
+     "layout": "line",
+     "parts": [
+      4,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Dot card total was 4, not 7."
+ },
+ {
+  "id": 11107,
+  "set": {
+   "concrete": [
+    "Put a counter on 12 on a number track.",
+    "Move it 1 box at a time: 13, 14.",
+    "Move it 1 more box: 15."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20,
+     "marker": 12
+    }
+   ],
+   "visual": [
+    "Point to 12, 13, 14 on the slide.",
+    "Point to the empty box.",
+    "The next number is 15."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Floor walk and vague track; concrete tool did not reach 15."
+ },
+ {
+  "id": 11108,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Trace the short hand to its number: 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "3:00"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a ten frame, not a clock."
+ },
+ {
+  "id": 11109,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 14,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete step names a rod and cubes but tool opened bundles."
+ },
+ {
+  "id": 11111,
+  "set": {
+   "concrete": [
+    "Put a counter on 7 on a number track.",
+    "Move it 1 box at a time: 8, 9.",
+    "Move it 1 more box: 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 0,
+     "to": 10,
+     "marker": 7
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "tool"
+  ],
+  "why": "Floor walk on a Check slide; tool stopped at 9."
+ },
+ {
+  "id": 11112,
+  "set": {
+   "concrete": [
+    "Hold a real clock.",
+    "Touch the 2 hands.",
+    "Put a finger on the shorter hand."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "3:00"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Concrete step was a question; visual tool was a timer."
+ },
+ {
+  "id": 11114,
+  "set": {
+   "concrete": [
+    "Sit still while a 1 minute timer runs.",
+    "On a real clock, move the long hand all the way around: 1 hour.",
+    "1 hour takes much longer than 1 minute."
+   ],
+   "concrete_tool": [
+    {
+     "k": "timer"
+    },
+    {
+     "k": "clock",
+     "time": "8:00",
+     "to": "9:00"
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "A school morning is not 1 hour; question in a step; timer did not match the drawing."
+ },
+ {
+  "id": 11117,
+  "set": {
+   "concrete": [
+    "Sit still while a 1 minute timer runs.",
+    "On a real clock, move the long hand all the way around: 1 hour.",
+    "1 hour takes longer than 1 minute."
+   ],
+   "concrete_tool": [
+    {
+     "k": "timer"
+    },
+    {
+     "k": "clock",
+     "time": "8:00",
+     "to": "9:00"
+    }
+   ],
+   "visual": [
+    "Draw a short line for 1 minute.",
+    "Draw a long line for 1 hour.",
+    "Point to the longer line: 1 hour.",
+    "Tiny is wrong: False."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "Concrete did not show the times; bracket asides and a question; timer had a bad key."
+ },
+ {
+  "id": 11118,
+  "set": {
+   "visual": [
+    "Point to Ali's time on the slide: 9 seconds.",
+    "Point to Sara's time: 12 seconds.",
+    "Find 9 and 12 on a number track. 9 is less time."
+   ]
+  },
+  "kinds": [
+   "k_picture"
+  ],
+  "why": "K visual did not point to the slide table."
+ },
+ {
+  "id": 11120,
+  "set": {
+   "concrete": [
+    "Look at the class schedule: a school day is a whole morning and more.",
+    "Put 3 unit cards on the desk: seconds, minutes, hours.",
+    "Put the school day card under hours."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "'Timetable' is not US usage."
+ },
+ {
+  "id": 11122,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "timer"
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool was an 8 to 9 clock; visual tool was a dot card."
+ },
+ {
+  "id": 11123,
+  "set": {
+   "concrete": [
+    "Wash your hands while we count slowly.",
+    "Put 3 unit cards on the desk: seconds, minutes, hours.",
+    "Put the washing hands card under the unit that fits."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "wash hands"
+     ],
+     "groups": [
+      "seconds",
+      "minutes",
+      "hours"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 3 boxes: very short, short, long.",
+    "Draw the washing hands in the box that fits.",
+    "Very short is seconds. Short is minutes. Long is hours."
+   ],
+   "visual_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "wash hands"
+     ],
+     "groups": [
+      "seconds",
+      "minutes",
+      "hours"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the hidden Exit answer; tools were number cards and wrong sort cards."
+ },
+ {
+  "id": 11124,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "timer"
+    }
+   ],
+   "visual": [
+    "Open the hundred chart.",
+    "Point to 1 number each second while the 1 minute timer runs.",
+    "Look at the number where you stop."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Visual gave the hidden answer with 60 drawn dots in brackets; tools did not match."
+ },
+ {
+  "id": 11125,
+  "set": {
+   "concrete": [
+    "Hold a real stopwatch.",
+    "Start it. Stop it after a short time.",
+    "Point to the number above the s."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the stopwatch on the slide.",
+    "Cover the 00 with a finger.",
+    "Read the number above the s."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the hidden answer 12; tools were stars and a timer."
+ },
+ {
+  "id": 11126,
+  "set": {
+   "concrete": [
+    "Put 3 counters on a number track: on 24, 9 and 12.",
+    "Say each name: Ali 24, Sara 9, Omar 12.",
+    "Find the counter closest to 0. It is the least time."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 0,
+     "to": 24
+    }
+   ],
+   "visual": [
+    "Point to each time in the table on the slide.",
+    "Point to the smallest number of seconds.",
+    "Circle that name."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the hidden answer; tool towers missed Ali's 24."
+ },
+ {
+  "id": 11127,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "clap",
+      "sleep",
+      "jump",
+      "school day"
+     ],
+     "groups": [
+      "seconds",
+      "minutes",
+      "hours"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each picture card on the slide.",
+    "Find the very short things.",
+    "Put a check mark on each very short card."
+   ],
+   "visual_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "clap",
+      "sleep",
+      "jump",
+      "school day"
+     ],
+     "groups": [
+      "seconds",
+      "not seconds"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Visual gave the hidden answer; tools were a timer and wrong sort cards."
+ },
+ {
+  "id": 11129,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "triangle",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a geoboard, not the 3 shapes on the slide."
+ },
+ {
+  "id": 11130,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 6,
+     "b": 9,
+     "kind_a": "counter",
+     "kind_b": "counter"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual step matches dots in rows but tool showed cube towers."
+ },
+ {
+  "id": 11131,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 9,
+     "to": 6,
+     "hide": [
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Track tool did not count back to the empty box."
+ },
+ {
+  "id": 11132,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 7,
+     "kind": "counter",
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed a dot card, not counters."
+ },
+ {
+  "id": 11133,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed only 4 counters, not 4 red and 2 yellow."
+ },
+ {
+  "id": 11134,
+  "set": {
+   "visual": [
+    "Point to the 2 red counters on the slide.",
+    "Point to the 3 yellow counters.",
+    "5 is made of 2 and 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 5,
+     "layout": "line",
+     "parts": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Slide already shows 2 red and 3 yellow counters; ring-for-circle wording."
+ },
+ {
+  "id": 11137,
+  "set": {
+   "concrete": [
+    "Put 1 hoop on the table.",
+    "Put 3 counters in the hoop. Put 4 outside. They are the bean bags.",
+    "Count each part, then count all: 7."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside in a step."
+ },
+ {
+  "id": 11138,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table.",
+    "Put 5 counters in one hoop. They are the apples.",
+    "Put 2 counters in the other hoop. They are the pears.",
+    "Count each hoop, then count all: 7."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside in a step."
+ },
+ {
+  "id": 11139,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table.",
+    "Put 8 counters in one hoop. They are the fruit.",
+    "The other hoop is empty: 0. Count all: 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 8,
+     "parts": [
+      8,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Bracket aside; visual tool was a dot card with no empty part."
+ },
+ {
+  "id": 11141,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table.",
+    "Put 6 counters in one hoop and 1 in the other.",
+    "Count each hoop, then count all: 7."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside in a step."
+ },
+ {
+  "id": 11142,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table.",
+    "Put 2 counters in one hoop: the dogs. Put 1 in the other: the cat.",
+    "Count each hoop, then count all: 3."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside in a step."
+ },
+ {
+  "id": 11143,
+  "set": {
+   "concrete": [
+    "Put a strip of paper on the desk. It is the log.",
+    "Put a blue paper next to it. It is the pond.",
+    "Put 2 counters on the log and 6 in the pond. They are the frogs.",
+    "Count all: 8."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket asides; story objects not stated as counters."
+ },
+ {
+  "id": 11144,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partmat",
+     "whole": 5,
+     "parts": [
+      2,
+      3
+     ],
+     "start": "whole"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a dot card of 2, not 5 in 2 groups."
+ },
+ {
+  "id": 11146,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table: sky and tree.",
+    "Put a counter in the sky hoop for each bird in the sky.",
+    "Put a counter in the tree hoop for each bird in the tree.",
+    "Count each hoop, then count all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 6,
+     "parts": [
+      2,
+      4
+     ],
+     "start": "parts",
+     "hide": "whole"
+    }
+   ],
+   "visual": [
+    "Point to each bird in the sky on the slide. Count them.",
+    "Point to each bird in the tree. Count them.",
+    "Count all the birds."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      2,
+      4
+     ],
+     "answer": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps and tools gave the hidden Exit answer; bracket aside."
+ },
+ {
+  "id": 11147,
+  "set": {
+   "concrete": [
+    "Put 7 red and 2 yellow counters out.",
+    "Count the red counters.",
+    "Count all the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 9,
+     "parts": [
+      7,
+      2
+     ],
+     "start": "parts",
+     "hide": "whole"
+    }
+   ],
+   "visual": [
+    "Point to the 7 red counters on the slide.",
+    "Point to the 2 yellow counters.",
+    "Count them all. Or draw the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      7,
+      2
+     ],
+     "answer": 9
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tools gave the hidden answer 9."
+ },
+ {
+  "id": 11148,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table: in and out.",
+    "Put 6 counters in the in hoop. They are the balls.",
+    "The out hoop is empty: 0. Count all: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 6,
+     "parts": [
+      6,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Bracket aside; visual tool showed no empty part."
+ },
+ {
+  "id": 11149,
+  "set": {
+   "concrete": [
+    "Put 7 counters in one hoop. They are the apples.",
+    "The pear hoop is empty: 0.",
+    "Count all: 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 7,
+     "kind": "apple",
+     "layout": "scatter"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "tool"
+  ],
+  "why": "Story objects in brackets; visual tool was a dot card, not apples."
+ },
+ {
+  "id": 11151,
+  "set": {
+   "visual": [
+    "Point to the square on the slide.",
+    "Touch each side as you count: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "square",
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool"
+  ],
+  "why": "Visual did not point to the slide square; tool was a geoboard."
+ },
+ {
+  "id": 11152,
+  "set": {
+   "concrete": [
+    "Make 3 cube sticks of 5.",
+    "Count them in 5s: 5, 10, 15.",
+    "Add 1 more stick of 5. Count: 20."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 5, 10, 15 on the slide.",
+    "Point to the empty box.",
+    "Count in 5s on the counting stick: 5, 10, 15, 20."
+   ],
+   "visual_tool": [
+    {
+     "k": "countingstick",
+     "step": 5,
+     "ask": [
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool",
+   "k_picture"
+  ],
+  "why": "Bracket aside; 3 hands is not one student's action; tools did not count in 5s; visual drew instead of using the slide."
+ },
+ {
+  "id": 11153,
+  "set": {
+   "visual": [
+    "Point to 6, 5, 4 on the slide.",
+    "The next box back: 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 6,
+     "to": 3,
+     "hide": [
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Track step did not name the slide; tool did not count back to the empty box."
+ },
+ {
+  "id": 11154,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed one tower, not 5 and 2."
+ },
+ {
+  "id": 11155,
+  "set": {
+   "visual": [
+    "Point to the ten frame on the slide.",
+    "Touch each counter as you count.",
+    "5 on top, 1 below: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 6
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool"
+  ],
+  "why": "Visual did not point to the slide ten frame; tool was loose counters."
+ },
+ {
+  "id": 11156,
+  "set": {
+   "visual": [
+    "Point to the 4 and the 7 on the slide.",
+    "Find 4 and 7 on a number track.",
+    "4 comes first: it is smaller."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "k_picture"
+  ],
+  "why": "ring-for-circle wording; visual did not point to the slide cards."
+ },
+ {
+  "id": 11157,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Count each group on the slide: 2, then 3.",
+    "Match them 1 to 1 with your finger.",
+    "Circle less than: 2 is less than 3."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Concrete tool showed one tower; the slide asks to circle words, not write a sign."
+ },
+ {
+  "id": 11158,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed one tower, not 4 and 4."
+ },
+ {
+  "id": 11159,
+  "set": {
+   "concrete": [
+    "Build a tower of 1 cube and a tower of 3 cubes.",
+    "Stand them side by side.",
+    "The taller tower is 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      1,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a tower of 1 cube in the first box.",
+    "Draw a tower of 3 cubes in the second box.",
+    "Write 1 < 3: the open side faces the greater number."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "picture"
+  ],
+  "why": "Tool showed one tower; '1 cubes' and '1 dots'; slide asks for towers in 2 boxes."
+ },
+ {
+  "id": 11160,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed one tower, not 4 and 2."
+ },
+ {
+  "id": 11161,
+  "set": {
+   "concrete": [
+    "Put 7 counters on one ten frame and 9 on another.",
+    "Put the frames side by side.",
+    "The frame with more is 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7
+    },
+    {
+     "k": "tenframe",
+     "count": 9
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete tool showed only the 7 frame; frames do not stand."
+ },
+ {
+  "id": 11162,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a tower of 4 cubes in the first box.",
+    "Draw a tower of 3 cubes in the second box.",
+    "Write 4 > 3: the open side faces the greater number."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tool showed one tower; slide asks for towers in 2 boxes, not dots."
+ },
+ {
+  "id": 11163,
+  "set": {
+   "concrete": [
+    "Build 2 towers for each card: 5 and 2, 6 and 1, 3 and 4.",
+    "Check each card with its towers.",
+    "Only 6 > 1 is true."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      2,
+      6,
+      1,
+      3,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each card on the slide.",
+    "Find both numbers on a number track.",
+    "The open side faces the greater number. Circle 6 > 1."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 0,
+     "to": 10
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "picture"
+  ],
+  "why": "Tower numbers were wrong; steps were questions; slide shows cards, not a track."
+ },
+ {
+  "id": 11164,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed one tower, not 5 and 3."
+ },
+ {
+  "id": 11165,
+  "set": {
+   "concrete": [
+    "Put 6 counters on one ten frame and 6 on another.",
+    "Put the frames side by side.",
+    "Same: equal."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6
+    },
+    {
+     "k": "tenframe",
+     "count": 6
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete tool showed one frame; frames do not stand."
+ },
+ {
+  "id": 11166,
+  "set": {
+   "concrete": [
+    "Build 2 towers: 4 cubes and 4 cubes.",
+    "Compare the heights.",
+    "Build 2 towers: 3 cubes and 7 cubes.",
+    "Compare the heights."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      4
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      7
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 4 dots in a row and 4 dots below. Match them.",
+    "Draw 3 dots in a row and 7 dots below. Match them.",
+    "The open side faces the greater number."
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 4,
+     "b": 4,
+     "kind_a": "counter",
+     "kind_b": "counter"
+    },
+    {
+     "k": "matchline",
+     "a": 3,
+     "b": 7,
+     "kind_a": "counter",
+     "kind_b": "counter"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the hidden Exit signs; tools showed only 4 and 4."
+ },
+ {
+  "id": 11167,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Count each group on the slide: 2, then 4.",
+    "Match them 1 to 1 with your finger. Or draw dots.",
+    "The open side faces the greater number. Write the sign."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Visual gave the hidden answer 2 < 4; tool showed one tower."
+ },
+ {
+  "id": 11168,
+  "set": {
+   "concrete": [
+    "Build a tower of 1 cube and a tower of 4 cubes.",
+    "Stand them side by side.",
+    "The taller tower is 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      1,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Count each group on the slide: 1, then 4.",
+    "Match them 1 to 1 with your finger. Or draw dots.",
+    "Circle the words that fit."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture",
+   "wording"
+  ],
+  "why": "Visual gave the hidden answer; slide asks to circle words; tool showed one tower; '1 cubes'."
+ },
+ {
+  "id": 11169,
+  "set": {
+   "concrete": [
+    "Show five with 5 fingers. Build a tower of 5 cubes.",
+    "Compare five and 5.",
+    "Build towers of 8 and 2. Compare the heights."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fingers",
+     "n": 5
+    },
+    {
+     "k": "cube",
+     "towers": [
+      8,
+      2
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 8,
+     "b": 2,
+     "kind_a": "counter",
+     "kind_b": "counter"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Concrete gave the hidden signs; tools showed one tower and 5 and 5 only."
+ },
+ {
+  "id": 11170,
+  "set": {
+   "concrete": [
+    "Build a tower of 3 cubes. Next to it put 0 cubes.",
+    "Build towers of 9 and 10 cubes.",
+    "Compare the heights each time."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      0,
+      3
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      9,
+      10
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a track 0 to 10.",
+    "Circle 0 and 3. Circle 9 and 10.",
+    "The number that comes first is less."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps gave the hidden signs; ring-for-circle wording; tool showed 0 cubes only."
+ },
+ {
+  "id": 11171,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Count each group on the slide: 7, then 4.",
+    "Match them 1 to 1 with your finger. Or draw dots.",
+    "Check Tiny's sign: the open side faces the greater number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Visual gave the hidden answer; slide asks True or False; tool showed one tower."
+ },
+ {
+  "id": 11172,
+  "set": {
+   "concrete": [
+    "Build a tower of 6 cubes.",
+    "Build towers of 3, 7, 9 and 6 cubes.",
+    "Find the towers taller than 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      6,
+      3,
+      7,
+      9,
+      6
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a track 0 to 10. Circle 6.",
+    "Numbers after 6 are greater.",
+    "Find 3, 7, 9 and 6 on the track."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps gave the hidden answer; ring-for-circle wording and a question; tool showed one tower."
+ },
+ {
+  "id": 11173,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed one tower, not 2 and 2."
+ },
+ {
+  "id": 11193,
+  "set": {
+   "visual": [
+    "Point to the 7 cubes on the slide.",
+    "Touch each cube as you count: 1 to 7."
+   ]
+  },
+  "kinds": [
+   "k_picture"
+  ],
+  "why": "K visual did not point to the slide cubes."
+ },
+ {
+  "id": 11194,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "triangle",
+      "square"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to the triangle on the slide.",
+    "Touch each side as you count: 3."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "k_picture"
+  ],
+  "why": "Concrete tool had no circle; visual did not name the slide triangle."
+ },
+ {
+  "id": 11195,
+  "set": {
+   "visual": [
+    "Draw a track 10 to 20.",
+    "Circle 14 and 19.",
+    "19 comes later. 19 is greater."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used ring for circle and 'further along'."
+ },
+ {
+  "id": 11196,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 49,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 47, 48, 49 on the slide.",
+    "Find 49 on the hundred chart.",
+    "The next number starts a new row: 50."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "wording"
+  ],
+  "why": "Concrete names rods but tool opened bundles; slide has no hundred square."
+ },
+ {
+  "id": 11197,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "matchline",
+     "a": 3,
+     "b": 2,
+     "kind_a": "counter",
+     "kind_b": "counter"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete step uses counters but tool showed apples."
+ },
+ {
+  "id": 11198,
+  "set": {
+   "concrete": [
+    "Put 2 counters in one circle and 2 in another.",
+    "Count them all: 1, 2, 3, 4."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "ring-for-circle wording."
+ },
+ {
+  "id": 11199,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "fingers",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed dots, not fingers."
+ },
+ {
+  "id": 11200,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "fingers",
+     "n": 3
+    },
+    {
+     "k": "fingers",
+     "n": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a ten frame, not hands."
+ },
+ {
+  "id": 11202,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      3
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      5
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Point to Double 3 on the slide.",
+    "Find the card with 3 twice: 3 + 3.",
+    "Draw a line between them."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "k_picture"
+  ],
+  "why": "Tool showed only double 3; visual did not name the slide cards."
+ },
+ {
+  "id": 11203,
+  "set": {
+   "concrete": [
+    "Put 4 counters on one plate and 3 on the other. They are the cookies.",
+    "Match them one to one.",
+    "1 is left over: not the same."
+   ],
+   "concrete_tool": [
+    {
+     "k": "matchline",
+     "a": 4,
+     "b": 3,
+     "kind_a": "counter",
+     "kind_b": "counter"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Story objects not shown as counters; tool was 7 loose counters."
+ },
+ {
+  "id": 11204,
+  "set": {
+   "visual": [
+    "Point to the 3 stars in each circle on the slide.",
+    "Count all: 6, not 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "star",
+       "n": 3
+      },
+      {
+       "kind": "star",
+       "n": 3
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows 3 stars in each circle; tool showed dots."
+ },
+ {
+  "id": 11205,
+  "set": {
+   "visual": [
+    "Point to the 2 fingers up on the slide.",
+    "Draw the same 2 fingers in the box.",
+    "Count all: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "fingers",
+     "n": 2
+    },
+    {
+     "k": "fingers",
+     "n": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows fingers; tool was a ten frame."
+ },
+ {
+  "id": 11206,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 8,
+     "layout": "domino",
+     "parts": [
+      4,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Slide shows dot cards; tool was a ten frame."
+ },
+ {
+  "id": 11207,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      1,
+      1
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      4
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      6,
+      6
+     ]
+    }
+   ],
+   "visual": [
+    "Point to Double 1 on the slide.",
+    "Find the card with 1 twice: 1 + 1.",
+    "Draw a line between them."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "k_picture"
+  ],
+  "why": "Tool showed only double 1; visual did not name the slide cards."
+ },
+ {
+  "id": 11208,
+  "set": {
+   "concrete": [
+    "Build a tower of 3 cubes.",
+    "Build the same tower again: 3.",
+    "Join them and count all."
+   ],
+   "visual": [
+    "Point to the 3 counters on the slide's plate.",
+    "Draw the same 3 on the empty plate.",
+    "Count all."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 3,
+     "total": "?",
+     "answer": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps said the hidden answer 6; tool was a ten frame, not plates."
+ },
+ {
+  "id": 11209,
+  "set": {
+   "concrete": [
+    "Build a tower of 7 cubes.",
+    "Build the same tower again: 7.",
+    "Join them and count all."
+   ],
+   "visual": [
+    "Point to the 7 on the slide's ten frame.",
+    "Draw the same 7 dots in the empty frame.",
+    "Count all the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said the hidden answer 14."
+ },
+ {
+  "id": 11210,
+  "set": {
+   "concrete": [
+    "Take 8 counters.",
+    "Share them into 2 rows, one each in turn.",
+    "Count each row."
+   ],
+   "visual": [
+    "Point to the empty ten frame on the slide.",
+    "Draw 8 dots: 1 on top, then 1 below, in turn.",
+    "Count the dots on top. Count the dots below."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool gave the hidden answer 4 + 4."
+ },
+ {
+  "id": 11211,
+  "set": {
+   "concrete": [
+    "Show 1 rod of 10.",
+    "Show the same again: another rod.",
+    "Count in tens."
+   ],
+   "visual": [
+    "Point to the 1 rod on the slide.",
+    "Point to the 2 rods after the arrow.",
+    "Count the rods in tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps said the hidden answer 20; visual tool was bundles, not rods."
+ },
+ {
+  "id": 11212,
+  "set": {
+   "concrete": [
+    "Take 10 counters. They are the cookies.",
+    "Share them into 2 hoops, the same in each.",
+    "Count the counters in 1 hoop."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 10,
+     "groups": 2,
+     "mode": "share",
+     "plate": "hoop"
+    }
+   ],
+   "visual": [
+    "Point to the 10 cookies on the slide.",
+    "Point to the 2 red circles.",
+    "Count the cookies in 1 circle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps said the hidden answer 5; ring-for-circle wording; concrete tool did not share."
+ },
+ {
+  "id": 11213,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes.",
+    "Build the same tower again: 5.",
+    "Join them and count all."
+   ],
+   "visual": [
+    "Point to the 5 on the slide's ten frame.",
+    "Draw the same 5 dots in the empty frame.",
+    "Count all the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said the hidden answer 10."
+ },
+ {
+  "id": 11175,
+  "set": {
+   "concrete": [
+    "Hold a square tile.",
+    "Trace its 4 sides with a finger.",
+    "Put it on the square on the slide."
+   ],
+   "visual": [
+    "Point to the square on the slide.",
+    "Touch each side as you count: 4."
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "steps"
+  ],
+  "why": "Visual did not point to the slide square; concrete step was vague."
+ },
+ {
+  "id": 11176,
+  "set": {
+   "concrete": [
+    "Build 19 on 2 ten frames.",
+    "Build 15 on 2 more ten frames.",
+    "Compare the second frames: 9 and 5."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 19,
+     "frames": 2
+    },
+    {
+     "k": "tenframe",
+     "count": 15,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Point to 19 and 15 on the slide.",
+    "Find 15 and 19 on a number track.",
+    "19 comes later. 19 is bigger."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "Concrete was one long line; tool had only 19; visual was a fragment with 'further'."
+ },
+ {
+  "id": 11177,
+  "set": {
+   "concrete": [
+    "Lay 5 ten rods: 50.",
+    "Add 1 rod: 60.",
+    "Add 1 more rod: 70."
+   ],
+   "visual": [
+    "Point to 50 and 60 on the slide.",
+    "Point to the empty box.",
+    "Count in 10s on the counting stick: 50, 60, 70."
+   ],
+   "visual_tool": [
+    {
+     "k": "countingstick",
+     "step": 10,
+     "ask": [
+      7
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "k_picture",
+   "tool"
+  ],
+  "why": "Concrete was one long line; visual drew rods instead of using the slide track."
+ },
+ {
+  "id": 11178,
+  "set": {
+   "visual": [
+    "Put a finger on 0 on a number track.",
+    "Jump 2 boxes at a time: 2, 4, 6.",
+    "Jump 2 more boxes: 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual was a fragment and mixed 1 to 10 with 0."
+ },
+ {
+  "id": 11179,
+  "set": {
+   "concrete": [
+    "Make 3 cube sticks of 5.",
+    "Count them in 5s: 5, 10, 15.",
+    "Add 1 more stick of 5. Count: 20."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Open the hundred chart.",
+    "Point to 5, 10, 15.",
+    "Jump 5 more: 20."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "3 hands is not one student's action; visual said 'hundred square' as a fragment."
+ },
+ {
+  "id": 11180,
+  "set": {
+   "visual": [
+    "Point to the 2 rows of 3 on the slide.",
+    "Point to each row going across.",
+    "Count row by row: 3, 6."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside in a step."
+ },
+ {
+  "id": 11181,
+  "set": {
+   "visual": [
+    "Point to each row on the slide going across.",
+    "Count row by row: 5, 10, 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside in a step."
+ },
+ {
+  "id": 11182,
+  "set": {
+   "concrete": [
+    "Build it with 15 counters: 3 rows of 5.",
+    "Lay a straw down each column: 5 straws.",
+    "Count 1 column: 3.",
+    "Count column by column: 3, 6, 9, 12, 15."
+   ],
+   "visual": [
+    "Point to each column on the slide going down.",
+    "Count column by column: 3, 6, 9, 12, 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside and 'col' short form."
+ },
+ {
+  "id": 11183,
+  "set": {
+   "concrete": [
+    "Build it with 12 counters: 3 rows of 4. They are the apples.",
+    "Lay a straw down each column: 4 straws.",
+    "Count 1 column: 3.",
+    "Count column by column: 3, 6, 9, 12."
+   ],
+   "visual": [
+    "Point to each column of apples on the slide going down.",
+    "Count column by column: 3, 6, 9, 12."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket aside, 'col' short form, story objects not as counters."
+ },
+ {
+  "id": 11185,
+  "set": {
+   "concrete": [
+    "Put 5 paper trees in a column.",
+    "Put 2 counters in each tree, in a row. They are the birds.",
+    "Count in 2s: 2, 4, 6, 8, 10."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside in a step."
+ },
+ {
+  "id": 11186,
+  "set": {
+   "concrete": [
+    "Build it with 12 counters: 3 rows of 4. They are the candies.",
+    "Lay a straw across each row: 3 straws.",
+    "Count 1 row: 4.",
+    "Count row by row: 4, 8, 12."
+   ],
+   "visual": [
+    "Point to each row of candies on the slide going across.",
+    "Count row by row: 4, 8, 12. Or draw 3 rows of 4 dots."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket aside; story objects not as counters."
+ },
+ {
+  "id": 11187,
+  "set": {
+   "visual": [
+    "Point to each row of counters on the slide going across.",
+    "Count row by row: 5, 10. Or draw 2 rows of 5 dots."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside in a step."
+ },
+ {
+  "id": 11188,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 8,
+     "rows": 3
+    },
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 3
+    }
+   ],
+   "visual": [
+    "Point to each row of the left picture. Count: 3, 2, 3.",
+    "Point to each row of the right picture. Count: 3, 3, 3.",
+    "Circle the picture with equal rows."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "k_picture"
+  ],
+  "why": "Tool showed only 8 counters, not both pictures; visual did not point to the slide."
+ },
+ {
+  "id": 11189,
+  "set": {
+   "concrete": [
+    "Copy the slide picture with counters.",
+    "Lay a straw across each row.",
+    "Count the straws. Count 1 row.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to each row on the slide going across.",
+    "Count the counters in 1 row.",
+    "Count all the counters row by row."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps said the hidden Exit answer; bracket aside."
+ },
+ {
+  "id": 11190,
+  "set": {
+   "concrete": [
+    "Lay 4 ten rods, one under the other.",
+    "Touch 1 rod. It is 10.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Point to each row on the slide going across.",
+    "Count row by row in 10s. Or draw a long line for each row."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps said the hidden answer 40; bracket aside."
+ },
+ {
+  "id": 11191,
+  "set": {
+   "concrete": [
+    "Copy the slide picture with counters. They are the cakes.",
+    "Lay a straw down each column.",
+    "Count the straws."
+   ],
+   "visual": [
+    "Point to each column on the slide going down.",
+    "Count the columns. Or draw it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "steps"
+  ],
+  "why": "Steps said the hidden answer 6 columns; bracket aside; 'col' short form."
+ },
+ {
+  "id": 11192,
+  "set": {
+   "concrete": [
+    "Put 2 counters in a row.",
+    "Make 2 more rows of 2 under it.",
+    "Count all the counters in 2s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete said the hidden total 6."
+ }
+]

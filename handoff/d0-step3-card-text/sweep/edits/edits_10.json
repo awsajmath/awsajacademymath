@@ -1,0 +1,2749 @@
+[
+ {
+  "id": 1466,
+  "set": {
+   "concrete": [
+    "Hold a book in one hand and a cube in the other.",
+    "Put them on a balance scale.",
+    "The book side goes down."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "book"
+     ],
+     "right": [
+      "cube"
+     ],
+     "label": "Balance: heavier and lighter"
+    }
+   ],
+   "visual": [
+    "Point to the book on the low side of the picture.",
+    "Low side = heavier."
+   ],
+   "visual_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "book"
+     ],
+     "right": [
+      "cube"
+     ],
+     "label": "Balance: the heavier side goes down"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Balance tool showed a teddy and a leaf; now a book and a cube to match the steps."
+ },
+ {
+  "id": 1467,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 43,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool opened stick bundles, not tens and ones as drawn."
+ },
+ {
+  "id": 1468,
+  "set": {
+   "visual": [
+    "Draw a part-whole model with 3 parts.",
+    "Circle 3 and 7: 10.",
+    "10 + 5 = 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Now says Circle."
+ },
+ {
+  "id": 1469,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 7,
+     "rows": 7
+    }
+   ],
+   "visual": [
+    "Point to the 7 yellow circles on the slide.",
+    "Touch each circle once as you count: 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 7,
+     "kind": "counter",
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 7 circles; point to them; tools now show 7 in a line."
+ },
+ {
+  "id": 1472,
+  "set": {
+   "concrete": [
+    "Put 1 cube on each cheese square.",
+    "Lift the cubes and count them: 7.",
+    "1 square = 1 child, so 7 children."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 7
+    }
+   ],
+   "visual": [
+    "Point to each square in the cheese row.",
+    "Count the squares: 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "mode": "picture",
+     "cats": [
+      "cheese",
+      "egg",
+      "chicken",
+      "tuna"
+     ],
+     "vals": [
+      7,
+      5,
+      3,
+      0
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "square"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Point to the slide row instead of redrawing it; fix 1 children; tools match steps."
+ },
+ {
+  "id": 1473,
+  "set": {
+   "visual": [
+    "Point to the cheese row and the egg row.",
+    "Match each egg square to the cheese square above it.",
+    "Circle the cheese squares with no partner: 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "mode": "picture",
+     "cats": [
+      "cheese",
+      "egg",
+      "chicken",
+      "tuna"
+     ],
+     "vals": [
+      7,
+      5,
+      3,
+      0
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "square"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the rows lined up; match on it; tool shows the pictogram."
+ },
+ {
+  "id": 1474,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      5,
+      3,
+      0
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "mode": "picture",
+     "cats": [
+      "cheese",
+      "egg",
+      "chicken",
+      "tuna"
+     ],
+     "vals": [
+      7,
+      5,
+      3,
+      0
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "square"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools now match the cube towers and the pictogram rows."
+ },
+ {
+  "id": 1475,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "mode": "picture",
+     "cats": [
+      "cheese",
+      "egg",
+      "chicken",
+      "tuna"
+     ],
+     "vals": [
+      7,
+      5,
+      3,
+      0
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "square"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed 0 counters; now the pictogram with the empty tuna row."
+ },
+ {
+  "id": 1478,
+  "set": {
+   "concrete": [
+    "Put 1 cube on each yellow circle.",
+    "Lift the cubes and count them.",
+    "1 circle = 1 child."
+   ],
+   "visual": [
+    "Point to each circle in the yellow row.",
+    "Count the circles."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answer and redrew the slide row; dot card showed the answer."
+ },
+ {
+  "id": 1479,
+  "set": {
+   "concrete": [
+    "Put a cube on each purple circle: 5 cubes.",
+    "Put a cube on each blue circle: 2 cubes.",
+    "Snap each row into a tower. Stand the towers side by side.",
+    "Count the extra cubes on the taller tower."
+   ],
+   "visual": [
+    "Point to the purple row and the blue row.",
+    "Match each blue circle to a purple circle.",
+    "Circle the purple circles with no partner."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "mode": "picture",
+     "cats": [
+      "yellow",
+      "green",
+      "blue",
+      "purple"
+     ],
+     "vals": [
+      6,
+      1,
+      2,
+      5
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the You Do answer; match on the slide rows; tool shows the pictogram."
+ },
+ {
+  "id": 1480,
+  "set": {
+   "concrete": [
+    "Make a cube tower for each row: 6, 1, 2, 5.",
+    "Snap the towers together.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model.",
+    "Write each row in a part: 6, 1, 2, 5.",
+    "Add the parts to find the whole."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer 14."
+ },
+ {
+  "id": 1481,
+  "set": {
+   "concrete": [
+    "Make a cube tower for each lunch: 3, 6, 2.",
+    "Find the tallest tower."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      6,
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the end of each row.",
+    "Find the longest row. Circle that lunch."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "mode": "picture",
+     "cats": [
+      "fish",
+      "rice",
+      "salad"
+     ],
+     "vals": [
+      3,
+      6,
+      2
+     ],
+     "key": 1,
+     "unit": "teachers",
+     "icon": "triangle"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit steps gave the answer; tools now match cube towers and the triangle pictogram."
+ },
+ {
+  "id": 1482,
+  "set": {
+   "concrete": [
+    "Make a cube tower for each color: 6, 1, 2, 5.",
+    "Find the shortest tower."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      6,
+      1,
+      2,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the end of each row.",
+    "Find the shortest row. Circle that color."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "mode": "picture",
+     "cats": [
+      "yellow",
+      "green",
+      "blue",
+      "purple"
+     ],
+     "vals": [
+      6,
+      1,
+      2,
+      5
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the You Do answer; tools now match the steps."
+ },
+ {
+  "id": 1483,
+  "set": {
+   "concrete": [
+    "Make a cube tower for each color: 6, 1, 2, 5.",
+    "Hold a tower of 4 next to each one.",
+    "Find the towers taller than 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      6,
+      1,
+      2,
+      5
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "mode": "picture",
+     "cats": [
+      "yellow",
+      "green",
+      "blue",
+      "purple"
+     ],
+     "vals": [
+      6,
+      1,
+      2,
+      5
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answer in brackets; tools now match the steps."
+ },
+ {
+  "id": 1484,
+  "set": {
+   "concrete": [
+    "Make a cube tower for each row: 6, 5.",
+    "Snap the towers together.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model.",
+    "Write each row in a part: 6, 5.",
+    "Add the parts to find the whole."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer 11."
+ },
+ {
+  "id": 1485,
+  "set": {
+   "concrete": [
+    "Put a cube on each rice triangle: 6 cubes.",
+    "Put a cube on each fish triangle: 3 cubes.",
+    "Snap each row into a tower. Stand the towers side by side.",
+    "Count the extra cubes on the taller tower."
+   ],
+   "visual": [
+    "Point to the fish row and the rice row.",
+    "Match each fish triangle to a rice triangle.",
+    "Circle the rice triangles with no partner."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "mode": "picture",
+     "cats": [
+      "fish",
+      "rice",
+      "salad"
+     ],
+     "vals": [
+      3,
+      6,
+      2
+     ],
+     "key": 1,
+     "unit": "teachers",
+     "icon": "triangle"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the You Do answer; match on the slide rows; tool shows the pictogram."
+ },
+ {
+  "id": 1486,
+  "set": {
+   "concrete": [
+    "Put a cube on each yellow circle: 6 cubes.",
+    "Put a cube on each green circle: 1 cube.",
+    "Snap each row into a tower. Stand the towers side by side.",
+    "Count the extra cubes. Check if it is 4."
+   ],
+   "visual": [
+    "Point to the yellow row and the green row.",
+    "Match the green circle to a yellow circle.",
+    "Circle the yellow circles with no partner. Count them."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "mode": "picture",
+     "cats": [
+      "yellow",
+      "green",
+      "blue",
+      "purple"
+     ],
+     "vals": [
+      6,
+      1,
+      2,
+      5
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Removed the You Do answer; fix 1 cubes; match on the slide rows."
+ },
+ {
+  "id": 1487,
+  "set": {
+   "concrete": [
+    "Put 1 cube on each blue circle.",
+    "Lift the cubes and count them.",
+    "1 circle = 1 child."
+   ],
+   "visual": [
+    "Point to each circle in the blue row.",
+    "Count the circles."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answer and redrew the slide row; dot card showed the answer."
+ },
+ {
+  "id": 1496,
+  "set": {
+   "visual": [
+    "Circle the extra symbols in the Tom row.",
+    "Skip count them in 2s: 6.",
+    "Or 10 − 4 = 6."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Now says Circle."
+ },
+ {
+  "id": 1498,
+  "set": {
+   "concrete": [
+    "Make a cube tower for each row.",
+    "Use 1 cube for each symbol.",
+    "The tallest tower is tuna."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Split an unclear line into plain one-action lines."
+ },
+ {
+  "id": 1499,
+  "set": {
+   "visual": [
+    "Circle the extra symbols in the tuna row.",
+    "Skip count them in 5s: 15.",
+    "Or 25 − 10 = 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Now says Circle."
+ },
+ {
+  "id": 1500,
+  "set": {
+   "concrete": [
+    "Put 2 cubes on each symbol in every row.",
+    "Make a tower for each row: 4, 8, 10.",
+    "Snap the towers together. Count in 2s: 22."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was writing on cards, not a make-it action."
+ },
+ {
+  "id": 1501,
+  "set": {
+   "concrete": [
+    "Put 1 ten rod on each football symbol.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw a number line in 10s.",
+    "Make 1 jump of 10 for each symbol.",
+    "Find where you land."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Gave the You Do answer; 30 loose cubes now ten rods."
+ },
+ {
+  "id": 1502,
+  "set": {
+   "concrete": [
+    "Put 1 ten rod on each symbol in the football and tennis rows.",
+    "Line up the 2 rows of rods side by side.",
+    "Count the extra rods in 10s."
+   ],
+   "visual": [
+    "Circle the extra symbols in the football row.",
+    "Skip count them in 10s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Gave the You Do answer; loose cubes now ten rods."
+ },
+ {
+  "id": 1503,
+  "set": {
+   "concrete": [
+    "Put 1 ten rod on each whole symbol.",
+    "Put 5 cubes on each half symbol.",
+    "Count all the rods and cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model with 4 parts.",
+    "Write each row's value in a part.",
+    "Add the parts to find the whole."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Gave the You Do answer; 90 loose cubes now rods, with 5 cubes for each half symbol."
+ },
+ {
+  "id": 1504,
+  "set": {
+   "concrete": [
+    "Put 5 cubes on each cheese symbol.",
+    "Count the cubes in 5s."
+   ],
+   "visual": [
+    "Draw a number line in 5s.",
+    "Make 1 jump of 5 for each symbol.",
+    "Find where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit steps gave the answer."
+ },
+ {
+  "id": 1505,
+  "set": {
+   "concrete": [
+    "Put 1 ten rod on each tennis symbol.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw a number line in 10s.",
+    "Make 1 jump of 10 for each symbol.",
+    "Find where you land."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Gave the You Do answer; loose cubes now ten rods."
+ },
+ {
+  "id": 1506,
+  "set": {
+   "concrete": [
+    "Put 1 ten rod on each whole symbol in the rugby and golf rows.",
+    "Put 5 cubes on each half symbol.",
+    "Line up the 2 rows side by side.",
+    "Count the extra in 10s."
+   ],
+   "visual": [
+    "Point to the rugby row and the golf row.",
+    "Skip count each row in 10s. A half symbol is 5.",
+    "Find the difference."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Gave the You Do answer; 10 cubes on each symbol did not fit the half symbols."
+ },
+ {
+  "id": 1507,
+  "set": {
+   "concrete": [
+    "Put 2 cubes on each tiger symbol.",
+    "Count the cubes in 2s."
+   ],
+   "visual": [
+    "Draw a number line in 2s.",
+    "Make 1 jump of 2 for each symbol.",
+    "Find where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1508,
+  "set": {
+   "concrete": [
+    "Put 5 cubes on each symbol in the tuna and cheese rows.",
+    "Make 2 towers and stand them side by side.",
+    "Count the extra cubes."
+   ],
+   "visual": [
+    "Circle the extra symbols in the tuna row.",
+    "Skip count them in 5s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1509,
+  "set": {
+   "concrete": [
+    "Put 1 ten rod on each whole symbol.",
+    "Put 5 cubes on each half symbol.",
+    "Hold 2 rods (20) next to each row.",
+    "Find the rows with more than 20."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Concrete gave the You Do answer and was writing on cards."
+ },
+ {
+  "id": 1510,
+  "set": {
+   "concrete": [
+    "Put 1 ten rod on the whole golf symbol.",
+    "Put 5 cubes on the half symbol.",
+    "Count the rod, then count on the cubes."
+   ],
+   "visual": [
+    "Draw a number line in 5s.",
+    "Make a jump of 10 for the whole symbol.",
+    "Make a jump of 5 for the half symbol.",
+    "Find where you land."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave the You Do answer and treated the half symbol as 10."
+ },
+ {
+  "id": 1516,
+  "set": {
+   "visual": [
+    "Point to the 3 plates on the slide.",
+    "Point to the 2 blue dots on each plate.",
+    "Count in 2s, one plate at a time: 2, 4, 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 plates of 2; point to them instead of drawing."
+ },
+ {
+  "id": 1518,
+  "set": {
+   "visual": [
+    "Point to the 4 plates on the slide.",
+    "Point to the 3 blue dots on each plate.",
+    "Jump 4 jumps of 3 on a number line to 12."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 4 plates of 3; point to them instead of drawing."
+ },
+ {
+  "id": 1519,
+  "set": {
+   "visual": [
+    "Point to the 5 plates on the slide.",
+    "Point to the 4 red dots on each plate.",
+    "Jump 5 jumps of 4 on a number line to 20."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 5 plates of 4; point to them instead of drawing."
+ },
+ {
+  "id": 1520,
+  "set": {
+   "visual": [
+    "Point to the 2 plates on the slide.",
+    "Point to the 3 green dots on each plate.",
+    "Jump 2 jumps of 3 on a number line to 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 2 plates of 3; point to them instead of drawing."
+ },
+ {
+  "id": 1521,
+  "set": {
+   "concrete": [
+    "Put out 3 cups. They are the boxes.",
+    "Put 6 cubes in each cup.",
+    "Count in 6s: 6, 12, 18.",
+    "Say: “3 groups of 6 is 3 × 6.”"
+   ],
+   "visual": [
+    "Point to the 3 boxes on the slide.",
+    "Point to the 6 red dots on each box.",
+    "Jump 3 jumps of 6 on a number line to 18."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the 3 boxes of 6; point to them; removed the aside in brackets."
+ },
+ {
+  "id": 1524,
+  "set": {
+   "concrete": [
+    "Put out 4 plates.",
+    "Put 5 counters on each plate.",
+    "Count in 5s, one plate at a time.",
+    "Say how many groups and how many in each group."
+   ],
+   "visual": [
+    "Point to the 4 plates on the slide.",
+    "Point to the 5 blue dots on each plate.",
+    "Jump 1 jump of 5 for each plate on a number line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the You Do answers; slide already shows the plates, so point to them."
+ },
+ {
+  "id": 1525,
+  "set": {
+   "concrete": [
+    "Take 3 ten rods.",
+    "Each rod is a group of 10.",
+    "Write one 10 for each rod."
+   ],
+   "visual": [
+    "Draw 3 sticks of 10.",
+    "Write 10 under each stick.",
+    "Join the 10s with + signs."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1526,
+  "set": {
+   "concrete": [
+    "Put out 2 plates.",
+    "Put 5 counters on each plate.",
+    "Count in 5s, one plate at a time.",
+    "Say how many groups and how many in each group."
+   ],
+   "visual": [
+    "Draw 2 circles with 5 dots in each.",
+    "Write 5 under each circle.",
+    "Jump 1 jump of 5 for each circle on a number line. Find where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1527,
+  "set": {
+   "concrete": [
+    "Put out 3 plates.",
+    "Put 4 counters on each plate.",
+    "Count in 4s, one plate at a time.",
+    "Say how many groups and how many in each group."
+   ],
+   "visual": [
+    "Point to the 3 plates on the slide.",
+    "Point to the 4 yellow dots on each plate.",
+    "Jump 1 jump of 4 for each plate on a number line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit steps gave the answer; slide already shows the plates, so point to them."
+ },
+ {
+  "id": 1528,
+  "set": {
+   "concrete": [
+    "Put out 2 plates.",
+    "Put 4 counters on each plate.",
+    "Count in 4s, one plate at a time.",
+    "Say how many groups and how many in each group."
+   ],
+   "visual": [
+    "Point to the 2 plates on the slide.",
+    "Point to the 4 green dots on each plate.",
+    "Jump 1 jump of 4 for each plate on a number line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the You Do answers; slide already shows the plates, so point to them."
+ },
+ {
+  "id": 1529,
+  "set": {
+   "concrete": [
+    "Make a pair of cubes for each 2 in the addition.",
+    "Touch each pair and count the pairs.",
+    "The number of pairs is the number of groups."
+   ],
+   "visual": [
+    "Draw a bar with one part for each 2.",
+    "Write 2 in each part.",
+    "Count the parts. That is the number of groups."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1530,
+  "set": {
+   "concrete": [
+    "Take 12 counters and 3 plates.",
+    "Put 1 on each plate, again and again.",
+    "When all are used, count one plate."
+   ],
+   "visual": [
+    "Draw 3 circles.",
+    "Draw 1 dot in each circle until there are 12 dots.",
+    "Count one circle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1531,
+  "set": {
+   "concrete": [
+    "Take 8 counters.",
+    "Put 4 on a plate. Keep going until all 8 are used.",
+    "Count the plates."
+   ],
+   "visual": [
+    "Draw a number line 0 to 8.",
+    "Jump 4 each time until you reach 8.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1532,
+  "set": {
+   "concrete": [
+    "Take 16 counters.",
+    "Make equal groups of 2 until none are left.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Draw 16 dots in rows of 4.",
+    "Circle each row.",
+    "Count the rows. Write the multiplication."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answers."
+ },
+ {
+  "id": 1533,
+  "set": {
+   "concrete": [
+    "Make a pair of cubes for each 2 in the addition.",
+    "Touch each pair and count the pairs.",
+    "The number of pairs is the number of groups."
+   ],
+   "visual": [
+    "Draw a bar with one part for each 2.",
+    "Write 2 in each part.",
+    "Count the parts. That is the number of groups."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1535,
+  "set": {
+   "visual": [
+    "Point to 0 on the ruler. The line starts there.",
+    "Jump along the ruler, 1 jump for each cm.",
+    "Count the jumps: 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 0,
+     "end": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool opened cubes, not the cm ruler the step uses."
+ },
+ {
+  "id": 1536,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    },
+    {
+     "k": "rod"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 80,
+     "step": 10,
+     "marks": [
+      40
+     ],
+     "jumps": [
+      [
+       40,
+       50,
+       "+10"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ],
+      [
+       60,
+       70,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools opened stick bundles and a hundred chart, not the rods and number line in the steps."
+ },
+ {
+  "id": 1537,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "pentagon",
+     "show": [
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool opened a geoboard, not the pentagon picture."
+ },
+ {
+  "id": 1538,
+  "set": {
+   "visual": [
+    "Point to the big circle: 10. It is the whole.",
+    "Point to the small circles: 6 and 4. They are the parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model; point to it instead of drawing."
+ },
+ {
+  "id": 1540,
+  "set": {
+   "concrete": [
+    "Use a paper plate as a pizza.",
+    "Cut out 1 slice.",
+    "The slice is not all of the pizza. It is a part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 8,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to the slice that is out of the pizza.",
+    "It is one piece: a part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 8,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the pizza with 8 slices; point to it; tools now show 8 slices."
+ },
+ {
+  "id": 1541,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "house",
+     "parts": [
+      "door",
+      "window",
+      "roof"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool left out the window part."
+ },
+ {
+  "id": 1542,
+  "set": {
+   "visual": [
+    "Point to the top bar: 12. It is the whole.",
+    "Point to the 2 bars under it: 4 and 8. They are the parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar model; point to it instead of drawing."
+ },
+ {
+  "id": 1544,
+  "set": {
+   "visual": [
+    "Point to the big circle: 15. It is the whole.",
+    "Point to the small circles: 9 and 6. They are the parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model; point to it instead of drawing."
+ },
+ {
+  "id": 1545,
+  "set": {
+   "concrete": [
+    "Lay 2 ten rods in a row: 20.",
+    "Under them, lay 1 rod and 6 cubes: 16.",
+    "Then lay 4 cubes.",
+    "The bottom row is as long as the top row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 16,
+     "b": 4,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the top bar: 20. It is the whole.",
+    "Point to the 2 bars under it: 16 and 4. They are the parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "40 loose cubes now rods and cubes; slide already shows the bar model, so point to it."
+ },
+ {
+  "id": 1546,
+  "set": {
+   "concrete": [
+    "Take the printed car picture.",
+    "Touch each thing on the car.",
+    "Leave out what is not on the car."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to each word card.",
+    "Find that thing on the car picture.",
+    "Circle the words you find on the car."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tools gave the You Do answer."
+ },
+ {
+  "id": 1547,
+  "set": {
+   "concrete": [
+    "Make a tower of 5 cubes in one color and 4 cubes in another.",
+    "Snap them together. Count the whole tower.",
+    "Snap it apart: the 2 colors are the parts."
+   ],
+   "visual": [
+    "Point to the big circle at the top.",
+    "Point to the 2 small circles under it.",
+    "The big circle holds all of it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the You Do answer; slide already shows the model, so point to it."
+ },
+ {
+  "id": 1548,
+  "set": {
+   "visual": [
+    "Draw a tower.",
+    "Circle all of it: the whole.",
+    "Circle 2 cubes: a part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Now says Circle."
+ },
+ {
+  "id": 1549,
+  "set": {
+   "concrete": [
+    "Take the printed house picture.",
+    "Touch each part: door, window, roof.",
+    "Look for the sun on the house."
+   ],
+   "visual": [
+    "Draw a big loop for the house.",
+    "Draw or write each part inside the loop.",
+    "Decide where the sun goes."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "house",
+     "parts": [
+      "door",
+      "window",
+      "roof"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the You Do answer; tool left out the window."
+ },
+ {
+  "id": 1550,
+  "set": {
+   "concrete": [
+    "Make a tower of 4 cubes in one color and 3 cubes in another.",
+    "Snap them together. Count the whole tower.",
+    "Snap it apart: the 2 colors are the parts."
+   ],
+   "visual": [
+    "Point to the big circle at the top.",
+    "Point to the 2 small circles under it.",
+    "The big circle holds all of it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit steps gave the answer; slide already shows the model, so point to it."
+ },
+ {
+  "id": 1551,
+  "set": {
+   "concrete": [
+    "Lay a cube train of 10 cubes on top.",
+    "Under it, lay 7 cubes and 3 cubes in 2 colors.",
+    "The 2 trains under it are as long as the top train."
+   ],
+   "visual": [
+    "Point to the top bar.",
+    "Point to the 2 bars under it.",
+    "The top bar is as long as the 2 bars together."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar model; point to it instead of drawing it with the answer."
+ },
+ {
+  "id": 1552,
+  "set": {
+   "concrete": [
+    "Use your own hand.",
+    "Say each word. Touch that thing on your hand.",
+    "Circle the words you can touch on your hand."
+   ],
+   "visual": [
+    "Draw around your hand.",
+    "Write each part you find inside the drawing.",
+    "Decide where the shoe goes."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the visual tool gave the You Do answer."
+ },
+ {
+  "id": 1553,
+  "set": {
+   "concrete": [
+    "Build 4 red cubes.",
+    "Snap on 3 blue cubes.",
+    "Snap on 2 green cubes. Count the whole tower."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      3,
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model with 3 parts: 4, 3, 2.",
+    "Add 4 + 3, then add 2.",
+    "Write the total in the whole."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the tool gave the You Do answer."
+ },
+ {
+  "id": 1554,
+  "set": {
+   "concrete": [
+    "Take the printed house picture.",
+    "Touch each thing on the house.",
+    "Leave out what is not on the house."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to each word card.",
+    "Find that thing on the house picture.",
+    "Circle the words you find on the house."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tools gave the You Do answer."
+ },
+ {
+  "id": 1556,
+  "set": {
+   "concrete": [
+    "Make towers of 5 cubes.",
+    "Add one tower at a time: 5, 10, 15.",
+    "Add one more tower: 20."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      5,
+      5,
+      5
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "4 hands needs 2 students; concrete now cube towers; tools match the steps."
+ },
+ {
+  "id": 1558,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to A. Count its parts: 4.",
+    "Point to B. Count its parts: 2.",
+    "4 equal parts with 1 shaded is a quarter."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    },
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools showed a strip and a bar, not the squares A and B; removed numbers in brackets."
+ },
+ {
+  "id": 1559,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "triangle",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool opened a geoboard, not the 3 slide shapes."
+ },
+ {
+  "id": 1560,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "position",
+     "obj": "cat"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "position",
+     "obj": "cat"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed a teddy, not the cat."
+ },
+ {
+  "id": 1561,
+  "set": {
+   "visual": [
+    "Circle the ball and the cat.",
+    "The car is inside, in the middle."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "ball"
+      ],
+      [
+       1,
+       0,
+       "car"
+      ],
+      [
+       2,
+       0,
+       "cat"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Now says Circle; visual tool now shows the row of 3."
+ },
+ {
+  "id": 1562,
+  "set": {
+   "concrete": [
+    "Put 4 shape cards in a row: circle, triangle, square, star.",
+    "Palms down: the left hand makes an L.",
+    "Stand behind the row. Point from the square to the left: the triangle."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed the aside in brackets."
+ },
+ {
+  "id": 1563,
+  "set": {
+   "concrete": [
+    "Stack 3 shape blocks: circle at the bottom, then square, then triangle on top.",
+    "Point up to the triangle. Point down to the square."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "items": [
+      [
+       0,
+       2,
+       "triangle"
+      ],
+      [
+       0,
+       1,
+       "square"
+      ],
+      [
+       0,
+       0,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 3,
+     "items": [
+      [
+       0,
+       2,
+       "triangle"
+      ],
+      [
+       0,
+       1,
+       "square"
+      ],
+      [
+       0,
+       0,
+       "circle"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed the aside in brackets; tools now show the 3 stacked shapes from the slide."
+ },
+ {
+  "id": 1564,
+  "set": {
+   "visual": [
+    "Circle the cup and the bucket.",
+    "The car is inside, in the middle."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "cup"
+      ],
+      [
+       1,
+       0,
+       "car"
+      ],
+      [
+       2,
+       0,
+       "bucket"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Now says Circle; visual tool now shows the row of 3."
+ },
+ {
+  "id": 1565,
+  "set": {
+   "concrete": [
+    "Put 3 animal cards in a row: dog, frog, cat.",
+    "Palms down: the left hand makes an L.",
+    "Stand behind the row. Point from the frog to the right: the cat."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "dog"
+      ],
+      [
+       1,
+       0,
+       "frog"
+      ],
+      [
+       2,
+       0,
+       "cat"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed the aside in brackets; visual tool now shows the row."
+ },
+ {
+  "id": 1566,
+  "set": {
+   "concrete": [
+    "Put a book on a high shelf and a ball on a low shelf.",
+    "Point up to the higher one, down to the lower one."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "book"
+      ],
+      [
+       0,
+       0,
+       "ball"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed the aside in brackets; visual tool now shows the book above the ball."
+ },
+ {
+  "id": 1567,
+  "set": {
+   "concrete": [
+    "Put 2 cards in a row: pear, ball.",
+    "Palms down: the left hand makes an L.",
+    "Stand behind the row. Point from the ball to the left: the pear."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 2,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "pear"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed the aside in brackets; visual tool now shows the pear and ball."
+ },
+ {
+  "id": 1568,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "size": 3,
+     "items": [
+      [
+       1,
+       1,
+       "ball"
+      ],
+      [
+       0,
+       0,
+       "car"
+      ]
+     ],
+     "char": "star",
+     "start": [
+      1,
+      1
+     ],
+     "mode": "arrows"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "size": 3,
+     "items": [
+      [
+       1,
+       1,
+       "ball"
+      ],
+      [
+       0,
+       0,
+       "car"
+      ]
+     ],
+     "char": "star",
+     "start": [
+      1,
+      1
+     ],
+     "mode": "arrows"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Star now starts on the ball so students move it up 1, as the steps say."
+ },
+ {
+  "id": 1569,
+  "set": {
+   "concrete": [
+    "Put 3 cards in a row: apple, ball, car.",
+    "Palms down: the left hand makes an L.",
+    "Stand behind the row. Point from the ball to the left."
+   ],
+   "visual": [
+    "Draw an arrow from the ball to the left.",
+    "Circle the thing the arrow lands on."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "apple"
+      ],
+      [
+       1,
+       0,
+       "ball"
+      ],
+      [
+       2,
+       0,
+       "car"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Gave the You Do answer; removed the aside in brackets; visual tool now shows the row."
+ },
+ {
+  "id": 1570,
+  "set": {
+   "concrete": [
+    "Put a cat card on a high shelf and a dog card on a low shelf.",
+    "Point up to the higher one, down to the lower one."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "items": [
+      [
+       0,
+       1,
+       "cat"
+      ],
+      [
+       0,
+       0,
+       "dog"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed the aside in brackets; visual tool now shows the cat above the dog."
+ },
+ {
+  "id": 1571,
+  "set": {
+   "concrete": [
+    "Put 2 cards in a row: square, circle.",
+    "Palms down: the left hand makes an L.",
+    "Stand behind the row. Find which side of the square the circle is on."
+   ],
+   "visual": [
+    "Draw an arrow from the square to the circle.",
+    "Check which way the arrow points."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave the You Do answer; removed the aside in brackets."
+ },
+ {
+  "id": 1572,
+  "set": {
+   "concrete": [
+    "Build the tower with real cubes, 1 clue at a time.",
+    "Put each color where its clue says.",
+    "Check every clue at the end."
+   ],
+   "visual": [
+    "Draw 4 boxes in a column.",
+    "Read 1 clue at a time.",
+    "Write the color letter in its box."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the visual tool gave the full You Do answer."
+ },
+ {
+  "id": 1573,
+  "set": {
+   "concrete": [
+    "Put 2 cards in a row: apple, banana.",
+    "Palms down: the left hand makes an L.",
+    "Stand behind the row. Find which side of the banana the apple is on."
+   ],
+   "visual": [
+    "Draw an arrow from the banana to the apple.",
+    "Check which way the arrow points."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit steps gave the answer; removed the aside in brackets."
+ },
+ {
+  "id": 1574,
+  "set": {
+   "concrete": [
+    "Put 3 animal cards in a row: cat, bird, frog.",
+    "Put a hand on each end: the cat and the frog.",
+    "Find the one in the middle."
+   ],
+   "visual": [
+    "Circle the cat and the frog.",
+    "Point to the animal between them."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 3,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "cat"
+      ],
+      [
+       1,
+       0,
+       "bird"
+      ],
+      [
+       2,
+       0,
+       "frog"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Gave the You Do answer; visual tool now shows the row."
+ },
+ {
+  "id": 1575,
+  "set": {
+   "concrete": [
+    "Put a counter under a desk. It is the cat.",
+    "Check if it is lower than the desk top.",
+    "Behind would be at the back of the desk."
+   ],
+   "concrete_tool": [
+    {
+     "k": "position",
+     "obj": "cat"
+    }
+   ],
+   "visual": [
+    "Draw a line along the table top.",
+    "Point to the cat. Find if it is under the line."
+   ],
+   "visual_tool": [
+    {
+     "k": "position",
+     "obj": "cat"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the You Do answer; tools showed a teddy, not the cat."
+ },
+ {
+  "id": 1576,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "size": 3,
+     "items": [
+      [
+       1,
+       1,
+       "car"
+      ],
+      [
+       0,
+       2,
+       "star"
+      ]
+     ],
+     "char": "circle",
+     "start": [
+      1,
+      1
+     ],
+     "mode": "arrows"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "size": 3,
+     "items": [
+      [
+       1,
+       1,
+       "car"
+      ],
+      [
+       0,
+       2,
+       "star"
+      ]
+     ],
+     "char": "circle",
+     "start": [
+      1,
+      1
+     ],
+     "mode": "arrows"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Concrete tool put the circle on the answer square; visual tool used a ball from a corner."
+ },
+ {
+  "id": 1577,
+  "set": {
+   "concrete": [
+    "Put 5 shape cards in a row: triangle, circle, square, star, heart.",
+    "Cover every shape not to the right of the circle.",
+    "Cover every shape not to the left of the star.",
+    "Point to the shape that is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 5,
+     "rows": 1,
+     "items": [
+      [
+       0,
+       0,
+       "triangle"
+      ],
+      [
+       1,
+       0,
+       "circle"
+      ],
+      [
+       2,
+       0,
+       "square"
+      ],
+      [
+       3,
+       0,
+       "star"
+      ],
+      [
+       4,
+       0,
+       "heart"
+      ]
+     ],
+     "char": "none"
+    }
+   ],
+   "visual": [
+    "Draw an arrow right from the circle and an arrow left from the star.",
+    "Point to the shape where the arrows meet."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the You Do answer; concrete tool left out the heart."
+ },
+ {
+  "id": 1578,
+  "set": {
+   "concrete": [
+    "Put a book, a ball and a can in a row.",
+    "Put a hand on each end.",
+    "Say the 2 things your hands touch."
+   ],
+   "visual": [
+    "Circle the 2 things at the ends.",
+    "The ball is in the middle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1583,
+  "set": {
+   "visual": [
+    "Point to the line on the slide.",
+    "Run a finger along it: up and down.",
+    "Up and down is vertical."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Visual now uses the slide line; removed asides in brackets."
+ },
+ {
+  "id": 1586,
+  "set": {
+   "concrete": [
+    "Give a paper oval.",
+    "Fold it on the line, straight up and down.",
+    "The halves land on top of each other: yes."
+   ],
+   "visual": [
+    "Point to the red dashed line on the oval.",
+    "Look at each side of the line. They are the same, like a mirror."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the dashed line; point to it; fixed plural wording for one shape."
+ },
+ {
+  "id": 1587,
+  "set": {
+   "concrete": [
+    "Give paper cut-outs of A, B and C: a right triangle, a cross and a triangle.",
+    "Fold each one straight up and down, in the middle.",
+    "B and C: the halves match. A: they do not."
+   ],
+   "visual": [
+    "Draw a dashed line down the middle of each shape.",
+    "Check if both sides match, like a mirror."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Concrete left out the cross and called a triangle B; slide has 3 shapes, not one picture."
+ },
+ {
+  "id": 1589,
+  "set": {
+   "visual": [
+    "Dot the middle of the top and the middle of the bottom.",
+    "Join the dots with a ruler.",
+    "Check: the same space on each side."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question changed to a plain statement."
+ },
+ {
+  "id": 1592,
+  "set": {
+   "concrete": [
+    "Give paper cut-outs: rectangle, circle, right triangle, square, triangle, pentagon.",
+    "Fold each one straight up and down, in the middle.",
+    "Color the box if the halves land on top of each other."
+   ],
+   "visual": [
+    "Draw a dashed line down the middle of each shape.",
+    "Check if both sides match, like a mirror."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answer; slide has 6 shapes, not one picture."
+ },
+ {
+  "id": 1593,
+  "set": {
+   "visual": [
+    "Dot the middle of the top and the middle of the bottom.",
+    "Join the dots with a ruler.",
+    "Check: the same space on each side."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question changed to a plain statement."
+ },
+ {
+  "id": 1594,
+  "set": {
+   "visual": [
+    "Dot the middle of the top and the middle of the bottom.",
+    "Join the dots with a ruler.",
+    "Check: the same space on each side."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question changed to a plain statement."
+ },
+ {
+  "id": 1595,
+  "set": {
+   "concrete": [
+    "Cut out the 6 shapes.",
+    "Fold each one on Jo's line.",
+    "Color the box if the halves match."
+   ],
+   "visual": [
+    "Point to each red dashed line.",
+    "Check if the line is in the middle of the shape.",
+    "Check if the 2 halves match."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answer in brackets."
+ },
+ {
+  "id": 1596,
+  "set": {
+   "visual": [
+    "Count the squares from the line to each vertex.",
+    "Dot the same count on the other side.",
+    "Join the dots. Count the sides and the vertices."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1597,
+  "set": {
+   "visual": [
+    "Dot the middle of the top and the middle of the bottom.",
+    "Join the dots with a ruler.",
+    "Check: the same space on each side."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question changed to a plain statement."
+ },
+ {
+  "id": 1598,
+  "set": {
+   "visual": [
+    "Count the squares from the line to each vertex.",
+    "Dot the same count on the other side.",
+    "Join the dots. Count the sides and the vertices."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1599,
+  "set": {
+   "visual": [
+    "Count the squares from the line to each vertex.",
+    "Dot the same count on the other side.",
+    "Join the dots. Count the sides and the vertices."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1601,
+  "set": {
+   "concrete": [
+    "Give a paper right triangle.",
+    "Fold it straight up and down, in the middle.",
+    "Check if the halves land on top of each other."
+   ],
+   "visual": [
+    "Draw a dashed line straight down the middle of the triangle.",
+    "Check if both sides match, like a mirror."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answer; question changed to a statement."
+ },
+ {
+  "id": 1615,
+  "set": {
+   "concrete": [
+    "Put out play coins of 50 dh, one at a time.",
+    "Count in 50s until you reach 100.",
+    "Count the coins."
+   ],
+   "visual": [
+    "Draw a bar of 100.",
+    "Split it into parts of 50.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1616,
+  "set": {
+   "concrete": [
+    "Lay 2 ten rods.",
+    "Add rods until there are 10 rods: 100.",
+    "Count the rods you added."
+   ],
+   "visual": [
+    "Draw a part-whole model: whole 100, part 20.",
+    "Find the bond to 10 for 2.",
+    "Use it to find the other part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1617,
+  "set": {
+   "concrete": [
+    "Put 45 dh in play coins on the table.",
+    "Add 1 dh coins up to 50.",
+    "Add 10 dh coins up to 100.",
+    "Count what you added."
+   ],
+   "visual": [
+    "Shade 45 squares on a 100 square.",
+    "Count the empty squares to 50.",
+    "Count the empty rows of 10 to 100. Add the 2 counts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1618,
+  "set": {
+   "concrete": [
+    "Start with a 50 dh coin.",
+    "Find 2 coins that make 50 more.",
+    "Count on to check: 100."
+   ],
+   "visual": [
+    "Draw a bar of 100: half is 50.",
+    "Split the other half into 2 equal parts.",
+    "Draw a coin for each part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1619,
+  "set": {
+   "concrete": [
+    "Put 58 dh in play coins on the table.",
+    "Add 1 dh coins up to 60.",
+    "Add 10 dh coins up to 100.",
+    "Count what you added."
+   ],
+   "visual": [
+    "Shade 58 squares on a 100 square.",
+    "Count the empty squares to 60.",
+    "Count the empty rows of 10 to 100. Add the 2 counts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit steps gave the answer."
+ },
+ {
+  "id": 1620,
+  "set": {
+   "concrete": [
+    "Lay the play coins in a row, greatest first.",
+    "Touch each coin and count on its value.",
+    "Circle the total you reach."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Jump the value of each coin, from 25."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1621,
+  "set": {
+   "concrete": [
+    "Build each set with play coins.",
+    "Count each set on.",
+    "Find the set that makes 100 dh."
+   ],
+   "visual": [
+    "Draw a bar of 100 for each set.",
+    "Fill each bar with the coins in that set.",
+    "Find the bar that is full."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1622,
+  "set": {
+   "concrete": [
+    "Put 64 dh in play coins on the table.",
+    "Add 1 dh coins up to 70.",
+    "Add 10 dh coins up to 100.",
+    "Count what you added."
+   ],
+   "visual": [
+    "Shade 64 squares on a 100 square.",
+    "Count the empty squares to 70.",
+    "Count the empty rows of 10 to 100. Add the 2 counts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 1623,
+  "set": {
+   "concrete": [
+    "Put 57 dh of play coins out.",
+    "Add coins to make 100 dh. That is QR 1.",
+    "Add a QR 1 bill for the second ball.",
+    "Count what you added."
+   ],
+   "visual": [
+    "Draw 2 bars of 100 dh, one for each ball.",
+    "Shade 57 in the first bar. Find the empty part.",
+    "The second bar is all empty. Add the 2 empty parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the You Do answer; removed asides in brackets."
+ }
+]

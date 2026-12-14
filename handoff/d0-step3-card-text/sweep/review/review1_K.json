@@ -1,0 +1,331 @@
+[
+ {
+  "id": 0,
+  "slug": "k-use-a-number-line-to-20",
+  "slide": 10,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "line is already numbered 0 to 4 with 4 jumps drawn",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'the arrow's place' is hard for ELL; say 'Stop under the arrow: 6.'"
+  },
+  "problem": "The slide line already shows 0 to 4 and four jumps, so 'Write a number on every mark from 0' repeats what is printed and ignores the jumps.",
+  "suggested": {
+   "visual": [
+    "Point to the line on the slide: 0 to 10.",
+    "Point to 4. Count on to the arrow: 5, 6.",
+    "The arrow points to 6."
+   ]
+  }
+ },
+ {
+  "id": 1,
+  "slug": "k-recognise-and-name-2d-shapes",
+  "slide": 14,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 2,
+  "slug": "k-add-by-counting-on-within-20",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "2 counters are already crossed out; nothing to cover",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The slide ten frame already has 2 of the 5 counters crossed out, so 'Cover 2' does not match what the picture shows or the slide's words (cross out).",
+  "suggested": {
+   "visual": [
+    "Point to the 5 counters on the slide.",
+    "Point to the 2 with a cross. They are gone.",
+    "Count the counters with no cross: 3."
+   ]
+  },
+  "neighbor_issue": "Box 3 card says 'Look at the ten frame with 7 dots' but box 3 shows only 7 + [ ] = 10, no ten frame (would be a fail for that card)."
+ },
+ {
+  "id": 3,
+  "slug": "k-tens-to-100",
+  "slide": 23,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "say which squares (red ones)"
+  },
+  "problem": "'Count the squares: 10' is unclear because both the yellow ten and the red ones are drawn as 10 squares.",
+  "suggested": {
+   "visual": [
+    "Point to the yellow ten and the 10 red ones on the slide. Or draw them.",
+    "Count the red squares: 10. Same length as the ten."
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "slug": "k-count-on-from-any-number",
+  "slide": 10,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "name red and yellow, as the Concrete steps do"
+  },
+  "problem": "The slide shows 7 counters (4 red, 3 yellow), so 'the 4 counters' and '1 more' should name the colors.",
+  "suggested": {
+   "visual": [
+    "Point to the 4 red counters on the slide. Say 4.",
+    "Point to 1 yellow counter at a time: 5, 6, 7."
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "slug": "k-find-a-half-of-an-object-or-a-shape",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "3 towers = 57 cubes; use 1 tower of 20 and take 1 off each time",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Jump back 1 box' is confusing: the finger moves right along the track"
+  },
+  "problem": "Track 20, 19, 18, empty box is on the slide (cut off in the PNG, confirmed in the slide source), but Concrete builds 3 towers of 20, 19 and 18 (57 cubes, over the 30 limit) and 'Jump back' moves right on this track.",
+  "suggested": {
+   "concrete": [
+    "Build 1 tower of 20 cubes, or use a bead string.",
+    "Take 1 off. Say the number: 19. Do it again: 18.",
+    "Take 1 more off: 17."
+   ],
+   "visual": [
+    "Point to the track on the slide: 20, 19, 18.",
+    "Move 1 box each time. Each number is 1 less.",
+    "The empty box is 17."
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "slug": "k-order-numbers-to-20",
+  "slide": 8,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "46 loose counters; use ten sticks plus loose cubes",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Ring' -> 'Circle'"
+  },
+  "problem": "Visual matches the slide's 10 to 20 line, but 'Ring' should be 'Circle' (US, and the slide's word), and Concrete builds 13, 18 and 15 with 46 loose counters (over about 30).",
+  "suggested": {
+   "concrete": [
+    "Build each number with cubes: 1 stick of 10 and loose cubes.",
+    "All have 1 ten stick. Compare the loose cubes: 3, 8, 5.",
+    "Put them in order, greatest first: 18, 15, 13."
+   ],
+   "visual": [
+    "Circle 13, 18, 15 on the slide's number line.",
+    "Read right to left: greatest first."
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "slug": "k-make-equal-groups-sharing",
+  "slide": 20,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "no counters on the slide to cross off (only 4 empty circles)",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The slide shows only 4 empty circles; there are no counters on it to cross off, so step 2 and 3 name something the picture does not show.",
+  "suggested": {
+   "visual": [
+    "Point to the 4 circles on the slide. They are the groups.",
+    "Draw 1 dot in each circle. Do it again.",
+    "Stop at 8 dots. Count 1 circle: 2."
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "slug": "k-make-arrays",
+  "slide": 10,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 9,
+  "slug": "k-compare-numbers-to-20",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": "",
+  "neighbor_issue": "Box 2 card uses 'Ring each circle, square unit': change 'Ring' to 'Circle'. (Box 4 line 10 to 20 with arrow on 16 confirmed in slide source; it is cut off in the PNG.)"
+ },
+ {
+  "id": 10,
+  "slug": "k-the-number-line-to-20",
+  "slide": 19,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": "",
+  "neighbor_issue": "Second card on the slide (17 to 20) says 'Touch each mark from 17' then 'Count back and write': counting from 17 is counting on. Suggest 'Count on and write on the mark: 18, 19.'"
+ },
+ {
+  "id": 11,
+  "slug": "k-subtraction-counting-back",
+  "slide": 12,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "8 is already circled on the slide",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "point, do not circle",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The slide's number line (4 to 9) already has 8 circled, so 'Circle 8' should be a pointing step.",
+  "suggested": {
+   "visual": [
+    "Point to the circled 8 on the slide's number line.",
+    "Jump your finger back 3: land on 7, 6, 5.",
+    "Tiny counted 8 as a jump: False."
+   ]
+  }
+ },
+ {
+  "id": 12,
+  "slug": "k-before-and-after",
+  "slide": 18,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "no moon in the picture, only a sun",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Hold it next to the right card': 'it' is unclear"
+  },
+  "problem": "The picture has a sun and a light sky but no moon, so 'Point to the sun or the moon' offers something not shown; Concrete 'Hold it next to the right card' has no clear 'it'.",
+  "suggested": {
+   "concrete": [
+    "Hold up a sun card (morning), a half sun (afternoon) and a moon card (evening).",
+    "Act out: eat breakfast.",
+    "Point to the right card: morning."
+   ],
+   "visual": [
+    "Look at the sky in the picture: light or dark?",
+    "Point to the sun in the picture. It is morning."
+   ]
+  }
+ },
+ {
+  "id": 13,
+  "slug": "k-sort-3-d-shapes",
+  "slide": 19,
+  "verdict": "minor",
+  "checks": {
+   "math": "pyramid and box have no round face",
+   "picture": "only B has a round face",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Concrete matches the slide (pyramid, cone hat, box), but Visual 'Trace the round face of each object' is wrong for A and C, which have no round face.",
+  "suggested": {
+   "visual": [
+    "Point to each object on the slide.",
+    "Trace the bottom face with a finger.",
+    "Only B has a round face and a point: a cone."
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "slug": "k-estimate-on-a-number-line-to-20",
+  "slide": 21,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

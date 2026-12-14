@@ -1,0 +1,3304 @@
+[
+ {
+  "fid": 200,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5
+    }
+   ],
+   "visual": [
+    "Draw a ten frame for each card.",
+    "Draw the dots.",
+    "Circle the cards with a full frame."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Each tool loaded a whole card, so it showed whether that card fills the frame; a visual line had two actions."
+ },
+ {
+  "fid": 201,
+  "set": {
+   "concrete": [
+    "Put 3 counters on a ten frame.",
+    "Fill the empty squares.",
+    "Count the counters you added."
+   ],
+   "visual": [
+    "Draw a part-whole model: 10 on top, 3 and ? below.",
+    "Draw a ten frame with 3 dots.",
+    "Count the empty squares."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both lists stated the answer 7."
+ },
+ {
+  "fid": 202,
+  "set": {
+   "concrete": [
+    "Lay cubes along a ten rod.",
+    "Stop when they are the same length.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Point to the rod on the slide.",
+    "Point to the red cubes beside it.",
+    "Count the red cubes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists stated the answer 10 ones."
+ },
+ {
+  "fid": 203,
+  "set": {
+   "concrete": [
+    "Lay 6 rods: 60.",
+    "Add 1 rod at a time.",
+    "Count in 10s after each one."
+   ],
+   "visual": [
+    "Shade the 10s column on a hundred chart.",
+    "Read down: 60, 70, 80.",
+    "Read the next two numbers."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "Both lists counted on to the answers 90 and 100."
+ },
+ {
+  "fid": 204,
+  "set": {
+   "visual": [
+    "Draw 10 sticks.",
+    "Circle 6 sticks: 60.",
+    "Count the other sticks in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 205,
+  "set": {
+   "concrete": [
+    "Lay out 10 rods for 100.",
+    "Take away the rods you know: 1 rod for 10.",
+    "Count the rods left in 10s.",
+    "Do the same for 40 and for 20."
+   ],
+   "visual": [
+    "Draw 10 sticks for each one.",
+    "Cross out the sticks you know.",
+    "Count the rest in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two or three actions each."
+ },
+ {
+  "fid": 206,
+  "set": {
+   "concrete": [
+    "Build 6 + 40: 6 cubes and 4 rods.",
+    "Count them.",
+    "Build 60 + 40: 6 rods and 4 rods.",
+    "Count them."
+   ],
+   "visual": [
+    "Draw 6 dots and 4 sticks.",
+    "Count the sticks in 10s, then the dots in 1s.",
+    "Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 208,
+  "set": {
+   "concrete": [
+    "Lay out 2 rods and 8 rods.",
+    "Count all the rods.",
+    "Count all the rods again in 10s."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Saying 10 rods gave the answer to 2 + 8."
+ },
+ {
+  "fid": 210,
+  "set": {
+   "visual": [
+    "Draw sticks for each one. 1 stick is 10.",
+    "Count the sticks.",
+    "10 sticks is 100. Circle True or False."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 211,
+  "set": {
+   "visual": [
+    "Draw 10 sticks.",
+    "Circle 1 stick: 10 and 90.",
+    "Draw 10 sticks 3 more times.",
+    "Circle 2, then 3, then 4 sticks."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two or three actions each."
+ },
+ {
+  "fid": 213,
+  "set": {
+   "visual": [
+    "Draw 10 sticks.",
+    "Circle 8 sticks: 80.",
+    "Count the other sticks in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 215,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ],
+   "concrete": [
+    "Build 30 + 7: 3 rods and 7 cubes.",
+    "Build 100 with 10 rods.",
+    "Take 3 rods away for 30.",
+    "Count the rods left in 10s."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual steps draw 10 sticks for 100 but the tool loaded 37; a concrete line had two actions."
+ },
+ {
+  "fid": 216,
+  "set": {
+   "concrete": [
+    "Put out play coins: 10 dh, 5 dh, 1 dh.",
+    "Start with the biggest: 10.",
+    "Count on 5, then 1."
+   ],
+   "visual": [
+    "Point to the 3 coins on the slide: 10 dh, 5 dh, 1 dh.",
+    "Start at 10.",
+    "Count on 5, then 1."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists counted on to the answer 16."
+ },
+ {
+  "fid": 217,
+  "set": {
+   "concrete": [
+    "Put out a QR 5 bill and a QR 2 bill.",
+    "Start at 5.",
+    "Count on 2."
+   ],
+   "visual": [
+    "Point to the QR 5 bill and the QR 2 bill on the slide.",
+    "Start at 5.",
+    "Count on 2."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists counted on to the answer 7."
+ },
+ {
+  "fid": 218,
+  "set": {
+   "concrete": [
+    "Put out a 10 dh coin and a 25 dh coin.",
+    "Make 25 dh with 10 dh and 5 dh coins.",
+    "Circle the coin that is worth more."
+   ],
+   "visual": [
+    "Draw 2 bars: 10 and 25.",
+    "Circle the coin with the longer bar."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "math"
+  ],
+  "why": "Both lists said 25 is worth more, and 25 cannot be made with 10 dh coins only."
+ },
+ {
+  "fid": 219,
+  "set": {
+   "concrete": [
+    "Put out QR 9 in play bills.",
+    "Pick 2 things.",
+    "Pay for them.",
+    "If it costs more than QR 9, try again."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 220,
+  "set": {
+   "concrete": [
+    "Put out play money: QR 3 and QR 4.",
+    "Start at 4.",
+    "Count on 3."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 221,
+  "set": {
+   "concrete": [
+    "Put out play coins: 25 dh, 10 dh and 5 dh.",
+    "Start with 25.",
+    "Count on 10, then 5."
+   ],
+   "visual": [
+    "Point to the 3 coins on the slide.",
+    "Start at 25.",
+    "Count on 10, then 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 222,
+  "set": {
+   "concrete": [
+    "Give Ali a QR 10 bill and a QR 5 bill.",
+    "Give Lina a QR 5 bill and 4 QR 2 bills.",
+    "Count each.",
+    "Count on from the smaller to the bigger."
+   ],
+   "visual": [
+    "Point to Ali's bills and Lina's bills on the slide.",
+    "Draw 2 bars, one for each.",
+    "Find the gap."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 223,
+  "set": {
+   "concrete": [
+    "Put out 50 dh: 4 coins of 10 dh and 2 coins of 5 dh.",
+    "Pay 20 dh.",
+    "Pay 15 dh.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a bar of 50.",
+    "Mark 20 and 15.",
+    "Find the rest."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 224,
+  "set": {
+   "concrete": [
+    "Put out play money: QR 4 and QR 5.",
+    "Start at 5.",
+    "Count on 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 227,
+  "set": {
+   "concrete": [
+    "Build 25: 2 rods and 5 cubes.",
+    "Build 13: 1 rod and 3 cubes.",
+    "Add the cubes.",
+    "Add the rods."
+   ],
+   "visual": [
+    "Draw 25 and 13 as sticks and dots.",
+    "Count the dots, then the sticks.",
+    "Write each under its column."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 228,
+  "set": {
+   "concrete": [
+    "Put out play money: QR 6 and QR 3.",
+    "Start at 6.",
+    "Count on 3."
+   ],
+   "visual": [
+    "Draw a bar: 6 and 3.",
+    "Count the whole bar.",
+    "Circle that total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 229,
+  "set": {
+   "visual": [
+    "Point to the 2 coins of 25 dh on the slide.",
+    "Draw 2 bars of 25.",
+    "Find the whole.",
+    "Circle True or False."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had three actions."
+ },
+ {
+  "fid": 230,
+  "set": {
+   "concrete": [
+    "Put out QR 10 in play bills.",
+    "Pick 3 things.",
+    "Pay for them.",
+    "If it costs more than QR 10, try again."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 231,
+  "set": {
+   "concrete": [
+    "Hold up a play coin like the one on the slide.",
+    "Point to the number on it.",
+    "Circle that value."
+   ],
+   "visual": [
+    "Point to the coin on the slide.",
+    "Read the number on it.",
+    "Circle that value."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists said the value to circle, 25."
+ },
+ {
+  "fid": 232,
+  "set": {
+   "concrete": [
+    "Put out play coins: 10 dh, 10 dh, 5 dh, 1 dh.",
+    "Start with 10.",
+    "Add one coin at a time.",
+    "Count on each time."
+   ],
+   "visual": [
+    "Draw a number line 0 to 30.",
+    "Jump the value of each coin: 10, 10, 5, 1.",
+    "Read the number you land on."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps counted on to 26 and the number line ended at 26."
+ },
+ {
+  "fid": 233,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 5 cubes: 5, 10, 15.",
+    "Make 1 more tower of 5.",
+    "Count on 5 more."
+   ],
+   "visual": [
+    "Point to 5, 10, 15 on the track on the slide.",
+    "Count on 5 more.",
+    "Write it in the empty box."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The concrete steps counted to the answer 20."
+ },
+ {
+  "fid": 234,
+  "set": {
+   "concrete": [
+    "Put out play coins like the slide, biggest on the left.",
+    "Take the biggest coin that fits.",
+    "Add the next coin that fits.",
+    "Count on until you reach 15."
+   ],
+   "visual": [
+    "Draw a number line 0 to 15.",
+    "Jump the value of each coin you pick.",
+    "Stop when you land on 15."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two or three actions each."
+ },
+ {
+  "fid": 235,
+  "set": {
+   "concrete": [
+    "Put out play bills like the slide, biggest on the left.",
+    "Take the biggest bill that fits.",
+    "Add the next bill that fits.",
+    "Count on until you reach 6."
+   ],
+   "visual": [
+    "Draw a number line 0 to 6.",
+    "Jump the value of each bill you pick.",
+    "Stop when you land on 6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two or three actions each."
+ },
+ {
+  "fid": 236,
+  "set": {
+   "concrete": [
+    "Put out play coins like the slide, biggest on the left.",
+    "Take the biggest coin that fits.",
+    "Add the next coin that fits.",
+    "Count on until you reach 50."
+   ],
+   "visual": [
+    "Draw a number line 0 to 50.",
+    "Jump the value of each coin you pick.",
+    "Stop when you land on 50."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two or three actions each."
+ },
+ {
+  "fid": 237,
+  "set": {
+   "visual": [
+    "Point to set A, B and C on the slide.",
+    "Draw a bar for each set.",
+    "Circle every set that makes 75."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 238,
+  "set": {
+   "concrete": [
+    "Put out play coins: 50 dh, 25 dh, 10 dh, 5 dh, biggest on the left.",
+    "Take the biggest coin that fits.",
+    "Add the next coin that fits.",
+    "Count on until you reach 60."
+   ],
+   "visual": [
+    "Draw a number line 0 to 60.",
+    "Jump the value of each coin you pick.",
+    "Stop when you land on 60."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two or three actions each."
+ },
+ {
+  "fid": 239,
+  "set": {
+   "visual": [
+    "Point to each coin and say its value.",
+    "Touch the 25 dh coin first.",
+    "Touch more coins and count on.",
+    "Stop at 35."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 240,
+  "set": {
+   "concrete": [
+    "Put out play coins: 2 of 10 dh and 4 of 5 dh.",
+    "Make 20 dh one way.",
+    "Count on to check.",
+    "Make 20 dh another way."
+   ],
+   "visual": [
+    "Point to the coins on the slide.",
+    "Draw 2 number lines 0 to 20.",
+    "Jump one way on each line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 241,
+  "set": {
+   "concrete": [
+    "Put out play coins: 25 dh, 5 dh, 1 dh.",
+    "Start at 25.",
+    "Count on 5, then 1."
+   ],
+   "visual": [
+    "Draw a number line 0 to 35.",
+    "Jump 25, then 5, then 1.",
+    "Circle True or False."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 242,
+  "set": {
+   "concrete": [
+    "Give Sara play bills: QR 10 and QR 5.",
+    "Count them.",
+    "Add bills until you reach 20."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 244,
+  "set": {
+   "concrete": [
+    "Put a rod on each 10 dh coin.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Jump 10, 10, 10 on a number line.",
+    "Read the number you land on."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists stated the answer 30."
+ },
+ {
+  "fid": 245,
+  "set": {
+   "visual": [
+    "Mark 56 and 65 on a number line.",
+    "Circle the number that is further along."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual list said 65 is further along."
+ },
+ {
+  "fid": 246,
+  "set": {
+   "concrete": [
+    "Hold a play QR 5 bill and a play 5 dh coin.",
+    "Point to the bill.",
+    "Read the letters on it.",
+    "Circle the amount on the slide with the same letters."
+   ],
+   "visual": [
+    "Draw a rectangle for a bill and a circle for a coin.",
+    "Copy the letters from a play bill onto the rectangle.",
+    "Circle the amount on the slide with those letters."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists said the bill is riyals and wrote QR on it, which is the answer."
+ },
+ {
+  "fid": 247,
+  "set": {
+   "concrete": [
+    "Put 2 coins of 10 dh in tray A and 2 coins of 5 dh in tray B.",
+    "Count each tray, biggest first.",
+    "Build each amount as a cube tower.",
+    "Find the taller tower."
+   ],
+   "visual": [
+    "Point to set A and set B on the slide.",
+    "Draw a bar for each amount.",
+    "Circle the longer one."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 248,
+  "set": {
+   "concrete": [
+    "Put a play QR 5 bill in tray A and a QR 10 bill in tray B.",
+    "Build each amount with cubes, 1 cube for each riyal.",
+    "Stand the towers side by side.",
+    "Find the shorter tower."
+   ],
+   "visual": [
+    "Point to bill A and bill B on the slide.",
+    "Draw a bar for each.",
+    "Circle the shorter one."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 250,
+  "set": {
+   "concrete": [
+    "Put Ali's coins in a tray: 25 dh, 25 dh, 10 dh.",
+    "Put Sara's coins in a tray: 50 dh, 5 dh.",
+    "Count each tray, biggest first.",
+    "Build each amount with rods and cubes to find the difference."
+   ],
+   "visual": [
+    "Draw a bar for Ali and a bar for Sara.",
+    "Circle the longer bar.",
+    "Find the gap."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 252,
+  "set": {
+   "visual": [
+    "Mark 35 and 53 on a number line.",
+    "Find the number that comes first.",
+    "Write <, > or =."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual list said 35 is less."
+ },
+ {
+  "fid": 253,
+  "set": {
+   "concrete": [
+    "Put 25 dh and 25 dh in tray A.",
+    "Put 50 dh in tray B.",
+    "Count each tray.",
+    "Build each amount with rods and cubes side by side."
+   ],
+   "visual": [
+    "Point to set A and set B on the slide.",
+    "Draw a bar for each.",
+    "Compare the bars.",
+    "Write <, > or =."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two or three actions."
+ },
+ {
+  "fid": 255,
+  "set": {
+   "concrete": [
+    "Put 4 coins of 5 dh in tray A.",
+    "Put 25 dh and 10 dh in tray B.",
+    "Count each tray, biggest first.",
+    "Build each amount with rods and cubes side by side."
+   ],
+   "visual": [
+    "Point to set A and set B on the slide.",
+    "Draw a bar for each.",
+    "The longer bar is more money.",
+    "Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two or three actions."
+ },
+ {
+  "fid": 256,
+  "set": {
+   "visual": [
+    "Draw 3 rods for Sara's 30 dh.",
+    "Draw 3 hundred squares for Ali's QR 3.",
+    "Circle the one who has more."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual list said 300 dh is more than 30 dh, which names the answer."
+ },
+ {
+  "fid": 257,
+  "set": {
+   "concrete": [
+    "Make a train of centimeter cubes as long as the crayon on the slide.",
+    "Line its end up with 0 on a ruler.",
+    "Read the number at the other end."
+   ],
+   "visual": [
+    "Point to the crayon on the ruler on the slide.",
+    "Put a finger where it starts.",
+    "Put a finger where it ends.",
+    "Read the number under each finger."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists stated the start and end numbers that are the answer."
+ },
+ {
+  "fid": 258,
+  "set": {
+   "concrete": [
+    "Make towers of 9 cubes and 6 cubes.",
+    "Stand them side by side.",
+    "Find the taller tower.",
+    "Write <, > or =."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The concrete list stated 9 > 6."
+ },
+ {
+  "fid": 259,
+  "set": {
+   "concrete": [
+    "Build a cube tower as tall as the bottle on the slide.",
+    "Build a cube tower as tall as the plant.",
+    "Stand them on one table.",
+    "Point to the higher top."
+   ],
+   "visual": [
+    "Point to the base line on the slide.",
+    "Point to the top of A and the top of B.",
+    "Circle the taller one."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Giving the plant 5 cubes and the bottle 3 decided the answer; lines had two actions."
+ },
+ {
+  "fid": 261,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 6 rods each: 60 and 60.",
+    "Stand them side by side.",
+    "Compare the tops."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 263,
+  "set": {
+   "concrete": [
+    "Make a train of 11 centimeter cubes for A.",
+    "Make a train of 7 centimeter cubes for B.",
+    "Line them up on a ruler from 0.",
+    "Compare the ends."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 267,
+  "set": {
+   "concrete": [
+    "Make a train of 9 centimeter cubes for A.",
+    "Make a train of 6 centimeter cubes for B.",
+    "Line them up on a ruler from 0.",
+    "Compare the ends."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 269,
+  "set": {
+   "concrete": [
+    "Make cube towers of 8, 12, 10 and 21.",
+    "Stand a 10 tower next to each.",
+    "Keep the towers that go past 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      8,
+      12,
+      10,
+      21
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line 0 to 25.",
+    "Mark 8, 10, 12 and 21.",
+    "Circle the numbers past 10."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The measure tool stops at 15, so the 21 train showed as 15; a visual line had two actions."
+ },
+ {
+  "fid": 270,
+  "set": {
+   "concrete": [
+    "Show 10 cm on a ruler: a short strip.",
+    "Lay 1 meter stick on the floor.",
+    "Move it along 8 times: 8 m.",
+    "Compare 8 m with the 10 cm strip."
+   ],
+   "visual": [
+    "Draw a bar for 10 cm.",
+    "Draw a bar for 1 m: as long as 10 of the 10 cm bars.",
+    "Compare the 2 bars."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps said 8 m is much longer, which is the answer word."
+ },
+ {
+  "fid": 272,
+  "set": {
+   "visual": [
+    "Mark 4 and 7 on a number track.",
+    "Circle the number that comes later."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual list said 7 is bigger."
+ },
+ {
+  "fid": 273,
+  "set": {
+   "concrete": [
+    "Put 5 counters on a ten frame.",
+    "Add 3 more counters.",
+    "Count on from 5."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 5
+    }
+   ],
+   "visual": [
+    "Draw a number line 0 to 10.",
+    "Start at 5.",
+    "Jump 3 ones.",
+    "Read the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "marks": [
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists counted to 8 and the number line jump landed on 8."
+ },
+ {
+  "fid": 274,
+  "set": {
+   "concrete": [
+    "Lift a book.",
+    "Lift a pencil.",
+    "Find the one that is harder to lift.",
+    "Circle the word that tells about it."
+   ],
+   "visual": [
+    "Draw a balance: a teddy on the low pan, a leaf on the high pan.",
+    "Point to the side that is harder to lift.",
+    "Circle the word for that side."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists named heavy as the word for harder to lift."
+ },
+ {
+  "fid": 275,
+  "set": {
+   "concrete": [
+    "Hold the melon in one hand and the spoon in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance.",
+    "See which side goes down."
+   ],
+   "visual": [
+    "Draw an arrow down on the low pan and up on the high pan.",
+    "Write “heavier” under the low pan and “lighter” under the high pan."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists said the melon is the heavier side."
+ },
+ {
+  "fid": 276,
+  "set": {
+   "concrete": [
+    "Put a cup on one pan of a real balance.",
+    "Add cubes to the other pan until the pans are level.",
+    "Look at the scale on the slide.",
+    "Circle the words that match the cup."
+   ],
+   "visual": [
+    "Point to the cup and the apple on the scale.",
+    "Lay a ruler along the beam.",
+    "Check if the beam is flat or tilted."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists said the same mass, which is the answer."
+ },
+ {
+  "fid": 277,
+  "set": {
+   "concrete": [
+    "Build a tower of 7 cubes for the bag and 4 cubes for the book.",
+    "Stand them side by side.",
+    "Find the taller tower.",
+    "Count the extra cubes on top."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The concrete list said the bag is heavier."
+ },
+ {
+  "fid": 278,
+  "set": {
+   "concrete": [
+    "Hold the ball in one hand and the apple in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance.",
+    "See which side goes down."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 279,
+  "set": {
+   "concrete": [
+    "Hold the book in one hand and the pencil in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance.",
+    "See which side goes down."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 280,
+  "set": {
+   "concrete": [
+    "Put the car on one pan of a real balance.",
+    "Add cubes to the other pan, 1 at a time.",
+    "Stop when it is level.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 282,
+  "set": {
+   "concrete": [
+    "Hold the bottle in one hand and the pencil in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance.",
+    "See which side goes down."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 283,
+  "set": {
+   "concrete": [
+    "Hold the book in one hand and the ball in the other.",
+    "Feel which hand is pulled down.",
+    "Put them on a real balance.",
+    "See which side goes down."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 285,
+  "set": {
+   "concrete": [
+    "Build 26 and 28 with rods and cubes.",
+    "The rods are the same.",
+    "Circle the number with more cubes."
+   ],
+   "visual": [
+    "Find 26 and 28 on a number line.",
+    "Circle the one that comes later."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists said 28 is greater."
+ },
+ {
+  "fid": 286,
+  "set": {
+   "concrete": [
+    "Build 14 and 25 with rods and cubes.",
+    "Count all the cubes.",
+    "Count all the rods in 10s.",
+    "Write the tens, then the ones."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The concrete list worked out and stated 39."
+ },
+ {
+  "fid": 287,
+  "set": {
+   "concrete": [
+    "Build 40 + 5: 4 rods and 5 cubes.",
+    "Count them.",
+    "Compare the count with 45."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "b": 5,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 4 sticks and 5 dots.",
+    "Count the sticks in 10s, then the dots.",
+    "Compare the count with 45."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The lists said the count is 45 and the tool loaded 45 beside 45, which gives Yes."
+ },
+ {
+  "fid": 288,
+  "set": {
+   "concrete": [
+    "Build a cube tower for 4 + 3.",
+    "Build a cube tower for 4 + 5.",
+    "Stand them side by side.",
+    "Write <, > or =."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The concrete list stated 7 < 9."
+ },
+ {
+  "fid": 290,
+  "set": {
+   "concrete": [
+    "Make 12 + 6 with cubes.",
+    "Count them.",
+    "Make a tower of 17.",
+    "Compare the 2 towers."
+   ],
+   "visual": [
+    "Draw a bar of 17 and a bar of 12 + 6.",
+    "Compare the 2 bars."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists said the two sides do not match, which is the answer False."
+ },
+ {
+  "fid": 291,
+  "set": {
+   "concrete": [
+    "Build 38 twice with rods and cubes.",
+    "Add 12 to one.",
+    "Take 12 from the other.",
+    "Count each one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 38,
+     "b": 12,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 38,
+     "b": 12,
+     "op": "-",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Mark 38 on a number line.",
+    "Jump forward 12 from 38.",
+    "Jump back 12 from 38.",
+    "Read where each jump lands."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 60,
+     "marks": [
+      38
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps stated 50, 26 and 50 > 26, the tool loaded 50 and 26, and the jumps landed on them."
+ },
+ {
+  "fid": 293,
+  "set": {
+   "concrete": [
+    "Take 7 away from 20 counters.",
+    "Add 5 counters to 8 counters.",
+    "Count each group.",
+    "Compare the two counts."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Jump back 7 from 20.",
+    "Jump forward 5 from 8.",
+    "Compare where you land."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had three actions each and the visual lines were not actions."
+ },
+ {
+  "fid": 294,
+  "set": {
+   "concrete": [
+    "Build 30 + 4: 3 rods and 4 cubes.",
+    "Build 29 + 5: 2 rods and 9 cubes, then 5 more cubes.",
+    "Exchange 10 cubes for a rod.",
+    "Compare."
+   ],
+   "visual": [
+    "Draw sticks and dots for each side.",
+    "Circle 10 dots to make a new stick.",
+    "Compare."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 297,
+  "set": {
+   "visual": [
+    "Draw a full ten frame and 5 more dots.",
+    "Count the dots.",
+    "Compare with 16."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 298,
+  "set": {
+   "concrete": [
+    "Take 7 away from 20 counters.",
+    "Add 5 counters to 8 counters.",
+    "Count each group.",
+    "Compare the two counts."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Jump back 7 from 20.",
+    "Jump forward 5 from 8.",
+    "Compare where you land."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two or three actions each."
+ },
+ {
+  "fid": 299,
+  "set": {
+   "concrete": [
+    "Build 65 twice: 6 rods and 5 cubes each.",
+    "Add 17 to Sam's: 1 rod and 7 cubes.",
+    "Add 16 to Mo's: 1 rod and 6 cubes.",
+    "Compare what each got."
+   ],
+   "visual": [
+    "Draw 2 bars of 65.",
+    "Add a part of 17 to one and 16 to the other.",
+    "Compare the parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 300,
+  "set": {
+   "visual": [
+    "Point to the rods and cubes in the picture.",
+    "Count the rods.",
+    "Count the cubes.",
+    "Write each number in its box."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The slide has tens and ones boxes, not T and O columns; lines had two actions."
+ },
+ {
+  "fid": 301,
+  "set": {
+   "concrete": [
+    "Put a counter on 30 on a printed number track.",
+    "Count the marks from 30 to the arrow on the slide.",
+    "Move the counter that many boxes.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 305,
+  "set": {
+   "concrete": [
+    "Build 54 and 52 with rods and cubes.",
+    "Count the rods in each.",
+    "Same rods: count the cubes.",
+    "More cubes is greater."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 306,
+  "set": {
+   "concrete": [
+    "Build 60 + 7 with 6 rods and 7 cubes.",
+    "Build 87 next to it.",
+    "Build 5 tens 1 one and 2 tens 8 ones.",
+    "Compare the rods."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 308,
+  "set": {
+   "concrete": [
+    "Build 36 and 39 with rods and cubes.",
+    "Count the rods in each.",
+    "Same rods: count the cubes.",
+    "More cubes is greater."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 311,
+  "set": {
+   "concrete": [
+    "Build 27 and 23 with rods and cubes.",
+    "Count the rods in each.",
+    "Same rods: count the cubes.",
+    "More cubes is greater."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 313,
+  "set": {
+   "concrete": [
+    "Build 8 tens with rods and 9 ones with cubes.",
+    "Build 30 ones with cubes.",
+    "Exchange each 10 cubes for a rod.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw 8 tens as 8 sticks and 9 ones as 9 dots.",
+    "Draw 30 dots.",
+    "Circle groups of 10.",
+    "Count the groups."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions and the list ran over 4 lines once split."
+ },
+ {
+  "fid": 314,
+  "set": {
+   "concrete": [
+    "Put counters on 32 and 35 on a printed number track.",
+    "Point to each box between them.",
+    "Say its number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 315,
+  "set": {
+   "concrete": [
+    "Lay down 9 rods and 9 cubes.",
+    "Count the rods in 10s.",
+    "Count the cubes in 1s.",
+    "Circle the greater amount."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 316,
+  "set": {
+   "concrete": [
+    "Build 2 rods and 13 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Build 3 rods next to it.",
+    "Compare the rods and cubes."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw 2 sticks and 13 dots.",
+    "Circle 10 dots: a new stick.",
+    "Draw 3 sticks beside it.",
+    "Compare the two drawings."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "answer",
+   "steps"
+  ],
+  "why": "The tool loaded 33 beside 30, which shows the comparison and not the 2 rods and 13 cubes; lines had two actions."
+ },
+ {
+  "fid": 317,
+  "set": {
+   "concrete": [
+    "Build each side with rods and cubes.",
+    "For 50 + 7, use 5 rods and 7 cubes.",
+    "For 10 + 16, use 1 rod, then 1 rod and 6 cubes.",
+    "Count each side."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 318,
+  "set": {
+   "concrete": [
+    "Build 48 with rods and cubes.",
+    "Take some away: any number left is less.",
+    "Build 6 rods.",
+    "Count them in 10s."
+   ],
+   "visual": [
+    "Mark 48 on a number line.",
+    "Any mark to the left is less.",
+    "Mark 15.",
+    "Pick a number before it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 319,
+  "set": {
+   "visual": [
+    "Point to the 3 rods and 4 cubes in the picture.",
+    "Count the rods in 10s.",
+    "Count on the cubes.",
+    "Write the number in the box."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The slide has no T and O columns; lines had two actions."
+ },
+ {
+  "fid": 320,
+  "set": {
+   "visual": [
+    "Circle each full ten frame on the slide.",
+    "Write 10 next to it.",
+    "Count on the rest from 20."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 321,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod"
+    }
+   ],
+   "visual": [
+    "Draw a number line in 10s to 50.",
+    "Jump 10 at a time from 0 to 50.",
+    "Count the jumps."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tools loaded 5 rods and 5 jumps, which shows the answer 5."
+ },
+ {
+  "fid": 322,
+  "set": {
+   "concrete": [
+    "Build Mona: 4 rods.",
+    "Build Omar: 3 rods and 8 cubes.",
+    "Line up the rods side by side.",
+    "Fewer rods means fewer."
+   ],
+   "visual": [
+    "Count Mona's rods in 10s.",
+    "Count Omar's rods in 10s, then his cubes in 1s.",
+    "Mark both numbers on a number line.",
+    "Circle the name that is further left."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 50
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The visual list and number line gave the numbers the box asks for; a line had two actions."
+ },
+ {
+  "fid": 323,
+  "set": {
+   "concrete": [
+    "Build A: 4 rods and 5 cubes.",
+    "Build B: 5 rods and 4 cubes.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 324,
+  "set": {
+   "concrete": [
+    "Build Noor: 4 rods and 2 cubes.",
+    "Build Rami: 3 rods and 9 cubes.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ],
+   "visual": [
+    "Count Noor's beads: the 10s, then the ones.",
+    "Count Rami's beads the same way.",
+    "Mark both numbers on a number line.",
+    "Further right is more."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 50
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The visual list and number line gave the number the box asks for; a line had two actions."
+ },
+ {
+  "fid": 325,
+  "set": {
+   "concrete": [
+    "Build 16 with rods and cubes.",
+    "Build 12 with rods and cubes.",
+    "Line up the rods side by side.",
+    "Line up the cubes side by side."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 326,
+  "set": {
+   "concrete": [
+    "Build A: 1 rod.",
+    "Build B: 7 cubes.",
+    "Line up the 7 cubes next to the rod.",
+    "Find the longer one."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 327,
+  "set": {
+   "concrete": [
+    "Build A: 2 rods and 6 cubes.",
+    "Build B: 3 rods and 1 cube.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 328,
+  "set": {
+   "concrete": [
+    "Build A: 1 rod and 5 cubes.",
+    "Build B: 1 rod and 5 cubes.",
+    "Line up the rods, then the cubes, side by side.",
+    "Compare the rods, then the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 329,
+  "set": {
+   "concrete": [
+    "Build A: 5 rods and 3 cubes.",
+    "Build B: 4 rods and 7 cubes.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 330,
+  "set": {
+   "concrete": [
+    "Build A: 4 rods and 1 cube.",
+    "Build B: 3 rods and 7 cubes.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ],
+   "visual": [
+    "Count A: the 10s, then the ones.",
+    "Count B the same way.",
+    "Mark both numbers on a number line.",
+    "Further right is greater."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 50
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The slide asks how many, and the visual list and number line gave 41 and 37."
+ },
+ {
+  "fid": 331,
+  "set": {
+   "concrete": [
+    "Build Rami: 2 rods and 4 cubes.",
+    "Build Salma: 1 rod and 8 cubes.",
+    "Line up the rods side by side.",
+    "Fewer rods means fewer."
+   ],
+   "visual": [
+    "Count Rami's cookies: the bags in 10s, then the ones.",
+    "Count Salma's cookies the same way.",
+    "Mark both numbers on a number line.",
+    "Further left is fewer."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 30
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The visual list and number line gave 18 and 24, the numbers the boxes ask for."
+ },
+ {
+  "fid": 333,
+  "set": {
+   "concrete": [
+    "Build Omar: 2 rods and 9 cubes.",
+    "Build Khalid: 3 rods.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 334,
+  "set": {
+   "concrete": [
+    "Build Ali: 3 rods and 6 cubes.",
+    "Build Sara: 4 rods.",
+    "Line up the rods side by side.",
+    "More rods means more."
+   ],
+   "visual": [
+    "Count Ali's stickers: the 10s, then the ones.",
+    "Count Sara's stickers in 10s.",
+    "Mark both numbers on a number line.",
+    "Further right is more."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 50
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The visual list and number line gave 40 and 36, the numbers the boxes ask for."
+ },
+ {
+  "fid": 335,
+  "set": {
+   "concrete": [
+    "Build 2 tens 5 ones and 5 tens 2 ones with rods and cubes.",
+    "Build 4 rods.",
+    "Build 40 ones as sticks of 10 cubes.",
+    "Count the sticks of 10."
+   ],
+   "visual": [
+    "Draw 2 tens 5 ones and 5 tens 2 ones: a line for each ten, a dot for each one.",
+    "Draw 40 dots.",
+    "Circle groups of 10.",
+    "Count the groups."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 336,
+  "set": {
+   "visual": [
+    "Point to glass A and glass B.",
+    "Trace the water in each glass.",
+    "Find the one filled to the top."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 339,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The jug tool draws 3 different sized containers, so A's water looks highest and the order no longer matches the slide."
+ },
+ {
+  "fid": 341,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The jug tool draws 2 different sized cups, so the two half full cups do not look level as A = B needs."
+ },
+ {
+  "fid": 342,
+  "set": {
+   "concrete": [
+    "Pour spoonfuls of water into a cup.",
+    "Pour cupfuls of water into a bucket.",
+    "Put them in order, smallest first."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Lines had two actions; the jug tool shows 3 plain jars with water, not a spoon, cup and bucket."
+ },
+ {
+  "fid": 345,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual steps draw mugs beside a bath but the tool opened two jars of water."
+ },
+ {
+  "fid": 347,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The jug tool holds at most 3 containers, so glass D, one of the answers, was dropped."
+ },
+ {
+  "fid": 348,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The jug tool draws 3 different sized containers, so A and C do not look equal as the slide shows."
+ },
+ {
+  "fid": 349,
+  "set": {
+   "concrete": [
+    "Fill a tall glass and a wide glass to the top.",
+    "Stand them side by side.",
+    "Try each way on the slide.",
+    "Circle the way that shows which holds more."
+   ],
+   "visual": [
+    "Draw the tall glass and the wide glass.",
+    "Read the two ways on the slide.",
+    "Circle the way that shows which holds more."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both lists poured one glass into the other, which is the answer; the jug tool showed no tall and wide glass."
+ },
+ {
+  "fid": 350,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "rectangle",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "rectangle",
+      "square"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The shape tool labels each shape by name, so it showed which one is the rectangle."
+ },
+ {
+  "fid": 351,
+  "set": {
+   "visual": [
+    "Mark the side where you start.",
+    "Draw a tally mark for each side.",
+    "Count the tally marks."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 352,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere",
+      "cube",
+      "cone"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere",
+      "cube",
+      "cone"
+     ],
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The 3D tool labels each solid by name, so it showed which one is the cube."
+ },
+ {
+  "fid": 353,
+  "set": {
+   "concrete": [
+    "Take a paper rectangle.",
+    "Fold it different ways.",
+    "Find a fold that makes 2 pieces with 3 sides each.",
+    "Draw a line on that fold."
+   ],
+   "visual": [
+    "Draw a rectangle.",
+    "Draw 1 straight line.",
+    "Count the sides of each piece.",
+    "Try again until each piece has 3 sides."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 354,
+  "set": {
+   "concrete": [
+    "Hold 2 square blocks.",
+    "Join them on 1 side.",
+    "Run a finger around the outside of the new shape."
+   ],
+   "visual": [
+    "Draw 2 squares touching.",
+    "Trace around the outside.",
+    "Count the sides."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Changed round to around."
+ },
+ {
+  "fid": 355,
+  "set": {
+   "concrete": [
+    "Fold a paper square corner to corner, then the other way.",
+    "Open it.",
+    "Cut on the folds.",
+    "Count the pieces."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 356,
+  "set": {
+   "visual": [
+    "Draw the 2 quarter circles touching.",
+    "Trace around the outside.",
+    "Count the straight sides and the curves."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Split a line with two actions and changed round to around."
+ },
+ {
+  "fid": 357,
+  "set": {
+   "concrete": [
+    "Cut 2 paper squares corner to corner: 4 triangles.",
+    "Join the triangles in pairs to make 2 squares.",
+    "Push the 2 squares together.",
+    "Look at the new shape."
+   ],
+   "visual": [
+    "Point to the yellow square and the orange square.",
+    "Draw the 2 squares pushed together.",
+    "Trace around the outside.",
+    "Count the sides."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines had two actions; changed round to around."
+ },
+ {
+  "fid": 358,
+  "set": {
+   "visual": [
+    "Draw the 2 triangles touching on the long side.",
+    "Trace around the outside.",
+    "Count the sides."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Split a line with two actions and changed round to around."
+ },
+ {
+  "fid": 359,
+  "set": {
+   "concrete": [
+    "Build the same shape with real cubes.",
+    "Take it apart.",
+    "Put the cubes in a line.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 360,
+  "set": {
+   "concrete": [
+    "Cut a paper circle into 1 half and 2 fourths.",
+    "Lay the pieces on the circle: no gaps.",
+    "Trace around each piece."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Changed round to around."
+ },
+ {
+  "fid": 361,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half.",
+    "Open it.",
+    "Trace the fold.",
+    "Count the pieces: 2 halves."
+   ],
+   "visual": [
+    "Choose 1 dashed line that goes right across.",
+    "Trace it.",
+    "Color each half a different color."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 362,
+  "set": {
+   "concrete": [
+    "Lay 1 trapezoid block on half of the hexagon.",
+    "Fill the other half with 3 triangle blocks.",
+    "Trace around each block."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Changed round to around."
+ },
+ {
+  "fid": 363,
+  "set": {
+   "concrete": [
+    "Cut a paper square corner to corner: 2 triangles.",
+    "Join them one way: a square.",
+    "Join them another way.",
+    "Look at the new shape."
+   ],
+   "visual": [
+    "Trace around Tiny's shape.",
+    "Count its sides."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Split a line with two actions and changed round to around."
+ },
+ {
+  "fid": 364,
+  "set": {
+   "concrete": [
+    "Build the same shape with real cubes.",
+    "Take it apart.",
+    "Put the cubes in a line.",
+    "Count the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split a line with two actions; the slide shows 2 stacks of 2 cubes, not one tower of 4."
+ },
+ {
+  "fid": 365,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the blue cuboid.",
+    "Count the faces you can see.",
+    "Count the faces at the back.",
+    "Add them."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools loaded with every face numbered and counted, which is the answer 6; a line had two actions."
+ },
+ {
+  "fid": 366,
+  "set": {
+   "concrete": [
+    "Hold a cone and a cylinder.",
+    "Roll them.",
+    "Feel for a point.",
+    "Find the one with a point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 368,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular pyramid"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the blue bottom edges.",
+    "Count them.",
+    "Count the green side edges.",
+    "Add the two numbers."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular pyramid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools loaded with every edge numbered and counted, which is the answer; lines had two actions."
+ },
+ {
+  "fid": 369,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the teal cylinder.",
+    "Trace the top circle edge with a finger.",
+    "Trace the bottom circle edge.",
+    "Count the curved edges."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools loaded with the edges numbered and counted, which is the answer 2; a line had two actions."
+ },
+ {
+  "fid": 370,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the orange cube.",
+    "Trace the top edges, then the bottom edges.",
+    "Trace the side edges.",
+    "Count them all."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual steps spelled out 4, 4 and 4 edges, and both tools showed the edges counted, which gives 12."
+ },
+ {
+  "fid": 371,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the green cuboid.",
+    "Trace the top edges, then the bottom edges.",
+    "Trace the side edges.",
+    "Count them all."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual steps spelled out 4, 4 and 4 edges, and both tools showed the edges counted, which gives 12."
+ },
+ {
+  "fid": 372,
+  "set": {
+   "concrete": [
+    "Hold a ball. It is a sphere.",
+    "Feel all around it.",
+    "Look for a line where faces meet.",
+    "Count the edges."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the red sphere.",
+    "Trace around it with a finger.",
+    "Look for a line where faces meet.",
+    "Count the edges."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools loaded with the edge count shown, which is the answer 0; lines had two actions."
+ },
+ {
+  "fid": 373,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ]
+    }
+   ],
+   "visual": [
+    "Trace and count the edges of the purple cube.",
+    "Trace and count the edges of the pink cuboid.",
+    "Compare the two numbers."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools showed 12 and 12 edges counted, which answers Yes; lines had two actions."
+ },
+ {
+  "fid": 374,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid"
+     ],
+     "show": [
+      "faces"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the pink pyramid.",
+    "Trace the bottom edges.",
+    "Trace the edges going up to the top.",
+    "Count them all."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual steps spelled out 4 and 4 edges, and both tools showed the edges counted, which gives 8."
+ },
+ {
+  "fid": 375,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular prism"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the purple prism.",
+    "Trace the front triangle, then the back triangle.",
+    "Trace the long edges.",
+    "Count them all."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular prism"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual steps spelled out 3, 3 and 3 edges, and both tools showed the edges counted, which gives 9."
+ },
+ {
+  "fid": 376,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid",
+      "cone",
+      "cylinder",
+      "cuboid"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to A, the blue pyramid.",
+    "Trace each edge and count.",
+    "Do the same for B, C and D.",
+    "Write each number in its box."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid",
+      "cone",
+      "cylinder",
+      "cuboid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools showed every edge counted, which fills the boxes; a line had two actions."
+ },
+ {
+  "fid": 377,
+  "set": {
+   "concrete": [
+    "Hold a cube and a triangle-based pyramid.",
+    "Run a finger along each edge of the cube and count.",
+    "Do the same for the pyramid.",
+    "Put the shape with more edges in front."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "triangular pyramid"
+     ]
+    }
+   ],
+   "visual": [
+    "Trace and count the edges of A, the yellow cube.",
+    "Trace and count the edges of B, the orange pyramid.",
+    "Circle the shape with more edges."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "triangular pyramid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools showed 12 and 6 edges counted, which decides the answer; lines had two actions."
+ },
+ {
+  "fid": 378,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "sphere",
+      "square pyramid",
+      "cone"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each shape.",
+    "Trace its edges and count.",
+    "Write the number under each picture.",
+    "Write the letters in order, smallest number first."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "sphere",
+      "square pyramid",
+      "cone"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools showed every edge count, which gives the numbers and the order; a line had two actions."
+ },
+ {
+  "fid": 379,
+  "set": {
+   "concrete": [
+    "Hold a cube and a triangular prism.",
+    "Count the edges of each.",
+    "Make pairs of counters for each number.",
+    "Look for one left over."
+   ],
+   "visual": [
+    "Trace and count the edges of the yellow cube.",
+    "Trace and count the edges of the green prism.",
+    "Draw a dot for each edge in pairs.",
+    "Look for one left over."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "fid": 380,
+  "set": {
+   "concrete": [
+    "Hold a cube and a box.",
+    "Put one face of each on paper.",
+    "Trace around it.",
+    "Find the shape where every face is the same square."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 382,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "pentagon"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both tools loaded with every side counted, which is the answer 5."
+ },
+ {
+  "fid": 383,
+  "set": {
+   "concrete": [
+    "Hold a tin.",
+    "Put a flat hand on each part to find the flat faces.",
+    "Roll the tin to find the curved surface.",
+    "Count each kind."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the top and the bottom of the teal cylinder.",
+    "Trace the side with a finger.",
+    "Count the flat faces.",
+    "Count the curved surfaces."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools loaded with the faces counted and laid out, which is the answer; lines had two actions."
+ },
+ {
+  "fid": 384,
+  "set": {
+   "concrete": [
+    "Hold a ball, a cone and a tin.",
+    "Stand each on paper.",
+    "Trace around the flat faces.",
+    "Count the circles you traced for each."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "fid": 385,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the cube in the picture.",
+    "Count the faces you can see.",
+    "Count the faces at the back.",
+    "Add them."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools loaded with every face counted, which is the answer 6; a line had two actions."
+ },
+ {
+  "fid": 386,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the tall box in the picture.",
+    "Count the faces you can see.",
+    "Count the faces at the back.",
+    "Add them."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools loaded with every face counted, which is the answer 6; a line had two actions."
+ },
+ {
+  "fid": 387,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular pyramid"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the triangular pyramid in the picture.",
+    "Count the faces you can see.",
+    "Count the faces at the back and the bottom.",
+    "Add them."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular pyramid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools loaded with every face counted or opened out, which is the answer 4; a line had two actions."
+ },
+ {
+  "fid": 388,
+  "set": {
+   "concrete": [
+    "Put a sticky dot on each face of a box.",
+    "Count the dots.",
+    "Do the same with a cube.",
+    "Compare the two numbers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ]
+    }
+   ],
+   "visual": [
+    "Count the faces of a cube.",
+    "Count the faces of the box in the picture.",
+    "Compare the two numbers."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cuboid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools showed 6 and 6 faces counted, which answers the question; lines had two actions."
+ },
+ {
+  "fid": 389,
+  "set": {
+   "visual": [
+    "Draw 5 boxes, one for each shape.",
+    "Put 1 dot in each box at a time.",
+    "Stop when there are 10 dots in all.",
+    "Count the dots in one box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 390,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid",
+      "cylinder"
+     ]
+    }
+   ],
+   "visual": [
+    "Count the faces you can see on A, the blue box.",
+    "Count the faces at the back.",
+    "Point to B, the orange cylinder.",
+    "Count the flat circles."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid",
+      "cylinder"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools loaded with the faces counted, which is the answer; lines had two or three actions."
+ },
+ {
+  "fid": 391,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid",
+      "square pyramid",
+      "cube",
+      "triangular prism"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to A, the pink box.",
+    "Count the faces you can see, then the faces at the back.",
+    "Do the same for B, C and D.",
+    "Write each number."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid",
+      "square pyramid",
+      "cube",
+      "triangular prism"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools loaded with every face counted, which fills the boxes; a line had two actions."
+ },
+ {
+  "fid": 392,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 18,
+     "rows": 10
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Rows of 6 laid the 18 counters out as 3 groups of 6, which shows the answer 3."
+ },
+ {
+  "fid": 393,
+  "set": {
+   "concrete": [
+    "Hold a square-based pyramid.",
+    "Put a sticky dot on each face, turning it as you go.",
+    "Count the dots.",
+    "Compare with 4."
+   ],
+   "visual": [
+    "Count the faces you can see on the green pyramid.",
+    "Use the dashed lines to count the faces at the back and the bottom.",
+    "Add them.",
+    "Compare with 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 394,
+  "set": {
+   "visual": [
+    "Count the circle faces on A, the orange cylinder.",
+    "Count the circle faces on B, the red sphere.",
+    "Count the circle faces on C, the purple cone.",
+    "Write each letter in its box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two or three actions each."
+ },
+ {
+  "fid": 397,
+  "set": {
+   "concrete": [
+    "Put out 3 plates.",
+    "Copy the counters on each plate from the slide.",
+    "Count the counters on one plate."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": "?",
+     "total": 6,
+     "item": "counters"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The concrete list said 2 counters on each plate, and the tool showed 2 under each plate straight away."
+ },
+ {
+  "fid": 398,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 5,
+     "to": 45,
+     "step": 5,
+     "labels": [
+      5,
+      10,
+      45
+     ],
+     "marks": [
+      {
+       "at": 15,
+       "show": "?"
+      },
+      {
+       "at": 20,
+       "show": "?"
+      },
+      {
+       "at": 25,
+       "show": "?"
+      },
+      {
+       "at": 30,
+       "show": "?"
+      },
+      {
+       "at": 35,
+       "show": "?"
+      },
+      {
+       "at": 40,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The number line came with the jumps drawn, landing on each answer."
+ },
+ {
+  "fid": 399,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "labels": [
+      2,
+      16,
+      18
+     ],
+     "marks": [
+      {
+       "at": 14,
+       "show": "?"
+      },
+      {
+       "at": 12,
+       "show": "?"
+      },
+      {
+       "at": 10,
+       "show": "?"
+      },
+      {
+       "at": 8,
+       "show": "?"
+      },
+      {
+       "at": 6,
+       "show": "?"
+      },
+      {
+       "at": 4,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The number line came with the jumps drawn, landing on each answer."
+ }
+]

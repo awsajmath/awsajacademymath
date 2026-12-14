@@ -1,0 +1,257 @@
+[
+ {
+  "id": "g3-count-beyond-1|16|1",
+  "slug": "g3-count-beyond-1",
+  "slide": 16,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "strips not called printed; 3 wholes of eighths is 24 pieces, fine",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Jump on by that many eighths' is vague"
+  },
+  "problem": "Card lists are sound, but the live teacher line on this question slide says '1 and 6 eighths and 2 eighths make 2', which gives the first missing number; also say 'printed eighths strips'.",
+  "suggested": "Concrete: Lay 3 printed eighths strips end to end. / Put a counter on 1 and 2 eighths. / Count the eighths to 1 and 4 eighths. That is the jump. / Make the same jump 2 more times from 1 and 6 eighths. Visual: unchanged. Tools: none (or numberline from 1 to 3, den 8). Teacher line (outside this card part): 'Count the eighths in one jump.'"
+ },
+ {
+  "id": "g3-use-factor-pairs|20|1",
+  "slug": "g3-use-factor-pairs",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-hundredths-as-decimals|21|1",
+  "slug": "g3-hundredths-as-decimals",
+  "slide": 21,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-divide-a-3-digit-number-by-a-1-digit-number|13|1",
+  "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+  "slide": 13,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "no tool, though base10 and partwhole are built (not a fault)",
+   "wording": "ok"
+  },
+  "problem": "Card lists are sound and do not give the answer, but the live teacher line on this question slide states '963 ÷ 3 = 321'.",
+  "suggested": "Concrete and visual unchanged. Optional tools: concrete base10 {a: 963, op: show}, visual partwhole {whole: 963, parts: [900, 60, 3]}. Teacher line (outside this card part): '3 divides every part, so we share each part and add.'"
+ },
+ {
+  "id": "g3-perimeter-on-a-grid|20|1",
+  "slug": "g3-perimeter-on-a-grid",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual tool 'perimeter' is a planned key (known open item); show: 'perimeter' must not display 18 before reveal",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-multiples-of-3|14|1",
+  "slug": "g3-multiples-of-3",
+  "slide": 14,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-hundredths-as-fractions|15|1",
+  "slug": "g3-hundredths-as-fractions",
+  "slide": 15,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-related-facts-multiplication-and-division|18|1",
+  "slug": "g3-related-facts-multiplication-and-division",
+  "slide": 18,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-add-up-to-two-4-digit-numbers-no-exchange|4|2",
+  "slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+  "slide": 4,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "'Read the heading above them' needs a Th H T O chart, which the concrete step never sets out",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "no tool, though pvchart is built (not a fault)",
+   "wording": "ok"
+  },
+  "problem": "Concrete says to read the heading above the counters but never puts them on a Th H T O chart; the live teacher line also names the answer (hundreds) on this Check question slide.",
+  "suggested": "Concrete: Take a Th H T O chart. / Make 2,532 with place value counters: 2 thousands, 5 hundreds, 3 tens, 2 ones. / Point to the 5 counters. / Read the heading above them. Visual: unchanged. Optional tool: pvchart {digits: 2532, show: hidden}."
+ },
+ {
+  "id": "g3-multiply-three-numbers|8|1",
+  "slug": "g3-multiply-three-numbers",
+  "slide": 8,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "concrete tool is equalgroups (plates) while the text says rows of cubes; close enough",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-perimeter-of-polygons|12|1",
+  "slug": "g3-perimeter-of-polygons",
+  "slide": 12,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "concrete tool is a bar model (a drawing) for a string step; the geoboard 9 by 6 is the closer hands-on match",
+   "wording": "ok"
+  },
+  "problem": "Text and math are right (30 - 18 = 12, half is 6), but the concrete button opens a bar model, not anything like the 30 cm string; the tools read as swapped.",
+  "suggested": "Concrete and visual text unchanged. concrete_tool: geoboard {size: 10, shapes: [[[0,0],[9,0],[9,6],[0,6]]], show: ['perimeter']}; visual_tool: barmodel {mode: partwhole, whole: 30, parts: [9, 9, '?', '?'], unit: 'cm'}."
+ },
+ {
+  "id": "g3-find-the-rule-in-an-input-output-table|1|2",
+  "slug": "g3-find-the-rule-in-an-input-output-table",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-subtract-from-mixed-numbers|9|1",
+  "slug": "g3-subtract-from-mixed-numbers",
+  "slide": 9,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "visual draws a number line and ignores the fourths bars on the slide (allowed in G3)",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Jump back 1 to 1, then 2 more' is hard to read"
+  },
+  "problem": "Math is right (2 fourths), but 'Jump back 1 to 1, then 2 more' is confusing for ELL readers and the slide's own bar picture is not used.",
+  "suggested": "Visual: Point to the two bars on the slide: 5 blue fourths. / Count the 3 crossed out fourths. / Count the blue fourths left. (Or: Draw a number line in fourths. Start at 1 and 1 fourth. / Jump back 1 fourth to 1. / Jump back 2 more fourths.) Concrete unchanged. Optional tool: fractionstrips {dens: [1, 4], line: '1 1/4'}."
+ },
+ {
+  "id": "g3-partition-a-mixed-number|1|4",
+  "slug": "g3-partition-a-mixed-number",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'round' should be 'around' (US); 'to the 9: 45 minutes' packs two ideas in one line"
+  },
+  "problem": "Clock is 7:45 and the steps are right, but 'Move the long hand round' is British wording (teacher line also says 'all the way round').",
+  "suggested": "Concrete: Use a clock with hands. Set it to 7:00. / Move the long hand around to the 9. / Count in 5s as you go: 45 minutes. Visual: Write 5, 10, 15 ... next to the numbers on the clock. / Stop at the long hand: 45. Optional tool: clock {time: '7:00'}."
+ },
+ {
+  "id": "g3-make-a-whole-with-hundredths|11|1",
+  "slug": "g3-make-a-whole-with-hundredths",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

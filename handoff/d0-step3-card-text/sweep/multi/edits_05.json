@@ -1,0 +1,1110 @@
+[
+ {
+  "mid": 475,
+  "slide": 16,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 5,
+     "showTotal": true
+    },
+    {
+     "k": "rod",
+     "n": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "6 rods showed the 60 total on a question slide; open 2 rods for one bookcase."
+ },
+ {
+  "mid": 475,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 5 cubes.",
+    "Swap each 10 cubes for a ten rod.",
+    "Make 3 groups of those rods.",
+    "Count all the rods in 10s."
+   ],
+   "visual": [
+    "Draw a 4 by 5 array.",
+    "Draw a bar with 3 equal parts.",
+    "Write the array total in each part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 5,
+     "showTotal": true
+    },
+    {
+     "k": "rod",
+     "n": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The Exit slide has no bookcases, and 6 rods showed the total."
+ },
+ {
+  "mid": 479,
+  "slide": 7,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 10,000.",
+    "A student walks to 1,000.",
+    "Count the 10 gaps on your desk number line, 0 to 10,000.",
+    "Jump a counter 1 gap at a time: 1,000, 2,000 ... 10,000."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10000,
+     "step": 1000,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 5 lines; the last was not an action."
+ },
+ {
+  "mid": 479,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Count the 10 gaps on your desk number line, 0 to 10,000.",
+    "Find the size of each gap: 10,000 ÷ 10.",
+    "Jump a counter 1 gap at a time from 0."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10000,
+     "step": 1000,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "steps",
+   "tool"
+  ],
+  "why": "No floor walk on a You Do answers slide."
+ },
+ {
+  "mid": 479,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Count the 10 gaps on your desk number line, 0 to 10,000.",
+    "Jump a counter from 0, 1 gap at a time.",
+    "Stop at 3,000 and at 7,000."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10000,
+     "step": 1000,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "steps",
+   "tool"
+  ],
+  "why": "No floor walk on You Do; steps now match the 3,000 and 7,000 arrows."
+ },
+ {
+  "mid": 482,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again.",
+    "Open it and count the 3 folds.",
+    "Count the parts between the folds.",
+    "Write the fraction each part shows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "half",
+      "half"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 482,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again.",
+    "Open it and count the 3 folds.",
+    "Count the parts between the folds.",
+    "Write the fraction each part shows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "half",
+      "half"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 483,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Make a tower of 6 cubes for the rope.",
+    "Make 3 towers of 6 cubes for the hose.",
+    "Count the hose cubes in 6s."
+   ],
+   "visual": [
+    "Point to the rope bar: 6 m.",
+    "Point to the 3 parts of 6 m in the hose bar.",
+    "Count in 6s along the hose bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The slide is a rope and hose length, and it already shows the bars."
+ },
+ {
+  "mid": 483,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Make a tower of 6 cubes for the rope.",
+    "Make 3 towers of 6 cubes for the hose.",
+    "Count the hose cubes in 6s."
+   ],
+   "visual": [
+    "Point to the rope bar: 6 m.",
+    "Point to the 3 parts of 6 m in the hose bar.",
+    "Count in 6s along the hose bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The slide is a rope and hose length, and it already shows the bars."
+ },
+ {
+  "mid": 483,
+  "slide": 16,
+  "set": {
+   "visual": [
+    "Point to the bar with 3 parts of 6.",
+    "Count in 6s along the bar."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar, so point to it."
+ },
+ {
+  "mid": 484,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Write each distance on a card.",
+    "Put the 2 cards with 1 thousand together.",
+    "Compare their hundreds, then their tens.",
+    "Find the name on the smaller card."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Building all 4 distances took about 47 counters."
+ },
+ {
+  "mid": 484,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Write each distance on a card.",
+    "Put the 2 cards with 1 thousand together.",
+    "Compare their hundreds, then their tens.",
+    "Find the name on the smaller card."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Building all 4 distances took about 47 counters."
+ },
+ {
+  "mid": 485,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Sort the cards into 2 groups: 1 thousand and 2 thousands.",
+    "Order each group by its hundreds, then its tens.",
+    "Line up all 4 cards from smallest to greatest."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Building all 4 numbers took about 46 counters."
+ },
+ {
+  "mid": 485,
+  "slide": 20,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Sort the cards into 2 groups: 1 thousand and 2 thousands.",
+    "Order each group by its hundreds, then its tens.",
+    "Line up all 4 cards from smallest to greatest."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Building all 4 numbers took about 46 counters."
+ },
+ {
+  "mid": 486,
+  "slide": 25,
+  "set": {
+   "visual": [
+    "Draw an O t h chart.",
+    "Draw 3 dots in ones, none in tenths and 4 in hundredths.",
+    "Read: ones, point, tenths, hundredths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "3.04",
+     "show": "hidden"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "3.04",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This slide has no chart, so the student draws one."
+ },
+ {
+  "mid": 487,
+  "slide": 16,
+  "set": {
+   "visual": [
+    "Point to 8.75 at the top of the model.",
+    "Point to the 0.7 part.",
+    "Write one part in each empty circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 8.75,
+     "parts": [
+      "?",
+      0.7,
+      "?"
+     ],
+     "answers": [
+      8,
+      0.05
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This slide already shows the 0.7 part."
+ },
+ {
+  "mid": 487,
+  "slide": 17,
+  "set": {
+   "visual": [
+    "Point to 8.75 at the top of the model.",
+    "Point to the 0.7 part.",
+    "Write one part in each empty circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 8.75,
+     "parts": [
+      "?",
+      0.7,
+      "?"
+     ],
+     "answers": [
+      8,
+      0.05
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This slide already shows the 0.7 part."
+ },
+ {
+  "mid": 491,
+  "slide": 8,
+  "set": {
+   "visual": [
+    "Point to each side of the rectangle.",
+    "Write the length by each side: 8, 4, 8, 4.",
+    "Double each side: 2 × 8 = 16 and 2 × 4 = 8.",
+    "Add 16 + 8 = 24."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "This slide says double each side, then add."
+ },
+ {
+  "mid": 497,
+  "slide": 20,
+  "set": {
+   "concrete": [
+    "Make a shape with 4 equal sides on a geoboard.",
+    "Lean it over so no corner is a right angle.",
+    "Check each corner with a paper corner."
+   ],
+   "visual": [
+    "Draw a shape with 4 equal sides and no right angles.",
+    "Mark each side with the same small line.",
+    "Read the marks to name it."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The Exit question 2 has no shape to point to."
+ },
+ {
+  "mid": 498,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: V I and I V.",
+    "Turn each card over: V = 5, I = 1.",
+    "Find each number: V I = 6, I V = 4.",
+    "Add 6 + 4 and check it against X."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines and one was not an action."
+ },
+ {
+  "mid": 498,
+  "slide": 20,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: V I and I V.",
+    "Turn each card over: V = 5, I = 1.",
+    "Find each number: V I = 6, I V = 4.",
+    "Add 6 + 4 and check it against X."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines and one was not an action."
+ },
+ {
+  "mid": 499,
+  "slide": 21,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: L X X I.",
+    "Turn each card over: 50, 10, 10, 1.",
+    "Add the values.",
+    "Do the same for X V I I I."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "A step was a question and did not fit these 2 numbers."
+ },
+ {
+  "mid": 499,
+  "slide": 22,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: L X I.",
+    "Put in one more X card for + 10.",
+    "Lay out L X X V and find its value.",
+    "Take away 1 and build the new number with cards."
+   ],
+   "visual": [
+    "Write the value under each letter of L X I.",
+    "Add 10 and write the new number in letters.",
+    "Do the same for L X X V, then take away 1."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "This slide is 2 function machines, not L X X I."
+ },
+ {
+  "mid": 510,
+  "slide": 4,
+  "set": {
+   "visual": [
+    "Draw a line from 4 to 5.",
+    "Mark 4.5 in the middle.",
+    "Mark 4.3 on the line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The rounding rule line answered the Check question for the student."
+ },
+ {
+  "mid": 510,
+  "slide": 5,
+  "set": {
+   "visual": [
+    "Draw a line from 4 to 5.",
+    "Mark 4.5 in the middle.",
+    "Mark 4.3 on the line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The rounding rule line answered the Check question for the student."
+ },
+ {
+  "mid": 510,
+  "slide": 10,
+  "set": {
+   "visual": [
+    "Point to the red arrow at 4.3 on the slide.",
+    "Point to the halfway mark, 4.5.",
+    "Look at the tenths digit: 3. Less than 5 rounds down."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line, so point to it."
+ },
+ {
+  "mid": 514,
+  "slide": 8,
+  "set": {
+   "concrete": [
+    "Make QR 3 and 60 dh 3 times with play money.",
+    "Put the riyals together: QR 9.",
+    "Put the dirhams together: 180 dh.",
+    "Swap 100 dh for QR 1 and count it all."
+   ],
+   "visual": [
+    "Draw 3 equal bars of QR 3 and 60 dh.",
+    "Write each bar in dirhams: 360 dh.",
+    "Find 3 × 360 dh."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "This slide has no QR 5 off, and concrete had 6 lines."
+ },
+ {
+  "mid": 514,
+  "slide": 16,
+  "set": {
+   "concrete": [
+    "Make QR 3 and 60 dh 3 times with play money.",
+    "Swap 100 dh for QR 1 and count the total.",
+    "Take away QR 5.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ },
+ {
+  "mid": 514,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Make QR 3 and 60 dh 3 times with play money.",
+    "Swap 100 dh for QR 1 and count the total.",
+    "Take away QR 5.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ },
+ {
+  "mid": 517,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Put a counter on 4 and 2 sixths on your desk number line.",
+    "Move it back 2 sixths to 4.",
+    "Move it back 3 more sixths.",
+    "Read the number under the counter."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 3,
+     "to": 5,
+     "step": "1/6",
+     "labels": [
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 6 lines and a floor walk that also showed on You Do."
+ },
+ {
+  "mid": 517,
+  "slide": 20,
+  "set": {
+   "concrete": [
+    "Put a counter on 4 and 2 sixths on your desk number line.",
+    "Move it back 2 sixths to 4.",
+    "Move it back 3 more sixths.",
+    "Read the number under the counter."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 3,
+     "to": 5,
+     "step": "1/6",
+     "labels": [
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 6 lines and a floor walk that also showed on You Do."
+ },
+ {
+  "mid": 519,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Put a counter on 2 on your desk number line, 1 to 2 in eighths.",
+    "Move it back to 1 and 5 eighths.",
+    "Count the jumps back."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 1,
+     "to": 2,
+     "step": "1/8",
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "steps",
+   "tool"
+  ],
+  "why": "No floor walk on You Do, and the last line was not an action."
+ },
+ {
+  "mid": 519,
+  "slide": 21,
+  "set": {
+   "concrete": [
+    "Put a counter on 2 on your desk number line, 1 to 2 in eighths.",
+    "Move it back to 1 and 5 eighths.",
+    "Count the jumps back."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 1,
+     "to": 2,
+     "step": "1/8",
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "steps",
+   "tool"
+  ],
+  "why": "No floor walk on You Do, and the last line was not an action."
+ },
+ {
+  "mid": 524,
+  "slide": 12,
+  "set": {
+   "visual": [
+    "Point to the 10 tenths counters in the chart.",
+    "Circle all 10 tenths counters.",
+    "Draw what the 10 tenths make in the ones column.",
+    "Write the number you have now."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual had a hands-on counter step, not a picture step."
+ },
+ {
+  "mid": 524,
+  "slide": 20,
+  "set": {
+   "visual": [
+    "Point to the 10 tenths counters in the chart.",
+    "Circle all 10 tenths counters.",
+    "Draw what the 10 tenths make in the ones column.",
+    "Write the number you have now."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual had a hands-on counter step, not a picture step."
+ },
+ {
+  "mid": 525,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Count 7 jumps from 0 on your desk number line, 0 to 1 in tenths.",
+    "Put a counter there.",
+    "Count 2 jumps from 0.",
+    "Put another counter there."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 525,
+  "slide": 21,
+  "set": {
+   "concrete": [
+    "Count 7 jumps from 0 on your desk number line, 0 to 1 in tenths.",
+    "Put a counter there.",
+    "Count 2 jumps from 0.",
+    "Put another counter there."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 526,
+  "slide": 13,
+  "set": {
+   "visual": [
+    "Draw a line from 0 to 1 with 5 equal jumps.",
+    "Mark the 10 tenths under it.",
+    "Count the tenths in each jump."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide has no number line, so the student draws one."
+ },
+ {
+  "mid": 529,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 hundreds counters.",
+    "Swap them for 1 thousands counter.",
+    "Do this for each frame of 10 hundreds on the slide.",
+    "Count the thousands counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 529,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 hundreds counters.",
+    "Swap them for 1 thousands counter.",
+    "Do this for each frame of 10 hundreds on the slide.",
+    "Count the thousands counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 535,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Take 3 printed strips cut into fourths.",
+    "Put a counter on each fourth.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to the 3 bars on the slide.",
+    "Count the fourths in each bar: 4.",
+    "Count on in 4s across all 3 bars."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The Exit question asks for the fourths in 3 wholes, not the wholes."
+ },
+ {
+  "mid": 545,
+  "slide": 14,
+  "set": {
+   "visual": [
+    "Point to the 13 children.",
+    "Point to the 1 new child in the circle.",
+    "Count all the children."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 13,
+     "count2": 1,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This slide shows children, not balls."
+ },
+ {
+  "mid": 545,
+  "slide": 15,
+  "set": {
+   "visual": [
+    "Point to the 13 children.",
+    "Point to the 1 new child in the circle.",
+    "Count all the children."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 13,
+     "count2": 1,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This slide shows children, not balls."
+ },
+ {
+  "mid": 548,
+  "slide": 21,
+  "set": {
+   "visual": [
+    "Point to the 17 counters on the ten frames.",
+    "Draw 1 more counter in the next box.",
+    "Count all the counters."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 17,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This slide shows 17 counters on ten frames, not apples."
+ },
+ {
+  "mid": 549,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line, 0 to 50.",
+    "Move it in jumps of 10 to 50.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "steps"
+  ],
+  "why": "Concrete had 5 lines and a floor walk that also showed on You Do."
+ },
+ {
+  "mid": 549,
+  "slide": 27,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line, 0 to 50.",
+    "Move it in jumps of 10 to 50.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "steps"
+  ],
+  "why": "Concrete had 5 lines and a floor walk that also showed on You Do."
+ },
+ {
+  "mid": 555,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Put a ten rod and 2 cubes together for 12.",
+    "Put 7 cubes next to them and count all.",
+    "Move the rod over to the 7 cubes for 17 + 2.",
+    "Count all again."
+   ],
+   "visual": [
+    "Draw a rod and 2 dots, then 7 dots.",
+    "Count the rod and dots for 12 + 7.",
+    "Draw the rod next to the 7 dots instead.",
+    "Count again for 17 + 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete and visual each had 5 lines."
+ },
+ {
+  "mid": 555,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Put a ten rod and 2 cubes together for 12.",
+    "Put 7 cubes next to them and count all.",
+    "Move the rod over to the 7 cubes for 17 + 2.",
+    "Count all again."
+   ],
+   "visual": [
+    "Draw a rod and 2 dots, then 7 dots.",
+    "Count the rod and dots for 12 + 7.",
+    "Draw the rod next to the 7 dots instead.",
+    "Count again for 17 + 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete and visual each had 5 lines."
+ },
+ {
+  "mid": 561,
+  "slide": 7,
+  "set": {
+   "concrete": [
+    "Give 2 picture cards: eat breakfast and go to school.",
+    "Act out your morning.",
+    "Put the cards in the order you did them, left to right.",
+    "Point to the card that comes before school."
+   ],
+   "visual": [
+    "Point to the breakfast picture.",
+    "Point to the school picture.",
+    "Find which one you do first.",
+    "Circle it."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "This slide has no sentence to complete; it asks what happens before school."
+ },
+ {
+  "mid": 561,
+  "slide": 9,
+  "set": {
+   "concrete": [
+    "Give 3 picture cards: wake up, eat breakfast and go to school.",
+    "Act out your morning.",
+    "Put the cards in the order you did them, left to right.",
+    "Point to the card that comes after breakfast."
+   ],
+   "visual": [
+    "Point to the wake up picture.",
+    "Point to the school picture.",
+    "Find which one you do after breakfast.",
+    "Circle it."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "This slide shows wake up and school and asks what comes after breakfast."
+ },
+ {
+  "mid": 562,
+  "slide": 8,
+  "set": {
+   "visual": [
+    "Point to the 3 pictures: school, wake up, breakfast.",
+    "Find what you do first.",
+    "Write 1 under it.",
+    "Write 2 and 3 under the others in order."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide shows the pictures in the order school, wake up, breakfast."
+ },
+ {
+  "mid": 565,
+  "slide": 16,
+  "set": {
+   "concrete": [
+    "Give 2 picture cards: wake up and go to bed.",
+    "Act out your day.",
+    "Put the cards in the order you do them, left to right.",
+    "Point to the card you do before school."
+   ],
+   "visual": [
+    "Point to the wake up picture.",
+    "Point to the bed picture.",
+    "Find which one you do before school.",
+    "Circle it."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The Exit slide shows wake up and bed, not school."
+ }
+]

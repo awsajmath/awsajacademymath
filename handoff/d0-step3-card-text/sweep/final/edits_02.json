@@ -1,0 +1,1957 @@
+[
+ {
+  "fid": 400,
+  "set": {
+   "visual": [
+    "Count 5 squares on the 100 square.",
+    "Color the number you land on.",
+    "Count 5 more and color again.",
+    "Keep going to the end of the chart."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Naming the 5 and 10 columns showed which numbers to color."
+ },
+ {
+  "fid": 411,
+  "set": {
+   "concrete": [
+    "Build 37 with 3 rods and 7 cubes.",
+    "Add a rod each time.",
+    "Build 37 again.",
+    "Take a rod away each time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 6 lines; cut to 4."
+ },
+ {
+  "fid": 412,
+  "set": {
+   "concrete": [
+    "Put a counter on each 5s number to 40 on a 100 square.",
+    "Look for a counter on 32."
+   ],
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      1,
+      40
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Listing 25, 30, 35 showed 32 is skipped; chart now starts at 1 for counting from 0."
+ },
+ {
+  "fid": 415,
+  "set": {
+   "concrete": [
+    "Put out 4 plates.",
+    "Copy the counters from the slide onto each plate.",
+    "Count the counters on one plate."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Put 3 counters on each plate gave the answer; the equal groups tool showed In each 3 at once."
+ },
+ {
+  "fid": 418,
+  "set": {
+   "visual": [
+    "Count in 3s along the chart.",
+    "Point to each square you say.",
+    "Stop at a square that is not colored."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Count on 3 from 15 pointed straight to the missed number."
+ },
+ {
+  "fid": 419,
+  "set": {
+   "concrete": [
+    "Put a counter on 22 on a 100 square.",
+    "Jump it 3 squares each time.",
+    "Check each number it lands on against the slide."
+   ],
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      21,
+      40
+     ],
+     "shade": [
+      22
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 22,
+     "to": 37,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Jump 3 from 28 and the ? mark at 31 showed where the wrong number is and what it should be."
+ },
+ {
+  "fid": 421,
+  "set": {
+   "concrete": [
+    "Copy the 4 towers from the slide.",
+    "Touch each tower and count in 3s."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The steps named 6, 9 and 12 cubes and the cube tool shows each tower's count."
+ },
+ {
+  "fid": 423,
+  "set": {
+   "concrete": [
+    "Put a counter on 63 on a 100 square.",
+    "Jump it 3 squares each time: 66, 69.",
+    "Keep jumping.",
+    "Say the next 2 numbers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 426,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a number track.",
+    "Jump 3 each time.",
+    "Stop before 16.",
+    "Put a cube on each landing number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 428,
+  "set": {
+   "visual": [
+    "Draw jumps of 3 from 18.",
+    "Write each landing number in a box."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Draw jumps to 33 named the last missing number."
+ },
+ {
+  "fid": 430,
+  "set": {
+   "concrete": [
+    "Put out 12 counters for Khalid's stickers.",
+    "Add 3 counters for each day, 4 times.",
+    "Count all the counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "First line had two sentences."
+ },
+ {
+  "fid": 432,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again.",
+    "Color parts to match the slide.",
+    "Count the equal parts.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Count the equal parts.",
+    "Count the blue parts.",
+    "Say the fraction that is blue."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps said 4 equal parts and 1 part, which spells 1 fourth."
+ },
+ {
+  "fid": 433,
+  "set": {
+   "concrete": [
+    "Take a printed circle like the slide.",
+    "Cut on the lines.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "A circle with 3 equal parts gave the answer."
+ },
+ {
+  "fid": 437,
+  "set": {
+   "visual": [
+    "Point to the bar.",
+    "Count the 4 equal parts.",
+    "Color 3 parts on the bar."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 439,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line, 0 to 1 in thirds.",
+    "Move it 1 mark at a time.",
+    "Say each fraction it lands on."
+   ],
+   "visual": [
+    "Point to 0 on the line.",
+    "Count the 3 equal parts to 3 thirds.",
+    "Point to each empty box.",
+    "Say the fraction for that box."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "answer"
+  ],
+  "why": "Move it 1 third at a time named the first missing fraction, and the slide line shows parts, not jumps."
+ },
+ {
+  "fid": 440,
+  "set": {
+   "visual": [
+    "Count the apple halves.",
+    "Circle 2 halves at a time.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Point to the 8 apple halves gave the first answer."
+ },
+ {
+  "fid": 442,
+  "set": {
+   "visual": [
+    "Draw a line 0 to 1 in fourths.",
+    "Jump 1 more fourth from 3 fourths.",
+    "Say the fraction you land on."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Jump on 1 more was unclear."
+ },
+ {
+  "fid": 449,
+  "set": {
+   "visual": [
+    "Draw a number line from 0.",
+    "Draw a jump of 25 for each coin.",
+    "Write the number you land on."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Jumps of 25 to 100 gave the reason the student must explain."
+ },
+ {
+  "fid": 450,
+  "set": {
+   "concrete": [
+    "Put a QR 5 bill down.",
+    "Put the 2 coins on a QR 1 mat.",
+    "Check if the mat is full.",
+    "Count on from QR 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two sentences."
+ },
+ {
+  "fid": 453,
+  "set": {
+   "concrete": [
+    "Lay out play money like the slide.",
+    "Put the 2 coins of 50 dh on a QR 1 mat.",
+    "Count the bills and the full mat in QR.",
+    "Count the dh in the coins left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 5 lines."
+ },
+ {
+  "fid": 454,
+  "set": {
+   "concrete": [
+    "Lay out play money for the list.",
+    "Put the 2 coins of 50 dh on a QR 1 mat.",
+    "Count the bills and the full mat in QR.",
+    "Count the dh in the coin left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 5 lines."
+ },
+ {
+  "fid": 455,
+  "set": {
+   "visual": [
+    "Draw a bar for each total.",
+    "Circle the longer bar."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was a statement, not an action."
+ },
+ {
+  "fid": 458,
+  "set": {
+   "concrete": [
+    "Put out a QR 10 bill and 2 coins of 50 dh.",
+    "Put the 2 coins on a QR 1 mat.",
+    "Add a QR 5 bill.",
+    "Count all the money."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 5 lines."
+ },
+ {
+  "fid": 459,
+  "set": {
+   "concrete": [
+    "Lay out play money like the slide.",
+    "Put the 2 coins of 50 dh on a QR 1 mat.",
+    "Count the bills and the full mat in QR.",
+    "Count the coin left in dh."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 5 lines."
+ },
+ {
+  "fid": 477,
+  "set": {
+   "visual": [
+    "Point to the QR bills.",
+    "Count the riyals.",
+    "Point to the dh coins.",
+    "Count the dirhams."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each line had two actions."
+ },
+ {
+  "fid": 478,
+  "set": {
+   "visual": [
+    "Point to the QR bills.",
+    "Count the riyals.",
+    "Point to the dh coins.",
+    "Count the dirhams."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each line had two actions."
+ },
+ {
+  "fid": 482,
+  "set": {
+   "visual": [
+    "Draw a bar for the riyals each child has.",
+    "Compare the bars."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Naming 5 and 3 riyals gave the counts the explanation asks for."
+ },
+ {
+  "fid": 483,
+  "set": {
+   "visual": [
+    "Point to the QR bills.",
+    "Count the riyals.",
+    "Point to the dh coins.",
+    "Count the dirhams."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each line had two actions."
+ },
+ {
+  "fid": 485,
+  "set": {
+   "concrete": [
+    "Put Ahmed's money in 2 trays: QR 5 and 20 dh.",
+    "Add QR 1 to the QR tray.",
+    "Add 30 dh to the dh tray.",
+    "Count each tray."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 5 lines."
+ },
+ {
+  "fid": 508,
+  "set": {
+   "concrete": [
+    "Make 9 bundles of 10 straws.",
+    "Add 10 loose straws.",
+    "Put a band on the 10 loose straws.",
+    "Count the bundles in tens."
+   ],
+   "visual": [
+    "Color 9 rows of a 100 square.",
+    "Color 10 more squares.",
+    "Count the colored rows in tens."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "math"
+  ],
+  "why": "1 more bundle stated the reason asked for; counting one colored column in tens did not model 9 tens and 10 more."
+ },
+ {
+  "fid": 510,
+  "set": {
+   "concrete": [
+    "Put 99 on a rekenrek: 9 tens and 9 ones.",
+    "Push 1 more bead across.",
+    "Count the full tens.",
+    "Say the number."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool opens a rekenrek, not a bead string."
+ },
+ {
+  "fid": 517,
+  "set": {
+   "visual": [
+    "Point to 102, 103 and 107 on the track.",
+    "Fill each empty box with 1 more."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Write each empty box was unclear."
+ },
+ {
+  "fid": 518,
+  "set": {
+   "visual": [
+    "Point to 115 and 116 on the track.",
+    "Fill each empty box with 1 more."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Write each empty box was unclear."
+ },
+ {
+  "fid": 519,
+  "set": {
+   "concrete": [
+    "Show 10 bundles and 8 straws: 108.",
+    "Add 1 straw at a time.",
+    "Bundle 10 loose straws when you have them.",
+    "Say each number up to 113."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 6 lines."
+ },
+ {
+  "fid": 523,
+  "set": {
+   "concrete": [
+    "Show 12 bundles: 120.",
+    "Open 1 bundle.",
+    "Take away 1 straw at a time.",
+    "Say each number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 527,
+  "set": {
+   "concrete": [
+    "Hold a circle, a square and a triangle tile.",
+    "Run a finger around the edge.",
+    "Find the tile with no straight sides."
+   ],
+   "visual": [
+    "Point to the shape on the slide.",
+    "Run a finger around it.",
+    "Match it to its name card."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US wording: around, not round."
+ },
+ {
+  "fid": 528,
+  "set": {
+   "concrete": [
+    "Run a finger along a ruler: straight.",
+    "Run a finger around a plate: curved.",
+    "Do the same on lines A and B."
+   ],
+   "visual": [
+    "Trace line A with a finger.",
+    "Trace line B with a finger.",
+    "Say which line bends."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Visual list was 5 lines; US wording around."
+ },
+ {
+  "fid": 530,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show sides numbered all 5 sides of Kim's shape at once."
+ },
+ {
+  "fid": 531,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "rotate": 36
+      },
+      {
+       "name": "triangle",
+       "rotate": 90
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "rotate": 36
+      },
+      {
+       "name": "triangle",
+       "rotate": 90
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show sides numbered the sides, giving 5 and 3 at once."
+ },
+ {
+  "fid": 532,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "square",
+       "rotate": 45
+      }
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "square",
+       "rotate": 45
+      }
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show sides numbered the 4 sides at once."
+ },
+ {
+  "fid": 533,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tools showed a kite, not the arrow shape, with its 4 sides numbered."
+ },
+ {
+  "fid": 534,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tools numbered every side and showed a hexagon in place of the L shape."
+ },
+ {
+  "fid": 535,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show sides numbered the 5 sides at once."
+ },
+ {
+  "fid": 536,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show sides numbered the 6 sides at once."
+ },
+ {
+  "fid": 537,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tools numbered the sides and did not match the 6 slide shapes."
+ },
+ {
+  "fid": 538,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tools numbered the sides and did not match the 6 slide shapes."
+ },
+ {
+  "fid": 540,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "hexagon",
+       "regular": false
+      }
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "hexagon",
+       "regular": false
+      }
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show sides numbered the 6 sides at once."
+ },
+ {
+  "fid": 541,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "rectangle"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show sides numbered the 4 sides at once."
+ },
+ {
+  "fid": 542,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "show sides counted the sides at once and a pentagon the slide does not show was loaded."
+ },
+ {
+  "fid": 543,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "square"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show sides marked the bottom line as a side at once."
+ },
+ {
+  "fid": 545,
+  "set": {
+   "concrete": [
+    "Make shapes A to F with straws.",
+    "Use a paper circle for E.",
+    "Put a counter on every vertex.",
+    "Put shapes with 4 counters in a hoop."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "rectangle",
+      "pentagon",
+      "circle",
+      "kite"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "rectangle",
+      "pentagon",
+      "circle",
+      "kite"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "show vertices numbered every vertex at once; one line had two sentences."
+ },
+ {
+  "fid": 546,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "rotate": 36
+      },
+      {
+       "name": "triangle",
+       "rotate": 90
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 9,
+     "shapes": [
+      [
+       [
+        1,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       [
+        5,
+        0
+       ],
+       [
+        8,
+        2
+       ],
+       [
+        5,
+        4
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "show vertices gave 5 and 3 at once; the geoboard shapes overlapped and the pentagon was upside down."
+ },
+ {
+  "fid": 547,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 7,
+     "shapes": [
+      [
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        6,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        3,
+        6
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        2
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "show vertices numbered all 8 vertices at once; 4 counters could not cover the steps."
+ },
+ {
+  "fid": 549,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 9,
+     "shapes": [
+      [
+       [
+        0,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        0,
+        6
+       ]
+      ],
+      [
+       [
+        5,
+        1
+       ],
+       [
+        8,
+        1
+       ],
+       [
+        6,
+        3
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        5,
+        7
+       ]
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 9,
+     "shapes": [
+      [
+       [
+        0,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        0,
+        6
+       ]
+      ],
+      [
+       [
+        5,
+        1
+       ],
+       [
+        8,
+        1
+       ],
+       [
+        6,
+        3
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        5,
+        7
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "show vertices gave 5 and 6 at once and the tool showed a stretched hexagon, not the C shape."
+ },
+ {
+  "fid": 550,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "square",
+       "rotate": 45
+      }
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show vertices numbered the 4 vertices at once."
+ },
+ {
+  "fid": 551,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "show vertices numbered the 6 vertices at once; the geoboard hexagon now points up like the slide."
+ },
+ {
+  "fid": 552,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tools numbered the vertices and showed a kite and hexagon in place of the arrow and L shape."
+ },
+ {
+  "fid": 553,
+  "set": {
+   "visual": [
+    "Write the number of vertices in each shape.",
+    "Circle each 6."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "wording"
+  ],
+  "why": "Tools numbered the vertices and did not match shapes C, D and E."
+ },
+ {
+  "fid": 554,
+  "set": {
+   "visual": [
+    "Point to the shapes in term 1, term 2 and term 3.",
+    "Count the vertices of each shape.",
+    "Jump along a number line to add them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Write 4 on each square gave the term 1 box, and show vertices counted them at once."
+ },
+ {
+  "fid": 555,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        1
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show vertices numbered all 7 vertices at once."
+ },
+ {
+  "fid": 556,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cube"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cube",
+     "show": [
+      "net"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "show faces counted the 6 faces at once; the visual steps use the net."
+ },
+ {
+  "fid": 557,
+  "set": {
+   "concrete": [
+    "Hold a cone and a can.",
+    "Trace around the flat face of each on paper.",
+    "Turn the can over and trace again.",
+    "Find the solid with 2 circle faces."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 5 lines."
+ },
+ {
+  "fid": 558,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "triangle"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show vertices counted the 3 vertices at once."
+ },
+ {
+  "fid": 560,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cuboid"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cuboid"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show vertices counted the 8 vertices at once."
+ },
+ {
+  "fid": 561,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "triangular pyramid"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "triangular pyramid"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show vertices counted the 4 vertices at once."
+ },
+ {
+  "fid": 562,
+  "set": {
+   "visual": [
+    "Write the number of vertices under each shape.",
+    "Mark the numbers on a number line.",
+    "Read the letters from the fewest."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The tool left out shape B, which it cannot draw."
+ },
+ {
+  "fid": 563,
+  "set": {
+   "visual": [
+    "Dot the vertices on the top of the prism.",
+    "Dot the vertices on the bottom.",
+    "Count all the dots."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "hexagonal prism"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "show vertices counted 12 at once; visual list was 5 lines."
+ },
+ {
+  "fid": 564,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "square pyramid"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "square pyramid"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show vertices counted the 5 vertices at once."
+ },
+ {
+  "fid": 565,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid",
+      "cylinder"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid",
+      "cylinder"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "show vertices counted each shape's vertices at once."
+ },
+ {
+  "fid": 567,
+  "set": {
+   "visual": [
+    "Point to the cube and the sphere.",
+    "Draw a tower of 8 squares for the cube.",
+    "Draw no squares for the sphere.",
+    "Compare the towers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 569,
+  "set": {
+   "visual": [
+    "Point to the cylinder and the cube.",
+    "Draw a tower of 8 squares for the cube.",
+    "Draw no squares for the cylinder.",
+    "Compare the towers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 570,
+  "set": {
+   "visual": [
+    "Point to the sphere and the cone.",
+    "Draw a tower of 1 square for the cone.",
+    "Draw no squares for the sphere.",
+    "Compare the towers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 571,
+  "set": {
+   "concrete": [
+    "Put a ball and a box like the slide.",
+    "Make an L with your left hand.",
+    "Say which side of the box the ball is on."
+   ],
+   "visual": [
+    "Point to the yellow circle and the blue square.",
+    "Point to the arrows under them.",
+    "Say which side the circle is on."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Put a ball on the left and point to the left arrow gave the answer."
+ },
+ {
+  "fid": 572,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "hide": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "hide": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The track showed 1 to 5 with only the last box hidden, counting to the answer."
+ },
+ {
+  "fid": 582,
+  "set": {
+   "concrete": [
+    "Put a counter on the start square of your printed grid.",
+    "Slide it up 1 square at a time until it is level with the star.",
+    "Slide it right to the star.",
+    "Count the squares in each move."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 5 lines."
+ },
+ {
+  "fid": 586,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The turns tool showed the name quarter turn at once."
+ },
+ {
+  "fid": 587,
+  "set": {
+   "visual": [
+    "Hold up your left hand in an L.",
+    "Point to the side the L is on.",
+    "Find the arrow that points that way."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tools showed a left arrow and the visual step named the left arrow, which is the answer."
+ },
+ {
+  "fid": 588,
+  "set": {
+   "concrete": [
+    "Put an arrow token pointing up on the start square of your printed grid.",
+    "Slide it forwards along the route to the turn.",
+    "Turn it the way the route turns.",
+    "Slide it forwards to the school."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "First line had two sentences."
+ },
+ {
+  "fid": 589,
+  "set": {
+   "concrete": [
+    "Face the board.",
+    "Turn left.",
+    "Turn left again.",
+    "Look which way you face now."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 590,
+  "set": {
+   "concrete": [
+    "Put an arrow token pointing up on the start square of your printed grid.",
+    "Slide it forwards along the route to the turn.",
+    "Turn it the way the route turns.",
+    "Slide it forwards to the tree."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "First line had two sentences."
+ },
+ {
+  "fid": 591,
+  "set": {
+   "concrete": [
+    "Put an arrow token pointing right on the start square of your printed grid.",
+    "Slide it forwards along the route to the turn.",
+    "Turn it the way the route turns.",
+    "Slide it forwards to the house."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "First line had two sentences."
+ },
+ {
+  "fid": 592,
+  "set": {
+   "concrete": [
+    "Face the board.",
+    "Turn left.",
+    "Watch which way you turn.",
+    "Compare it with the way clock hands go."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "counterclockwise",
+     "hide": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "counterclockwise",
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The turns tool named the turn counterclockwise at once; one line had two actions."
+ },
+ {
+  "fid": 594,
+  "set": {
+   "concrete": [
+    "Put an arrow token pointing left on your printed grid.",
+    "Slide it 1 square to the right.",
+    "Compare the way it faces with the way it moves."
+   ],
+   "visual": [
+    "Point to the token facing left.",
+    "Point to the orange arrow going right."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two sentences."
+ },
+ {
+  "fid": 595,
+  "set": {
+   "concrete": [
+    "Put an arrow token pointing up on the start square of your printed grid.",
+    "Slide it 2 squares forwards.",
+    "Turn it right.",
+    "Slide it 3 squares forwards."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "First line had two sentences."
+ },
+ {
+  "fid": 597,
+  "set": {
+   "concrete": [
+    "Put an arrow token pointing right on the start square of your printed grid.",
+    "Do each of Tiny's moves in order.",
+    "Look where it stops."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Three lines had two sentences each."
+ },
+ {
+  "fid": 598,
+  "set": {
+   "concrete": [
+    "Put an arrow token pointing up on the start square of your printed grid.",
+    "Slide it forwards along the route to the turn.",
+    "Turn it the way the route turns.",
+    "Slide it forwards to the star."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "First line had two sentences."
+ },
+ {
+  "fid": 599,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 2
+    },
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The strip in 2 matched no step, and the visual tool showed only shape A."
+ }
+]

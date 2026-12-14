@@ -1,0 +1,2456 @@
+[
+ {
+  "id": 2046,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 8,
+     "count2": 5,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 5,
+     "to": 15,
+     "jumps": [
+      [
+       8,
+       10,
+       "+2"
+      ],
+      [
+       10,
+       13,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Ten frame now starts with 8 and 5 as the steps say; number line runs 5 to 15 as drawn."
+ },
+ {
+  "id": 2047,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 4,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to the circle in box 2.",
+    "Count the 4 equal parts.",
+    "Point to the 1 blue part: 1 quarter."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the quartered circle; tools now show a circle, not a strip or bar."
+ },
+ {
+  "id": 2048,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "counterclockwise"
+    }
+   ],
+   "visual": [
+    "Point to the gray arrow pointing up in box 3.",
+    "Point to the red arrow pointing left.",
+    "Trace the blue curved arrow from top to left.",
+    "Clock hands go the other way: counterclockwise."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "counterclockwise"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the turn; card now points to it and tools show the quarter turn left."
+ },
+ {
+  "id": 2049,
+  "set": {
+   "visual": [
+    "Draw a number line in tens from 0 to 100.",
+    "Start at 50.",
+    "Jump 3 tens: 60, 70, 80."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now names the tens number line the tool opens."
+ },
+ {
+  "id": 2050,
+  "set": {
+   "visual": [
+    "Point to the slide clock in box 5.",
+    "Point to the long red hand on 12.",
+    "Point to the short blue hand on 8."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it instead of drawing it."
+ },
+ {
+  "id": 2052,
+  "set": {
+   "visual": [
+    "Point to the top of the clock in box 7.",
+    "Trace a line straight down.",
+    "Circle the number at the bottom: 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock face; point to it instead of drawing one."
+ },
+ {
+  "id": 2055,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows the 2 halves with 1 shaded."
+ },
+ {
+  "id": 2057,
+  "set": {
+   "visual": [
+    "Point to the empty clock on the slide.",
+    "Draw a long hand up to 12.",
+    "Draw a short hand to 11."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock face; draw only the hands."
+ },
+ {
+  "id": 2058,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows the 2 halves with 1 shaded."
+ },
+ {
+  "id": 2059,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows the 2 halves with 1 shaded."
+ },
+ {
+  "id": 2060,
+  "set": {
+   "visual": [
+    "Point to the slide clock.",
+    "Point to the long hand on 12.",
+    "Point to the short hand on 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it instead of drawing it."
+ },
+ {
+  "id": 2062,
+  "set": {
+   "visual": [
+    "Draw a time line: 2, 3, 4.",
+    "Mark 2 o’clock and 3 o’clock.",
+    "Mark half past 3 halfway from 3 to 4.",
+    "Read them left to right."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 2,
+     "to": 4,
+     "den": 2,
+     "labels": [
+      2,
+      3,
+      4
+     ],
+     "marks": [
+      2,
+      3,
+      3.5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed brackets and split the step; tool now shows the time line."
+ },
+ {
+  "id": 2063,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 6 o’clock.",
+    "Turn the long hand half way round.",
+    "Watch where the short hand moves.",
+    "Say “half past 6”, then write 6:30."
+   ],
+   "visual": [
+    "Draw a circle. Draw a line from 12 down to 6: 2 halves.",
+    "Shade the half from 12 to 6.",
+    "Draw the short hand where the geared clock showed it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit hand positions were given away."
+ },
+ {
+  "id": 2064,
+  "set": {
+   "concrete": [
+    "Set a student clock to match the slide clock.",
+    "Point to the long hand: it is on 12.",
+    "Point to the short hand.",
+    "Say the time, then write it."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Trace it up to 12.",
+    "Trace the short hand to its number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice answer was given away and the slide clock was redrawn."
+ },
+ {
+  "id": 2065,
+  "set": {
+   "visual": [
+    "Draw a dot on the 6 of each clock.",
+    "Circle each clock whose long hand touches the dot."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Check could read as check mark; the task is to circle."
+ },
+ {
+  "id": 2066,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Turn the long hand back to 12.",
+    "Read the number the short hand points to.",
+    "Turn the long hand to 6 again."
+   ],
+   "visual": [
+    "Point to the short hand on the slide clock.",
+    "Put a finger on the number it has passed.",
+    "Point to the next number after it."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:30"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer half past 12 was given away; visual now uses the slide clock."
+ },
+ {
+  "id": 2067,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Point to the long hand: it is on 6.",
+    "Point to the number the short hand has passed.",
+    "Say the time, then write it."
+   ],
+   "visual": [
+    "Point to the slide clock.",
+    "Trace the long hand down to 6: half past.",
+    "Trace the short hand to the number it has passed."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "8:30"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer half past 8 was given away; visual now uses the slide clock."
+ },
+ {
+  "id": 2068,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Point to the long hand: it is on 6.",
+    "Point to the number the short hand has passed.",
+    "Say the time."
+   ],
+   "visual": [
+    "Point to the slide clock.",
+    "Trace the long hand down to 6: half past.",
+    "Trace the short hand to the number it has passed."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "5:30"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer half past 5 was given away; visual now uses the slide clock."
+ },
+ {
+  "id": 2070,
+  "set": {
+   "visual": [
+    "Point to the long hand on the slide clock: it is on 6.",
+    "Trace half way round from 12 to 6.",
+    "Say half past 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it instead of drawing it."
+ },
+ {
+  "id": 2071,
+  "set": {
+   "visual": [
+    "Point to each coin on the slide.",
+    "Count on from 10: 10, 20, 25, 26."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the coins; point to them instead of drawing them."
+ },
+ {
+  "id": 2072,
+  "set": {
+   "concrete": [
+    "Put 10 counters on one ten frame and 5 on another.",
+    "Take away the 5.",
+    "Take 2 more off the full frame.",
+    "Count what is left: 8."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Small frame was unclear; one action per line."
+ },
+ {
+  "id": 2075,
+  "set": {
+   "visual": [
+    "Draw 4 sticks for the tens and 7 dots for the ones.",
+    "Circle the 7 dots: the ones digit is 7."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was writing digits, not a picture step."
+ },
+ {
+  "id": 2076,
+  "set": {
+   "visual": [
+    "Point to the 12 blue dots.",
+    "Point to each dashed loop: 6 pairs.",
+    "No dot is left over: even."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the dots in looped pairs; point to them."
+ },
+ {
+  "id": 2077,
+  "set": {
+   "visual": [
+    "Point to the 12 blue dots in loops: 6 pairs.",
+    "Point to the 1 red dot.",
+    "It has no partner: 13 is odd."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the looped pairs and the red dot; point to them."
+ },
+ {
+  "id": 2078,
+  "set": {
+   "visual": [
+    "Point to the shaded numbers on the slide chart.",
+    "They end in 0, 2, 4, 6 or 8.",
+    "Point to 38: it is shaded."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shades the even numbers; point to them instead of shading."
+ },
+ {
+  "id": 2079,
+  "set": {
+   "visual": [
+    "Point to the 9 blue dots.",
+    "Draw a loop around each pair.",
+    "1 dot is left over: odd."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 9 dots; draw loops on them instead of redrawing."
+ },
+ {
+  "id": 2080,
+  "set": {
+   "visual": [
+    "Point to the 16 blue dots.",
+    "Point to each dashed loop: 8 pairs.",
+    "No dot is left over: even."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the dots in looped pairs; point to them."
+ },
+ {
+  "id": 2081,
+  "set": {
+   "concrete": [
+    "Build each number with rods and cubes.",
+    "Pair up the loose cubes.",
+    "1 cube left over: odd."
+   ],
+   "visual": [
+    "Draw the ones of each number as dots in pairs.",
+    "Circle the numbers with 1 dot left over."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "77 loose cubes is too many and a question was used; visual was not a picture."
+ },
+ {
+  "id": 2082,
+  "set": {
+   "visual": [
+    "Draw 7 sticks for 7 tens.",
+    "Draw no dots for the ones.",
+    "Nothing is left over: 70 is even."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was writing digits, not a picture step."
+ },
+ {
+  "id": 2083,
+  "set": {
+   "visual": [
+    "Point to the 8 blue dots.",
+    "Point to each dashed loop: 4 pairs.",
+    "No dot is left over: even."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the dots in looped pairs; point to them."
+ },
+ {
+  "id": 2084,
+  "set": {
+   "visual": [
+    "Point to the 10 blue dots in loops: 5 pairs.",
+    "Point to the 1 red dot.",
+    "It has no partner: odd."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the looped pairs and the red dot; point to them."
+ },
+ {
+  "id": 2085,
+  "set": {
+   "concrete": [
+    "Build each number with rods and cubes.",
+    "Pair up the loose cubes.",
+    "No cube left over: even."
+   ],
+   "visual": [
+    "Draw the ones of each number as dots in pairs.",
+    "Circle the numbers with no dot left over."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "124 loose cubes is too many and a question was used; visual was not a picture."
+ },
+ {
+  "id": 2086,
+  "set": {
+   "visual": [
+    "Draw a box for the hidden tens.",
+    "Draw 6 dots for the ones.",
+    "Join the 6 dots in pairs: none left over."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing, not a picture step."
+ },
+ {
+  "id": 2087,
+  "set": {
+   "concrete": [
+    "Count out 18 cubes.",
+    "Snap them into pairs.",
+    "Look for a cube with no partner."
+   ],
+   "visual": [
+    "Point to the 18 blue dots.",
+    "Draw a loop around each pair.",
+    "Look for a dot with no loop."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit answer was given away and the slide dots were redrawn."
+ },
+ {
+  "id": 2088,
+  "set": {
+   "concrete": [
+    "Count out 10 cubes.",
+    "Snap them into pairs.",
+    "Look for a cube with no partner."
+   ],
+   "visual": [
+    "Point to the 10 blue dots.",
+    "Draw a loop around each pair.",
+    "Look for a dot with no loop."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice answer was given away and the slide dots were redrawn."
+ },
+ {
+  "id": 2089,
+  "set": {
+   "concrete": [
+    "Build 45 with 4 rods and 5 cubes.",
+    "Pair up the 5 cubes.",
+    "Look for a cube with no partner."
+   ],
+   "visual": [
+    "Draw 4 sticks and 5 dots.",
+    "Join the 5 dots in pairs.",
+    "Look for a dot with no partner."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Extra Practice answer was given away; visual was writing, not a picture."
+ },
+ {
+  "id": 2090,
+  "set": {
+   "concrete": [
+    "Put a counter on 16 on a desk number line.",
+    "Jump 2.",
+    "Jump 2 more.",
+    "Say each number you land on."
+   ],
+   "visual": [
+    "Draw a number line from 14 to 20.",
+    "Draw jumps of 2 from 16.",
+    "Write the numbers you land on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answers 18 and 20 were given away."
+ },
+ {
+  "id": 2091,
+  "set": {
+   "concrete": [
+    "Make 3 cubes in pairs: 1 is left over.",
+    "Make 5 cubes in pairs: 1 is left over.",
+    "Push the 2 left-over cubes together.",
+    "Look for a cube with no partner."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer 8, even was given away."
+ },
+ {
+  "id": 2092,
+  "set": {
+   "concrete": [
+    "Build 15 with 1 rod and 5 cubes.",
+    "Pair up the 5 cubes.",
+    "Look for a cube with no partner."
+   ],
+   "visual": [
+    "Draw 5 dots.",
+    "Join the dots in pairs.",
+    "Look for a dot with no partner."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Extra Practice answer was given away; 45 loose cubes too many; visual was not a picture."
+ },
+ {
+  "id": 2093,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 6,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 5,
+     "to": 15,
+     "jumps": [
+      [
+       7,
+       10,
+       "+3"
+      ],
+      [
+       10,
+       13,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Ten frame now starts with 7 and 6 as the steps say; number line runs 5 to 15 as drawn."
+ },
+ {
+  "id": 2094,
+  "set": {
+   "concrete": [
+    "Make 5 pairs of counters.",
+    "Count each pair: 2, 4, 6, 8, 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 12,
+     "jumps": [
+      [
+       0,
+       2,
+       "+2"
+      ],
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       10,
+       "+2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Step now names the counters the tool opens; number line shows every jump of 2."
+ },
+ {
+  "id": 2095,
+  "set": {
+   "visual": [
+    "Point to the blue shape in box 3.",
+    "Touch each side and count: 1 to 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the hexagon; point to it instead of drawing it."
+ },
+ {
+  "id": 2096,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 2,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to the circle in box 4.",
+    "Point to the line down the middle: 2 equal parts.",
+    "Point to the 1 blue part: 1 half."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the half-shaded circle; tools now show a circle, not a strip or bar."
+ },
+ {
+  "id": 2097,
+  "set": {
+   "visual": [
+    "Point to the blue line above the ruler.",
+    "Point to 0 where it starts.",
+    "Count the 1 cm spaces to 6: 6 cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 8,
+     "start": 0,
+     "end": 6
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the ruler; tool now shows the ruler, not cubes."
+ },
+ {
+  "id": 2098,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the line under the towers.",
+    "Count the cubes: A has 5, B has 3.",
+    "Point to the taller tower: A."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the towers; tool now shows both towers."
+ },
+ {
+  "id": 2100,
+  "set": {
+   "concrete": [
+    "Make cube trains: A = 8 cubes, B = 5 cubes, C = 7 cubes.",
+    "Line them up on one start line.",
+    "Take out the shortest first, then the next: B, C, A."
+   ],
+   "visual": [
+    "Point to the start line on the slide.",
+    "Point to each bar: A 8 cm, B 5 cm, C 7 cm.",
+    "Number the bars 1, 2, 3, shortest first."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the bars; concrete now names the cube trains the tool opens."
+ },
+ {
+  "id": 2101,
+  "set": {
+   "concrete": [
+    "Make cube trains: A = 9 cubes, B = 4 cubes, C = 6 cubes.",
+    "Line them up on one start line.",
+    "Take out the shortest first, then the next: B, C, A."
+   ],
+   "visual": [
+    "Point to the start line on the slide.",
+    "Trace each dotted line to its end.",
+    "Number the lines 1, 2, 3, shortest first."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the lines; concrete now names the cube trains the tool opens."
+ },
+ {
+  "id": 2102,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      6,
+      8,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the line under the towers.",
+    "Count the cubes: A 6, B 8, C 5.",
+    "Number the towers 1, 2, 3, tallest first."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the towers; tool now shows all 3 towers."
+ },
+ {
+  "id": 2103,
+  "set": {
+   "concrete": [
+    "Make cube trains: A = 7 cubes, B = 10 cubes, C = 3 cubes.",
+    "Line them up on one start line.",
+    "Take out the shortest first, then the next: C, A, B."
+   ],
+   "visual": [
+    "Point to the start line on the slide.",
+    "Trace each bar to its end.",
+    "Number the bars 1, 2, 3, shortest first."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the bars; concrete now names the cube trains the tool opens."
+ },
+ {
+  "id": 2104,
+  "set": {
+   "concrete": [
+    "Lay a crayon on a ruler from 3 to 9.",
+    "Slide it to 0 and read 6 cm.",
+    "Lay the 7 cm pencil next to it."
+   ],
+   "visual": [
+    "Point to the red crayon: it starts at 3.",
+    "Count the cm spaces from 3 to 9: 6.",
+    "Point to the pencil: it goes from 0 to 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 3,
+     "end": 9,
+     "object": "crayon"
+    },
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 0,
+     "end": 7,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Slide already shows the rulers; point to them; one action per line."
+ },
+ {
+  "id": 2107,
+  "set": {
+   "concrete": [
+    "Make cube trains: A = 5 cubes, B = 9 cubes, C = 7 cubes.",
+    "Line them up on one start line.",
+    "Take out the shortest first, then the next: A, C, B."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete now names the cube trains the tool opens."
+ },
+ {
+  "id": 2108,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      7,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows all 3 towers."
+ },
+ {
+  "id": 2109,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 35,
+     "start": 0,
+     "end": 31
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "A 15 cm ruler cannot show the 25, 18 and 31 cm strips."
+ },
+ {
+  "id": 2110,
+  "set": {
+   "concrete": [
+    "Build A: 22 cubes in sticks of 10.",
+    "Break A into 2 equal towers: 11 each. B is 11.",
+    "Build C: 14 cubes.",
+    "Stand them side by side: A, C, B."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Uses cube sticks for 36 cubes; one action per line."
+ },
+ {
+  "id": 2111,
+  "set": {
+   "concrete": [
+    "Make cube trains: A = 6 cubes, B = 9 cubes, C = 4 cubes.",
+    "Line them up on one start line.",
+    "Take out the longest first, then the next.",
+    "Write the letters in that order."
+   ],
+   "visual": [
+    "Point to the start line on the slide.",
+    "Trace each dotted line to its end.",
+    "Number the lines 1, 2, 3, longest first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit answer was given away and the slide lines were redrawn."
+ },
+ {
+  "id": 2112,
+  "set": {
+   "concrete": [
+    "Make cube trains: A = 6 cubes, B = 3 cubes, C = 9 cubes.",
+    "Line them up on one start line.",
+    "Take out the longest first, then the next.",
+    "Write the letters in that order."
+   ],
+   "visual": [
+    "Point to the start line on the slide.",
+    "Trace each bar to its end.",
+    "Number the bars 1, 2, 3, longest first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given away and the slide bars were redrawn."
+ },
+ {
+  "id": 2113,
+  "set": {
+   "concrete": [
+    "Hold a 15 cm strip next to a meter stick.",
+    "Point to the longer one."
+   ],
+   "visual": [
+    "Draw a short bar for 15 cm.",
+    "Draw a very long bar for 1 m.",
+    "Point to the longer bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice answer was given away; removed brackets."
+ },
+ {
+  "id": 2114,
+  "set": {
+   "concrete": [
+    "Cut a 10 cm strip.",
+    "Hold it next to 8 cm, 9 cm and 12 cm strips.",
+    "Hold it next to a meter stick.",
+    "Keep the ones longer than the 10 cm strip."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Mark 10.",
+    "Mark 8, 9 and 12.",
+    "Circle the marks after 10."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer was given away."
+ },
+ {
+  "id": 2115,
+  "set": {
+   "concrete": [
+    "Show 9 cm on a ruler.",
+    "Show 1 m on a meter stick.",
+    "Lay them side by side.",
+    "Point to the longer one."
+   ],
+   "visual": [
+    "Draw a short bar for 9 cm.",
+    "Draw a long bar for 1 m.",
+    "Point to the longer bar."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "9 cm",
+       "value": 9
+      },
+      {
+       "label": "1 m",
+       "value": 100
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice explanation was given away; tool now shows both bars."
+ },
+ {
+  "id": 2116,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 10.",
+    "Mark 6, 9 and 4.",
+    "Read the marks from 0."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice order was given away."
+ },
+ {
+  "id": 2117,
+  "set": {
+   "visual": [
+    "Draw 2 ten frames.",
+    "Draw 6 dots and 4 dots in the first frame: 10.",
+    "Draw 3 dots in the second frame: 13."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual now draws the ten frames the tool opens, one action per line."
+ },
+ {
+  "id": 2118,
+  "set": {
+   "visual": [
+    "Point to the bar in box 2.",
+    "Count the 4 equal parts.",
+    "Point to the 1 blue part: 1 quarter."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar in 4 parts; point to it instead of drawing it."
+ },
+ {
+  "id": 2119,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows 8 with the empty squares for students to count."
+ },
+ {
+  "id": 2121,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "b": 54,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows both 45 and 54."
+ },
+ {
+  "id": 2122,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 38,
+     "b": 83,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows both 38 and 83."
+ },
+ {
+  "id": 2123,
+  "set": {
+   "visual": [
+    "Point to the 2 yellow rods in box 7.",
+    "Point to the 6 red cubes.",
+    "Count 10, 20, then 21 to 26."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 26,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual was writing digits; slide shows rods and cubes to point to."
+ },
+ {
+  "id": 2125,
+  "set": {
+   "visual": [
+    "Point to the 3 orange dots on the slide number line.",
+    "Read them from left to right: smallest first."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 55,
+     "to": 70,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      64,
+      58,
+      68
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already marks the numbers on a 55 to 70 line; point to it."
+ },
+ {
+  "id": 2130,
+  "set": {
+   "concrete": [
+    "Say each word.",
+    "Build each number with bundles of 10 straws.",
+    "14 has 1 bundle. 48 has 4. 84 has 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "marks": [
+      48,
+      14,
+      84
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete names the bundles the tool opens; visual tool now shows the number line."
+ },
+ {
+  "id": 2135,
+  "set": {
+   "concrete": [
+    "Build 58, 85 and 8 with rods and cubes.",
+    "Count the rods in each.",
+    "Fewest rods is the smallest."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 58,
+     "b": 85,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "shade": [
+      8,
+      58,
+      85
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit answer was given away; tools now match rods and the 3 marked numbers."
+ },
+ {
+  "id": 2136,
+  "set": {
+   "concrete": [
+    "Count each group.",
+    "Build them with rods and cubes.",
+    "Fewest rods is the smallest. Same rods? Compare the cubes."
+   ],
+   "visual": [
+    "Mark each count on a number line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 60,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice counts were given away in the steps and the tool."
+ },
+ {
+  "id": 2137,
+  "set": {
+   "visual": [
+    "Point to the 3 orange dots on the slide number line.",
+    "Read them from left to right: smallest first."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 30,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      27,
+      22,
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already marks the numbers on a 20 to 30 line; point to it."
+ },
+ {
+  "id": 2140,
+  "set": {
+   "concrete": [
+    "Count the rods and cubes in each picture.",
+    "Build each one with rods and cubes.",
+    "Find the fewest rods and the most rods."
+   ],
+   "visual": [
+    "Mark each count on a number line.",
+    "Left end: smallest. Right end: greatest."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 60,
+     "step": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice counts and answers were given away in the steps and the tool."
+ },
+ {
+  "id": 2141,
+  "set": {
+   "concrete": [
+    "Build 24 and 21 with rods and cubes.",
+    "Compare the rods, then the cubes.",
+    "Build 19 and 31.",
+    "Compare the rods, then the cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice reasoning and answer were given away."
+ },
+ {
+  "id": 2142,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "49",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "pvchart digits must be a string as TOOL_KEYS shows."
+ },
+ {
+  "id": 2144,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Ten frame now shows 7 red and 3 yellow as the steps say."
+ },
+ {
+  "id": 2145,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 89,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 85,
+     "to": 92,
+     "jumps": [
+      [
+       88,
+       89,
+       "+1"
+      ],
+      [
+       89,
+       90,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools now show 89 and the 85 to 92 line with the jumps the steps name."
+ },
+ {
+  "id": 2146,
+  "set": {
+   "visual": [
+    "Point to the left ends of the 2 lines: they start together.",
+    "Trace each line to its end.",
+    "Point to the line that goes further: the bottom line."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide lines have no squares to count; point to the lines instead."
+ },
+ {
+  "id": 2147,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows the 5 sticks of ten the step draws."
+ },
+ {
+  "id": 2148,
+  "set": {
+   "visual": [
+    "Point to the 3 yellow rods: 10, 20, 30.",
+    "Point to the 5 red cubes: 31 to 35."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 35,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the rods and cubes; point to them."
+ },
+ {
+  "id": 2149,
+  "set": {
+   "visual": [
+    "Draw 6 sticks and 7 dots for 67.",
+    "Circle the sticks: 6 tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 7
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was writing digits in a chart, not a picture."
+ },
+ {
+  "id": 2150,
+  "set": {
+   "visual": [
+    "Point to 17 at the top of the slide model.",
+    "Point to the 5 part.",
+    "Draw 12 dots in the empty circle."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model; point to it instead of drawing it."
+ },
+ {
+  "id": 2151,
+  "set": {
+   "concrete": [
+    "Build 25 with 2 ten rods and 5 one cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part: 20 and 5."
+   ],
+   "visual": [
+    "Point to the 2 yellow rods: 20.",
+    "Point to the 5 red cubes: 5.",
+    "Write 20 and 5 in the empty circles."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the rods, cubes and part-whole model; one action per line."
+ },
+ {
+  "id": 2152,
+  "set": {
+   "concrete": [
+    "Build 63 with 6 ten rods and 3 one cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part: 60 and 3."
+   ],
+   "visual": [
+    "Point to the 6 tens part on the slide.",
+    "Draw 6 sticks under it: 60.",
+    "Point to the 3 ones part: 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the part-whole model; one action per line."
+ },
+ {
+  "id": 2153,
+  "set": {
+   "concrete": [
+    "Build 56 with 5 ten rods and 6 one cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part: 50 and 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 56,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 5 yellow rods: 50.",
+    "Point to the 6 red cubes.",
+    "Write 6 in the empty circle."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the rods and model; tool now opens rods and cubes."
+ },
+ {
+  "id": 2154,
+  "set": {
+   "concrete": [
+    "Build 48 with 4 ten rods and 8 one cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part: 40 and 8."
+   ],
+   "visual": [
+    "Point to the 4 yellow rods: 40.",
+    "Point to the 8 red cubes: 8.",
+    "Write 40 and 8 in the empty circles."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the rods, cubes and part-whole model; one action per line."
+ },
+ {
+  "id": 2155,
+  "set": {
+   "concrete": [
+    "Build 79 with 7 ten rods and 9 one cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part: 70 and 9."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Last line had two actions."
+ },
+ {
+  "id": 2158,
+  "set": {
+   "concrete": [
+    "Build 34 with 3 ten rods and 4 one cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part: 30 and 4."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Last line had two actions."
+ },
+ {
+  "id": 2159,
+  "set": {
+   "concrete": [
+    "Build 41 with 4 ten rods and 1 one cube.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cube in the other part circle.",
+    "Count each part: 40 and 1."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 41,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model with 41 on top.",
+    "Draw 4 sticks in one part. Write 40.",
+    "Draw 1 dot in the other part. Write 1."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool now opens rods and cubes; fixed 1 cube and 1 dot wording."
+ },
+ {
+  "id": 2160,
+  "set": {
+   "concrete": [
+    "Build 72 with 7 ten rods and 2 one cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part: 70 and 2."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 72,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool now opens rods and cubes; one action per line."
+ },
+ {
+  "id": 2161,
+  "set": {
+   "concrete": [
+    "Build 74 with ten rods and one cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part."
+   ],
+   "visual": [
+    "Draw a part-whole model with 74 on top.",
+    "Draw the tens as sticks in one part.",
+    "Draw the ones as dots in the other part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit answers 70 and 4 were given away."
+ },
+ {
+  "id": 2162,
+  "set": {
+   "concrete": [
+    "Take 5 rods and 8 cubes.",
+    "Count the rods in tens.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Draw 5 sticks and 8 dots.",
+    "Count the sticks in tens, then count on the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit answer 58 was given away."
+ },
+ {
+  "id": 2163,
+  "set": {
+   "concrete": [
+    "Build the picture with rods and cubes.",
+    "Count the rods in tens.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to each yellow rod and count in tens.",
+    "Point to each red cube and count on."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 52,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given away and the slide picture was redrawn."
+ },
+ {
+  "id": 2164,
+  "set": {
+   "concrete": [
+    "Build 86 with rods and cubes.",
+    "Cover the 8 rods: that is the 80 part.",
+    "Count the cubes left."
+   ],
+   "visual": [
+    "Point to 86 at the top of the slide model.",
+    "Point to the 80 part.",
+    "Draw the ones as dots in the empty circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 86,
+     "parts": [
+      80,
+      "?"
+     ],
+     "answer": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given away; slide already shows the part-whole model."
+ },
+ {
+  "id": 2165,
+  "set": {
+   "concrete": [
+    "Build 93: 9 rods and 3 cubes.",
+    "Then build 8 rods and 5 cubes.",
+    "Count the rods in tens, then the cubes."
+   ],
+   "visual": [
+    "Draw 9 sticks and 3 dots for 93.",
+    "Draw 8 sticks and 5 dots.",
+    "Count each picture in tens, then ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 9,
+     "ones": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Extra Practice answer 85 was given away; visual was writing, not a picture."
+ },
+ {
+  "id": 2166,
+  "set": {
+   "concrete": [
+    "Take 5 rods and 9 cubes.",
+    "Count the rods in tens.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to the 50 part and the 9 part on the slide.",
+    "Draw 5 sticks and 9 dots.",
+    "Count them to find the whole."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice answer 59 was given away; slide already shows the model."
+ },
+ {
+  "id": 2167,
+  "set": {
+   "visual": [
+    "Draw 4 sticks and 5 dots: 45.",
+    "Point to the 2 parts of each model.",
+    "Circle each model that matches the drawing."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Check could read as check mark; the task is to circle."
+ },
+ {
+  "id": 2168,
+  "set": {
+   "concrete": [
+    "Pick 2 digit cards, for example 5 and 9.",
+    "Build 59: 5 rods, 9 cubes.",
+    "Split into 50 and 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 59,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "T",
+      "O"
+     ],
+     "digits": "59"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Replaced e.g.; tool now builds the 59 the steps use."
+ },
+ {
+  "id": 2169,
+  "set": {
+   "concrete": [
+    "Take 9 rods and 3 cubes.",
+    "Count the rods in tens.",
+    "Count on the cubes.",
+    "Compare with 39."
+   ],
+   "visual": [
+    "Draw 9 sticks and 3 dots.",
+    "Draw 3 sticks and 9 dots for 39.",
+    "Compare the 2 pictures."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice answer 93 was given away; removed brackets."
+ },
+ {
+  "id": 2171,
+  "set": {
+   "visual": [
+    "Point to the long hand on the slide clock: it is on 6.",
+    "Trace half way round from 12 to 6.",
+    "Point to the short hand between 5 and 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it instead of drawing it."
+ },
+ {
+  "id": 2172,
+  "set": {
+   "visual": [
+    "Point to the circle in box 3.",
+    "Count the 4 equal parts: 1, 2, 3, 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the circle in 4 parts; point to it instead of drawing it."
+ },
+ {
+  "id": 2174,
+  "set": {
+   "visual": [
+    "Point to the long hand on the slide clock: it is on 6.",
+    "Trace half way round from 12 to 6.",
+    "Point to the short hand just past 7."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it instead of drawing it."
+ },
+ {
+  "id": 2175,
+  "set": {
+   "visual": [
+    "Point to the circle in box 6.",
+    "Count the 4 equal parts.",
+    "Point to the 1 blue part: 1 quarter."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded circle; point to it instead of drawing it."
+ },
+ {
+  "id": 2176,
+  "set": {
+   "visual": [
+    "Point to 12 on the clock in box 7.",
+    "Trace a quarter of the way round to the right.",
+    "Circle the number on the right side: 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it instead of drawing it."
+ },
+ {
+  "id": 2177,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 4 o’clock.",
+    "Turn the long hand 1 quarter round to 3.",
+    "Watch the short hand move just past 4.",
+    "Say “quarter past 4”."
+   ],
+   "visual": [
+    "Point to the long hand on 3.",
+    "Point to the shaded quarter from 12 to 3.",
+    "Point to the short hand just past 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the clock and shaded quarter; one action per line."
+ },
+ {
+  "id": 2178,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 4 o’clock.",
+    "Turn the long hand round to 9: 1 quarter is left to 12.",
+    "Watch the short hand move nearly to 5.",
+    "Say “quarter to 5”."
+   ],
+   "visual": [
+    "Point to the long hand on 9.",
+    "Point to the shaded quarter from 9 to 12.",
+    "Point to the short hand nearly at 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the clock and shaded quarter; one action per line."
+ },
+ {
+  "id": 2179,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 8 o’clock.",
+    "Turn the long hand 1 quarter round to 3.",
+    "Watch the short hand move just past 8.",
+    "Say “quarter past 8”."
+   ],
+   "visual": [
+    "Point to the long hand on 3.",
+    "Trace the quarter from 12 to 3.",
+    "Point to the short hand just past 8."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the clock; one action per line."
+ },
+ {
+  "id": 2180,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 3 o’clock.",
+    "Turn the long hand 1 quarter round to 3.",
+    "Watch the short hand move just past 3.",
+    "Say “quarter past 3”."
+   ],
+   "visual": [
+    "Point to the empty clock on the slide.",
+    "Shade from 12 to 3.",
+    "Draw the long hand on 3.",
+    "Draw the short hand just past 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the clock face; draw only the hands; one action per line."
+ },
+ {
+  "id": 2181,
+  "set": {
+   "visual": [
+    "Point to the slide clock.",
+    "Point to the long hand on 9.",
+    "Circle the numbers 4 and 5 by the short hand."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Wording now says Circle; slide already shows the clock."
+ },
+ {
+  "id": 2182,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 2 o’clock.",
+    "Turn the long hand 1 quarter round to 3.",
+    "Watch the short hand move just past 2.",
+    "Say “quarter past 2”."
+   ],
+   "visual": [
+    "Point to the long hand on 3.",
+    "Trace the quarter from 12 to 3.",
+    "Point to the short hand just past 2."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the clock; one action per line."
+ },
+ {
+  "id": 2183,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 10 o’clock.",
+    "Turn the long hand round to 9: 1 quarter is left to 12.",
+    "Watch the short hand move nearly to 11.",
+    "Say “quarter to 11”."
+   ],
+   "visual": [
+    "Point to the long hand on 9.",
+    "Trace the quarter left from 9 to 12.",
+    "Point to the short hand nearly at 11."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the clock; one action per line."
+ },
+ {
+  "id": 2184,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 8 o’clock.",
+    "Turn the long hand round to 9: 1 quarter is left to 12.",
+    "Watch the short hand move nearly to 9.",
+    "Say “quarter to 9”."
+   ],
+   "visual": [
+    "Point to the empty clock on the slide.",
+    "Shade from 9 to 12: the quarter left.",
+    "Draw the long hand on 9.",
+    "Draw the short hand nearly at 9."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the clock face; draw only the hands; one action per line."
+ },
+ {
+  "id": 2186,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 12 o’clock.",
+    "Turn the long hand 1 quarter round.",
+    "Watch where the short hand moves.",
+    "Say “quarter past 12”."
+   ],
+   "visual": [
+    "Point to the empty clock on the slide.",
+    "Shade the first quarter from 12.",
+    "Draw the long hand at the end of the shaded quarter.",
+    "Draw the short hand."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Exit hand positions were given away; slide already shows the clock face."
+ },
+ {
+  "id": 2187,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Point to the long hand.",
+    "Point to the short hand.",
+    "Say the time."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Trace from 12 to the long hand.",
+    "Point to the short hand."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice answer was given away and the slide clock was redrawn."
+ },
+ {
+  "id": 2188,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Point to the long hand.",
+    "Point to the short hand.",
+    "Say the time."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Trace from 12 to the long hand.",
+    "Point to the short hand."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice answer was given away and the slide clock was redrawn."
+ },
+ {
+  "id": 2189,
+  "set": {
+   "concrete": [
+    "Set 4 student clocks to match the slide clocks.",
+    "Put a sticker on the 3 of each clock.",
+    "Keep the clocks whose long hand is on the sticker."
+   ],
+   "visual": [
+    "Draw a dot on the 3 of each clock.",
+    "Circle each clock whose long hand touches the dot."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Clock times named the answers; Check could read as check mark."
+ },
+ {
+  "id": 2190,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Point to the long hand and read its number.",
+    "Point to the short hand and read the number it is near.",
+    "Compare with what Jo says."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Trace from the long hand round to 12.",
+    "Point to the short hand."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice answer quarter to 4 was given away and the slide clock was redrawn."
+ },
+ {
+  "id": 2191,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Point to the long hand.",
+    "Point to the short hand.",
+    "Say the time."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Trace from 12 to the long hand.",
+    "Point to the short hand."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice answer quarter to 2 was given away and the slide clock was redrawn."
+ }
+]

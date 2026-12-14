@@ -1,0 +1,257 @@
+[
+ {
+  "id": "g2-roman-numerals-to-12|19|1",
+  "slug": "g2-roman-numerals-to-12",
+  "slide": 19,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-the-4-times-table|23|1",
+  "slug": "g2-the-4-times-table",
+  "slide": 23,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-compare-capacity-and-volume|16|1",
+  "slug": "g2-compare-capacity-and-volume",
+  "slide": 16,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-hundreds-tens-and-ones|15|1",
+  "slug": "g2-hundreds-tens-and-ones",
+  "slide": 15,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-hours-and-minutes-use-start-and-end-times|19|1",
+  "slug": "g2-hours-and-minutes-use-start-and-end-times",
+  "slide": 19,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-estimate-answers|20|1",
+  "slug": "g2-estimate-answers",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-how-many-ways|7|1",
+  "slug": "g2-how-many-ways",
+  "slide": 7,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "fits slide 7, but the card also shows on Exit slide 19, which has no hats, scarves or table picture",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The visual points to hats, scarves and a Hat and Scarf table that the Exit slide 19 (where this card also shows) does not have.",
+  "suggested": "Give slide 19 its own card. concrete: \"Put 3 hat cards in a column.\" \"Put 2 scarf cards in a row.\" \"Put a counter for each hat and scarf pair.\" \"Count the counters.\" visual: \"Draw 3 hats and 2 scarves.\" \"Draw a line from each hat to each scarf.\" \"Count the lines.\" tools: null. Keep the current card on slide 7 only."
+ },
+ {
+  "id": "g2-years-months-and-days|4|3",
+  "slug": "g2-years-months-and-days",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-add-and-subtract-10s|18|1",
+  "slug": "g2-add-and-subtract-10s",
+  "slide": 18,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-convert-pounds-and-pence-us-dollars-cents|10|1",
+  "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+  "slide": 10,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-multiples-of-5-and-10|1|4",
+  "slug": "g2-multiples-of-5-and-10",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-count-in-50s|10|1",
+  "slug": "g2-count-in-50s",
+  "slide": 10,
+  "verdict": "minor",
+  "checks": {
+   "math": "8 boxes but only 7 jumps and 7 coins; the first box is 0",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "\"Lay one coin for each box\" gives 8 coins (400), but the track has 7 jumps and the tool has 7 coins.",
+  "suggested": "concrete: \"Use 50 dh coins. Lay one coin for each +50 jump.\" \"Say the total at each coin.\" (visual and tools unchanged)"
+ },
+ {
+  "id": "g2-reasoning-with-fractions-of-an-amount|7|1",
+  "slug": "g2-reasoning-with-fractions-of-an-amount",
+  "slide": 7,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "\"3 groups are used. 2 groups left: 6.\" is vague and not tied to red and green"
+  },
+  "problem": "The last concrete line does not say which groups are red and which are green.",
+  "suggested": "concrete: \"Count out 15 counters for the balloons.\" \"Share them into 5 equal groups: 3 in each.\" \"3 groups are red. Move them away.\" \"Count the 2 green groups: 6.\" (visual unchanged; tools null)"
+ },
+ {
+  "id": "g2-divide-by-8|8|1",
+  "slug": "g2-divide-by-8",
+  "slide": 8,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "the 8 tray shapes are blue-edged rounded boxes; the only circles are the red dots",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "\"8 blue circles\" does not match the picture: the trays are blue rounded boxes and the circles are red dots.",
+  "suggested": "visual: \"Point to the 8 blue boxes. They are the trays.\" \"Count the red dots in 1 box: 2.\" (concrete unchanged; tools null)"
+ },
+ {
+  "id": "g2-scaling|8|1",
+  "slug": "g2-scaling",
+  "slide": 8,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

@@ -1,0 +1,10 @@
+Chunk 06 (fids 1200 to 1399)
+Items checked: 200
+Items changed: 88
+Kinds:
+answer: 43
+steps: 43
+tool: 16
+wording: 12
+math: 1
+picture: 0

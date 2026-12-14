@@ -1,0 +1,800 @@
+[
+ {
+  "mid": 568,
+  "slide": 12,
+  "set": {
+   "visual": [
+    "Draw 19 and 41 with sticks for tens and dots for ones.",
+    "Count the sticks first: 1 ten and 4 tens.",
+    "Circle True or False."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "Slide 12 has no base 10 picture and asks True or False, not a sign."
+ },
+ {
+  "mid": 578,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Lay 1 ten rod on each group of 10 balls on the slide.",
+    "Put 1 cube on the ball left over.",
+    "Count the rods in tens.",
+    "Count on the cube."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 6 lines and 41 loose cubes; the cube tool also showed the 41 total on the You Do slide."
+ },
+ {
+  "mid": 578,
+  "slide": 26,
+  "set": {
+   "concrete": [
+    "Lay 1 ten rod on each group of 10 balls on the slide.",
+    "Put 1 cube on the ball left over.",
+    "Count the rods in tens.",
+    "Count on the cube."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 6 lines and 41 loose cubes; the cube tool also showed the 41 total on the You Do slide."
+ },
+ {
+  "mid": 582,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Build 89 with 8 rods and 9 cubes.",
+    "Add 1 cube.",
+    "Exchange 10 cubes for a rod.",
+    "Say the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 582,
+  "slide": 27,
+  "set": {
+   "concrete": [
+    "Build 89 with 8 rods and 9 cubes.",
+    "Add 1 cube.",
+    "Exchange 10 cubes for a rod.",
+    "Say the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 585,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Build a tower of 20 cubes.",
+    "Take away 2 at a time: 18, 16, 14.",
+    "Take away 2 more.",
+    "Count the cubes left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 585,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Build a tower of 20 cubes.",
+    "Take away 2 at a time: 18, 16, 14.",
+    "Take away 2 more.",
+    "Count the cubes left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 592,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Put a counter on 6 on a number track.",
+    "Jump it 1 box at a time: 1, 2, 3.",
+    "Say the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ },
+ {
+  "mid": 592,
+  "slide": 26,
+  "set": {
+   "concrete": [
+    "Put a counter on 6 on a number track.",
+    "Jump it 1 box at a time: 1, 2, 3.",
+    "Say the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ },
+ {
+  "mid": 595,
+  "slide": 22,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "sequencecards",
+     "cards": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "mode": "week"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool's find Friday setup points to a weekend day on the question slide."
+ },
+ {
+  "mid": 598,
+  "slide": 25,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The track hid box 2, which marks where the car stops on the question slide."
+ },
+ {
+  "mid": 599,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Lay a pencil with the tip ←. It is the bus.",
+    "Push it forwards.",
+    "Turn it around.",
+    "Push it forwards again."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ },
+ {
+  "mid": 599,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Lay a pencil with the tip ←. It is the bus.",
+    "Push it forwards.",
+    "Turn it around.",
+    "Push it forwards again."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ },
+ {
+  "mid": 601,
+  "slide": 11,
+  "set": {
+   "visual": [
+    "Point to the gray start arrow on the slide: up.",
+    "Point to the red end arrow: down.",
+    "Turn your finger from up to down, a quarter turn at a time.",
+    "2 quarter turns: a half turn."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide 11 has start and end boxes but no blue turn arrow."
+ },
+ {
+  "mid": 603,
+  "slide": 20,
+  "set": {
+   "visual": [
+    "Point to the gray start arrow on the slide: left.",
+    "Point to the red end arrow: right.",
+    "Turn your finger from left to right, a quarter turn at a time.",
+    "Count the quarter turns."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide 20 has start and end boxes but no blue turn arrow."
+ },
+ {
+  "mid": 605,
+  "slide": 3,
+  "set": {
+   "concrete": [
+    "Make it: cut a paper rectangle on its line.",
+    "Count the parts."
+   ],
+   "visual": [
+    "See it: point to the rectangle on the slide.",
+    "Touch each part and count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The Check question asks to count the parts, not to check if they are equal."
+ },
+ {
+  "mid": 605,
+  "slide": 4,
+  "set": {
+   "concrete": [
+    "Make it: cut a paper rectangle on its line.",
+    "Count the parts."
+   ],
+   "visual": [
+    "See it: point to the rectangle on the slide.",
+    "Touch each part and count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The Check question asks to count the parts, not to check if they are equal."
+ },
+ {
+  "mid": 606,
+  "slide": 3,
+  "set": {
+   "concrete": [
+    "Make it: cut a paper square on its 2 lines.",
+    "Count the parts."
+   ],
+   "visual": [
+    "See it: point to the square on the slide.",
+    "Touch each part and count."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The Check square has 2 lines and the question asks to count the parts."
+ },
+ {
+  "mid": 606,
+  "slide": 4,
+  "set": {
+   "concrete": [
+    "Make it: cut a paper square on its 2 lines.",
+    "Count the parts."
+   ],
+   "visual": [
+    "See it: point to the square on the slide.",
+    "Touch each part and count."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The Check square has 2 lines and the question asks to count the parts."
+ },
+ {
+  "mid": 606,
+  "slide": 15,
+  "set": {
+   "concrete": [
+    "Make it: cut paper copies of squares A and B on their lines.",
+    "Lay the parts of each square on top of each other.",
+    "Find the square whose 4 parts all match."
+   ],
+   "visual": [
+    "See it: look at the 4 parts of square A and of square B.",
+    "Check if all 4 parts are the same size."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide 15 shows 2 squares with 2 lines each, not 1 square with 1 line."
+ },
+ {
+  "mid": 606,
+  "slide": 16,
+  "set": {
+   "concrete": [
+    "Make it: cut paper copies of squares A and B on their lines.",
+    "Lay the parts of each square on top of each other.",
+    "Find the square whose 4 parts all match."
+   ],
+   "visual": [
+    "See it: look at the 4 parts of square A and of square B.",
+    "Check if all 4 parts are the same size."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide 15 shows 2 squares with 2 lines each, not 1 square with 1 line."
+ },
+ {
+  "mid": 606,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Make it: fold a paper square so the edges meet.",
+    "Open it.",
+    "Lay one part on the other."
+   ],
+   "visual": [
+    "See it: draw a line on the square on the slide.",
+    "Check if the 2 parts are the same size."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The slide 18 square has no line to cut on."
+ },
+ {
+  "mid": 607,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Make it: cut paper copies of shapes A, B, C and D on their lines.",
+    "Lay the 2 parts of each shape on top of each other.",
+    "Count the shapes whose parts match."
+   ],
+   "visual": [
+    "See it: look at the 2 parts of each shape, A to D.",
+    "Check if they are the same size.",
+    "Count the shapes with equal parts."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "Slide 13 shows 4 different shapes and asks how many have equal parts."
+ },
+ {
+  "mid": 607,
+  "slide": 16,
+  "set": {
+   "concrete": [
+    "Make it: cut paper copies of shapes A, B, C and D on their lines.",
+    "Lay the 2 parts of each shape on top of each other.",
+    "Count the shapes whose parts match."
+   ],
+   "visual": [
+    "See it: look at the 2 parts of each shape, A to D.",
+    "Check if they are the same size.",
+    "Count the shapes with equal parts."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "Slide 13 shows 4 different shapes and asks how many have equal parts."
+ },
+ {
+  "mid": 612,
+  "slide": 23,
+  "set": {
+   "visual": [
+    "Point to Tiny's orange arrow. It is left of the red mark at 25.",
+    "Count on from 25 with a finger: 26, 27, 28.",
+    "Circle where 28 goes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The line 28 is more than 25 gives the reason that is the answer on the question slide."
+ },
+ {
+  "mid": 614,
+  "slide": 14,
+  "set": {
+   "concrete": [
+    "Put 2 red counters in one part of a part-whole mat.",
+    "Put 1 yellow counter in the other part.",
+    "Swap the 2 parts.",
+    "Push them all into the whole and count."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ },
+ {
+  "mid": 614,
+  "slide": 15,
+  "set": {
+   "concrete": [
+    "Put 2 red counters in one part of a part-whole mat.",
+    "Put 1 yellow counter in the other part.",
+    "Swap the 2 parts.",
+    "Push them all into the whole and count."
+   ],
+   "visual": [
+    "Point to the model on the slide: 3 on top, 2 and 1 below.",
+    "Draw 2 dots and 1 dot in 2 colors.",
+    "Touch whole, part, part for each fact."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Concrete had 6 lines, and slide 15 puts the whole first."
+ },
+ {
+  "mid": 614,
+  "slide": 16,
+  "set": {
+   "concrete": [
+    "Put 2 red counters in one part of a part-whole mat.",
+    "Put 1 yellow counter in the other part.",
+    "Swap the 2 parts.",
+    "Push them all into the whole and count."
+   ],
+   "visual": [
+    "Point to the model on the slide: 3 on top, 2 and 1 below.",
+    "Draw 2 dots and 1 dot in 2 colors.",
+    "Touch whole, part, part for each fact."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Concrete had 6 lines, and slide 15 puts the whole first."
+ },
+ {
+  "mid": 620,
+  "slide": 16,
+  "set": {
+   "visual": [
+    "Point to the 12 counters and the 4 empty plates on the slide.",
+    "Draw 1 dot on each plate, again and again, until 12 are drawn.",
+    "Count the dots on 1 plate."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide 16 shows 12 counters and empty plates, not 4 filled groups."
+ },
+ {
+  "mid": 620,
+  "slide": 18,
+  "set": {
+   "visual": [
+    "Point to the 12 counters and the 4 empty plates on the slide.",
+    "Draw 1 dot on each plate, again and again, until 12 are drawn.",
+    "Count the dots on 1 plate."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide 16 shows 12 counters and empty plates, not 4 filled groups."
+ },
+ {
+  "mid": 621,
+  "slide": 19,
+  "set": {
+   "visual": [
+    "Point to the 16 counters and the 4 empty plates on the slide.",
+    "Draw 1 dot on each plate, again and again, until 16 are drawn.",
+    "Count the dots on 1 plate."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The Exit slide shows 16 counters and empty plates, not filled plates."
+ },
+ {
+  "mid": 622,
+  "slide": 14,
+  "set": {
+   "visual": [
+    "Point to the 4 plates on the slide.",
+    "Point to 1 plate.",
+    "Count its dots."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide 14 already shows 2 dots on each plate, so nothing needs drawing."
+ },
+ {
+  "mid": 622,
+  "slide": 18,
+  "set": {
+   "visual": [
+    "Point to the 4 plates on the slide.",
+    "Point to 1 plate.",
+    "Count its dots."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide 14 already shows 2 dots on each plate, so nothing needs drawing."
+ },
+ {
+  "mid": 624,
+  "slide": 8,
+  "set": {
+   "visual": [
+    "Point to the rectangle on the slide.",
+    "Count its 4 parts.",
+    "Color 1 part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The I Do rectangle is already split into 4 parts."
+ },
+ {
+  "mid": 640,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates and 12 counters in a pile. They are the cookies.",
+    "Give 1 to each plate: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count 1 of the plates."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 640,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates and 12 counters in a pile. They are the cookies.",
+    "Give 1 to each plate: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count 1 of the plates."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 634,
+  "slide": 25,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes and a tower of 2 cubes.",
+    "Stand them side by side.",
+    "Find the taller tower."
+   ],
+   "visual": [
+    "Draw a tower of 5 cubes and a tower of 2 cubes.",
+    "Match the cubes 1 to 1 with lines.",
+    "Find the tower with cubes left over.",
+    "Write the sign. The open side faces the greater number."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide 25 has no towers to match or point to."
+ },
+ {
+  "mid": 639,
+  "slide": 16,
+  "set": {
+   "visual": [
+    "Point to the 2 stars after the arrow on the slide.",
+    "Draw the same 2 stars in the box.",
+    "Count the 2 stars and the 2 you drew."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "star",
+       "n": 2
+      },
+      {
+       "kind": "star",
+       "n": 2
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The Exit slide shows stars, not fingers."
+ },
+ {
+  "mid": 644,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Lay 7 cubes in a row.",
+    "Lay a paper strip as long as the pen, starting at cube 3 like the slide.",
+    "Slide the strip so its end is level with the first cube.",
+    "Count the cubes under it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 644,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Lay 7 cubes in a row.",
+    "Lay a paper strip as long as the pen, starting at cube 3 like the slide.",
+    "Slide the strip so its end is level with the first cube.",
+    "Count the cubes under it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 649,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Make towers of 6 and 7 cubes side by side.",
+    "Snap 1 cube off the 7.",
+    "Count the 2 towers of 6.",
+    "Count on the 1 extra cube."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 649,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Make towers of 6 and 7 cubes side by side.",
+    "Snap 1 cube off the 7.",
+    "Count the 2 towers of 6.",
+    "Count on the 1 extra cube."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "mid": 655,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Build a cube tower for each number: 9, 4, 1.",
+    "Stand the towers side by side, bottoms lined up.",
+    "Put them in order from shortest to tallest.",
+    "Compare with Tiny's order."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ },
+ {
+  "mid": 655,
+  "slide": 25,
+  "set": {
+   "concrete": [
+    "Build a cube tower for each number: 9, 4, 1.",
+    "Stand the towers side by side, bottoms lined up.",
+    "Put them in order from shortest to tallest.",
+    "Compare with Tiny's order."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ }
+]

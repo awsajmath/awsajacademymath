@@ -1,0 +1,2101 @@
+[
+ {
+  "id": 1766,
+  "set": {
+   "visual": [
+    "Point to the 5 yellow rods: 10, 20, 30, 40, 50.",
+    "Point to the 7 red cubes: 51 to 57."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 57,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows 5 yellow rods and 7 red cubes; point to them and match the tool."
+ },
+ {
+  "id": 1768,
+  "set": {
+   "concrete": [
+    "Make a cube train as long as the pencil in the picture.",
+    "Count the cubes: 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A real pencil will not be exactly 4 cubes; match a cube train to the picture."
+ },
+ {
+  "id": 1769,
+  "set": {
+   "concrete": [
+    "Stand a bottle on the table.",
+    "Run a finger from the bottom to the top: height.",
+    "Run a finger across the table: length."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools showed a 6-cube bottle measure the problem does not use; one action per line."
+ },
+ {
+  "id": 1770,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 7
+    }
+   ],
+   "visual": [
+    "Write 1 to 7 on a strip of boxes.",
+    "Find the box after 4: 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 7,
+     "hide": [
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools went to 10 and did not match the cubes and strip in the steps."
+ },
+ {
+  "id": 1771,
+  "set": {
+   "concrete": [
+    "Snap 8 cubes into a train. It is the ribbon.",
+    "Snap cubes in pairs to make big cubes.",
+    "Lay the pairs along the train: 4."
+   ],
+   "visual": [
+    "Point to Ali's 8 green cubes.",
+    "Point to Noor's 4 blue cubes.",
+    "Each blue cube covers 2 green cubes."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real ribbon will not be exactly 8 cubes, and the slide already lines up the cubes."
+ },
+ {
+  "id": 1772,
+  "set": {
+   "concrete": [
+    "Make a cube train as long as the pencil in the picture.",
+    "Check that the ends line up.",
+    "Count the cubes: 8."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Bracket aside removed; a real pencil will not be exactly 8 cubes."
+ },
+ {
+  "id": 1773,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes on the table.",
+    "Touch each cube from the bottom up.",
+    "Count the cubes: 5."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Bracket aside removed; build the 5-cube tower itself."
+ },
+ {
+  "id": 1774,
+  "set": {
+   "concrete": [
+    "Make a cube train as long as the crayon in the picture.",
+    "Check that the ends line up.",
+    "Count the cubes: 6."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Bracket aside removed; a real crayon will not be exactly 6 cubes."
+ },
+ {
+  "id": 1775,
+  "set": {
+   "concrete": [
+    "Make a cube tower as tall as the plant in the picture.",
+    "Check that the ends line up.",
+    "Count the cubes: 7."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Bracket aside removed; a real plant will not be exactly 7 cubes."
+ },
+ {
+  "id": 1776,
+  "set": {
+   "concrete": [
+    "Lay a row of 10 cubes on the table.",
+    "Put the pencil at the start of the first cube.",
+    "Draw along the cubes. Stop after cube 5."
+   ],
+   "visual": [
+    "Point to cube 5 in the picture.",
+    "Draw from the dot to the end of cube 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "No sticker on the slide; point to cube 5 in the picture."
+ },
+ {
+  "id": 1777,
+  "set": {
+   "concrete": [
+    "Put 12 cubes in a row.",
+    "Take away the 2 cubes at the start.",
+    "Take away the 1 cube at the end.",
+    "Count the cubes left: 9."
+   ],
+   "visual": [
+    "Point to the green cubes under the straw.",
+    "Count the green cubes: 9."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "The cubes under the straw are already green; use a 12-cube row, not a real straw."
+ },
+ {
+  "id": 1778,
+  "set": {
+   "concrete": [
+    "Make a cube train as long as the eraser in the picture.",
+    "Check that the ends line up.",
+    "Count the cubes: 4."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Bracket aside removed; a real eraser will not be exactly 4 cubes."
+ },
+ {
+  "id": 1779,
+  "set": {
+   "concrete": [
+    "Make a cube tower as tall as the bottle in the picture.",
+    "Check that the ends line up.",
+    "Count the cubes: 6."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Bracket aside removed; a real bottle will not be exactly 6 cubes."
+ },
+ {
+  "id": 1780,
+  "set": {
+   "concrete": [
+    "Make a cube train as long as the pencil in the picture.",
+    "Check that the ends line up.",
+    "Count the cubes: 11."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Bracket aside removed; a real pencil will not be exactly 11 cubes."
+ },
+ {
+  "id": 1781,
+  "set": {
+   "concrete": [
+    "Lay a row of 10 cubes on the table.",
+    "Put the pencil at the start of the first cube.",
+    "Draw along the cubes. Stop after cube 7."
+   ],
+   "visual": [
+    "Point to cube 7 in the picture.",
+    "Draw from the dot to the end of cube 7."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "No sticker on the page; point to cube 7 in the picture."
+ },
+ {
+  "id": 1782,
+  "set": {
+   "concrete": [
+    "Make a cube train as long as A.",
+    "Make a cube train as long as B.",
+    "Count each train: 3 and 7."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      7
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the cubes under A: 3.",
+    "Point to the cubes under B: 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "items": [
+      {
+       "name": "A",
+       "len": 3,
+       "color": "yellow"
+      },
+      {
+       "name": "B",
+       "len": 7,
+       "color": "purple"
+      }
+     ],
+     "unit": "cubes",
+     "units": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Real objects will not be 3 and 7 cubes; tools now show both A and B."
+ },
+ {
+  "id": 1783,
+  "set": {
+   "concrete": [
+    "Put 7 cubes in a row.",
+    "Take away the 1 cube at the start.",
+    "Take away the 1 cube at the end.",
+    "Count the cubes left: 5."
+   ],
+   "visual": [
+    "Point to the green cubes under the crayon.",
+    "Count the green cubes: 5."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Cubes under the crayon are already green; use a 7-cube row, not a real crayon."
+ },
+ {
+  "id": 1784,
+  "set": {
+   "concrete": [
+    "Put 12 cubes in a row.",
+    "Take away the 3 cubes at the start.",
+    "Take away the 2 cubes at the end.",
+    "Count the cubes left: 7."
+   ],
+   "visual": [
+    "Point to the green cubes under the stick.",
+    "Count the green cubes: 7."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The row has 12 cubes, not 11, and the cubes under the stick are already green."
+ },
+ {
+  "id": 1785,
+  "set": {
+   "concrete": [
+    "Make a cube train as long as the marker in the picture.",
+    "Check that the ends line up.",
+    "Count the cubes."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Put a finger on the first cube.",
+    "Touch each cube once to the end."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit answer was given away; bracket aside removed."
+ },
+ {
+  "id": 1786,
+  "set": {
+   "concrete": [
+    "Put 10 cubes in a row.",
+    "Take away the 2 cubes at the start.",
+    "Take away the 2 cubes at the end.",
+    "Count the cubes left."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the green cubes under the blue line.",
+    "Count the green cubes."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "The row has 10 cubes, not 9; the Exit answer was given away; the cubes are already green."
+ },
+ {
+  "id": 1787,
+  "set": {
+   "concrete": [
+    "Lay 10 cubes in a row.",
+    "Put a pencil at the end of cube 5.",
+    "Put an eraser at the end of cube 9.",
+    "Pick a cube between them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      10
+     ]
+    }
+   ],
+   "visual": [
+    "Point to cube 5 in the picture.",
+    "Point to cube 9 in the picture.",
+    "Draw from the dot to the end of a cube between them."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording",
+   "picture"
+  ],
+  "why": "The card gave away the Extra Practice answer and used Ring."
+ },
+ {
+  "id": 1789,
+  "set": {
+   "visual": [
+    "Point to the side that went down: the melon.",
+    "Circle the melon."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the balance with the melon down; point to it."
+ },
+ {
+  "id": 1791,
+  "set": {
+   "concrete": [
+    "Build 36 and 22 with rods and cubes.",
+    "Push the cubes together: 8 ones.",
+    "Push the rods together: 5 tens.",
+    "5 tens and 8 ones: 58."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 1792,
+  "set": {
+   "visual": [
+    "Point to the side that went up: the apple.",
+    "Circle the apple."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the balance with the apple up; point to it."
+ },
+ {
+  "id": 1795,
+  "set": {
+   "concrete": [
+    "Put a 10 g, a 2 g and a 1 g weight on the table.",
+    "Start at 10. Count on 2: 12.",
+    "Count on 1: 13 g."
+   ],
+   "visual": [
+    "Point to the 10 g weight on the balance.",
+    "Point to the 2 g weight: 12.",
+    "Point to the 1 g weight: 13 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real pencil will not balance 13 g; the slide already shows the weights."
+ },
+ {
+  "id": 1796,
+  "set": {
+   "concrete": [
+    "Put a 20 g weight on a kitchen scale.",
+    "Add a 2 g weight.",
+    "Read the pointer: 22 g."
+   ],
+   "visual": [
+    "Point to 20 on the dial.",
+    "Point to the next small mark: 22 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A random object will not be 22 g; the slide already shows the dial."
+ },
+ {
+  "id": 1797,
+  "set": {
+   "concrete": [
+    "Put a 50 g weight on a kitchen scale.",
+    "Add a 5 g weight.",
+    "Read the pointer: 55 g."
+   ],
+   "visual": [
+    "Point to 50 and 60 on the dial.",
+    "The pointer is halfway between them: 55 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A random object will not be 55 g; the slide already shows the dial."
+ },
+ {
+  "id": 1798,
+  "set": {
+   "concrete": [
+    "Put a 50 g, a 20 g and a 5 g weight on the table.",
+    "Start at 50. Count on 20: 70.",
+    "Count on 5: 75 g."
+   ],
+   "visual": [
+    "Point to the 50 g weight on the balance.",
+    "Point to the 20 g weight: 70.",
+    "Point to the 5 g weight: 75 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real apple will not balance 75 g; the slide already shows the weights."
+ },
+ {
+  "id": 1799,
+  "set": {
+   "concrete": [
+    "Put a 20 g and a 10 g weight on a kitchen scale: 30 g.",
+    "Add a 5 g and a 1 g weight.",
+    "Read the pointer: 36 g."
+   ],
+   "visual": [
+    "Point to 30 on the dial.",
+    "Count the small marks to the pointer: 32, 34, 36."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A random object will not be 36 g; the slide already shows the dial."
+ },
+ {
+  "id": 1800,
+  "set": {
+   "concrete": [
+    "Put 40 g of weights on one side of a balance. It is apple A.",
+    "Put 70 g of weights on the other side. It is pear B.",
+    "The side that goes down is heavier: B."
+   ],
+   "visual": [
+    "Point to the pointer on scale A: 40 g.",
+    "Point to the pointer on scale B: 70 g.",
+    "Circle the pear: 70 g is heavier."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Real fruit will not be 40 g and 70 g; the slide shows 2 dial scales."
+ },
+ {
+  "id": 1801,
+  "set": {
+   "concrete": [
+    "Put a 10 g weight on a kitchen scale.",
+    "Add two 2 g weights.",
+    "Read the pointer: 14 g."
+   ],
+   "visual": [
+    "Point to 10 on the dial.",
+    "Count the small marks to the pointer: 12, 14.",
+    "The pointer is past 10, so it is 14 g, not 4 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A random object will not be 14 g; the slide already shows the dial."
+ },
+ {
+  "id": 1802,
+  "set": {
+   "concrete": [
+    "Put two 10 g weights on the table.",
+    "Count in 10s: 10, 20 g."
+   ],
+   "visual": [
+    "Point to the 2 weights on the balance.",
+    "Count in 10s: 10, 20 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real ball will not balance 20 g; the slide already shows the 2 weights."
+ },
+ {
+  "id": 1803,
+  "set": {
+   "concrete": [
+    "Put two 20 g weights on a kitchen scale: 40 g.",
+    "Add a 5 g and a 1 g weight.",
+    "Read the pointer: 46 g."
+   ],
+   "visual": [
+    "Point to 40 on the dial.",
+    "Count the small marks to the pointer: 42, 44, 46."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A random object will not be 46 g; the slide already shows the dial."
+ },
+ {
+  "id": 1804,
+  "set": {
+   "concrete": [
+    "Build 58, 85 and 38 with rods and cubes.",
+    "Find the number with the fewest rods: 38.",
+    "38 g is fruit C."
+   ],
+   "visual": [
+    "Point to scale A: 58 g.",
+    "Point to scale B: 85 g.",
+    "Point to scale C: 38 g.",
+    "Circle the orange: C is lightest."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete was only reading numbers; the slide shows 3 dial scales to point to."
+ },
+ {
+  "id": 1805,
+  "set": {
+   "concrete": [
+    "Put two 20 g weights on a kitchen scale.",
+    "Add a 2 g weight.",
+    "See the pointer move 1 small mark."
+   ],
+   "visual": [
+    "Point to 40 on the dial.",
+    "Count the small marks to the pointer in 2s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Exit answer was given away; a random object will not be 44 g; the slide shows the dial."
+ },
+ {
+  "id": 1806,
+  "set": {
+   "concrete": [
+    "Put a 20 g weight on a kitchen scale.",
+    "Read the number the pointer is on: 20.",
+    "Say it with the unit: 20 grams."
+   ],
+   "visual": [
+    "Point to the pointer on the dial.",
+    "Read the big number it points to.",
+    "Write g after the number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; the slide already shows the dial."
+ },
+ {
+  "id": 1807,
+  "set": {
+   "concrete": [
+    "Hold a paper clip in one hand.",
+    "Hold a 1 g weight in the other hand.",
+    "Then hold a 50 g weight and a 100 g weight.",
+    "Pick the weight that feels like the clip."
+   ],
+   "visual": [
+    "Draw a paper clip.",
+    "Draw a 1 g, a 50 g and a 100 g weight next to it.",
+    "Circle the weight that matches the clip."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The Extra Practice answer was given away."
+ },
+ {
+  "id": 1808,
+  "set": {
+   "concrete": [
+    "Put a 50 g, a 10 g, a 2 g and a 1 g weight on the table.",
+    "Start at 50.",
+    "Count on as you touch each other weight."
+   ],
+   "visual": [
+    "Point to the 50 g weight on the balance.",
+    "Count on as you touch the 10 g, 2 g and 1 g weights."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; a real cup will not balance 63 g; the slide shows the weights."
+ },
+ {
+  "id": 1809,
+  "set": {
+   "concrete": [
+    "Put a 10 g weight on a kitchen scale.",
+    "Add a 5 g weight.",
+    "See the pointer stop halfway between 10 and 20."
+   ],
+   "visual": [
+    "Point to the 2 big numbers on each side of the pointer.",
+    "Find the number halfway between them.",
+    "Circle that choice."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "The Extra Practice answer was given away; a random object will not be 65 g."
+ },
+ {
+  "id": 1810,
+  "set": {
+   "concrete": [
+    "Put a pencil case on one side of a balance.",
+    "Balance it with big cubes. Count them.",
+    "Balance it with small cubes. Count them.",
+    "Compare the 2 numbers."
+   ],
+   "visual": [
+    "Draw a big cube and a small cube.",
+    "Draw two 1 g weights next to them."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "The Extra Practice answer words were given away."
+ },
+ {
+  "id": 1811,
+  "set": {
+   "concrete": [
+    "Put a 50 g, a 20 g and a 2 g weight on the table.",
+    "Start at 50.",
+    "Count on as you touch each other weight."
+   ],
+   "visual": [
+    "Point to the 50 g weight on the balance.",
+    "Count on as you touch the 20 g and 2 g weights."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; a real book will not balance 72 g; the slide shows the weights."
+ },
+ {
+  "id": 1813,
+  "set": {
+   "concrete": [
+    "Put a 20 g and a 10 g weight on a kitchen scale.",
+    "Read the pointer: 30 g."
+   ],
+   "visual": [
+    "Point to the pointer on the dial.",
+    "Read the number it points to: 30 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A random object will not be 30 g; the slide already shows the dial."
+ },
+ {
+  "id": 1816,
+  "set": {
+   "concrete": [
+    "Put a 50 g and a 10 g weight on a kitchen scale.",
+    "Read the pointer: 60 g."
+   ],
+   "visual": [
+    "Point to the pointer on the dial.",
+    "Read the number it points to: 60 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A random object will not be 60 g; the slide already shows the dial."
+ },
+ {
+  "id": 1819,
+  "set": {
+   "concrete": [
+    "Put out weight cards: 10 kg, 5 kg, 2 kg, 1 kg.",
+    "Start at 10.",
+    "Count on each card: 15, 17, 18 kg."
+   ],
+   "visual": [
+    "Point to the 10 kg weight on the balance.",
+    "Point to the 5 kg weight: 15 kg.",
+    "Point to the 2 kg weight: 17 kg.",
+    "Point to the 1 kg weight: 18 kg."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A class balance cannot hold 18 kg; use weight cards and point to the slide's weights."
+ },
+ {
+  "id": 1820,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line, 0 to 20.",
+    "Jump it in 2s to 12.",
+    "Say it with the unit: 12 kg."
+   ],
+   "visual": [
+    "Point to 12 on the dial.",
+    "The pointer is on 12: 12 kg."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A bathroom scale will not read exactly 12 kg; the slide already shows the dial."
+ },
+ {
+  "id": 1821,
+  "set": {
+   "concrete": [
+    "Put a counter on 14 on a desk number line, 0 to 20.",
+    "Move it 1 mark: 15.",
+    "Say it with the unit: 15 kg."
+   ],
+   "visual": [
+    "Point to 14 and 16 on the dial.",
+    "The pointer is on the mark between them: 15 kg."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A bathroom scale will not read exactly 15 kg; the slide already shows the dial."
+ },
+ {
+  "id": 1822,
+  "set": {
+   "concrete": [
+    "Put out weight cards: 5 kg, 2 kg, 1 kg.",
+    "Start at 5.",
+    "Count on each card: 7, 8 kg."
+   ],
+   "visual": [
+    "Point to the 5 kg weight on the balance.",
+    "Point to the 2 kg weight: 7 kg.",
+    "Point to the 1 kg weight: 8 kg."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real chair will not balance 8 kg; use weight cards and point to the slide's weights."
+ },
+ {
+  "id": 1824,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line, 0 to 50.",
+    "Jump it in 10s: 10, 20, 30.",
+    "Say it with the unit: 30 kg."
+   ],
+   "visual": [
+    "Point to 30 on the dial.",
+    "The pointer is on 30: 30 kg."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A bathroom scale will not read exactly 30 kg; the slide already shows the dial."
+ },
+ {
+  "id": 1825,
+  "set": {
+   "concrete": [
+    "Hold a paper clip in one hand. It is about 1 g.",
+    "Hold a 1 kg bag of rice in the other hand.",
+    "Feel which one pulls your hand down: the 1 kg bag."
+   ],
+   "visual": [
+    "Point to the 1 g weight.",
+    "Point to the 1 kg weight.",
+    "Circle False: 1 kg is heavier."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide shows a 1 g and a 1 kg weight; no question inside a step."
+ },
+ {
+  "id": 1826,
+  "set": {
+   "concrete": [
+    "Put out weight cards: 10 kg, 2 kg.",
+    "Start at 10.",
+    "Count on each card: 12 kg."
+   ],
+   "visual": [
+    "Point to the 10 kg weight on the balance.",
+    "Point to the 2 kg weight: 12 kg."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real bucket will not balance 12 kg; use weight cards and point to the slide's weights."
+ },
+ {
+  "id": 1827,
+  "set": {
+   "concrete": [
+    "Put a counter on 16 on a desk number line, 0 to 20.",
+    "Move it 1 mark: 17.",
+    "Say it with the unit: 17 kg."
+   ],
+   "visual": [
+    "Point to 16 on the dial.",
+    "Count 1 mark to the pointer: 17 kg."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A bathroom scale will not read exactly 17 kg; the slide already shows the dial."
+ },
+ {
+  "id": 1829,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line, 0 to 20.",
+    "Jump it in 2s.",
+    "Stop where the dial pointer is."
+   ],
+   "visual": [
+    "Point to the pointer on the dial.",
+    "Read the number it points to.",
+    "Write kg after the number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Exit answer was given away; the slide already shows the dial."
+ },
+ {
+  "id": 1830,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line, 0 to 20.",
+    "Jump it in 2s.",
+    "Stop where the dial pointer is."
+   ],
+   "visual": [
+    "Point to the pointer on the dial.",
+    "Read the number it points to.",
+    "Write kg after the number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; the slide already shows the dial."
+ },
+ {
+  "id": 1831,
+  "set": {
+   "concrete": [
+    "Hold a paper clip.",
+    "Hold a pencil.",
+    "Lift a heavy bag of books.",
+    "We use kg for heavy things."
+   ],
+   "visual": [
+    "Draw a paper clip, a pencil and a child.",
+    "Circle the heavy one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "The Extra Practice answer was given away, with a question in a step."
+ },
+ {
+  "id": 1832,
+  "set": {
+   "concrete": [
+    "Put a counter on 10 on your desk number line, 0 to 20.",
+    "Move it in jumps of 2.",
+    "Say each number you land on."
+   ],
+   "visual": [
+    "Draw jumps of 2 from 10.",
+    "Write the numbers in the gaps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The Extra Practice answers 14 and 18 were given away."
+ },
+ {
+  "id": 1833,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line, 0 to 50.",
+    "Jump it in 10s.",
+    "Stop where the dial pointer is."
+   ],
+   "visual": [
+    "Point to the pointer on the dial.",
+    "Read the number it points to.",
+    "Circle that mass."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; the slide already shows the dial."
+ },
+ {
+  "id": 1834,
+  "set": {
+   "concrete": [
+    "Fill a school bag with books. It is the dog.",
+    "Put it on one side of a balance.",
+    "Add paper clips to the other side.",
+    "Then try 1 kg weights."
+   ],
+   "visual": [
+    "Draw a dog on one side of a balance.",
+    "Draw 1 kg weights on the other side."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps stated the Extra Practice answer."
+ },
+ {
+  "id": 1835,
+  "set": {
+   "concrete": [
+    "Put out weight cards: 2 kg and 1 kg.",
+    "Start at 2.",
+    "Count on 1."
+   ],
+   "visual": [
+    "Point to the 2 kg weight on the balance.",
+    "Count on as you touch the 1 kg weight."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; a real melon will not balance 3 kg; the slide shows the weights."
+ },
+ {
+  "id": 1837,
+  "set": {
+   "concrete": [
+    "Lay 3 ten rods. They are the car: 30 g.",
+    "Lay 5 ten rods. They are the ball: 50 g.",
+    "Count in 10s: 80 g."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Story labels in brackets replaced by plain sentences."
+ },
+ {
+  "id": 1843,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes. Each cube is 1 L.",
+    "Count up 2 cubes: 1, 2.",
+    "The water is on 2 L."
+   ],
+   "visual": [
+    "Point to the 1 L and 2 L lines: each line is 1 L.",
+    "Point to the water: it is on 2 L."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real bucket's scale will not match the slide; model the scale with a cube tower and point to the slide's jug."
+ },
+ {
+  "id": 1844,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes. Each cube is 2 L.",
+    "Count up 4 cubes in 2s: 2, 4, 6, 8.",
+    "The water is on 8 L."
+   ],
+   "visual": [
+    "Point to the 2 L and 4 L lines: each line is 2 L.",
+    "Point to the water: it is on 8 L."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real bucket's scale will not match the slide; model the scale with a cube tower and point to the slide's jug."
+ },
+ {
+  "id": 1845,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes. Each cube is 2 L.",
+    "Put a finger halfway up the 2nd cube.",
+    "Halfway between 2 and 4 is 3 L."
+   ],
+   "visual": [
+    "Point to the 2 L and 4 L lines.",
+    "Point to the water: it is halfway between them.",
+    "Halfway between 2 and 4 is 3 L."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real bucket's scale will not match the slide; model the scale with a cube tower and point to the slide's jug."
+ },
+ {
+  "id": 1846,
+  "set": {
+   "concrete": [
+    "Build a tower of 4 cubes. Each cube is 5 L.",
+    "Count up 3 cubes in 5s: 5, 10, 15.",
+    "The water is on 15 L."
+   ],
+   "visual": [
+    "Point to the 5 L and 10 L lines: each line is 5 L.",
+    "Point to the water: it is on 15 L."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real bucket's scale will not match the slide; model the scale with a cube tower and point to the slide's jug."
+ },
+ {
+  "id": 1848,
+  "set": {
+   "visual": [
+    "Draw a 1 L bottle.",
+    "Draw a can next to it.",
+    "Circle the smaller one: the can."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Ring, a bracket and a question replaced with plain steps."
+ },
+ {
+  "id": 1849,
+  "set": {
+   "visual": [
+    "Point to the water at 3 L: half full.",
+    "Point to the top of the bucket.",
+    "Two halves make the whole: 3 + 3 = 6 L."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bucket with 3 L marked; point to it."
+ },
+ {
+  "id": 1850,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes. Each cube is 1 L.",
+    "Count up 4 cubes: 1, 2, 3, 4.",
+    "The water is on 4 L."
+   ],
+   "visual": [
+    "Point to the 1 L and 2 L lines: each line is 1 L.",
+    "Point to the water: it is on 4 L."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real bucket's scale will not match the slide; model the scale with a cube tower and point to the slide's jug."
+ },
+ {
+  "id": 1851,
+  "set": {
+   "concrete": [
+    "Build a tower of 10 cubes. Each cube is 1 L.",
+    "Count up 7 cubes: 1 to 7.",
+    "The water is on 7 L."
+   ],
+   "visual": [
+    "Point to 6 L on the jug.",
+    "Count up 1 more line: 7 L."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real bucket's scale will not match the slide; model the scale with a cube tower and point to the slide's jug."
+ },
+ {
+  "id": 1852,
+  "set": {
+   "concrete": [
+    "Build a tower of 10 cubes. Each cube is 2 L.",
+    "Count up 5 cubes in 2s: 2, 4, 6, 8, 10.",
+    "Count up 2 more cubes: 12, 14 L."
+   ],
+   "visual": [
+    "Point to 10 L on the jug.",
+    "Count up 2 lines in 2s: 12, 14 L."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real bucket's scale will not match the slide; model the scale with a cube tower and point to the slide's jug."
+ },
+ {
+  "id": 1853,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes. Each cube is 2 L.",
+    "Count up in 2s: 2, 4, 6.",
+    "Put a finger on the top of the 3rd cube."
+   ],
+   "visual": [
+    "Point to the 6 L line on the bucket.",
+    "Shade from the bottom up to that line."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real bucket will not have this scale; the slide's lines are labeled, so point to 6 L."
+ },
+ {
+  "id": 1854,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes. Each cube is 2 L.",
+    "Count up the cubes in 2s.",
+    "Stop at the water level in the picture."
+   ],
+   "visual": [
+    "Point to the water line in the jug.",
+    "Read the number beside it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Exit answer was given away; model the scale with cubes and point to the slide's jug."
+ },
+ {
+  "id": 1855,
+  "set": {
+   "concrete": [
+    "Hold a 1 L bottle.",
+    "Hold a small cup.",
+    "Big amounts use liters. Small amounts use milliliters."
+   ],
+   "visual": [
+    "Draw a 1 L bottle.",
+    "Draw a bath next to it.",
+    "Compare the sizes."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "math"
+  ],
+  "why": "No one can hold a bath; Ring, bracket and question removed; Exit answer not given."
+ },
+ {
+  "id": 1856,
+  "set": {
+   "concrete": [
+    "Hold a 1 L bottle of water.",
+    "Hold a spoon.",
+    "Think of a bath full of water."
+   ],
+   "visual": [
+    "Draw a spoon, a big bottle and a bath.",
+    "Circle the one that holds about 1 L."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "The Extra Practice answer was given away; Ring, bracket and question removed."
+ },
+ {
+  "id": 1857,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes. Each cube is 10 L.",
+    "Count up the cubes in 10s.",
+    "Find the cube where the water stops halfway."
+   ],
+   "visual": [
+    "Point to the 2 numbers on each side of the water line.",
+    "Find the number halfway between them."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; model the scale with cubes and point to the slide's jug."
+ },
+ {
+  "id": 1858,
+  "set": {
+   "concrete": [
+    "Write 10 L on 3 cards. They are the bottles.",
+    "Touch each card and count in 10s."
+   ],
+   "visual": [
+    "Point to each bottle on the slide.",
+    "Count in 10s as you touch them."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; the slide already shows the 3 bottles."
+ },
+ {
+  "id": 1859,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes. The top cube is 10 L.",
+    "Count up in 1s: you reach 5, not 10.",
+    "Try counting up in 2s."
+   ],
+   "visual": [
+    "Point to 10 L at the top of the jug.",
+    "Count the lines from the bottom to 10 L.",
+    "Write the step beside each line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; concrete was not hands-on; the slide shows the jug."
+ },
+ {
+  "id": 1890,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 10 mL.",
+    "Pour water up to the 80 mL line.",
+    "Count up the lines in 10s to 80."
+   ],
+   "visual": [
+    "Point to 80 on the beaker.",
+    "The water is on the 80 line: 80 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the beaker scale; point to it instead of drawing a new number line."
+ },
+ {
+  "id": 1891,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 5 mL.",
+    "Pour water up to the 40 mL line.",
+    "Pour to the next line: 45 mL."
+   ],
+   "visual": [
+    "Point to 40 on the beaker.",
+    "Count up 1 small line: 45 mL."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "The beaker has a line for each 5 mL, not 10; point to the slide's beaker."
+ },
+ {
+  "id": 1892,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 5 mL.",
+    "Pour water up to the 30 mL line.",
+    "Pour to the next line: 35 mL."
+   ],
+   "visual": [
+    "Point to 20 on the beaker.",
+    "Count up the lines in 5s: 25, 30, 35 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the beaker scale; point to it instead of drawing a new number line."
+ },
+ {
+  "id": 1893,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 10 mL.",
+    "Pour water up to the 60 mL line.",
+    "Count up the lines in 10s to 60."
+   ],
+   "visual": [
+    "Point to 60 on the beaker.",
+    "The water is on the 60 line: 60 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the beaker scale; point to it instead of drawing a new number line."
+ },
+ {
+  "id": 1894,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 5 mL.",
+    "Pour water up to the 20 mL line.",
+    "Pour to the next line: 25 mL."
+   ],
+   "visual": [
+    "Point to 20 on the beaker.",
+    "Count up 1 line: 25 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the beaker scale; point to it instead of drawing a new number line."
+ },
+ {
+  "id": 1896,
+  "set": {
+   "visual": [
+    "Draw 3 spoons.",
+    "Write 5 mL on each spoon.",
+    "Jump in 5s: 5, 10, 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 1897,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 10 mL.",
+    "Pour water up to the 30 mL line.",
+    "Count up the lines in 10s to 30."
+   ],
+   "visual": [
+    "Point to 20 on the beaker.",
+    "Count up 1 line: 30 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the beaker scale; point to it instead of drawing a new number line."
+ },
+ {
+  "id": 1898,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 10 mL.",
+    "Pour water up to the 90 mL line.",
+    "Count up the lines in 10s to 90."
+   ],
+   "visual": [
+    "Point to 80 on the beaker.",
+    "Count up 1 line: 90 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the beaker scale; point to it instead of drawing a new number line."
+ },
+ {
+  "id": 1899,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 10 mL.",
+    "Pour water up to the 50 mL line.",
+    "Count up the lines in 10s to 50."
+   ],
+   "visual": [
+    "Point to 40 and 60 on the beaker.",
+    "The water is on the line between them: 50 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the beaker scale; point to it instead of drawing a new number line."
+ },
+ {
+  "id": 1900,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 10 mL.",
+    "Pour water up to the 60 mL line.",
+    "Pour to halfway between 60 and 70: 65 mL."
+   ],
+   "visual": [
+    "Point to 60 on the beaker.",
+    "Point to the 70 line above it.",
+    "The water is halfway between them: 65 mL."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the beaker scale; point to it instead of drawing a new number line."
+ },
+ {
+  "id": 1901,
+  "set": {
+   "visual": [
+    "Point to the water in beaker A: 55 mL.",
+    "Point to the water in beaker B: 75 mL.",
+    "Circle B: it has more water."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows 2 beakers; point to them instead of a number line."
+ },
+ {
+  "id": 1902,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 10 mL.",
+    "Pour water a little at a time.",
+    "Count up the lines in 10s as the water rises."
+   ],
+   "visual": [
+    "Point to the water line on the beaker.",
+    "Read the number beside it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The Exit answer was given away; point to the slide's beaker."
+ },
+ {
+  "id": 1903,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 5 mL.",
+    "Pour water a little at a time.",
+    "Count up the lines in 5s as the water rises."
+   ],
+   "visual": [
+    "Point to 0 on the beaker.",
+    "Count up the lines in 5s to the water."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; point to the slide's beaker."
+ },
+ {
+  "id": 1905,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 5 mL.",
+    "Point to 20 and 30 on it.",
+    "Count the jumps between them."
+   ],
+   "visual": [
+    "Point to 20 and 40 on the slide's beaker.",
+    "Count the jumps between them.",
+    "Find what each jump is worth."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "The Extra Practice answers 5 and 25 were given away."
+ },
+ {
+  "id": 1906,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 5 mL.",
+    "Pour water a little at a time.",
+    "Count up the lines in 5s as the water rises."
+   ],
+   "visual": [
+    "Point to 80 on the beaker.",
+    "Count up the lines in 5s to the water."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; point to the slide's beaker."
+ },
+ {
+  "id": 1860,
+  "set": {
+   "visual": [
+    "Point to each side of the hexagon on the slide.",
+    "Count as you touch: 1 to 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the hexagon; point to it."
+ },
+ {
+  "id": 1864,
+  "set": {
+   "concrete": [
+    "Lay a cm ruler on the table.",
+    "Lay a paper strip from 0 to 7. It is the crayon.",
+    "Read the number at the end: 7 cm."
+   ],
+   "visual": [
+    "Point to 0 at the start of the crayon.",
+    "Count the 1 cm gaps to the tip: 7 cm."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A real crayon will not be exactly 7 cm; the slide already shows the crayon on a ruler."
+ },
+ {
+  "id": 1866,
+  "set": {
+   "visual": [
+    "Point to the red line where A and B start.",
+    "Point to the end of the pink bar A.",
+    "Point to the end of the blue bar B.",
+    "Circle A: it goes further."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows bars A and B; point to them."
+ },
+ {
+  "id": 1867,
+  "set": {
+   "concrete": [
+    "Lay 2 meter sticks end to end on the floor: no gaps.",
+    "Lay a strip of tape as long as the 2 sticks. It is the table.",
+    "Touch each stick and count: 1 m, 2 m."
+   ],
+   "visual": [
+    "Point to the first 1 m stick under the table.",
+    "Point to the second 1 m stick.",
+    "Count the sticks: 2 m."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside removed; the slide already shows the 2 meter sticks."
+ },
+ {
+  "id": 1868,
+  "set": {
+   "concrete": [
+    "Stand a meter stick on the floor.",
+    "Stand a classroom chair next to it.",
+    "Look at the tops. The chair is shorter."
+   ],
+   "visual": [
+    "Point to the top of the 1 m stick.",
+    "Point to the top of the chair.",
+    "The chair top is lower: shorter."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside and question removed; the slide already shows the chair and stick."
+ },
+ {
+  "id": 1869,
+  "set": {
+   "concrete": [
+    "Stand a meter stick on the floor next to a tall bookcase.",
+    "Look at the tops.",
+    "The bookcase top is higher: taller."
+   ],
+   "visual": [
+    "Point to the top of the 1 m stick.",
+    "Point to the top of the bookcase.",
+    "The bookcase top is higher: taller."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "steps"
+  ],
+  "why": "No one can stand a bookcase up; bracket aside and question removed; the slide shows both."
+ },
+ {
+  "id": 1870,
+  "set": {
+   "concrete": [
+    "Stand 2 meter sticks up the door frame, one on top of the other.",
+    "Put tape at 1 m and at 2 m.",
+    "The door top is at about 2 m."
+   ],
+   "visual": [
+    "Point to 0 m at the floor.",
+    "Follow the red dashed line from the door top to the scale.",
+    "Read 2 m."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside removed; the slide already shows the door and the scale."
+ },
+ {
+  "id": 1871,
+  "set": {
+   "concrete": [
+    "Lay a 3 m tape measure on the floor.",
+    "Lay a paper strip from 0 m to just before 3 m. It is the bench.",
+    "Put one hand on 2 m and one hand on 3 m.",
+    "The end is closer to 3 m."
+   ],
+   "visual": [
+    "Point to the red dashed line at the end of the bench.",
+    "Count the small marks back to 2 m.",
+    "Count the small marks on to 3 m: fewer. About 3 m."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside and question removed; the slide already shows the bench on the scale."
+ },
+ {
+  "id": 1872,
+  "set": {
+   "concrete": [
+    "Hold up a meter stick.",
+    "Hold a pencil next to it: the pencil is much shorter.",
+    "Small things: use cm."
+   ],
+   "visual": [
+    "Point to the pencil on the slide.",
+    "Draw a meter stick next to it.",
+    "Circle cm: the pencil is small."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Question removed; the slide already shows the pencil."
+ },
+ {
+  "id": 1873,
+  "set": {
+   "concrete": [
+    "Lay 3 meter sticks end to end on the floor: no gaps.",
+    "Lay a strip of tape as long as the 3 sticks. It is the rug.",
+    "Touch each stick and count: 1 m, 2 m, 3 m."
+   ],
+   "visual": [
+    "Point to each 1 m stick under the rug.",
+    "Count the sticks: 1 m, 2 m, 3 m."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside removed; the slide already shows the 3 meter sticks."
+ },
+ {
+  "id": 1874,
+  "set": {
+   "concrete": [
+    "Stand a meter stick on the floor.",
+    "Stand a school bag next to it.",
+    "Look at the tops. The school bag is shorter."
+   ],
+   "visual": [
+    "Point to the top of the 1 m stick.",
+    "Point to the top of the school bag.",
+    "The bag top is lower: shorter."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside and question removed; the slide already shows the bag and stick."
+ },
+ {
+  "id": 1875,
+  "set": {
+   "concrete": [
+    "Hold up a meter stick.",
+    "Walk it along the playground: many meter sticks fit.",
+    "Big things: use m."
+   ],
+   "visual": [
+    "Point to the playground on the slide.",
+    "Draw meter sticks along it: many fit.",
+    "Circle m."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Question removed; the slide already shows the playground."
+ },
+ {
+  "id": 1876,
+  "set": {
+   "concrete": [
+    "The teacher stands 4 meter sticks up a wall, one on top of the other.",
+    "Count the sticks from the floor: 1 m, 2 m, 3 m, 4 m."
+   ],
+   "visual": [
+    "Point to 0 m at the bottom of the scale.",
+    "Follow a line from the palm top to the scale.",
+    "Read 4 m."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside removed; the slide already shows the palm and the scale."
+ },
+ {
+  "id": 1877,
+  "set": {
+   "concrete": [
+    "Lay a 3 m tape measure on the floor.",
+    "Lay a paper strip from 0 m to just past 2 m. It is the whiteboard.",
+    "Put one hand on 2 m and one hand on 3 m.",
+    "The end is closer to 2 m."
+   ],
+   "visual": [
+    "Point to the end of the whiteboard on the scale.",
+    "Count the small marks back to 2 m.",
+    "Count the small marks on to 3 m: more. About 2 m."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Question removed; the slide already shows the whiteboard on the scale."
+ },
+ {
+  "id": 1878,
+  "set": {
+   "concrete": [
+    "Lay 1 meter stick along a wall.",
+    "Make a chalk mark at its end.",
+    "Move the stick to start at the mark.",
+    "Do it 3 times in all: 3 m."
+   ],
+   "visual": [
+    "Point to the 1st, 2nd and 3rd stick on the wall.",
+    "Count the sticks: 3 m."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "One action per line; the slide already shows the 3 moves."
+ },
+ {
+  "id": 1879,
+  "set": {
+   "concrete": [
+    "Lay meter sticks end to end on the floor: no gaps.",
+    "Lay a strip of tape next to them. It is the rope.",
+    "Touch each stick and count in meters."
+   ],
+   "visual": [
+    "Point to each 1 m stick under the rope.",
+    "Count the sticks."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture"
+  ],
+  "why": "The Exit answer was given away; bracket aside removed; the slide shows the sticks."
+ },
+ {
+  "id": 1880,
+  "set": {
+   "concrete": [
+    "Hold up a meter stick.",
+    "Stand it next to the classroom door.",
+    "Look at the tops."
+   ],
+   "visual": [
+    "Point to the door on the slide.",
+    "Draw a meter stick next to it.",
+    "Circle the better unit."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture"
+  ],
+  "why": "The Exit answer was given away with a question; the slide shows the door."
+ },
+ {
+  "id": 1881,
+  "set": {
+   "concrete": [
+    "Hold up a meter stick.",
+    "Hold a pencil next to it.",
+    "Hold a spoon next to it."
+   ],
+   "visual": [
+    "Point to each picture: a pencil, a bus, a spoon, a classroom.",
+    "Think of a meter stick next to each one.",
+    "Circle the 2 things longer than the stick."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away; the slide already shows the 4 pictures."
+ },
+ {
+  "id": 1882,
+  "set": {
+   "concrete": [
+    "Put your foot next to a meter stick.",
+    "Lay a cm ruler next to your foot.",
+    "Read the cm number at your toes."
+   ],
+   "visual": [
+    "Point to Omar's words: 18 m.",
+    "Draw 18 meter sticks end to end.",
+    "Draw a foot next to them."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The Extra Practice answer was given away."
+ }
+]

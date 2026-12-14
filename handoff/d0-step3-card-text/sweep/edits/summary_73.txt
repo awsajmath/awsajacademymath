@@ -1,0 +1,10 @@
+Items checked: 158
+Items changed: 142
+math: 46
+picture: 15
+steps: 19
+floor: 2
+k_picture: 28
+tool: 127
+wording: 53
+Note: gridmap setups use the key char (none, car, bus or a shape). TOOL_KEYS.md does not list it, but the player code reads it (lessons/player/tools2.js). Without it a default bug character shows on item grids.

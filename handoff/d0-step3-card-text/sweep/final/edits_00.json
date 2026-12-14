@@ -1,0 +1,1626 @@
+[
+ {
+  "fid": 16,
+  "set": {
+   "concrete": [
+    "Lay 10 rods in a row: 1 rod for each interval from 0 to 100.",
+    "Count in 10s along them: 10, 20, 30.",
+    "Keep counting in 10s. Stop at the rod that ends at the arrow."
+   ],
+   "visual": [
+    "Point to 0, 50 and 100 on the line.",
+    "Write 10, 20, 30 and so on under the marks.",
+    "Read the mark under the arrow."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Loose rods have no arrow to stop at; \"and on\" is not plain US wording."
+ },
+ {
+  "fid": 18,
+  "set": {
+   "concrete": [
+    "Put a counter on 70 on your desk number line, 70 to 80.",
+    "Move it 1 jump at a time to the first arrow. Say the number.",
+    "Put a counter on 80. Move it back 1 jump at a time to the second arrow. Say the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 70,
+     "to": 80,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 72,
+       "show": "?"
+      },
+      {
+       "at": 78,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "\"2 jumps\" and the visual jumps landed on the answers 72 and 78."
+ },
+ {
+  "fid": 19,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 28,
+     "to": 38,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 31,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool labeled every mark and had no arrow."
+ },
+ {
+  "fid": 20,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 45,
+     "to": 55,
+     "step": 1,
+     "labels": [
+      45,
+      46,
+      47,
+      50,
+      55
+     ],
+     "marks": [
+      {
+       "at": 48,
+       "show": "?"
+      },
+      {
+       "at": 49,
+       "show": "?"
+      },
+      {
+       "at": 51,
+       "show": "?"
+      },
+      {
+       "at": 52,
+       "show": "?"
+      },
+      {
+       "at": 53,
+       "show": "?"
+      },
+      {
+       "at": 54,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 45,
+     "to": 55,
+     "step": 1,
+     "labels": [
+      45,
+      46,
+      47,
+      50,
+      55
+     ],
+     "marks": [
+      {
+       "at": 48,
+       "show": "?"
+      },
+      {
+       "at": 49,
+       "show": "?"
+      },
+      {
+       "at": 51,
+       "show": "?"
+      },
+      {
+       "at": 52,
+       "show": "?"
+      },
+      {
+       "at": 53,
+       "show": "?"
+      },
+      {
+       "at": 54,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tools left out numbers the slide shows, and the visual jumps wrote the missing numbers."
+ },
+ {
+  "fid": 22,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 1,
+     "labels": [
+      30,
+      31,
+      32,
+      35,
+      40
+     ],
+     "marks": [
+      {
+       "at": 33,
+       "show": "?"
+      },
+      {
+       "at": 34,
+       "show": "?"
+      },
+      {
+       "at": 36,
+       "show": "?"
+      },
+      {
+       "at": 37,
+       "show": "?"
+      },
+      {
+       "at": 38,
+       "show": "?"
+      },
+      {
+       "at": 39,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 1,
+     "labels": [
+      30,
+      31,
+      32,
+      35,
+      40
+     ],
+     "marks": [
+      {
+       "at": 33,
+       "show": "?"
+      },
+      {
+       "at": 34,
+       "show": "?"
+      },
+      {
+       "at": 36,
+       "show": "?"
+      },
+      {
+       "at": 37,
+       "show": "?"
+      },
+      {
+       "at": 38,
+       "show": "?"
+      },
+      {
+       "at": 39,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tools left out numbers the slide shows, and the visual jumps wrote the missing numbers."
+ },
+ {
+  "fid": 23,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 60,
+     "step": 1,
+     "labels": [
+      50,
+      51,
+      52,
+      55,
+      60
+     ],
+     "marks": [
+      {
+       "at": 53,
+       "show": "?"
+      },
+      {
+       "at": 54,
+       "show": "?"
+      },
+      {
+       "at": 56,
+       "show": "?"
+      },
+      {
+       "at": 57,
+       "show": "?"
+      },
+      {
+       "at": 58,
+       "show": "?"
+      },
+      {
+       "at": 59,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 60,
+     "step": 1,
+     "labels": [
+      50,
+      51,
+      52,
+      55,
+      60
+     ],
+     "marks": [
+      {
+       "at": 53,
+       "show": "?"
+      },
+      {
+       "at": 54,
+       "show": "?"
+      },
+      {
+       "at": 56,
+       "show": "?"
+      },
+      {
+       "at": 57,
+       "show": "?"
+      },
+      {
+       "at": 58,
+       "show": "?"
+      },
+      {
+       "at": 59,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tools left out numbers the slide shows, and the visual jumps wrote the missing numbers."
+ },
+ {
+  "fid": 24,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 70,
+     "to": 80,
+     "step": 1,
+     "labels": [
+      70,
+      71,
+      72,
+      75,
+      80
+     ],
+     "marks": [
+      {
+       "at": 73,
+       "show": "?"
+      },
+      {
+       "at": 74,
+       "show": "?"
+      },
+      {
+       "at": 76,
+       "show": "?"
+      },
+      {
+       "at": 77,
+       "show": "?"
+      },
+      {
+       "at": 78,
+       "show": "?"
+      },
+      {
+       "at": 79,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 70,
+     "to": 80,
+     "step": 1,
+     "labels": [
+      70,
+      71,
+      72,
+      75,
+      80
+     ],
+     "marks": [
+      {
+       "at": 73,
+       "show": "?"
+      },
+      {
+       "at": 74,
+       "show": "?"
+      },
+      {
+       "at": 76,
+       "show": "?"
+      },
+      {
+       "at": 77,
+       "show": "?"
+      },
+      {
+       "at": 78,
+       "show": "?"
+      },
+      {
+       "at": 79,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tools left out numbers the slide shows, and the visual jumps wrote the missing numbers."
+ },
+ {
+  "fid": 25,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 60,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 53,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool had no arrow mark for the steps to use."
+ },
+ {
+  "fid": 26,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 80,
+     "to": 90,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 83,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool had no arrow mark for the steps to use."
+ },
+ {
+  "fid": 27,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 16,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool had no arrow mark for the steps to use."
+ },
+ {
+  "fid": 28,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 34,
+     "to": 44,
+     "step": 1,
+     "labels": [
+      34,
+      35,
+      39,
+      44
+     ],
+     "marks": [
+      {
+       "at": 36,
+       "show": "?"
+      },
+      {
+       "at": 37,
+       "show": "?"
+      },
+      {
+       "at": 38,
+       "show": "?"
+      },
+      {
+       "at": 40,
+       "show": "?"
+      },
+      {
+       "at": 41,
+       "show": "?"
+      },
+      {
+       "at": 42,
+       "show": "?"
+      },
+      {
+       "at": 43,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 34,
+     "to": 44,
+     "step": 1,
+     "labels": [
+      34,
+      35,
+      39,
+      44
+     ],
+     "marks": [
+      {
+       "at": 36,
+       "show": "?"
+      },
+      {
+       "at": 37,
+       "show": "?"
+      },
+      {
+       "at": 38,
+       "show": "?"
+      },
+      {
+       "at": 40,
+       "show": "?"
+      },
+      {
+       "at": 41,
+       "show": "?"
+      },
+      {
+       "at": 42,
+       "show": "?"
+      },
+      {
+       "at": 43,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tools left out numbers the slide shows, and the visual jumps wrote the missing numbers."
+ },
+ {
+  "fid": 30,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 15,
+     "to": 25,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 18,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool had no arrow mark for the steps to use."
+ },
+ {
+  "fid": 33,
+  "set": {
+   "concrete": [
+    "Put a counter on 90 on your desk number line, 90 to 100.",
+    "Move it forward to match the first arrow. Say the number.",
+    "Put a counter on 100. Move it back to match the second arrow. Say the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 90,
+     "to": 100,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 91,
+       "show": "?"
+      },
+      {
+       "at": 96,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool had no arrows; \"move it on\" is not US wording."
+ },
+ {
+  "fid": 37,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      20,
+      30,
+      60,
+      100
+     ],
+     "marks": [
+      {
+       "at": 40,
+       "show": "?"
+      },
+      {
+       "at": 50,
+       "show": "?"
+      },
+      {
+       "at": 70,
+       "show": "?"
+      },
+      {
+       "at": 80,
+       "show": "?"
+      },
+      {
+       "at": 90,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the missing numbers."
+ },
+ {
+  "fid": 38,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      50,
+      100
+     ],
+     "marks": [
+      {
+       "at": 30,
+       "show": "?"
+      },
+      {
+       "at": 80,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the answer 80."
+ },
+ {
+  "fid": 39,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      40,
+      100
+     ],
+     "marks": [
+      {
+       "at": 70,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the answer 70."
+ },
+ {
+  "fid": 41,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      20,
+      40,
+      100
+     ],
+     "marks": [
+      {
+       "at": 10,
+       "show": "?"
+      },
+      {
+       "at": 30,
+       "show": "?"
+      },
+      {
+       "at": 50,
+       "show": "?"
+      },
+      {
+       "at": 60,
+       "show": "?"
+      },
+      {
+       "at": 70,
+       "show": "?"
+      },
+      {
+       "at": 80,
+       "show": "?"
+      },
+      {
+       "at": 90,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the missing numbers."
+ },
+ {
+  "fid": 42,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      10,
+      50,
+      100
+     ],
+     "marks": [
+      {
+       "at": 20,
+       "show": "?"
+      },
+      {
+       "at": 30,
+       "show": "?"
+      },
+      {
+       "at": 40,
+       "show": "?"
+      },
+      {
+       "at": 60,
+       "show": "?"
+      },
+      {
+       "at": 70,
+       "show": "?"
+      },
+      {
+       "at": 80,
+       "show": "?"
+      },
+      {
+       "at": 90,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the missing numbers."
+ },
+ {
+  "fid": 43,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      100
+     ],
+     "marks": [
+      {
+       "at": 70,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the answer 70."
+ },
+ {
+  "fid": 44,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      30,
+      60,
+      100
+     ],
+     "marks": [
+      {
+       "at": 10,
+       "show": "?"
+      },
+      {
+       "at": 20,
+       "show": "?"
+      },
+      {
+       "at": 40,
+       "show": "?"
+      },
+      {
+       "at": 50,
+       "show": "?"
+      },
+      {
+       "at": 70,
+       "show": "?"
+      },
+      {
+       "at": 80,
+       "show": "?"
+      },
+      {
+       "at": 90,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the missing numbers."
+ },
+ {
+  "fid": 45,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      100
+     ],
+     "marks": [
+      {
+       "at": 40,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the answer 40."
+ },
+ {
+  "fid": 46,
+  "set": {
+   "concrete": [
+    "Lay 10 rods in a row: 1 rod for each interval from 0 to 100.",
+    "Find the rod that ends at the arrow.",
+    "Count back in 10s from 100 to the arrow. Say the number."
+   ],
+   "visual": [
+    "Point to 100 at the end of the line.",
+    "Draw jumps of 10 back to the arrow.",
+    "Count back in 10s from 100."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      100
+     ],
+     "marks": [
+      {
+       "at": 90,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"1 jump back of 10\" and the tool jump landed on the answer 90."
+ },
+ {
+  "fid": 47,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 90,
+     "step": 10,
+     "labels": [
+      30,
+      90
+     ],
+     "marks": [
+      {
+       "at": 40,
+       "show": "?"
+      },
+      {
+       "at": 50,
+       "show": "?"
+      },
+      {
+       "at": 60,
+       "show": "?"
+      },
+      {
+       "at": 70,
+       "show": "?"
+      },
+      {
+       "at": 80,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the missing numbers."
+ },
+ {
+  "fid": 48,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 70,
+     "step": 10,
+     "labels": [
+      10,
+      70
+     ],
+     "marks": [
+      {
+       "at": 50,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the answer 50."
+ },
+ {
+  "fid": 50,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      20,
+      100
+     ],
+     "marks": [
+      {
+       "at": 60,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the answer 60."
+ },
+ {
+  "fid": 51,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 60,
+     "step": 10,
+     "labels": [
+      0,
+      60
+     ],
+     "marks": [
+      {
+       "at": 30,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual tool jumps landed on the answer 30."
+ },
+ {
+  "fid": 79,
+  "set": {
+   "concrete": [
+    "Build 3 tens and 4 ones: 3 rods and 4 cubes.",
+    "Count the rods in 10s: 10, 20, 30.",
+    "Count on the cubes from 30."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"Build 34\" stated the answer."
+ },
+ {
+  "fid": 80,
+  "set": {
+   "visual": [
+    "Find 25 on a number track.",
+    "Step forward 1 box. Say the number."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "\"Step on\" is not US wording."
+ },
+ {
+  "fid": 88,
+  "set": {
+   "visual": [
+    "On a number track, step forward 1 from 71.",
+    "Step back 1 from 86."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "\"Step on\" is not US wording."
+ },
+ {
+  "fid": 89,
+  "set": {
+   "concrete": [
+    "Put a counter on 5 on a 0 to 20 number track.",
+    "Move it forward 7 times. Count each move.",
+    "Read where it stops."
+   ],
+   "visual": [
+    "Draw 7 jumps forward from 5.",
+    "Make a tally mark for each jump.",
+    "Write where you end."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "\"Move it on\" and \"forwards\" are not US wording."
+ },
+ {
+  "fid": 90,
+  "set": {
+   "visual": [
+    "Draw a number line 60 to 70.",
+    "Jump forward 3 from 64, 1 at a time. Say where you land."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "\"Jump 3 on\" is not US wording."
+ },
+ {
+  "fid": 91,
+  "set": {
+   "concrete": [
+    "Put a counter on 2 on a 0 to 50 number track.",
+    "Move it forward 5 times. There are still many moves to go.",
+    "Look for a number on the track that makes counting on shorter."
+   ],
+   "visual": [
+    "Draw a number line 0 to 50.",
+    "Mark 2 and 47.",
+    "Find the start that needs fewer jumps."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 1,
+     "labels": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50
+     ],
+     "marks": [
+      2,
+      47
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "A 40 to 50 line with only 47 on it gave away the start, 47."
+ },
+ {
+  "fid": 124,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "ball",
+       "n": 2,
+       "color": "red"
+      },
+      {
+       "kind": "ball",
+       "n": 5,
+       "color": "blue"
+      },
+      {
+       "kind": "ball",
+       "n": 8,
+       "color": "yellow"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed apples with green for the slide's blue counters."
+ },
+ {
+  "fid": 126,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "ball",
+       "n": 5,
+       "color": "red"
+      },
+      {
+       "kind": "ball",
+       "n": 8,
+       "color": "blue"
+      },
+      {
+       "kind": "ball",
+       "n": 5,
+       "color": "yellow"
+      }
+     ]
+    },
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "ball",
+       "n": 3,
+       "color": "red"
+      },
+      {
+       "kind": "ball",
+       "n": 7,
+       "color": "blue"
+      },
+      {
+       "kind": "ball",
+       "n": 4,
+       "color": "yellow"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 8,
+     "frames": 2
+    },
+    {
+     "k": "tenframe",
+     "count": 3,
+     "count2": 7,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tools loaded the totals 18 and 10 + 4 instead of the slide's numbers."
+ },
+ {
+  "fid": 137,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 70,
+     "to": 80,
+     "jumps": [
+      [
+       72,
+       80,
+       "+8"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool jump read +? but the slide and the step show +8."
+ },
+ {
+  "fid": 139,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 28,
+     "frames": 3
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Tool loaded the 2 extra counters, so it showed 3 full frames, the answer 30."
+ },
+ {
+  "fid": 141,
+  "set": {
+   "concrete": [
+    "Build 24 with rods and cubes, like Max.",
+    "Add 1 rod. Say the new number.",
+    "Add 6 cubes. Trade 10 cubes for a rod. Count.",
+    "Build the next number in the pattern. Do the same."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 24,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Card and tool named the answer facts 34, 44 and 54."
+ },
+ {
+  "fid": 147,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "shade": [
+      27,
+      16,
+      45,
+      81
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Tool shaded every multiple of 10, so the answers were shaded."
+ },
+ {
+  "fid": 148,
+  "set": {
+   "concrete": [
+    "Put 5 and 6 counters on two ten frames.",
+    "Move 5 to fill the first frame.",
+    "Count the full frame and the counters left."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"the counter left\" told that 1 is left, so 11."
+ },
+ {
+  "fid": 152,
+  "set": {
+   "concrete": [
+    "Copy the cubes in the ones column onto ten frames.",
+    "Exchange the full frame for a rod.",
+    "Count the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 0,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Point to the cubes in the ones column.",
+    "Circle 10 of the cubes.",
+    "Count the rest."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Card said 12 cubes and the tool showed 1 full frame and 2, the answer."
+ },
+ {
+  "fid": 161,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "count2": 1,
+     "frames": 1
+    },
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 5,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "count2": 1,
+     "frames": 1
+    },
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 5,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "3 and 1 were split over 2 frames, but the steps use 1 ten frame."
+ },
+ {
+  "fid": 176,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "marks": [
+      7,
+      9
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool drew 1 jump from 7 to 9, but the steps count jumps of 1."
+ },
+ {
+  "fid": 184,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "scissors",
+      "eraser",
+      "pen"
+     ],
+     "counts": [
+      4,
+      9,
+      6
+     ],
+     "hide": true
+    },
+    {
+     "k": "barchart",
+     "cats": [
+      "scissors",
+      "eraser",
+      "pen"
+     ],
+     "vals": [
+      0,
+      0,
+      0
+     ],
+     "step": 1,
+     "max": 10
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Tally tool showed the counts 4, 9 and 6, the blocks to shade."
+ },
+ {
+  "fid": 188,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 2,
+     "frames": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "count2": 2,
+     "frames": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool put the 2 yellow counters in a second frame; the slide shows 1 frame."
+ },
+ {
+  "fid": 198,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual steps use the slide's ten frame, but the tool opened a part-whole model."
+ }
+]

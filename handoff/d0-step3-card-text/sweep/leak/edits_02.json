@@ -1,0 +1,5301 @@
+[
+ {
+  "lid": 392,
+  "set": {
+   "concrete": [
+    "Make 4 plates of 5 counters.",
+    "Touch each plate and count in 5s: 5, 10, 15.",
+    "Touch the last plate.",
+    "Say the number."
+   ],
+   "visual": [
+    "Draw 4 plates with 5 dots on each.",
+    "Write 5, 10, 15 under the first 3 plates.",
+    "Write the next number under the last plate."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 5,
+     "total": "?"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 5,
+     "total": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to and loaded the missing 20."
+ },
+ {
+  "lid": 393,
+  "set": {
+   "concrete": [
+    "Put a counter on 86 on a 100 square.",
+    "Move it 1 square to 87.",
+    "Move it 1 square at a time.",
+    "Say the next 2 numbers."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Concrete steps said the missing 88, 89."
+ },
+ {
+  "lid": 394,
+  "set": {
+   "concrete": [
+    "Put 2 counters on each of 3 plates.",
+    "Count the counters on one plate."
+   ],
+   "visual": [
+    "Point to the 3 plates.",
+    "Point to one plate.",
+    "Count its counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the answer 2 counters on each plate."
+ },
+ {
+  "lid": 395,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      1,
+      50
+     ],
+     "hide": [
+      15,
+      20,
+      25,
+      30,
+      35,
+      40
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 5,
+     "to": 45,
+     "step": 5,
+     "labels": [
+      5,
+      10,
+      45
+     ],
+     "marks": [
+      {
+       "at": 15,
+       "show": "?"
+      },
+      {
+       "at": 20,
+       "show": "?"
+      },
+      {
+       "at": 25,
+       "show": "?"
+      },
+      {
+       "at": 30,
+       "show": "?"
+      },
+      {
+       "at": 35,
+       "show": "?"
+      },
+      {
+       "at": 40,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ],
+      [
+       20,
+       25,
+       "+5"
+      ],
+      [
+       25,
+       30,
+       "+5"
+      ],
+      [
+       30,
+       35,
+       "+5"
+      ],
+      [
+       35,
+       40,
+       "+5"
+      ],
+      [
+       40,
+       45,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Number line jumps landed on labeled answers; hide them."
+ },
+ {
+  "lid": 396,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "labels": [
+      2,
+      16,
+      18
+     ],
+     "marks": [
+      {
+       "at": 14,
+       "show": "?"
+      },
+      {
+       "at": 12,
+       "show": "?"
+      },
+      {
+       "at": 10,
+       "show": "?"
+      },
+      {
+       "at": 8,
+       "show": "?"
+      },
+      {
+       "at": 6,
+       "show": "?"
+      },
+      {
+       "at": 4,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       18,
+       16,
+       "−2"
+      ],
+      [
+       16,
+       14,
+       "−2"
+      ],
+      [
+       14,
+       12,
+       "−2"
+      ],
+      [
+       12,
+       10,
+       "−2"
+      ],
+      [
+       10,
+       8,
+       "−2"
+      ],
+      [
+       8,
+       6,
+       "−2"
+      ],
+      [
+       6,
+       4,
+       "−2"
+      ],
+      [
+       4,
+       2,
+       "−2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Number line showed every number, so the answers showed."
+ },
+ {
+  "lid": 397,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      1,
+      50
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The 100 square shaded the 5s, which is the answer."
+ },
+ {
+  "lid": 398,
+  "set": {
+   "concrete": [
+    "Put 2 counters on each of 7 plates.",
+    "Touch each plate and count in 2s."
+   ],
+   "visual": [
+    "Point to each plate on the slide.",
+    "Touch each plate and count in 2s.",
+    "Say the last number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 7,
+     "each": 2,
+     "total": "?",
+     "item": "counters"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 7,
+     "each": 2,
+     "total": "?",
+     "item": "counters"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 14 and loaded 14 as the total."
+ },
+ {
+  "lid": 399,
+  "set": {
+   "concrete": [
+    "Put out 4 plates of 5.",
+    "Touch each one and count in 5s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 5,
+     "total": "?"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 5,
+     "labels": [
+      0,
+      5,
+      10
+     ],
+     "marks": [
+      {
+       "at": 15,
+       "show": "?"
+      },
+      {
+       "at": 20,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 15, 20; tools showed them."
+ },
+ {
+  "lid": 400,
+  "set": {
+   "concrete": [
+    "Lay 6 ten rods in a row.",
+    "Touch each one and count in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 60,
+     "step": 10,
+     "labels": [
+      0,
+      10,
+      20
+     ],
+     "marks": [
+      {
+       "at": 30,
+       "show": "?"
+      },
+      {
+       "at": 40,
+       "show": "?"
+      },
+      {
+       "at": 50,
+       "show": "?"
+      },
+      {
+       "at": 60,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       20,
+       "+10"
+      ],
+      [
+       20,
+       30,
+       "+10"
+      ],
+      [
+       30,
+       40,
+       "+10"
+      ],
+      [
+       40,
+       50,
+       "+10"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 60; line labeled the answers."
+ },
+ {
+  "lid": 401,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 60,
+     "to": 85,
+     "step": 5,
+     "labels": [
+      60,
+      65,
+      70,
+      85
+     ],
+     "marks": [
+      {
+       "at": 75,
+       "show": "?"
+      },
+      {
+       "at": 80,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       60,
+       65,
+       "+5"
+      ],
+      [
+       65,
+       70,
+       "+5"
+      ],
+      [
+       70,
+       75,
+       "+5"
+      ],
+      [
+       75,
+       80,
+       "+5"
+      ],
+      [
+       80,
+       85,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Jumps landed on the missing 75 and 80."
+ },
+ {
+  "lid": 402,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "shade": [
+      82
+     ],
+     "hide": [
+      72,
+      62,
+      52
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "100 square showed the answers 72, 62, 52."
+ },
+ {
+  "lid": 403,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 12,
+     "labels": [
+      0,
+      2,
+      8,
+      12
+     ],
+     "marks": [
+      {
+       "at": 4,
+       "show": "?"
+      },
+      {
+       "at": 6,
+       "show": "?"
+      },
+      {
+       "at": 10,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       0,
+       2,
+       "+2"
+      ],
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       10,
+       "+2"
+      ],
+      [
+       10,
+       12,
+       "+2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Jumps landed on the missing numbers."
+ },
+ {
+  "lid": 404,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      11,
+      50
+     ],
+     "shade": [
+      20,
+      25,
+      40
+     ],
+     "hide": [
+      30,
+      35,
+      45
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 45,
+     "step": 5,
+     "labels": [
+      20,
+      25,
+      40
+     ],
+     "marks": [
+      {
+       "at": 30,
+       "show": "?"
+      },
+      {
+       "at": 35,
+       "show": "?"
+      },
+      {
+       "at": 45,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       20,
+       25,
+       "+5"
+      ],
+      [
+       25,
+       30,
+       "+5"
+      ],
+      [
+       30,
+       35,
+       "+5"
+      ],
+      [
+       35,
+       40,
+       "+5"
+      ],
+      [
+       40,
+       45,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed the missing 30, 35, 45."
+ },
+ {
+  "lid": 405,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 90,
+     "step": 10,
+     "labels": [
+      30,
+      40,
+      70,
+      90
+     ],
+     "marks": [
+      {
+       "at": 50,
+       "show": "?"
+      },
+      {
+       "at": 60,
+       "show": "?"
+      },
+      {
+       "at": 80,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       30,
+       40,
+       "+10"
+      ],
+      [
+       40,
+       50,
+       "+10"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ],
+      [
+       60,
+       70,
+       "+10"
+      ],
+      [
+       70,
+       80,
+       "+10"
+      ],
+      [
+       80,
+       90,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Jumps landed on the missing 50, 60, 80."
+ },
+ {
+  "lid": 406,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      21,
+      60
+     ],
+     "hide": [
+      45,
+      40,
+      30
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 55,
+     "step": 5,
+     "labels": [
+      35,
+      50,
+      55
+     ],
+     "marks": [
+      {
+       "at": 45,
+       "show": "?"
+      },
+      {
+       "at": 40,
+       "show": "?"
+      },
+      {
+       "at": 30,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       55,
+       50,
+       "−5"
+      ],
+      [
+       50,
+       45,
+       "−5"
+      ],
+      [
+       45,
+       40,
+       "−5"
+      ],
+      [
+       40,
+       35,
+       "−5"
+      ],
+      [
+       35,
+       30,
+       "−5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed the missing 45, 40, 30."
+ },
+ {
+  "lid": 408,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "shade": [
+      37
+     ],
+     "hide": [
+      47,
+      57,
+      67,
+      27,
+      17,
+      7
+     ]
+    }
+   ],
+   "concrete": [
+    "Build 37 with 3 rods and 7 cubes.",
+    "Add a rod each time.",
+    "Say each number.",
+    "Build 37 again.",
+    "Take a rod away each time.",
+    "Say each number."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "100 square showed the answers; lines had two actions."
+ },
+ {
+  "lid": 409,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      21,
+      40
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The 100 square shaded the 5s, so 32 showed as not in the count."
+ },
+ {
+  "lid": 410,
+  "set": {
+   "concrete": [
+    "Make 4 pairs of cubes.",
+    "Touch each pair and count in 2s: 2, 4, 6.",
+    "Touch the last pair.",
+    "Say the number."
+   ],
+   "visual": [
+    "Draw 4 jumps of 2 on a number line.",
+    "Write 2, 4, 6 under the first 3 jumps.",
+    "Write the number the last jump lands on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "labels": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "marks": [
+      {
+       "at": 8,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       0,
+       2,
+       "+2"
+      ],
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to and wrote the missing 8."
+ },
+ {
+  "lid": 411,
+  "set": {
+   "concrete": [
+    "Put 6 counters in a ten frame.",
+    "Add 3 more.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Draw 6 dots and 3 dots.",
+    "Count on from 6.",
+    "Say the last number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the answer 9."
+ },
+ {
+  "lid": 412,
+  "set": {
+   "concrete": [
+    "Put 3 counters on each of 4 plates.",
+    "Count the counters on one plate."
+   ],
+   "visual": [
+    "Point to the 4 plates.",
+    "Point to one plate.",
+    "Count its counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the answer 3 on each plate."
+ },
+ {
+  "lid": 413,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 3,
+     "to": 27,
+     "labels": [
+      3,
+      6,
+      27
+     ],
+     "marks": [
+      {
+       "at": 9,
+       "show": "?"
+      },
+      {
+       "at": 12,
+       "show": "?"
+      },
+      {
+       "at": 15,
+       "show": "?"
+      },
+      {
+       "at": 18,
+       "show": "?"
+      },
+      {
+       "at": 21,
+       "show": "?"
+      },
+      {
+       "at": 24,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       3,
+       6,
+       "+3"
+      ],
+      [
+       6,
+       9,
+       "+3"
+      ],
+      [
+       9,
+       12,
+       "+3"
+      ],
+      [
+       12,
+       15,
+       "+3"
+      ],
+      [
+       15,
+       18,
+       "+3"
+      ],
+      [
+       18,
+       21,
+       "+3"
+      ],
+      [
+       21,
+       24,
+       "+3"
+      ],
+      [
+       24,
+       27,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Number line showed every number, so the answers showed."
+ },
+ {
+  "lid": 414,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 15,
+     "to": 39,
+     "labels": [
+      15,
+      36,
+      39
+     ],
+     "marks": [
+      {
+       "at": 33,
+       "show": "?"
+      },
+      {
+       "at": 30,
+       "show": "?"
+      },
+      {
+       "at": 27,
+       "show": "?"
+      },
+      {
+       "at": 24,
+       "show": "?"
+      },
+      {
+       "at": 21,
+       "show": "?"
+      },
+      {
+       "at": 18,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       39,
+       36,
+       "−3"
+      ],
+      [
+       36,
+       33,
+       "−3"
+      ],
+      [
+       33,
+       30,
+       "−3"
+      ],
+      [
+       30,
+       27,
+       "−3"
+      ],
+      [
+       27,
+       24,
+       "−3"
+      ],
+      [
+       24,
+       21,
+       "−3"
+      ],
+      [
+       21,
+       18,
+       "−3"
+      ],
+      [
+       18,
+       15,
+       "−3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Number line showed every number, so the answers showed."
+ },
+ {
+  "lid": 415,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      1,
+      30
+     ],
+     "shade": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      21,
+      24,
+      27,
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shaded all the 3s, not the slide's colored squares."
+ },
+ {
+  "lid": 416,
+  "set": {
+   "concrete": [
+    "Put counters on 22, 25, 28 on a 100 square.",
+    "Jump 3 from 28.",
+    "Check the number it lands on against the slide."
+   ],
+   "visual": [
+    "Draw jumps of 3 from 22.",
+    "Write the number under each jump.",
+    "Find the number that does not match the slide."
+   ],
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      21,
+      40
+     ],
+     "shade": [
+      22,
+      25,
+      28
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 22,
+     "to": 37,
+     "labels": [
+      22,
+      25,
+      28,
+      34,
+      37
+     ],
+     "marks": [
+      {
+       "at": 31,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       22,
+       25,
+       "+3"
+      ],
+      [
+       25,
+       28,
+       "+3"
+      ],
+      [
+       28,
+       31,
+       "+3"
+      ],
+      [
+       31,
+       34,
+       "+3"
+      ],
+      [
+       34,
+       37,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said and shaded the answer 31."
+ },
+ {
+  "lid": 417,
+  "set": {
+   "concrete": [
+    "Put 3 counters on each of 5 plates.",
+    "Touch each plate and count in 3s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 3,
+     "total": "?"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 3,
+     "total": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 15 and loaded 15 as the total."
+ },
+ {
+  "lid": 418,
+  "set": {
+   "concrete": [
+    "Build 4 towers like the slide: 3, 6, 9 and 12 cubes.",
+    "Touch each tower and count in 3s."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 12,
+     "labels": [
+      0,
+      3
+     ],
+     "marks": [
+      {
+       "at": 6,
+       "show": "?"
+      },
+      {
+       "at": 9,
+       "show": "?"
+      },
+      {
+       "at": 12,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       0,
+       3,
+       "+3"
+      ],
+      [
+       3,
+       6,
+       "+3"
+      ],
+      [
+       6,
+       9,
+       "+3"
+      ],
+      [
+       9,
+       12,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Card counted to 12; line labeled the answers."
+ },
+ {
+  "lid": 419,
+  "set": {
+   "concrete": [
+    "Put 3 counters on each of 6 plates.",
+    "Touch each one and count in 3s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 6,
+     "each": 3,
+     "total": "?"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 18,
+     "labels": [
+      0,
+      3,
+      6
+     ],
+     "marks": [
+      {
+       "at": 9,
+       "show": "?"
+      },
+      {
+       "at": 12,
+       "show": "?"
+      },
+      {
+       "at": 15,
+       "show": "?"
+      },
+      {
+       "at": 18,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       0,
+       3,
+       "+3"
+      ],
+      [
+       3,
+       6,
+       "+3"
+      ],
+      [
+       6,
+       9,
+       "+3"
+      ],
+      [
+       9,
+       12,
+       "+3"
+      ],
+      [
+       12,
+       15,
+       "+3"
+      ],
+      [
+       15,
+       18,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 18; tools showed the answers."
+ },
+ {
+  "lid": 420,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 63,
+     "to": 78,
+     "labels": [
+      63,
+      66,
+      69,
+      78
+     ],
+     "marks": [
+      {
+       "at": 72,
+       "show": "?"
+      },
+      {
+       "at": 75,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       63,
+       66,
+       "+3"
+      ],
+      [
+       66,
+       69,
+       "+3"
+      ],
+      [
+       69,
+       72,
+       "+3"
+      ],
+      [
+       72,
+       75,
+       "+3"
+      ],
+      [
+       75,
+       78,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Jumps landed on the missing 72 and 75."
+ },
+ {
+  "lid": 421,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 81,
+     "to": 90,
+     "labels": [
+      90
+     ],
+     "marks": [
+      {
+       "at": 87,
+       "show": "?"
+      },
+      {
+       "at": 84,
+       "show": "?"
+      },
+      {
+       "at": 81,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       90,
+       87,
+       "−3"
+      ],
+      [
+       87,
+       84,
+       "−3"
+      ],
+      [
+       84,
+       81,
+       "−3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Jumps landed on the answers 87, 84, 81."
+ },
+ {
+  "lid": 422,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 21,
+     "labels": [
+      0,
+      3,
+      12,
+      21
+     ],
+     "marks": [
+      {
+       "at": 6,
+       "show": "?"
+      },
+      {
+       "at": 9,
+       "show": "?"
+      },
+      {
+       "at": 15,
+       "show": "?"
+      },
+      {
+       "at": 18,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       0,
+       3,
+       "+3"
+      ],
+      [
+       3,
+       6,
+       "+3"
+      ],
+      [
+       6,
+       9,
+       "+3"
+      ],
+      [
+       9,
+       12,
+       "+3"
+      ],
+      [
+       12,
+       15,
+       "+3"
+      ],
+      [
+       15,
+       18,
+       "+3"
+      ],
+      [
+       18,
+       21,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Jumps landed on the missing numbers."
+ },
+ {
+  "lid": 424,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 45,
+     "to": 60,
+     "labels": [
+      45,
+      57,
+      60
+     ],
+     "marks": [
+      {
+       "at": 54,
+       "show": "?"
+      },
+      {
+       "at": 51,
+       "show": "?"
+      },
+      {
+       "at": 48,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       60,
+       57,
+       "−3"
+      ],
+      [
+       57,
+       54,
+       "−3"
+      ],
+      [
+       54,
+       51,
+       "−3"
+      ],
+      [
+       51,
+       48,
+       "−3"
+      ],
+      [
+       48,
+       45,
+       "−3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Jumps landed on the missing numbers."
+ },
+ {
+  "lid": 425,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 18,
+     "to": 33,
+     "labels": [
+      18,
+      21
+     ],
+     "marks": [
+      {
+       "at": 24,
+       "show": "?"
+      },
+      {
+       "at": 27,
+       "show": "?"
+      },
+      {
+       "at": 30,
+       "show": "?"
+      },
+      {
+       "at": 33,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       18,
+       21,
+       "+3"
+      ],
+      [
+       21,
+       24,
+       "+3"
+      ],
+      [
+       24,
+       27,
+       "+3"
+      ],
+      [
+       27,
+       30,
+       "+3"
+      ],
+      [
+       30,
+       33,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Jumps landed on the missing numbers."
+ },
+ {
+  "lid": 427,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 12,
+     "to": 24,
+     "labels": [
+      12
+     ],
+     "marks": [
+      {
+       "at": 15,
+       "show": "?"
+      },
+      {
+       "at": 18,
+       "show": "?"
+      },
+      {
+       "at": 21,
+       "show": "?"
+      },
+      {
+       "at": 24,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       12,
+       15,
+       "+3"
+      ],
+      [
+       15,
+       18,
+       "+3"
+      ],
+      [
+       18,
+       21,
+       "+3"
+      ],
+      [
+       21,
+       24,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Jumps landed on the answers 15 to 24."
+ },
+ {
+  "lid": 428,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      1,
+      20
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool shaded both counts, so the shared numbers showed."
+ },
+ {
+  "lid": 429,
+  "set": {
+   "visual": [
+    "Point to the bar.",
+    "Count the equal parts: 4.",
+    "Point to the 1 blue part.",
+    "Say the fraction that is blue."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Visual said 1 fourth, the answer."
+ },
+ {
+  "lid": 430,
+  "set": {
+   "concrete": [
+    "Take a printed circle with 3 equal parts.",
+    "Cut on the lines.",
+    "Count the parts."
+   ],
+   "visual": [
+    "Point to the circle.",
+    "Touch each part and count."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card counted the parts to 3, the answer."
+ },
+ {
+  "lid": 431,
+  "set": {
+   "concrete": [
+    "Fold a strip in half.",
+    "Color both halves.",
+    "Check if any part is not colored."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Count the equal parts.",
+    "Count the blue parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card said it is 1 whole, the answer."
+ },
+ {
+  "lid": 432,
+  "set": {
+   "concrete": [
+    "Fold a strip into 4.",
+    "Color all 4 parts.",
+    "Check if any part is not colored."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Count the 4 equal parts.",
+    "Count the blue parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card said all 4 parts make the whole bar, the answer."
+ },
+ {
+  "lid": 433,
+  "set": {
+   "concrete": [
+    "Fold a strip into 3 equal parts.",
+    "Color the same parts as the first bar on the slide.",
+    "Count the colored parts.",
+    "Do the same for each bar."
+   ],
+   "visual": [
+    "Point to each bar.",
+    "Count the blue parts.",
+    "Write that number on top of the 3."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card colored 0, 1, 2, 3 parts, the answer."
+ },
+ {
+  "lid": 434,
+  "set": {
+   "concrete": [
+    "Fold a strip into 4 equal parts.",
+    "Color 3 parts.",
+    "Write the number of colored parts on top of the 4."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card said 3 fourths, the answer."
+ },
+ {
+  "lid": 435,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip.",
+    "Color 1, 2, then 3 parts.",
+    "Color 1 more part.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Draw a line 0 to 1 with 5 jumps.",
+    "Point to 3 fifths.",
+    "Jump 1 more fifth.",
+    "Say the fraction you land on."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card said 4 fifths comes next, the answer."
+ },
+ {
+  "lid": 436,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line, 0 to 1 in thirds.",
+    "Move it 1 third at a time.",
+    "Say each fraction it lands on."
+   ],
+   "visual": [
+    "Point to 0 on the line.",
+    "Count the 3 equal jumps to 3 thirds.",
+    "Point to each empty box.",
+    "Say the fraction for that box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card said 1 third and 2 thirds, the answer."
+ },
+ {
+  "lid": 437,
+  "set": {
+   "concrete": [
+    "Lay out paper apple halves like the slide.",
+    "Count the halves.",
+    "Put 2 halves together each time.",
+    "Count the whole apples."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 8 halves and 4 apples, the answers."
+ },
+ {
+  "lid": 438,
+  "set": {
+   "concrete": [
+    "Fold a strip into 4 equal parts.",
+    "Color the same parts as the first bar on the slide.",
+    "Count the colored parts.",
+    "Do the same for each bar."
+   ],
+   "visual": [
+    "Point to each bar.",
+    "Count the blue parts.",
+    "Write that number on top of the 4."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card colored 1, 2, 3, 4 parts, the answer."
+ },
+ {
+  "lid": 441,
+  "set": {
+   "concrete": [
+    "Fold a strip into 3.",
+    "Color all 3 parts.",
+    "Check if any part is not colored."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Count the 3 equal parts.",
+    "Count the blue parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card gave the explanation that is the answer."
+ },
+ {
+  "lid": 442,
+  "set": {
+   "visual": [
+    "Point to the circle.",
+    "Count the equal parts.",
+    "Check that the parts make the whole circle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Visual said both parts, the answer 2."
+ },
+ {
+  "lid": 443,
+  "set": {
+   "concrete": [
+    "Put one 50 dh coin on a QR 1 mat.",
+    "Add 50 dh coins until the mat is full.",
+    "Count the coins."
+   ],
+   "visual": [
+    "Draw a bar for QR 1.",
+    "Split it into parts of 50 dh.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 2 coins and 100 dh, the answers."
+ },
+ {
+  "lid": 444,
+  "set": {
+   "concrete": [
+    "Lay 10 coins of 10 dh next to a QR 1 bill.",
+    "Count the coins in 10s."
+   ],
+   "visual": [
+    "Draw 10 circles of 10 dh.",
+    "Count them in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 100, the answer."
+ },
+ {
+  "lid": 445,
+  "set": {
+   "concrete": [
+    "Put 25 dh coins on a track one at a time.",
+    "Say 25, 50, 75.",
+    "Add 1 more coin.",
+    "Say the total."
+   ],
+   "visual": [
+    "Draw a number line from 0.",
+    "Draw 3 jumps of 25: 25, 50, 75.",
+    "Draw 1 more jump of 25.",
+    "Write the number it lands on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 100, the answer."
+ },
+ {
+  "lid": 446,
+  "set": {
+   "concrete": [
+    "Put QR 10 on the table.",
+    "Put the 4 coins of 25 dh on a QR 1 mat.",
+    "Check if the mat is full.",
+    "Count on from QR 10."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said QR 11, the answer."
+ },
+ {
+  "lid": 447,
+  "set": {
+   "concrete": [
+    "Put a QR 5 bill down.",
+    "Put the 2 coins on a QR 1 mat. A full mat is 100 dh, or QR 1.",
+    "Count on from QR 5."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 6, the answer."
+ },
+ {
+  "lid": 448,
+  "set": {
+   "concrete": [
+    "Lay out play money like the slide.",
+    "Count the bills: 10, 11.",
+    "Put the 4 coins of 25 dh on a QR 1 mat.",
+    "Count on from QR 11."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 12, the answer."
+ },
+ {
+  "lid": 450,
+  "set": {
+   "concrete": [
+    "Lay out play money like the slide.",
+    "Count the bills: 10, 15.",
+    "Put the 2 coins of 50 dh on a QR 1 mat.",
+    "Count on from QR 15.",
+    "Count the dh in the coins left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said QR 16 and 15 dh, the answer."
+ },
+ {
+  "lid": 451,
+  "set": {
+   "concrete": [
+    "Lay out play money for the list.",
+    "Count the bills: 50, 60.",
+    "Put the 2 coins of 50 dh on a QR 1 mat.",
+    "Count on from QR 60.",
+    "Count the dh in the coin left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said QR 61 and 25 dh, the answer."
+ },
+ {
+  "lid": 452,
+  "set": {
+   "concrete": [
+    "Lay out Sara's and Omar's money.",
+    "Count Sara's money.",
+    "Count Omar's money.",
+    "Compare the 2 totals."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave both totals and the comparison."
+ },
+ {
+  "lid": 453,
+  "set": {
+   "concrete": [
+    "Lay out play money like the slide.",
+    "Count the bills: 10, 11, 12.",
+    "Put the 50 dh and 25 dh coins on a QR 1 mat.",
+    "Count on from QR 12."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said QR 13, the answer."
+ },
+ {
+  "lid": 455,
+  "set": {
+   "concrete": [
+    "Put out a QR 10 bill and 2 coins of 50 dh.",
+    "Put the 2 coins on a QR 1 mat.",
+    "Count the money: QR 11.",
+    "Add a QR 5 bill.",
+    "Count on 5."
+   ],
+   "visual": [
+    "Draw a number line from 11.",
+    "Draw a jump of 5.",
+    "Write where you land."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "lid": 456,
+  "set": {
+   "concrete": [
+    "Lay out play money like the slide.",
+    "Count the bills in 10s.",
+    "Put the 2 coins of 50 dh on a QR 1 mat.",
+    "Count on QR 1.",
+    "Count the coin left in dh."
+   ],
+   "visual": [
+    "Point to the 2 QR 10 bills.",
+    "Count them in 10s.",
+    "Circle the 2 coins of 50 dh: QR 1.",
+    "Point to the 25 dh coin left over."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "lid": 457,
+  "set": {
+   "concrete": [
+    "Put out 4 coins of 5 dh.",
+    "Touch each coin and count in 5s: 5, 10, 15.",
+    "Touch the last coin.",
+    "Say the total."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to the missing 20."
+ },
+ {
+  "lid": 458,
+  "set": {
+   "concrete": [
+    "Put a play coin like the slide's on the table.",
+    "Read the number on the coin.",
+    "Put that many 1 dh coins next to it."
+   ],
+   "visual": [
+    "Point to the coin on the slide.",
+    "Point to the number on it.",
+    "Draw that many ones next to it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named the coin as 10 dh, the answer."
+ },
+ {
+  "lid": 459,
+  "set": {
+   "concrete": [
+    "Put 4 pairs of cubes in a row.",
+    "Touch each pair and count in 2s: 2, 4, 6.",
+    "Touch the last pair.",
+    "Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to the missing 8."
+ },
+ {
+  "lid": 460,
+  "set": {
+   "concrete": [
+    "Put out 5 coins of 10 dh.",
+    "Count them in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 50, the answer."
+ },
+ {
+  "lid": 461,
+  "set": {
+   "concrete": [
+    "Put out 4 coins of 5 dh.",
+    "Count them in 5s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 20, the answer."
+ },
+ {
+  "lid": 462,
+  "set": {
+   "concrete": [
+    "Build each value with ten rods and cubes: 5, 1, 25, 10.",
+    "Find the biggest build."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 25 is the biggest, the answer."
+ },
+ {
+  "lid": 463,
+  "set": {
+   "concrete": [
+    "Put the coins in a line, the coin worth the most first.",
+    "Count on from 25.",
+    "Say each new total."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 46, the answer."
+ },
+ {
+  "lid": 464,
+  "set": {
+   "concrete": [
+    "Lay out coins for the list.",
+    "Start at 50.",
+    "Touch each coin and count on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 96, the answer."
+ },
+ {
+  "lid": 465,
+  "set": {
+   "concrete": [
+    "Build 25 and 36 with ten rods and cubes.",
+    "Put the ones together: 11.",
+    "Exchange 10 ones for 1 ten.",
+    "Count the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 6 tens and 1 one, the answer."
+ },
+ {
+  "lid": 466,
+  "set": {
+   "concrete": [
+    "Count Sara's coins.",
+    "Count Omar's coins.",
+    "Build both totals with ten rods and cubes.",
+    "Compare the builds."
+   ],
+   "visual": [
+    "Draw a bar for each total.",
+    "Compare the bars."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave both totals and who has more."
+ },
+ {
+  "lid": 467,
+  "set": {
+   "concrete": [
+    "Put the coins in a line, the coin worth the most first.",
+    "Count on from 25.",
+    "Say each new total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "lid": 468,
+  "set": {
+   "concrete": [
+    "Put out play coins: 3 coins of 10 dh and 1 coin of 25 dh.",
+    "Count them.",
+    "Add the 5 dh coin.",
+    "Count on 5 more."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "lid": 470,
+  "set": {
+   "concrete": [
+    "Put the coins in a line, the most first.",
+    "Count on from 25.",
+    "Say each new total."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 41, the answer."
+ },
+ {
+  "lid": 471,
+  "set": {
+   "concrete": [
+    "Put the bills in a line, the most first.",
+    "Count on from 10.",
+    "Say each new total."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 16, the answer."
+ },
+ {
+  "lid": 472,
+  "set": {
+   "concrete": [
+    "Put a pile of play bills and coins on the table.",
+    "Move the bills to one side.",
+    "Read the word on a bill."
+   ],
+   "visual": [
+    "Point to the rectangle on the slide.",
+    "Point to the circle.",
+    "Read the word on each one."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said bills are riyals and named the QR 5 bill, the answer."
+ },
+ {
+  "lid": 473,
+  "set": {
+   "concrete": [
+    "Hold a QR 5 bill in one hand.",
+    "Hold a 10 dh coin in the other.",
+    "Sort them into 2 trays: QR and dh."
+   ],
+   "visual": [
+    "Draw 2 boxes: QR and dh.",
+    "Draw each piece in its box.",
+    "Write what is in each box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card gave the reason and wrote QR 5 and 10 dh, the answer."
+ },
+ {
+  "lid": 474,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "Count the QR tray.",
+    "Count the dh tray."
+   ],
+   "visual": [
+    "Draw 2 boxes: QR and dh.",
+    "Draw each piece in its box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card counted to QR 6 and 15 dh, the answer."
+ },
+ {
+  "lid": 475,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "Count the QR tray.",
+    "Count the dh tray."
+   ],
+   "visual": [
+    "Draw 2 boxes: QR and dh.",
+    "Draw each piece in its box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card counted to QR 20 and 51 dh, the answer."
+ },
+ {
+  "lid": 476,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "Count the QR tray.",
+    "Count the dh tray."
+   ],
+   "visual": [
+    "Draw 2 boxes: QR and dh.",
+    "Draw each piece in its box.",
+    "Find the choice with both parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card counted to QR 5 and 50 dh, the answer."
+ },
+ {
+  "lid": 477,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "Count the QR tray.",
+    "Count the dh tray."
+   ],
+   "visual": [
+    "Draw 2 boxes: QR and dh.",
+    "Draw each piece in its box.",
+    "Cross out each as you count."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card counted to QR 7 and 40 dh, the answer."
+ },
+ {
+  "lid": 478,
+  "set": {
+   "concrete": [
+    "Lay out play money for the list.",
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "Count the QR tray.",
+    "Count the dh tray."
+   ],
+   "visual": [
+    "Underline the QR words.",
+    "Circle the dh words."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card counted to QR 2 and 66 dh, the answer."
+ },
+ {
+  "lid": 479,
+  "set": {
+   "concrete": [
+    "Lay out Huda's and Ali's money in trays.",
+    "Count each QR tray.",
+    "Compare the QR trays first."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 5 riyals is more, the answer."
+ },
+ {
+  "lid": 480,
+  "set": {
+   "concrete": [
+    "Sort into 2 trays: QR bills in one, dh coins in the other.",
+    "Count the QR tray.",
+    "Count the dh tray."
+   ],
+   "visual": [
+    "Draw 2 boxes: QR and dh.",
+    "Draw each piece in its box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "lid": 481,
+  "set": {
+   "concrete": [
+    "Put QR 10 on a part-whole mat.",
+    "Count on from 10 to 11.",
+    "Count how many riyals you added."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named QR 1 bills, the missing note."
+ },
+ {
+  "lid": 482,
+  "set": {
+   "concrete": [
+    "Put Ahmed's money in 2 trays: QR 5 and 20 dh.",
+    "Add QR 1 to the QR tray.",
+    "Count the QR tray.",
+    "Add 30 dh to the dh tray.",
+    "Count the dh tray."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "lid": 483,
+  "set": {
+   "concrete": [
+    "Put QR 10 and QR 1 on a part-whole mat.",
+    "Add QR 1 bills until the bills make QR 16.",
+    "Count the QR 1 bills you added.",
+    "Find one bill worth the same."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "lid": 484,
+  "set": {
+   "concrete": [
+    "Lay 4 ten rods in a row.",
+    "Touch each rod and count in 10s: 10, 20, 30.",
+    "Touch the last rod.",
+    "Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to the missing 40."
+ },
+ {
+  "lid": 485,
+  "set": {
+   "concrete": [
+    "Put a play bill like the slide's on the table.",
+    "Read the number on the bill.",
+    "Lay that many QR 1 bills on it."
+   ],
+   "visual": [
+    "Point to the bill on the slide.",
+    "Point to the number on it.",
+    "Draw that many small QR 1 bills under it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named the note as QR 5, the answer."
+ },
+ {
+  "lid": 486,
+  "set": {
+   "concrete": [
+    "Put out 4 groups of 5 cubes.",
+    "Touch each group and count in 5s: 5, 10, 15.",
+    "Touch the last group.",
+    "Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to the missing 20."
+ },
+ {
+  "lid": 487,
+  "set": {
+   "concrete": [
+    "Put out 5 bills of QR 10.",
+    "Count them in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said QR 50, the answer."
+ },
+ {
+  "lid": 488,
+  "set": {
+   "concrete": [
+    "Put out 3 bills of QR 5.",
+    "Count them in 5s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said QR 15, the answer."
+ },
+ {
+  "lid": 489,
+  "set": {
+   "concrete": [
+    "Match each bill to a value card.",
+    "Put the cards in order.",
+    "Read the last card."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the last card is 50, the answer."
+ },
+ {
+  "lid": 490,
+  "set": {
+   "concrete": [
+    "Put the bills in a line, the bill worth the most first.",
+    "Count on from 10.",
+    "Say each new total."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 27, the answer."
+ },
+ {
+  "lid": 491,
+  "set": {
+   "concrete": [
+    "Lay out bills for the list.",
+    "Start at 50.",
+    "Touch each bill and count on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 85, the answer."
+ },
+ {
+  "lid": 492,
+  "set": {
+   "concrete": [
+    "Build 45 and 38 with ten rods and cubes.",
+    "Put the ones together: 13.",
+    "Exchange 10 ones for 1 ten.",
+    "Count the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 8 tens and 3 ones, the answer."
+ },
+ {
+  "lid": 493,
+  "set": {
+   "concrete": [
+    "Put out play bills for Sara and Omar.",
+    "Count Sara's bills.",
+    "Count Omar's bills.",
+    "Compare the 2 totals."
+   ],
+   "visual": [
+    "Draw a bar for each total.",
+    "Compare the bars."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave both totals and who has more."
+ },
+ {
+  "lid": 494,
+  "set": {
+   "concrete": [
+    "Put the bills in a line, the bill worth the most first.",
+    "Count on from 10.",
+    "Say each new total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "lid": 495,
+  "set": {
+   "concrete": [
+    "Lay out 2 bills of QR 10 and 3 bills of QR 5.",
+    "Count them.",
+    "Add the QR 50 bill.",
+    "Count on from 50."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "lid": 497,
+  "set": {
+   "concrete": [
+    "Lay 5 ten rods in a row.",
+    "Touch each rod and count in 10s: 10, 20, 30, 40.",
+    "Touch the last rod.",
+    "Say the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "labels": [
+      0,
+      10,
+      20,
+      30,
+      40
+     ],
+     "marks": [
+      {
+       "at": 50,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       20,
+       "+10"
+      ],
+      [
+       20,
+       30,
+       "+10"
+      ],
+      [
+       30,
+       40,
+       "+10"
+      ],
+      [
+       40,
+       50,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to the missing 50; line labeled it."
+ },
+ {
+  "lid": 498,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 counters.",
+    "Put 4 in a second frame.",
+    "Say 10.",
+    "Count on the 4 counters."
+   ],
+   "visual": [
+    "Point to the full ten frame: 10.",
+    "Point to the 4 blue counters.",
+    "Count on from 10."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 14, the answer."
+ },
+ {
+  "lid": 499,
+  "set": {
+   "concrete": [
+    "Make 3 bundles of 10 straws.",
+    "Count them in tens."
+   ],
+   "visual": [
+    "Draw 3 long sticks.",
+    "Count them in tens.",
+    "Write the last number."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 30 and loaded 30."
+ },
+ {
+  "lid": 500,
+  "set": {
+   "concrete": [
+    "Count out straws to match the stars.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each 10 stars.",
+    "Draw a dot for each star left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 4 groups of 10 and 45; tools loaded them."
+ },
+ {
+  "lid": 501,
+  "set": {
+   "concrete": [
+    "Count out straws to match the cubes.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each 10 cubes.",
+    "Draw a dot for each cube left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 48; tools loaded it."
+ },
+ {
+  "lid": 502,
+  "set": {
+   "concrete": [
+    "Count out straws to match the straws.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each 10 straws.",
+    "Draw a dot for each straw left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 42; tools loaded it."
+ },
+ {
+  "lid": 503,
+  "set": {
+   "concrete": [
+    "Count out straws to match the straws.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each 10 straws.",
+    "Draw a dot for each straw left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 27; tools loaded it."
+ },
+ {
+  "lid": 504,
+  "set": {
+   "concrete": [
+    "Count out straws to match the straws.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each 10 straws.",
+    "Draw a dot for each straw left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 61; tools loaded it."
+ },
+ {
+  "lid": 505,
+  "set": {
+   "concrete": [
+    "Count out straws to match the stars.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each 10 stars.",
+    "Draw a dot for each star left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 51; tools loaded it."
+ },
+ {
+  "lid": 506,
+  "set": {
+   "concrete": [
+    "Count out straws to match the straws.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each 10 straws.",
+    "Draw a dot for each straw left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 5 groups of 10 and 4; tools loaded 54."
+ },
+ {
+  "lid": 507,
+  "set": {
+   "concrete": [
+    "Count out straws to match the cubes.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each 10 cubes.",
+    "Draw a dot for each cube left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 3 groups of 10 and 5; tools loaded 35."
+ },
+ {
+  "lid": 508,
+  "set": {
+   "concrete": [
+    "Count out straws to match the stars.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each 10 stars.",
+    "Draw a dot for each star left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 3 groups of 10 and 2; tools loaded 32."
+ },
+ {
+  "lid": 510,
+  "set": {
+   "concrete": [
+    "Count out straws to match the cubes.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each 10 cubes.",
+    "Draw a dot for each cube left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 4 groups of 10 and 6; tools loaded 46."
+ },
+ {
+  "lid": 513,
+  "set": {
+   "concrete": [
+    "Count out straws to match the cubes.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each 10 cubes.",
+    "Draw a dot for each cube left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave 6 groups of 10 and 7; tools loaded 67."
+ },
+ {
+  "lid": 509,
+  "set": {
+   "concrete": [
+    "Make a bundle of 10 straws for each bag.",
+    "Put 4 loose straws next to them.",
+    "Count the bundles in tens.",
+    "Count on the loose ones."
+   ],
+   "visual": [
+    "Draw a long stick for each bag.",
+    "Draw a dot for each date left.",
+    "Write the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 60 and tools loaded 64."
+ },
+ {
+  "lid": 511,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The 100 square shaded the 10s down to the answer 100."
+ },
+ {
+  "lid": 512,
+  "set": {
+   "concrete": [
+    "Make 5 bundles and 3 loose straws.",
+    "Count them.",
+    "Make 8 bundles.",
+    "Count them in tens."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "lid": 514,
+  "set": {
+   "concrete": [
+    "Put 99 on a bead string: 9 tens and 9 ones.",
+    "Push 1 more bead across.",
+    "Count the full tens.",
+    "Say the number."
+   ],
+   "visual": [
+    "Point to 97, 98, 99 on the track.",
+    "Point to the empty box: 1 more than 99.",
+    "Write the number that comes next."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said and wrote 100, the answer."
+ },
+ {
+  "lid": 515,
+  "set": {
+   "concrete": [
+    "Show 5 bundles and 9 straws: 59.",
+    "Add 1 straw.",
+    "Bundle the 10 loose straws.",
+    "Count the tens."
+   ],
+   "visual": [
+    "Draw 5 tens sticks and 9 dots.",
+    "Draw 1 more dot.",
+    "Circle 10 dots as a new ten."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 9
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 60 and the tool loaded 6 tens."
+ },
+ {
+  "lid": 516,
+  "set": {
+   "concrete": [
+    "Lay out 10 bundles of 10 straws.",
+    "Touch each bundle and count in 10s."
+   ],
+   "visual": [
+    "Point to each bundle on the slide.",
+    "Count in 10s as you point."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 100, the answer."
+ },
+ {
+  "lid": 517,
+  "set": {
+   "concrete": [
+    "Use a printed 120 chart.",
+    "Cover the numbers that are blank on the slide.",
+    "Say each row.",
+    "Name each covered number."
+   ],
+   "visual": [
+    "Point to 103 on the slide chart.",
+    "Point to the box below it.",
+    "Say the number that is 10 more."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 120,
+     "window": [
+      101,
+      120
+     ],
+     "shade": [
+      103
+     ],
+     "hide": [
+      104,
+      107,
+      113,
+      116
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card named the covered answers and wrote 113; chart showed them."
+ },
+ {
+  "lid": 518,
+  "set": {
+   "concrete": [
+    "Show 10 bundles: 100.",
+    "Add 1 straw at a time.",
+    "Say each number."
+   ],
+   "visual": [
+    "Point to 99, 100 and 103 on the track.",
+    "Jump 1 box at a time.",
+    "Write the number in each empty box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card said and wrote the missing numbers."
+ },
+ {
+  "lid": 519,
+  "set": {
+   "concrete": [
+    "Show 10 bundles and 7 straws.",
+    "Say the number.",
+    "Put digit cards under the hundred, tens and ones."
+   ],
+   "visual": [
+    "Draw 10 tens sticks and 7 dots.",
+    "Write the number under them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card wrote 107, the answer."
+ },
+ {
+  "lid": 520,
+  "set": {
+   "concrete": [
+    "Put a counter on 89 on your desk number track.",
+    "Move it 7 times.",
+    "Raise a finger each move.",
+    "Say the number you stop on."
+   ],
+   "visual": [
+    "Draw a number line from 89.",
+    "Draw 7 jumps of 1.",
+    "Write the number at the end."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 89,
+     "to": 96,
+     "labels": [
+      89
+     ],
+     "marks": [
+      {
+       "at": 96,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       89,
+       90,
+       "1"
+      ],
+      [
+       90,
+       91,
+       "2"
+      ],
+      [
+       91,
+       92,
+       "3"
+      ],
+      [
+       92,
+       93,
+       "4"
+      ],
+      [
+       93,
+       94,
+       "5"
+      ],
+      [
+       94,
+       95,
+       "6"
+      ],
+      [
+       95,
+       96,
+       "7"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card said and wrote 96; the line ended on 96."
+ },
+ {
+  "lid": 521,
+  "set": {
+   "concrete": [
+    "Show 10 bundles and 2 straws: 102.",
+    "Add 1 straw at a time.",
+    "Say each number up to 107."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "lid": 522,
+  "set": {
+   "concrete": [
+    "Show 11 bundles and 5 straws: 115.",
+    "Add 1 straw at a time.",
+    "Say each number.",
+    "Bundle the loose straws when you have 10."
+   ],
+   "visual": [
+    "Point to 115 and 116 on the track.",
+    "Write each empty box: 1 more each time."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 120 and the missing numbers."
+ },
+ {
+  "lid": 523,
+  "set": {
+   "concrete": [
+    "Show 10 bundles and 8 straws: 108.",
+    "Add 1 straw: 109.",
+    "Add 1 more straw.",
+    "Bundle the 10 loose straws.",
+    "Add 1 straw at a time.",
+    "Say each number."
+   ],
+   "visual": [
+    "Point to 108, 109 and 113 on the track.",
+    "Fill the next box: a new ten.",
+    "Fill the other empty boxes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said and wrote 110, 111, 112."
+ },
+ {
+  "lid": 524,
+  "set": {
+   "concrete": [
+    "Put a counter on 96 on your desk number track.",
+    "Move it 1 box at a time.",
+    "Say each number."
+   ],
+   "visual": [
+    "Draw a number line from 96.",
+    "Draw 4 jumps of 1 from 97.",
+    "Write where each jump lands."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 96,
+     "to": 101,
+     "labels": [
+      96,
+      97
+     ],
+     "marks": [
+      {
+       "at": 98,
+       "show": "?"
+      },
+      {
+       "at": 99,
+       "show": "?"
+      },
+      {
+       "at": 100,
+       "show": "?"
+      },
+      {
+       "at": 101,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       97,
+       98,
+       "+1"
+      ],
+      [
+       98,
+       99,
+       "+1"
+      ],
+      [
+       99,
+       100,
+       "+1"
+      ],
+      [
+       100,
+       101,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card named 101 as the end; jumps landed on the answers."
+ },
+ {
+  "lid": 525,
+  "set": {
+   "concrete": [
+    "Put out bundles and straws to match the slide.",
+    "Count the bundles in 10s.",
+    "Count on the straws."
+   ],
+   "visual": [
+    "Point to each bundle on the slide.",
+    "Count in 10s.",
+    "Point to each straw.",
+    "Count on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card gave 11 bundles and 3; tools loaded 113."
+ },
+ {
+  "lid": 526,
+  "set": {
+   "concrete": [
+    "Read each number word.",
+    "Build it with bundles and straws.",
+    "Put digit cards under it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card built 11 bundles and 2 and so on, the answers."
+ },
+ {
+  "lid": 527,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 115,
+     "to": 120,
+     "labels": [
+      119,
+      120
+     ],
+     "marks": [
+      {
+       "at": 118,
+       "show": "?"
+      },
+      {
+       "at": 117,
+       "show": "?"
+      },
+      {
+       "at": 116,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       120,
+       119,
+       "−1"
+      ],
+      [
+       119,
+       118,
+       "−1"
+      ],
+      [
+       118,
+       117,
+       "−1"
+      ],
+      [
+       117,
+       116,
+       "−1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Jumps landed on the answers 118, 117, 116."
+ },
+ {
+  "lid": 528,
+  "set": {
+   "concrete": [
+    "Put out bundles and straws to match the slide.",
+    "Count the bundles in 10s.",
+    "Count on the straws."
+   ],
+   "visual": [
+    "Point to each bundle on the slide.",
+    "Count in 10s.",
+    "Point to each straw.",
+    "Count on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card gave 10 bundles and 6; tools loaded 106."
+ },
+ {
+  "lid": 529,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 120,
+     "window": [
+      91,
+      120
+     ],
+     "shade": [
+      96,
+      106,
+      116
+     ],
+     "hide": [
+      98,
+      100,
+      107,
+      109,
+      118,
+      120
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Chart showed the missing numbers."
+ },
+ {
+  "lid": 530,
+  "set": {
+   "concrete": [
+    "Show 10 bundles and 9 straws: 109.",
+    "Add 1 straw.",
+    "Bundle the loose 10.",
+    "Count the bundles in tens."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "lid": 531,
+  "set": {
+   "concrete": [
+    "Show 10 bundles: 100.",
+    "Add 10 straws one at a time, a finger each.",
+    "Bundle them.",
+    "Count the bundles in tens."
+   ],
+   "visual": [
+    "Draw a number line from 100.",
+    "Draw 10 jumps of 1.",
+    "Draw 1 jump of 10 on top."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Visual named 110 as the end of the line."
+ },
+ {
+  "lid": 532,
+  "set": {
+   "concrete": [
+    "Hold a circle, a square and a triangle tile.",
+    "Run a finger round the edge.",
+    "Find the tile with no straight sides."
+   ],
+   "visual": [
+    "Point to the shape on the slide.",
+    "Run a finger round it.",
+    "Match it to its name card."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card said the circle has no straight sides, so named the slide shape."
+ },
+ {
+  "lid": 533,
+  "set": {
+   "visual": [
+    "Point to line A.",
+    "Trace it with a finger.",
+    "Point to line B.",
+    "Trace it with a finger.",
+    "Say which line bends."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual said line A bends, the answer."
+ },
+ {
+  "lid": 534,
+  "set": {
+   "concrete": [
+    "Line up craft sticks to match the slide.",
+    "Move each stick as you count it.",
+    "Say the last number."
+   ],
+   "visual": [
+    "Touch each stick on the slide as you count.",
+    "Say the last number."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 9 sticks and loaded 9."
+ },
+ {
+  "lid": 535,
+  "set": {
+   "concrete": [
+    "Make a square with 4 straws.",
+    "Make Kim's shape with straws, one for each side.",
+    "Count the straws in each shape.",
+    "Compare the counts."
+   ],
+   "visual": [
+    "Number the sides of Kim's shape on the slide.",
+    "Draw a square.",
+    "Number its sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card said 5 straws; tool showed the name pentagon."
+ },
+ {
+  "lid": 536,
+  "set": {
+   "concrete": [
+    "Make the pentagon with straws, one for each side.",
+    "Make the triangle the same way.",
+    "Count the straws in each."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 5 straws and 3, the answers."
+ },
+ {
+  "lid": 537,
+  "set": {
+   "concrete": [
+    "Make the shape with straws, one straw for each side.",
+    "Put a counter on each straw as you count.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to a start corner of the shape on the slide.",
+    "Mark and number each side.",
+    "Stop at the start corner."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "square",
+       "rotate": 45
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "square",
+       "rotate": 45
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 4 sides; tool showed the name square."
+ },
+ {
+  "lid": 538,
+  "set": {
+   "concrete": [
+    "Make the arrow shape with straws, one for each side.",
+    "Make a triangle with 3 straws.",
+    "Count the straws in each shape.",
+    "Compare the counts."
+   ],
+   "visual": [
+    "Number the sides of the arrow shape on the slide.",
+    "Draw a triangle.",
+    "Number its sides."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card said 4 straws, the answer."
+ },
+ {
+  "lid": 539,
+  "set": {
+   "visual": [
+    "Write the number of sides in each shape.",
+    "Order the numbers from smallest to largest.",
+    "Write the letters in that order."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon",
+      "pentagon",
+      "octagon",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "hexagon",
+       "regular": false
+      },
+      "pentagon",
+      "octagon",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Visual gave 3, 5, 6, 8; cube towers loaded the counts."
+ },
+ {
+  "lid": 540,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed the name pentagon, the answer."
+ },
+ {
+  "lid": 541,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed the name hexagon, the answer."
+ },
+ {
+  "lid": 542,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "rectangle",
+      "kite",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "rectangle",
+      "kite",
+      "square",
+      {
+       "name": "triangle",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Shape names showed which have 4 sides."
+ },
+ {
+  "lid": 543,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon",
+      {
+       "name": "hexagon",
+       "regular": false
+      },
+      "pentagon",
+      "octagon"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon",
+      {
+       "name": "hexagon",
+       "regular": false
+      },
+      "pentagon",
+      "octagon"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Shape names showed which are hexagons."
+ },
+ {
+  "lid": 545,
+  "set": {
+   "concrete": [
+    "Make a square with 4 straws.",
+    "Make Kim's shape with straws, one for each side.",
+    "Count the straws in each shape.",
+    "Compare the counts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "hexagon",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "hexagon",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card said 6 straws; tool showed the name hexagon."
+ },
+ {
+  "lid": 546,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws, one straw for each side.",
+    "Put a counter on each straw.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to the green rectangle.",
+    "Touch each side and count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 4 straws and counted to 4, the answer."
+ },
+ {
+  "lid": 547,
+  "set": {
+   "concrete": [
+    "Make the shape with straws, one straw for each side.",
+    "Count the straws.",
+    "Say which name has that many sides."
+   ],
+   "visual": [
+    "Point to the orange shape.",
+    "Touch each side and count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon",
+      "pentagon"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card named the shape hexagon and counted 6."
+ },
+ {
+  "lid": 548,
+  "set": {
+   "concrete": [
+    "Hold a square tile.",
+    "Trace the bottom edge with a finger.",
+    "Check if it is straight."
+   ],
+   "visual": [
+    "Point to the red line on the blue square.",
+    "Trace it with a finger.",
+    "Check if it is straight."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said it is a side, the answer."
+ },
+ {
+  "lid": 549,
+  "set": {
+   "concrete": [
+    "Make the star with straws.",
+    "Put a counter on each outside point: 5.",
+    "Put a counter on each inside corner.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to the 5 red circles on the points.",
+    "Circle the inside corners.",
+    "Count all the vertices."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      5,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 10 is 5 and 5 and loaded 10."
+ },
+ {
+  "lid": 550,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "rectangle",
+      "pentagon",
+      "circle",
+      "kite"
+     ],
+     "show": [
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "rectangle",
+      "pentagon",
+      "circle",
+      "kite"
+     ],
+     "show": [
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Shape names showed which have 4 vertices."
+ },
+ {
+  "lid": 551,
+  "set": {
+   "concrete": [
+    "Make the pentagon and the triangle with straws.",
+    "Put a counter on each vertex.",
+    "Count the counters on each shape."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 5 straws and 3, the answers."
+ },
+ {
+  "lid": 552,
+  "set": {
+   "concrete": [
+    "Make the 4-point star with straws.",
+    "Put a counter on each point and each inside corner.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to the yellow star.",
+    "Dot each point.",
+    "Dot each inside corner.",
+    "Count the dots."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 8 straws and counted to 8; tool loaded 8."
+ },
+ {
+  "lid": 553,
+  "set": {
+   "concrete": [
+    "Make a triangle with 3 straws and a hexagon with 6.",
+    "Make a shape with more straws than the triangle.",
+    "Check it has fewer straws than the hexagon.",
+    "Count its vertices."
+   ],
+   "visual": [
+    "Draw a number line 3 to 6.",
+    "Circle the numbers between 3 and 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "hexagon"
+     ],
+     "show": [
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 4 and 5 are between, the answer; tool showed those shapes."
+ },
+ {
+  "lid": 554,
+  "set": {
+   "concrete": [
+    "Make the house and the C shape with straws.",
+    "Put a counter on each vertex.",
+    "Count the counters on each shape."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 5 straws and 6, the answers."
+ },
+ {
+  "lid": 555,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "square",
+       "rotate": 45
+      }
+     ],
+     "show": [
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed the name square, the answer."
+ },
+ {
+  "lid": 556,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "show": [
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed the name hexagon, the answer."
+ },
+ {
+  "lid": 557,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "square",
+      "kite",
+      "hexagon",
+      "rectangle",
+      "pentagon"
+     ],
+     "show": [
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "triangle",
+       "regular": false
+      },
+      {
+       "name": "square",
+       "rotate": 20
+      },
+      "kite",
+      "hexagon",
+      "rectangle",
+      "pentagon"
+     ],
+     "show": [
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Shape names showed which have 4 vertices."
+ },
+ {
+  "lid": 558,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon",
+      "triangle",
+      {
+       "name": "hexagon",
+       "regular": false
+      },
+      {
+       "name": "hexagon",
+       "regular": false
+      },
+      "pentagon",
+      "octagon"
+     ],
+     "show": [
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon",
+      "triangle",
+      {
+       "name": "hexagon",
+       "regular": false
+      },
+      {
+       "name": "hexagon",
+       "regular": false
+      },
+      "pentagon",
+      "octagon"
+     ],
+     "show": [
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Shape names showed which are hexagons."
+ },
+ {
+  "lid": 559,
+  "set": {
+   "concrete": [
+    "Build each term with paper squares and triangles.",
+    "Put a counter on every vertex.",
+    "Add a triangle for term 4.",
+    "Count the counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "lid": 561,
+  "set": {
+   "concrete": [
+    "Hold a cube.",
+    "Put a sticky dot on each face.",
+    "Count the dots."
+   ],
+   "visual": [
+    "Draw the cube net.",
+    "Count the squares."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 6 faces, the answer."
+ },
+ {
+  "lid": 562,
+  "set": {
+   "concrete": [
+    "Hold a cone and a can.",
+    "Stand each on paper.",
+    "Trace around the flat face.",
+    "Turn the can over and trace again.",
+    "Find the solid with 2 circle faces."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cone",
+      "cylinder"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card named the can as the cylinder; tool showed the names."
+ },
+ {
+  "lid": 563,
+  "set": {
+   "concrete": [
+    "Make a triangle with straws.",
+    "Put a counter where 2 straws meet.",
+    "Count the counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 3 straws and counted to 3, the answer."
+ },
+ {
+  "lid": 564,
+  "set": {
+   "concrete": [
+    "Put stickers on the vertices of each real solid.",
+    "Write each number on a card.",
+    "Move the cards into order."
+   ],
+   "visual": [
+    "Write the number of vertices under each shape.",
+    "Mark them on a number line.",
+    "Circle the number out of order."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card wrote the vertex counts 0, 8, 5, 6 that show the cube is out of place."
+ },
+ {
+  "lid": 565,
+  "set": {
+   "concrete": [
+    "Hold a real cuboid.",
+    "Put a sticky dot on each corner point.",
+    "Count the dots on the top.",
+    "Turn it over.",
+    "Count on the dots on the bottom."
+   ],
+   "visual": [
+    "Point to the orange dots on the cuboid.",
+    "Count the dots on the top.",
+    "Count on the dots on the bottom."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 4 and 4 to 8, the answer."
+ },
+ {
+  "lid": 566,
+  "set": {
+   "concrete": [
+    "Hold a real triangular pyramid.",
+    "Put a sticky dot on each corner point.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 4, the answer."
+ },
+ {
+  "lid": 567,
+  "set": {
+   "concrete": [
+    "Put stickers on the vertices of each real solid.",
+    "Write each number on a card.",
+    "Put the cards in order, fewest first."
+   ],
+   "visual": [
+    "Write the number under each shape.",
+    "Mark the numbers on a number line.",
+    "Read the letters from the fewest."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave the order 4, 6, 8, 10 and D, C, A, B; line marked them."
+ },
+ {
+  "lid": 568,
+  "set": {
+   "concrete": [
+    "Hold a hexagonal prism.",
+    "Put a sticky dot on each top vertex.",
+    "Put a sticky dot on each bottom vertex.",
+    "Count all the dots."
+   ],
+   "visual": [
+    "Point to the top of the prism.",
+    "Dot its vertices.",
+    "Point to the bottom.",
+    "Dot its vertices.",
+    "Count all the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      6,
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 12 and loaded 12 as the whole."
+ },
+ {
+  "lid": 569,
+  "set": {
+   "visual": [
+    "Point to the blue pyramid.",
+    "Dot each vertex.",
+    "Find the one at the back.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "lid": 576,
+  "set": {
+   "concrete": [
+    "Put a ball on the left of a box.",
+    "Make an L with your left hand.",
+    "Say which side of the box the ball is on."
+   ],
+   "visual": [
+    "Point to the yellow circle and the blue square.",
+    "Point to the left arrow under them.",
+    "Say which side the circle is on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said left, the answer."
+ },
+ {
+  "lid": 577,
+  "set": {
+   "concrete": [
+    "Put a cube in each square of the track.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Number the squares on the slide track.",
+    "Say the last number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "hide": [
+      6
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "hide": [
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 6 squares; track showed 6."
+ },
+ {
+  "lid": 578,
+  "set": {
+   "concrete": [
+    "Hold an arrow card.",
+    "Turn it to match the slide arrow.",
+    "Point your hand the same way.",
+    "Say the way it points."
+   ],
+   "visual": [
+    "Point to the red arrow.",
+    "Circle its point.",
+    "Say the way it points."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said down, the answer."
+ },
+ {
+  "lid": 579,
+  "set": {
+   "concrete": [
+    "Put a counter on the start square of your printed grid.",
+    "Slide it right 1 square at a time until it is under the star.",
+    "Count the squares.",
+    "Slide it up to the star.",
+    "Count the squares."
+   ],
+   "visual": [
+    "Draw an arrow for each square right.",
+    "Draw an arrow for each square up.",
+    "Count each set of arrows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 3 right and 2 up, the answer."
+ },
+ {
+  "lid": 580,
+  "set": {
+   "concrete": [
+    "Put a counter on the start square of your printed grid.",
+    "Slide it to the star.",
+    "Say which way it moved."
+   ],
+   "visual": [
+    "Point to the counter on the grid.",
+    "Draw an arrow from square to square to the star.",
+    "Say which way the arrows go."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said right, the answer."
+ },
+ {
+  "lid": 581,
+  "set": {
+   "concrete": [
+    "Put a counter on the start square of your printed grid.",
+    "Slide it down to the star.",
+    "Count each square as you move."
+   ],
+   "visual": [
+    "Point to the counter on the grid.",
+    "Draw an arrow from square to square down to the star.",
+    "Number the arrows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 3 squares down, the answer."
+ },
+ {
+  "lid": 584,
+  "set": {
+   "concrete": [
+    "Put a counter on your printed grid.",
+    "Point its arrow up.",
+    "Slide it forwards 2 squares.",
+    "Check which way it went."
+   ],
+   "visual": [
+    "Point to the counter facing up.",
+    "Draw 2 arrows up to the dot.",
+    "Check what each child said."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said it goes up 2 too, so both are right."
+ },
+ {
+  "lid": 587,
+  "set": {
+   "concrete": [
+    "Put a counter on the start square of your printed grid.",
+    "Slide it up 1 square at a time until it is level with the star.",
+    "Count the squares.",
+    "Slide it right to the star.",
+    "Count the squares."
+   ],
+   "visual": [
+    "Draw an arrow for each square up.",
+    "Draw an arrow for each square right.",
+    "Count each set of arrows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 3 up and 2 right, the answer."
+ },
+ {
+  "lid": 439,
+  "set": {
+   "concrete": [
+    "Fold a strip into 4.",
+    "Color 1, 2, then 3 parts.",
+    "Color 1 more part.",
+    "Count the colored parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ }
+]

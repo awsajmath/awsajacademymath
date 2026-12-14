@@ -1,0 +1,331 @@
+[
+ {
+  "id": 0,
+  "slug": "k-doubles",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 1,
+  "slug": "k-20-30-40-and-50",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "box 4 is cut off in the rendering, so the 10 to 20 line and arrow could not be seen; matches slide text only",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 2,
+  "slug": "k-hours-minutes-and-seconds",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "Concrete orders 3 cards wake up, breakfast, lunch, then says the first is breakfast; first is wake up",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "concrete sorter puts wake up under First, which contradicts the step text",
+   "wording": "ok"
+  },
+  "problem": "The hands-on step asks which of wake up, breakfast, lunch comes first and answers Breakfast, but wake up is first (and the sorter tool shows that).",
+  "suggested": {
+   "concrete": [
+    "Put 2 picture cards on the table: breakfast and lunch.",
+    "Put them in order. Breakfast comes first."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "breakfast",
+      "lunch"
+     ],
+     "groups": [
+      "First",
+      "Then"
+     ]
+    }
+   ],
+   "visual": "keep"
+  }
+ },
+ {
+  "id": 3,
+  "slug": "k-subtraction-take-away-cross-out-how-many-left",
+  "slide": 15,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 4,
+  "slug": "k-subtract-ones-using-number-bonds",
+  "slide": 11,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Ring False' but the slide says Circle; use Circle (US)"
+  },
+  "problem": "Visual says Ring where the slide says Circle.",
+  "suggested": {
+   "visual": [
+    "Point to the full ten frame and the frame with 9 on the slide.",
+    "Point to the 8 crossed out in the 9 frame. 1 is left.",
+    "The full ten is still there: 11. Circle False."
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "slug": "k-understand-17-18-and-19",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 6,
+  "slug": "k-subtraction-on-a-number-line",
+  "slide": 7,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "7 is already circled and the 3 jumps are already drawn on the slide, so 'Ring 7' and 'Jump your finger back' repeat what is shown",
+   "pedagogy": "ok",
+   "floor": "ok if this is the lesson's first number-line card (not checkable from one slide)",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Ring' should be 'Circle' (US)"
+  },
+  "problem": "The slide already shows 7 circled and 3 red jumps; the visual should point to and trace them, not ring 7 again.",
+  "suggested": {
+   "visual": [
+    "Point to the circled 7 on the slide's number line.",
+    "Trace the 3 red jumps back with your finger.",
+    "The last jump lands on 4."
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+  "slide": 8,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 8,
+  "slug": "k-compare-lengths-and-heights",
+  "slide": 22,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "slide has check boxes A and B, nothing to ring; visual does not say how to compare",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Ring' should be 'Circle' (US)"
+  },
+  "problem": "Visual ends with 'Ring the longer one' but the slide has boxes A and B, and the step skips the comparison.",
+  "suggested": {
+   "visual": [
+    "Point to where each pencil starts on the slide.",
+    "B starts further along. A is longer.",
+    "Mark the box for A."
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "slug": "k-heavier-and-lighter",
+  "slide": 13,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 10,
+  "slug": "k-understand-20",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 11,
+  "slug": "k-make-equal-groups-sharing",
+  "slide": 23,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Cross off 1 counter for each group. Do it again. Or draw dots.' is unclear: it does not say where the crossed-off counter goes"
+  },
+  "problem": "The sharing step lost the 'draw 1 dot in each circle' action, so crossing off alone does not show the groups filling.",
+  "suggested": {
+   "visual": [
+    "Point to the 5 groups on the slide.",
+    "Cross off 1 counter. Draw 1 dot in a group. Do this for each group.",
+    "Keep going until all 15 are crossed off. Each group has 3."
+   ]
+  }
+ },
+ {
+  "id": 12,
+  "slug": "k-count-on-from-any-number",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 13,
+  "slug": "k-understand-10",
+  "slide": 24,
+  "verdict": "fail",
+  "checks": {
+   "math": "touch-counting B on the slide gives 9, not 10 (unless two counters sit exactly on top of each other in the live slide)",
+   "picture": "set B shows only 9 blue counters in the rendering (counted on an enlarged crop), but the card and answer say B is 10",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The slide picture shows 9 blue counters in set B, so 'Touch each blue counter in B as you count' leads to 9 and contradicts 'A and B'; likely a slide picture bug to fix first.",
+  "suggested": {
+   "note": "Fix the slide picture so B shows 10 separate counters; then the card can stay.",
+   "visual": [
+    "Point to sets A, B and C on the slide.",
+    "A is a full frame: 10. C has 1 empty box: 9.",
+    "Touch each blue counter in B as you count: 10."
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "slug": "k-describe-position-forwards-and-backwards",
+  "slide": 14,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "a round counter cannot face a way; facing is the math here, so the object needs a front",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The counter that stands for the car has no front, so 'facing left' cannot be seen.",
+  "suggested": {
+   "concrete": [
+    "Draw an arrow on a sticky note. Stick it on a counter. This is the car.",
+    "Put it on the track with the arrow pointing ←.",
+    "Slide it → to the dot. Not the way it faces: backwards."
+   ],
+   "visual": "keep"
+  }
+ },
+ {
+  "id": 15,
+  "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
+  "slide": 21,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

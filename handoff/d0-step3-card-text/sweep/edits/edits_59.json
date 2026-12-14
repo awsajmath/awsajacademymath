@@ -1,0 +1,2313 @@
+[
+ {
+  "id": 8552,
+  "set": {
+   "concrete": [
+    "Take a printed array of 54 dots: 6 rows of 9.",
+    "Circle the rows: 6 equal groups.",
+    "Count one row: 9. So 54 ÷ 6 = 9."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle now used."
+ },
+ {
+  "id": 8553,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade 7 parts.",
+    "Count the shaded tenths: 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "digits": "0.7"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action per line; visual tool now opens the O t chart the step names."
+ },
+ {
+  "id": 8554,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Geoboard tool did not match the straws step."
+ },
+ {
+  "id": 8555,
+  "set": {
+   "concrete": [
+    "Build 602 with base 10 blocks: 6 flats and 2 cubes.",
+    "Exchange 1 flat for 10 rods, then 1 rod for 10 cubes.",
+    "Take away 245: 2 flats, 4 rods, 5 cubes.",
+    "Count what is left: 357."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed bracket aside; exchanges named for 602 minus 245."
+ },
+ {
+  "id": 8556,
+  "set": {
+   "concrete": [
+    "Build 6.19 and 4.76 with place value counters.",
+    "Compare the ones: 6 > 4."
+   ],
+   "visual": [
+    "Write both in an O t h chart.",
+    "Circle the ones."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Circle now used; material named."
+ },
+ {
+  "id": 8557,
+  "set": {
+   "concrete": [
+    "Build 2.31 and 2.38 with place value counters.",
+    "Ones and tenths are the same. Hundredths: 1 < 8."
+   ],
+   "visual": [
+    "Write both in the chart.",
+    "Circle the hundredths."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Circle now used; material named."
+ },
+ {
+  "id": 8558,
+  "set": {
+   "visual": [
+    "Write the numbers in an H T O chart.",
+    "Circle the first different column."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle now used."
+ },
+ {
+  "id": 8559,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Greatest first: 1.68, 1.35, 1.32, 1.18."
+   ],
+   "visual": [
+    "Point to the chart. All 4 numbers have 1 one.",
+    "Point to the yellow Tenths column: 6, 3, 3, 1.",
+    "1.35 and 1.32 both have 3 tenths. Point to their hundredths: 5 and 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Ones",
+      "Tenths",
+      "Hundredths"
+     ],
+     "rows": [
+      "1.68",
+      "1.35",
+      "1.32",
+      "1.18"
+     ],
+     "data": [
+      [
+       1,
+       6,
+       8
+      ],
+      [
+       1,
+       3,
+       5
+      ],
+      [
+       1,
+       3,
+       2
+      ],
+      [
+       1,
+       1,
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Slide already shows the chart: point to it; table tool replaces a one-mark number line; split lines."
+ },
+ {
+  "id": 8560,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Smallest first: 3.36, 3.53, 4.23, 5.21."
+   ],
+   "visual": [
+    "Point to the yellow Ones column: 5, 3, 4, 3.",
+    "3.36 and 3.53 both have 3 ones. Point to their tenths: 3 and 5.",
+    "Smallest first: 3.36, 3.53, 4.23, 5.21."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Ones",
+      "Tenths",
+      "Hundredths"
+     ],
+     "rows": [
+      "5.21",
+      "3.36",
+      "4.23",
+      "3.53"
+     ],
+     "data": [
+      [
+       5,
+       2,
+       1
+      ],
+      [
+       3,
+       3,
+       6
+      ],
+      [
+       4,
+       2,
+       3
+      ],
+      [
+       3,
+       5,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Slide already shows the chart: point to it; table tool replaces a one-mark number line; split lines."
+ },
+ {
+  "id": 8561,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 2 in tenths. A student walks to 0.3.",
+    "On your desk number line, 0 to 2, put a counter on each red dot.",
+    "Read each mark: 0.3, 0.8, 1.1, 1.4.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to A, B, C and D on the line.",
+    "Left to right is ascending."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows red dots, not arrows, and already draws the line."
+ },
+ {
+  "id": 8562,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Smallest first: 0.07, 0.36, 0.98, 1.56."
+   ],
+   "visual": [
+    "Write all the numbers in an O t h chart, one under the other. Line up the points.",
+    "Circle the first column that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Ones",
+      "Tenths",
+      "Hundredths"
+     ],
+     "rows": [
+      "0.07",
+      "0.36",
+      "1.56",
+      "0.98"
+     ],
+     "data": [
+      [
+       0,
+       0,
+       7
+      ],
+      [
+       0,
+       3,
+       6
+      ],
+      [
+       1,
+       5,
+       6
+      ],
+      [
+       0,
+       9,
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Visual tool now opens the chart the step names; Circle now used; one action per line."
+ },
+ {
+  "id": 8563,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Greatest first: 4.12, 2.41, 1.42, 1.24."
+   ],
+   "visual": [
+    "Write all the numbers in an O t h chart, one under the other. Line up the points.",
+    "Circle the first column that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Ones",
+      "Tenths",
+      "Hundredths"
+     ],
+     "rows": [
+      "1.42",
+      "4.12",
+      "1.24",
+      "2.41"
+     ],
+     "data": [
+      [
+       1,
+       4,
+       2
+      ],
+      [
+       4,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       4
+      ],
+      [
+       2,
+       4,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Visual tool now opens the chart the step names; Circle now used; one action per line."
+ },
+ {
+  "id": 8564,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Smallest first: 0.97, 1.45, 1.81, 2.38."
+   ],
+   "visual": [
+    "Write all the numbers in an O t h chart, one under the other. Line up the points.",
+    "Circle the first column that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Ones",
+      "Tenths",
+      "Hundredths"
+     ],
+     "rows": [
+      "2.38",
+      "0.97",
+      "1.45",
+      "1.81"
+     ],
+     "data": [
+      [
+       2,
+       3,
+       8
+      ],
+      [
+       0,
+       9,
+       7
+      ],
+      [
+       1,
+       4,
+       5
+      ],
+      [
+       1,
+       8,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Visual tool now opens the chart the step names; Circle now used; one action per line."
+ },
+ {
+  "id": 8566,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Greatest first: 0.71, 0.64, 0.46, 0.09."
+   ],
+   "visual": [
+    "Write all the numbers in an O t h chart, one under the other. Line up the points.",
+    "Circle the first column that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Ones",
+      "Tenths",
+      "Hundredths"
+     ],
+     "rows": [
+      "0.64",
+      "0.71",
+      "0.09",
+      "0.46"
+     ],
+     "data": [
+      [
+       0,
+       6,
+       4
+      ],
+      [
+       0,
+       7,
+       1
+      ],
+      [
+       0,
+       0,
+       9
+      ],
+      [
+       0,
+       4,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Visual tool now opens the chart the step names; Circle now used; one action per line."
+ },
+ {
+  "id": 8567,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Smallest first: 4.08, 4.17, 4.2."
+   ],
+   "visual": [
+    "Write all the numbers in an O t h chart, one under the other. Line up the points.",
+    "Circle the first column that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Ones",
+      "Tenths",
+      "Hundredths"
+     ],
+     "rows": [
+      "4.2",
+      "4.17",
+      "4.08"
+     ],
+     "data": [
+      [
+       4,
+       2,
+       0
+      ],
+      [
+       4,
+       1,
+       7
+      ],
+      [
+       4,
+       0,
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Visual tool now opens the chart the step names; Circle now used; one action per line."
+ },
+ {
+  "id": 8570,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Put the cards in order, smallest first."
+   ],
+   "visual": [
+    "Write all the numbers in an O t h chart, one under the other. Line up the points.",
+    "Circle the first column that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Ones",
+      "Tenths",
+      "Hundredths"
+     ],
+     "rows": [
+      "3.65",
+      "6.53",
+      "3.56",
+      "5.63"
+     ],
+     "data": [
+      [
+       3,
+       6,
+       5
+      ],
+      [
+       6,
+       5,
+       3
+      ],
+      [
+       3,
+       5,
+       6
+      ],
+      [
+       5,
+       6,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps",
+   "math"
+  ],
+  "why": "Visual tool now opens the chart the step names; Circle now used; one action per line. Answer removed from a question slide."
+ },
+ {
+  "id": 8571,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Put the cards in order, greatest first."
+   ],
+   "visual": [
+    "Write all the numbers in an O t h chart, one under the other. Line up the points.",
+    "Circle the first column that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Ones",
+      "Tenths",
+      "Hundredths"
+     ],
+     "rows": [
+      "0.82",
+      "0.28",
+      "0.8"
+     ],
+     "data": [
+      [
+       0,
+       8,
+       2
+      ],
+      [
+       0,
+       2,
+       8
+      ],
+      [
+       0,
+       8,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps",
+   "math"
+  ],
+  "why": "Visual tool now opens the chart the step names; Circle now used; one action per line. Answer removed from a question slide."
+ },
+ {
+  "id": 8572,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Put the cards greatest first. Check the list on the slide."
+   ],
+   "visual": [
+    "Write all the numbers in an O t h chart, one under the other. Line up the points.",
+    "Circle the first column that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Ones",
+      "Tenths",
+      "Hundredths"
+     ],
+     "rows": [
+      "0.9",
+      "0.45",
+      "0.3"
+     ],
+     "data": [
+      [
+       0,
+       9,
+       0
+      ],
+      [
+       0,
+       4,
+       5
+      ],
+      [
+       0,
+       3,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps",
+   "math"
+  ],
+  "why": "Visual tool now opens the chart the step names; Circle now used; one action per line. Answer removed from a question slide."
+ },
+ {
+  "id": 8569,
+  "set": {
+   "concrete": [
+    "Write each time on a card.",
+    "Build each time with place value counters: tens, ones, tenths, hundredths.",
+    "Sort by the tenths, then the hundredths.",
+    "Smallest first: 12.07, 12.17, 12.70, 12.71."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "12.07"
+    }
+   ],
+   "visual": [
+    "Write all the times in a T O t h chart, one under the other. Line up the points.",
+    "Circle the first column that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Tens",
+      "Ones",
+      "Tenths",
+      "Hundredths"
+     ],
+     "rows": [
+      "Amir",
+      "Huda",
+      "Omar",
+      "Sara"
+     ],
+     "data": [
+      [
+       1,
+       2,
+       0,
+       7
+      ],
+      [
+       1,
+       2,
+       7,
+       0
+      ],
+      [
+       1,
+       2,
+       1,
+       7
+      ],
+      [
+       1,
+       2,
+       7,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Times need a tens column; tools now match the chart step; Circle now used."
+ },
+ {
+  "id": 8574,
+  "set": {
+   "concrete": [
+    "Make 72 with base 10 blocks: 7 rods and 2 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 rods and 8 cubes.",
+    "Count what is left: 34."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Name the base 10 material in each step."
+ },
+ {
+  "id": 8575,
+  "set": {
+   "concrete": [
+    "Make 46 with base 10 blocks: 4 rods and 6 cubes.",
+    "Add cubes to make 50: you add 4.",
+    "Take cubes away to make 40: you take 6.",
+    "4 is fewer, so 46 rounds to 50."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each line now a hands-on action with named blocks."
+ },
+ {
+  "id": 8577,
+  "set": {
+   "concrete": [
+    "Take play coins: 50 dh, 10 dh, 10 dh and 5 dh.",
+    "Put the coins in order, biggest first.",
+    "Touch each coin and count on: 50, 60, 70, 75."
+   ],
+   "visual": [
+    "Point to the 4 coins on the slide.",
+    "Write the value under each coin.",
+    "Count on: 50, 60, 70, 75."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide shows the 4 coins: point to them; name play coins."
+ },
+ {
+  "id": 8581,
+  "set": {
+   "visual": [
+    "Point to the blue thousand counters in each row: 3, 2, 3.",
+    "B has the fewest thousands: B is smallest.",
+    "Point to the yellow ten counters: A has 5 tens, C has 0 tens.",
+    "Write the order: B, C, A."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the counters chart: point to it."
+ },
+ {
+  "id": 8583,
+  "set": {
+   "visual": [
+    "Point to the chart: 982 on top, 2,340 below.",
+    "Point to the Th column: the box for 982 is empty.",
+    "2,340 has 2 thousands."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows both numbers in a chart."
+ },
+ {
+  "id": 8586,
+  "set": {
+   "concrete": [
+    "Build each distance with place value counters, one row each.",
+    "Find the rows with 1 thousand: Ali and Omar.",
+    "Compare their tens: 3 and 5.",
+    "The shortest run is Ali's."
+   ],
+   "visual": [
+    "Point to the 4 distances in the table.",
+    "Circle the 2 distances with 1 thousand.",
+    "Compare their tens: 3 and 5."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Paper strips at 1 cm per 100 m cannot show 1,138 vs 1,150; slide already shows the table."
+ },
+ {
+  "id": 8588,
+  "set": {
+   "visual": [
+    "Point to the blue thousand counters in rows A, B and C.",
+    "Write A, B and C in order of their thousands, smallest first."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual now uses the counters chart on the slide."
+ },
+ {
+  "id": 8591,
+  "set": {
+   "visual": [
+    "Draw a number line from 4,000 to 6,000.",
+    "Mark 5,407, 4,750 and 5,074.",
+    "Read the marks from left to right."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing; now a number line picture."
+ },
+ {
+  "id": 8594,
+  "set": {
+   "visual": [
+    "Write the numbers lined up.",
+    "Cross out 6,241. It has 2 hundreds.",
+    "Compare the tens: 8, 7, 9."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed bracket aside."
+ },
+ {
+  "id": 8595,
+  "set": {
+   "concrete": [
+    "Build 3,190 and 3,109 with place value counters.",
+    "Compare the tens: 9 and 0.",
+    "Check the order of the cards on the slide."
+   ],
+   "visual": [
+    "Write the 3 numbers lined up.",
+    "Check each pair with < or >."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Concrete gave away the answer; visual had a missing sign."
+ },
+ {
+  "id": 8596,
+  "set": {
+   "concrete": [
+    "Write 1,250 g, 1,025 g and 1,520 g on 3 cards.",
+    "Build each mass with place value counters.",
+    "Compare the hundreds.",
+    "Put the cards in order, lightest first."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Labelled bags are not a real hands-on step; use cards and counters."
+ },
+ {
+  "id": 8598,
+  "set": {
+   "concrete": [
+    "Take 6 cube sticks of 8 cubes.",
+    "Count in 8s: 8, 16, 24, 32, 40, 48."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "48 loose counters is too many: use cube sticks."
+ },
+ {
+  "id": 8599,
+  "set": {
+   "concrete": [
+    "Take play money: a QR 1 bill and coins of 50 dh, 25 dh and 10 dh.",
+    "Put the QR 1 bill to one side.",
+    "Count on the coins: 50, 75, 85 dh.",
+    "Say: QR 1 and 85 dh."
+   ],
+   "visual": [
+    "Point to the money on the slide, biggest first.",
+    "Write the running total under each coin: 50, 75, 85 dh."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Use the slide's QR and dh money; slide already shows the coins."
+ },
+ {
+  "id": 8600,
+  "set": {
+   "visual": [
+    "Draw place value counters for both numbers.",
+    "Circle 10 ones and draw 1 ten.",
+    "Count each place: 694."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle now used."
+ },
+ {
+  "id": 8602,
+  "set": {
+   "visual": [
+    "Draw 5 tens and 2 ones.",
+    "Circle the tens: 50. Circle the ones: 2."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle now used."
+ },
+ {
+  "id": 8605,
+  "set": {
+   "visual": [
+    "Circle the 2 full bars: 2 wholes.",
+    "Label the last bar: 3 fifths."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle now used."
+ },
+ {
+  "id": 8607,
+  "set": {
+   "visual": [
+    "Draw 4 full bars and 2 fifths.",
+    "Circle 3 bars. Circle the rest: 1 and 2 fifths."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle now used."
+ },
+ {
+  "id": 8608,
+  "set": {
+   "visual": [
+    "Circle the full bar: 1.",
+    "Count the shaded sixths in the last bar: 5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle now used."
+ },
+ {
+  "id": 8610,
+  "set": {
+   "visual": [
+    "Draw 6 full bars and 1 bar with 5 of 8 parts shaded.",
+    "Cross out the 6 full bars. 5 eighths are left.",
+    "Draw 4 full bars and 1 bar with 1 of 3 parts shaded.",
+    "Cross out the 4 full bars. 1 third is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was covering numbers, not a picture."
+ },
+ {
+  "id": 8612,
+  "set": {
+   "visual": [
+    "Circle the 3 full bars.",
+    "Count the parts in the last bar: 6. Shaded: 1."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle now used."
+ },
+ {
+  "id": 8613,
+  "set": {
+   "concrete": [
+    "Build 3 and 1 half with fraction strips.",
+    "Take away the 3 wholes. Write what is left.",
+    "Build 1 and 7 ninths with fraction strips.",
+    "Take away the 7 ninths. Write what is left."
+   ],
+   "visual": [
+    "Draw 3 full bars and a half bar.",
+    "Cross out the 3 full bars. Write what is left.",
+    "Draw 1 full bar and 7 ninths of a bar.",
+    "Cross out the 7 ninths. Write what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action per line, named strips; visual is now a bar picture."
+ },
+ {
+  "id": 8614,
+  "set": {
+   "concrete": [
+    "Build 7 and 1 fifth with fraction strips.",
+    "Take away the 1 fifth. Count the wholes left.",
+    "Build 8 and 2 ninths with fraction strips.",
+    "Take away the 8 wholes. Write what is left."
+   ],
+   "visual": [
+    "Draw 7 full bars and 1 fifth of a bar.",
+    "Cross out the 1 fifth. Count the bars left.",
+    "Draw 8 full bars and 2 ninths of a bar.",
+    "Cross out the 8 full bars. Write what is left."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed a question; visual is now a bar picture."
+ },
+ {
+  "id": 8616,
+  "set": {
+   "visual": [
+    "Point to Jack's parts: 6 and 4 sevenths.",
+    "Point to Sam's parts: 2 and 4 and 4 sevenths.",
+    "Add each: both make 6 and 4 sevenths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows both part-whole models."
+ },
+ {
+  "id": 8617,
+  "set": {
+   "visual": [
+    "Draw 4 full bars and 1 bar with 2 of 3 parts shaded.",
+    "Count the full bars. Count the shaded thirds.",
+    "Write each part in its own circle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave away the Exit answer."
+ },
+ {
+  "id": 8618,
+  "set": {
+   "concrete": [
+    "Build 4 and 3 fourths with fraction strips.",
+    "Take away 3 wholes. Count what is left.",
+    "Build 5 and 1 third with fraction strips.",
+    "Take away 2 wholes. Count what is left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Concrete gave away the Extra Practice answers."
+ },
+ {
+  "id": 8619,
+  "set": {
+   "concrete": [
+    "Build 3 and 5 eighths with fraction strips.",
+    "Build each choice with fraction strips.",
+    "Circle each choice that matches 3 and 5 eighths."
+   ],
+   "visual": [
+    "Draw each choice as full bars and eighths.",
+    "Count the full bars and the eighths.",
+    "Circle each choice that makes 3 and 5 eighths."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed a question; visual is now a bar picture."
+ },
+ {
+  "id": 8620,
+  "set": {
+   "visual": [
+    "Draw 2 bars and 5 eighths.",
+    "Circle the parts a different way each time."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle now used."
+ },
+ {
+  "id": 8621,
+  "set": {
+   "concrete": [
+    "Build 2 and 4 fifths with fraction strips.",
+    "Move 1 whole away.",
+    "Count what stays."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave away the Extra Practice answer."
+ },
+ {
+  "id": 8622,
+  "set": {
+   "concrete": [
+    "Take a printed array: 6 rows of 7 dots.",
+    "Count in 7s: 7, 14, 21, 28, 35, 42."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "42 loose counters is too many: use the printed array."
+ },
+ {
+  "id": 8623,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade 7 parts.",
+    "Count the shaded tenths: 7 tenths is 0.7."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ],
+     "digits": "0.7"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action per line; visual tool now opens the O t chart."
+ },
+ {
+  "id": 8624,
+  "set": {
+   "concrete": [
+    "Put a counter on 347 on your desk number line, 340 to 350.",
+    "Find halfway, 345. The counter is past it.",
+    "Slide it to the nearer ten: 350."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a question."
+ },
+ {
+  "id": 8625,
+  "set": {
+   "concrete": [
+    "Take play coins: 50 dh, 25 dh and 10 dh.",
+    "Lay the coins biggest first.",
+    "Count on: 50, 75, 85."
+   ],
+   "visual": [
+    "Point to the 3 coins on the slide.",
+    "Write the running total under each coin: 50, 75, 85."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      25,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide shows the coins; visual tool now matches the coins step."
+ },
+ {
+  "id": 8626,
+  "set": {
+   "concrete": [
+    "Put a 1, a 0.1 and a 0.01 counter on an O t h chart.",
+    "Find the column with the 0.01 counter: hundredths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete step was unclear; now a real test with counters."
+ },
+ {
+  "id": 8629,
+  "set": {
+   "visual": [
+    "Point to the counters in each column: 2 ones, 3 tenths, 5 hundredths.",
+    "Read: ones, point, tenths, hundredths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the counters chart: point to it."
+ },
+ {
+  "id": 8630,
+  "set": {
+   "visual": [
+    "Point to the counters in each column: 4 ones, 2 tenths, 0 hundredths.",
+    "Read: ones, point, tenths, hundredths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the counters chart: point to it."
+ },
+ {
+  "id": 8633,
+  "set": {
+   "visual": [
+    "Point to the counters in each column: 3 ones, 0 tenths, 4 hundredths.",
+    "Read: ones, point, tenths, hundredths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the counters chart: point to it."
+ },
+ {
+  "id": 8636,
+  "set": {
+   "visual": [
+    "Point to the counters in each column: 1 one, 4 tenths, 2 hundredths.",
+    "Read: ones, point, tenths, hundredths."
+   ],
+   "concrete": [
+    "Put counters in an O t h chart: 1 one, 4 tenths, 2 hundredths.",
+    "Write the count under each column. An empty column gets 0.",
+    "Write the point after the ones: 1.42."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the counters chart: point to it. Fixed 1 ones."
+ },
+ {
+  "id": 8631,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.65"
+    }
+   ],
+   "visual": [
+    "Point to 0.65 at the top of the model.",
+    "Point to the part 0.6.",
+    "Write the other part: 0.05."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the model; concrete tool now opens the O t h counters."
+ },
+ {
+  "id": 8632,
+  "set": {
+   "visual": [
+    "Point to the 3 in the chart.",
+    "The 3 is just after the point: tenths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows 20.31 in the chart."
+ },
+ {
+  "id": 8634,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.29"
+    }
+   ],
+   "visual": [
+    "Point to the 2 parts: 0.2 and 0.09.",
+    "Write the whole in the top circle: 0.29."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the model; concrete tool now opens the O t h counters."
+ },
+ {
+  "id": 8635,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "8.75"
+    }
+   ],
+   "visual": [
+    "Point to 8.75 at the top of the model.",
+    "Write one part in each empty circle: 8, 0.7, 0.05."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the model; concrete tool now opens the O t h counters."
+ },
+ {
+  "id": 8638,
+  "set": {
+   "concrete": [
+    "Build 3.45 with counters in an O t h chart.",
+    "Take each column out as its own part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "3.45"
+    }
+   ],
+   "visual": [
+    "Point to 3.45 at the top of the model.",
+    "Write one part for each column in the circles."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 3.45,
+     "parts": [
+      "?",
+      "?",
+      "?"
+     ],
+     "answers": [
+      3,
+      0.4,
+      0.05
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit answer removed; slide already shows the model; tools fixed."
+ },
+ {
+  "id": 8639,
+  "set": {
+   "concrete": [
+    "Put counters in an O t h chart: 0 ones, 5 tenths, 3 hundredths.",
+    "Write the count under each column. An empty column gets 0.",
+    "Write the point after the ones. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.53",
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the counters in each column: 0 ones, 5 tenths, 3 hundredths.",
+    "Read: ones, point, tenths, hundredths."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.53",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer removed; point to the slide's counters; tools hide the number."
+ },
+ {
+  "id": 8640,
+  "set": {
+   "concrete": [
+    "Build 6.31 with place value counters.",
+    "Find the counters for the 3. Read their column."
+   ],
+   "visual": [
+    "Point to the 3 in the chart.",
+    "Read its column name."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice answer removed; slide already shows the chart."
+ },
+ {
+  "id": 8641,
+  "set": {
+   "concrete": [
+    "Put 3 tenth counters in an O t h chart: 0.3.",
+    "Add 7 hundredth counters: 0.07.",
+    "Read the number you built."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.37",
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the 2 parts: 0.3 and 0.07.",
+    "Write the whole in the top circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      0.3,
+      0.07
+     ],
+     "answer": 0.37
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Whole 0.37 is the answer: build from the parts; tools hide it."
+ },
+ {
+  "id": 8642,
+  "set": {
+   "concrete": [
+    "Build 0.81 with counters in an O t h chart.",
+    "Take away the 0.01 counter.",
+    "Read what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.81"
+    }
+   ],
+   "visual": [
+    "Point to 0.81 at the top and the part 0.01.",
+    "Write the missing part in the empty circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 0.81,
+     "parts": [
+      "?",
+      0.01
+     ],
+     "answer": 0.8
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Missing part 0.8 was given away; tools now hide it."
+ },
+ {
+  "id": 8643,
+  "set": {
+   "visual": [
+    "Draw a number line from 35 to 63.",
+    "Jump back 20 from 63 to 43.",
+    "Jump back 8 from 43 to 35."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 35,
+     "to": 63,
+     "open": true,
+     "jumps": [
+      [
+       63,
+       43,
+       "-20"
+      ],
+      [
+       43,
+       35,
+       "-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual named no picture; tool now a number line with the jumps."
+ },
+ {
+  "id": 8645,
+  "set": {
+   "concrete": [
+    "Hold the QR 1 bill and the 25 dh coin.",
+    "Say: 1 riyal and 25 dirhams."
+   ],
+   "visual": [
+    "Point to the QR 1 bill and the 25 dh coin.",
+    "Write QR 1 under the bill and 25 dh under the coin."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1
+     ],
+     "coins": [
+      25
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "bill not note; slide shows the money; visual tool now matches."
+ },
+ {
+  "id": 8646,
+  "set": {
+   "concrete": [
+    "Hold a meter stick next to a 45 cm strip.",
+    "The meter stick is longer: 100 cm."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a question."
+ },
+ {
+  "id": 8647,
+  "set": {
+   "visual": [
+    "Draw 4 tens and 7 ones.",
+    "Circle the tens: 40. Circle the ones: 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 47,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Circle now used; visual tool now shows the drawn tens and ones."
+ },
+ {
+  "id": 8651,
+  "set": {
+   "concrete": [
+    "Build 182 with base 10: 1 flat, 8 rods, 2 cubes.",
+    "Put the flat, the rods and the cubes in 3 groups.",
+    "Say: 1 hundred, 8 tens, 2 ones."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Fixed 1 flats and 1 hundreds."
+ },
+ {
+  "id": 8652,
+  "set": {
+   "visual": [
+    "Point to the chart: 6, 0, 9.",
+    "Draw an arrow down from each digit. Write its value.",
+    "609 = 600 + 9"
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows 609 in a chart."
+ },
+ {
+  "id": 8654,
+  "set": {
+   "concrete": [
+    "Put out 4 hundred counters, 2 ten counters and 5 one counters, mixed up.",
+    "Sort the counters into 3 piles: 100s, 10s, 1s.",
+    "Say: 4 hundreds, 2 tens, 5 ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 425
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Slide shows mixed counters: sort counters first; tool now place value counters."
+ },
+ {
+  "id": 8656,
+  "set": {
+   "concrete": [
+    "Build 631 with base 10: 6 flats, 3 rods, 1 cube.",
+    "Put the flats, the rods and the cube in 3 groups.",
+    "Say: 6 hundreds, 3 tens, 1 one."
+   ],
+   "visual": [
+    "Point to the dots in each column: 6, 3, 1.",
+    "Write the digits under the chart: 631.",
+    "631 = 600 + 30 + 1"
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Fixed 1 cubes and 1 ones; slide already shows the chart with dots."
+ },
+ {
+  "id": 8660,
+  "set": {
+   "concrete": [
+    "Build 173 with base 10: 1 flat, 7 rods, 3 cubes.",
+    "Put the flat, the rods and the cubes in 3 groups.",
+    "Say: 1 hundred, 7 tens, 3 ones."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Fixed 1 flats and 1 hundreds."
+ },
+ {
+  "id": 8661,
+  "set": {
+   "concrete": [
+    "Build 486 with base 10 blocks.",
+    "Put the flats, the rods and the cubes in 3 groups.",
+    "Count each group. Write its value."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 486,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Write 486 in a place value chart.",
+    "Draw an arrow down from each digit. Write its value."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was 1 line; tool now base 10 blocks as named."
+ },
+ {
+  "id": 8662,
+  "set": {
+   "concrete": [
+    "Build 250 with base 10 blocks.",
+    "Take away 200. Count what is left.",
+    "Build 405 with base 10 blocks.",
+    "Take away 400. Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 250,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 405,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was 1 line; tools now base 10 blocks for both numbers."
+ },
+ {
+  "id": 8663,
+  "set": {
+   "concrete": [
+    "Build 491 with base 10 blocks.",
+    "Put the flats, the rods and the cubes in 3 groups.",
+    "Count each group. Write its value."
+   ],
+   "visual": [
+    "Point to 400 in the part-whole model.",
+    "Write 491 in a place value chart.",
+    "Draw an arrow down from each digit. Write its value."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture"
+  ],
+  "why": "Extra Practice answer removed; fixed 1 ones; point to the given 400."
+ },
+ {
+  "id": 8664,
+  "set": {
+   "concrete": [
+    "Put out the counters the slide shows: 2 hundreds, 1 ten, 6 ones.",
+    "Sort them into 3 piles: 100s, 10s, 1s.",
+    "Count each pile. Write the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 216,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the counters on the slide.",
+    "Count the 100s, the 10s and the 1s.",
+    "Write the value of each pile."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 216,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "The number 216 is the answer: build from the slide's counters; tools hide it."
+ },
+ {
+  "id": 8665,
+  "set": {
+   "concrete": [
+    "Build 328 with base 10 blocks.",
+    "Take away the parts you see: 20 and 8.",
+    "Count the blocks left. Write that part.",
+    "Do the same for 249 and 804."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 328,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "tool"
+  ],
+  "why": "Removed a question; tool now base 10 blocks as named."
+ },
+ {
+  "id": 8666,
+  "set": {
+   "concrete": [
+    "Put out the counters the slide shows: 5 hundreds and 7 ones.",
+    "Put the counters on a place value chart.",
+    "There are no tens: put a 0 card in the tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 507,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the dots in each column.",
+    "The tens column is empty: write 0.",
+    "Write the value of each digit."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 507,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "The number 507 is the answer: read the slide's chart; tools hide it."
+ },
+ {
+  "id": 8667,
+  "set": {
+   "concrete": [
+    "Build 435 with base 10 blocks.",
+    "Build 4 + 3 + 5 with cubes.",
+    "Compare the two piles."
+   ],
+   "visual": [
+    "Write 435 in a place value chart.",
+    "Draw an arrow down from each digit. Write its value."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Extra Practice answer."
+ },
+ {
+  "id": 8669,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 900,
+     "b": 40,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw an H T O chart.",
+    "Write each part's digit under its place.",
+    "Write 0 in an empty place."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 940,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Tools and visual gave away 940 and 705; concrete tool now base 10 blocks."
+ },
+ {
+  "id": 8670,
+  "set": {
+   "concrete": [
+    "Take a printed array: 8 rows of 6 dots.",
+    "Count in 6s: 6, 12, 18, 24, 30, 36, 42, 48."
+   ],
+   "visual": [
+    "Draw 8 rows of 6 dots.",
+    "Circle 5 rows: 30. Circle 3 rows: 18.",
+    "Add: 30 + 18 = 48."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "48 loose counters is too many; Circle now used, bracket asides removed."
+ },
+ {
+  "id": 8671,
+  "set": {
+   "visual": [
+    "Point to the blue square.",
+    "Mark each corner with a small square."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the square."
+ },
+ {
+  "id": 8673,
+  "set": {
+   "concrete": [
+    "Take 2 strips of 6 cm and 2 strips of 3 cm.",
+    "Lay them end to end in a line.",
+    "Measure the line with a ruler: 18 cm."
+   ],
+   "visual": [
+    "Point to the rectangle on the slide.",
+    "Write the length on every side: 6, 3, 6, 3.",
+    "Check off each side as you add."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A string on a screen picture cannot measure 18 cm; slide shows the rectangle."
+ },
+ {
+  "id": 8677,
+  "set": {
+   "visual": [
+    "Point to the blocks in each column on the slide.",
+    "Count: 2 thousands, 1 hundred, 4 tens, 4 ones.",
+    "Write the value under each column: 2,000 + 100 + 40 + 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the chart with blocks."
+ },
+ {
+  "id": 8684,
+  "set": {
+   "visual": [
+    "Point to the blocks in each column on the slide.",
+    "Count: 2 thousands, 1 hundred, 5 tens, 6 ones.",
+    "Write the value under each column: 2,000 + 100 + 50 + 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the chart with blocks."
+ },
+ {
+  "id": 8687,
+  "set": {
+   "visual": [
+    "Draw the Th | H | T | O chart.",
+    "Write 8,294 in the chart.",
+    "Write the value under each column.",
+    "An empty column gives no part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave away the answer on a question slide."
+ },
+ {
+  "id": 8688,
+  "set": {
+   "visual": [
+    "Draw the Th | H | T | O chart.",
+    "Write 3,421 in the chart.",
+    "Write the value under each column.",
+    "An empty column gives no part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave away the answer on a question slide."
+ },
+ {
+  "id": 8689,
+  "set": {
+   "visual": [
+    "Draw the Th | H | T | O chart.",
+    "Write 7,039 in the chart.",
+    "Write the value under each column.",
+    "An empty column gives no part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave away the answer on a question slide."
+ },
+ {
+  "id": 8690,
+  "set": {
+   "concrete": [
+    "Put place value counters on a chart mat, like the slide.",
+    "Count the counters in each column.",
+    "Exchange each column's counters for 1 card with its value."
+   ],
+   "visual": [
+    "Point to the gray counters in each column.",
+    "Write the count under each column.",
+    "Write the value under each column."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "5,308 is the answer: read the slide's gray counters instead."
+ },
+ {
+  "id": 8691,
+  "set": {
+   "concrete": [
+    "Build 4,285 with place value counters.",
+    "Build each choice with place value counters.",
+    "Circle each choice with the same counters as 4,285."
+   ],
+   "visual": [
+    "Draw a Th | H | T | O chart.",
+    "Put each part of a choice in its column.",
+    "Circle the choices that make 4,285."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed a question; visual is now a chart picture."
+ },
+ {
+  "id": 8692,
+  "set": {
+   "concrete": [
+    "Build each of Tiny's parts with place value counters: 7,000, 3, 20, 700.",
+    "Put the counters on a Th | H | T | O chart.",
+    "Read the number. Compare it with 7,327."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave away 7,723."
+ },
+ {
+  "id": 8693,
+  "set": {
+   "concrete": [
+    "Build 9,108 with place value counters.",
+    "Build each choice with place value counters.",
+    "Circle the choice with the same counters."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a question."
+ },
+ {
+  "id": 8568,
+  "set": {
+   "concrete": [
+    "On your desk number line, 1 to 2.2, put counters on 1.5 and 2.",
+    "Find each number on the line.",
+    "Circle the numbers that are between the 2 counters."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a question."
+ },
+ {
+  "id": 8590,
+  "set": {
+   "concrete": [
+    "Use digit cards 0 to 9.",
+    "Try a card in each box.",
+    "Check that each pair is still in order."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a question."
+ }
+]

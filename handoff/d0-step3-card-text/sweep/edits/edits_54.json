@@ -1,0 +1,2267 @@
+[
+ {
+  "id": 7834,
+  "set": {
+   "visual": [
+    "Draw an 8 by 4 array of dots.",
+    "Count row by row."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar fix: an 8 by 4 array."
+ },
+ {
+  "id": 7836,
+  "set": {
+   "concrete": [
+    "Build 456 and 238 with flats, rods and cubes.",
+    "Push the cubes together: 14 cubes.",
+    "Trade 10 cubes for 1 rod.",
+    "Count: 694."
+   ],
+   "visual": [
+    "Draw a place value chart with dots for 456 and 238.",
+    "Circle 10 dots in the ones column.",
+    "Draw 1 dot in the tens column for them.",
+    "Read: 694."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Uses Circle, not the old word; question removed; one action per line."
+ },
+ {
+  "id": 7838,
+  "set": {
+   "concrete": [
+    "Build 68 with 6 rods and 8 cubes.",
+    "Take away the 6 rods: 60.",
+    "Count the cubes left: 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 68,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete tool now opens the rods and cubes the step builds; bracket removed."
+ },
+ {
+  "id": 7841,
+  "set": {
+   "visual": [
+    "Shade 73 squares of a hundred square.",
+    "Circle 70 squares for the first part.",
+    "Count the rest: 3 hundredths = 0.03."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the old word."
+ },
+ {
+  "id": 7842,
+  "set": {
+   "visual": [
+    "Shade 73 squares of a hundred square.",
+    "Circle 60 squares for the first part.",
+    "Count the rest: 13 hundredths = 0.13."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the old word."
+ },
+ {
+  "id": 7843,
+  "set": {
+   "visual": [
+    "Shade 73 squares of a hundred square.",
+    "Circle 50 squares for the first part.",
+    "Count the rest: 23 hundredths = 0.23."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the old word."
+ },
+ {
+  "id": 7844,
+  "set": {
+   "visual": [
+    "Shade 35 squares of a hundred square.",
+    "Circle 30 squares for the first part.",
+    "Count the rest: 5 hundredths = 0.05."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the old word."
+ },
+ {
+  "id": 7845,
+  "set": {
+   "visual": [
+    "Shade 52 squares of a hundred square.",
+    "Circle 50 squares for the first part.",
+    "Count the rest: 2 hundredths = 0.02."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the old word."
+ },
+ {
+  "id": 7847,
+  "set": {
+   "visual": [
+    "Shade 68 squares of a hundred square.",
+    "Circle 60 squares for the first part.",
+    "Count the rest: 8 hundredths = 0.08."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the old word."
+ },
+ {
+  "id": 7848,
+  "set": {
+   "visual": [
+    "Shade 85 squares of a hundred square.",
+    "Circle 70 squares for the first part.",
+    "Count the rest: 15 hundredths = 0.15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the old word."
+ },
+ {
+  "id": 7849,
+  "set": {
+   "visual": [
+    "Shade 47 squares of a hundred square.",
+    "Circle 40 squares for the first part.",
+    "Count the rest: 7 hundredths = 0.07."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the old word."
+ },
+ {
+  "id": 7850,
+  "set": {
+   "concrete": [
+    "Build 1.53 with place value counters.",
+    "Take away 1.1 and 0.03. 4 tenths are left: 0.4.",
+    "Build 2.78 with place value counters.",
+    "Take away 1 and 0.08. 1.7 is left."
+   ],
+   "visual": [
+    "Draw 1.53 as dots in an O t h chart.",
+    "Cross out the dots for 1.1 and 0.03. Count what is left.",
+    "Draw 2.78 as dots in an O t h chart.",
+    "Cross out the dots for 1 and 0.08. Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "One action per line; visual is now a dot picture, not just writing."
+ },
+ {
+  "id": 7851,
+  "set": {
+   "concrete": [
+    "Build 0.62 with place value counters.",
+    "Take 0.6 as the first part.",
+    "Count what is left. Write it as a decimal."
+   ],
+   "visual": [
+    "Shade 62 squares of a hundred square.",
+    "Circle 60 squares for the first part.",
+    "Count the rest. Write it as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 62
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: second part no longer given in steps or tool; Uses Circle, not the old word."
+ },
+ {
+  "id": 7852,
+  "set": {
+   "concrete": [
+    "Build 0.91 with place value counters.",
+    "Take 0.7 as the first part.",
+    "Count what is left. Write it as a decimal."
+   ],
+   "visual": [
+    "Shade 91 squares of a hundred square.",
+    "Circle 70 squares for the first part.",
+    "Count the rest. Write it as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 91
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: second part no longer given in steps or tool; Uses Circle, not the old word."
+ },
+ {
+  "id": 7853,
+  "set": {
+   "concrete": [
+    "Build 0.85 with place value counters.",
+    "Take 0.4 as the first part.",
+    "Count what is left. Write it as a decimal."
+   ],
+   "visual": [
+    "Shade 85 squares of a hundred square.",
+    "Circle 40 squares for the first part.",
+    "Count the rest. Write it as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 85
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: second part no longer given in steps or tool; Uses Circle, not the old word."
+ },
+ {
+  "id": 7854,
+  "set": {
+   "concrete": [
+    "Build 0.74 with place value counters.",
+    "Take 0.7 as the first part.",
+    "Count what is left. Write it as a decimal."
+   ],
+   "visual": [
+    "Shade 74 squares of a hundred square.",
+    "Circle 70 squares for the first part.",
+    "Count the rest. Write it as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 74
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: second part no longer given in steps or tool; Uses Circle, not the old word."
+ },
+ {
+  "id": 7855,
+  "set": {
+   "concrete": [
+    "Build 0.25 with place value counters.",
+    "Take away 1 tenth. Count what is left.",
+    "Build 0.73. Take away 5 tenths. Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.25"
+    }
+   ],
+   "visual": [
+    "Shade 25 squares of a hundred square.",
+    "Circle 10 squares. Count the rest.",
+    "Shade 73 squares. Circle 50. Count the rest."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 25
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 73
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: answers removed; tools show the given numbers; Uses Circle, not the old word."
+ },
+ {
+  "id": 7856,
+  "set": {
+   "concrete": [
+    "Build 0.86 with place value counters.",
+    "Take away 0.16. Count what is left.",
+    "Build 0.95. Take away 0.7. Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.86"
+    }
+   ],
+   "visual": [
+    "Shade 86 squares of a hundred square.",
+    "Circle 16 squares. Count the rest.",
+    "Shade 95 squares. Circle 70. Count the rest."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 86
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 95
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: answers removed; tools show the given numbers; Uses Circle, not the old word."
+ },
+ {
+  "id": 7857,
+  "set": {
+   "concrete": [
+    "Build 0.4, 0.01 and 0.07 with place value counters.",
+    "Count all the counters.",
+    "Build 0.57 next to them. Compare the tenths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.57"
+    }
+   ],
+   "visual": [
+    "Shade 0.57 on a hundred square: 5 columns and 7 squares.",
+    "Circle 4 columns and 7 squares.",
+    "Count what is not circled."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 57
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: Tiny's total and the fix no longer given; Uses Circle, not the old word."
+ },
+ {
+  "id": 7860,
+  "set": {
+   "visual": [
+    "Point to the short hand on the clock: just past 9.",
+    "Point to the long hand on the 4.",
+    "Count in 5s from the 12 to the 4: 20."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "9:20"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows the clock: point to it; tool now opens a clock."
+ },
+ {
+  "id": 7862,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Touch each part and count: 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the bar: point to it instead of drawing it."
+ },
+ {
+  "id": 7863,
+  "set": {
+   "concrete": [
+    "Fold a strip into 3 equal parts.",
+    "Color 1 part.",
+    "Count all the parts: 3. Count the colored part: 1."
+   ],
+   "visual": [
+    "Point to the bar with 1 blue part.",
+    "Count all the parts: 3.",
+    "Write 1 over 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "steps"
+  ],
+  "why": "Point to the slide bar; bracket removed; one action per line."
+ },
+ {
+  "id": 7864,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Point to the big part and the small part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 3,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Point to the slide bar; visual tool showed equal parts."
+ },
+ {
+  "id": 7865,
+  "set": {
+   "visual": [
+    "Point to the line from 0 to 1.",
+    "Touch each interval and count: 4.",
+    "Each interval is 1 fourth."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line: point to it instead of drawing it."
+ },
+ {
+  "id": 7866,
+  "set": {
+   "visual": [
+    "Point to the line from 0 to 1.",
+    "Touch each interval and count: 5.",
+    "Each interval is 1 fifth."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line: point to it instead of drawing it."
+ },
+ {
+  "id": 7868,
+  "set": {
+   "visual": [
+    "Point to the line from 0 to 1.",
+    "Touch each interval and count: 3.",
+    "Each interval is 1 third."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line: point to it instead of drawing it."
+ },
+ {
+  "id": 7872,
+  "set": {
+   "visual": [
+    "Point to the line from 0 to 1.",
+    "Touch each interval and count: 6.",
+    "Each interval is 1 sixth."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line: point to it instead of drawing it."
+ },
+ {
+  "id": 7867,
+  "set": {
+   "visual": [
+    "Point to the 3 orange jumps from 0.",
+    "Point to the red arrow where the jumps end.",
+    "Each jump is 1 fourth: 3 fourths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 3 jumps and the arrow: point to them."
+ },
+ {
+  "id": 7870,
+  "set": {
+   "visual": [
+    "Point to the biggest interval on the line.",
+    "Point to the smallest interval.",
+    "They are not the same size."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 5,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Point to the slide intervals; visual tool showed equal fifths."
+ },
+ {
+  "id": 7875,
+  "set": {
+   "visual": [
+    "Point to the line from 0 to 1.",
+    "Touch each interval and count: 7.",
+    "Write the fraction for 1 interval."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit: the fraction is no longer given; point to the slide line."
+ },
+ {
+  "id": 7876,
+  "set": {
+   "visual": [
+    "Point to the line from 0 to 1.",
+    "Touch each interval and count.",
+    "Write the fraction for 1 interval."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: the fraction is no longer given; point to the slide line."
+ },
+ {
+  "id": 7877,
+  "set": {
+   "concrete": [
+    "Lay the printed fifths strip on the line.",
+    "Color the parts from 0 to the arrow.",
+    "Count the colored parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the red arrow on the line.",
+    "Draw the jumps from 0 to the arrow.",
+    "Write 1 fifth over each jump."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: the number of parts is no longer given in the step or tool."
+ },
+ {
+  "id": 7878,
+  "set": {
+   "concrete": [
+    "Fold a strip into 8 equal parts.",
+    "Count the folds.",
+    "Take the printed tenths strip.",
+    "Count the lines inside."
+   ],
+   "visual": [
+    "Draw a 0 to 1 line with 8 equal intervals.",
+    "Count the marks inside.",
+    "Draw a 0 to 1 line with 10 equal intervals.",
+    "Count the marks inside."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: mark counts no longer given; one action per line."
+ },
+ {
+  "id": 7880,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip.",
+    "Count the lines inside the strip."
+   ],
+   "visual": [
+    "Draw a 0 to 1 line with 5 equal intervals.",
+    "Count the marks inside."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: answer 4 no longer given; concrete has 2 lines."
+ },
+ {
+  "id": 7881,
+  "set": {
+   "concrete": [
+    "Put 6 counters in a row for the 6 marks.",
+    "Put a pencil in each space between counters.",
+    "Count the pencils: these are the intervals."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 6,
+     "color": "red",
+     "rows": 6
+    }
+   ],
+   "visual": [
+    "Point to each mark on the line.",
+    "Point to each interval between the marks. Count them.",
+    "Point to the orange dot. Count the jumps from 0."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: answer no longer given; point to the slide marks and dot."
+ },
+ {
+  "id": 7882,
+  "set": {
+   "concrete": [
+    "Take a printed array: 7 rows of 6 dots.",
+    "Count in 6s: 6, 12, 18, 24, 30, 36, 42."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "42 loose counters is too many: use a printed array."
+ },
+ {
+  "id": 7883,
+  "set": {
+   "concrete": [
+    "Take a printed hundred square.",
+    "Cover 36 squares with 3 ten rods and 6 cubes.",
+    "36 of the 100 squares are covered."
+   ],
+   "visual": [
+    "Draw a hundred square. Shade 36 squares.",
+    "36 out of 100: 36 hundredths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing a fraction; concrete is now hands-on."
+ },
+ {
+  "id": 7884,
+  "set": {
+   "concrete": [
+    "Build 503 with 5 flats and 3 cubes.",
+    "Trade 1 flat for 10 rods.",
+    "Trade 1 rod for 10 cubes.",
+    "Take away 247. Count what is left: 256."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket removed; exchange steps are now exact."
+ },
+ {
+  "id": 7885,
+  "set": {
+   "concrete": [
+    "Take a printed array of 48 dots: 6 rows of 8.",
+    "Circle each row: 6 equal groups.",
+    "Count one row: 8. So 48 ÷ 6 = 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the old word."
+ },
+ {
+  "id": 7888,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      10
+     ],
+     "shade": {
+      "10": 5
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Text uses a printed tenths strip: tool now opens fraction strips."
+ },
+ {
+  "id": 7889,
+  "set": {
+   "concrete": [
+    "Fold a printed hundred square in half. Shade 1 half.",
+    "Fold another hundred square into fourths. Shade 1 fourth.",
+    "Count the shaded squares: 50 and 25."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 50
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 25
+    }
+   ],
+   "visual": [
+    "Point to the first grid: 5 blue columns, 50 squares.",
+    "Point to the second grid: 25 blue squares.",
+    "Write 50 hundredths = 0.5 and 25 hundredths = 0.25."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The slide already shows both shaded grids: point to them; one action per line."
+ },
+ {
+  "id": 7890,
+  "set": {
+   "concrete": [
+    "Fold a printed hundred square into 4 equal parts.",
+    "Shade 3 parts.",
+    "Count in 25s: 25, 50, 75. 75 hundredths = 0.75."
+   ],
+   "visual": [
+    "Point to the blue part: 50 squares.",
+    "Point to the yellow part: 25 squares.",
+    "Count on: 50 + 25 = 75 hundredths = 0.75."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the blue and yellow parts: point to them; brackets removed."
+ },
+ {
+  "id": 7891,
+  "set": {
+   "visual": [
+    "Point to arrow B. It is half way: 0.5.",
+    "Point to arrow A. It is half way from 0 to B: 0.25.",
+    "Point to arrow C. It is half way from B to 1: 0.75."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide line is in tenths with 3 arrows: point to them."
+ },
+ {
+  "id": 7897,
+  "set": {
+   "concrete": [
+    "Fold a printed hundred square in half. Count the squares in 1 half.",
+    "Fold another one into fourths. Count the squares in 1 fourth.",
+    "Count the squares in 3 fourths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 50,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Shade 1 half, 1 fourth and 3 fourths on 3 grids.",
+    "Count the shaded squares on each grid.",
+    "Write each as hundredths, then as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 50,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 25,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 75,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit: decimals no longer given; tool readouts hidden."
+ },
+ {
+  "id": 7898,
+  "set": {
+   "concrete": [
+    "Shade 0.5 on a printed hundred square.",
+    "Shade each other card on its own hundred square.",
+    "Put each one next to 0.5. Find the ones that match."
+   ],
+   "visual": [
+    "Draw a hundred square for each card.",
+    "Shade each card.",
+    "Circle the cards whose squares are half shaded."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: matching cards no longer given; visual step made concrete."
+ },
+ {
+  "id": 7899,
+  "set": {
+   "concrete": [
+    "Shade 0.4 on a printed hundred square: 40 squares.",
+    "Fold another hundred square into fourths. Shade 1 fourth.",
+    "Put them side by side. Compare."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 40
+    }
+   ],
+   "visual": [
+    "Draw 2 hundred squares.",
+    "Shade 1 fourth on one. Shade 0.4 on the other.",
+    "Compare the shaded parts.",
+    "Do the same for 3 fourths and 0.75, then 0.5 and 1 half."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 40
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 75
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 50
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: True and False answers no longer given; tools show the given decimals."
+ },
+ {
+  "id": 7900,
+  "set": {
+   "concrete": [
+    "Show QR 1 with 4 coins of 25 dh.",
+    "Take 1 coin away: that is 1 fourth.",
+    "Count the money spent. Count the money left."
+   ],
+   "visual": [
+    "Draw a hundred square for QR 1.",
+    "Shade 1 fourth of it.",
+    "Count the shaded squares and the squares left."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: amounts spent and left no longer given."
+ },
+ {
+  "id": 7901,
+  "set": {
+   "concrete": [
+    "Take a printed array: 6 rows of 7 dots.",
+    "Count 5 rows in 7s: 35.",
+    "Add 1 more row: 42."
+   ],
+   "visual": [
+    "Draw 6 rows of 7 dots.",
+    "Circle 5 rows."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "42 loose counters is too many: use a printed array; Uses Circle, not the old word."
+ },
+ {
+  "id": 7902,
+  "set": {
+   "visual": [
+    "Point to the short hand on the clock: between 4 and 5.",
+    "Point to the long hand on the 7.",
+    "Count in 5s from the 12 to the 7: 35."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "4:35"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Visual now uses the slide clock; tool opens a clock."
+ },
+ {
+  "id": 7903,
+  "set": {
+   "concrete": [
+    "Make a 6 by 4 rectangle on a geoboard.",
+    "Count the units along each side: 6, 4, 6, 4.",
+    "Add the sides: 20 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 7,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "perimeter"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Straws of exact length are not practical; geoboard step matches the tool."
+ },
+ {
+  "id": 7904,
+  "set": {
+   "concrete": [
+    "Build 456 and 275 with flats, rods and cubes.",
+    "Push the cubes together. Trade 10 cubes for 1 rod.",
+    "Push the rods together. Trade 10 rods for 1 flat.",
+    "Count: 731."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 450,
+     "to": 750,
+     "open": true,
+     "jumps": [
+      [
+       456,
+       656,
+       "+200"
+      ],
+      [
+       656,
+       726,
+       "+70"
+      ],
+      [
+       726,
+       731,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool now shows the number line jumps; one action per line."
+ },
+ {
+  "id": 7907,
+  "set": {
+   "visual": [
+    "Point to the short hand: just past the 3.",
+    "Point to the long hand on the 2.",
+    "Count in 5s to the 2: 5, 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "3:10"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows the hands: point to them; tool opens a clock."
+ },
+ {
+  "id": 7908,
+  "set": {
+   "concrete": [
+    "Make 3 cups with 6 ten rods in each: 60 in each cup.",
+    "Count in 60s: 60, 120, 180."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket removed."
+ },
+ {
+  "id": 7909,
+  "set": {
+   "concrete": [
+    "Take 36 ten rods: 360.",
+    "Make groups of 6 rods. Each group is 60.",
+    "Count the groups: 6."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Brackets removed."
+ },
+ {
+  "id": 7910,
+  "set": {
+   "visual": [
+    "Point to 11:49 and 12:00 on the time line.",
+    "Point to the jump of +11 minutes.",
+    "Point to the jump of +41 minutes. It ends at 12:41."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "11:49",
+     "to": "12:41"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the time line and jumps: point to them."
+ },
+ {
+  "id": 7911,
+  "set": {
+   "concrete": [
+    "Make 4 cups with 6 ten rods in each: 60 in each cup.",
+    "Count in 60s: 60, 120, 180, 240."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket removed."
+ },
+ {
+  "id": 7913,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "11:49",
+     "to": "12:41"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now shows the clock times of the problem."
+ },
+ {
+  "id": 7916,
+  "set": {
+   "concrete": [
+    "Take 30 ten rods: 300.",
+    "Make groups of 6 rods. Each group is 60.",
+    "Count the groups: 5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Brackets removed."
+ },
+ {
+  "id": 7919,
+  "set": {
+   "concrete": [
+    "Take 36 ten rods for 360 seconds.",
+    "Make groups of 6 rods. Each group is 1 minute.",
+    "Count the groups. Compare with 5 minutes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 60,
+     "total": 360
+    }
+   ],
+   "visual": [
+    "Draw a bar for 360 seconds.",
+    "Draw a bar for 5 minutes: 300 seconds.",
+    "Circle the longer bar."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "360 seconds",
+       "value": 360
+      },
+      {
+       "label": "5 minutes",
+       "value": 300
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit: 6 minutes no longer given; concrete is hands-on; tools match."
+ },
+ {
+  "id": 7920,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 24: 2 rods and 4 cubes in each.",
+    "Count the rods in 10s. Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "72 loose counters is too many; question slide answer removed."
+ },
+ {
+  "id": 7921,
+  "set": {
+   "concrete": [
+    "Run a timer while students pretend to brush their teeth.",
+    "Stop it when they finish. Look at the time."
+   ],
+   "visual": [
+    "Draw a blink, brushing teeth and a school day.",
+    "Write seconds, minutes or hours under each."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: 2 minutes no longer given; no pictures on the slide; clock tool removed."
+ },
+ {
+  "id": 7922,
+  "set": {
+   "concrete": [
+    "Make 4 cups with 6 ten rods in each.",
+    "Make a pile of 25 ten rods: 250.",
+    "Count the rods in the cups. Compare the two."
+   ],
+   "visual": [
+    "Draw a bar for 4 minutes in seconds.",
+    "Draw a bar for 250 seconds.",
+    "Write <, > or = between them."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: comparison answer no longer given; question removed."
+ },
+ {
+  "id": 7923,
+  "set": {
+   "concrete": [
+    "Make 2 cups with 6 ten rods each: 60 in each cup.",
+    "Count all the rods in 10s.",
+    "Find that many minutes in the answers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: 120 no longer given."
+ },
+ {
+  "id": 7924,
+  "set": {
+   "concrete": [
+    "Run a timer to 90 seconds.",
+    "Run a timer to 2 minutes.",
+    "Compare the two times."
+   ],
+   "concrete_tool": [
+    {
+     "k": "timer"
+    }
+   ],
+   "visual": [
+    "Draw a bar for 90 seconds.",
+    "Draw a bar for 2 minutes in seconds.",
+    "Circle the shorter bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: 120 and the answer no longer given; tool matches the timer."
+ },
+ {
+  "id": 7925,
+  "set": {
+   "concrete": [
+    "Take a printed array: 9 rows of 7 dots.",
+    "Count in 7s: 7, 14, 21, 28, 35, 42, 49, 56, 63."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "63 loose counters is too many: use a printed array."
+ },
+ {
+  "id": 7928,
+  "set": {
+   "visual": [
+    "Point to the short hand: just past the 9.",
+    "Point to the long hand on the 3.",
+    "From 12 to 3 is 1 fourth of the clock: 15 minutes. Write 9:15."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide shows the clock: point to it instead of drawing one."
+ },
+ {
+  "id": 7929,
+  "set": {
+   "visual": [
+    "Point to the short hand: just past the 9.",
+    "Point to the long hand on the 3.",
+    "From 12 to 3 is 1 fourth of the clock: 15 minutes. Write 9:15."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the clock: point to it instead of drawing one."
+ },
+ {
+  "id": 7933,
+  "set": {
+   "concrete": [
+    "Shade 3 small squares on a hundred square.",
+    "Shade 3 columns on another hundred square.",
+    "3 hundredths = 0.03. 3 tenths = 0.3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 3
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 30
+    }
+   ],
+   "visual": [
+    "Point to the 3 purple counters and the 3 blue squares: 3 hundredths.",
+    "Point to the 3 pink counters and the 3 blue columns: 3 tenths.",
+    "Write both in an O t h chart. The 3 is in a different place."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.03"
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.3"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Point to the slide grids and counters; one action per line; tools match."
+ },
+ {
+  "id": 7934,
+  "set": {
+   "visual": [
+    "Point to the 10 purple hundredth counters.",
+    "Point to the 1 blue column: 10 small squares.",
+    "Write 0.1 in an O t h chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.1"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Visual was only writing digits: point to the slide counters and column."
+ },
+ {
+  "id": 7935,
+  "set": {
+   "visual": [
+    "Point to the pink tenth counter and the blue column.",
+    "Point to the 3 purple counters and the 3 orange squares.",
+    "Write 0, 1, 3 in an O t h chart: 0.13."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing digits: point to the slide picture."
+ },
+ {
+  "id": 7936,
+  "set": {
+   "visual": [
+    "Point to the 6 purple counters.",
+    "Each counter says 0.01: 1 hundredth.",
+    "Write 0.06 in an O t h chart."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual now uses the slide counters."
+ },
+ {
+  "id": 7937,
+  "set": {
+   "visual": [
+    "Point to the 3 blue columns: 3 tenths.",
+    "Point to the 6 orange squares: 6 hundredths.",
+    "Write 36 over 100 and 0.36."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing digits: point to the slide grid."
+ },
+ {
+  "id": 7938,
+  "set": {
+   "visual": [
+    "Point to the 1 pink tenth counter.",
+    "Point to the 4 purple hundredth counters.",
+    "Write 0, 1, 4 in an O t h chart. Circle 0.14."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing digits: point to the slide counters."
+ },
+ {
+  "id": 7939,
+  "set": {
+   "visual": [
+    "Point to the 4 blue columns: 0.4.",
+    "Point to the 8 orange squares: 8 hundredths.",
+    "0.48 is 0.4 and 8 hundredths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing digits: point to the slide grid."
+ },
+ {
+  "id": 7940,
+  "set": {
+   "visual": [
+    "Point to the 2 blue columns: 2 tenths.",
+    "Point to the 4 orange squares: 4 hundredths.",
+    "Write 0, 2, 4 in an O t h chart: 0.24."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing digits: point to the slide grid."
+ },
+ {
+  "id": 7941,
+  "set": {
+   "visual": [
+    "Point to the 9 purple hundredth counters.",
+    "There are no tenth counters: 0 tenths.",
+    "Write 0, 0, 9 in an O t h chart: 0.09."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing digits: point to the slide counters."
+ },
+ {
+  "id": 7942,
+  "set": {
+   "visual": [
+    "Point to the empty hundred square.",
+    "Shade 3 full columns: 3 tenths.",
+    "Shade 5 more squares: 5 hundredths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual now shades the slide's hundred square."
+ },
+ {
+  "id": 7943,
+  "set": {
+   "visual": [
+    "Point to the 6 blue columns: 6 tenths, 0.6.",
+    "Count the small squares in them: 60 hundredths.",
+    "Both names are right."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual now uses the slide grid."
+ },
+ {
+  "id": 7944,
+  "set": {
+   "concrete": [
+    "Shade 82 squares on a printed hundred square, full columns first.",
+    "Count the full columns: tenths.",
+    "Count the extra squares: hundredths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 82,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw a hundred square.",
+    "Shade 82 squares, full columns first.",
+    "Count the columns and the extra squares."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 82,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit: 0.82 no longer given; tool readouts hidden."
+ },
+ {
+  "id": 7945,
+  "set": {
+   "concrete": [
+    "Put 2 tenth counters and 5 hundredth counters on a place value mat.",
+    "Count the tenths.",
+    "Count the hundredths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.25",
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the 2 pink tenth counters.",
+    "Point to the 5 purple hundredth counters.",
+    "Write each count in its place."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0.25",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: 0.25 no longer given; point to the slide counters."
+ },
+ {
+  "id": 7946,
+  "set": {
+   "concrete": [
+    "Build 3 hundreds with 3 flats.",
+    "Shade 3 small squares on a hundred square for 0.03.",
+    "Put them side by side. Compare."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 300,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 3,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw 3 flats as 3 big squares.",
+    "Draw a hundred square. Shade 3 small squares.",
+    "Compare the two pictures."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 300,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 3,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Question slide: answer no longer given; visual is a picture step."
+ },
+ {
+  "id": 7947,
+  "set": {
+   "concrete": [
+    "Shade 4 columns on a printed hundred square.",
+    "Count all the shaded squares."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 40,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the 4 blue columns on the slide.",
+    "Count the small squares in them."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 40,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: 40 no longer given; point to the slide grid."
+ },
+ {
+  "id": 7949,
+  "set": {
+   "concrete": [
+    "Take a printed array: 8 rows of 7 dots.",
+    "Count in 7s: 7, 14, 21, 28, 35, 42, 49, 56."
+   ],
+   "visual": [
+    "Draw an 8 by 7 array of dots.",
+    "Count row by row."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "56 loose counters is too many: use a printed array; grammar fix."
+ },
+ {
+  "id": 7950,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Touch 6 parts: 6 tenths.",
+    "Touch 1 more part each time: 7 tenths, 8 tenths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had one line with several actions."
+ },
+ {
+  "id": 7951,
+  "set": {
+   "concrete": [
+    "Build 452 with flats, rods and cubes.",
+    "Trade 1 rod for 10 cubes.",
+    "Take away 138. Count what is left: 314."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket removed; exchange step is now exact."
+ },
+ {
+  "id": 7952,
+  "set": {
+   "concrete": [
+    "Take a printed array of 36 dots: 4 rows of 9.",
+    "Circle each row: 4 equal groups.",
+    "Count one row: 9. So 36 ÷ 4 = 9."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the old word."
+ },
+ {
+  "id": 7954,
+  "set": {
+   "visual": [
+    "Point to the bar with 10 parts.",
+    "Count the 4 blue parts.",
+    "Write 4 on top, 10 under."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the bar: point to it."
+ },
+ {
+  "id": 7956,
+  "set": {
+   "visual": [
+    "Point to the second grid: 3 blue columns.",
+    "Count the squares in 3 columns: 30.",
+    "Write 30 hundredths = 3 tenths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the shaded grids: point to them."
+ },
+ {
+  "id": 7957,
+  "set": {
+   "visual": [
+    "Point to the 3 blue columns: 3 tenths.",
+    "Point to the 2 orange squares: 2 hundredths.",
+    "32 hundredths = 3 tenths + 2 hundredths."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 30,
+     "shaded2": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Point to the slide grid; visual tool now matches it."
+ },
+ {
+  "id": 7959,
+  "set": {
+   "concrete": [
+    "Shade 1 small square on a hundred square.",
+    "Shade 1 column on another hundred square.",
+    "1 column is 10 small squares: bigger."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 1
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 10
+    }
+   ],
+   "visual": [
+    "Draw 2 hundred squares.",
+    "Shade 1 small square on one. Shade 1 column on the other.",
+    "1 tenth covers more than 1 hundredth."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 1
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 10
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool now shows the 2 grids; one action per line."
+ },
+ {
+  "id": 7961,
+  "set": {
+   "visual": [
+    "Point to the 2 blue columns: 20 squares.",
+    "Point to the 3 more blue squares.",
+    "Write 23 on top, 100 under."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Visual was only writing a fraction: point to the slide grid."
+ },
+ {
+  "id": 7962,
+  "set": {
+   "visual": [
+    "Point to the empty hundred square.",
+    "Shade 4 full columns.",
+    "Shade 5 more squares: 45 hundredths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual now shades the slide's hundred square."
+ },
+ {
+  "id": 7963,
+  "set": {
+   "visual": [
+    "Draw 2 hundred squares.",
+    "Shade 7 columns on one. Shade 8 columns on the other.",
+    "Count the squares: each column is 10 hundredths."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 70
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 80
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool now shows the grids; visual steps made concrete."
+ },
+ {
+  "id": 7964,
+  "set": {
+   "concrete": [
+    "Shade 32 squares on a hundred square.",
+    "Shade 4 columns on another hundred square.",
+    "4 columns = 40 squares: more than 32."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 32
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 40
+    }
+   ],
+   "visual": [
+    "Point to the first grid: 32 blue squares.",
+    "Point to the second grid: 4 blue columns, 40 squares.",
+    "40 hundredths is more than 32 hundredths."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 32
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 40
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "The slide shows both grids: point to them; tools match."
+ },
+ {
+  "id": 7965,
+  "set": {
+   "concrete": [
+    "Shade the same squares on a printed hundred square.",
+    "Count the shaded squares.",
+    "Count all the squares in the whole."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 7,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the blue squares on the slide.",
+    "Count them.",
+    "Write the count on top and the whole under it."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 7,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit: 7 hundredths no longer given; point to the slide grid."
+ },
+ {
+  "id": 7966,
+  "set": {
+   "visual": [
+    "Draw 2 hundred squares.",
+    "Shade 8 squares on one. Shade 65 squares on the other.",
+    "Count the shaded squares out of 100."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 8,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 65,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool now shows the 2 grids; readouts hidden on a question slide."
+ },
+ {
+  "id": 7967,
+  "set": {
+   "concrete": [
+    "Shade 57 squares on a printed hundred square, full columns first.",
+    "Count the full columns.",
+    "Count the extra squares."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 57,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the blue columns. Count them.",
+    "Point to the yellow squares. Count them.",
+    "Write each count in its box."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 57,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: the partition is no longer given; point to the slide grid."
+ },
+ {
+  "id": 7968,
+  "set": {
+   "concrete": [
+    "Shade 4 columns on a printed hundred square.",
+    "Count the shaded squares.",
+    "Shade 1 column and 1 small square on another. Compare.",
+    "Shade 25 squares. Count the full columns and extra squares."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 40,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw a hundred square for each card.",
+    "Shade each one.",
+    "Compare the shaded squares."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 40,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 10,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 25,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Question slide: True and False answers no longer given; visual is a picture step."
+ },
+ {
+  "id": 7969,
+  "set": {
+   "concrete": [
+    "Shade 45 squares on a printed hundred square for Sara.",
+    "Shade 3 columns on another for Ali.",
+    "Lay the squares side by side. Count the extra squares."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 45,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 30,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw 2 hundred squares.",
+    "Shade 45 squares on one. Shade 3 columns on the other.",
+    "Count how many more squares Sara has."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 45,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 30,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: 15 no longer given; bracket removed; tools show both grids."
+ },
+ {
+  "id": 7970,
+  "set": {
+   "concrete": [
+    "Shade 3 columns on a printed hundred square.",
+    "Count the shaded squares.",
+    "Shade 20 squares in full columns on another.",
+    "Count the full columns."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 30,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw 2 hundred squares.",
+    "Shade 3 columns on one. Shade 20 squares on the other.",
+    "Count: each column is 10 hundredths."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 30,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "shaded": 20,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: answers no longer given; tools show both grids."
+ }
+]

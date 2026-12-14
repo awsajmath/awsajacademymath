@@ -1,0 +1,10 @@
+chunk 09
+items checked: 200
+items changed: 115
+kinds:
+  answer: 32
+  tool: 22
+  math: 1
+  picture: 1
+  steps: 80
+  wording: 3

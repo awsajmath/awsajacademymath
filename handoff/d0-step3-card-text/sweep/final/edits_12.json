@@ -1,0 +1,1814 @@
+[
+ {
+  "fid": 2403,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Write 0 at the start.",
+    "Count the folds in fourths from 0."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line folded twice in one step."
+ },
+ {
+  "fid": 2405,
+  "set": {
+   "concrete": [
+    "Color 1 part of a strip folded in 2.",
+    "Color 2 parts of a same-length strip folded in 4.",
+    "Lay them one above the other.",
+    "Compare the colored lengths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 2407,
+  "set": {
+   "concrete": [
+    "Fold 2 same-length paper strips: 2 parts and 6 parts.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the fold under 1 of 2.",
+    "Count the sixths to it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 2411,
+  "set": {
+   "concrete": [
+    "Fold 2 same-length paper strips: 4 parts and 8 parts.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the fold under 3 of 4.",
+    "Count the eighths to it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 2412,
+  "set": {
+   "concrete": [
+    "Fold 2 same-length paper strips: 6 parts and 3 parts.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the fold under 4 of 6.",
+    "Count the thirds to it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 2415,
+  "set": {
+   "visual": [
+    "Point to the 0 on each line.",
+    "Point to the 1 on each line.",
+    "Lay a ruler straight down from the top 1.",
+    "Look where the ruler meets the bottom line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The slide lines are not the same length, so a ruler cannot go straight down from 1 to 1."
+ },
+ {
+  "fid": 2416,
+  "set": {
+   "concrete": [
+    "Put a finger on 0 of a ruler.",
+    "Slide it to 1 cm.",
+    "Count the small spaces you pass."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "From 0 to 1 cm there are 9 small marks but 10 mm spaces."
+ },
+ {
+  "fid": 2422,
+  "set": {
+   "concrete": [
+    "Lay 7 rods and 5 single cubes in a row.",
+    "Each rod stands for 1 cm, which is 10 mm.",
+    "Count the rods in 10s.",
+    "Count on the cubes in 1s."
+   ],
+   "visual": [
+    "Draw 7 bars and 5 small marks after them.",
+    "Write 10 mm under each bar.",
+    "Count the bars in 10s.",
+    "Count on the marks in 1s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 2427,
+  "set": {
+   "concrete": [
+    "Count out rods in 10s to 40 mm.",
+    "Each rod is 1 cm.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw bars of 10 mm until you reach 40 mm.",
+    "Write 1 cm on each bar.",
+    "Count the bars."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "4 rods and 4 bars gave the answer 4."
+ },
+ {
+  "fid": 2430,
+  "set": {
+   "concrete": [
+    "Cut a 9 cm strip for the pencil.",
+    "Cut a 65 mm strip for the crayon.",
+    "Lay them side by side on a ruler, ends lined up.",
+    "Count the mm from 65 to 90."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions and a second sentence."
+ },
+ {
+  "fid": 2436,
+  "set": {
+   "concrete": [
+    "Lay 4 meter sticks end to end.",
+    "Lay a 20 cm strip after them.",
+    "Count the sticks in 100s.",
+    "Count on 20."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both lines had two actions."
+ },
+ {
+  "fid": 2443,
+  "set": {
+   "concrete": [
+    "Cut a string as long as 3 meter sticks for the rope.",
+    "Cut off 120 cm.",
+    "Measure the string that is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions and a second sentence."
+ },
+ {
+  "fid": 2449,
+  "set": {
+   "concrete": [
+    "Put ten 100 g weights on a scale.",
+    "Check that the scale shows 1 kg.",
+    "Count the weights in 100s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line was a statement and no step found the grams."
+ },
+ {
+  "fid": 2451,
+  "set": {
+   "visual": [
+    "Point to the red pointer on the dial.",
+    "Read the pointer: 750 g.",
+    "Count on from 750 to 1,000."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Counting in 100s cannot land on 750; the pointer is on a 50 mark."
+ },
+ {
+  "fid": 2453,
+  "set": {
+   "visual": [
+    "Point to the 2 weights of 500 g.",
+    "Draw a 1,000 g bar.",
+    "Shade 500 g for each weight."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "fid": 2460,
+  "set": {
+   "visual": [
+    "Draw a line from 500 to 600.",
+    "Mark the halfway point 550 in red.",
+    "Mark 599.",
+    "Look if 599 is before or past 550."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was a rule in two sentences, not an action."
+ },
+ {
+  "fid": 2463,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "estimateline",
+     "from": 100,
+     "to": 200,
+     "n": 195,
+     "half": true,
+     "ticks": "none"
+    },
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      150,
+      200
+     ],
+     "marks": [
+      195
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 300,
+     "to": 400,
+     "step": 10,
+     "labels": [
+      300,
+      350,
+      400
+     ],
+     "marks": [
+      308
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual steps use both slide lines, but the tools showed only the 195 line."
+ },
+ {
+  "fid": 2464,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 400,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      400,
+      450,
+      500
+     ],
+     "marks": [
+      486
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 200,
+     "to": 300,
+     "step": 10,
+     "labels": [
+      200,
+      250,
+      300
+     ],
+     "marks": [
+      219
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 600,
+     "to": 700,
+     "step": 10,
+     "labels": [
+      600,
+      650,
+      700
+     ],
+     "marks": [
+      651
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 400,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      400,
+      450,
+      500
+     ],
+     "marks": [
+      486
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 200,
+     "to": 300,
+     "step": 10,
+     "labels": [
+      200,
+      250,
+      300
+     ],
+     "marks": [
+      219
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 600,
+     "to": 700,
+     "step": 10,
+     "labels": [
+      600,
+      650,
+      700
+     ],
+     "marks": [
+      651
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide asks about 486, 219 and 651, but the tools loaded only 486."
+ },
+ {
+  "fid": 2465,
+  "set": {
+   "concrete": [
+    "Make 705 with base 10: 7 flats and 5 cubes.",
+    "Round 194 to the closest number of flats.",
+    "Take away that many flats.",
+    "Count the flats that are left."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 700,
+     "to": 800,
+     "step": 10,
+     "labels": [
+      700,
+      750,
+      800
+     ],
+     "marks": [
+      705
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      150,
+      200
+     ],
+     "marks": [
+      194
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete list had 5 lines; the visual tool left out the 194 line the steps draw."
+ },
+ {
+  "fid": 2466,
+  "set": {
+   "concrete": [
+    "Fill a jug to 813 ml.",
+    "Round 813 ml and 495 ml to the closest hundred.",
+    "Pour out 495 ml.",
+    "Compare what is left with 300 ml."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 2468,
+  "set": {
+   "concrete": [
+    "Put out 4 play coins of 50 dh: 200 dh.",
+    "Round 135 dh and 78 dh to the closest ten.",
+    "Add the rounded prices.",
+    "Compare the total with 200 dh."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 2469,
+  "set": {
+   "concrete": [
+    "Make 492 and 39 with base 10.",
+    "Round 492 to the closest number of flats.",
+    "Round 39 to the closest number of rods.",
+    "Count those flats and rods."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 2480,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 300,
+     "to": 400,
+     "step": 10,
+     "labels": [
+      300,
+      400
+     ],
+     "marks": [
+      {
+       "at": 320,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 300,
+     "to": 400,
+     "step": 10,
+     "labels": [
+      300,
+      400
+     ],
+     "marks": [
+      {
+       "at": 320,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The plain mark wrote 320 over the arrow, a number the slide does not show."
+ },
+ {
+  "fid": 2483,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Write 0 and 1,000 at the ends.",
+    "Write 500 on the middle fold.",
+    "Put counters for 200, 400 and 900 near the closest fold."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 2486,
+  "set": {
+   "visual": [
+    "Point to Huda's arrow on the 0 to 1,000 line.",
+    "Find halfway, 500, on that line.",
+    "Draw an arrow for the same number on the 0 to 500 line."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 400,
+       "show": "?",
+       "answer": 400
+      }
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 500,
+     "step": 100,
+     "labels": "ends"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 500,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 400,
+       "show": "?",
+       "answer": 400
+      }
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 500,
+     "step": 500,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide's long line shows no 500, and the tools left out the 0 to 500 line the steps use."
+ },
+ {
+  "fid": 2487,
+  "set": {
+   "visual": [
+    "Point to 0, 500 and 1,000 on the line.",
+    "Find the middle of 0 and 500.",
+    "Write the number at that middle.",
+    "Draw an arrow for 250."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Draw an arrow there for 250 at the middle of 0 and 500 placed the answer."
+ },
+ {
+  "fid": 2488,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 48,
+     "to": 51,
+     "step": 1,
+     "labels": [
+      49
+     ],
+     "marks": [
+      {
+       "at": 50,
+       "show": "?",
+       "answer": 50
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2489,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 80,
+     "step": 10,
+     "labels": [
+      70
+     ],
+     "marks": [
+      {
+       "at": 60,
+       "show": "?",
+       "answer": 60
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2491,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 398,
+     "to": 401,
+     "step": 1,
+     "labels": [
+      400
+     ],
+     "marks": [
+      {
+       "at": 399,
+       "show": "?",
+       "answer": 399
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2492,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 324,
+     "to": 327,
+     "step": 1,
+     "labels": [
+      325
+     ],
+     "marks": [
+      {
+       "at": 326,
+       "show": "?",
+       "answer": 326
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2493,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 527,
+     "to": 557,
+     "step": 10,
+     "labels": [
+      547
+     ],
+     "marks": [
+      {
+       "at": 537,
+       "show": "?",
+       "answer": 537
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2494,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 89,
+     "to": 119,
+     "step": 10,
+     "labels": [
+      109
+     ],
+     "marks": [
+      {
+       "at": 99,
+       "show": "?",
+       "answer": 99
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2495,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 697,
+     "to": 700,
+     "step": 1,
+     "labels": [
+      699
+     ],
+     "marks": [
+      {
+       "at": 698,
+       "show": "?",
+       "answer": 698
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2496,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 262,
+     "to": 562,
+     "step": 100,
+     "labels": [
+      362
+     ],
+     "marks": [
+      {
+       "at": 462,
+       "show": "?",
+       "answer": 462
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2497,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 298,
+     "to": 301,
+     "step": 1,
+     "labels": [
+      299
+     ],
+     "marks": [
+      {
+       "at": 300,
+       "show": "?",
+       "answer": 300
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2498,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 484,
+     "to": 514,
+     "step": 10,
+     "labels": [
+      504
+     ],
+     "marks": [
+      {
+       "at": 494,
+       "show": "?",
+       "answer": 494
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2499,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 618,
+     "to": 918,
+     "step": 100,
+     "labels": [
+      718
+     ],
+     "marks": [
+      {
+       "at": 818,
+       "show": "?",
+       "answer": 818
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2500,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 280,
+     "to": 300,
+     "step": 1,
+     "labels": [
+      280,
+      297,
+      300
+     ],
+     "marks": [
+      {
+       "at": 287,
+       "show": "?",
+       "answer": 287
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2501,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 458,
+     "to": 461,
+     "step": 1,
+     "labels": [
+      459
+     ],
+     "marks": [
+      {
+       "at": 460,
+       "show": "?",
+       "answer": 460
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool jump landed on the answer."
+ },
+ {
+  "fid": 2490,
+  "set": {
+   "concrete": [
+    "Put 2 flats, 4 rods, 1 cube on a chart.",
+    "Read the number the blocks make.",
+    "Find that number in the choices."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Read each column: 2, 4, 1 spelled the answer 241 digit by digit."
+ },
+ {
+  "fid": 2504,
+  "set": {
+   "visual": [
+    "Draw a number line from 50 to 100.",
+    "Start at 50.",
+    "Draw a jump for each other coin.",
+    "Read the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines and one line had 3 jumps."
+ },
+ {
+  "fid": 2507,
+  "set": {
+   "concrete": [
+    "Exchange a flat for 10 rods.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 rods and 5 cubes.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 2510,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "coins": [
+      50,
+      25,
+      25
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The steps lay out 8 QR 1 bills, but the tool loaded a QR 5 bill and 3 QR 1 bills."
+ },
+ {
+  "fid": 2511,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 10.",
+    "Jump in 1s from 6 to 10.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "One jump from 6 to 10 counts as 1, not the 4 steps."
+ },
+ {
+  "fid": 2513,
+  "set": {
+   "visual": [
+    "Draw a number line from 250 dh to 500 dh.",
+    "Jump to 300 dh.",
+    "Jump to 500 dh.",
+    "Compare the total of the 2 jumps with QR 2 and 50 dh."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 2514,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "coins": [
+      50,
+      10,
+      50,
+      25,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The steps lay out the two ticket prices, but the tool loaded only a QR 10 bill."
+ },
+ {
+  "fid": 2516,
+  "set": {
+   "visual": [
+    "Draw a chart: H, T, O.",
+    "Write 2, 3 and 4 in it.",
+    "Find the column the 3 is in."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Circle the 3 in the tens told that the 3 is worth tens."
+ },
+ {
+  "fid": 2517,
+  "set": {
+   "concrete": [
+    "Lay a rod on the table.",
+    "Snap cubes into a stick as long as the rod.",
+    "Count the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "op": "show"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Snapping 10 cubes picked the answer 10 ones, and the tool showed a tower of 10."
+ },
+ {
+  "fid": 2521,
+  "set": {
+   "concrete": [
+    "Build 345: 3 flats, 4 rods, 5 cubes.",
+    "Exchange 2 of the flats for 20 rods.",
+    "Count the rods in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "fid": 2524,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "flat"
+    },
+    {
+     "k": "rod",
+     "n": 15
+    },
+    {
+     "k": "cube",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide and steps have 7 cubes, but the tool left them out."
+ },
+ {
+  "fid": 2527,
+  "set": {
+   "concrete": [
+    "Put out 18 cubes.",
+    "Put out 18 rods.",
+    "Count each set by its value.",
+    "Find which one makes 180."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 2528,
+  "set": {
+   "visual": [
+    "Draw 2 part-whole models with 352 at the top.",
+    "Write 3 parts in each one that add to 352.",
+    "Use different parts from 300, 50 and 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list used builds from the concrete list."
+ },
+ {
+  "fid": 2529,
+  "set": {
+   "concrete": [
+    "Copy the bar in box 5 onto a paper strip.",
+    "Put a cube on each part.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Point to the bar in box 5.",
+    "Touch each part as you count."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Fold into 4 equal parts gave the answer 4; a line had two actions."
+ },
+ {
+  "fid": 2530,
+  "set": {
+   "concrete": [
+    "Copy the bar in box 6 onto a paper strip.",
+    "Color the parts that are shaded on the slide.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "3 equal parts with 2 colored built the answer 2 thirds."
+ },
+ {
+  "fid": 2532,
+  "set": {
+   "concrete": [
+    "Count the equal parts on the number line.",
+    "Fold a paper strip into that many equal parts.",
+    "Shade the parts up to the arrow.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Fold into 2 equal parts gave the asked denominator."
+ },
+ {
+  "fid": 2533,
+  "set": {
+   "concrete": [
+    "Count the equal parts on the scale.",
+    "Fold a paper strip into that many equal parts.",
+    "Shade the parts up to the needle.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Fold into 4 equal parts gave the asked denominator."
+ },
+ {
+  "fid": 2540,
+  "set": {
+   "visual": [
+    "Point to the water in jug A and jug B.",
+    "Count the equal parts from the bottom to 1 liter on each jug.",
+    "Count the parts with water in each jug."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "The jug marks are not labeled half; naming them half lines gave the answer."
+ },
+ {
+  "fid": 2542,
+  "set": {
+   "concrete": [
+    "Share 7 rods into 2 groups.",
+    "Exchange the rod left over for 10 cubes.",
+    "Share the cubes into the 2 groups.",
+    "Count one group."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "The concrete list had 5 lines and 3 rods each gave the tens of the answer."
+ },
+ {
+  "fid": 2556,
+  "set": {
+   "visual": [
+    "Draw the square corner over each angle.",
+    "Find the angle that fits inside the corner."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was a statement, not an action."
+ },
+ {
+  "fid": 2561,
+  "set": {
+   "concrete": [
+    "Make the shape with 4 straws: 2 across, 2 up and down.",
+    "Copy it on grid paper."
+   ],
+   "visual": [
+    "Draw along the lines of grid paper: across, down, across, up."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide has no grid lines."
+ },
+ {
+  "fid": 2562,
+  "set": {
+   "concrete": [
+    "Sweep a hand across the page.",
+    "Move a hand down the page.",
+    "Hold a ruler flat to match the first move.",
+    "Hold a ruler upright to match the second move."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "fid": 2563,
+  "set": {
+   "concrete": [
+    "Put a finger on a corner of a square on grid paper.",
+    "Slide it straight down 3 squares.",
+    "Draw along that grid line with a ruler."
+   ],
+   "visual": [
+    "Put your pencil on grid paper.",
+    "Draw straight down along a grid line.",
+    "Stop when the line is 3 squares long."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide has no grid and no line to count beside."
+ },
+ {
+  "fid": 2566,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle top to bottom.",
+    "Fold it side to side.",
+    "Open it up.",
+    "Look at the direction of each fold."
+   ],
+   "visual": [
+    "Find the middle of each pair of opposite sides.",
+    "Join the middle points with dashed lines.",
+    "Name the direction of each line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions, and the visual list used the concrete folds."
+ },
+ {
+  "fid": 2567,
+  "set": {
+   "concrete": [
+    "Lay one straw across and one straw up and down.",
+    "Copy them on grid paper."
+   ],
+   "visual": [
+    "Draw along one line across and one line down on grid paper."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide has no grid lines."
+ },
+ {
+  "fid": 2568,
+  "set": {
+   "visual": [
+    "Draw jumps of 5 from 45 to 60.",
+    "Count the jumps in 5s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The strip had no jumps to count."
+ },
+ {
+  "fid": 2570,
+  "set": {
+   "visual": [
+    "Start a number line at 45.",
+    "Draw a jump back of 10.",
+    "Draw a jump back of 5.",
+    "Write the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 2572,
+  "set": {
+   "concrete": [
+    "Set the clock to 5:00.",
+    "Turn the minute hand once around.",
+    "Turn it forward 15 more minutes.",
+    "Read the clock."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Clock hands turn forward, not on."
+ },
+ {
+  "fid": 2573,
+  "set": {
+   "concrete": [
+    "Set a clock with movable hands to 9:15.",
+    "Turn the minute hand forward in jumps: 15, 15.",
+    "Read the clock."
+   ],
+   "visual": [
+    "Draw a time line.",
+    "Mark 9:15.",
+    "Draw the jumps forward: 15, 15.",
+    "Write the end time."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Clock hands turn forward, not on."
+ },
+ {
+  "fid": 2574,
+  "set": {
+   "concrete": [
+    "Set a clock with movable hands to 1:30.",
+    "Turn the minute hand forward to 2:00: 30 minutes.",
+    "Turn it forward the rest of the 45 minutes.",
+    "Read the clock."
+   ],
+   "visual": [
+    "Count from 1:30 to 2:00 on the slide time line.",
+    "Write it in the first box.",
+    "Write the minutes left in the second box.",
+    "Write the end time."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "The visual list had 5 lines; clock hands turn forward, not on."
+ },
+ {
+  "fid": 2576,
+  "set": {
+   "concrete": [
+    "Set a clock with movable hands to 3:40.",
+    "Turn the minute hand forward to 4:00: 20 minutes.",
+    "Turn it forward the rest of the 45 minutes.",
+    "Read the end time on the clock."
+   ],
+   "visual": [
+    "Mark 3:40 and 4:00 on a time line.",
+    "Draw a jump from 3:40 to 4:00: 20 minutes.",
+    "Draw a jump for the rest of the 45 minutes.",
+    "Write the end time."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "A line had two actions; clock hands turn forward, not on."
+ },
+ {
+  "fid": 2577,
+  "set": {
+   "visual": [
+    "Mark 5:50 on a time line.",
+    "Draw a jump back of 1 hour.",
+    "Draw a jump back of 20 minutes.",
+    "Write the start time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "fid": 2578,
+  "set": {
+   "concrete": [
+    "Set a clock to 3:10.",
+    "Turn the minute hand forward 20 minutes.",
+    "Look where the short hand is now."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Clock hands turn forward, not on."
+ },
+ {
+  "fid": 2579,
+  "set": {
+   "concrete": [
+    "Set a clock with movable hands to 12:00.",
+    "Turn the minute hand forward in jumps: 10, 10, 10, 10.",
+    "Read the clock."
+   ],
+   "visual": [
+    "Mark 12:00 on a time line.",
+    "Draw the jumps forward: 10, 10, 10, 10.",
+    "Write the end time.",
+    "Circle it in the answers."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "The visual list had 5 lines; clock hands turn forward, not on."
+ },
+ {
+  "fid": 2580,
+  "set": {
+   "concrete": [
+    "Set the clock to 10:50.",
+    "Turn the minute hand to 11:00: 10 minutes.",
+    "Turn it forward the rest of the 35 minutes.",
+    "Read the clock."
+   ],
+   "visual": [
+    "Mark 10:50 and 11:00 on a time line.",
+    "Draw a jump for the rest of the 35 minutes.",
+    "Draw the hands on the slide clock."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "A line had two actions; clock hands turn forward, not on."
+ },
+ {
+  "fid": 2581,
+  "set": {
+   "visual": [
+    "Mark 10:50 on a time line.",
+    "Draw a jump back of 30 minutes.",
+    "Write the start time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "fid": 2582,
+  "set": {
+   "concrete": [
+    "Set the clock to 3:00.",
+    "Turn the minute hand once around: 1 hour.",
+    "Turn it forward 30 more minutes.",
+    "Compare the clock with Omar's time."
+   ],
+   "visual": [
+    "Draw a bar of 90 split into 60 and 30.",
+    "Draw a time line from 3:00.",
+    "Draw a jump of 1 hour.",
+    "Draw a jump of 30 minutes."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "The concrete list had 5 lines and a visual line had two jumps; clock hands turn forward."
+ },
+ {
+  "fid": 2584,
+  "set": {
+   "concrete": [
+    "Set a clock to 3:00.",
+    "Move the minute hand forward in 5s to 3:30.",
+    "Count the minutes in 5s."
+   ],
+   "visual": [
+    "Draw a time line from 3:00 to 3:30.",
+    "Draw jumps of 5 minutes.",
+    "Count the jumps in 5s."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "6 jumps of 5 minutes spelled out the 30; clock hands move forward, not on."
+ },
+ {
+  "fid": 2586,
+  "set": {
+   "concrete": [
+    "Set a clock to 6:00.",
+    "Move the minute hand forward in 5s to 6:30.",
+    "Count the minutes in 5s."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Clock hands move forward, not on; counting jumps gave 6, not minutes."
+ },
+ {
+  "fid": 2587,
+  "set": {
+   "concrete": [
+    "Set a clock to 1:05.",
+    "Move the minute hand forward in 5s to 1:50.",
+    "Count the minutes in 5s."
+   ],
+   "visual": [
+    "Draw a time line from 1:05 to 1:50.",
+    "Draw jumps of 5 minutes.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "The visual list had 5 lines; clock hands move forward, not on."
+ },
+ {
+  "fid": 2588,
+  "set": {
+   "concrete": [
+    "Set a clock to 7:40.",
+    "Move the minute hand forward to 8:00.",
+    "Move it forward to 8:15.",
+    "Add the minutes of the two moves."
+   ],
+   "visual": [
+    "Count from 7:40 to 8:00 on the time line.",
+    "Write it in the first box.",
+    "Write the minutes from 8:00 to 8:15 in the second box.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Both lists had 6 lines; clock hands move forward, not on."
+ },
+ {
+  "fid": 2589,
+  "set": {
+   "concrete": [
+    "Set a clock to each film's start time.",
+    "Jump 1 hour.",
+    "Count on the minutes to the end time."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Clock wording: count on, not count the minutes on."
+ },
+ {
+  "fid": 2590,
+  "set": {
+   "concrete": [
+    "Set a clock to 7:35.",
+    "Move the minute hand forward to 8:00.",
+    "Move it forward to 8:21.",
+    "Add the minutes of the two moves."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "The concrete list had 6 lines; clock hands move forward, not on."
+ },
+ {
+  "fid": 2591,
+  "set": {
+   "concrete": [
+    "Count in 5s from 3:00 to 3:40 on a clock.",
+    "Count in 5s from 3:10 to 3:45 on a clock.",
+    "Compare the two durations."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 2593,
+  "set": {
+   "concrete": [
+    "Set a clock to 11:45.",
+    "Move the minute hand forward to 12:00.",
+    "Move it forward to 12:30.",
+    "Add the minutes of the two moves."
+   ],
+   "visual": [
+    "Point to the start clock: 11:45.",
+    "Point to the finish clock: 12:30.",
+    "Draw a time line: 11:45, 12:00, 12:30.",
+    "Add the two jumps."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "The concrete list had 6 lines and the visual 5; clock hands move forward, not on."
+ },
+ {
+  "fid": 2594,
+  "set": {
+   "concrete": [
+    "Set a clock to 2:50.",
+    "Turn the minute hand once around to 3:50: 1 hour.",
+    "Move it forward to 4:35.",
+    "Count the minutes of that move."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "The concrete list had 5 lines; clock hands move forward, not on."
+ },
+ {
+  "fid": 2595,
+  "set": {
+   "concrete": [
+    "Set a clock to 4:50.",
+    "Move the minute hand forward to 5:10.",
+    "Count the minutes in 5s.",
+    "Compare with Huda's 60."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "The concrete list had 7 lines; clock hands move forward, not on."
+ },
+ {
+  "fid": 2598,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 4 cubes.",
+    "Make 1 more tower of 4 cubes.",
+    "Count the cubes in 4s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "fid": 2599,
+  "set": {
+   "visual": [
+    "Draw a table: 2 rows, 2 columns.",
+    "Put a dot in each box.",
+    "Count the dots row by row."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "2 + 2 gave the sum that is the answer."
+ }
+]

@@ -1,0 +1,3273 @@
+[
+ {
+  "id": 6988,
+  "set": {
+   "concrete": [
+    "Put a printed 8 by 6 array on your desk.",
+    "Cover each row with a cube stick of 6 cubes.",
+    "Count the sticks in 6s: 6, 12, 18, 24, 30, 36, 42, 48."
+   ],
+   "visual": [
+    "Draw an 8 by 6 array of dots.",
+    "Count in 6s row by row."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "48 loose counters is too many; fixed 'a 8'."
+ },
+ {
+  "id": 6989,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      7
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "calendar",
+     "days": 14,
+     "start": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools now show 2 cube rows of 7 and a 14-day calendar like the steps."
+ },
+ {
+  "id": 6990,
+  "set": {
+   "concrete": [
+    "Build 250: 2 flats and 5 rods.",
+    "Build 125 below it: 1 flat, 2 rods and 5 cubes.",
+    "Push the blocks together.",
+    "Count: 3 flats, 7 rods and 5 cubes is 375."
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw dots for 250 and for 125.",
+    "Count the dots in each column: 3 hundreds, 7 tens, 5 ones.",
+    "Read: 375."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "250 + 125 has no exchange; fixed the circle word and the question."
+ },
+ {
+  "id": 6991,
+  "set": {
+   "concrete": [
+    "Build 706: 7 flats and 6 cubes.",
+    "Break 1 flat into 10 rods. Break 1 rod into 10 cubes.",
+    "Take away 3 flats, 4 rods and 8 cubes.",
+    "Count what is left: 358."
+   ],
+   "visual": [
+    "Draw 706 on a place value chart.",
+    "Exchange 1 hundred for 10 tens. Exchange 1 ten for 10 ones.",
+    "Cross out 348.",
+    "Read what is left: 358."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed bracket aside; named the exchanges 706 needs."
+ },
+ {
+  "id": 6992,
+  "set": {
+   "concrete": [
+    "Set a real clock to match the slide clock.",
+    "Read the short hand first. Write the hour.",
+    "Count the long hand in 5s from 12. Write the minutes."
+   ],
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the short blue hand. Say the hour.",
+    "Point to the long red hand. Count in 5s from 12.",
+    "Write the time."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check slide: do not give 2:25; point to the slide clock instead of drawing one."
+ },
+ {
+  "id": 6993,
+  "set": {
+   "concrete": [
+    "Set a real clock to 12:00 noon.",
+    "Move the hands on to lunch time.",
+    "Tell a partner: is lunch before or after noon."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00"
+    }
+   ],
+   "visual": [
+    "Draw a day line: midnight, noon, midnight.",
+    "Mark lunch on the line.",
+    "Before noon is a.m. After noon is p.m."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Check slide: removed the answer p.m.; hands-on clock step; day line tool."
+ },
+ {
+  "id": 6994,
+  "set": {
+   "concrete": [
+    "Put the long hand of a real clock on 3.",
+    "Count in 5s from 12 to the hand."
+   ],
+   "visual": [
+    "Draw a clock face with 1 to 12.",
+    "Draw the long hand on 3.",
+    "Write the minutes in 5s by 1, 2 and 3."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check slide: do not give 15."
+ },
+ {
+  "id": 6995,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the short blue hand. It has just passed 6.",
+    "Point to the long red hand. Count in 5s from 12: 10 minutes.",
+    "Write 6:10. It is morning: a.m."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows the clock: point to it; US 'around'."
+ },
+ {
+  "id": 6996,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the short blue hand. It has just passed 7.",
+    "Point to the long red hand. Count in 5s from 12: 55 minutes.",
+    "Write 7:55. It is evening: p.m."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the clock: point to it."
+ },
+ {
+  "id": 6997,
+  "set": {
+   "concrete": [
+    "Set a clock to 1:40.",
+    "Move the long hand to the next o'clock: 20 minutes.",
+    "Move on the rest: 15 minutes. It is 2:15 p.m."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to the jump of 20 minutes from 1:40 to 2:00.",
+    "Point to the jump of 15 more minutes.",
+    "Write the end time: 2:15 p.m."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 35,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       20,
+       "+20"
+      ],
+      [
+       20,
+       35,
+       "+15"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Slide already shows the jumps: point to them; line is 35 minutes."
+ },
+ {
+  "id": 6998,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the short blue hand. It has just passed 11.",
+    "Point to the long red hand. Count in 5s from 12: 40 minutes.",
+    "Write 11:40. It is night: p.m."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the clock: point to it."
+ },
+ {
+  "id": 6999,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the long red hand on 3.",
+    "Count in 5s from 12: 5, 10, 15.",
+    "Write 5:15. Circle False."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the clock: point to it."
+ },
+ {
+  "id": 7001,
+  "set": {
+   "concrete": [
+    "Set a clock to 9:40.",
+    "Move the long hand to the next o'clock: 20 minutes.",
+    "Move on the rest: 50 minutes. It is 10:50 a.m."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 70,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       20,
+       "+20"
+      ],
+      [
+       20,
+       70,
+       "+50"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Fixed double period; line is 70 minutes."
+ },
+ {
+  "id": 7002,
+  "set": {
+   "concrete": [
+    "Set a real clock to match the slide clock.",
+    "Read the short hand first. Write the hour.",
+    "Count the long hand in 5s from 12. Write the minutes."
+   ],
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the short blue hand. Say the hour.",
+    "Point to the long red hand. Count in 5s from 12.",
+    "Write the time."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do: do not give 3:20; point to the slide clock."
+ },
+ {
+  "id": 7003,
+  "set": {
+   "concrete": [
+    "Set a real clock to match the slide clock.",
+    "Read the short hand first. Write the hour.",
+    "Count the long hand in 5s from 12. Write the minutes.",
+    "It is morning: write a.m."
+   ],
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the short blue hand. Say the hour.",
+    "Point to the long red hand. Count in 5s from 12.",
+    "Write the time."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do: do not give 8:45; point to the slide clock."
+ },
+ {
+  "id": 7004,
+  "set": {
+   "concrete": [
+    "Take a real clock.",
+    "Move the long hand: count in 5s from 12 to 30.",
+    "Move the short hand to match 4:30."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: do not tell where the hands go."
+ },
+ {
+  "id": 7005,
+  "set": {
+   "concrete": [
+    "Set a clock to 3:00.",
+    "Move the long hand back 20 minutes.",
+    "Read the new time on the clock."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "3:00"
+    }
+   ],
+   "visual": [
+    "Draw a clock.",
+    "Shade 20 minutes back from 12.",
+    "Count the minutes that are not shaded."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "3:00"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 2:40; tools start at 3:00."
+ },
+ {
+  "id": 7006,
+  "set": {
+   "concrete": [
+    "Set the short hand of a clock just past 9.",
+    "Move the long hand a quarter of the way around from 12.",
+    "Count the minutes in 5s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "9:00"
+    }
+   ],
+   "visual": [
+    "Draw a clock.",
+    "Shade one quarter after 12.",
+    "Count the shaded minutes in 5s."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "9:00"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 9:15 p.m."
+ },
+ {
+  "id": 7007,
+  "set": {
+   "concrete": [
+    "Set a clock to 2:50.",
+    "Move the long hand to the next o'clock: 10 minutes.",
+    "Move on the rest: 15 minutes.",
+    "Read the time."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "2:50"
+    }
+   ],
+   "visual": [
+    "Draw a number line. Start at 2:50.",
+    "Jump 10 minutes to 3:00.",
+    "Jump 15 more minutes. Write the end time."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 25,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       25,
+       "+15"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 3:15 p.m."
+ },
+ {
+  "id": 7008,
+  "set": {
+   "concrete": [
+    "Set a real clock to match the slide clock.",
+    "Read the short hand first. Write the hour.",
+    "Count the long hand in 5s from 12. Write the minutes.",
+    "It is evening: write p.m."
+   ],
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the short blue hand. Say the hour.",
+    "Point to the long red hand. Count in 5s from 12.",
+    "Write the time."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit: do not give 5:15; point to the slide clock."
+ },
+ {
+  "id": 7009,
+  "set": {
+   "concrete": [
+    "Set a real clock to match the slide clock.",
+    "Both hands are near 12. Midnight is 12:00.",
+    "Count the long hand in 5s from 12. Write the time."
+   ],
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the short blue hand. Say the hour.",
+    "Point to the long red hand. Count in 5s from 12.",
+    "Write the time."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:05"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Do not give 12:05; point to the slide clock."
+ },
+ {
+  "id": 7010,
+  "set": {
+   "concrete": [
+    "Set a clock to 7:00.",
+    "Move the hands all the way around for 12 hours.",
+    "Read the clock again."
+   ],
+   "visual": [
+    "Draw a day line from midnight to midnight.",
+    "Mark noon in the middle.",
+    "Mark each place where a clock shows 7:00."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Do not give the answer; day line tool matches."
+ },
+ {
+  "id": 7011,
+  "set": {
+   "concrete": [
+    "Set a clock to 8:00.",
+    "Move the long hand back 5 minutes.",
+    "Read the new time on the clock."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "8:00"
+    }
+   ],
+   "visual": [
+    "Draw a clock.",
+    "Shade 5 minutes back from 12.",
+    "Count the minutes that are not shaded."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "8:00"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Do not give 7:55; tools start at 8:00."
+ },
+ {
+  "id": 7012,
+  "set": {
+   "concrete": [
+    "Put a printed 9 by 6 array on your desk.",
+    "Cover each row with a cube stick of 6 cubes.",
+    "Count the sticks in 6s: 6, 12, 18, 24, 30, 36, 42, 48, 54."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "54 loose counters is too many: printed array and cube sticks."
+ },
+ {
+  "id": 7013,
+  "set": {
+   "visual": [
+    "Point to the clock in box 2.",
+    "Point to the long red hand on 9. Count in 5s from 12: 45.",
+    "Point to the short blue hand. It has not reached 8.",
+    "Write 7:45."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the clock: point to it."
+ },
+ {
+  "id": 7015,
+  "set": {
+   "concrete": [
+    "Build 435 and 287 with flats, rods and cubes.",
+    "Push the cubes together. Swap 10 cubes for 1 rod.",
+    "Push the rods together. Swap 10 rods for 1 flat.",
+    "Count: 722."
+   ],
+   "visual": [
+    "Draw a place value chart. Draw dots for both numbers.",
+    "Circle 10 dots in a column. Draw 1 dot in the next column.",
+    "Read: 722."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Fixed the circle word and the question; both exchanges named."
+ },
+ {
+  "id": 7016,
+  "set": {
+   "concrete": [
+    "Build 522: 5 flats, 2 rods and 2 cubes.",
+    "Take away the 5 flats.",
+    "Count the blocks that are left."
+   ],
+   "visual": [
+    "Draw a part-whole model.",
+    "Write 522 in the whole and 500 in one part.",
+    "Write the tens and ones that are left in the other part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Check slide: do not give 22; no question."
+ },
+ {
+  "id": 7017,
+  "set": {
+   "concrete": [
+    "Build 300 with flats.",
+    "Count the flats."
+   ],
+   "visual": [
+    "Draw 300 in an H T O chart.",
+    "Look at the digit in the hundreds."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check slide: do not give 3."
+ },
+ {
+  "id": 7018,
+  "set": {
+   "concrete": [
+    "Put a play QR 1 bill on your desk.",
+    "Put 2 play 50 dh coins next to it. They are worth the same.",
+    "Count the dirhams in the coins."
+   ],
+   "visual": [
+    "Draw the QR 1 bill.",
+    "Draw 2 coins of 50 dh next to it.",
+    "Add the coins."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1
+     ],
+     "coins": [
+      50,
+      50
+     ],
+     "grade": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Check slide: do not give 100; bills; tool matches the drawing."
+ },
+ {
+  "id": 7019,
+  "set": {
+   "concrete": [
+    "Lay 4 play QR 1 bills.",
+    "Each bill is 100 dh: count in hundreds to 400.",
+    "QR 4 = 400 dh."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: bills."
+ },
+ {
+  "id": 7020,
+  "set": {
+   "concrete": [
+    "Lay 2 play QR 1 bills, a 10 dh coin and a 5 dh coin.",
+    "Each bill is 100 dh: count in hundreds to 200.",
+    "Count on the coins: 215.",
+    "QR 2 and 15 dh = 215 dh."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: bills; one action per line."
+ },
+ {
+  "id": 7021,
+  "set": {
+   "concrete": [
+    "Count out 387 dh in coins.",
+    "Make piles of 100 dh.",
+    "Swap each pile for a QR 1 bill: 3 bills.",
+    "87 dh are left: QR 3 and 87 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      25,
+      10,
+      1,
+      1
+     ],
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to 300 dh. 300 dh is QR 3.",
+    "Point to 87 dh. It stays as dirhams."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Bills; coins tool for the coin step; slide shows the model."
+ },
+ {
+  "id": 7022,
+  "set": {
+   "concrete": [
+    "Lay 3 play QR 1 bills and 65 dh in coins.",
+    "Each bill is 100 dh. Count the bills in hundreds.",
+    "Count on the coins. Write the total in dirhams."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Write QR 3 as 300 dh.",
+    "Add 300 dh and 65 dh. Write it in the top circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      "300 dh",
+      "65 dh"
+     ],
+     "answer": "365 dh"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Card also shows on the Exit slide: no 365; bills; point to the slide model."
+ },
+ {
+  "id": 7023,
+  "set": {
+   "concrete": [
+    "Count out 405 dh in coins.",
+    "Make piles of 100 dh.",
+    "Swap each pile for a QR 1 bill: 4 bills.",
+    "5 dh are left: QR 4 and 5 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      5
+     ],
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to 400 dh. 400 dh is QR 4.",
+    "Point to 5 dh. It stays as dirhams."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Bills; coins tool for the coin step; slide shows the model."
+ },
+ {
+  "id": 7024,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      50,
+      50,
+      50,
+      50
+     ],
+     "grade": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows the 250 dh in coins the step counts."
+ },
+ {
+  "id": 7025,
+  "set": {
+   "visual": [
+    "Point to the 5 coins on the slide.",
+    "Jump on a number line for each coin: 50, 100, 125, 150, 160.",
+    "Split 160 into 100 and 60."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 160,
+     "step": 10,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       50,
+       "+50"
+      ],
+      [
+       50,
+       100,
+       "+50"
+      ],
+      [
+       100,
+       125,
+       "+25"
+      ],
+      [
+       125,
+       150,
+       "+25"
+      ],
+      [
+       150,
+       160,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the coins; step names the jump line; removed a bad tool key."
+ },
+ {
+  "id": 7026,
+  "set": {
+   "concrete": [
+    "Lay 6 play QR 1 bills.",
+    "Each bill is 100 dh.",
+    "Count the bills in hundreds."
+   ],
+   "visual": [
+    "Draw an H T O chart.",
+    "Write 6 in the hundreds.",
+    "Write 0 in the tens and ones. Read the number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "You Do: do not give 600; bills."
+ },
+ {
+  "id": 7027,
+  "set": {
+   "concrete": [
+    "Make QR 2 and 30 dh with play money.",
+    "Count it all in dirhams.",
+    "Make 905 dh: 18 coins of 50 dh and one 5 dh coin.",
+    "Make piles of 100 dh. Swap each pile for a QR 1 bill."
+   ],
+   "visual": [
+    "Draw an H T O chart.",
+    "Show QR 2 and 30 dh: 2 hundreds and 3 tens.",
+    "Show 905 dh below it.",
+    "Hundreds are riyals. Tens and ones are dirhams."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: do not give 230 or QR 9 and 5 dh."
+ },
+ {
+  "id": 7028,
+  "set": {
+   "concrete": [
+    "Lay 3 play QR 1 bills and 250 dh in coins.",
+    "Make piles of 100 dh from the coins.",
+    "Swap each pile for a QR 1 bill.",
+    "Count the bills and the dirhams left."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 3 and 250 dh.",
+    "Change 250 dh to riyals and dirhams.",
+    "Add the riyals."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "You Do: do not give QR 5 and 50 dh; bills."
+ },
+ {
+  "id": 7029,
+  "set": {
+   "concrete": [
+    "Count out 458 dh in coins.",
+    "Make piles of 100 dh.",
+    "Swap each pile for a QR 1 bill.",
+    "Count the bills and the dirhams left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      5,
+      1,
+      1,
+      1
+     ],
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model with 458 dh in the whole.",
+    "Split it into 400 dh and the rest.",
+    "Write 400 dh in riyals."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "458 dh",
+     "parts": [
+      "400 dh",
+      "?"
+     ],
+     "answer": "58 dh"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Exit: do not give QR 4 and 58 dh; coins tool for the coin step."
+ },
+ {
+  "id": 7030,
+  "set": {
+   "concrete": [
+    "Lay a play QR 5 bill and coins of 25, 10 and 5 dh.",
+    "A QR 5 bill is 500 dh.",
+    "Count on the coins from 500. Write the total."
+   ],
+   "visual": [
+    "Point to the QR 5 bill and the 3 coins on the slide.",
+    "Write QR 5 as 500 dh.",
+    "Add the 40 dh on an H T O chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      5
+     ],
+     "coins": [
+      25,
+      10,
+      5
+     ],
+     "grade": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows one QR 5 bill; do not give 540."
+ },
+ {
+  "id": 7031,
+  "set": {
+   "concrete": [
+    "Count out 724 dh in coins.",
+    "Make piles of 100 dh.",
+    "Swap each pile for a QR 1 bill.",
+    "Count the bills and the dirhams left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      10,
+      10,
+      1,
+      1,
+      1,
+      1
+     ],
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to 700 dh. Write it in riyals.",
+    "Point to 24 dh. It stays as dirhams."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Do not give QR 7 and 24 dh; slide shows the model."
+ },
+ {
+  "id": 7032,
+  "set": {
+   "concrete": [
+    "Make QR 4 and 5 dh: 4 play QR 1 bills and one 5 dh coin.",
+    "Count the bills in hundreds. Count on the coin.",
+    "Make 450 dh too. Compare the two piles."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "coins": [
+      5
+     ],
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Draw an H T O chart.",
+    "Show QR 4 and 5 dh: 4 hundreds and 5 ones.",
+    "Show 450 below it. Compare the tens."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Do not give the answer; bills; coins tool for play money."
+ },
+ {
+  "id": 7033,
+  "set": {
+   "concrete": [
+    "Make 120 dh with coins.",
+    "Make each card's amount with play money.",
+    "Put each pile next to the 120 dh pile. Find the piles worth the same."
+   ],
+   "visual": [
+    "Draw a double number line: QR on top, dh below.",
+    "Find QR 1 and QR 12 on it.",
+    "Write each card in dirhams. Circle the cards that make 120 dh."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Do not give the answer; step names the double number line tool."
+ },
+ {
+  "id": 7034,
+  "set": {
+   "concrete": [
+    "Make 315 dh, QR 3 and 50 dh, and QR 3 and 5 dh with play money.",
+    "Count each pile in dirhams.",
+    "Line up the piles from smallest to largest."
+   ],
+   "visual": [
+    "Write each amount in dirhams in an H T O chart, one under the other.",
+    "Compare the hundreds, then the tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 315
+    }
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the conversions or the order."
+ },
+ {
+  "id": 7035,
+  "set": {
+   "concrete": [
+    "Put a printed 9 by 4 array on your desk.",
+    "Cover each row with a cube stick of 4 cubes.",
+    "Count the sticks in 4s: 4, 8 ... 36."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "36 loose counters is too many: printed array and cube sticks."
+ },
+ {
+  "id": 7036,
+  "set": {
+   "concrete": [
+    "Put a counter on 12 on your printed day line.",
+    "Move it on 3 hours: 15.",
+    "Keep 15 minutes."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "Desk line steps use a counter."
+ },
+ {
+  "id": 7037,
+  "set": {
+   "concrete": [
+    "Put down QR 3 and 40 dh.",
+    "Add coins to make QR 4: 50 dh and 10 dh.",
+    "Add a QR 1 bill to make QR 5.",
+    "Count the coins and the bill you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      10
+     ],
+     "bills": [
+      1
+     ],
+     "price": "QR 3.40"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 340,
+     "to": 500,
+     "step": 20,
+     "labels": [
+      340,
+      400,
+      500
+     ],
+     "jumps": [
+      [
+       340,
+       400,
+       "+60"
+      ],
+      [
+       400,
+       500,
+       "+100"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Bills; price format; number line now jumps 60 dh then QR 1."
+ },
+ {
+  "id": 7038,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 375,
+     "to": 500,
+     "step": 25,
+     "labels": "all",
+     "jumps": [
+      [
+       500,
+       400,
+       "−100"
+      ],
+      [
+       400,
+       375,
+       "−25"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Line now starts at 375, a number from the problem."
+ },
+ {
+  "id": 7039,
+  "set": {
+   "concrete": [
+    "Put a counter on 12 on your printed day line.",
+    "Move it on 3 hours.",
+    "Read where it lands. Keep the minutes 00."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      12
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the day line from 0 to 24.",
+    "Jump 3 hours on from 12. Write where you land."
+   ]
+  },
+  "kinds": [
+   "math",
+   "floor",
+   "tool"
+  ],
+  "why": "Check slide: do not give 15:00."
+ },
+ {
+  "id": 7040,
+  "set": {
+   "concrete": [
+    "Put a counter on 18 on your printed number line.",
+    "Move it back 12.",
+    "Read where it lands."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      18
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Jump back 10 from 18.",
+    "Jump back 2 more. Write where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 18,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      18
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Check slide: do not give 6; one action each; tool matches the jumps."
+ },
+ {
+  "id": 7041,
+  "set": {
+   "concrete": [
+    "Put a counter on 12 on your printed day line. It is noon.",
+    "Move it on 8 hours for 8:00 p.m.",
+    "Tell a partner which part of the day it is in."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      12
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the day line from 0 to 24.",
+    "Draw a sun over the morning part. Draw a moon over the evening part.",
+    "Mark 8:00 p.m. on the line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Check slide: do not give the answer; hands-on step; no brackets."
+ },
+ {
+  "id": 7042,
+  "set": {
+   "concrete": [
+    "Put a counter on 9 on your printed day line.",
+    "It is before 12: the a.m. half.",
+    "Set a geared clock to 9:00."
+   ],
+   "visual": [
+    "Point to 09:00 on the slide clock.",
+    "Draw the day line. Shade the a.m. half from 0 to 12.",
+    "Mark 9: it is in the a.m. half."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "wording"
+  ],
+  "why": "Counter on the desk line; no brackets."
+ },
+ {
+  "id": 7043,
+  "set": {
+   "concrete": [
+    "Put a counter on 18 on your printed day line.",
+    "Move it back 12 hours: you land on 6.",
+    "Set a geared clock to 6:10."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "Desk line steps use a counter."
+ },
+ {
+  "id": 7044,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your printed day line. It is midnight.",
+    "Midnight starts the day.",
+    "Set a geared clock to 12:45."
+   ],
+   "visual": [
+    "Point to the day line on the slide.",
+    "Point to the red arrow at 00:45.",
+    "Point to the 12 above 00:00. Midnight is 12 a.m.",
+    "Write 12:45 a.m."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture"
+  ],
+  "why": "Slide already shows the day line: point to it."
+ },
+ {
+  "id": 7045,
+  "set": {
+   "concrete": [
+    "Put a counter on 21 on your printed day line.",
+    "Move it back 12 hours: you land on 9.",
+    "Set a geared clock to 9:12."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "Desk line steps use a counter."
+ },
+ {
+  "id": 7046,
+  "set": {
+   "concrete": [
+    "Put a counter on 12 on your printed day line. It is noon.",
+    "12:30 is after noon: the p.m. half."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "Desk line steps use a counter."
+ },
+ {
+  "id": 7047,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "7:50"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows the clock hands the step draws."
+ },
+ {
+  "id": 7048,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       15,
+       "+15"
+      ],
+      [
+       15,
+       30,
+       "+15"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows the two 15 minute jumps."
+ },
+ {
+  "id": 7049,
+  "set": {
+   "concrete": [
+    "Put a counter on 15 on your printed day line.",
+    "Move it back 12 hours.",
+    "Read where it lands. Keep the minutes 00."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      15
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 15:00 on the slide clock.",
+    "Draw the day line from 0 to 24.",
+    "Mark 15. Draw a jump back of 12. Write where you land."
+   ]
+  },
+  "kinds": [
+   "math",
+   "floor",
+   "tool"
+  ],
+  "why": "You Do: do not give 3:00 p.m."
+ },
+ {
+  "id": 7050,
+  "set": {
+   "concrete": [
+    "Put a counter on 7 on your printed day line.",
+    "It is before 12: the a.m. half.",
+    "Set a geared clock to 7:20."
+   ],
+   "visual": [
+    "Draw the day line. Shade the a.m. half from 0 to 12.",
+    "Mark 7. Write the 12-hour time."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "wording",
+   "math"
+  ],
+  "why": "Counter on the desk line; no brackets; no answer."
+ },
+ {
+  "id": 7051,
+  "set": {
+   "concrete": [
+    "Put a counter on 23 on your printed day line.",
+    "Move it back 12 hours.",
+    "Read where it lands. Keep the minutes 05."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      23
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 23:05 on the slide clock.",
+    "Draw the day line from 0 to 24.",
+    "Mark 23. Draw a jump back of 12. Write where you land."
+   ]
+  },
+  "kinds": [
+   "math",
+   "floor",
+   "tool"
+  ],
+  "why": "You Do: do not give 11:05 p.m."
+ },
+ {
+  "id": 7052,
+  "set": {
+   "concrete": [
+    "Put a counter on 20 on your printed day line.",
+    "Move it back 12.",
+    "Cross out each choice that does not match."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      20
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the day line. Mark 20.",
+    "Draw a jump back of 12.",
+    "Circle the choice that matches."
+   ]
+  },
+  "kinds": [
+   "math",
+   "floor",
+   "tool"
+  ],
+  "why": "You Do: do not give 8:40 p.m."
+ },
+ {
+  "id": 7053,
+  "set": {
+   "concrete": [
+    "Put a counter on 7 on your printed day line.",
+    "Look at which half of the day it is in.",
+    "Set a geared clock to 7:00."
+   ],
+   "visual": [
+    "Draw the day line. Shade the a.m. half from 0 to 12.",
+    "Mark 7. Look at which half it is in."
+   ]
+  },
+  "kinds": [
+   "math",
+   "floor",
+   "wording"
+  ],
+  "why": "You Do: do not give a.m.; no brackets."
+ },
+ {
+  "id": 7054,
+  "set": {
+   "concrete": [
+    "Put a counter on 14 on your printed day line.",
+    "Move it back 12 hours.",
+    "Set a geared clock to the new time. Copy the hands."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      14
+     ]
+    }
+   ],
+   "visual": [
+    "Change 14:25 to a 12-hour time.",
+    "Draw the long hand for 25 minutes.",
+    "Draw the short hand for the hour."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 2:25 or the hand places."
+ },
+ {
+  "id": 7055,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 11:50.",
+    "Turn on 10 minutes to 12:00.",
+    "Turn on 30 more minutes. Read the time."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "11:50"
+    }
+   ],
+   "visual": [
+    "Draw a time line. Start at 11:50.",
+    "Jump 10 minutes to 12:00.",
+    "Jump 30 more minutes. Write the time with a.m. or p.m."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       40,
+       "+30"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 12:30 p.m.; tool shows the jumps."
+ },
+ {
+  "id": 7056,
+  "set": {
+   "concrete": [
+    "Put a counter on 22 on your printed day line.",
+    "Move it back 12.",
+    "Read where it lands. Keep the minutes 35."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      22
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the day line.",
+    "Mark 22. Draw a jump back of 12.",
+    "Write where you land."
+   ]
+  },
+  "kinds": [
+   "math",
+   "floor",
+   "tool"
+  ],
+  "why": "Exit: do not give 10."
+ },
+ {
+  "id": 7057,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your printed day line.",
+    "0 is midnight, the start of the day.",
+    "Set a geared clock to midnight. Move on 20 minutes."
+   ],
+   "visual": [
+    "Draw the day line.",
+    "Mark 0. Write the 12-hour time for midnight above it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "floor"
+  ],
+  "why": "Exit: do not give 12 a.m.; 2 to 4 hands-on lines."
+ },
+ {
+  "id": 7058,
+  "set": {
+   "concrete": [
+    "Put a counter on 9 on your printed day line.",
+    "Try to move it back 12. It goes past 0.",
+    "Put a counter on 21. Move it back 12."
+   ],
+   "visual": [
+    "Draw the day line. Mark 9 and 21.",
+    "Shade the hours where you must subtract 12."
+   ]
+  },
+  "kinds": [
+   "math",
+   "floor",
+   "wording"
+  ],
+  "why": "Do not give the answers; no exclamation aside."
+ },
+ {
+  "id": 7059,
+  "set": {
+   "concrete": [
+    "Lay out play bills: QR 10, QR 5, QR 5.",
+    "Count on from 10: 15, 20."
+   ],
+   "visual": [
+    "Point to the 3 bills on the slide.",
+    "Touch each bill as you count on: 10, 15, 20."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "US word bills; slide shows the bills, so point to them."
+ },
+ {
+  "id": 7060,
+  "set": {
+   "concrete": [
+    "Put a printed 6 by 8 array on your desk.",
+    "Cover each row with a cube stick of 8 cubes.",
+    "Count 5 sticks: 40. Add 1 more stick: 48."
+   ],
+   "visual": [
+    "Draw an array: 6 rows of 8.",
+    "Circle 5 rows: 40.",
+    "Add the last row: 48."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "48 loose counters is too many; US word Circle."
+ },
+ {
+  "id": 7061,
+  "set": {
+   "concrete": [
+    "Build 503: 5 flats and 3 cubes.",
+    "Exchange 1 flat for 10 rods. Exchange 1 rod for 10 cubes.",
+    "Take away 2 flats, 7 rods and 8 cubes.",
+    "Count what is left: 225."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Jump from 278 to 300: 22.",
+    "Jump from 300 to 503: 203.",
+    "Add the jumps: 22 + 203 = 225."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed bracket asides; named the blocks."
+ },
+ {
+  "id": 7063,
+  "set": {
+   "concrete": [
+    "Make 11 fourths with fraction pieces.",
+    "Make 2 wholes and 3 fourths with fraction pieces.",
+    "Make 7 sixths with fraction pieces.",
+    "Find the one that shows wholes and a part."
+   ],
+   "visual": [
+    "Point to each choice on the slide.",
+    "Look for a whole number next to a fraction."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check slide: do not give the answer b."
+ },
+ {
+  "id": 7064,
+  "set": {
+   "concrete": [
+    "Take 23 counters.",
+    "Make groups of 5.",
+    "Count the groups. Count the counters left."
+   ],
+   "visual": [
+    "Draw 23 dots.",
+    "Circle groups of 5.",
+    "Count the circles and the dots left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Check slide: do not give 4 r 3; US word Circle."
+ },
+ {
+  "id": 7065,
+  "set": {
+   "concrete": [
+    "Take a printed fraction strip cut into 5 equal parts.",
+    "Count the fifths.",
+    "Put them together to make 1 whole."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check slide: do not give 5; slide shows the bar."
+ },
+ {
+  "id": 7066,
+  "set": {
+   "visual": [
+    "Point to each purple circle on the slide.",
+    "Count the circles: 3 groups of 3 thirds.",
+    "Point to the 1 third counter that is left.",
+    "Write 3 and 1 third."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the counters in circles: point to them."
+ },
+ {
+  "id": 7067,
+  "set": {
+   "visual": [
+    "Point to the 4 bars on the slide.",
+    "Count the full bars: 3.",
+    "Count the shaded parts on the last bar: 3.",
+    "Write 3 and 3 fourths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded bars: point to them."
+ },
+ {
+  "id": 7068,
+  "set": {
+   "visual": [
+    "Point to the 4 bars on the slide.",
+    "Count the full bars: 3.",
+    "Count the shaded parts on the last bar: 2.",
+    "Write 17 ÷ 5 = 3 r 2."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded bars: point to them."
+ },
+ {
+  "id": 7069,
+  "set": {
+   "visual": [
+    "Point to each purple circle on the slide.",
+    "Count the circles: 2 groups of 5 fifths.",
+    "Point to the 2 fifth counters that are left.",
+    "Write 2 and 2 fifths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the counters in circles: point to them."
+ },
+ {
+  "id": 7070,
+  "set": {
+   "visual": [
+    "Point to the 3 bars on the slide.",
+    "Count the full bars: 2.",
+    "Count the shaded parts on the last bar: 1.",
+    "Write 2 and 1 sixth."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded bars: point to them."
+ },
+ {
+  "id": 7072,
+  "set": {
+   "concrete": [
+    "Take 32 sixth pieces.",
+    "Make wholes of 6 sixths. Keep going.",
+    "Count the wholes and the sixths left.",
+    "Compare with Amir's 4 and 8 sixths."
+   ],
+   "visual": [
+    "Draw bars cut into 6 equal parts.",
+    "Shade 32 parts, one bar at a time.",
+    "Count the full bars and the parts on the last bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card also shows on an Extra Practice question slide: no answer."
+ },
+ {
+  "id": 7073,
+  "set": {
+   "concrete": [
+    "Take 7 fraction pieces, each 1 out of 3 equal parts.",
+    "Put 3 pieces together to make 1 whole. Keep going.",
+    "Count the wholes. Count the pieces left."
+   ],
+   "visual": [
+    "Point to the 7 third counters on the slide.",
+    "Circle each group of 3 thirds.",
+    "Count the circles. Count the counters left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do: do not give 2 and 1 third; use the slide counters."
+ },
+ {
+  "id": 7074,
+  "set": {
+   "concrete": [
+    "Make 7 fifths with fraction pieces. Make the wholes.",
+    "Make 9 fourths. Make the wholes.",
+    "Make 10 thirds. Make the wholes.",
+    "Compare each with the mixed number on the slide."
+   ],
+   "visual": [
+    "Draw bars for 9 fourths, 4 parts in each bar.",
+    "Count the full bars and the parts left.",
+    "Compare with 1 and 5 fourths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "You Do: do not give True or False; one action each."
+ },
+ {
+  "id": 7075,
+  "set": {
+   "concrete": [
+    "Take 22 fraction pieces, each 1 out of 5 equal parts.",
+    "Put 5 pieces together to make 1 whole. Keep going.",
+    "Count the wholes. Count the pieces left."
+   ],
+   "visual": [
+    "Draw bars cut into 5 equal parts.",
+    "Shade 22 parts, one bar at a time.",
+    "Count the full bars and the parts on the last bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: do not give 4 and 2 fifths."
+ },
+ {
+  "id": 7076,
+  "set": {
+   "concrete": [
+    "Take 18 fraction pieces, each 1 out of 4 equal parts. They are the cake parts.",
+    "Put 4 pieces together to make 1 cake. Keep going.",
+    "Count the whole cakes. Count the parts left."
+   ],
+   "visual": [
+    "Draw 5 circles for cakes. Cut each into 4 parts.",
+    "Shade 18 parts, 1 cake at a time.",
+    "Count the full cakes and the parts left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "You Do: no answer; concrete is now hands-on."
+ },
+ {
+  "id": 7077,
+  "set": {
+   "concrete": [
+    "Take 11 fraction pieces, each 1 out of 4 equal parts.",
+    "Put 4 pieces together to make 1 whole. Keep going.",
+    "Count the wholes. Count the pieces left."
+   ],
+   "visual": [
+    "Draw bars cut into 4 equal parts.",
+    "Shade 11 parts, one bar at a time.",
+    "Count the full bars and the parts on the last bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit: do not give 2 and 3 fourths."
+ },
+ {
+  "id": 7078,
+  "set": {
+   "concrete": [
+    "Take 24 fraction pieces, each 1 out of 6 equal parts.",
+    "Put 6 pieces together to make 1 whole. Keep going.",
+    "Count the wholes. Count the pieces left."
+   ],
+   "visual": [
+    "Draw bars cut into 6 equal parts.",
+    "Shade 24 parts, one bar at a time.",
+    "Count the full bars and the parts on the last bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit: do not give 4."
+ },
+ {
+  "id": 7079,
+  "set": {
+   "concrete": [
+    "Take 11 fraction pieces, each 1 out of 3 equal parts.",
+    "Put 3 pieces together to make 1 whole. Keep going.",
+    "Count the wholes. Count the pieces left."
+   ],
+   "visual": [
+    "Point to the 4 bars on the slide.",
+    "Count the full bars.",
+    "Count the shaded parts on the last bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Do not give 3 and 2 thirds; slide shows the bars."
+ },
+ {
+  "id": 7080,
+  "set": {
+   "concrete": [
+    "Take 23 fraction pieces, each 1 out of 6 equal parts.",
+    "Put 6 pieces together to make 1 whole. Keep going.",
+    "Count the wholes. Count the pieces left."
+   ],
+   "visual": [
+    "Draw bars cut into 6 equal parts.",
+    "Shade 23 parts, one bar at a time.",
+    "Count the full bars and the parts on the last bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give 3 and 5 sixths."
+ },
+ {
+  "id": 7081,
+  "set": {
+   "concrete": [
+    "Take 19 fraction pieces, each 1 out of 8 equal parts.",
+    "Put 8 pieces together to make 1 whole. Keep going.",
+    "Count the wholes. Count the pieces left."
+   ],
+   "visual": [
+    "Draw bars cut into 8 equal parts.",
+    "Shade 19 parts, one bar at a time.",
+    "Count the full bars and the parts on the last bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give 2 and 3 eighths."
+ },
+ {
+  "id": 7082,
+  "set": {
+   "visual": [
+    "Draw bars for each fraction.",
+    "Shade the parts, one bar at a time.",
+    "Circle the fractions with no parts left over."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Visual is now a picture step; no question."
+ },
+ {
+  "id": 7083,
+  "set": {
+   "visual": [
+    "Draw an 8 by 4 array of dots.",
+    "Count row by row."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar: an 8."
+ },
+ {
+  "id": 7087,
+  "set": {
+   "concrete": [
+    "Take a printed fifths strip.",
+    "Count the parts in the whole strip."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check slide: do not give 5; slide shows the bar."
+ },
+ {
+  "id": 7088,
+  "set": {
+   "concrete": [
+    "Make towers of 3 cubes.",
+    "Add one tower at a time. Count in 3s.",
+    "Stop at 12. Add one more tower and count on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check slide: do not give 15."
+ },
+ {
+  "id": 7089,
+  "set": {
+   "concrete": [
+    "Make 7 fourths with fourth pieces.",
+    "Make 1 and 3 fourths: a whole fourths strip and 3 more fourths.",
+    "Look at which one has a whole and a part."
+   ],
+   "visual": [
+    "Draw 7 fourths as 7 parts.",
+    "Draw 1 whole bar and 3 fourths.",
+    "Look at which drawing shows a whole number and a fraction."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check slide: do not give the answer."
+ },
+ {
+  "id": 7090,
+  "set": {
+   "visual": [
+    "Point to the 2 bars on the slide.",
+    "Count the shaded parts in the full bar: 3.",
+    "Count on the shaded parts in the second bar: 4, 5.",
+    "Write 5 thirds."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded bars: point to them."
+ },
+ {
+  "id": 7091,
+  "set": {
+   "visual": [
+    "Point to the 2 orange bars. Count the fourths: 8.",
+    "Point to the 3 green bars. Count the fourths: 12."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the fourths bars: point to them."
+ },
+ {
+  "id": 7092,
+  "set": {
+   "concrete": [
+    "Take 3 printed fraction strips cut into 5 fifths, and 4 more fifths.",
+    "Count the fifths in the wholes: 3 × 5 = 15.",
+    "Add the 4 more: 15 + 4 = 19. So 3 and 4 fifths = 19 fifths."
+   ],
+   "visual": [
+    "Point to the 4 bars on the slide.",
+    "Count the shaded parts in the full bars: 15.",
+    "Count on the shaded parts in the last bar: 16 to 19.",
+    "Write 19 fifths."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Printed strips for fifths; slide shows the bars."
+ },
+ {
+  "id": 7093,
+  "set": {
+   "concrete": [
+    "Take 2 printed fraction strips cut into 6 sixths, and 3 more sixths.",
+    "Count the sixths in the wholes: 2 × 6 = 12.",
+    "Add the 3 more: 12 + 3 = 15. So 2 and 3 sixths = 15 sixths."
+   ],
+   "visual": [
+    "Point to the 3 bars on the slide.",
+    "Count the shaded parts in the full bars: 12.",
+    "Count on the shaded parts in the last bar: 13 to 15.",
+    "Write 15 sixths."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Printed strips for sixths; slide shows the bars."
+ },
+ {
+  "id": 7094,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 4 fourths under 1.",
+    "Count on 3 fourths: 5 fourths, 6 fourths, 7 fourths.",
+    "Point to the orange arrow at 1 and 3 fourths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the line with fourths: point to it."
+ },
+ {
+  "id": 7095,
+  "set": {
+   "concrete": [
+    "Take 2 printed fraction strips cut into 3 thirds, and 1 more third.",
+    "Count the thirds in the wholes.",
+    "Count on the 1 more third.",
+    "Compare your count with Teddy and Alex."
+   ],
+   "visual": [
+    "Point to the 3 bars on the slide.",
+    "Count every shaded part, one by one.",
+    "Compare your count with Teddy and Alex."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Card also shows on an Extra Practice question slide: no answer; slide shows the bars."
+ },
+ {
+  "id": 7096,
+  "set": {
+   "concrete": [
+    "Make 2 and 4 sixths with printed sixths strips. Count all the sixths.",
+    "Make 5 and 1 third with thirds strips. Count all the thirds.",
+    "Make 3 and 1 fifth with fifths strips. Count all the fifths."
+   ],
+   "visual": [
+    "Draw the bars for each mixed number.",
+    "Write a number in every shaded part.",
+    "Compare the 3 last numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card also shows on an Extra Practice question slide: no answer."
+ },
+ {
+  "id": 7097,
+  "set": {
+   "concrete": [
+    "Take 2 printed fraction strips cut into 3 thirds, and 2 more thirds.",
+    "Count the thirds in the wholes.",
+    "Count on the 2 more thirds. Write the total."
+   ],
+   "visual": [
+    "Point to the 3 bars on the slide.",
+    "Count the shaded parts in the full bars.",
+    "Count on the shaded parts in the last bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do: do not give 8 thirds; slide shows the bars."
+ },
+ {
+  "id": 7098,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your printed number line, 0 to 4, in fourths.",
+    "Move it in jumps of 1 fourth to 2 and 2 fourths. Count the jumps.",
+    "Start at 0 again. Jump to 3 and 3 fourths. Count the jumps."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 8 fourths under 2. Count on 2 more fourths.",
+    "Point to 12 fourths under 3. Count on 3 more fourths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do: do not give 10 and 15; slide shows the line."
+ },
+ {
+  "id": 7099,
+  "set": {
+   "concrete": [
+    "Make 4 and 5 eighths with printed eighths strips: 37 eighths.",
+    "Take away 1 eighth. Count the eighths now.",
+    "Put it back. Add 1 more whole strip of 8 eighths. Count the eighths now."
+   ],
+   "visual": [
+    "Draw 4 and 5 eighths as bars.",
+    "Cross out 1 part. Write the new number of eighths.",
+    "Draw 1 more whole bar. Write the new number of eighths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "You Do: do not give 36 and 45; no brackets."
+ },
+ {
+  "id": 7100,
+  "set": {
+   "concrete": [
+    "Take 2 printed fraction strips cut into 5 fifths, and 3 more fifths.",
+    "Count the fifths in the wholes.",
+    "Count on the 3 more fifths. Write the total."
+   ],
+   "visual": [
+    "Point to the 3 bars on the slide.",
+    "Count the shaded parts in the full bars.",
+    "Count on the shaded parts in the last bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit: do not give 13 fifths; slide shows the bars."
+ },
+ {
+  "id": 7101,
+  "set": {
+   "concrete": [
+    "Take 4 printed fourths strips. Count the fourths.",
+    "Take 8 halves strips. Count the halves.",
+    "Take 3 fifths strips and 5 sixths strips. Count the parts in each."
+   ],
+   "visual": [
+    "Draw the bars for each whole number.",
+    "Count the parts: wholes times parts in each whole."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Do not give 16; no brackets."
+ },
+ {
+  "id": 7102,
+  "set": {
+   "concrete": [
+    "Take 2 printed fraction strips cut into 4 fourths, and 1 more fourth.",
+    "Count the fourths in the wholes.",
+    "Count on the 1 more fourth. Write the total."
+   ],
+   "visual": [
+    "Point to the 3 bars on the slide.",
+    "Count the shaded parts in the full bars.",
+    "Count on the shaded parts in the last bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Do not give 9 fourths; slide shows the bars."
+ },
+ {
+  "id": 7103,
+  "set": {
+   "concrete": [
+    "Take 3 printed fraction strips cut into 6 sixths, and 1 more sixth.",
+    "Count the sixths in the wholes.",
+    "Count on the 1 more sixth. Write the total."
+   ],
+   "visual": [
+    "Draw 3 bars in 6 parts, all shaded, and 1 bar with 1 part shaded.",
+    "Write a number in every shaded part.",
+    "Write the last number over 6."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Do not give 19 sixths; grammar."
+ },
+ {
+  "id": 7104,
+  "set": {
+   "concrete": [
+    "Take 5 printed fraction strips cut into 3 thirds, and 2 more thirds.",
+    "Count the thirds in the wholes.",
+    "Count on the 2 more thirds. Write the total."
+   ],
+   "visual": [
+    "Draw 5 bars in 3 parts, all shaded, and 1 bar with 2 parts shaded.",
+    "Write a number in every shaded part.",
+    "Write the last number over 3."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give 17 thirds."
+ },
+ {
+  "id": 7105,
+  "set": {
+   "concrete": [
+    "Make 3 and 5 sevenths with printed sevenths strips. Count all the sevenths.",
+    "Make 5 and 2 sevenths. Count all the sevenths.",
+    "Pick a number of sevenths between your two counts."
+   ],
+   "visual": [
+    "Draw a number line in sevenths from 3 to 6.",
+    "Mark 3 and 5 sevenths and 5 and 2 sevenths.",
+    "Pick a mark between them. Write it in sevenths."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give 26 and 37 sevenths."
+ },
+ {
+  "id": 7106,
+  "set": {
+   "concrete": [
+    "Take 3 printed fraction strips cut into 4 fourths, and 1 more fourth.",
+    "Count the fourths in the wholes.",
+    "Count on the 1 more fourth. Write the total."
+   ],
+   "visual": [
+    "Draw 3 bars in 4 parts, all shaded, and 1 bar with 1 part shaded.",
+    "Write a number in every shaded part.",
+    "Write the last number over 4."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Do not give 13 fourths; grammar."
+ },
+ {
+  "id": 7107,
+  "set": {
+   "concrete": [
+    "Put a printed 7 by 8 array on your desk.",
+    "Cover each row with a cube stick of 8 cubes.",
+    "Count 5 sticks: 40. Count 2 more sticks: 16.",
+    "Add: 40 + 16 = 56."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "56 loose counters is too many; no brackets."
+ },
+ {
+  "id": 7109,
+  "set": {
+   "concrete": [
+    "Put 3 masses of 100 g and 1 mass of 50 g on a scale: 350 g.",
+    "Add 4 masses of 100 g.",
+    "Read the scale: 750 g."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "dial",
+     "value": 750,
+     "max": 1000,
+     "step": 100,
+     "unit": "g"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Use masses of known size; tool is the dial scale."
+ },
+ {
+  "id": 7111,
+  "set": {
+   "concrete": [
+    "Put day cards in order: breakfast, school, lunch, school ends, bed.",
+    "Put a line after lunch: noon.",
+    "Look at which side of the line school ends."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      12
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a day line.",
+    "Shade the morning yellow for a.m.",
+    "Shade the afternoon blue for p.m.",
+    "Mark when school ends."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      12
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Check slide: do not give p.m.; no brackets; tool mark was 14 1/2."
+ },
+ {
+  "id": 7112,
+  "set": {
+   "concrete": [
+    "Make 12 with a rod and 2 cubes.",
+    "Add 8 cubes.",
+    "Swap 10 cubes for a rod. Count."
+   ],
+   "visual": [
+    "Draw a number line from 12.",
+    "Jump 8. Write where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check slide: do not give 20."
+ },
+ {
+  "id": 7113,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Read the short hand first. Write the hour.",
+    "Count the long hand in 5s from 12. Write the minutes."
+   ],
+   "visual": [
+    "Point to the clock in box 7.",
+    "Point to the short blue hand. Say the hour.",
+    "Point to the long red hand. Count in 5s from 12."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check slide: do not give 4:15; slide clock has a blue hour hand and red minute hand."
+ },
+ {
+  "id": 7114,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 8:45.",
+    "It is a.m.: keep the hour 8.",
+    "Put digit cards 0, 8, 4, 5 in the 4 boxes: 08:45."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "8:45"
+    }
+   ],
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 8. It is before 12.",
+    "Keep the hour: 08:45."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Clock tool format and step match; slide has no day line."
+ },
+ {
+  "id": 7115,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "8:45"
+    }
+   ],
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 8. Jump on 12 hours to 20.",
+    "Write 20:45."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Clock tool time format; slide has no day line."
+ },
+ {
+  "id": 7116,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      0
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the day line on the slide.",
+    "Point to the red arrow at 12:41 a.m.",
+    "Look below it: it is just after 00:00.",
+    "Write 00:41."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tool is the day line the step uses; slide shows the day line."
+ },
+ {
+  "id": 7117,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 3:15.",
+    "Add 12 to the hour: 3 + 12 = 15.",
+    "Put 1 and 5 in the hour boxes with digit cards.",
+    "Put 1 and 5 in the minute boxes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "3:15"
+    }
+   ],
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 3. Jump on 12 hours to 15.",
+    "Write 15:15."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Clock step matches the tool; no day line on the slide."
+ },
+ {
+  "id": 7118,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 7:05.",
+    "It is a.m.: keep the hour 7.",
+    "Put digit cards 0, 7, 0, 5 in the boxes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "7:05"
+    }
+   ],
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 7. It is before 12.",
+    "Keep the hour: 07:05."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Clock step matches the tool; no day line on the slide."
+ },
+ {
+  "id": 7119,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 10:22.",
+    "Make 10:22 with digit cards: 1, 0, 2, 2.",
+    "Make Tiny's 22:10 with more cards.",
+    "Compare where the cards are."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "10:22"
+    }
+   ],
+   "visual": [
+    "Point to Tiny's 22:10 on the slide.",
+    "Draw a day line from 0 to 24.",
+    "Mark 10 and 22. 22 is at night."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "picture"
+  ],
+  "why": "No question; clock step matches the tool; slide shows 22:10 only."
+ },
+ {
+  "id": 7120,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 11:30.",
+    "Turn it 30 minutes: midnight.",
+    "Turn it 45 more minutes: 12:45 a.m. Write 00:45."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "11:30",
+     "to": "12:45"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 75,
+     "step": 15,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       30,
+       "+30"
+      ],
+      [
+       30,
+       75,
+       "+45"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "Tool time format; line shows the 30 and 45 minute jumps."
+ },
+ {
+  "id": 7121,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 4:00.",
+    "It is p.m.: add 12 to the hour.",
+    "Make the 24-hour time with digit cards."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "4:00"
+    }
+   ],
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 4. Jump on 12 hours.",
+    "Write the hour where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "You Do: do not give 16:00; tools match."
+ },
+ {
+  "id": 7122,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 9:30.",
+    "It is a.m.: keep the hour.",
+    "Make the 24-hour time with 4 digit cards."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "9:30"
+    }
+   ],
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 9. It is before 12.",
+    "Keep the hour. Write the time with 4 digits."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "You Do: do not give 09:30; tools match."
+ },
+ {
+  "id": 7123,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "It is evening: p.m.",
+    "Add 12 to the hour. Write the 24-hour time."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "6:20"
+    }
+   ],
+   "visual": [
+    "Point to the clock and the moon on the slide.",
+    "Read the clock time.",
+    "Draw a day line. Mark the hour. Jump on 12 hours."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "You Do: do not give 18; slide shows the clock and moon."
+ },
+ {
+  "id": 7124,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 2:35.",
+    "It is p.m.: add 12 to the hour.",
+    "Make the 24-hour time with digit cards. Find the same choice."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "2:35"
+    }
+   ],
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 2. Jump on 12 hours.",
+    "Write the hour where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "You Do: do not give 14:35; tools match."
+ },
+ {
+  "id": 7125,
+  "set": {
+   "concrete": [
+    "Put a counter on 12 on your printed day line: noon.",
+    "Move it on 15 minutes.",
+    "Set a geared clock to 12:15."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:15"
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "tool"
+  ],
+  "why": "Counter on the desk line; clock tool format."
+ },
+ {
+  "id": 7126,
+  "set": {
+   "concrete": [
+    "Put a counter on 23 on your printed day line.",
+    "Move it on to the end of the day.",
+    "Look at the start of the line: the new day begins there."
+   ],
+   "visual": [
+    "Draw the day line from 0 to 24.",
+    "Label the start and the end of the day."
+   ]
+  },
+  "kinds": [
+   "math",
+   "floor"
+  ],
+  "why": "You Do: do not give 00:00; counter on the desk line."
+ },
+ {
+  "id": 7127,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 7:30.",
+    "Turn it on 6 hours.",
+    "Turn it on 30 more minutes.",
+    "Write the time on the 24-hour clock."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "7:30"
+    }
+   ],
+   "visual": [
+    "Draw a time line. Start at 7:30.",
+    "Jump 6 hours. Write the time.",
+    "Jump 30 more minutes. Write the end time."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "You Do: do not give 13:30 or 14:00."
+ },
+ {
+  "id": 7128,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "8:00"
+    }
+   ],
+   "visual": [
+    "Draw the day line from 0 to 24.",
+    "Mark 8:00 a.m. and 8:00 p.m. on it.",
+    "Write the 24-hour time under each."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Do not give 08:00; clock tool format."
+ },
+ {
+  "id": 7129,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 5:50.",
+    "It is p.m.: add 12 to the hour.",
+    "Make the 24-hour time with digit cards."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "5:50"
+    }
+   ],
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 5. Jump on 12 hours.",
+    "Write the hour where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit: do not give 17; 2 to 4 lines; tools match."
+ },
+ {
+  "id": 7130,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 6:10.",
+    "It is a.m.: keep the hour.",
+    "Make the 24-hour time with 4 digit cards."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "6:10"
+    }
+   ],
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 6. It is before 12.",
+    "Keep the hour. Write the time with 4 digits."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit: do not give 06:10; 2 to 4 lines; tool format."
+ }
+]

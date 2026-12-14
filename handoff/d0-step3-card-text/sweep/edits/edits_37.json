@@ -1,0 +1,4549 @@
+[
+ {
+  "id": 5384,
+  "set": {
+   "concrete": [
+    "Make 6 pairs of cubes.",
+    "Count in 2s: 2, 4, 6, 8, 10, 12."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was one line with two actions."
+ },
+ {
+  "id": 5385,
+  "set": {
+   "concrete": [
+    "Set a clock to 4 o'clock.",
+    "Turn the long hand to 3.",
+    "Count in 5s: 5, 10, 15."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Count in 5s from 12 to 3: 5, 10, 15.",
+    "Point to the short hand just past 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "4:15"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Split the clock step, point to the slide clock, and the visual tool showed fraction circles."
+ },
+ {
+  "id": 5386,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half.",
+    "Open it and color 1 part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2,
+     "shade": 1,
+     "line": true
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the equal parts: 2.",
+    "Point to the 1 shaded part: 1 half."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "The slide already shows the halved bar, and the extra fraction circles tool did not match the strip."
+ },
+ {
+  "id": 5387,
+  "set": {
+   "concrete": [
+    "Build 52 with 5 rods and 2 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 1 rod and 7 cubes.",
+    "Count what is left: 35."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 52,
+     "b": 17,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 30 to 55.",
+    "Jump back 10 from 52 to 42.",
+    "Jump back 2 to 40, then back 5 to 35."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 55,
+     "step": 1,
+     "labels": [
+      30,
+      35,
+      40,
+      42,
+      45,
+      50,
+      52,
+      55
+     ],
+     "jumps": [
+      [
+       52,
+       42,
+       "−10"
+      ],
+      [
+       42,
+       40,
+       "−2"
+      ],
+      [
+       40,
+       35,
+       "−5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split the build line and removed the bundles tool the text does not name."
+ },
+ {
+  "id": 5388,
+  "set": {
+   "concrete": [
+    "Make a triangle on a geoboard with a band.",
+    "Put a counter on each side as you trace it: 3 counters.",
+    "3 straight sides: it is a triangle."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed a bracket aside, matched the concrete step to the geoboard and the tool to the slide triangle."
+ },
+ {
+  "id": 5389,
+  "set": {
+   "visual": [
+    "Point to the square on the slide.",
+    "Touch each vertex as you count: 1, 2, 3, 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "The slide already shows the square; point to it, and the tool showed dot paper."
+ },
+ {
+  "id": 5390,
+  "set": {
+   "concrete": [
+    "Make shape B on a geoboard with a band.",
+    "Run a finger around it back to the start.",
+    "There is no gap: B is closed."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Trace shape A with a finger: it has a gap.",
+    "A is open.",
+    "Trace shape B with a finger: it joins up.",
+    "B is closed."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "steps"
+  ],
+  "why": "Removed a question, matched the concrete step to the geoboard and dropped the grid tool."
+ },
+ {
+  "id": 5391,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard with a band.",
+    "Put a counter on each side as you trace it: 5 counters.",
+    "5 straight sides: it is a pentagon."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed a bracket aside and the dot paper tool the text does not name."
+ },
+ {
+  "id": 5392,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual geoboard tool was not named in the text."
+ },
+ {
+  "id": 5393,
+  "set": {
+   "concrete": [
+    "Make the hexagon on a geoboard with a band.",
+    "Put a counter on each side: 6.",
+    "Put a counter on each vertex: 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        1,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Removed the dot paper tool and split a two-action line."
+ },
+ {
+  "id": 5394,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard with a band.",
+    "Put a counter on each side as you trace it: 4 counters.",
+    "4 straight sides: it is a quadrilateral."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        1,
+        0
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        1,
+        0
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed a bracket aside; tools showed a neat square and rectangle, not the slide's tilted 4-sided shape."
+ },
+ {
+  "id": 5395,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        1,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The geoboard showed only shape A, but the step makes A, B and C."
+ },
+ {
+  "id": 5396,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon",
+      "hexagon",
+      {
+       "name": "pentagon",
+       "regular": false
+      },
+      "square",
+      {
+       "name": "pentagon",
+       "regular": false
+      },
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon",
+      "hexagon",
+      {
+       "name": "pentagon",
+       "regular": false
+      },
+      "square",
+      {
+       "name": "pentagon",
+       "regular": false
+      },
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed one pentagon, not the 6 slide shapes the steps sort."
+ },
+ {
+  "id": 5397,
+  "set": {
+   "concrete": [
+    "Put a counter on each side of a pentagon card.",
+    "Put a counter on each vertex.",
+    "Count both: 5 and 5."
+   ],
+   "visual": [
+    "Point to the pentagon on the slide.",
+    "Check off each side.",
+    "Put a dot on each vertex."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split a two-action line and removed the geoboard tool the text does not name."
+ },
+ {
+  "id": 5398,
+  "set": {
+   "concrete": [
+    "Lay out a square, a pentagon and a hexagon card.",
+    "Count the sides of each card: 4, 5, 6."
+   ],
+   "visual": [
+    "Write the number of sides under each shape.",
+    "Write the name of each shape."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "pentagon",
+      "hexagon"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was one line, and the visual geoboard tool was not named."
+ },
+ {
+  "id": 5399,
+  "set": {
+   "concrete": [
+    "Make the L shape on a geoboard with a band.",
+    "Put a counter on each side as you trace it.",
+    "Count the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the L shape on the slide.",
+    "Put a dot on one vertex.",
+    "Check off each side as you go around once.",
+    "Write the number of sides by the shape."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "The Exit card gave the answer away, had a bracket aside, and the tools showed a neat hexagon, not the L shape."
+ },
+ {
+  "id": 5400,
+  "set": {
+   "concrete": [
+    "Lay a ruler along each side of the shape card.",
+    "Find the 2 long sides and the 2 short sides.",
+    "Check each corner with the corner of a sheet of paper."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to the shape on the slide.",
+    "Mark the long sides in red.",
+    "Mark the short sides in blue."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete step named the hidden answer; tools showed names and an unnamed geoboard."
+ },
+ {
+  "id": 5401,
+  "set": {
+   "concrete": [
+    "Lay out 6 shape cards like A to F.",
+    "Count the sides of each card.",
+    "Keep every card with 4 sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "kite",
+      "triangle",
+      "rectangle",
+      "pentagon",
+      "rhombus"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Write the number of sides under each shape.",
+    "Circle every shape with 4 sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "kite",
+      "triangle",
+      "rectangle",
+      "pentagon",
+      "rhombus"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Tools showed only the 4 answer shapes; split multi-action lines."
+ },
+ {
+  "id": 5402,
+  "set": {
+   "concrete": [
+    "Lay 6 straws on the table.",
+    "Join the ends to make a closed shape.",
+    "Count the sides: 6."
+   ],
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "dots"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The concrete step gave the hidden answer, and tools showed the name hexagon."
+ },
+ {
+  "id": 5404,
+  "set": {
+   "concrete": [
+    "Hold a shape card like the one on the slide.",
+    "Lay a ruler along each side.",
+    "Count the sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to the shape on the slide.",
+    "Check off each side as you go around once.",
+    "Write the number of sides by the shape."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "right triangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, had a bracket aside, and the tools showed the shape name."
+ },
+ {
+  "id": 5405,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 5 cubes.",
+    "Count in 5s: 5, 10, 15, 20."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The step built towers but the tool shows equal groups."
+ },
+ {
+  "id": 5406,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 4 cubes.",
+    "Count in 4s: 4, 8, 12, 16."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The step built towers but the tool shows equal groups."
+ },
+ {
+  "id": 5407,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "hexagon"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the hexagon on the slide.",
+    "Touch each side as you count: 1 to 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows the hexagon; point to it, and the two tools were swapped against the steps."
+ },
+ {
+  "id": 5408,
+  "set": {
+   "concrete": [
+    "Make 45 and 38 with rods and cubes.",
+    "Join the cubes: 13 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count: 8 rods and 3 cubes is 83."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "b": 38,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split a two-action line and removed the bundles tool the text does not name."
+ },
+ {
+  "id": 5409,
+  "set": {
+   "concrete": [
+    "Hold a cube and a square card.",
+    "Lay the square card flat: it is 2D.",
+    "Stand the cube on the desk: it is solid, 3D."
+   ],
+   "visual": [
+    "Point to A, B and C on the slide.",
+    "Point to the dashed edges on B.",
+    "B is solid: it is 3D."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle"
+     ]
+    },
+    {
+     "k": "shapes3d",
+     "shape": "cube"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Removed a question, pointed to the slide pictures, and the visual tool lacked the cube."
+ },
+ {
+  "id": 5410,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual step traces the square face, but the tool showed a cube."
+ },
+ {
+  "id": 5411,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual geoboard tool was not named in the text."
+ },
+ {
+  "id": 5412,
+  "set": {
+   "concrete": [
+    "Hold a real cube.",
+    "Put a sticker on each face as you count.",
+    "Run a finger along each edge as you count.",
+    "Put a dot on each vertex as you count."
+   ],
+   "visual": [
+    "Point to the cube on the slide.",
+    "Point to the dashed edges: they are hidden.",
+    "Count the edges: 4 on top, 4 on the bottom, 4 up the sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ],
+     "show": [
+      "edges",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "The slide already draws the cube with dashed edges, the tool showed a square, and a line had two actions."
+ },
+ {
+  "id": 5413,
+  "set": {
+   "visual": [
+    "Point to the prism on the slide.",
+    "Count the 3 faces you can see.",
+    "Point to the dashed lines: 3 faces are hidden.",
+    "3 seen and 3 hidden make 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ],
+     "show": [
+      "faces"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already draws the prism; point to it, and the tool showed flat shapes."
+ },
+ {
+  "id": 5414,
+  "set": {
+   "concrete": [
+    "Hold a real cube, sphere and cylinder.",
+    "Roll each one on the desk.",
+    "Match each solid to its word card."
+   ],
+   "visual": [
+    "Point to A, B and C on the slide.",
+    "Say each name with the word card."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "sphere",
+      "cylinder"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split a multi-action line, and the visual tool showed a square, not the 3 solids."
+ },
+ {
+  "id": 5415,
+  "set": {
+   "concrete": [
+    "Hold a real pyramid.",
+    "Put a sticker on each face as you count.",
+    "Run a finger along each edge as you count.",
+    "Put a dot on each vertex as you count."
+   ],
+   "visual": [
+    "Point to the pyramid on the slide.",
+    "Point to the dashed edge: it is hidden.",
+    "Count the edges: 4 at the bottom, 4 up to the top."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "square pyramid"
+     ],
+     "show": [
+      "faces",
+      "edges",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "The slide already draws the pyramid, the tool showed flat shapes, and a line had two actions."
+ },
+ {
+  "id": 5416,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cone",
+      "sphere",
+      "square pyramid",
+      "cylinder"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cone",
+      "sphere",
+      "square pyramid",
+      "cylinder"
+     ],
+     "show": [
+      "faces"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools did not show the 5 slide solids."
+ },
+ {
+  "id": 5417,
+  "set": {
+   "concrete": [
+    "Hold a real cube.",
+    "Put a sticker on each face as you count.",
+    "Run a finger along each edge as you count.",
+    "Put a dot on each vertex as you count."
+   ],
+   "visual": [
+    "Point to the cube on the slide.",
+    "Point to the dashed edges: they are hidden.",
+    "Count the edges: 4, 4, 4 make 12, not 9."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ],
+     "show": [
+      "edges"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "The slide already draws the cube, the tool showed a square, and a line had two actions."
+ },
+ {
+  "id": 5418,
+  "set": {
+   "concrete": [
+    "Hold a real sphere, cube and cylinder.",
+    "Roll each one on the desk.",
+    "Match the round one to its word card."
+   ],
+   "visual": [
+    "Point to the shape on the slide.",
+    "Say its name with the word card."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "The slide has one picture, a line had three actions, and the tool showed a circle."
+ },
+ {
+  "id": 5419,
+  "set": {
+   "concrete": [
+    "Hold a real triangular prism.",
+    "Put a sticker on each face as you count.",
+    "Run a finger along each edge as you count.",
+    "Put a dot on each vertex as you count."
+   ],
+   "visual": [
+    "Point to the prism on the slide.",
+    "Count the faces: 2 triangles and 3 rectangles."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular prism"
+     ],
+     "show": [
+      "faces",
+      "faces2d"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "The slide already draws the prism, the tool showed flat shapes, and a line had two actions."
+ },
+ {
+  "id": 5420,
+  "set": {
+   "visual": [
+    "Point to the cube on the slide: it is 3D.",
+    "Draw one face of the cube beside it.",
+    "Label the face: square, 2D."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the cube, and the label line used bracket asides."
+ },
+ {
+  "id": 5421,
+  "set": {
+   "concrete": [
+    "Hold a real rectangular prism.",
+    "Put a sticker on each face as you count.",
+    "Run a finger along each edge as you count.",
+    "Put a dot on each vertex as you count."
+   ],
+   "visual": [
+    "Point to the prism on the slide.",
+    "Point to the dashed edges: they are hidden.",
+    "Count the edges: on top, on the bottom, then up the sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ],
+     "show": [
+      "faces",
+      "edges",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "The slide already draws the prism, the tool showed flat shapes, and a line had two actions."
+ },
+ {
+  "id": 5422,
+  "set": {
+   "concrete": [
+    "Hold a real cylinder.",
+    "Press each flat end on paper and trace it.",
+    "Count the circles you traced."
+   ],
+   "visual": [
+    "Point to the cylinder on the slide.",
+    "Color the top and bottom circles.",
+    "Count the flat faces."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder"
+     ],
+     "show": [
+      "faces"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, and the tool showed a flat circle."
+ },
+ {
+  "id": 5423,
+  "set": {
+   "concrete": [
+    "Hold a real cone, cylinder and sphere.",
+    "Roll each one and stand it up.",
+    "Find the one with 2 circle faces."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cone",
+      "cylinder",
+      "sphere"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to A, B and C on the slide.",
+    "Find the shape with a circle on top and bottom."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cone",
+      "cylinder",
+      "sphere"
+     ],
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Tools showed the names of the hidden answer, the solids did not match A to C, and a line had three actions."
+ },
+ {
+  "id": 5424,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid",
+      "square pyramid"
+     ],
+     "show": [
+      "faces",
+      "edges",
+      "vertices"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid",
+      "square pyramid"
+     ],
+     "show": [
+      "faces",
+      "edges",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed only the box or flat shapes, not both table solids."
+ },
+ {
+  "id": 5425,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cone",
+      "square pyramid",
+      "sphere",
+      "cuboid"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Look for a curved surface in each picture.",
+    "Circle the shapes with no curved surface."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "cone",
+      "square pyramid",
+      "sphere",
+      "cuboid"
+     ],
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Used the wrong word for circle, and the tools did not show the 5 slide solids."
+ },
+ {
+  "id": 5426,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "square pyramid",
+      "cylinder"
+     ],
+     "show": [
+      "faces",
+      "edges",
+      "vertices"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a cube, a pyramid and a cylinder.",
+    "Cross out a shape when a clue does not fit."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "square pyramid",
+      "cylinder"
+     ],
+     "show": [
+      "faces"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The visual step had no picture to cross out, and the tools showed only the cube."
+ },
+ {
+  "id": 5427,
+  "set": {
+   "concrete": [
+    "Hold a real cone, cylinder and sphere.",
+    "Roll each one and stand it up.",
+    "Find the one with 1 circle face and a point."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cone",
+      "cylinder",
+      "sphere"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to the shape on the slide.",
+    "Point to its circle face and its point."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cone"
+     ],
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Tools named the hidden answer, the slide has one picture, and a line had three actions."
+ },
+ {
+  "id": 5428,
+  "set": {
+   "visual": [
+    "Point to the 25 dh, 5 dh and 1 dh coins on the slide.",
+    "Draw a number line from 20 to 35.",
+    "Jump 5 from 25 to 30, then 1 to 31."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 35,
+     "step": 1,
+     "labels": [
+      20,
+      25,
+      30,
+      35
+     ],
+     "jumps": [
+      [
+       25,
+       30,
+       "+5"
+      ],
+      [
+       30,
+       31,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the coins; point to them instead of drawing them."
+ },
+ {
+  "id": 5429,
+  "set": {
+   "concrete": [
+    "Put a counter on 25 on a hundred chart.",
+    "Move it 5 more each time: 30, 35, 40."
+   ],
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "shade": [
+      25,
+      30,
+      35,
+      40
+     ],
+     "window": [
+      21,
+      40
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 20 to 45 in 5s.",
+    "Jump 5 at a time from 25 to 40."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 45,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       25,
+       30,
+       "+5"
+      ],
+      [
+       30,
+       35,
+       "+5"
+      ],
+      [
+       35,
+       40,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was one vague line, and the tools did not match the steps."
+ },
+ {
+  "id": 5431,
+  "set": {
+   "concrete": [
+    "Build 65 with 6 rods and 5 cubes.",
+    "Take away 4 rods.",
+    "Count: 2 rods and 5 cubes is 25."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 65,
+     "b": 40,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw 6 sticks and 5 dots.",
+    "Cross out 4 sticks.",
+    "Count what is left: 25."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split two-action lines and removed the place value chart the text does not name."
+ },
+ {
+  "id": 5432,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Toys"
+     ],
+     "rows": [
+      "Ali",
+      "Noor"
+     ],
+     "data": [
+      [
+       4
+      ],
+      [
+       6
+      ]
+     ],
+     "corner": "Name"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual step reads the table, but the tool showed a tally."
+ },
+ {
+  "id": 5433,
+  "set": {
+   "concrete": [
+    "Lay a crayon on a ruler with one end on 0.",
+    "Count the inch spaces: 3."
+   ],
+   "visual": [
+    "Point to the crayon on the slide ruler.",
+    "Count the inch spaces from 0: 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 4,
+     "start": 0,
+     "end": 3,
+     "object": "crayon"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Split a two-action line; the slide already shows the crayon on a ruler."
+ },
+ {
+  "id": 5434,
+  "set": {
+   "concrete": [
+    "Lay the marker on a ruler with one end on 0.",
+    "Find the end: it is between 3 and 4.",
+    "It is closer to 4: about 4 inches."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 0,
+     "end": 3.75,
+     "object": "marker"
+    }
+   ],
+   "visual": [
+    "Point to the end of the marker on the slide ruler.",
+    "It is past the middle of 3 and 4.",
+    "It is closer to 4: about 4 inches."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 4,
+     "start": 0,
+     "end": 3.75,
+     "object": "marker",
+     "marks": 2
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Split two-action lines; the slide already shows the marker on a ruler."
+ },
+ {
+  "id": 5435,
+  "set": {
+   "concrete": [
+    "Lay each object on a ruler, one at a time.",
+    "Put one end on 0.",
+    "Read the closest mark. Say: \"The ___ is ___ long.\"",
+    "Write each length in its row of the table."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 7,
+     "start": 0,
+     "end": 6,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split two-action lines; the ruler tool now shows pencil A."
+ },
+ {
+  "id": 5436,
+  "set": {
+   "visual": [
+    "Draw a bar for each row, from the same start.",
+    "Compare the bars: the pencil bar, 6, is longest."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a number in brackets."
+ },
+ {
+  "id": 5437,
+  "set": {
+   "concrete": [
+    "Put a counter on each 9 in a printed copy of the table.",
+    "Count the counters: 3 children."
+   ],
+   "visual": [
+    "Make a tally for 9 inches and 10 inches.",
+    "Count the 9 inches tally: 3."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The card role play and check marks did not match the table and tally tools."
+ },
+ {
+  "id": 5438,
+  "set": {
+   "concrete": [
+    "Lay each object on a ruler, one at a time.",
+    "Put one end on 0.",
+    "Read the closest mark. Say: \"The ___ is ___ long.\"",
+    "Write each length in its row of the table."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split two-action lines."
+ },
+ {
+  "id": 5439,
+  "set": {
+   "visual": [
+    "Draw a bar for each row, from the same start.",
+    "Compare the bars: Ali's bar, 4, is shortest."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a number in brackets."
+ },
+ {
+  "id": 5440,
+  "set": {
+   "concrete": [
+    "Put a counter on each 7 in a printed copy of the table.",
+    "Count the counters: 2 pencils."
+   ],
+   "visual": [
+    "Make a tally for each length: 4, 5 and 7.",
+    "Count the 7 tally: 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "4 in",
+      "5 in",
+      "7 in"
+     ],
+     "counts": [
+      1,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The card role play did not match the table tool, and the tally showed names, not lengths."
+ },
+ {
+  "id": 5441,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      6,
+      4,
+      6,
+      5,
+      6
+     ],
+     "groups": [
+      "4",
+      "5",
+      "6"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "4 in",
+      "5 in",
+      "6 in"
+     ],
+     "counts": [
+      1,
+      1,
+      3
+     ]
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "How many"
+     ],
+     "rows": [
+      "4",
+      "5",
+      "6"
+     ],
+     "data": [
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Length (in)",
+     "answers": [
+      1,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The concrete tool did not show the sorting, and the visual tally had no tool."
+ },
+ {
+  "id": 5442,
+  "set": {
+   "concrete": [
+    "Lay each object on a ruler, one at a time.",
+    "Put one end on 0.",
+    "Read the closest mark. Say: \"The ___ is ___ long.\"",
+    "Write each length in its row of the table."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 5,
+     "start": 0,
+     "end": 4,
+     "object": "straw"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split two-action lines; the ruler tool now shows straw A."
+ },
+ {
+  "id": 5443,
+  "set": {
+   "visual": [
+    "Draw a bar for each row, from the same start.",
+    "Compare the bars: the ribbon bar, 10, is longest."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a number in brackets."
+ },
+ {
+  "id": 5444,
+  "set": {
+   "concrete": [
+    "Lay each object on a ruler, one at a time.",
+    "Put one end on 0.",
+    "Read the closest mark. Say: \"The ___ is ___ long.\"",
+    "Write each length in its row of the table."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 0,
+     "end": 4,
+     "object": "eraser"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split two-action lines; the ruler tool now shows object A."
+ },
+ {
+  "id": 5445,
+  "set": {
+   "concrete": [
+    "Write each length on a sticky note: 24, 25, 24, 24, 23.",
+    "Sort the notes into piles.",
+    "The biggest pile is 24: 3 children."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      24,
+      25,
+      24,
+      24,
+      23
+     ],
+     "groups": [
+      "23",
+      "24",
+      "25"
+     ]
+    }
+   ],
+   "visual": [
+    "Make a tally for 23, 24 and 25.",
+    "The longest tally is 24."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "23 in",
+      "24 in",
+      "25 in"
+     ],
+     "counts": [
+      1,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The sorting step named no material, and the tools did not match the steps."
+ },
+ {
+  "id": 5446,
+  "set": {
+   "concrete": [
+    "Lay each object on a ruler, one at a time.",
+    "Put one end on 0.",
+    "Read the closest mark. Say: \"The ___ is ___ long.\"",
+    "Write each length in its row of the table."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 0,
+     "end": 5,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split two-action lines; the ruler tool now shows pencil A."
+ },
+ {
+  "id": 5447,
+  "set": {
+   "concrete": [
+    "Put a finger on the marker row in a printed copy of the table.",
+    "Slide your finger right to the number.",
+    "Read the length."
+   ],
+   "visual": [
+    "Point to the marker row in the table on the slide.",
+    "Slide your finger right to the length."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Length (in)"
+     ],
+     "rows": [
+      "brush",
+      "marker",
+      "straw"
+     ],
+     "data": [
+      [
+       7
+      ],
+      [
+       "?"
+      ],
+      [
+       6
+      ]
+     ],
+     "corner": "Object",
+     "answers": [
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, and the visual tool showed a tally."
+ },
+ {
+  "id": 5448,
+  "set": {
+   "concrete": [
+    "Write each length on a sticky note: 3, 5, 3, 4, 3.",
+    "Sort the notes into piles: 3, 4 and 5.",
+    "Count each pile."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      3,
+      5,
+      3,
+      4,
+      3
+     ],
+     "groups": [
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   ],
+   "visual": [
+    "Make a tally for 3, 4 and 5.",
+    "Write each total in the table."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "The card gave the hidden counts, and the tally tool showed them."
+ },
+ {
+  "id": 5449,
+  "set": {
+   "concrete": [
+    "Cut a strip 8 inches long for Mariam.",
+    "Cut a strip 6 inches long for Hamad.",
+    "Line up the strips at one end.",
+    "Measure the part that sticks out."
+   ],
+   "concrete_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "items": [
+      {
+       "name": "Mariam",
+       "len": 8,
+       "color": "red"
+      },
+      {
+       "name": "Hamad",
+       "len": 6,
+       "color": "blue"
+      }
+     ],
+     "aligned": true
+    }
+   ],
+   "visual": [
+    "Draw 2 bars from the same start: 8 and 6.",
+    "Mark the gap between the ends."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Mariam",
+       "value": 8
+      },
+      {
+       "label": "Hamad",
+       "value": 6
+      }
+     ],
+     "diff": "?",
+     "unit": "inches",
+     "answer": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, and the tools did not match the strips and bars."
+ },
+ {
+  "id": 5450,
+  "set": {
+   "concrete": [
+    "Cut a strip 7 inches long for the pencil.",
+    "Cut a strip 4 inches long for the crayon.",
+    "Line up the strips at one end.",
+    "Measure the gap."
+   ],
+   "concrete_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "items": [
+      {
+       "name": "pencil",
+       "len": 7,
+       "color": "red"
+      },
+      {
+       "name": "crayon",
+       "len": 4,
+       "color": "blue"
+      }
+     ],
+     "aligned": true
+    }
+   ],
+   "visual": [
+    "Draw 2 bars from the same start: 7 and 4.",
+    "Mark the gap between the ends."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "pencil",
+       "value": 7
+      },
+      {
+       "label": "crayon",
+       "value": 4
+      }
+     ],
+     "diff": "?",
+     "unit": "inches",
+     "answer": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, and the tools did not match the strips and bars."
+ },
+ {
+  "id": 5451,
+  "set": {
+   "concrete": [
+    "Cut a paper strip for each length in the table.",
+    "Line up the strips at one end.",
+    "Find the shortest strip."
+   ],
+   "visual": [
+    "Draw a bar for each row, from the same start.",
+    "Find the shortest bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "The card gave the hidden answer and used a number in brackets."
+ },
+ {
+  "id": 5452,
+  "set": {
+   "visual": [
+    "Draw 4 circles with 5 dots in each."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Drawn groups are now called circles."
+ },
+ {
+  "id": 5453,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 30.",
+    "Jump in 5s from 0 to 30.",
+    "Count the jumps: 6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual line had no action; made it a drawn number line."
+ },
+ {
+  "id": 5454,
+  "set": {
+   "visual": [
+    "Draw 10 sticks.",
+    "Count in 10s to 100."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "id": 5455,
+  "set": {
+   "visual": [
+    "Put a finger on 56 on a hundred square.",
+    "Move down 3 rows: 66, 76, 86."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual line had no action."
+ },
+ {
+  "id": 5456,
+  "set": {
+   "visual": [
+    "Draw 6 sticks.",
+    "Write 10, 20, 30, 40, 50, 60 under them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "id": 5457,
+  "set": {
+   "visual": [
+    "Draw 4 circles with 3 dots in each."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Drawn groups are now called circles."
+ },
+ {
+  "id": 5459,
+  "set": {
+   "visual": [
+    "Point to the 3 circles on the slide.",
+    "Count the 2 red cubes in each: 6 ones."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows 3 plates of 2 cubes; point to them."
+ },
+ {
+  "id": 5460,
+  "set": {
+   "concrete": [
+    "Put 2 cubes on each of 3 plates: 6 ones.",
+    "Swap every cube for a ten rod.",
+    "Count the rods: 6 tens = 60."
+   ],
+   "visual": [
+    "Point to the 3 circles on the slide.",
+    "Point to the 2 rods in each circle.",
+    "Count in tens: 6 tens is 60."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The slide already shows 3 plates of 2 rods; point to them, and split a two-action line."
+ },
+ {
+  "id": 5462,
+  "set": {
+   "concrete": [
+    "Put 3 cubes on each of 4 plates: 12 ones.",
+    "Swap every cube for a ten rod.",
+    "Count the rods: 12 tens = 120."
+   ],
+   "visual": [
+    "Point to the 4 circles on the slide.",
+    "Point to the 3 rods in each circle.",
+    "Count in tens: 12 tens is 120."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The slide already shows 4 plates of 3 rods; point to them, and split a two-action line."
+ },
+ {
+  "id": 5464,
+  "set": {
+   "concrete": [
+    "Put 2 ten rods on each of 3 plates.",
+    "Count the rods: 6 tens.",
+    "6 tens is 60, not 6."
+   ],
+   "visual": [
+    "Draw 3 circles with 2 sticks in each.",
+    "Count in 10s: 60."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a two-action line."
+ },
+ {
+  "id": 5465,
+  "set": {
+   "concrete": [
+    "Put 4 cubes on each of 2 plates: 8 ones.",
+    "Swap every cube for a ten rod.",
+    "Count the rods: 8 tens = 80."
+   ],
+   "visual": [
+    "Point to the 2 circles on the slide.",
+    "Point to the 4 rods in each circle.",
+    "Count in tens: 8 tens is 80."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The slide already shows 2 plates of 4 rods; point to them, and split a two-action line."
+ },
+ {
+  "id": 5466,
+  "set": {
+   "concrete": [
+    "Put 2 cubes on each of 5 plates: 10 ones.",
+    "Swap every cube for a ten rod.",
+    "Count the rods: 10 tens = 100."
+   ],
+   "visual": [
+    "Draw 5 circles with 2 sticks (tens) in each.",
+    "Count in tens: 10 tens.",
+    "Write 5 × 20 = 100."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Split a two-action line and called the drawn groups circles."
+ },
+ {
+  "id": 5468,
+  "set": {
+   "concrete": [
+    "Put 3 cubes on each of 6 plates: 18 ones.",
+    "Swap every cube for a ten rod.",
+    "Count the rods: 18 tens = 180."
+   ],
+   "visual": [
+    "Draw 6 circles with 3 sticks (tens) in each.",
+    "Count in tens: 18 tens.",
+    "Write 6 × 30 = 180."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Split a two-action line and called the drawn groups circles."
+ },
+ {
+  "id": 5469,
+  "set": {
+   "visual": [
+    "Draw 4 circles with 9 sticks in each: 36 tens is 360.",
+    "Draw a bar of 12 tens in 4 equal parts: 3 tens is 30.",
+    "Draw 6 circles of 3 sticks and 3 circles of 6 sticks: 18 tens each."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual step was only writing, not a picture."
+ },
+ {
+  "id": 5470,
+  "set": {
+   "concrete": [
+    "Put 2 cubes on each of 4 plates.",
+    "Count the cubes.",
+    "Swap every cube for a ten rod.",
+    "Count the rods in tens."
+   ],
+   "visual": [
+    "Draw 4 circles with 2 sticks (tens) in each.",
+    "Count the sticks in tens."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "The Exit card gave the hidden answers, a line had two actions, and drawn groups are now called circles."
+ },
+ {
+  "id": 5471,
+  "set": {
+   "concrete": [
+    "Count out 12 ten rods: 120.",
+    "Share them onto 3 plates.",
+    "Count the rods on 1 plate in tens."
+   ],
+   "visual": [
+    "Draw a bar of 12 tens split into 3 equal parts.",
+    "Count the tens in 1 part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The Exit card gave the hidden answer."
+ },
+ {
+  "id": 5472,
+  "set": {
+   "concrete": [
+    "Put 8 ten rods on each of 4 plates.",
+    "Count the rods in tens."
+   ],
+   "visual": [
+    "Draw 4 circles with 8 sticks in each.",
+    "Count the sticks in tens."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "The card gave the hidden answer, and drawn groups are now called circles."
+ },
+ {
+  "id": 5473,
+  "set": {
+   "concrete": [
+    "Make 210 with 21 ten rods.",
+    "Share them onto 3 plates.",
+    "Make 240 with 24 ten rods.",
+    "Share them onto 6 plates."
+   ],
+   "visual": [
+    "Draw a bar of 21 tens in 3 equal parts.",
+    "Draw a bar of 24 tens in 6 equal parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "The card gave the hidden answers, and lines had two actions."
+ },
+ {
+  "id": 5474,
+  "set": {
+   "concrete": [
+    "Put 3 play ten-riyal bills in each of 4 boxes.",
+    "Count all the bills in tens.",
+    "Count on in tens from the cost to 200 riyals."
+   ],
+   "visual": [
+    "Draw a bar of 4 equal parts.",
+    "Write 30 in each part.",
+    "Draw a bar of 200 split into the cost and a ? part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "steps"
+  ],
+  "why": "The card gave the hidden answer, said notes, and used brackets."
+ },
+ {
+  "id": 5476,
+  "set": {
+   "concrete": [
+    "Make 4 pairs of cubes.",
+    "Count the pairs in 2s: 2, 4, 6, 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 2
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 10.",
+    "Jump 2 each time: 2, 4, 6, 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       2,
+       "+2"
+      ],
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The pairs step had no number, and the tool showed 2 towers, not pairs."
+ },
+ {
+  "id": 5477,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 15,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 10 to 15.",
+    "Jump back 5 from 15 to 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 15,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       15,
+       10,
+       "−5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Removed the bundles tool the text does not name, and the number line now runs 10 to 15 as the step says."
+ },
+ {
+  "id": 5478,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 5 cubes.",
+    "Count in 5s: 5, 10, 15, 20."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 5
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 25.",
+    "Jump 5 each time: 5, 10, 15, 20."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 25,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was one line with no real material, and both tools did not match the steps."
+ },
+ {
+  "id": 5479,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 70,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 40 to 70.",
+    "Jump 10 at a time: 50, 60, 70."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 70,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       40,
+       50,
+       "+10"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ],
+      [
+       60,
+       70,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools did not match the rods and the drawn number line; split a two-action line."
+ },
+ {
+  "id": 5480,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the 10 cubes on the slide.",
+    "Circle them: 1 ten."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Used the wrong word for circle; the slide already shows the 10 cubes, and the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5481,
+  "set": {
+   "concrete": [
+    "Build 14: 1 rod and 4 cubes.",
+    "Touch the rod: 10.",
+    "Count on the cubes: 11, 12, 13, 14."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 14,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 1 line and 4 dots.",
+    "Write 1 in the tens and 4 in the ones: 14."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Fixed \"1 rods\" and \"1 lines\", and the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5482,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 23,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the place value chart tool: the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5483,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 42,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the place value chart tool: the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5484,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 35,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the place value chart tool: the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5485,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 32,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the place value chart tool: the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5487,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 43,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the place value chart tool: the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5488,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 56,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the place value chart tool: the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5489,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 37,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the place value chart tool: the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5486,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 41,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 4 lines and 1 dot.",
+    "Cross out 1 line.",
+    "Draw 10 more dots: 3 lines and 11 dots."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Removed the place value chart tool and split a two-action line."
+ },
+ {
+  "id": 5490,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 64,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the 6 lines on the slide.",
+    "Point to the 4 dots.",
+    "Write 6 in the tens and 4 in the ones: 64."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "The slide already shows the lines and dots; point to them. Removed the place value chart tool."
+ },
+ {
+  "id": 5491,
+  "set": {
+   "concrete": [
+    "Build 52 with rods and cubes.",
+    "Count the rods.",
+    "Count the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 52,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a line for each rod.",
+    "Draw a dot for each cube."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The Exit card gave the hidden tens and ones, and the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5492,
+  "set": {
+   "concrete": [
+    "Build 6 rods and 7 cubes.",
+    "Count the rods in 10s.",
+    "Count on the cubes in 1s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 67,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 6 lines and 7 dots.",
+    "Count the lines in 10s.",
+    "Count on the dots in 1s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The Exit card gave the hidden number, and the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5493,
+  "set": {
+   "concrete": [
+    "Build 50 with rods and cubes.",
+    "Count the rods.",
+    "Count the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a line for each rod.",
+    "Draw a dot for each cube."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The card gave the hidden tens and ones, and the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5494,
+  "set": {
+   "concrete": [
+    "Build 47 with 4 rods and 7 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Count the rods and the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 47,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 4 lines and 7 dots.",
+    "Cross out 1 line.",
+    "Draw 10 more dots.",
+    "Count the lines and the dots."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, a line had two actions, and the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5495,
+  "set": {
+   "concrete": [
+    "Build 8 rods and 5 cubes.",
+    "Count the rods in 10s.",
+    "Count on the cubes in 1s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 85,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 8 lines and 5 dots.",
+    "Count the lines in 10s.",
+    "Count on the dots in 1s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, and the place value chart tool showed counters, not the rods and cubes the step names."
+ },
+ {
+  "id": 5496,
+  "set": {
+   "concrete": [
+    "Lay 10 rods side by side.",
+    "Lay a hundred flat next to them.",
+    "Compare the sizes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 100,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to each rod on the slide.",
+    "Count the rods in 10s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer; the slide already shows the 10 rods."
+ },
+ {
+  "id": 5497,
+  "set": {
+   "concrete": [
+    "Write 7, 0 and 2 on 3 cards.",
+    "Put 1 card in the tens and 1 card in the ones of a T and O chart.",
+    "Do not put 0 in the tens.",
+    "Swap cards to make the smallest number."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a T and O chart.",
+    "Write each number you make in it."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "The card and tools gave the hidden answer 20."
+ },
+ {
+  "id": 5498,
+  "set": {
+   "concrete": [
+    "Lay 4 rods.",
+    "Lay 3 more rods.",
+    "Count in 10s: 40, 50, 60, 70."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "b": 30,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was one line with two actions, and the bundles tool was not named."
+ },
+ {
+  "id": 5499,
+  "set": {
+   "concrete": [
+    "Lay 3 straws on the desk.",
+    "Join the ends to make a triangle.",
+    "Count the sides: 3."
+   ],
+   "visual": [
+    "Point to the circle, the square and the triangle on the slide.",
+    "Touch each side of the triangle: 3 sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "square",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Concrete was one line; the slide shows a circle, a square and a triangle, not the tool shapes."
+ },
+ {
+  "id": 5500,
+  "set": {
+   "visual": [
+    "Point to the 50 dh, 10 dh, 10 dh and 5 dh coins on the slide.",
+    "Draw a number line from 50 to 80.",
+    "Jump 10, 10, then 5: 60, 70, 75."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 80,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       50,
+       60,
+       "+10"
+      ],
+      [
+       60,
+       70,
+       "+10"
+      ],
+      [
+       70,
+       75,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the coins; point to them instead of drawing them."
+ },
+ {
+  "id": 5501,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "items": [
+      {
+       "name": "pencil",
+       "len": 14,
+       "color": "red"
+      },
+      {
+       "name": "crayon",
+       "len": 9,
+       "color": "blue"
+      }
+     ],
+     "aligned": true
+    }
+   ],
+   "visual": [
+    "Point to the 14 bar and the 9 bar on the slide.",
+    "Point to the gap marked ?.",
+    "Count on from 9 to 14: 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "crayon",
+       "value": 9
+      },
+      {
+       "label": "pencil",
+       "value": 14
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 5
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the 2 bars; point to them, and match the tools to strips and bars."
+ },
+ {
+  "id": 5502,
+  "set": {
+   "concrete": [
+    "Lay out 6 ten rods. They are the 6 boxes.",
+    "Count the rods in 10s: 10, 20, 30, 40, 50, 60."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 60,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 6 sticks.",
+    "Write 10, 20, 30, 40, 50, 60 under them."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was one line with no material laid out, and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5503,
+  "set": {
+   "concrete": [
+    "Lay out 4 hundred flats.",
+    "Count the flats in 100s: 100, 200, 300, 400."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 400,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to each flat on the slide.",
+    "Count in 100s: 100, 200, 300, 400."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 400,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Concrete was one line; the slide already shows the flats, and the tools showed counters."
+ },
+ {
+  "id": 5504,
+  "set": {
+   "concrete": [
+    "Lay 10 rods side by side.",
+    "Put them on a hundred flat.",
+    "They cover it exactly: 10 tens is 100."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 100,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was one line with two sentences, and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5505,
+  "set": {
+   "concrete": [
+    "Build 548 with base 10: 5 flats, 4 rods, 8 cubes.",
+    "Count the flats in 100s.",
+    "Count on the rods in 10s.",
+    "Count on the cubes in 1s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 548,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw squares, sticks and dots in the columns.",
+    "Write the digits: 548."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Split a two-action line and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5506,
+  "set": {
+   "concrete": [
+    "Sort the mixed-up pieces into flats, rods and cubes.",
+    "Count the flats in 100s.",
+    "Count on the rods in 10s.",
+    "Count on the cubes in 1s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 316,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw squares, sticks and dots in the columns.",
+    "Write the digits: 316."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "wording"
+  ],
+  "why": "Fixed \"1 tens\", split a two-action line and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5507,
+  "set": {
+   "concrete": [
+    "Build 362 with base 10: 3 flats, 6 rods, 2 cubes.",
+    "Count the flats in 100s.",
+    "Count on the rods in 10s.",
+    "Count on the cubes in 1s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 362,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Write 3, 6 and 2 in the columns."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Split a two-action line and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5508,
+  "set": {
+   "concrete": [
+    "Put 6 counters of 100 on a place value chart. They are the boxes.",
+    "Put no counters of 10.",
+    "Put 5 counters of 1: 605."
+   ],
+   "visual": [
+    "Draw an H T O chart.",
+    "Write 6, 0 and 5 in the columns."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 605
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was one line with many actions, and the visual tool showed a part-whole model, not H T O."
+ },
+ {
+  "id": 5509,
+  "set": {
+   "concrete": [
+    "Lay out place value counters like the slide boxes.",
+    "Move 3 counters of 100 to one side.",
+    "Move 4 counters of 10 and 2 counters of 1 next to them.",
+    "Count: 300, 340, 342."
+   ],
+   "visual": [
+    "Point to the boxes of 100, 10 and 1 on the slide.",
+    "Circle 3 boxes of 100.",
+    "Circle 4 boxes of 10 and 2 single crayons."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 342
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "The steps did not use the slide's 5, 6 and 5 boxes to circle from, and the visual tool did not match."
+ },
+ {
+  "id": 5510,
+  "set": {
+   "concrete": [
+    "Build 214 with 2 flats, 1 rod and 4 cubes: the pieces you see.",
+    "Add flats, rods and cubes until you have 327.",
+    "Count the pieces you added: 113."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 214,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split a two-action line and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5511,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 275,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the parts 200, 70 and 5 on the slide.",
+    "Write the whole in the top circle: 275."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the part-whole model, and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5512,
+  "set": {
+   "concrete": [
+    "Build 431 with base 10: 4 flats, 3 rods, 1 cube.",
+    "Count the flats in 100s.",
+    "Count on the rods in 10s.",
+    "Count on the cubes in 1s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 431,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw squares, sticks and dots in the columns.",
+    "Write the digits: 431."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "wording"
+  ],
+  "why": "Fixed \"1 cubes\" and \"1 ones\", split a two-action line and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5513,
+  "set": {
+   "concrete": [
+    "Sort the mixed-up pieces into flats, rods and cubes.",
+    "Count the flats in 100s.",
+    "Count on the rods in 10s.",
+    "Count on the cubes in 1s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 529,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw squares, sticks and dots in the columns.",
+    "Write the digits: 529."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Split a two-action line and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5514,
+  "set": {
+   "concrete": [
+    "Put 2 counters of 100 on a place value chart. They are the boxes.",
+    "Put 7 counters of 10. They are the bags.",
+    "Put no counters of 1: 270."
+   ],
+   "visual": [
+    "Draw an H T O chart.",
+    "Write 2, 7 and 0 in the columns."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 270
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Lines had two actions, and the visual tool showed a part-whole model, not H T O."
+ },
+ {
+  "id": 5515,
+  "set": {
+   "concrete": [
+    "Build the number with flats, rods and cubes like the slide.",
+    "Count the flats in 100s.",
+    "Count on the rods in 10s.",
+    "Count on the cubes in 1s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 258,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw squares, sticks and dots in the columns.",
+    "Write a digit under each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 258,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "The Exit card gave the hidden answer 258, and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5516,
+  "set": {
+   "concrete": [
+    "Build 500, 20 and 7 with flats, rods and cubes.",
+    "Push them together.",
+    "Count the flats, rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 527,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the parts 500, 20 and 7 on the slide.",
+    "Write the whole in the top circle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, the slide already shows the model, and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5517,
+  "set": {
+   "concrete": [
+    "Build 540 with flats, rods and cubes.",
+    "Put each piece in its column on a place value mat."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 540,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a square for each flat in the Hundreds column.",
+    "Draw a stick for each rod in the Tens column.",
+    "Draw a dot for each cube in the Ones column."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 540,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, and the tools showed counters, not base 10."
+ },
+ {
+  "id": 5518,
+  "set": {
+   "concrete": [
+    "Build 351 with 3 flats, 5 rods and 1 cube: the pieces you see.",
+    "Add pieces until you have 573.",
+    "Count the pieces you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 351,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer 222, and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5519,
+  "set": {
+   "concrete": [
+    "Build Dana's number: 2 flats, 2 rods, 2 cubes.",
+    "Build Aisha's number: 1 flat, 12 rods, 2 cubes.",
+    "Exchange 10 of Aisha's rods for 1 flat.",
+    "Compare the two builds."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 222,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to Dana's pieces and Aisha's pieces on the slide.",
+    "Circle 10 of Aisha's rods."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, and the visual tool showed only 222 counters."
+ },
+ {
+  "id": 5520,
+  "set": {
+   "concrete": [
+    "Build 540 with flats and rods.",
+    "Take away 5 flats.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 540,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to 540 and 500 on the slide.",
+    "Write the missing part in the empty circle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, the slide already shows the model, and removed the place value chart tool the step does not name."
+ },
+ {
+  "id": 5521,
+  "set": {
+   "concrete": [
+    "Build 307 with flats, rods and cubes.",
+    "Put each piece in its column on a place value mat."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 307,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a square for each flat in the Hundreds column.",
+    "Draw a stick for each rod in the Tens column.",
+    "Draw a dot for each cube in the Ones column."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 307,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer, and the visual tool showed counters, not base 10."
+ },
+ {
+  "id": 5522,
+  "set": {
+   "concrete": [
+    "Make 6 groups of 5 cubes.",
+    "Count in 5s: 5, 10, 15, 20, 25, 30."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The step built towers but the tool shows equal groups."
+ },
+ {
+  "id": 5523,
+  "set": {
+   "concrete": [
+    "Stand up and face the board. The board is N.",
+    "Make a quarter turn clockwise.",
+    "Say the side you face now: E."
+   ],
+   "visual": [
+    "Point to the arrow on N on the slide.",
+    "Trace the orange turn arrow clockwise.",
+    "A quarter turn ends on E."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "around": [
+      "N",
+      "E",
+      "S",
+      "W"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Removed a bracket aside and a question; the slide already shows the turn arrow."
+ },
+ {
+  "id": 5524,
+  "set": {
+   "concrete": [
+    "Build 54 with 5 rods and 4 cubes.",
+    "Take away 2 rods and 3 cubes.",
+    "Count what is left: 31."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 54,
+     "b": 23,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw 5 sticks and 4 dots.",
+    "Cross out 2 sticks and 3 dots.",
+    "Count what is left: 31."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Removed the place value chart tool and split a two-action line."
+ },
+ {
+  "id": 5525,
+  "set": {
+   "concrete": [
+    "Build 36 and 42 with rods and cubes.",
+    "Push the cubes together, then the rods.",
+    "Count: 7 rods and 8 cubes is 78."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 36,
+     "b": 42,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 3 sticks and 6 dots for 36.",
+    "Draw 4 sticks and 2 dots for 42.",
+    "Count the sticks and dots: 78."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Removed the place value chart tool and made the visual step clear."
+ },
+ {
+  "id": 5526,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The step draws a circle in quarters, but the tool showed a bar."
+ },
+ {
+  "id": 5527,
+  "set": {
+   "visual": [
+    "Point to the rectangle on the slide.",
+    "Touch each corner as you count: 1, 2, 3, 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "rectangle",
+     "show": [
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the rectangle; point to it, and drop the unnamed geoboard."
+ },
+ {
+  "id": 5528,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The step draws a circle in quarters, but the tool showed a bar."
+ },
+ {
+  "id": 5529,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half, then in half again: a right-angle checker.",
+    "Put its corner on the angle's corner.",
+    "Line up 1 side of the checker with 1 line.",
+    "The other side fits exactly: a right angle."
+   ],
+   "visual_tool": [
+    {
+     "k": "angle",
+     "deg": 90,
+     "hideDeg": true
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "tool"
+  ],
+  "why": "Removed a question, split a two-action line, and the visual tool showed turns, not the checker."
+ },
+ {
+  "id": 5530,
+  "set": {
+   "concrete": [
+    "Stand up.",
+    "Make a quarter turn: 1 right angle.",
+    "Make 4 quarter turns: a full turn.",
+    "Count: 4 right angles."
+   ],
+   "visual": [
+    "Draw a circle in 4 quarters.",
+    "Each quarter is 1 right angle."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 4
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split two-action lines, and the tool showed a bar, not a circle in quarters."
+ },
+ {
+  "id": 5531,
+  "set": {
+   "visual": [
+    "Point to each corner of the rectangle on the slide.",
+    "Mark each square corner with the square symbol.",
+    "Count the symbols: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "rectangle",
+     "show": [
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the rectangle; point to it, and drop the unnamed geoboard."
+ },
+ {
+  "id": 5532,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "angle",
+     "deg": 90,
+     "hideDeg": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The concrete step uses a checker, but the tool showed turns."
+ },
+ {
+  "id": 5533,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each corner of the house shape on the slide.",
+    "Mark each square corner with the square symbol.",
+    "Count the symbols: 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        2
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the house shape, and the tools showed a regular pentagon."
+ },
+ {
+  "id": 5534,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half, then in half again: a right-angle checker.",
+    "Put its corner on the angle's corner.",
+    "Line up 1 side of the checker with 1 line.",
+    "The other side does not reach: it is smaller."
+   ],
+   "visual_tool": [
+    {
+     "k": "angle",
+     "deg": 50,
+     "hideDeg": true
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "tool"
+  ],
+  "why": "Removed a question, split a two-action line, and the visual tool showed turns."
+ },
+ {
+  "id": 5535,
+  "set": {
+   "visual": [
+    "Point to each corner of the square on the slide.",
+    "Mark each square corner with the square symbol.",
+    "Count the symbols: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "square",
+     "show": [
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the square; point to it, and drop the unnamed geoboard."
+ },
+ {
+  "id": 5536,
+  "set": {
+   "concrete": [
+    "Lay 2 straws along grid lines to make a square corner.",
+    "Add straws to make 2 square corners at the bottom.",
+    "Join the top with 2 slanted straws.",
+    "Test each corner with the checker."
+   ],
+   "concrete_tool": [
+    {
+     "k": "grid",
+     "cols": 10,
+     "rows": 6
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split a two-action line and removed the geoboard the text does not name."
+ },
+ {
+  "id": 5537,
+  "set": {
+   "concrete": [
+    "Stand up.",
+    "Make a quarter turn.",
+    "Make 4 quarter turns.",
+    "Count the quarter turns each time."
+   ],
+   "visual": [
+    "Draw a circle in 4 quarters.",
+    "Shade 1 quarter for each quarter turn."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split a two-action line, and the tool showed a bar, not a circle in quarters."
+ },
+ {
+  "id": 5538,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "angle",
+     "deg": 90,
+     "hideDeg": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The concrete step uses a checker, but the tool showed turns."
+ },
+ {
+  "id": 5539,
+  "set": {
+   "concrete": [
+    "Hold a card triangle.",
+    "Test each corner with the right-angle checker.",
+    "Put a sticker on each corner that fits."
+   ],
+   "visual": [
+    "Point to each corner of the triangle on the slide.",
+    "Mark each square corner with the square symbol.",
+    "Count the symbols."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The card gave the hidden answer, and the slide already shows the triangle."
+ },
+ {
+  "id": 5540,
+  "set": {
+   "concrete": [
+    "Make a quarter turn with your body.",
+    "Make a half turn with your body.",
+    "Turn a right-angle checker and lay it on a square corner again."
+   ],
+   "visual": [
+    "Draw a circle in quarters.",
+    "Shade 1 quarter.",
+    "Shade 1 more quarter: a half turn."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 2
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "tool"
+  ],
+  "why": "Removed a question, split two-action lines, and the tool showed a bar."
+ },
+ {
+  "id": 5541,
+  "set": {
+   "concrete": [
+    "Stand up and face the board.",
+    "Make a quarter turn.",
+    "Then make a half turn.",
+    "Count the quarter turns on your fingers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "The card gave the hidden answer in an unclear step, and the tools showed the answer."
+ }
+]

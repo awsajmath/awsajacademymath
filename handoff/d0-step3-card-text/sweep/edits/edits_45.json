@@ -1,0 +1,3887 @@
+[
+ {
+  "id": 6560,
+  "set": {
+   "concrete": [
+    "Turn the minute hand of a real clock one full turn.",
+    "Count in 5s at each number: 60."
+   ],
+   "visual": [
+    "Draw a clock face.",
+    "Write the minutes in 5s by each number.",
+    "The last one is 60."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Plain US wording, one action a line, no ellipsis."
+ },
+ {
+  "id": 6561,
+  "set": {
+   "visual": [
+    "Draw 2 bars the same length: 9 parts and 5 parts.",
+    "Shade 2 parts of each bar.",
+    "Circle the bar with the longer shaded part."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 9,
+     "shaded": 2
+    },
+    {
+     "k": "fractionbar",
+     "den": 5,
+     "shaded": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool showed one bar for a two-bar step; no question in the step."
+ },
+ {
+  "id": 6562,
+  "set": {
+   "concrete": [
+    "Build 151 and 426 with base 10 flats, rods and cubes.",
+    "Join the cubes: 7 cubes.",
+    "Join the rods: 7 rods.",
+    "Join the flats and read the total: 577."
+   ],
+   "visual": [
+    "Draw dots for 151 and 426 on an H T O chart.",
+    "Count the dots in each column.",
+    "Read: 577."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 151
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 426
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "151 + 426 has no exchange; Ring wording; tool loaded the answer only."
+ },
+ {
+  "id": 6563,
+  "set": {
+   "concrete": [
+    "Take a hundred flat.",
+    "Lay ten rods on it until it is covered.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw tens side by side until they make 1 hundred square.",
+    "Count the tens."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Check slide: steps gave the answer 10; Ring wording."
+ },
+ {
+  "id": 6564,
+  "set": {
+   "concrete": [
+    "Count out 16 ten rods.",
+    "Exchange 10 of them for 1 hundred flat.",
+    "Count the flats and the rods."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 16
+    }
+   ],
+   "visual": [
+    "Draw 16 dots in the tens column.",
+    "Circle 10 dots.",
+    "Draw 1 dot in the hundreds for the circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Check slide: steps and tools gave the answer; Ring wording."
+ },
+ {
+  "id": 6565,
+  "set": {
+   "concrete": [
+    "Build 345 and 437 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 345,
+     "b": 437,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 345 and 437 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 345
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 437
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6573,
+  "set": {
+   "concrete": [
+    "Build 457 and 365 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 457,
+     "b": 365,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 457 and 365 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 457
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 365
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6574,
+  "set": {
+   "concrete": [
+    "Build 679 and 248 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 679,
+     "b": 248,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 679 and 248 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 679
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 248
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6575,
+  "set": {
+   "concrete": [
+    "Build 586 and 245 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 586,
+     "b": 245,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 586 and 245 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 586
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 245
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6576,
+  "set": {
+   "concrete": [
+    "Build 658 and 247 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 658,
+     "b": 247,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 658 and 247 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 658
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 247
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6578,
+  "set": {
+   "concrete": [
+    "Build 268 and 457 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 268,
+     "b": 457,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 268 and 457 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 268
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 457
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6566,
+  "set": {
+   "concrete": [
+    "Build 348 and 275 with place value counters.",
+    "Exchange 10 ones counters for 1 ten counter.",
+    "Exchange 10 tens counters for 1 hundred counter.",
+    "Read the total: 623."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 348
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 275
+    }
+   ],
+   "visual": [
+    "Point to the 13 red ones counters on the chart.",
+    "Circle 10 of them and draw 1 more ten counter.",
+    "Circle 10 yellow tens counters and draw 1 more hundred counter.",
+    "Count each column: 623."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 348
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 275
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the counters, so point to them; tool held one number; Ring wording."
+ },
+ {
+  "id": 6567,
+  "set": {
+   "concrete": [
+    "Build 735 and 86 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 11 cubes for 1 rod.",
+    "Exchange 10 of the 12 rods for 1 flat.",
+    "Read the total: 821."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 735,
+     "b": 86,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 735 and 86 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column: 821."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 735
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 86
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6568,
+  "set": {
+   "concrete": [
+    "Build 357 and 465 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 12 cubes for 1 rod.",
+    "Exchange 10 of the 12 rods for 1 flat.",
+    "Read the total: 822."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 357,
+     "b": 465,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 357 and 465 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column: 822."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 357
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 465
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6569,
+  "set": {
+   "concrete": [
+    "Build 345 and 57 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 12 cubes for 1 rod.",
+    "Exchange the 10 rods for 1 flat.",
+    "Read the total: 402."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 345,
+     "b": 57,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 345 and 57 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column: 402."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 345
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 57
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6570,
+  "set": {
+   "concrete": [
+    "Build 248 and 376 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 14 cubes for 1 rod.",
+    "Exchange 10 of the 12 rods for 1 flat.",
+    "Read the total: 624."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 248,
+     "b": 376,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 248 and 376 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column: 624."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 248
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 376
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6571,
+  "set": {
+   "concrete": [
+    "Build 567 and 345 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 12 cubes for 1 rod.",
+    "Exchange 10 of the 11 rods for 1 flat.",
+    "Read the total: 912."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 567,
+     "b": 345,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 567 and 345 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column: 912."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 567
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 345
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6572,
+  "set": {
+   "concrete": [
+    "Build 368 and 456 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 14 cubes for 1 rod.",
+    "Exchange 10 of the 12 rods for 1 flat.",
+    "Read the total: 824."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 368,
+     "b": 456,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 368 and 456 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column: 824."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 368
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 456
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6577,
+  "set": {
+   "concrete": [
+    "Build 285 with base 10 flats, rods and cubes. They are the books.",
+    "Add 346 for May. Exchange 10 for 1 when you can.",
+    "Add 268 for June. Exchange 10 for 1 when you can.",
+    "Read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 285,
+     "b": 346,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      285,
+      346,
+      268
+     ],
+     "answer": 899
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "You Do gave 631 and 899; 3-digit numbers need base 10 blocks; bar tool missed June."
+ },
+ {
+  "id": 6579,
+  "set": {
+   "concrete": [
+    "Build 234 and 345 with base 10 flats, rods and cubes.",
+    "Join each column and count the exchanges you make.",
+    "Do the same for the other 3 sums.",
+    "Circle the sum with 2 exchanges."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 234,
+     "b": 345,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 234 and 345 on an H T O chart.",
+    "Circle each group of 10 dots in a column.",
+    "Do the same for the other 3 sums.",
+    "Circle the sum with 2 exchanges."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 234
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 345
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Card built the answer sum on a question slide; base 10 blocks for 3 digits; Ring wording."
+ },
+ {
+  "id": 6580,
+  "set": {
+   "concrete": [
+    "Build 476 and 259 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and compare the total with 735."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 476,
+     "b": 259,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 476 and 259 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Compare your total with 735."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 476
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 259
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6581,
+  "set": {
+   "concrete": [
+    "Build 146 with base 10 flats, rods and cubes.",
+    "Add 7 rods and 8 cubes, then make the exchanges.",
+    "Add flats one at a time until the total is 324.",
+    "Count the flats you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 146,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Tools showed the missing digit; 3-digit numbers need base 10 blocks."
+ },
+ {
+  "id": 6582,
+  "set": {
+   "concrete": [
+    "Build 294 and 528 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Count the exchanges you made."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 294,
+     "b": 528,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 294 and 528 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the circles you drew."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 294
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 528
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the exchanges and total; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6583,
+  "set": {
+   "concrete": [
+    "Take a printed array: 8 rows of 7 dots.",
+    "Count in 7s, one row at a time: 56."
+   ],
+   "visual": [
+    "Draw an 8 by 7 array of dots.",
+    "Count row by row."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "56 loose counters is too many; use a printed array; 'an 8'."
+ },
+ {
+  "id": 6584,
+  "set": {
+   "concrete": [
+    "Lay out the QR 1 bill and the coins.",
+    "Count on from 50: 75, 80 dh."
+   ],
+   "visual": [
+    "Point to the QR 1 bill.",
+    "Point to each coin: 50, 25, 5.",
+    "Say the running total at each coin: 50, 75, 80 dh."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1
+     ],
+     "coins": [
+      50,
+      25,
+      5
+     ],
+     "grade": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the money, so point to it; bills not notes; number line tool did not match."
+ },
+ {
+  "id": 6585,
+  "set": {
+   "visual": [
+    "Draw 2 bars the same length: 5 parts and 8 parts.",
+    "Shade 3 parts of each bar.",
+    "Circle the bar with the longer shaded part."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 5,
+     "shaded": 3
+    },
+    {
+     "k": "fractionbar",
+     "den": 8,
+     "shaded": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool showed one bar for a two-bar step; no question in the step."
+ },
+ {
+  "id": 6586,
+  "set": {
+   "concrete": [
+    "Build 682 with base 10 flats, rods and cubes.",
+    "Point to the 6 flats: 600."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 682,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 682 as dots on an H T O chart.",
+    "Circle the 6 dots in the hundreds.",
+    "Say their value: 600."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "3-digit number needs base 10 blocks; visual was writing, not a picture."
+ },
+ {
+  "id": 6587,
+  "set": {
+   "concrete": [
+    "Build 55 and 37 with rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 55,
+     "b": 37,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 55 and 37 on a T O chart.",
+    "Circle 10 dots in the ones if you can.",
+    "Draw 1 dot in the tens for the circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "T",
+      "O"
+     ],
+     "digits": 55
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "T",
+      "O"
+     ],
+     "digits": 37
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Check slide: steps and tool gave 92; Ring wording."
+ },
+ {
+  "id": 6588,
+  "set": {
+   "concrete": [
+    "Count out 25 cubes.",
+    "Snap them into towers of 10.",
+    "Count the towers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 25
+    }
+   ],
+   "visual": [
+    "Draw 25 dots.",
+    "Circle groups of 10.",
+    "Count the circles."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 25,
+     "kind": "counter",
+     "layout": "array"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Check slide: steps and tools gave 2 tens; Ring wording; visual tool did not match dots."
+ },
+ {
+  "id": 6589,
+  "set": {
+   "concrete": [
+    "Take a hundred flat.",
+    "Lay ten rods on it until it is covered.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw tens side by side until they make 1 hundred square.",
+    "Count the tens."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Check slide: steps gave the answer 10; Ring wording."
+ },
+ {
+  "id": 6590,
+  "set": {
+   "concrete": [
+    "Build 151 and 352 with place value counters.",
+    "Exchange 10 tens counters for 1 hundred counter.",
+    "Read the total: 503."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 151
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 352
+    }
+   ],
+   "visual": [
+    "Point to the 10 yellow tens counters on the chart.",
+    "Circle all 10 and draw 1 more hundred counter.",
+    "Count each column: 503."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 151
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 352
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the counters, so point to them; tool held one number; Ring wording."
+ },
+ {
+  "id": 6591,
+  "set": {
+   "concrete": [
+    "Build 125 and 346 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 11 cubes for 1 rod.",
+    "Read the total: 471."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 125,
+     "b": 346,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 125 and 346 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column: 471."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 125
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 346
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6593,
+  "set": {
+   "concrete": [
+    "Build 245 and 326 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 11 cubes for 1 rod.",
+    "Read the total: 571."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 245,
+     "b": 326,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 245 and 326 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column: 571."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 245
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 326
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6594,
+  "set": {
+   "concrete": [
+    "Build 563 and 281 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 14 rods for 1 flat.",
+    "Read the total: 844."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 563,
+     "b": 281,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 563 and 281 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column: 844."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 563
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 281
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6595,
+  "set": {
+   "concrete": [
+    "Build 351 and 263 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 11 rods for 1 flat.",
+    "Read the total: 614."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 351,
+     "b": 263,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 351 and 263 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column: 614."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 351
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 263
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6592,
+  "set": {
+   "concrete": [
+    "Build 146 and 336 with base 10 flats, rods and cubes.",
+    "Join the cubes: 12 cubes.",
+    "Exchange 10 cubes for 1 rod. 2 cubes stay.",
+    "Read the total: 482."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 146,
+     "b": 336,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete named counters but the tool was the column method; base 10 blocks for 3 digits."
+ },
+ {
+  "id": 6596,
+  "set": {
+   "concrete": [
+    "Build 256 with base 10 flats, rods and cubes.",
+    "Add 1 rod and 4 cubes, then make the exchange.",
+    "Add flats one at a time until the total is 470.",
+    "Count the flats you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 256,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Tools showed the missing digit on the question slide; base 10 blocks for 3 digits."
+ },
+ {
+  "id": 6597,
+  "set": {
+   "concrete": [
+    "Build 427 and 355 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 427,
+     "b": 355,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 427 and 355 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 427
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 355
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6598,
+  "set": {
+   "concrete": [
+    "Build 264 and 173 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 264,
+     "b": 173,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 264 and 173 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 264
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 173
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6599,
+  "set": {
+   "concrete": [
+    "Build 482 and 365 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 482,
+     "b": 365,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 482 and 365 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 482
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 365
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6600,
+  "set": {
+   "concrete": [
+    "Build 346 and 528 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 346,
+     "b": 528,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 346 and 528 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 346
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 528
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6604,
+  "set": {
+   "concrete": [
+    "Build 437 and 218 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 437,
+     "b": 218,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 437 and 218 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Count the dots in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 437
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 218
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6601,
+  "set": {
+   "concrete": [
+    "Build 315 and 421 with base 10 flats, rods and cubes.",
+    "Join the rods and look for 10 or more.",
+    "Do the same for the other 2 sums.",
+    "Circle the sum with 10 or more rods."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 315,
+     "b": 421,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 315 and 421 on an H T O chart.",
+    "Circle 10 dots in the tens if you can.",
+    "Do the same for the other 2 sums.",
+    "Circle the sum with a circle in the tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 315
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 421
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Card built the answer sum on a question slide; base 10 blocks for 3 digits; Ring wording."
+ },
+ {
+  "id": 6602,
+  "set": {
+   "concrete": [
+    "Build 509 and 416 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Join the flats and compare the total with 925."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 509,
+     "b": 416,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 509 and 416 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Compare your total with 925."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 509
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 416
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the answer; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6603,
+  "set": {
+   "concrete": [
+    "Build 215 with base 10 flats, rods and cubes. That is Mo.",
+    "Build 215 again and add 1 flat and 3 rods. That is Amir.",
+    "Push both piles together.",
+    "Read the total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 215,
+     "b": 130,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barbuilder",
+     "story": "Mo has 215 stickers. Amir has 130 more stickers than Mo. How many stickers do they have altogether?",
+     "start": "blank"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "You Do gave 345 and 560; base 10 blocks for 3 digits; tools showed Amir's total."
+ },
+ {
+  "id": 6605,
+  "set": {
+   "concrete": [
+    "Build 516 with base 10 flats, rods and cubes.",
+    "Add 4 rods and 7 cubes, then make the exchange.",
+    "Add flats one at a time until the total is 763.",
+    "Count the flats you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 516,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Tools showed the missing digit; base 10 blocks for 3 digits."
+ },
+ {
+  "id": 6606,
+  "set": {
+   "concrete": [
+    "Build 465 and 273 with base 10 flats, rods and cubes.",
+    "Join the cubes and exchange 10 cubes for 1 rod if you can.",
+    "Join the rods and exchange 10 rods for 1 flat if you can.",
+    "Name the column where you made an exchange."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 465,
+     "b": 273,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw dots for 465 and 273 on an H T O chart.",
+    "Circle 10 dots in a column if you can.",
+    "Draw 1 dot in the next column for each circle.",
+    "Name the column with a circle."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 465
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 273
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide gave the column and total; 3-digit numbers need base 10 blocks, the tool showed the answer or one number only, and Ring is not US wording."
+ },
+ {
+  "id": 6607,
+  "set": {
+   "visual": [
+    "Draw an 8 by 4 array of dots.",
+    "Count row by row."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "'a 8' should be 'an 8'."
+ },
+ {
+  "id": 6608,
+  "set": {
+   "concrete": [
+    "Put 2 play QR 1 bills on the table.",
+    "Swap each bill for 2 coins of 50 dh.",
+    "Count the coins in 50s: 50, 100, 150, 200."
+   ],
+   "visual": [
+    "Point to each QR 1 bill and say 100 dh.",
+    "Add: 100 + 100 = 200 dh."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Bills not notes; no brackets; slide shows the 2 bills, so point to them."
+ },
+ {
+  "id": 6609,
+  "set": {
+   "concrete": [
+    "Build 475 and 238 with base 10 blocks.",
+    "Exchange 10 of the 13 cubes for 1 rod.",
+    "Exchange 10 of the 11 rods for 1 flat.",
+    "Read the total: 713."
+   ],
+   "visual": [
+    "Draw dots for 475 and 238 on an H T O chart.",
+    "Circle 10 dots in each column that has 10 or more.",
+    "Draw 1 dot in the next column for each circle.",
+    "Read: 713."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "475 + 238 has 2 exchanges, not 1; Ring wording."
+ },
+ {
+  "id": 6610,
+  "set": {
+   "concrete": [
+    "Fold a paper corner to make a right angle.",
+    "Put it in each corner of a book.",
+    "Count the corners it fits: 4."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No aside in brackets; one action a line."
+ },
+ {
+  "id": 6611,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip.",
+    "Touch each part and count in fifths."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check slide: the step gave the missing fifths."
+ },
+ {
+  "id": 6612,
+  "set": {
+   "concrete": [
+    "Take the printed sevenths strip. Shade 2 parts.",
+    "Count all the parts.",
+    "Count the shaded parts."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Touch each part and count.",
+    "Circle the shaded parts and count them."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Check slide: steps gave the answers; slide shows the bar, so point to it."
+ },
+ {
+  "id": 6613,
+  "set": {
+   "concrete": [
+    "Take 2 printed fifths strips.",
+    "Shade all 5 parts of the first strip: 1 whole.",
+    "Shade 1 more part on the second strip.",
+    "Compare 6 fifths with 1 whole strip."
+   ],
+   "visual": [
+    "Draw a 0 to 2 number line in fifths.",
+    "Mark 1 and 6 fifths on it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check slide: steps gave the answer."
+ },
+ {
+  "id": 6614,
+  "set": {
+   "visual": [
+    "Point to the 2 yellow parts on the bar.",
+    "Point to the 4 blue parts.",
+    "Count the shaded parts: 6 sevenths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded bar; point to it."
+ },
+ {
+  "id": 6615,
+  "set": {
+   "visual": [
+    "Point to the 4 yellow parts on the bar.",
+    "Point to the 1 blue part, then the 2 green parts.",
+    "Count the shaded parts: 7 eighths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded bar; point to it."
+ },
+ {
+  "id": 6616,
+  "set": {
+   "visual": [
+    "Point to the 3 yellow parts and the 3 blue parts.",
+    "Point to the 2 green parts.",
+    "Point to the full top bar: 1 whole.",
+    "Count the shaded parts: 8 fifths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 2 shaded bars; point to them."
+ },
+ {
+  "id": 6617,
+  "set": {
+   "visual": [
+    "Draw a bar of 6 ninths.",
+    "Circle 2 ninths.",
+    "Count the ninths not circled."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle, not Ring."
+ },
+ {
+  "id": 6618,
+  "set": {
+   "concrete": [
+    "Take 2 printed fifths strips.",
+    "Shade 2 parts, then 4 more in a new color.",
+    "Count all the shaded parts: 6 fifths.",
+    "5 parts fill 1 whole strip: 1 and 1 fifth."
+   ],
+   "visual": [
+    "Point to the 2 yellow parts and the 4 blue parts.",
+    "Point to the full top bar: 1 whole.",
+    "Count the shaded parts: 6 fifths."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "No folding into 5 parts; slide already shows the 2 bars."
+ },
+ {
+  "id": 6619,
+  "set": {
+   "visual": [
+    "Point to the dot at 4 ninths.",
+    "Trace the 8 jumps with a finger.",
+    "Point to where the last jump lands."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the number line and the 8 jumps; point to them."
+ },
+ {
+  "id": 6621,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip.",
+    "Shade 1 part, then 2 more in a new color.",
+    "Count all the shaded parts. Each part is still 1 fifth."
+   ],
+   "visual": [
+    "Point to the 1 yellow part on the bar.",
+    "Point to the 2 blue parts.",
+    "Count all the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do: steps gave the answer; slide already shows the shaded bar."
+ },
+ {
+  "id": 6622,
+  "set": {
+   "concrete": [
+    "Take 2 printed elevenths strips.",
+    "Shade 4, then 4 more, then 6 more, in new colors.",
+    "Count the shaded parts.",
+    "See how many parts fill 1 whole strip."
+   ],
+   "visual": [
+    "Point to the 4 yellow, 4 blue and 6 green parts.",
+    "Point to the full top bar: 1 whole.",
+    "Count all the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do: steps gave the answer; slide already shows the 2 bars."
+ },
+ {
+  "id": 6623,
+  "set": {
+   "concrete": [
+    "Fold 2 paper strips into 8 equal parts. They are the walks.",
+    "Shade 5 parts, then 7 more, then 3 more, in new colors.",
+    "Count all the shaded parts. Each part is 1 eighth.",
+    "Count the full strips and the parts left."
+   ],
+   "visual": [
+    "Draw 2 bars with 8 equal parts each.",
+    "Shade 5 eighths + 7 eighths + 3 eighths in different colors.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: steps gave the answer."
+ },
+ {
+  "id": 6624,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 8 equal parts.",
+    "Shade 3 parts, then 1 more in a new color.",
+    "Count all the shaded parts. Each part is still 1 eighth."
+   ],
+   "visual": [
+    "Draw a bar with 8 equal parts.",
+    "Shade 3 eighths + 1 eighth in different colors.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit: steps gave the answer."
+ },
+ {
+  "id": 6625,
+  "set": {
+   "concrete": [
+    "Take 2 printed fifths strips.",
+    "Shade 3 parts, then 4 more in a new color.",
+    "Count the shaded parts.",
+    "See how many parts fill 1 whole strip."
+   ],
+   "visual": [
+    "Draw 2 bars with 5 equal parts each.",
+    "Shade 3 fifths + 4 fifths in different colors.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit: steps gave the answer."
+ },
+ {
+  "id": 6626,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 8 equal parts.",
+    "Shade 3 parts, then 3 more in a new color.",
+    "Count all the shaded parts. Each part is still 1 eighth."
+   ],
+   "visual": [
+    "Point to the 3 yellow parts on the bar.",
+    "Point to the 3 blue parts.",
+    "Count all the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: steps gave the answer; slide already shows the shaded bar."
+ },
+ {
+  "id": 6627,
+  "set": {
+   "concrete": [
+    "Take the printed sevenths strip. Shade 2, then 2 more.",
+    "Count the shaded parts. That is the whole of the model."
+   ],
+   "visual": [
+    "Point to the 2 parts: 2 sevenths and 2 sevenths.",
+    "Draw a bar in sevenths. Shade 2 parts, then 2 more.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: steps gave the answer; slide already shows the model."
+ },
+ {
+  "id": 6629,
+  "set": {
+   "concrete": [
+    "Take 2 printed fourths strips.",
+    "Shade 3 parts on each strip.",
+    "Count the shaded parts and name their size."
+   ],
+   "visual": [
+    "Draw a 0 to 2 number line in fourths.",
+    "Draw a jump of 3 fourths, then 3 more.",
+    "Read where you land."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Question slide: steps gave the answer; no questions in steps; printed strips."
+ },
+ {
+  "id": 6630,
+  "set": {
+   "concrete": [
+    "Take 2 printed sevenths strips: 14 parts make 2 wholes.",
+    "Shade 5, then 5 more.",
+    "Count the parts left to fill 2 wholes."
+   ],
+   "visual": [
+    "Draw 2 bars in sevenths. Shade 5 and 5.",
+    "Count the white parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: steps gave the answer."
+ },
+ {
+  "id": 6632,
+  "set": {
+   "visual": [
+    "Draw a box around X and a box around IV.",
+    "Write 10 under X and 4 under IV.",
+    "Add: 14."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was writing, not a picture."
+ },
+ {
+  "id": 6633,
+  "set": {
+   "concrete": [
+    "Make 85 with 8 rods and 5 cubes.",
+    "Take away 4 rods and 2 cubes.",
+    "Count what is left: 43."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Name the material."
+ },
+ {
+  "id": 6634,
+  "set": {
+   "concrete": [
+    "Set a clock to 4:15.",
+    "Count on in 5s around the clock: 6 jumps of 5 minutes.",
+    "Read 4:45."
+   ],
+   "visual": [
+    "Draw a time line from 4:15.",
+    "Draw a jump of 30 minutes to 4:45."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US wording 'around'; plain jump step."
+ },
+ {
+  "id": 6635,
+  "set": {
+   "concrete": [
+    "Make 327 and 251 with base 10 flats, rods and cubes.",
+    "Join the cubes and count them.",
+    "Join the rods and count them.",
+    "Join the flats and count them."
+   ],
+   "visual": [
+    "Draw 327 and 251 as hundreds, tens and ones.",
+    "Circle each place and count it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Check slide: steps gave the answer; Ring wording."
+ },
+ {
+  "id": 6636,
+  "set": {
+   "concrete": [
+    "Make 2,532 with place value counters: 2 thousands, 5 hundreds, 3 tens, 2 ones.",
+    "Point to the 5 counters.",
+    "Read the heading above them."
+   ],
+   "visual": [
+    "Draw 2,532 as dots on a Th H T O chart.",
+    "Circle the 5 dots.",
+    "Read the heading above them."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Check slide: step gave the place; Ring wording; visual was writing."
+ },
+ {
+  "id": 6637,
+  "set": {
+   "concrete": [
+    "Take 6 counters. Add 3 more.",
+    "Count on from 6."
+   ],
+   "visual": [
+    "Draw a ten frame with 6 dots.",
+    "Draw 3 more dots. Count them all."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check slide: steps gave the answer."
+ },
+ {
+  "id": 6638,
+  "set": {
+   "concrete": [
+    "Make 2,151 with place value counters on a Th H T O chart.",
+    "Make 4,312 in the row under it.",
+    "Push the counters in each column together, ones first.",
+    "Read the total: 6,463."
+   ],
+   "visual": [
+    "Point to the counters for 2,151 in the top row.",
+    "Point to the counters for 4,312 in the row under it.",
+    "Count the counters in each column, ones first.",
+    "Read the total: 6,463."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Slide shows the counters, so point to them."
+ },
+ {
+  "id": 6639,
+  "set": {
+   "concrete": [
+    "Make 5,231 with place value counters on a Th H T O chart.",
+    "Make 358 in the row under it.",
+    "Push the counters in each column together, ones first.",
+    "Read the total: 5,589."
+   ],
+   "visual": [
+    "Draw dots for 5,231 on a Th H T O chart.",
+    "Draw dots for 358 in the row under it.",
+    "Count the dots in each column, ones first.",
+    "Read the total: 5,589."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was writing, not a picture."
+ },
+ {
+  "id": 6641,
+  "set": {
+   "concrete": [
+    "Make 3,214 with place value counters on a Th H T O chart.",
+    "Make 5,122 in the row under it.",
+    "Push the counters in each column together, ones first.",
+    "Read the total: 8,336."
+   ],
+   "visual": [
+    "Point to the counters for 3,214 in the top row.",
+    "Point to the counters for 5,122 in the row under it.",
+    "Count the counters in each column, ones first.",
+    "Read the total: 8,336."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Slide shows the counters, so point to them."
+ },
+ {
+  "id": 6642,
+  "set": {
+   "concrete": [
+    "Make 4,122 with place value counters on a Th H T O chart.",
+    "Make 2,605 in the row under it.",
+    "Push the counters in each column together, ones first.",
+    "Read the total: 6,727."
+   ],
+   "visual": [
+    "Draw dots for 4,122 on a Th H T O chart.",
+    "Draw dots for 2,605 in the row under it.",
+    "Count the dots in each column, ones first.",
+    "Read the total: 6,727."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was writing, not a picture."
+ },
+ {
+  "id": 6645,
+  "set": {
+   "concrete": [
+    "Make 1,423 with place value counters on a Th H T O chart.",
+    "Make 2,354 in the row under it.",
+    "Push the counters in each column together, ones first.",
+    "Read the total."
+   ],
+   "visual": [
+    "Draw dots for 1,423 on a Th H T O chart.",
+    "Draw dots for 2,354 in the row under it.",
+    "Count the dots in each column, ones first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Visual was writing, not a picture; question slide gave the answer."
+ },
+ {
+  "id": 6646,
+  "set": {
+   "concrete": [
+    "Make 6,105 with place value counters on a Th H T O chart.",
+    "Make 3,452 in the row under it.",
+    "Push the counters in each column together, ones first.",
+    "Read the total."
+   ],
+   "visual": [
+    "Draw dots for 6,105 on a Th H T O chart.",
+    "Draw dots for 3,452 in the row under it.",
+    "Count the dots in each column, ones first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Visual was writing, not a picture; question slide gave the answer."
+ },
+ {
+  "id": 6647,
+  "set": {
+   "concrete": [
+    "Make 1,032 with place value counters on a Th H T O chart.",
+    "Make 247 in the row under it.",
+    "Push the counters in each column together, ones first.",
+    "Read the total."
+   ],
+   "visual": [
+    "Draw dots for 1,032 on a Th H T O chart.",
+    "Draw dots for 247 in the row under it.",
+    "Count the dots in each column, ones first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Visual was writing, not a picture; question slide gave the answer."
+ },
+ {
+  "id": 6649,
+  "set": {
+   "concrete": [
+    "Make 4,135 with place value counters on a Th H T O chart.",
+    "Make 2,614 in the row under it.",
+    "Push the counters in each column together, ones first.",
+    "Read the total."
+   ],
+   "visual": [
+    "Draw dots for 4,135 on a Th H T O chart.",
+    "Draw dots for 2,614 in the row under it.",
+    "Count the dots in each column, ones first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Visual was writing, not a picture; question slide gave the answer."
+ },
+ {
+  "id": 6650,
+  "set": {
+   "concrete": [
+    "Make 6,214 with place value counters on a Th H T O chart.",
+    "Make 573 in the row under it.",
+    "Push the counters in each column together, ones first.",
+    "Read the total."
+   ],
+   "visual": [
+    "Draw dots for 6,214 on a Th H T O chart.",
+    "Draw dots for 573 in the row under it.",
+    "Count the dots in each column, ones first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Visual was writing, not a picture; question slide gave the answer."
+ },
+ {
+  "id": 6651,
+  "set": {
+   "concrete": [
+    "Make 2,312 with place value counters on a Th H T O chart.",
+    "Make 1,431 in the row under it.",
+    "Push the counters in each column together, ones first.",
+    "Read the total."
+   ],
+   "visual": [
+    "Point to the counters for 2,312 in the top row.",
+    "Point to the counters for 1,431 in the row under it.",
+    "Count the counters in each column, ones first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Slide shows the counters, so point to them; question slide gave the answer."
+ },
+ {
+  "id": 6652,
+  "set": {
+   "concrete": [
+    "Make 3,007 with place value counters on a Th H T O chart.",
+    "Make 560 in the row under it.",
+    "Push the counters in each column together, ones first.",
+    "Read the total."
+   ],
+   "visual": [
+    "Draw dots for 3,007 on a Th H T O chart.",
+    "Draw dots for 560 in the row under it.",
+    "Count the dots in each column, ones first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Visual was writing, not a picture; question slide gave the answer."
+ },
+ {
+  "id": 6643,
+  "set": {
+   "visual": [
+    "Write 125 under 5,702 two ways: lined up on the left, then on the right.",
+    "Circle the way that puts the 5 under the ones."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No question in a step."
+ },
+ {
+  "id": 6644,
+  "set": {
+   "concrete": [
+    "Hundreds: put 5 hundreds counters.",
+    "Add hundreds counters until there are 9. Count the ones you added.",
+    "Tens: put 3 tens counters.",
+    "Add tens counters until there are 5. Count the ones you added."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "No questions in steps; one action a line; do not build the hidden number."
+ },
+ {
+  "id": 6648,
+  "set": {
+   "concrete": [
+    "Build Mariam's 1,323 with place value counters.",
+    "Build 1,323 again. Add 2 hundreds and 3 tens. That is Yusuf.",
+    "Put both together and count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: steps gave both answers."
+ },
+ {
+  "id": 6653,
+  "set": {
+   "concrete": [
+    "Make 1,550 books with place value counters.",
+    "Add 1,302 more under it.",
+    "Join each place from the ones and count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: step gave the answer."
+ },
+ {
+  "id": 6654,
+  "set": {
+   "concrete": [
+    "Ones: put 7 counters.",
+    "Add counters until there are 8. Count the ones you added.",
+    "Hundreds: put 8 hundreds counters.",
+    "Add hundreds counters until there are 9. Count the ones you added."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: steps gave the digits; no questions in steps."
+ },
+ {
+  "id": 6656,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 12
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed 1 flat and 2 rods, not 4 groups of 3 rods."
+ },
+ {
+  "id": 6657,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count all the parts: 4.",
+    "Count the shaded parts: 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded bar; point to it."
+ },
+ {
+  "id": 6658,
+  "set": {
+   "concrete": [
+    "Make 52 with 5 rods and 2 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 2 rods and 7 cubes.",
+    "Count what is left: 25."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 52,
+     "b": 27,
+     "op": "-",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Name the material; concrete tool was the column method, not blocks."
+ },
+ {
+  "id": 6659,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 6 counters.",
+    "Count in 6s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check slide: step gave the answer."
+ },
+ {
+  "id": 6660,
+  "set": {
+   "concrete": [
+    "Put a counter on each square.",
+    "Count the counters."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "rows": 2,
+     "cols": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Check slide: step gave the answer; visual tool was dots, not squares."
+ },
+ {
+  "id": 6661,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 5 counters.",
+    "Count in 5s."
+   ],
+   "visual": [
+    "Point to the 3 rows of 5 dots.",
+    "Circle each row of 5.",
+    "Count in 5s."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Check slide: step gave 15; slide shows the dots; Ring wording; tool did not match."
+ },
+ {
+  "id": 6662,
+  "set": {
+   "visual": [
+    "Point to 1 row: 5 squares.",
+    "Count the rows: 3.",
+    "Write 3 × 5 = 15 square units."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 by 5 grid; point to it."
+ },
+ {
+  "id": 6663,
+  "set": {
+   "visual": [
+    "Point to the 6 squares in the top row.",
+    "Count the rows: 4.",
+    "Write 4 × 6 = 24 square cm."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 4 by 6 grid; point to it."
+ },
+ {
+  "id": 6665,
+  "set": {
+   "visual": [
+    "Point to 1 row: 4 squares.",
+    "Count the rows: 5.",
+    "Write 5 × 4 = 20 square units."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 5 by 4 grid; point to it."
+ },
+ {
+  "id": 6667,
+  "set": {
+   "visual": [
+    "Point to the 6 squares in the top row.",
+    "Count the 3 rows.",
+    "Write 3 × 6 = 18."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 by 6 grid; point to it."
+ },
+ {
+  "id": 6669,
+  "set": {
+   "concrete": [
+    "Cover the rectangle with square tiles.",
+    "Count the tiles in 1 row.",
+    "Count the rows.",
+    "Count all the tiles by rows."
+   ],
+   "visual": [
+    "Point to the top row of squares.",
+    "Count the rows.",
+    "Write the multiplication."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do: steps gave the answer; slide already shows the grid."
+ },
+ {
+  "id": 6670,
+  "set": {
+   "concrete": [
+    "Put square tiles along the 4 side: 4 in a row.",
+    "Make 3 rows like that.",
+    "Count the tiles."
+   ],
+   "visual": [
+    "Point to the 4 squares along the top.",
+    "Point to the 3 rows.",
+    "Write the multiplication."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "You Do: steps gave the answer; slide already shows the grid."
+ },
+ {
+  "id": 6671,
+  "set": {
+   "concrete": [
+    "Put square tiles along the 7 side: 7 in a row.",
+    "Make 2 rows like that.",
+    "Count the tiles."
+   ],
+   "visual": [
+    "Draw the rectangle on grid paper: 2 squares down, 7 along.",
+    "Draw the row lines.",
+    "Write 2 × 7 under it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: steps gave the answer."
+ },
+ {
+  "id": 6672,
+  "set": {
+   "concrete": [
+    "Build rectangle A with square tiles.",
+    "Build B, then C, the same way.",
+    "Count the tiles in each rectangle."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 4,
+     "rows": 3
+    },
+    {
+     "k": "areatiles",
+     "cols": 6,
+     "rows": 2
+    },
+    {
+     "k": "areatiles",
+     "cols": 5,
+     "rows": 3
+    }
+   ],
+   "visual": [
+    "Count the squares in rectangle A by rows.",
+    "Count B and C the same way.",
+    "Circle the 2 rectangles with 12 squares."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 4,
+     "rows": 3
+    },
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 2
+    },
+    {
+     "k": "grid",
+     "cols": 5,
+     "rows": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "You Do: steps gave A and B; visual was writing; tools showed only A."
+ },
+ {
+  "id": 6673,
+  "set": {
+   "concrete": [
+    "Cover the rectangle with square tiles.",
+    "Count the tiles in 1 row.",
+    "Count the rows.",
+    "Count all the tiles by rows."
+   ],
+   "visual": [
+    "Point to the top row of squares.",
+    "Count the squares in it.",
+    "Count the rows.",
+    "Write the multiplication."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit: steps gave the answer; slide already shows the grid."
+ },
+ {
+  "id": 6674,
+  "set": {
+   "concrete": [
+    "Take a printed grid: 9 rows of 8 squares.",
+    "Count the squares by rows of 8."
+   ],
+   "visual": [
+    "Draw a rectangle.",
+    "Label the sides 9 ft and 8 ft.",
+    "Write the multiplication under it."
+   ],
+   "visual_tool": [
+    {
+     "k": "areamodel",
+     "a": 9,
+     "b": 8
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit: visual gave 72; 72 squares need a printed grid; tool now shows the labeled rectangle."
+ },
+ {
+  "id": 6675,
+  "set": {
+   "concrete": [
+    "Cover the square with square tiles.",
+    "Count the tiles in 1 row.",
+    "Count the rows.",
+    "Count all the tiles by rows."
+   ],
+   "visual": [
+    "Point to the top row of squares.",
+    "Count the rows.",
+    "Write the multiplication."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: steps gave the answer; slide already shows the grid."
+ },
+ {
+  "id": 6676,
+  "set": {
+   "concrete": [
+    "Take a printed grid. Color 5 rows of 7 squares.",
+    "Count the squares by rows of 7."
+   ],
+   "visual": [
+    "Draw the rectangle on grid paper: 5 squares down, 7 along.",
+    "Draw the row lines.",
+    "Write 5 × 7 under it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: steps gave 35; 35 loose tiles is too many."
+ },
+ {
+  "id": 6677,
+  "set": {
+   "concrete": [
+    "Take 24 square tiles.",
+    "Make 3 rows, all the same.",
+    "Count the tiles in 1 row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 24,
+     "groups": 3,
+     "mode": "share",
+     "pairs": true
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: step and tools gave the side 8."
+ },
+ {
+  "id": 6678,
+  "set": {
+   "concrete": [
+    "Take a printed grid. Color 6 rows of 9 squares.",
+    "Count the squares by rows of 9."
+   ],
+   "visual": [
+    "Draw the rectangle on grid paper: 6 squares down, 9 along.",
+    "Draw the row lines.",
+    "Write 6 × 9 under it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: steps gave 54; 54 loose tiles is too many."
+ },
+ {
+  "id": 6679,
+  "set": {
+   "concrete": [
+    "Take a printed array: 6 rows of 8 dots.",
+    "Count in 8s, one row at a time: 48."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "48 loose counters is too many; use a printed array."
+ },
+ {
+  "id": 6680,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 8,
+     "shade": 3
+    },
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 8,
+     "shade": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 8,
+     "shaded": 3
+    },
+    {
+     "k": "fractionbar",
+     "den": 8,
+     "shaded": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed one strip; the steps use 2 strips, 3 and 5 eighths."
+ },
+ {
+  "id": 6681,
+  "set": {
+   "concrete": [
+    "Build 805 with base 10 blocks.",
+    "Exchange 1 flat for 10 rods, then 1 rod for 10 cubes.",
+    "Take away 368.",
+    "Count what is left: 437."
+   ],
+   "visual": [
+    "Draw 805 as dots on a place value chart.",
+    "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+    "Cross out 368.",
+    "Count what is left: 437."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No aside in brackets; exchange before taking away."
+ },
+ {
+  "id": 6682,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 15,
+     "to": 50,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       15,
+       20,
+       "+5"
+      ],
+      [
+       20,
+       50,
+       "+30"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool did not show the jumps from 15 to 50."
+ },
+ {
+  "id": 6683,
+  "set": {
+   "concrete": [
+    "Take the printed crayon picture.",
+    "Put 0 on the ruler at one end of the crayon.",
+    "Find the half-inch mark nearest the other end.",
+    "Read the length."
+   ],
+   "visual": [
+    "Point to the end of the crayon.",
+    "Trace the dashed line down to the ruler.",
+    "Count the inches, then the halves."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Check slide gave the length; a real crayon is not this length; slide shows the dashed line; halves spelling."
+ },
+ {
+  "id": 6684,
+  "set": {
+   "concrete": [
+    "Make the line plot with cubes on your desk number line.",
+    "Find 3 on the scale.",
+    "Count the cubes above it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Check slide: step gave the answer."
+ },
+ {
+  "id": 6685,
+  "set": {
+   "concrete": [
+    "Lay 2 whole strips and 3 fourth strips in a row: 2 and 3 fourths.",
+    "Lay 2 whole strips and 1 fourth strip below it: 2 and 1 fourth.",
+    "Compare the 2 rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      4
+     ],
+     "line": "2 3/4"
+    },
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      4
+     ],
+     "line": "2 1/4"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 2 to 3 in fourths.",
+    "Mark both lengths.",
+    "Circle the mark farther right."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Check slide: step gave the answer; tool did not match the strips."
+ },
+ {
+  "id": 6686,
+  "set": {
+   "concrete": [
+    "Lay each printed crayon on a ruler from 0.",
+    "Find the half-inch mark nearest each end.",
+    "A: 2 and 1 half, B: 3, C: 2 and 1 half inches."
+   ],
+   "visual": [
+    "Trace the dashed line down from each crayon.",
+    "Count whole inches, then 1 half more if needed."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Use the printed crayons; the slide already shows the dashed lines."
+ },
+ {
+  "id": 6687,
+  "set": {
+   "visual": [
+    "Point to the scale under the line.",
+    "Read each length in the list and draw an X above it.",
+    "Cross the length off the list. Check: X marks = lengths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the line and scale; point to it."
+ },
+ {
+  "id": 6689,
+  "set": {
+   "concrete": [
+    "Lay each printed object on a ruler from 0.",
+    "Find the quarter-inch mark nearest each end.",
+    "A: 3 and 1 fourth, B: 2 and 3 fourths, C: 3 and 1 half inches."
+   ],
+   "visual": [
+    "Trace the dashed line down from each object.",
+    "Count whole inches, then the fourths."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Use the printed objects; the slide already shows the dashed lines."
+ },
+ {
+  "id": 6690,
+  "set": {
+   "visual": [
+    "Point to the scale under the line.",
+    "Read each length in the list and draw an X above it.",
+    "Cross the length off the list. Check: X marks = lengths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the line and scale; point to it."
+ },
+ {
+  "id": 6697,
+  "set": {
+   "visual": [
+    "Point to the scale under the line.",
+    "Read each length in the list and draw an X above it.",
+    "Cross the length off the list. Check: X marks = lengths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the line and scale; point to it."
+ },
+ {
+  "id": 6698,
+  "set": {
+   "visual": [
+    "Point to the scale under the line.",
+    "Read each length in the list and draw an X above it.",
+    "Cross the length off the list. Check: X marks = lengths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the line and scale; point to it."
+ },
+ {
+  "id": 6699,
+  "set": {
+   "visual": [
+    "Point to the scale under the line.",
+    "Read each length in the list and draw an X above it.",
+    "Cross the length off the list. Check: X marks = lengths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the line and scale; point to it."
+ },
+ {
+  "id": 6693,
+  "set": {
+   "concrete": [
+    "Make the line plot with cubes on your desk number line.",
+    "Find 3 on the scale.",
+    "Count the cubes above it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "You Do: step gave the answer."
+ },
+ {
+  "id": 6694,
+  "set": {
+   "concrete": [
+    "Take the printed ribbon picture.",
+    "Put 0 on the ruler at one end of the ribbon.",
+    "Find the half-inch mark nearest the other end.",
+    "Read the length."
+   ],
+   "visual": [
+    "Point to the end of the ribbon.",
+    "Trace the dashed line down to the ruler.",
+    "Count the inches, then the halves."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "You Do gave the length; a real ribbon is not this length; slide shows the dashed line; tool marked the answer."
+ },
+ {
+  "id": 6695,
+  "set": {
+   "concrete": [
+    "Take the printed pencil picture.",
+    "Put 0 on the ruler at one end of the pencil.",
+    "Find the quarter-inch mark nearest the other end.",
+    "Read the length."
+   ],
+   "visual": [
+    "Point to the end of the pencil.",
+    "Trace the dashed line down to the ruler.",
+    "Count the inches, then the fourths."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "You Do gave the length; a real pencil is not this length; slide shows the dashed line; tool marked the answer."
+ },
+ {
+  "id": 6696,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Write 2 and 3 at the ends. Label each fold.",
+    "Put a cube above the label for each leaf."
+   ],
+   "visual": [
+    "Point to the 3 empty boxes on the scale.",
+    "Write a fourth in each box.",
+    "Draw an X above the scale for each leaf."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 2,
+     "to": 3,
+     "step": 1,
+     "den": 4,
+     "labels": "ends",
+     "marks": []
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "You Do: visual and tool gave the scale; the slide already shows the marks and boxes."
+ },
+ {
+  "id": 6700,
+  "set": {
+   "concrete": [
+    "Make the line plot with cubes on your desk number line.",
+    "Put a ruler on 2.",
+    "Count only the cubes to the right of 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "lineplot",
+     "from": 1,
+     "to": 3,
+     "den": 4,
+     "data": [
+      "1 3/4",
+      2,
+      2,
+      "2 1/4",
+      "2 1/4",
+      "2 1/2",
+      "2 3/4"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: step gave 4; visual tool had no X marks."
+ },
+ {
+  "id": 6701,
+  "set": {
+   "concrete": [
+    "Make the line plot with cubes.",
+    "Count all the cubes.",
+    "Find the tallest stack and read its label."
+   ],
+   "visual": [
+    "Count every X mark once.",
+    "Circle the tallest column.",
+    "Read its label."
+   ],
+   "visual_tool": [
+    {
+     "k": "lineplot",
+     "from": 4,
+     "to": 6,
+     "den": 2,
+     "data": [
+      4,
+      "4 1/2",
+      "4 1/2",
+      5,
+      5,
+      5,
+      "5 1/2",
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: steps gave both answers; Ring wording; ruler tool did not match."
+ },
+ {
+  "id": 6702,
+  "set": {
+   "concrete": [
+    "Make the line plot with cubes on your desk number line.",
+    "Find 1 and 3 fourths on the scale.",
+    "Count the cubes above it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: step gave the answer."
+ }
+]

@@ -1,0 +1,10 @@
+Chunk 18 (lids 3647 to 3845)
+Items checked: 199
+Items changed: 103
+Kinds:
+  math: 78
+  tool: 33
+  wording: 15
+  picture: 0
+  steps: 0
+Notes: most changes stop the card one step short of a stated, counted or landed-on answer. Tool fixes: answer totals set to "?", number line jumps and labels that landed on the answer removed or shown as "?", turns tools hide the turn name or no longer start already turned, datatable highlights on the answer box removed, cube towers no longer load the answer.

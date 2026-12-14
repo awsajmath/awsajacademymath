@@ -1,0 +1,424 @@
+[
+ {
+  "id": 10132,
+  "slug": "k-build-and-draw-shapes",
+  "slide": 21,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 10983,
+  "slug": "k-find-a-quarter-of-a-quantity",
+  "slide": 12,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the answer 5 on slide 20, an Extra Practice question slide",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "barmodel each: 5 shows the hidden answer on slide 20",
+   "wording": "ok"
+  },
+  "problem": "The card also shows on slide 20 (Extra Practice, answer hidden) and says '5 in each part' and 'Write 5 in each part', so it gives the answer away.",
+  "suggested": {
+   "concrete": [
+    "Put 20 cubes by a strip folded into 4.",
+    "Share the cubes 1 at a time into the 4 parts.",
+    "Count the cubes in 1 part."
+   ],
+   "visual": [
+    "Point to the bar of 20 on the slide.",
+    "Count the 4 equal parts.",
+    "Write the same number in each part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 20,
+     "groups": 4,
+     "mode": "share",
+     "answer": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 20,
+     "groups": 4,
+     "each": "?",
+     "answer": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": 10866,
+  "slug": "k-fact-families-the-eight-facts",
+  "slide": 8,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 9985,
+  "slug": "k-add-ones-using-number-bonds",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the answer 4 on the Check question slide (slide 4)",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "partmat parts [5, 4] loads the hidden answer",
+   "wording": "ok"
+  },
+  "problem": "Check question 6 (5 + ? = 9) hides its answer, but the card says 'Count the other part: 4' and 'Write 4 in the other part', and the partmat is loaded with 4.",
+  "suggested": {
+   "concrete": [
+    "Put 9 counters on a part-whole mat.",
+    "Move 5 to one part.",
+    "Move the rest to the other part.",
+    "Count the other part."
+   ],
+   "visual": [
+    "Draw a part-whole model: 9 at the top, 5 in a part.",
+    "Count on from 5 to 9.",
+    "Write the number in the other part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 9,
+     "parts": [
+      5,
+      "?"
+     ],
+     "start": "whole",
+     "answer": 4
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 9,
+     "parts": [
+      5,
+      "?"
+     ],
+     "answer": 4
+    }
+   ]
+  }
+ },
+ {
+  "id": 10165,
+  "slug": "k-compare-capacity",
+  "slide": 7,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 11193,
+  "slug": "k-make-doubles",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "names the count 7 on the Warm-up question slide (answers are on slide 2)",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Steps and both tools match the row of 7 cubes, but 'tower of 7', 'the 7 cubes' and '1 to 7' say the answer before the Warm-up answers slide.",
+  "suggested": {
+   "concrete": [
+    "Build a tower to match the cubes on the slide.",
+    "Take off 1 cube at a time and count."
+   ],
+   "visual": [
+    "Point to the cubes on the slide.",
+    "Touch each cube as you count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 7
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 7,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  }
+ },
+ {
+  "id": 10506,
+  "slug": "k-count-in-2s",
+  "slide": 8,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "first concrete line is long and holds 3 ideas"
+  },
+  "problem": "Picture, math and tools all match; only the first concrete line is too long for one action.",
+  "suggested": {
+   "concrete": [
+    "Make 5 towers of 2 cubes.",
+    "Each tower is 1 pair of gloves.",
+    "Touch one tower at a time.",
+    "Say one number for each pair: 2, 4, 6, 8, 10.",
+    "Check: count every cube in 1s. Same answer: 10."
+   ],
+   "visual": "unchanged",
+   "concrete_tool": "unchanged",
+   "visual_tool": "unchanged"
+  }
+ },
+ {
+  "id": 12258,
+  "slug": "k-the-number-line-to-20",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the answer 16 on the Check question slide (slide 4)",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Check question 5 (14, 15, ?) hides its answer, but the card says 'Move it 1 more box: 16' and 'Jump 1 more mark: 16'.",
+  "suggested": {
+   "concrete": [
+    "Put a counter on 14 on a desk number track.",
+    "Move it 1 box: 15.",
+    "Move it 1 more box.",
+    "Say the number."
+   ],
+   "visual": [
+    "Find 14 and 15 on a number line.",
+    "Jump 1 more mark.",
+    "Say the number."
+   ],
+   "concrete_tool": "unchanged",
+   "visual_tool": "unchanged"
+  }
+ },
+ {
+  "id": 10108,
+  "slug": "k-before-and-after",
+  "slide": 18,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "first concrete line lists 3 cards in one sentence; 'Hold it' has no clear object"
+  },
+  "problem": "No answer given away and the sun and sky are in the picture, but the concrete lines are long and 'Hold it next to the card' does not say what to hold.",
+  "suggested": {
+   "concrete": [
+    "Lay 3 cards: a sun, a half sun and a moon.",
+    "They are morning, afternoon and evening.",
+    "Act out eating breakfast.",
+    "Point to the card that matches."
+   ],
+   "visual": "unchanged",
+   "concrete_tool": null,
+   "visual_tool": null
+  }
+ },
+ {
+  "id": 11082,
+  "slug": "k-heavier-and-lighter",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "says the answer 4 on the Warm-up question slide (answers are on slide 2)",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Tools and the 2 and 2 dot picture match, but 'Count all: 4' says the answer before the Warm-up answers slide.",
+  "suggested": {
+   "concrete": [
+    "Put 2 cubes and 2 cubes together.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Point to the 2 dots and 2 dots on the slide.",
+    "Count all the dots."
+   ],
+   "concrete_tool": "unchanged",
+   "visual_tool": "unchanged"
+  }
+ },
+ {
+  "id": 12420,
+  "slug": "k-understand-20",
+  "slide": 7,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 11805,
+  "slug": "k-recognise-numbers-as-words",
+  "slide": 8,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 10338,
+  "slug": "k-compare-volume",
+  "slide": 9,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok (concrete tool 'pour' is a planned key, not in TOOL_KEYS.md: open item only)",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 9919,
+  "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
+  "slide": 9,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 10391,
+  "slug": "k-count-backwards-within-10",
+  "slide": 15,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the answers 5 and 4 on the You Do question slide (slide 15)",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The You Do slide hides 5, 4 until the reveal, but the card says 'Build towers of 7, 6, 5, 4', 'Say each number: 7, 6, 5, 4' and 'Write 5 and 4'.",
+  "suggested": {
+   "concrete": [
+    "Build 4 towers like the towers on the slide.",
+    "Point to each tower.",
+    "Count its cubes. Say the number."
+   ],
+   "visual": [
+    "Point to each tower on the slide.",
+    "Count the cubes in each tower.",
+    "Write the last 2 numbers in the box."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      6,
+      5,
+      4
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      6,
+      5,
+      4
+     ]
+    }
+   ]
+  }
+ }
+]

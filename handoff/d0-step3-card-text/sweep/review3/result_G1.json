@@ -1,0 +1,358 @@
+[
+ {
+  "id": "g1-compose-and-recompose-shapes|22|1",
+  "slug": "g1-compose-and-recompose-shapes",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-make-tally-charts|24|1",
+  "slug": "g1-make-tally-charts",
+  "slide": 24,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-equal-and-unequal-parts|21|1",
+  "slug": "g1-equal-and-unequal-parts",
+  "slide": 21,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-compare-objects|17|1",
+  "slug": "g1-compare-objects",
+  "slide": 17,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "A is drawn as 15 counters on ten frames, card builds A from a rod and cubes",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual_tool opens a 0 to 20 number line, but the visual step says tens and ones chart",
+   "wording": "ok"
+  },
+  "problem": "The visual tool opens a number line while the visual step names a tens and ones chart, and Build A does not match picture A (counters on ten frames).",
+  "suggested": {
+   "concrete": [
+    "Build A: fill 1 ten frame with counters. Put 5 more on the next frame.",
+    "Build B: 1 rod and 5 cubes.",
+    "Count the tens in A and B. Then count the ones."
+   ],
+   "visual": [
+    "Write both numbers in a tens and ones chart.",
+    "Compare the tens, then the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 15
+    },
+    {
+     "k": "base10",
+     "a": 15,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 15,
+     "b": 15,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "g1-subtract-two-2-digit-numbers-not-across-a-10|12|1",
+  "slug": "g1-subtract-two-2-digit-numbers-not-across-a-10",
+  "slide": 12,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-sort-2d-shapes|18|1",
+  "slug": "g1-sort-2d-shapes",
+  "slide": 18,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'the 5 tiles' is not introduced: say which tiles"
+  },
+  "problem": "Concrete starts with 'the 5 tiles' without saying they are shape tiles matching A to E.",
+  "suggested": {
+   "concrete": [
+    "Take 5 shape tiles like A, B, C, D and E.",
+    "Count the straight sides of each tile.",
+    "Order the tiles from fewest sides to most."
+   ],
+   "visual": "unchanged",
+   "tools": "unchanged"
+  }
+ },
+ {
+  "id": "g1-fact-families-addition-and-subtraction-bonds-within-20|11|1",
+  "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-bonds-to-100-tens|14|2",
+  "slug": "g1-bonds-to-100-tens",
+  "slide": 14,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-compare-lengths-and-heights|14|3",
+  "slug": "g1-compare-lengths-and-heights",
+  "slide": 14,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-hours-in-a-day|7|1",
+  "slug": "g1-hours-in-a-day",
+  "slide": 7,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual_tool opens the clock with the digital display on; the step is about two analog clocks",
+   "wording": "'round' follows the slide; US usage is 'around'"
+  },
+  "problem": "The visual tool shows a digital readout that the step and the slide do not use.",
+  "suggested": {
+   "concrete": [
+    "Turn the hour hand of a toy clock around once: 12 hours.",
+    "Turn it around again: 12 more.",
+    "12 + 12 = 24."
+   ],
+   "visual": "unchanged",
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "g1-flexibly-partition-numbers-to-100|1|3",
+  "slug": "g1-flexibly-partition-numbers-to-100",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-doubling-and-halving|10|1",
+  "slug": "g1-doubling-and-halving",
+  "slide": 10,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-interpret-pictograms-2-5-and-10|12|1",
+  "slug": "g1-interpret-pictograms-2-5-and-10",
+  "slide": 12,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-recognise-equal-groups|1|3",
+  "slug": "g1-recognise-equal-groups",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "slide shows a number track with 2, 4, 6 and 2 empty boxes; the visual ignores it and draws a new number line",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "no tool although a number line step is named",
+   "wording": "ok"
+  },
+  "problem": "The visual draws a new number line instead of using the number track pictured on the slide.",
+  "suggested": {
+   "concrete": "unchanged",
+   "visual": [
+    "Point to the boxes on the slide: 2, 4, 6.",
+    "Draw a jump of 2 to each empty box.",
+    "Write 8 and 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "jumps": [
+      [
+       0,
+       2,
+       "+2"
+      ],
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       10,
+       "+2"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "g1-compare-number-sentences|8|1",
+  "slug": "g1-compare-number-sentences",
+  "slide": 8,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

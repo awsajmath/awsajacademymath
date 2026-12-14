@@ -1,0 +1,5360 @@
+[
+ {
+  "id": 8696,
+  "set": {
+   "concrete": [
+    "Put out a play QR 1 bill and 50, 25 and 10 dh coins.",
+    "Count the bill first: QR 1.",
+    "Count on the coins from the biggest: 50, 75, 85 dh."
+   ],
+   "visual": [
+    "Draw the bill and the 3 coins.",
+    "Write the running total under each coin."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1
+     ],
+     "coins": [
+      50,
+      25,
+      10
+     ],
+     "grade": "Grade 2"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "math"
+  ],
+  "why": "Use bills, count the QR 1 bill too, and match the visual tool to the drawn coins."
+ },
+ {
+  "id": 8697,
+  "set": {
+   "visual": [
+    "Point to the short hand on the clock: just past 6.",
+    "Point to the long hand: on 8.",
+    "Count in 5s from 12 to 8: 40 minutes."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the clock, so point to it instead of drawing one."
+ },
+ {
+  "id": 8698,
+  "set": {
+   "concrete": [
+    "Cover a 2 by 4 rectangle with square tiles.",
+    "Count the tiles."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 4,
+     "rows": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "Visual tool now shows the 2 by 4 squares, and the Check answer is not given."
+ },
+ {
+  "id": 8699,
+  "set": {
+   "visual": [
+    "Point to shape A.",
+    "Check its 2 parts are the same size.",
+    "Point to shape B.",
+    "Check its 2 parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Visual now looks at shapes A and B, and the tool shows equal and unequal halves."
+ },
+ {
+  "id": 8700,
+  "set": {
+   "concrete": [
+    "Fold a paper circle into 4 equal parts.",
+    "Open it. Lay the parts on top of each other: they match.",
+    "Color 1 part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 1
+    }
+   ],
+   "visual": [
+    "Touch and count the parts on the picture.",
+    "Check they are the same size.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "A strip tool did not match the paper circle, and the Check answer was given."
+ },
+ {
+  "id": 8704,
+  "set": {
+   "concrete": [
+    "Make a 3 by 6 rectangle with 18 square tiles.",
+    "Push the tiles into 3 groups of 6.",
+    "Put a counter on each tile in 1 group."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "One action for each line and US wording."
+ },
+ {
+  "id": 8705,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "patternblocks",
+     "outline": "hexagon",
+     "pieces": [
+      "triangle"
+     ]
+    }
+   ],
+   "visual": [
+    "Touch and count the 6 triangles on the picture.",
+    "Point to the 1 blue triangle.",
+    "Check the triangles are the same size."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Visual now points to the triangles on the slide, and the block tool loads the hexagon."
+ },
+ {
+  "id": 8706,
+  "set": {
+   "concrete": [
+    "Cut out a paper copy of the circle.",
+    "Cut it along the lines into 4 parts.",
+    "Lay the parts on top of each other: they do not match."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 4,
+     "unequal": true
+    }
+   ],
+   "visual": [
+    "Point to the biggest part on the picture.",
+    "Point to the smallest part.",
+    "Compare their sizes."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 4,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "wording"
+  ],
+  "why": "Tools now show unequal parts like the slide, and the bracket question is gone."
+ },
+ {
+  "id": 8707,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 6 equal parts.",
+    "Open it. Lay the parts on top of each other: they match.",
+    "Color 1 part."
+   ],
+   "visual": [
+    "Touch and count the parts on the picture.",
+    "Check they are the same size.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the You Do answer."
+ },
+ {
+  "id": 8708,
+  "set": {
+   "concrete": [
+    "Fold a paper circle into 8 equal parts.",
+    "Open it. Lay the parts on top of each other: they match.",
+    "Color 1 part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 8,
+     "shaded": 1
+    }
+   ],
+   "visual": [
+    "Touch and count the parts on the picture.",
+    "Check they are the same size.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "A strip tool did not match the paper circle, and the You Do answer was given."
+ },
+ {
+  "id": 8709,
+  "set": {
+   "concrete": [
+    "Build each part with square tiles, one color for each part.",
+    "Count the tiles in each part.",
+    "Compare the numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the You Do answer."
+ },
+ {
+  "id": 8710,
+  "set": {
+   "concrete": [
+    "Cut 2 paper squares the same size.",
+    "Fold and cut one square into 4 triangles.",
+    "Fold and cut the other square into 4 strips.",
+    "Put 1 triangle next to 1 strip."
+   ],
+   "visual": [
+    "Point to Amira's square: 4 equal parts.",
+    "Point to Omar's square: 4 equal parts.",
+    "Point to the shaded part in each square."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1,
+     "cut": "triangle"
+    },
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math",
+   "tool"
+  ],
+  "why": "One action for each line, a picture step, and no answer given."
+ },
+ {
+  "id": 8711,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle into 3 equal parts.",
+    "Open it. Lay the parts on top of each other: they match.",
+    "Color 1 part."
+   ],
+   "visual": [
+    "Draw a rectangle.",
+    "Split it into 3 equal parts.",
+    "Shade 1 part."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "The Exit slide shows no rectangle, and the answer was given."
+ },
+ {
+  "id": 8712,
+  "set": {
+   "concrete": [
+    "Build each part with square tiles, one color for each part.",
+    "Count the tiles in each part.",
+    "Compare the numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the Exit answer."
+ },
+ {
+  "id": 8713,
+  "set": {
+   "concrete": [
+    "Cut out paper copies of the 4 shapes.",
+    "Cut each shape along its lines.",
+    "Lay the parts of each shape on top of each other."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 3,
+     "unequal": true
+    }
+   ],
+   "visual": [
+    "Point to each shape, A to D.",
+    "Trace 1 part of a shape on thin paper.",
+    "Lay it on the other parts of that shape."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 2,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Real cut and compare steps, no question, and tools that show unequal parts."
+ },
+ {
+  "id": 8714,
+  "set": {
+   "concrete": [
+    "Make a 2 by 8 rectangle with 16 square tiles.",
+    "Push the tiles into 4 equal groups.",
+    "Put a counter on each tile in 1 group."
+   ],
+   "visual": [
+    "Count the squares on the picture.",
+    "Draw lines to make 4 equal parts.",
+    "Shade 1 part."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "One action for each line, and the parts are not given away."
+ },
+ {
+  "id": 8715,
+  "set": {
+   "concrete": [
+    "Build each part with square tiles, one color for each part.",
+    "Count the tiles in each part.",
+    "Compare the numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the answer."
+ },
+ {
+  "id": 8716,
+  "set": {
+   "concrete": [
+    "Make a 2 by 6 rectangle with 12 square tiles.",
+    "Push the tiles into 3 equal groups.",
+    "Move tiles so each group is a different shape."
+   ],
+   "visual": [
+    "Count the squares on the picture.",
+    "Draw lines to make 3 equal parts.",
+    "Make each part a different shape."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the shapes that answer the task."
+ },
+ {
+  "id": 8718,
+  "set": {
+   "visual": [
+    "Point to the 3 circles of dots.",
+    "Count the 6 dots in each circle.",
+    "Add: 6 + 6 + 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 6,
+     "total": 18
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "The slide already circles the 3 groups, and the visual tool now shows the groups."
+ },
+ {
+  "id": 8719,
+  "set": {
+   "visual": [
+    "Point to the bar: 4 equal parts.",
+    "Point to the 1 shaded part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the shaded bar, so point to it instead of drawing."
+ },
+ {
+  "id": 8720,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "b": 37,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The concrete tool now opens tens and ones for 46 + 37."
+ },
+ {
+  "id": 8721,
+  "set": {
+   "concrete": [
+    "Make a tower of 12 cubes.",
+    "Add 4 more cubes.",
+    "Count all the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      12,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "math"
+  ],
+  "why": "Cube tool matches the cubes, one action for each line, no Check answer."
+ },
+ {
+  "id": 8722,
+  "set": {
+   "concrete": [
+    "Take 14 counters.",
+    "Make pairs.",
+    "Look for a counter left alone."
+   ],
+   "visual": [
+    "Draw 14 dots in 2 rows.",
+    "Compare the length of the 2 rows."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "No Check answer and no question on the card."
+ },
+ {
+  "id": 8723,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 5 cubes.",
+    "Count in 5s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 5,
+     "total": "?",
+     "answer": 15
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 5,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "Tools now show 3 groups of 5, and the Check answer is not given."
+ },
+ {
+  "id": 8725,
+  "set": {
+   "concrete": [
+    "Build 2 towers of 3 cubes: 6.",
+    "Build 2 more towers of 3 beside them: 12."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the blue 2 column and the green 4 column.",
+    "Point to 6 and 12 in row 3.",
+    "Draw an arrow from 6 to 12: double."
+   ],
+   "visual_tool": [
+    {
+     "k": "multchart",
+     "col": 4,
+     "hit": [
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "The slide already shades both columns, and tools now match the cubes and the chart."
+ },
+ {
+  "id": 8726,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 5 counters.",
+    "Pair them: 1 is left over.",
+    "Make 2 rows of 5 counters.",
+    "Pair them: none is left over."
+   ],
+   "visual": [
+    "Point to each orange product.",
+    "Look at its row and column: both are odd.",
+    "Point to a white product in row 2: 2 is even."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No brackets, one action for each line, and point to the orange products already shown."
+ },
+ {
+  "id": 8727,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 15,
+     "to": 24,
+     "jumps": [
+      [
+       15,
+       18,
+       "+3"
+      ],
+      [
+       18,
+       21,
+       "+3"
+      ],
+      [
+       21,
+       24,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The number line tool now runs from 15 to 24 like the step."
+ },
+ {
+  "id": 8728,
+  "set": {
+   "concrete": [
+    "Make 6 cube sticks of 7.",
+    "Snap each stick into pairs of 2.",
+    "Put the leftover cubes into pairs.",
+    "Look for a cube left alone."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the 6 by 7 array.",
+    "Circle pairs of dots.",
+    "Look for a dot left alone."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 7,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "42 loose counters is too many, the array was turned, and the wrong word for circle and a question were used."
+ },
+ {
+  "id": 8729,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "A counting stick did not match circling 12s on the chart."
+ },
+ {
+  "id": 8730,
+  "set": {
+   "concrete": [
+    "Build 4 towers of 5 cubes: 20.",
+    "Build 4 more towers of 5 beside them: 40."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the blue 5 column and the green 10 column.",
+    "Point to 20 and 40 in row 4.",
+    "Draw an arrow from 20 to 40: double."
+   ],
+   "visual_tool": [
+    {
+     "k": "multchart",
+     "col": 10,
+     "hit": [
+      4,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "The slide already shades both columns, and tools now match the cubes and the chart."
+ },
+ {
+  "id": 8732,
+  "set": {
+   "concrete": [
+    "Make 4 bundles of 10 sticks.",
+    "Count: 10, 20, 30, 40.",
+    "Look at the last digit of each total."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the You Do answer."
+ },
+ {
+  "id": 8733,
+  "set": {
+   "concrete": [
+    "Build 36 with base 10: 3 rods and 6 cubes.",
+    "Add 9: add 1 rod, then take away 1 cube.",
+    "Write the new number.",
+    "Do it 2 more times."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 36,
+     "to": 63,
+     "step": 9,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The steps and number line labels gave the You Do answers."
+ },
+ {
+  "id": 8734,
+  "set": {
+   "concrete": [
+    "Build 4 towers of 3 cubes.",
+    "Build 4 more towers of 3 beside them.",
+    "Count both sets of cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the blue 3 column and the green 6 column.",
+    "Pick 1 row.",
+    "Compare the 2 numbers in that row."
+   ],
+   "visual_tool": [
+    {
+     "k": "multchart",
+     "col": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "The steps gave the example answer, tools did not match, and the slide already shades the columns."
+ },
+ {
+  "id": 8735,
+  "set": {
+   "concrete": [
+    "Build 3 towers of 4 cubes: 12.",
+    "Add 1 more tower of 4.",
+    "Count all the cubes.",
+    "Add 1 more tower and count again."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      4,
+      4,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 8 and 12 in the 4 column.",
+    "Draw a number line from 8 to 24.",
+    "Draw jumps of 4 from 12.",
+    "Write the numbers you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 8,
+     "to": 24,
+     "step": 4,
+     "labels": "ends",
+     "marks": [
+      12
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was one vague line, and the visual was counting talk with a mismatched tool."
+ },
+ {
+  "id": 8736,
+  "set": {
+   "concrete": [
+    "Make 5 cube sticks of 8.",
+    "Snap each stick into pairs of 2.",
+    "Look for a cube left alone."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      8,
+      8,
+      8,
+      8,
+      8
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a 5 by 8 array of dots.",
+    "Circle pairs of dots.",
+    "Look for a dot left alone."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "40 loose counters is too many, two actions in a line, and use Circle."
+ },
+ {
+  "id": 8737,
+  "set": {
+   "visual": [
+    "Draw the 3 by 7 array.",
+    "Circle pairs of dots.",
+    "Look for a dot left alone."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use Circle, and no question."
+ },
+ {
+  "id": 8738,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 6 counters: 24.",
+    "Turn the array around.",
+    "Find another array that makes 24."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 6,
+     "showTotal": true
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The steps gave the 24 facts, and a counting stick did not match the chart."
+ },
+ {
+  "id": 8739,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 9.",
+    "Snap each stick into pairs of 2.",
+    "Put the leftover cubes into pairs.",
+    "Look for a cube left alone."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the 7 by 9 array.",
+    "Circle pairs of dots.",
+    "Look for a dot left alone."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "63 loose counters is too many, the wrong word for circle, and a question."
+ },
+ {
+  "id": 8740,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 5 cubes.",
+    "Count the cubes.",
+    "Make 4 towers of 5 and count again.",
+    "Look at the last digit of each total."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the You Do answer."
+ },
+ {
+  "id": 8817,
+  "set": {
+   "concrete": [
+    "Take 3 straws, each 5 cm long.",
+    "Make a triangle: every side is 1 straw.",
+    "Lay the straws end to end.",
+    "Count in 5s: 15 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 15,
+     "step": 5,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the triangle.",
+    "Write 5 by every side.",
+    "Count in 5s around it, 1 jump for each side.",
+    "Write 3 × 5 = 15 cm."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "A geoboard did not match the straws, and the slide already shows the shape."
+ },
+ {
+  "id": 8818,
+  "set": {
+   "concrete": [
+    "Take 5 straws of the same length.",
+    "Make a pentagon: each straw stands for 4 m.",
+    "Lay the straws end to end.",
+    "Count in 4s: 20 m."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 4,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       4,
+       "+4"
+      ],
+      [
+       4,
+       8,
+       "+4"
+      ],
+      [
+       8,
+       12,
+       "+4"
+      ],
+      [
+       12,
+       16,
+       "+4"
+      ],
+      [
+       16,
+       20,
+       "+4"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the pentagon.",
+    "Write 4 by every side.",
+    "Count in 4s around it, 1 jump for each side.",
+    "Write 5 × 4 = 20 m."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "steps"
+  ],
+  "why": "A geoboard did not match the straws, and the slide already shows the shape, and a straw cannot be 4 m long."
+ },
+ {
+  "id": 8819,
+  "set": {
+   "concrete": [
+    "Take 6 straws, each 4 cm long.",
+    "Make a hexagon: every side is 1 straw.",
+    "Lay the straws end to end.",
+    "Count in 4s: 24 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 4,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       4,
+       "+4"
+      ],
+      [
+       4,
+       8,
+       "+4"
+      ],
+      [
+       8,
+       12,
+       "+4"
+      ],
+      [
+       12,
+       16,
+       "+4"
+      ],
+      [
+       16,
+       20,
+       "+4"
+      ],
+      [
+       20,
+       24,
+       "+4"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the hexagon.",
+    "Write 4 by every side.",
+    "Count in 4s around it, 1 jump for each side.",
+    "Write 6 × 4 = 24 cm."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "A geoboard did not match the straws, and the slide already shows the shape."
+ },
+ {
+  "id": 8820,
+  "set": {
+   "concrete": [
+    "Take 8 straws, each 3 cm long.",
+    "Make an octagon: every side is 1 straw.",
+    "Lay the straws end to end.",
+    "Count in 3s: 24 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 3,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       3,
+       "+3"
+      ],
+      [
+       3,
+       6,
+       "+3"
+      ],
+      [
+       6,
+       9,
+       "+3"
+      ],
+      [
+       9,
+       12,
+       "+3"
+      ],
+      [
+       12,
+       15,
+       "+3"
+      ],
+      [
+       15,
+       18,
+       "+3"
+      ],
+      [
+       18,
+       21,
+       "+3"
+      ],
+      [
+       21,
+       24,
+       "+3"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the octagon.",
+    "Write 3 by every side.",
+    "Count in 3s around it, 1 jump for each side.",
+    "Write 8 × 3 = 24 cm."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "wording"
+  ],
+  "why": "A geoboard did not match the straws, and the slide already shows the shape."
+ },
+ {
+  "id": 8824,
+  "set": {
+   "concrete": [
+    "Take 3 straws, each 7 cm long.",
+    "Make a triangle: every side is 1 straw.",
+    "Lay the straws end to end.",
+    "Count in 7s, 1 for each straw."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 21,
+     "step": 7,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       7,
+       "+7"
+      ],
+      [
+       7,
+       14,
+       "+7"
+      ],
+      [
+       14,
+       21,
+       "+7"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the triangle.",
+    "Write 7 by every side.",
+    "Count in 7s around it, 1 jump for each side.",
+    "Write the multiplication: 3 × 7."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "math"
+  ],
+  "why": "A geoboard did not match the straws, and the slide already shows the shape, and the answer was given."
+ },
+ {
+  "id": 8825,
+  "set": {
+   "concrete": [
+    "Take 8 straws, each 5 inches long.",
+    "Make an octagon: every side is 1 straw.",
+    "Lay the straws end to end.",
+    "Count in 5s, 1 for each straw."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 5,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ],
+      [
+       20,
+       25,
+       "+5"
+      ],
+      [
+       25,
+       30,
+       "+5"
+      ],
+      [
+       30,
+       35,
+       "+5"
+      ],
+      [
+       35,
+       40,
+       "+5"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Draw an octagon.",
+    "Write 5 by every side.",
+    "Count in 5s around it, 1 jump for each side.",
+    "Write the multiplication: 8 × 5."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math",
+   "wording"
+  ],
+  "why": "A geoboard did not match the straws, and the answer was given."
+ },
+ {
+  "id": 8827,
+  "set": {
+   "concrete": [
+    "Take 8 straws, each 4 inches long.",
+    "Make an octagon: every side is 1 straw.",
+    "Lay the straws end to end.",
+    "Count in 4s, 1 for each straw."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 32,
+     "step": 4,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       4,
+       "+4"
+      ],
+      [
+       4,
+       8,
+       "+4"
+      ],
+      [
+       8,
+       12,
+       "+4"
+      ],
+      [
+       12,
+       16,
+       "+4"
+      ],
+      [
+       16,
+       20,
+       "+4"
+      ],
+      [
+       20,
+       24,
+       "+4"
+      ],
+      [
+       24,
+       28,
+       "+4"
+      ],
+      [
+       28,
+       32,
+       "+4"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the octagon.",
+    "Write 4 by every side.",
+    "Count in 4s around it, 1 jump for each side.",
+    "Write the multiplication: 8 × 4."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "math",
+   "wording"
+  ],
+  "why": "A geoboard did not match the straws, and the slide already shows the shape, and the answer was given."
+ },
+ {
+  "id": 8829,
+  "set": {
+   "concrete": [
+    "Take 4 straws, each 9 cm long.",
+    "Make a square: every side is 1 straw.",
+    "Lay the straws end to end.",
+    "Count in 9s, 1 for each straw."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 36,
+     "step": 9,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       9,
+       "+9"
+      ],
+      [
+       9,
+       18,
+       "+9"
+      ],
+      [
+       18,
+       27,
+       "+9"
+      ],
+      [
+       27,
+       36,
+       "+9"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the square.",
+    "Write 9 by every side.",
+    "Count in 9s around it, 1 jump for each side.",
+    "Write the multiplication: 4 × 9."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "math"
+  ],
+  "why": "A geoboard did not match the straws, and the slide already shows the shape, and the answer was given."
+ },
+ {
+  "id": 8830,
+  "set": {
+   "concrete": [
+    "Take 5 straws, each 8 cm long.",
+    "Make a pentagon: every side is 1 straw.",
+    "Lay the straws end to end.",
+    "Count in 8s, 1 for each straw."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 8,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       8,
+       "+8"
+      ],
+      [
+       8,
+       16,
+       "+8"
+      ],
+      [
+       16,
+       24,
+       "+8"
+      ],
+      [
+       24,
+       32,
+       "+8"
+      ],
+      [
+       32,
+       40,
+       "+8"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the pentagon.",
+    "Write 8 by every side.",
+    "Count in 8s around it, 1 jump for each side.",
+    "Write the multiplication: 5 × 8."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "math"
+  ],
+  "why": "A geoboard did not match the straws, and the slide already shows the shape, and the answer was given."
+ },
+ {
+  "id": 8831,
+  "set": {
+   "concrete": [
+    "Take 6 straws, each 5 cm long.",
+    "Make a hexagon: every side is 1 straw.",
+    "Lay the straws end to end.",
+    "Count in 5s, 1 for each straw."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "step": 5,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ],
+      [
+       20,
+       25,
+       "+5"
+      ],
+      [
+       25,
+       30,
+       "+5"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the hexagon.",
+    "Write 5 by every side.",
+    "Count in 5s around it, 1 jump for each side.",
+    "Write the multiplication: 6 × 5."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "math"
+  ],
+  "why": "A geoboard did not match the straws, and the slide already shows the shape, and the answer was given."
+ },
+ {
+  "id": 8810,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 8.",
+    "Count 5 sticks: 40.",
+    "Count 2 sticks: 16.",
+    "Add: 40 + 16 = 56."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "56 loose counters is too many, so use cube sticks."
+ },
+ {
+  "id": 8813,
+  "set": {
+   "concrete": [
+    "Put a counter on 846 on your desk number line, 840 to 850.",
+    "Count the jumps to 850: 4.",
+    "Count the jumps to 840: 6.",
+    "Slide it to the nearer ten: 850."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No numbers in brackets."
+ },
+ {
+  "id": 8814,
+  "set": {
+   "concrete": [
+    "Make 5 groups of 6 counters.",
+    "Count in 6s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Do not give the Check answer."
+ },
+ {
+  "id": 8815,
+  "set": {
+   "concrete": [
+    "Put a counter on each side of a hexagon card.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to each side of the hexagon.",
+    "Count the sides as you point."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "hexagon",
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "math"
+  ],
+  "why": "The slide already shows the hexagon, the tool now shows its sides, and the answer is not given."
+ },
+ {
+  "id": 8816,
+  "set": {
+   "concrete": [
+    "Cut 2 straws of 5 cm and 2 straws of 2 cm.",
+    "Make a rectangle with the 4 straws.",
+    "Lay the straws end to end and measure."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 14,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       7,
+       "+2"
+      ],
+      [
+       7,
+       12,
+       "+5"
+      ],
+      [
+       12,
+       14,
+       "+2"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 5 cm side and the 2 cm side.",
+    "Write the length by all 4 sides.",
+    "Add: 5 + 2 + 5 + 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 6,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "math"
+  ],
+  "why": "The slide already shows the rectangle, tools now match, and the Check answer is not given."
+ },
+ {
+  "id": 8821,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "equilateral triangle",
+      "rectangle",
+      "square",
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Mark equal sides on each shape with a small line.",
+    "Mark equal angles with an arc.",
+    "Circle the shapes with all sides and all angles the same."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "equilateral triangle",
+      "rectangle",
+      "square",
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Use plain words for side marks, and shape D is not a regular pentagon."
+ },
+ {
+  "id": 8822,
+  "set": {
+   "visual": [
+    "Point to the 6 equal sides of the hexagon.",
+    "Point to the red question mark.",
+    "Think: 6 × ? = 24. So ? = 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the hexagon, so point to it."
+ },
+ {
+  "id": 8823,
+  "set": {
+   "concrete": [
+    "Make a square with 4 equal straws.",
+    "Push it to lean over: the sides stay equal.",
+    "Compare a corner with a square corner: not the same."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rhombus",
+      "square"
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 4 equal sides of the shape.",
+    "Point to the 2 big corners and the 2 small corners.",
+    "Compare a corner with a square corner."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "steps"
+  ],
+  "why": "The geoboard showed a square, not the rhombus, and the slide already shows the shape."
+ },
+ {
+  "id": 8826,
+  "set": {
+   "concrete": [
+    "Take 24 counters: the square's perimeter.",
+    "Share them into 4 equal groups, 1 for each side.",
+    "Take 24 counters: the triangle's perimeter.",
+    "Share them into 3 equal groups."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 24,
+     "groups": 4,
+     "mode": "share",
+     "answer": 6
+    },
+    {
+     "k": "sharemat",
+     "total": 24,
+     "groups": 3,
+     "mode": "share",
+     "answer": 8
+    }
+   ],
+   "visual": [
+    "Draw a square and a triangle.",
+    "Write ? by each side.",
+    "Write 24 cm inside each shape."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "equilateral triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math",
+   "tool"
+  ],
+  "why": "One action for each line, no answers, and the visual tool now shows the 2 shapes."
+ },
+ {
+  "id": 8828,
+  "set": {
+   "concrete": [
+    "Take 30 counters: the perimeter.",
+    "Share them into 6 equal groups: 1 group for each side.",
+    "Count 1 group."
+   ],
+   "visual": [
+    "Point to the 6 equal sides of the hexagon.",
+    "Point to the red question mark.",
+    "Think: 6 × ? = 30."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "The slide already shows the hexagon, and the Exit answer was given."
+ },
+ {
+  "id": 8832,
+  "set": {
+   "concrete": [
+    "Take a printed 35 cm strip in 5 equal parts: the perimeter.",
+    "Each part is 1 side.",
+    "Measure 1 part with a ruler."
+   ],
+   "visual": [
+    "Point to the 5 equal sides of the pentagon.",
+    "Point to the red question mark.",
+    "Think: 5 × ? = 35."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "The slide already shows the pentagon, and the answer was given."
+ },
+ {
+  "id": 8833,
+  "set": {
+   "concrete": [
+    "Make the octagon with 8 straws of 2 cm.",
+    "Make the square with 4 straws of 5 cm.",
+    "Lay each set of straws end to end in a line.",
+    "Compare the 2 lines."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       2,
+       "+2"
+      ],
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       10,
+       "+2"
+      ],
+      [
+       10,
+       12,
+       "+2"
+      ],
+      [
+       12,
+       14,
+       "+2"
+      ],
+      [
+       14,
+       16,
+       "+2"
+      ]
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Draw an octagon with 2 cm on each side.",
+    "Draw a square with 5 cm on each side.",
+    "Write a multiplication for each perimeter.",
+    "Compare the 2 perimeters."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "octagon",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "The steps gave the answer, and the tools did not match the straws and shapes."
+ },
+ {
+  "id": 8748,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 2 of 5 cm and 2 of 4 cm.",
+    "Lay them end to end in a line: 5 + 4 + 5 + 4.",
+    "Measure the line: 18 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 18,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       9,
+       "+4"
+      ],
+      [
+       9,
+       14,
+       "+5"
+      ],
+      [
+       14,
+       18,
+       "+4"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the rectangle.",
+    "Write the length by each side: 5, 4, 5, 4.",
+    "Add 5 + 4 = 9, then double it: 18."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 6,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "A geoboard did not match the straws, the slide already shows the rectangle."
+ },
+ {
+  "id": 8749,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 2 of 8 cm and 2 of 4 cm.",
+    "Lay them end to end in a line: 8 + 4 + 8 + 4.",
+    "Measure the line: 24 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       8,
+       "+8"
+      ],
+      [
+       8,
+       12,
+       "+4"
+      ],
+      [
+       12,
+       20,
+       "+8"
+      ],
+      [
+       20,
+       24,
+       "+4"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the rectangle.",
+    "Write the length by each side: 8, 4, 8, 4.",
+    "Add 8 + 4 = 12, then double it: 24."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 9,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "A geoboard did not match the straws, the slide already shows the rectangle."
+ },
+ {
+  "id": 8750,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 2 of 7 cm and 2 of 5 cm.",
+    "Lay them end to end in a line: 7 + 5 + 7 + 5.",
+    "Measure the line: 24 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       7,
+       "+7"
+      ],
+      [
+       7,
+       12,
+       "+5"
+      ],
+      [
+       12,
+       19,
+       "+7"
+      ],
+      [
+       19,
+       24,
+       "+5"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the rectangle.",
+    "Write the length by each side: 7, 5, 7, 5.",
+    "Add 7 + 5 = 12, then double it: 24."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 8,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        7,
+        0
+       ],
+       [
+        7,
+        5
+       ],
+       [
+        0,
+        5
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "A geoboard did not match the straws, the slide already shows the rectangle."
+ },
+ {
+  "id": 8751,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 2 of 9 cm and 2 of 2 cm.",
+    "Lay them end to end in a line: 9 + 2 + 9 + 2.",
+    "Measure the line: 22 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 22,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       9,
+       "+9"
+      ],
+      [
+       9,
+       11,
+       "+2"
+      ],
+      [
+       11,
+       20,
+       "+9"
+      ],
+      [
+       20,
+       22,
+       "+2"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the rectangle.",
+    "Write the length by each side: 9, 2, 9, 2.",
+    "Add 9 + 2 = 11, then double it: 22."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 10,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        9,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "A geoboard did not match the straws, the slide already shows the rectangle."
+ },
+ {
+  "id": 8753,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 2 of 10 cm and 2 of 3 cm.",
+    "Lay them end to end in a line: 10 + 3 + 10 + 3.",
+    "Measure the line: 26 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 26,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       13,
+       "+3"
+      ],
+      [
+       13,
+       23,
+       "+10"
+      ],
+      [
+       23,
+       26,
+       "+3"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the rectangle.",
+    "Write the length by each side: 10, 3, 10, 3.",
+    "Add 10 + 3 = 13, then double it: 26."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 11,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        0
+       ],
+       [
+        10,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "A geoboard did not match the straws, the slide already shows the rectangle."
+ },
+ {
+  "id": 8754,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 2 of 6 cm and 2 of 2 cm.",
+    "Lay them end to end in a line: 6 + 2 + 6 + 2.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 16,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       6,
+       "+6"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       14,
+       "+6"
+      ],
+      [
+       14,
+       16,
+       "+2"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the rectangle.",
+    "Write the length by each side: 6, 2, 6, 2.",
+    "Check off each side as you add."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 7,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "math"
+  ],
+  "why": "A geoboard did not match the straws, the slide already shows the rectangle, and the answer was given."
+ },
+ {
+  "id": 8757,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 2 of 7 cm and 2 of 4 cm.",
+    "Lay them end to end in a line: 7 + 4 + 7 + 4.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 22,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       7,
+       "+7"
+      ],
+      [
+       7,
+       11,
+       "+4"
+      ],
+      [
+       11,
+       18,
+       "+7"
+      ],
+      [
+       18,
+       22,
+       "+4"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the rectangle.",
+    "Write the length by each side: 7, 4, 7, 4.",
+    "Check off each side as you add."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 8,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        7,
+        0
+       ],
+       [
+        7,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "math"
+  ],
+  "why": "A geoboard did not match the straws, the slide already shows the rectangle, and the answer was given."
+ },
+ {
+  "id": 8758,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 2 of 9 cm and 2 of 4 cm.",
+    "Lay them end to end in a line: 9 + 4 + 9 + 4.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 26,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       9,
+       "+9"
+      ],
+      [
+       9,
+       13,
+       "+4"
+      ],
+      [
+       13,
+       22,
+       "+9"
+      ],
+      [
+       22,
+       26,
+       "+4"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the rectangle.",
+    "Write the length by each side: 9, 4, 9, 4.",
+    "Check off each side as you add."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 10,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        9,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "math"
+  ],
+  "why": "A geoboard did not match the straws, the slide already shows the rectangle, and the answer was given."
+ },
+ {
+  "id": 8759,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 2 of 12 cm and 2 of 3 cm.",
+    "Lay them end to end in a line: 12 + 3 + 12 + 3.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       12,
+       "+12"
+      ],
+      [
+       12,
+       15,
+       "+3"
+      ],
+      [
+       15,
+       27,
+       "+12"
+      ],
+      [
+       27,
+       30,
+       "+3"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the rectangle.",
+    "Write the length by each side: 12, 3, 12, 3.",
+    "Check off each side as you add."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "math"
+  ],
+  "why": "A geoboard did not match the straws, the slide already shows the rectangle, and the answer was given."
+ },
+ {
+  "id": 8760,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 2 of 7 cm and 2 of 3 cm.",
+    "Lay them end to end in a line: 7 + 3 + 7 + 3.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       7,
+       "+7"
+      ],
+      [
+       7,
+       10,
+       "+3"
+      ],
+      [
+       10,
+       17,
+       "+7"
+      ],
+      [
+       17,
+       20,
+       "+3"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the rectangle on grid paper.",
+    "Write 7, 3, 7, 3 by the sides.",
+    "Check off each side as you add."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "math"
+  ],
+  "why": "A geoboard did not match the straws, and each line now has one action, and the answer was given."
+ },
+ {
+  "id": 8741,
+  "set": {
+   "concrete": [
+    "Make 6 cube sticks of 7.",
+    "Count in 7s: 7, 14, 21, 28, 35, 42."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "42 loose counters is too many, so use cube sticks."
+ },
+ {
+  "id": 8742,
+  "set": {
+   "visual": [
+    "Touch and count each square on the grid.",
+    "Count row by row: 4, 8, 12."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the grid, so count on it instead of drawing."
+ },
+ {
+  "id": 8743,
+  "set": {
+   "concrete": [
+    "Build 43 three times: 4 rods and 3 cubes each.",
+    "Count the rods: 12 tens is 120.",
+    "Count the cubes: 9.",
+    "Add: 120 + 9 = 129."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 43,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 3 rows of 4 sticks and 3 dots.",
+    "Count the sticks in 10s: 120.",
+    "Count the dots: 9. The total is 129."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action for each line, and the tool now builds 43, not the total."
+ },
+ {
+  "id": 8744,
+  "set": {
+   "concrete": [
+    "Put a counter on 4,362 on your desk number line, 4,300 to 4,400.",
+    "Find halfway: 4,350. The counter is past it.",
+    "Slide it to the nearer hundred: 4,400."
+   ],
+   "visual": [
+    "Draw a line from 4,300 to 4,400.",
+    "Mark halfway: 4,350.",
+    "Mark 4,362: past halfway, so round up."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "No question on the card, and one action for each line."
+ },
+ {
+  "id": 8745,
+  "set": {
+   "concrete": [
+    "Make the rectangle with straws or strips: 2 of 5 cm and 2 of 3 cm.",
+    "Lay them end to end in a line: 5 + 3 + 5 + 3.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 16,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       8,
+       "+3"
+      ],
+      [
+       8,
+       13,
+       "+5"
+      ],
+      [
+       13,
+       16,
+       "+3"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the rectangle on the grid.",
+    "Count the squares along each side: 5, 3, 5, 3.",
+    "Check off each side as you add."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "math"
+  ],
+  "why": "A geoboard did not match the straws, the slide already shows the grid rectangle, and the Check answer was given."
+ },
+ {
+  "id": 8746,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 14 cubes.",
+    "Count the tens, then the ones."
+   ],
+   "visual": [
+    "Draw a rectangle 2 by 14.",
+    "Split 14 into 10 and 4.",
+    "Write the product in each part.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "The Check answer was given, and the visual was not a picture step."
+ },
+ {
+  "id": 8747,
+  "set": {
+   "concrete": [
+    "Make a rectangle with 4 straws.",
+    "Take out the 2 long straws.",
+    "Lay them side by side and compare."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "rectangle",
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the top side: 5 cm.",
+    "Point to the bottom side with the red question mark.",
+    "Mark both long sides with the same small line."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "wording",
+   "math",
+   "steps"
+  ],
+  "why": "Tool sizes did not match, the slide already shows the rectangle, plain words for side marks, and no answer given."
+ },
+ {
+  "id": 8752,
+  "set": {
+   "concrete": [
+    "Make a square with 4 straws of 6 cm.",
+    "Each 1 cm stands for 1 m.",
+    "Count all 4 sides: 6 + 6 + 6 + 6 = 24."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 6,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       6,
+       "+6"
+      ],
+      [
+       6,
+       12,
+       "+6"
+      ],
+      [
+       12,
+       18,
+       "+6"
+      ],
+      [
+       18,
+       24,
+       "+6"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 6 m side.",
+    "Point to the marks: all 4 sides are equal.",
+    "Write 6 by every side.",
+    "Write 4 × 6 = 24."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "wording",
+   "steps"
+  ],
+  "why": "No brackets, a straw cannot be 6 m, tools now match, and the slide already shows the square."
+ },
+ {
+  "id": 8755,
+  "set": {
+   "concrete": [
+    "Cut 2 strips of 15 cm and 2 strips of 6 cm.",
+    "Each 1 cm stands for 1 m.",
+    "Lay the strips end to end in a line.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 42,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       15,
+       "+15"
+      ],
+      [
+       15,
+       21,
+       "+6"
+      ],
+      [
+       21,
+       36,
+       "+15"
+      ],
+      [
+       36,
+       42,
+       "+6"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the garden on grid paper.",
+    "Write 15, 6, 15, 6 by the sides.",
+    "Check off each side as you add."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "math"
+  ],
+  "why": "Straws cannot be 15 m long, one action for each line, and the answer was given."
+ },
+ {
+  "id": 8756,
+  "set": {
+   "concrete": [
+    "Cut a 26 cm string.",
+    "Make a rectangle with 2 long sides of 9 cm.",
+    "Measure the string left for the 2 short sides.",
+    "Split it into 2 equal sides."
+   ],
+   "visual": [
+    "Draw a bar of 26 cm.",
+    "Mark 9 and 9 in the bar.",
+    "Split the rest in half for the 2 short sides."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "One action for each line, and the width was given away."
+ },
+ {
+  "id": 8761,
+  "set": {
+   "concrete": [
+    "Make each rectangle with straws.",
+    "Lay the 4 straws of each rectangle end to end.",
+    "Measure each line with a ruler."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw each rectangle on grid paper.",
+    "Write the length by each side.",
+    "Add the 4 sides of each rectangle.",
+    "Circle the ones that make 20."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 4
+    },
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 2
+    },
+    {
+     "k": "grid",
+     "cols": 7,
+     "rows": 4
+    },
+    {
+     "k": "grid",
+     "cols": 9,
+     "rows": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "The steps gave every answer, and the tools now match the 4 rectangles."
+ },
+ {
+  "id": 8762,
+  "set": {
+   "concrete": [
+    "Make A with straws: 6 cm by 4 cm.",
+    "Make B with straws: 8 cm by 2 cm.",
+    "Lay the straws of each rectangle end to end.",
+    "Compare the 2 lines."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       6,
+       "+6"
+      ],
+      [
+       6,
+       10,
+       "+4"
+      ],
+      [
+       10,
+       16,
+       "+6"
+      ],
+      [
+       16,
+       20,
+       "+4"
+      ]
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       8,
+       "+8"
+      ],
+      [
+       8,
+       10,
+       "+2"
+      ],
+      [
+       10,
+       18,
+       "+8"
+      ],
+      [
+       18,
+       20,
+       "+2"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Draw A and B on grid paper.",
+    "Write the length by each side.",
+    "Add the 4 sides of each rectangle."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 4
+    },
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 2
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math",
+   "tool"
+  ],
+  "why": "No brackets, no answer given, and the tools now show both rectangles."
+ },
+ {
+  "id": 8763,
+  "set": {
+   "concrete": [
+    "Cut a 30 cm string.",
+    "Make a rectangle with 2 long sides of 11 cm.",
+    "Measure the string left for the 2 short sides.",
+    "Split it into 2 equal sides."
+   ],
+   "visual": [
+    "Draw a bar of 30 cm.",
+    "Mark 11 and 11 in the bar.",
+    "Split the rest in half for the 2 short sides."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "One action for each line, and the width was given away."
+ },
+ {
+  "id": 8764,
+  "set": {
+   "concrete": [
+    "Make 6 cube sticks of 8.",
+    "Count 5 sticks: 40.",
+    "Add 1 more stick: 48."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 6 rows of 8 dots.",
+    "Circle 5 rows.",
+    "Circle the last row."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "48 loose counters is too many, and use Circle."
+ },
+ {
+  "id": 8765,
+  "set": {
+   "concrete": [
+    "Lay 10 ten rods end to end. Each rod is 10 cm.",
+    "Hold a meter stick beside them: 1 m.",
+    "Count the rods in 10s: 100 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "doublenumberline",
+     "top": {
+      "from": 0,
+      "to": 1,
+      "step": 1,
+      "label": "m"
+     },
+     "bottom": {
+      "from": 0,
+      "to": 100,
+      "step": 10,
+      "label": "cm"
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Use ten rods that are 10 cm long, and tools that show 1 m as 100 cm."
+ },
+ {
+  "id": 8766,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "angle",
+     "deg": 90,
+     "hideDeg": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual tool now shows the angle, not an empty geoboard."
+ },
+ {
+  "id": 8767,
+  "set": {
+   "concrete": [
+    "Make 356 and 248 with base 10 blocks.",
+    "Exchange 10 cubes for 1 rod.",
+    "Exchange 10 rods for 1 flat.",
+    "Count: 604."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "open": true,
+     "from": 350,
+     "to": 610,
+     "marks": [
+      356
+     ],
+     "jumps": [
+      [
+       356,
+       556,
+       "+200"
+      ],
+      [
+       556,
+       596,
+       "+40"
+      ],
+      [
+       596,
+       604,
+       "+8"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action for each line, and the visual tool now shows the jumps."
+ },
+ {
+  "id": 8768,
+  "set": {
+   "concrete": [
+    "Make 6, 7 and 4 with cubes.",
+    "Put 6 and 4 together: 10.",
+    "Add the 7 cubes and count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      6,
+      7,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "The tool now opens cubes, and the Check answer is not given."
+ },
+ {
+  "id": 8769,
+  "set": {
+   "concrete": [
+    "Build 37 with base 10: 3 rods and 7 cubes.",
+    "Add cubes until you have 4 tens.",
+    "Count the cubes you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 37,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math",
+   "steps"
+  ],
+  "why": "37 loose cubes is too many, the tool now opens base 10, and the Check answer is not given."
+ },
+ {
+  "id": 8770,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "rectangle",
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "A 15 cm ruler did not match tracing the edge of a book."
+ },
+ {
+  "id": 8771,
+  "set": {
+   "visual": [
+    "Point to the marks for equal sides on A, B and C.",
+    "Point to the square corners on B.",
+    "Check the corners of A and C."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already marks the equal sides, and plain words for side marks."
+ },
+ {
+  "id": 8772,
+  "set": {
+   "concrete": [
+    "Cut straws: 3 cm, 10 cm, 6 cm and 10 cm.",
+    "Lay them end to end in a line.",
+    "Measure the line: 29 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 29,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       3,
+       "+3"
+      ],
+      [
+       3,
+       13,
+       "+10"
+      ],
+      [
+       13,
+       19,
+       "+6"
+      ],
+      [
+       19,
+       29,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action for each line, and the tool now lays the sides end to end."
+ },
+ {
+  "id": 8774,
+  "set": {
+   "concrete": [
+    "Cut straws: 6 cm, 6 cm, 4 cm, 8 cm and 4 cm.",
+    "Lay them end to end in a line.",
+    "Measure the line: 28 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 28,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       6,
+       "+6"
+      ],
+      [
+       6,
+       12,
+       "+6"
+      ],
+      [
+       12,
+       16,
+       "+4"
+      ],
+      [
+       16,
+       24,
+       "+8"
+      ],
+      [
+       24,
+       28,
+       "+4"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action for each line, and the tool now lays the sides end to end."
+ },
+ {
+  "id": 8775,
+  "set": {
+   "concrete": [
+    "Make the hexagon with 6 straws of 5 cm.",
+    "Lay the straws end to end in a line.",
+    "Measure the line: 30 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ],
+      [
+       20,
+       25,
+       "+5"
+      ],
+      [
+       25,
+       30,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The geoboard did not match the straws, and one action for each line."
+ },
+ {
+  "id": 8776,
+  "set": {
+   "concrete": [
+    "Cut a 30 cm string.",
+    "Mark 9 cm two times: 18 cm.",
+    "Fold the 12 cm that is left in half: 6 cm."
+   ],
+   "visual": [
+    "Point to the 9 cm side of the rectangle.",
+    "Write 9 on the other long side too.",
+    "Share what is left between the 2 short sides."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No brackets, and the slide already shows the rectangle."
+ },
+ {
+  "id": 8777,
+  "set": {
+   "concrete": [
+    "Cut straws: 7 cm, 7 cm and 5 cm.",
+    "Lay them end to end in a line.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 19,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       7,
+       "+7"
+      ],
+      [
+       7,
+       14,
+       "+7"
+      ],
+      [
+       14,
+       19,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "math"
+  ],
+  "why": "One action for each line, a matching tool, and no You Do answer."
+ },
+ {
+  "id": 8778,
+  "set": {
+   "concrete": [
+    "Cut straws: 2 of 12 cm, 2 of 4 cm and 1 of 7 cm.",
+    "Make the shape with the 5 straws.",
+    "Lay them end to end in a line.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 39,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       12,
+       "+12"
+      ],
+      [
+       12,
+       16,
+       "+4"
+      ],
+      [
+       16,
+       20,
+       "+4"
+      ],
+      [
+       20,
+       32,
+       "+12"
+      ],
+      [
+       32,
+       39,
+       "+7"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the sides with the same mark.",
+    "Write 12 on the bottom and 4 on the other point side.",
+    "Check off each side as you add it."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "math"
+  ],
+  "why": "Concrete was not hands-on, the ruler did not match, and the answer was given."
+ },
+ {
+  "id": 8779,
+  "set": {
+   "concrete": [
+    "Take a 34 cm string.",
+    "Lay the 5 known sides along it.",
+    "Measure the string that is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 34,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       8,
+       "+8"
+      ],
+      [
+       8,
+       13,
+       "+5"
+      ],
+      [
+       13,
+       19,
+       "+6"
+      ],
+      [
+       19,
+       22,
+       "+3"
+      ],
+      [
+       22,
+       31,
+       "+9"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The steps and tool gave the missing side."
+ },
+ {
+  "id": 8780,
+  "set": {
+   "concrete": [
+    "Cut straws: 8 cm, 8 cm and 6 cm.",
+    "Lay them end to end in a line.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 22,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       8,
+       "+8"
+      ],
+      [
+       8,
+       16,
+       "+8"
+      ],
+      [
+       16,
+       22,
+       "+6"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "math"
+  ],
+  "why": "One action for each line, a matching tool, and no Exit answer."
+ },
+ {
+  "id": 8781,
+  "set": {
+   "concrete": [
+    "Cut a 26 cm string.",
+    "Mark 8 cm two times.",
+    "Fold the rest in half.",
+    "Measure 1 half."
+   ],
+   "visual": [
+    "Draw a rectangle.",
+    "Write 8 on both long sides.",
+    "Write ? on both short sides.",
+    "Share what is left of 26 between the 2 short sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "rectangle",
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math",
+   "tool"
+  ],
+  "why": "No brackets, no Exit answer, and the tool no longer shows the width."
+ },
+ {
+  "id": 8782,
+  "set": {
+   "concrete": [
+    "Take 5 straws, each 9 cm long.",
+    "Make a pentagon: every side is 1 straw.",
+    "Lay the straws end to end.",
+    "Count in 9s, 1 for each straw."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 45,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       9,
+       "+9"
+      ],
+      [
+       9,
+       18,
+       "+9"
+      ],
+      [
+       18,
+       27,
+       "+9"
+      ],
+      [
+       27,
+       36,
+       "+9"
+      ],
+      [
+       36,
+       45,
+       "+9"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math",
+   "steps"
+  ],
+  "why": "The geoboard did not match the straws, and the answer was given."
+ },
+ {
+  "id": 8783,
+  "set": {
+   "concrete": [
+    "Put a paper square corner on each angle.",
+    "Check which shape has angles that do not fit."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "equilateral triangle",
+      "rhombus",
+      "square"
+     ],
+     "show": [
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The answer was given, and the geoboard did not show the slide's shapes."
+ },
+ {
+  "id": 8784,
+  "set": {
+   "concrete": [
+    "Build 47 and 28 with base 10 rods and cubes.",
+    "Push them together. Exchange 10 cubes for 1 rod.",
+    "Count the total.",
+    "Double it."
+   ],
+   "visual": [
+    "Point to the 47 cm side and the 28 cm side.",
+    "Draw a bar with parts 47 and 28.",
+    "Write the total of the bar.",
+    "Double it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "The steps gave the answers, and the slide already shows the rectangle."
+ },
+ {
+  "id": 8785,
+  "set": {
+   "visual": [
+    "Point to the 4 marked sides of the shape.",
+    "Point to each corner.",
+    "Compare each corner with a square corner."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the shape, so point to it."
+ },
+ {
+  "id": 8786,
+  "set": {
+   "concrete": [
+    "Make a pentagon with 5 straws of 6 cm: 1 cm stands for 1 m.",
+    "Lay the straws end to end in a line.",
+    "Lay the line next to a 40 cm strip.",
+    "Measure the part of the strip that is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       6,
+       "+6"
+      ],
+      [
+       6,
+       12,
+       "+6"
+      ],
+      [
+       12,
+       18,
+       "+6"
+      ],
+      [
+       18,
+       24,
+       "+6"
+      ],
+      [
+       24,
+       30,
+       "+6"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar of 40.",
+    "Mark 5 parts of 6 in the bar.",
+    "Write ? on the part that is left."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 40,
+     "parts": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      "?"
+     ],
+     "unit": "m"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math",
+   "tool"
+  ],
+  "why": "No brackets, the perimeter is not given away, and the bar unit is m."
+ },
+ {
+  "id": 8795,
+  "set": {
+   "concrete": [
+    "Cut straws: 6, 2, 3, 3, 3 and 5 cm.",
+    "Make the shape with the straws.",
+    "Lay the straws end to end.",
+    "Measure the line: 22 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 22,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       6,
+       "+6"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       11,
+       "+3"
+      ],
+      [
+       11,
+       14,
+       "+3"
+      ],
+      [
+       14,
+       17,
+       "+3"
+      ],
+      [
+       17,
+       22,
+       "+5"
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      6,
+      2,
+      3,
+      3,
+      3,
+      5
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The geoboard and visual tool had the wrong shape and sides."
+ },
+ {
+  "id": 8796,
+  "set": {
+   "concrete": [
+    "Cut straws: 7, 2, 2, 3, 3, 3, 2 and 2 cm.",
+    "Make the shape with the straws.",
+    "Lay the straws end to end.",
+    "Measure the line: 24 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       7,
+       "+7"
+      ],
+      [
+       7,
+       9,
+       "+2"
+      ],
+      [
+       9,
+       11,
+       "+2"
+      ],
+      [
+       11,
+       14,
+       "+3"
+      ],
+      [
+       14,
+       17,
+       "+3"
+      ],
+      [
+       17,
+       20,
+       "+3"
+      ],
+      [
+       20,
+       22,
+       "+2"
+      ],
+      [
+       22,
+       24,
+       "+2"
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      7,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      2
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The geoboard and visual tool had the wrong shape and sides."
+ },
+ {
+  "id": 8798,
+  "set": {
+   "concrete": [
+    "Cut strips: 8, 3, 3, 3, 5 and 6 cm. 1 cm stands for 1 m.",
+    "Make the shape with the strips.",
+    "Lay the strips end to end.",
+    "Measure the line: 28 cm. That is 28 m."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 28,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       8,
+       "+8"
+      ],
+      [
+       8,
+       11,
+       "+3"
+      ],
+      [
+       11,
+       14,
+       "+3"
+      ],
+      [
+       14,
+       17,
+       "+3"
+      ],
+      [
+       17,
+       22,
+       "+5"
+      ],
+      [
+       22,
+       28,
+       "+6"
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      8,
+      3,
+      3,
+      3,
+      5,
+      6
+     ],
+     "show": "perimeter",
+     "units": "m"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The geoboard and visual tool had the wrong shape and sides, straws cannot be meters long."
+ },
+ {
+  "id": 8799,
+  "set": {
+   "concrete": [
+    "Cut straws: 4, 2, 2, 3, 2 and 5 cm.",
+    "Make the shape with the straws.",
+    "Lay the straws end to end.",
+    "Measure the line: 18 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 18,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       4,
+       "+4"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       11,
+       "+3"
+      ],
+      [
+       11,
+       13,
+       "+2"
+      ],
+      [
+       13,
+       18,
+       "+5"
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      4,
+      2,
+      2,
+      3,
+      2,
+      5
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The geoboard and visual tool had the wrong shape and sides."
+ },
+ {
+  "id": 8800,
+  "set": {
+   "concrete": [
+    "Cut straws: 5, 4, 2, 2, 3 and 2 cm.",
+    "Make the shape with the straws.",
+    "Lay the straws end to end.",
+    "Measure the line: 18 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 18,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       9,
+       "+4"
+      ],
+      [
+       9,
+       11,
+       "+2"
+      ],
+      [
+       11,
+       13,
+       "+2"
+      ],
+      [
+       13,
+       16,
+       "+3"
+      ],
+      [
+       16,
+       18,
+       "+2"
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      5,
+      4,
+      2,
+      2,
+      3,
+      2
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The geoboard and visual tool had the wrong shape and sides."
+ },
+ {
+  "id": 8802,
+  "set": {
+   "concrete": [
+    "Cut strips: 7, 4, 3, 2, 4 and 6 cm. 1 cm stands for 1 m.",
+    "Make the shape with the strips.",
+    "Lay the strips end to end.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 26,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       7,
+       "+7"
+      ],
+      [
+       7,
+       11,
+       "+4"
+      ],
+      [
+       11,
+       14,
+       "+3"
+      ],
+      [
+       14,
+       16,
+       "+2"
+      ],
+      [
+       16,
+       20,
+       "+4"
+      ],
+      [
+       20,
+       26,
+       "+6"
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      7,
+      4,
+      3,
+      2,
+      4,
+      6
+     ],
+     "show": "perimeter",
+     "units": "m"
+    }
+   ],
+   "visual": [
+    "Number the sides 1 to 6 around the shape.",
+    "Write each length: 7 + 4 + 3 + 2 + 4 + 6.",
+    "Add the 6 lengths."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "math"
+  ],
+  "why": "The geoboard and visual tool had the wrong shape and sides, straws cannot be meters long, and the answer was given."
+ },
+ {
+  "id": 8803,
+  "set": {
+   "concrete": [
+    "Cut straws: 7, 3, 3, 2, 4 and 5 cm.",
+    "Make the shape with the straws.",
+    "Lay the straws end to end.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       7,
+       "+7"
+      ],
+      [
+       7,
+       10,
+       "+3"
+      ],
+      [
+       10,
+       13,
+       "+3"
+      ],
+      [
+       13,
+       15,
+       "+2"
+      ],
+      [
+       15,
+       19,
+       "+4"
+      ],
+      [
+       19,
+       24,
+       "+5"
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      7,
+      3,
+      3,
+      2,
+      4,
+      5
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ],
+   "visual": [
+    "Number the sides 1 to 6 around the shape.",
+    "Write each length: 7 + 3 + 3 + 2 + 4 + 5.",
+    "Add the 6 lengths."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "The geoboard and visual tool had the wrong shape and sides, and the answer was given."
+ },
+ {
+  "id": 8805,
+  "set": {
+   "concrete": [
+    "Cut straws: 5, 2, 3, 2, 2 and 4 cm.",
+    "Make the shape with the straws.",
+    "Lay the straws end to end.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 18,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       7,
+       "+2"
+      ],
+      [
+       7,
+       10,
+       "+3"
+      ],
+      [
+       10,
+       12,
+       "+2"
+      ],
+      [
+       12,
+       14,
+       "+2"
+      ],
+      [
+       14,
+       18,
+       "+4"
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      5,
+      2,
+      3,
+      2,
+      2,
+      4
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ],
+   "visual": [
+    "Number the sides 1 to 6 around the shape.",
+    "Write each length: 5 + 2 + 3 + 2 + 2 + 4.",
+    "Add the 6 lengths."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "The geoboard and visual tool had the wrong shape and sides, and the answer was given."
+ },
+ {
+  "id": 8794,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 6,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        5,
+        2
+       ],
+       [
+        5,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "perimeter"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      3,
+      2,
+      2,
+      2,
+      5,
+      4
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The geoboard and visual tool showed a rectangle, not the L shape."
+ },
+ {
+  "id": 8797,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "perimeter"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      2,
+      2,
+      2,
+      2,
+      4,
+      4
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The geoboard and visual tool showed a square, not the L shape."
+ },
+ {
+  "id": 8801,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard or grid paper.",
+    "Lay a string around the edge.",
+    "Count the edge squares on each side."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Number the sides 1 to 6 around the shape.",
+    "Write the length of each side.",
+    "Add the 6 lengths."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      3,
+      1,
+      1,
+      2,
+      4,
+      3
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "The geoboard showed a rectangle, not the shape, and the side lengths and answer were given."
+ },
+ {
+  "id": 8791,
+  "set": {
+   "concrete": [
+    "Make the rectangle with 4 strips: 6, 3, 6, 3 cm.",
+    "Lay them end to end and measure."
+   ],
+   "visual": [
+    "Point to the 6 cm side and the 3 cm side.",
+    "Write the length by all 4 sides.",
+    "Add: 6 + 3 + 6 + 3."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "The Check answer was given, and the slide labels only 2 sides."
+ },
+ {
+  "id": 8792,
+  "set": {
+   "concrete": [
+    "Put a counter on each side of the shape.",
+    "Count the counters."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Number each side as you go around."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "The tools did not show the L shape, and the Check answer was given."
+ },
+ {
+  "id": 8793,
+  "set": {
+   "concrete": [
+    "Make 8, 3 and 5 with cubes.",
+    "Put them together and count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      8,
+      3,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "The tool now opens cubes, and the Check answer is not given."
+ },
+ {
+  "id": 8804,
+  "set": {
+   "concrete": [
+    "Put a counter on each side of the shape.",
+    "Count the counters.",
+    "Compare with the 5 sides Tiny added."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Number the sides as you go around."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      7,
+      3,
+      3,
+      2,
+      4,
+      5
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The steps gave the answer, and the tools did not show the shape."
+ },
+ {
+  "id": 8806,
+  "set": {
+   "concrete": [
+    "Put a counter on each side of the T shape.",
+    "Count the counters."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Number the sides as you go around."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 7,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        2,
+        5
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The answer was given, and the tools did not show the T shape."
+ },
+ {
+  "id": 8807,
+  "set": {
+   "visual": [
+    "Point to the small squares in the corners of each shape.",
+    "Test the other corners with a square corner.",
+    "Cross out shapes with other angles."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already draws small squares in the right angles."
+ },
+ {
+  "id": 8808,
+  "set": {
+   "concrete": [
+    "Cut 6 straws: 4, 2, 2, 3, 2 and 5 cm. 1 cm stands for 1 m.",
+    "Make the rug shape with the straws.",
+    "Lay the straws end to end.",
+    "Measure the line with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 18,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       4,
+       "+4"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       11,
+       "+3"
+      ],
+      [
+       11,
+       13,
+       "+2"
+      ],
+      [
+       13,
+       18,
+       "+5"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar with 6 parts.",
+    "Write 4, 2, 2, 3, 2 and 5 in the parts.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "math"
+  ],
+  "why": "One action for each line, straws for meters, a matching tool, and no answer."
+ },
+ {
+  "id": 8809,
+  "set": {
+   "concrete": [
+    "Make A with straws: 4, 2, 2, 2, 2 and 4 cm.",
+    "Make B with straws: 5, 2, 5 and 2 cm.",
+    "Lay each set end to end in a line.",
+    "Compare the 2 lines."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 16,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       4,
+       "+4"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       10,
+       "+2"
+      ],
+      [
+       10,
+       12,
+       "+2"
+      ],
+      [
+       12,
+       16,
+       "+4"
+      ]
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 16,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       7,
+       "+2"
+      ],
+      [
+       7,
+       12,
+       "+5"
+      ],
+      [
+       12,
+       14,
+       "+2"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 6 sides of A.",
+    "Point to the 4 sides of B.",
+    "Add the sides of each shape.",
+    "Circle the greater perimeter."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      4,
+      2,
+      2,
+      2,
+      2,
+      4
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    },
+    {
+     "k": "perimeter",
+     "sides": [
+      5,
+      2,
+      5,
+      2
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "The steps gave both perimeters, and the tools had the wrong sides."
+ }
+]

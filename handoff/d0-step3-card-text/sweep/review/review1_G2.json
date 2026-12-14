@@ -1,0 +1,240 @@
+[
+ {
+  "id": 30,
+  "slug": "g2-add-lengths",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 31,
+  "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+  "slide": 7,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "story objects not written as pieces plus story; steps are sums, not actions",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Make 28 children with base 10'; double colons; hyphen used for minus"
+  },
+  "problem": "Concrete says 'Make 28 children with base 10' instead of naming the pieces plus the story, and the steps do not say what to do with the rods and cubes.",
+  "suggested": "Concrete: Build 28 with ten rods and cubes. They are the children. / Step 1: add 1 rod and 5 cubes. Trade 10 cubes for a rod. Now 43. / Step 2: take away 9. Now 34. Visual: Look at the 2 bars. Bar 1: 28 + 15 = 43. / Bar 2 starts at 43: 43 − 9 = 34. Tools unchanged."
+ },
+ {
+  "id": 32,
+  "slug": "g2-days-and-hours",
+  "slide": 18,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "base10 loaded 48 + 48, text and slide use 24 four times",
+   "wording": "ok"
+  },
+  "problem": "Concrete tool opens base 10 with 48 + 48, but the card says 'Make 24 four times' and the slide says 'Add 24 for each day'; 48 is not a number in the problem.",
+  "suggested": "Either load the tool with the problem's numbers (24 four times, e.g. base10 24 + 24 shown twice, or a 4 x 24 base 10 setup), or change the text to match: Make 24 four times with ten rods and cubes. / Push them into 2 groups: 48 and 48. / Count: 8 rods, 16 cubes. / Trade 10 cubes for a rod: 96. Visual and bar model tool (4 groups of 24, 96) are fine."
+ },
+ {
+  "id": 33,
+  "slug": "g2-pounds-and-pence-us-dollars-cents",
+  "slide": 22,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "matches slide sets; confirm it renders riyals/dirhams, not US coins",
+   "wording": "'notes' (use bills); '(2?)' '(35?)' not plain sentences"
+  },
+  "problem": "Tools match sets A, B, C on the slide (2 bills+25+10, 1 bill+25+10, 2 bills+25+5) and the table answers are right, but the unchanged text uses 'notes' and bracketed questions, and the coins tool carries no currency so it may show US coins rather than the slide's QR 1 and dh pieces.",
+  "suggested": "Concrete: Build A, B and C with play money. / Count the riyal bills in each set. Is it 2? / Count the dirham coins in each set. Is it 35? Visual: Write riyals | dirhams under each set. / Find the set with 2 and 35. Check that the coins tool shows riyals and dirhams."
+ },
+ {
+  "id": 34,
+  "slug": "g2-subtract-fractions",
+  "slide": 9,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "slide already shows the bar; 'Draw' could be 'Look at the bar'",
+   "pedagogy": "color before cutting is easier to manage",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Math and printed strip are right, but the steps cut the strip into 9 loose pieces before coloring, and the visual says draw a bar when the slide already shows the bar with 8 shaded and 5 crossed out.",
+  "suggested": "Concrete: Take the printed ninths strip. Color 8 parts. / Cut the 9 parts apart. / Take away 5 colored parts. Count the colored parts left: 3 ninths. Visual: Look at the bar. 8 parts are shaded. / 5 are crossed out. Count the shaded parts left: 3. / Write 3 over 9."
+ },
+ {
+  "id": 35,
+  "slug": "g2-count-in-fractions-on-a-number-line",
+  "slide": 24,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok ('Jump on 1 tenth' could be 'Jump 1 tenth')"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 36,
+  "slug": "g2-compare-and-order-non-unit-fractions",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok (slide already shows both bars; 'Look at the 2 bars' would also work)",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 37,
+  "slug": "g2-minutes-and-seconds",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 38,
+  "slug": "g2-hundreds",
+  "slide": 13,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "story objects not named ('They are the bags.')",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "three actions in one line"
+  },
+  "problem": "Math is right, but the whole concrete is one line with three actions and the bags are not named as the story.",
+  "suggested": "Concrete: Put out 5 hundreds flats. They are the bags. / Add 2 more flats. / Count in 100s: 500, 600, 700. Visual: Look at the picture: 5 hundreds and 2 hundreds. / Draw a bar: 500 and 200, ? on top."
+ },
+ {
+  "id": 39,
+  "slug": "g2-use-scales",
+  "slide": 9,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "step 2 is a calculation, not an action",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Desk number line matches the slide (0 to 200, 5 gaps) and 200 ÷ 5 = 40 is right, but 'Share 200 into 5 equal gaps: 40 each' is not a hands-on action and gives the answer.",
+  "suggested": "Concrete: Take your desk number line, 0 to 200, with 5 equal gaps. / Make 200 with 20 ten rods. Put the same number in each gap: 4 rods. / Each gap is 40. / Move a counter in 40s to check: 40, 80, 120, 160, 200. Visual: Look at the scale. Count the gaps: 5. / 200 ÷ 5 = 40."
+ },
+ {
+  "id": 40,
+  "slug": "g2-multiply-by-3",
+  "slide": 8,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok if first number-line card in the lesson (confirm)",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "two actions in line 2"
+  },
+  "problem": "Floor routine wording is right if this is the lesson's first number-line card (not checkable from the sample), and it matches the slide's array, number line and bar; line 2 holds two actions and the visual says draw though the slide shows all three pictures.",
+  "suggested": "Concrete: Once, whole class: tape a floor line from 0 to 9. A student walks to 9 in 3s. / Move a counter 3 jumps of 3 on your desk number line: 9. / Build 3 rows of 3 counters. / Lay 3 cube sticks of 3 in a line. / Move to the picture when you are ready. Visual: Look at the array, the number line and the bar. / All 3 show 9."
+ },
+ {
+  "id": 41,
+  "slug": "g2-add-and-subtract-mass",
+  "slide": 4,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "add the trade for a thousands counter; cards on the slide mix counters and flats",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Place value counters and the math are right, but there is no trade to a thousands counter, so '10 hundreds is 1,000' is only stated; the next card on the same slide still uses hundreds flats.",
+  "suggested": "Concrete: Put 1 hundreds counter on your place value mat. / Add 9 more hundreds counters. Count: 10 hundreds. / Trade 10 hundreds for 1 thousands counter: 1,000."
+ },
+ {
+  "id": 42,
+  "slug": "g2-make-decisions",
+  "slide": 19,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "counting the extra 28 needs a trade the steps do not show",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'towers' does not fit rods and cubes; bracketed aside"
+  },
+  "problem": "Tools match (base 10 52 and 24; compare bars Sara 52, Ben 24) and the story now says dirhams like the slide, but the text still says 'Build towers' with a bracket, and Sara's extra 28 cannot be counted from rods and cubes without a trade.",
+  "suggested": "Concrete: Build 52 and 24 with ten rods and cubes. / Put them side by side. Sara has more. / To find how much more, take 24 away from 52. Visual: Draw 2 bars: Sara 52, Ben 24. / The gap is the difference: 52 − 24."
+ },
+ {
+  "id": 43,
+  "slug": "g2-read-time-on-a-digital-clock",
+  "slide": 8,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'the mark for 7' is ambiguous; first line has several actions"
+  },
+  "problem": "The count fix is right and the slide clock shows 8:07, but 'long hand on the mark for 7' can be read as the number 7 (35 minutes).",
+  "suggested": "Concrete: Set a toy clock like the picture. The short hand is just past 8. / Put the long hand 7 small marks after 12. / Count the minutes from 12: 5, then 6, 7. It is 7 minutes past 8. / Write the hour. Then write 2 digits for the minutes: 8:07."
+ }
+]

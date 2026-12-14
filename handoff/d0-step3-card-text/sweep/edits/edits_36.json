@@ -1,0 +1,2601 @@
+[
+ {
+  "id": 5240,
+  "set": {
+   "visual": [
+    "Draw 6 big squares for the hundreds.",
+    "Draw 4 dots for the ones.",
+    "There are no tens, so write 0 in the tens place."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing digits; now a picture of hundreds and ones."
+ },
+ {
+  "id": 5243,
+  "set": {
+   "concrete": [
+    "Take a strip of 5 equal parts.",
+    "Cover 2 parts with cubes.",
+    "Count all the parts: 5.",
+    "Count the covered parts: 2."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed bracket asides."
+ },
+ {
+  "id": 5244,
+  "set": {
+   "concrete": [
+    "Take a printed bar like the one on the slide.",
+    "Put a cube on each part.",
+    "Count the cubes: 8."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cubes cannot go on the projected bar; use a printed bar."
+ },
+ {
+  "id": 5245,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the shaded parts: 4 of 4.",
+    "All 4 fourths shaded is 1 whole."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shaded bar of 4; point to it."
+ },
+ {
+  "id": 5246,
+  "set": {
+   "concrete": [
+    "Take a strip of 3 equal parts: that is 1 whole.",
+    "Cover 1 part with a cube.",
+    "Count the parts not covered: 2."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Point to the 1 blue part.",
+    "Count the 2 orange parts: 2 thirds.",
+    "1 + 2 = 3: 1 whole."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows the bar with 1 blue and 2 orange parts; fixed '1 parts'."
+ },
+ {
+  "id": 5247,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the 3 blue parts.",
+    "Count the 4 white parts: 4 sevenths.",
+    "3 + 4 = 7: 1 whole."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar of 7 with 3 shaded; point to it."
+ },
+ {
+  "id": 5248,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the 2 blue parts.",
+    "Count the 3 white parts: 3 fifths.",
+    "2 + 3 = 5: 1 whole."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar of 5 with 2 shaded; point to it."
+ },
+ {
+  "id": 5252,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the 4 blue parts.",
+    "Count the 2 white parts: 2 sixths.",
+    "4 + 2 = 6: 1 whole."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar of 6 with 4 shaded; point to it."
+ },
+ {
+  "id": 5253,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the 3 blue parts.",
+    "Count the 6 white parts: 6 ninths.",
+    "3 + 6 = 9: 1 whole."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar of 9 with 3 shaded; point to it."
+ },
+ {
+  "id": 5257,
+  "set": {
+   "concrete": [
+    "Take a strip of 9 equal parts: that is 1 whole.",
+    "Cover 5 parts with cubes.",
+    "Count the parts not covered."
+   ],
+   "visual": [
+    "Draw a bar of 9 parts.",
+    "Shade 5 parts.",
+    "Count the empty parts.",
+    "Write that number over 9."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit question slide; steps gave away the answer 4 ninths."
+ },
+ {
+  "id": 5259,
+  "set": {
+   "concrete": [
+    "Take printed strips for 5 fifths, 1 fifth, 8 eighths and 3 fourths.",
+    "Cover the parts for each fraction with cubes.",
+    "Find the strips that are fully covered."
+   ],
+   "visual": [
+    "Draw a bar for each fraction.",
+    "Shade the parts the numerator says.",
+    "Circle the bars that are fully shaded."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide gave away the answer; Circle used in place of the old word."
+ },
+ {
+  "id": 5260,
+  "set": {
+   "concrete": [
+    "Take a strip of 6 equal parts: that is 1 whole.",
+    "Cover 1 part with a blue cube and 2 parts with orange cubes.",
+    "Count the parts not covered."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Point to the 1 blue part and the 2 orange parts.",
+    "Count the white parts.",
+    "Write that number over 6."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide gave away the answer; slide already shows the bar."
+ },
+ {
+  "id": 5261,
+  "set": {
+   "concrete": [
+    "Take a strip of 8 equal parts: that is 1 whole.",
+    "Cover 3 parts with cubes.",
+    "Count the parts not covered.",
+    "Is it 3 or a different number?"
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the 3 blue parts.",
+    "Count the white parts.",
+    "Compare the white parts with 3."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide gave away the answer; slide already shows the bar."
+ },
+ {
+  "id": 5262,
+  "set": {
+   "concrete": [
+    "Put 2 cubes on each of 8 plates.",
+    "Count in 2s: 2, 4, 6, 8, 10, 12, 14, 16."
+   ],
+   "visual": [
+    "Draw a column of 2 dots.",
+    "Draw 8 columns like it.",
+    "Count in 2s: 16."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Steps now name the plates and the array the tools show."
+ },
+ {
+  "id": 5263,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 10,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed place value chart tool that the step does not name."
+ },
+ {
+  "id": 5264,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 75,
+     "b": 25,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed bundles tool that the step does not name."
+ },
+ {
+  "id": 5265,
+  "set": {
+   "concrete": [
+    "Lay 10 rods: that is 100.",
+    "Take away 3 rods.",
+    "Count the rods left in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 100,
+     "b": 30,
+     "op": "-"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Removed bracket aside and the unnamed place value chart tool."
+ },
+ {
+  "id": 5266,
+  "set": {
+   "concrete": [
+    "Take a play 25 dh coin.",
+    "Read the number on the coin: 25.",
+    "It is worth 25 dirhams."
+   ],
+   "visual": [
+    "Point to the coin in box 5.",
+    "Draw a number line from 0 to 25.",
+    "Jump +25 for the coin."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Box 5 has one coin; steps no longer line up and add coins."
+ },
+ {
+  "id": 5268,
+  "set": {
+   "concrete": [
+    "Take a play 5 dh coin and a play 50 dh coin.",
+    "Build 5 with 5 cubes.",
+    "Build 50 with 5 rods.",
+    "50 is more than 5."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed bracket aside and the odd change step; hands-on compare."
+ },
+ {
+  "id": 5269,
+  "set": {
+   "concrete": [
+    "Take a play QR 5 bill and a play 50 dh coin.",
+    "QR 5 is 500 dirhams.",
+    "Build 500 with 5 flats. Build 50 with 5 rods.",
+    "500 is more than 50."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed bracket aside; hands-on compare of 500 and 50."
+ },
+ {
+  "id": 5271,
+  "set": {
+   "concrete": [
+    "Sort: bills on one side of the mat, coins on the other.",
+    "Count the bills in riyals: 5, 6.",
+    "Count the coins in dirhams: 50, 60, 65, 66."
+   ],
+   "visual": [
+    "Point to the 2 bills on the slide. Count 5, 6 riyals.",
+    "Point to the 4 coins. Count 50, 60, 65, 66 dirhams.",
+    "Write each total in the table."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "steps"
+  ],
+  "why": "bills not notes; visual now uses the slide money and the table the tool shows."
+ },
+ {
+  "id": 5273,
+  "set": {
+   "concrete": [
+    "Sort: bills on one side of the mat, coins on the other.",
+    "Count the bills in riyals: 1, 2.",
+    "Count the coins in dirhams: 25, 50, 60, 65, 66."
+   ],
+   "visual": [
+    "Point to the 2 bills on the slide. Count 1, 2 riyals.",
+    "Point to the 5 coins. Count 25, 50, 60, 65, 66 dirhams.",
+    "Write each total in the table."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "steps"
+  ],
+  "why": "bills not notes; visual now uses the slide money and the table the tool shows."
+ },
+ {
+  "id": 5274,
+  "set": {
+   "concrete": [
+    "Count Mo's coins: 50, 100, 150.",
+    "Count Jo's coins: 10, 20, 30, 35, 40, 45.",
+    "Build 150 and 45 with base 10 blocks.",
+    "The 150 pile is bigger."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Mo",
+       "value": 150
+      },
+      {
+       "label": "Jo",
+       "value": 45
+      }
+     ],
+     "unit": "dh"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed question; bar tool no longer shows a difference the problem does not use."
+ },
+ {
+  "id": 5277,
+  "set": {
+   "concrete": [
+    "Take a play QR 1 bill and a play 50 dh coin.",
+    "QR 1 is 100 dirhams.",
+    "Build 100 with 1 flat. Build 50 with 5 rods.",
+    "100 is more than 50."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed bracket aside; hands-on compare of 100 and 50."
+ },
+ {
+  "id": 5278,
+  "set": {
+   "concrete": [
+    "Sort: bills on one side of the mat, coins on the other.",
+    "Count the bills in riyals: 10, 15.",
+    "Count the coins in dirhams: 25, 35, 36."
+   ],
+   "visual": [
+    "Draw 2 rectangles for the bills: QR 10 and QR 5.",
+    "Draw 3 circles for the coins: 25, 10 and 1.",
+    "Write the riyal total and the dirham total in the table."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "steps"
+  ],
+  "why": "bills not notes; visual is now a drawn picture plus the table the tool shows."
+ },
+ {
+  "id": 5279,
+  "set": {
+   "concrete": [
+    "Count the coins: 50, 75, 100, 110.",
+    "Exchange 100 dirhams of coins for a QR 1 bill.",
+    "Now: 1 riyal and 10 dirhams."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "bill not note."
+ },
+ {
+  "id": 5280,
+  "set": {
+   "concrete": [
+    "Sort: bills on one side of the mat, coins on the other.",
+    "Count the bills in riyals, greatest first.",
+    "Count the coins in dirhams, greatest first."
+   ],
+   "visual": [
+    "Point to the 3 bills on the slide. Count them in riyals.",
+    "Point to the 3 coins. Count them in dirhams.",
+    "Write each total in the table."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool",
+   "steps"
+  ],
+  "why": "Exit question slide: no running totals; bills not notes; visual uses slide money and table."
+ },
+ {
+  "id": 5281,
+  "set": {
+   "concrete": [
+    "Lay play bills: QR 5, QR 1, QR 1.",
+    "Count the bills in riyals, greatest first.",
+    "There are no coins."
+   ],
+   "visual": [
+    "Point to the 3 bills on the slide.",
+    "Count on from the QR 5 bill.",
+    "Write the riyals in the table."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool",
+   "steps"
+  ],
+  "why": "Question slide gave the total; bills not notes; visual uses slide bills and table."
+ },
+ {
+  "id": 5282,
+  "set": {
+   "concrete": [
+    "Lay play coins: 50, 25, 10, 5 and 1 dh.",
+    "Start with the 50 dh coin.",
+    "Count on to 60 with one more coin."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 60.",
+    "Jump +50 for the 50 dh coin.",
+    "Find the coin that jumps to 60."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 60,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       50,
+       "+50"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: steps and number line gave away the 10 dh coin."
+ },
+ {
+  "id": 5283,
+  "set": {
+   "concrete": [
+    "Build A, B and C with play money.",
+    "Count the riyal bills in each set.",
+    "Count the dirham coins in each set.",
+    "Find the set with 2 riyals and 35 dirhams."
+   ],
+   "visual": [
+    "Point to set A, then B, then C.",
+    "Write the riyals and dirhams for each set in the table.",
+    "Find the set with 2 riyals and 35 dirhams."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed questions; visual names the slide sets and the table the tool shows."
+ },
+ {
+  "id": 5284,
+  "set": {
+   "concrete": [
+    "Put 6 play 1 dh coins in a row.",
+    "Put 3 play 25 dh coins in a row.",
+    "Count the value of each row.",
+    "Build each value with rods and cubes. Compare."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "bills": [],
+     "grade": "Grade 2"
+    },
+    {
+     "k": "coins",
+     "coins": [
+      25,
+      25,
+      25
+     ],
+     "bills": [],
+     "grade": "Grade 2"
+    }
+   ],
+   "visual": [
+    "Point to the 6 coins and the 3 coins on the slide.",
+    "Draw a bar for the value of each row.",
+    "Compare the bars."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: steps and bar tool gave the two values and a difference."
+ },
+ {
+  "id": 5285,
+  "set": {
+   "concrete": [
+    "Put 4 play 25 dh coins in a row.",
+    "Count on in 25s.",
+    "Compare the total with 100 dirhams: 1 riyal."
+   ],
+   "visual": [
+    "Point to the 4 coins on the slide.",
+    "Draw a bar with 4 equal parts. Write 25 in each part.",
+    "Add the parts. Compare with 100."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      25,
+      25,
+      25,
+      25
+     ],
+     "answer": 100
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Question slide gave the total; bill not note; bar tool whole now hidden."
+ },
+ {
+  "id": 5286,
+  "set": {
+   "visual": [
+    "Point to the clock in box 1.",
+    "The long hand points to 6.",
+    "The short hand is between 7 and 8: half past 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "7:30"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the clock; point to it; tool now the clock not fraction circles."
+ },
+ {
+  "id": 5287,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 2,
+     "shade": 1,
+     "line": true
+    }
+   ],
+   "visual": [
+    "Point to each shape in box 2.",
+    "Look at the 2 parts in each shape.",
+    "The first shape has 2 parts the same size."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the 2 shapes; point to them; tools match the fold and the shapes."
+ },
+ {
+  "id": 5289,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 56,
+     "b": 23,
+     "op": "-"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed place value chart tool the step does not name."
+ },
+ {
+  "id": 5290,
+  "set": {
+   "concrete": [
+    "Build 36: 3 rods and 6 cubes.",
+    "Count the rods in 10s: 10, 20, 30.",
+    "Count on the cubes: 31, 32, 33, 34, 35, 36."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 36,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the 3 rods in box 5.",
+    "Point to the 6 cubes.",
+    "Count: 10, 20, 30, then 31 to 36."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 36,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Concrete was only counting; slide shows the rods and cubes; tools match."
+ },
+ {
+  "id": 5291,
+  "set": {
+   "concrete": [
+    "Take a hundred flat.",
+    "Lay 10 rods on it, one at a time.",
+    "The 10 rods cover it exactly: 10 tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 100,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was one long line; removed unnamed place value chart tool."
+ },
+ {
+  "id": 5292,
+  "set": {
+   "visual": [
+    "Point to the chart in box 7.",
+    "Read each column: 3 hundreds, 4 tens, 2 ones.",
+    "Write the digits in the same order: 342."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the H T O chart; point to it."
+ },
+ {
+  "id": 5294,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 317,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the chart on the slide: 3, 1, 7.",
+    "Under the 3, write three hundred.",
+    "Under the 1 and the 7, write seventeen."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the chart; point to it; removed unnamed tool."
+ },
+ {
+  "id": 5296,
+  "set": {
+   "visual": [
+    "Point to the 3 flats on the slide: 300.",
+    "Point to the 5 rods: 50.",
+    "Point to the 1 cube: 1."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual was writing only; now points to the slide blocks; tool had a bad setup."
+ },
+ {
+  "id": 5297,
+  "set": {
+   "visual": [
+    "Point to the chart on the slide.",
+    "Under four hundred, write 4.",
+    "Under twenty, write 2.",
+    "Under three, write 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the chart; point to it."
+ },
+ {
+  "id": 5299,
+  "set": {
+   "visual": [
+    "Draw 6 squares for the hundreds.",
+    "Draw 5 dots for the ones.",
+    "There are no tens: write 0 in the tens place."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing digits; now a drawn picture first."
+ },
+ {
+  "id": 5300,
+  "set": {
+   "concrete": [
+    "Build 615, 650 and 6,050 with place value counters.",
+    "Find the one with 6 hundreds, 5 tens and 0 ones: 650."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 650
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Removed question; tool now only the place value counters the step names."
+ },
+ {
+  "id": 5301,
+  "set": {
+   "visual": [
+    "Point to the chart on the slide.",
+    "Read each column: 1 hundred, 5 tens, 3 ones.",
+    "Write the digits in the same order."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the chart; point to it."
+ },
+ {
+  "id": 5302,
+  "set": {
+   "concrete": [
+    "Build 406: 4 flats and 6 cubes.",
+    "Leave the tens place empty: 0 rods.",
+    "Read hundreds, tens, ones."
+   ],
+   "visual": [
+    "Point to the chart on the slide.",
+    "Read each column: 4 hundreds, 0 tens, 6 ones.",
+    "Write the digits in the same order."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 406,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Concrete was one line; visual now points to the slide chart; tool show value fixed."
+ },
+ {
+  "id": 5303,
+  "set": {
+   "concrete": [
+    "Build 271: 2 flats, 7 rods and 1 cube.",
+    "Read hundreds, tens, ones."
+   ],
+   "visual": [
+    "Point to the chart on the slide.",
+    "Read each column: 2 hundreds, 7 tens, 1 one.",
+    "Write the digits in the same order."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 271,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete was one line with '1 cubes'; visual points to the chart; tool show value fixed."
+ },
+ {
+  "id": 5305,
+  "set": {
+   "concrete": [
+    "Build 359 with base 10 on a place value chart.",
+    "Count each column: 3 hundreds, 5 tens, 9 ones.",
+    "Write what each column is worth."
+   ],
+   "visual": [
+    "Draw a part-whole model with 359 in the middle.",
+    "Draw 3 empty part circles.",
+    "Write what each digit is worth in a part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 359,
+     "parts": [
+      "?",
+      "?",
+      "?"
+     ],
+     "answers": [
+      300,
+      50,
+      9
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit question slide: steps and tool gave away 300 + 50 + 9."
+ },
+ {
+  "id": 5306,
+  "set": {
+   "concrete": [
+    "Build 482 with base 10 on a place value chart.",
+    "Count each column: 4 hundreds, 8 tens, 2 ones.",
+    "Write what each column is worth."
+   ],
+   "visual": [
+    "Draw a part-whole model with 482 in the middle.",
+    "Draw 3 empty part circles.",
+    "Write what each digit is worth in a part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 482,
+     "parts": [
+      "?",
+      "?",
+      "?"
+     ],
+     "answers": [
+      400,
+      80,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: steps and tool gave away 400 + 80 + 2."
+ },
+ {
+  "id": 5307,
+  "set": {
+   "concrete": [
+    "Say two hundred thirty-nine slowly.",
+    "Build each part with base 10.",
+    "Put the pieces on a place value chart.",
+    "Read the digits."
+   ],
+   "visual": [
+    "Draw 2 squares, 3 sticks and 9 dots.",
+    "Write a digit for each place in an H T O chart."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide gave away 239; visual now a drawn picture."
+ },
+ {
+  "id": 5308,
+  "set": {
+   "concrete": [
+    "Build 560 with base 10: 5 flats and 6 rods.",
+    "Say the hundreds.",
+    "Say the tens. There are no ones to say."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 560,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 5 squares and 6 sticks.",
+    "Under the squares, write the word for the hundreds.",
+    "Under the sticks, write the word for the tens."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Question slide gave away the words; removed unnamed tool; visual now a drawing."
+ },
+ {
+  "id": 5309,
+  "set": {
+   "concrete": [
+    "Build 40, 7 and 900 with base 10.",
+    "Put each part in its column on a place value chart.",
+    "Read the digits."
+   ],
+   "visual": [
+    "Draw 9 squares, 4 sticks and 7 dots.",
+    "Write a digit for each place in an H T O chart."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide gave away 947; visual now a drawn picture."
+ },
+ {
+  "id": 5310,
+  "set": {
+   "concrete": [
+    "Build 805 with base 10 on a place value chart.",
+    "Count each column: 8 hundreds, 0 tens, 5 ones.",
+    "Write what each column is worth."
+   ],
+   "visual": [
+    "Draw a part-whole model with 805 in the middle.",
+    "Draw 2 empty part circles.",
+    "Write what the hundreds and the ones are worth."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 805,
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      800,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: steps and tool gave away 800 + 5."
+ },
+ {
+  "id": 5311,
+  "set": {
+   "concrete": [
+    "Build three hundred four: 3 flats and 4 cubes.",
+    "Put them on a place value chart.",
+    "Count the places you use. Compare with 3004."
+   ],
+   "visual": [
+    "Draw 3 squares for hundreds and 4 dots for ones.",
+    "Write the number in an H T O chart.",
+    "Count the digits. Compare with 3004."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide gave away 304; visual now a drawn picture."
+ },
+ {
+  "id": 5312,
+  "set": {
+   "concrete": [
+    "Build 470 with base 10: 4 flats and 7 rods.",
+    "Build each card that you can.",
+    "Find the 2 cards that match the 470 build."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 470,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 4 squares and 7 sticks for 470.",
+    "Write 470 in a place value chart.",
+    "Check each card against the chart."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Question slide gave away the matches; removed unnamed tool; visual now a drawing."
+ },
+ {
+  "id": 5314,
+  "set": {
+   "visual": [
+    "Point to the long hand on the clock in box 2.",
+    "Count in 5s from 12 to the long hand: 5, 10, 15, 20."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "4:20",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the clock; point to it; tool now the clock."
+ },
+ {
+  "id": 5315,
+  "set": {
+   "concrete": [
+    "Put a counter on 45 on a desk number line.",
+    "Jump in 5s to 60: 3 jumps.",
+    "3 jumps of 5 is 15."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "steps"
+  ],
+  "why": "Counter now on a printed desk number line; one action per line."
+ },
+ {
+  "id": 5316,
+  "set": {
+   "concrete": [
+    "Build 45: 4 rods and 5 cubes.",
+    "Add 3 rods.",
+    "Count in 10s: 55, 65, 75."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "b": 30,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split the one long line; tool builds 45 first and no unnamed bundles."
+ },
+ {
+  "id": 5317,
+  "set": {
+   "visual": [
+    "Point to the clock in box 5.",
+    "The long hand points to 3: a quarter of the way round.",
+    "The short hand is just past 9: quarter past 9."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it."
+ },
+ {
+  "id": 5318,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "to": "1:00"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now a clock going once round, as the drawing."
+ },
+ {
+  "id": 5319,
+  "set": {
+   "concrete": [
+    "Build 60 with 6 rods.",
+    "Swap 1 rod for 10 cubes.",
+    "Take away 5 cubes. 55 are left."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Step now names the rods and cubes the tool shows."
+ },
+ {
+  "id": 5320,
+  "set": {
+   "visual": [
+    "Point to the long red hand on the slide clock.",
+    "Count in 5s from 12 to the long hand: 20 minutes.",
+    "Point to the short blue hand: just past 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "3:20",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual was only writing; now uses the slide clock; tool now the clock."
+ },
+ {
+  "id": 5321,
+  "set": {
+   "visual": [
+    "Point to the long red hand on the slide clock.",
+    "Count the small marks from 12 to the long hand: 7 minutes.",
+    "Point to the short blue hand: just past 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "8:07",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual was only writing; now uses the slide clock; tool now the clock."
+ },
+ {
+  "id": 5322,
+  "set": {
+   "visual": [
+    "Point to the long red hand on the slide clock.",
+    "Count in 5s from 12 to the long hand: 55 minutes.",
+    "Point to the short blue hand: just past 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "5:55",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual was only writing; now uses the slide clock; tool now the clock."
+ },
+ {
+  "id": 5323,
+  "set": {
+   "visual": [
+    "Point to the long red hand on the slide clock.",
+    "Count in 5s from 12 to the long hand: 30 minutes.",
+    "Point to the short blue hand: just past 11."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "11:30",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual was only writing; now uses the slide clock; tool now the clock."
+ },
+ {
+  "id": 5324,
+  "set": {
+   "visual": [
+    "Point to the long red hand on the slide clock.",
+    "Count in 5s from 12 to the long hand: 45 minutes.",
+    "Point to the short blue hand: just past 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "6:45",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual was only writing; now uses the slide clock; tool now the clock."
+ },
+ {
+  "id": 5327,
+  "set": {
+   "visual": [
+    "Point to the long red hand on the slide clock.",
+    "Count in 5s from 12 to the long hand: 10 minutes.",
+    "Point to the short blue hand: just past 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "7:10",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual was only writing; now uses the slide clock; tool now the clock."
+ },
+ {
+  "id": 5328,
+  "set": {
+   "visual": [
+    "Point to the long red hand on the slide clock.",
+    "Count in 5s from 12 to the long hand: 5 minutes.",
+    "Point to the short blue hand: just past 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "8:05",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual was only writing; now uses the slide clock; tool now the clock."
+ },
+ {
+  "id": 5325,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "10:40",
+     "digital": true,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now the clock the drawing step uses."
+ },
+ {
+  "id": 5326,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "4:20",
+     "digital": true,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now the clock, not a number line."
+ },
+ {
+  "id": 5329,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "6:35",
+     "digital": true,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now the clock, not a number line."
+ },
+ {
+  "id": 5330,
+  "set": {
+   "concrete": [
+    "Set a toy clock like the slide clock.",
+    "Count the minutes in 5s from 12 to the long hand.",
+    "Find the hour the short hand has just passed.",
+    "Write the hour, then 2 digits for the minutes."
+   ],
+   "visual": [
+    "Point to the long red hand on the slide clock.",
+    "Count in 5s from 12 to the long hand.",
+    "Point to the short blue hand. Find the hour it has just passed."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "9:45",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave away the time; visual now uses the slide clock; tool now the clock."
+ },
+ {
+  "id": 5331,
+  "set": {
+   "concrete": [
+    "Set a toy clock like the slide clock.",
+    "Count the minutes in 5s from 12 to the long hand.",
+    "Find the hour the short hand has just passed.",
+    "Write the hour, then 2 digits for the minutes."
+   ],
+   "visual": [
+    "Point to the long red hand on the slide clock.",
+    "Count in 5s from 12 to the long hand.",
+    "Point to the short blue hand. Find the hour it has just passed."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "2:30",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave away the time; visual now uses the slide clock; tool now the clock."
+ },
+ {
+  "id": 5333,
+  "set": {
+   "concrete": [
+    "Set a toy clock like the slide clock.",
+    "Count the minutes in 5s from 12 to the long hand.",
+    "Find the hour the short hand has just passed.",
+    "Write the hour, then 2 digits for the minutes."
+   ],
+   "visual": [
+    "Point to the long red hand on the slide clock.",
+    "Count in 5s from 12 to the long hand.",
+    "Point to the short blue hand. Find the hour it has just passed."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "10:50",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide gave away the time; visual now uses the slide clock; tool now the clock."
+ },
+ {
+  "id": 5332,
+  "set": {
+   "concrete": [
+    "Read the digital clock: 9:15.",
+    "Find the hour: the number before the dots.",
+    "Find the minutes: the number after the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: step gave away answer a."
+ },
+ {
+  "id": 5334,
+  "set": {
+   "concrete": [
+    "Read 4:25: 25 minutes past 4.",
+    "Count in 5s round a toy clock to 25.",
+    "Stop the long hand there.",
+    "Put the short hand just past 4."
+   ],
+   "visual": [
+    "Count in 5s round the slide clock to 25.",
+    "Draw the long hand there.",
+    "Draw the short hand just past 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "4:25",
+     "digital": true,
+     "hands": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: steps gave away where the long hand goes; tool now a clock."
+ },
+ {
+  "id": 5335,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 5 minutes to 6.",
+    "Look at the short hand: it is not yet at 6.",
+    "Count the minutes past 5 in 5s from 12."
+   ],
+   "visual": [
+    "Put your finger on 60 on a number line.",
+    "Jump back 5.",
+    "Write the hour, then the minutes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: steps gave away 55 and 5:55."
+ },
+ {
+  "id": 5336,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Jump 1 from 9 to 10.",
+    "Jump 5 from 10 to 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual line was a fragment; now full one-action sentences."
+ },
+ {
+  "id": 5337,
+  "set": {
+   "visual": [
+    "Draw a number line from 50 to 65.",
+    "Start at 50 for the 50 dh coin.",
+    "Jump +10, then +5."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual named a 0 to 70 line; tool shows 50 to 65."
+ },
+ {
+  "id": 5338,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 70,
+     "b": 30,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 100 in tens.",
+    "Jump from 70 to 100: 3 jumps of 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       70,
+       80,
+       "+10"
+      ],
+      [
+       80,
+       90,
+       "+10"
+      ],
+      [
+       90,
+       100,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Removed unnamed bundles tool; number line now shows 3 jumps of 10."
+ },
+ {
+  "id": 5339,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 73,
+     "b": 28,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw an open number line.",
+    "Jump back 30 from 73 to 43.",
+    "Jump forward 2 to 45."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Removed unnamed bundles tool; visual fragment fixed."
+ },
+ {
+  "id": 5340,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 4,
+     "total": "?",
+     "answer": 20
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now groups of dots as drawn, not an array."
+ },
+ {
+  "id": 5341,
+  "set": {
+   "visual": [
+    "Point to the array in box 6.",
+    "Circle each row: 2 rows of 5.",
+    "2 rows of 5 is 2 × 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 5
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the array; circle rows on it; tool now the array."
+ },
+ {
+  "id": 5342,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 5,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now the array the step draws."
+ },
+ {
+  "id": 5343,
+  "set": {
+   "visual": [
+    "Point to the red 4 by 3 array.",
+    "Point to the blue 3 by 4 array.",
+    "Count both: 12 and 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 4,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows both arrays; point to them; tool now an array."
+ },
+ {
+  "id": 5344,
+  "set": {
+   "visual": [
+    "Point to the 2 × 6 array and the 7 × 2 array.",
+    "Match them column by column.",
+    "One column of 2 is left on 7 × 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 7,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows both arrays; point to them; tool now an array."
+ },
+ {
+  "id": 5345,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 15,
+     "groups": 3,
+     "mode": "share",
+     "answer": 5
+    }
+   ],
+   "visual": [
+    "Point to the 2 bars of 15.",
+    "One bar has 3 parts of 5.",
+    "One bar has 5 parts of 3.",
+    "The parts of 5 are bigger."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 2 bars; concrete tool now the plates the step names."
+ },
+ {
+  "id": 5346,
+  "set": {
+   "visual": [
+    "Point to the 3 by 5 array.",
+    "Point to the 5 by 3 array.",
+    "Count both: 15 and 15."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 3,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows both arrays; point to them; tool now an array."
+ },
+ {
+  "id": 5347,
+  "set": {
+   "concrete": [
+    "Make 5 cube sticks of 6.",
+    "Make 4 cube sticks of 6.",
+    "Line them up: one has an extra stick of 6."
+   ],
+   "visual": [
+    "Point to the red 5 by 6 array.",
+    "Point to the blue 4 by 6 array.",
+    "Match the rows: 1 row of 6 is left."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 6,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "54 loose counters is too many; slide shows both arrays; tool now an array."
+ },
+ {
+  "id": 5348,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 18,
+     "groups": 2,
+     "mode": "share",
+     "answer": 9
+    }
+   ],
+   "visual": [
+    "Point to the 2 bars of 18.",
+    "One bar has 2 parts. One bar has 3 parts.",
+    "Write 9 and 6 in the parts."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 2 bars; concrete tool now the plates the step names."
+ },
+ {
+  "id": 5349,
+  "set": {
+   "concrete": [
+    "Make 3 cube sticks of 8.",
+    "Make fewer sticks of 8: 2, 1 or 0.",
+    "Compare: 3 sticks is more."
+   ],
+   "visual": [
+    "Point to the 3 rows of 8 on the slide.",
+    "Draw 2 rows of 8 in the box."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 8,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Too many loose counters; slide already shows 3 groups of 8; tool now an array."
+ },
+ {
+  "id": 5350,
+  "set": {
+   "visual": [
+    "Point to the 3 by 6 array.",
+    "Point to the 6 by 3 array.",
+    "Count both: 18."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 3,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows both arrays; point to them; tool now an array."
+ },
+ {
+  "id": 5351,
+  "set": {
+   "concrete": [
+    "Build 4 × 3 with 12 counters.",
+    "Move them into 2 rows of 6: still 12.",
+    "Make 8 × 3 and 4 × 6 with cube sticks: 24 and 24.",
+    "Make 5 × 3 and 3 × 4 with cube sticks: 15 and 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 3,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete missed the third pair and used too many loose counters; tool now an array."
+ },
+ {
+  "id": 5352,
+  "set": {
+   "concrete": [
+    "Make 8 cube sticks of 4. Lay them in rows on a tray.",
+    "Turn the tray a quarter turn.",
+    "Now it is 4 rows of 8: the same cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 8,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "32 loose counters is too many; tool now an array."
+ },
+ {
+  "id": 5353,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 5 counters on a tray.",
+    "Turn the tray a quarter turn.",
+    "Count the rows and the counters in each row now."
+   ],
+   "visual": [
+    "Point to the red 4 by 5 array.",
+    "Point to the blue 5 by 4 array.",
+    "Count the dots in each array."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit question slide: steps gave the answer; slide shows both arrays; tool now an array."
+ },
+ {
+  "id": 5354,
+  "set": {
+   "concrete": [
+    "Build 5 columns of 2 and 4 columns of 2.",
+    "Line them up side by side.",
+    "Find the one with more columns."
+   ],
+   "visual": [
+    "Point to the 5 × 2 array and the 4 × 2 array.",
+    "Match the columns one by one.",
+    "Look for a column left over."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: steps gave away the answer; slide shows both arrays; tool now an array."
+ },
+ {
+  "id": 5355,
+  "set": {
+   "visual": [
+    "Draw each pair as arrays.",
+    "Find a factor that is the same.",
+    "Compare the other numbers."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 6
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Removed question; tool now an array."
+ },
+ {
+  "id": 5356,
+  "set": {
+   "concrete": [
+    "Share 24 counters onto 2 plates, then onto 3 plates.",
+    "Share 30 counters onto 10 plates, then onto 6 plates.",
+    "Share 16 counters onto 2 plates, then onto 4 plates.",
+    "Compare one plate from each pair."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 24,
+     "groups": 2,
+     "mode": "share",
+     "answer": 12
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete missed the third pair; tool now the plates the step names."
+ },
+ {
+  "id": 5357,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now an array, as the step draws."
+ },
+ {
+  "id": 5358,
+  "set": {
+   "concrete": [
+    "Share 20 counters onto 4 plates.",
+    "Share 20 counters onto 5 plates.",
+    "Compare one plate from each."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 20,
+     "groups": 4,
+     "mode": "share",
+     "answer": 5
+    }
+   ],
+   "visual": [
+    "Point to the 2 bars of 20.",
+    "Count the parts in each bar: 4 and 5.",
+    "Compare the size of one part from each bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: steps gave away the shares; slide shows the bars; tool now plates."
+ },
+ {
+  "id": 5359,
+  "set": {
+   "concrete": [
+    "Share 12 counters into 4 bowls.",
+    "Share 12 counters onto 3 plates.",
+    "Compare one bowl and one plate."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 12,
+     "groups": 4,
+     "mode": "share",
+     "answer": 3
+    }
+   ],
+   "visual": [
+    "Point to the 2 bars of 12.",
+    "Count the parts in each bar: 4 and 3.",
+    "Compare the size of one part from each bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: steps gave away the answer; slide shows the bars; tool now sharing."
+ },
+ {
+  "id": 5361,
+  "set": {
+   "visual": [
+    "Point to the pentagon in box 2.",
+    "Touch each side as you count: 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the pentagon; point to it."
+ },
+ {
+  "id": 5363,
+  "set": {
+   "visual": [
+    "Point to the clock in box 4.",
+    "The long hand points to 3: a quarter of the way round.",
+    "The short hand is just past 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it."
+ },
+ {
+  "id": 5365,
+  "set": {
+   "visual": [
+    "Point to the bar in box 6.",
+    "Count the 3 blue parts.",
+    "Count the 2 white parts: 2 fifths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar; point to it."
+ },
+ {
+  "id": 5366,
+  "set": {
+   "concrete": [
+    "Lay 10 rods: that is 100.",
+    "Share them into 2 equal groups: 5 rods each.",
+    "5 rods is 50."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed bracket aside."
+ },
+ {
+  "id": 5367,
+  "set": {
+   "visual": [
+    "Point to the bar of 15 on the slide.",
+    "Point to the 3 blue parts: the red balloons.",
+    "Point to the 2 white parts under the ?: 3 + 3 = 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar of 15; point to it."
+ },
+ {
+  "id": 5368,
+  "set": {
+   "concrete": [
+    "Lay out 10 cubes in a row for the 10 km race.",
+    "Split them into 5 equal parts: 2 each.",
+    "4 parts are run. 1 part is left: 2 km."
+   ],
+   "visual": [
+    "Point to the bar of 10 km on the slide.",
+    "Count the 4 blue parts that Alex has run.",
+    "Point to the white part under the ?: 2 km."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Removed bracket aside; slide already shows the bar."
+ },
+ {
+  "id": 5369,
+  "set": {
+   "concrete": [
+    "Lay out 4 play QR 10 bills: 40 riyals. It is 2 equal parts.",
+    "Share them into 2 groups: QR 20 in each.",
+    "The whole is 3 parts: 3 × 20 = 60."
+   ],
+   "visual": [
+    "Point to the bar: 40 riyals is under 2 parts.",
+    "Write 20 in every part.",
+    "Add the 3 parts: 60."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Money is riyals, not dirhams; slide already shows the bar."
+ },
+ {
+  "id": 5370,
+  "set": {
+   "visual": [
+    "Point to the bar of 32 with 8 parts.",
+    "Write 4 in each box: 32 ÷ 8 = 4.",
+    "Point to the last part under the ?: 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar of 32 in 8 parts; point to it."
+ },
+ {
+  "id": 5371,
+  "set": {
+   "concrete": [
+    "Share 20 counters into 5 groups: 4 each.",
+    "Take 4 groups: 16.",
+    "Take 1 group away from 20: 16 again."
+   ],
+   "visual": [
+    "Point to the bar of 20 on the slide.",
+    "Count the 4 blue parts: 16.",
+    "Point to the white part: 4. 20 − 4 = 16."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Removed bracket aside; slide already shows the bar."
+ },
+ {
+  "id": 5372,
+  "set": {
+   "concrete": [
+    "Make a tower: 2 blue cubes for milk.",
+    "Add 6 white cubes for water.",
+    "Add 3 orange cubes for juice.",
+    "Count all the cubes: 11. 3 are orange."
+   ],
+   "visual": [
+    "Point to the bar of 11 parts on the slide.",
+    "Count the 3 orange parts for juice.",
+    "Count all the parts: 11."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Removed bracket asides and matched slide colors; slide already shows the bar."
+ },
+ {
+  "id": 5373,
+  "set": {
+   "concrete": [
+    "Lay out play bills: QR 100 and 7 QR 10.",
+    "Swap the QR 100 for 2 QR 50. Give 1 to each child.",
+    "Swap 1 QR 10 for 2 QR 5. Share the 70: 35 each.",
+    "50 + 35 = 85 each."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "bills not notes; sharing now works with real play bills."
+ },
+ {
+  "id": 5374,
+  "set": {
+   "concrete": [
+    "Count out 12 counters for the dates.",
+    "Share them into 4 equal groups: 3 in each.",
+    "1 group is eaten. 3 groups are left: 9."
+   ],
+   "visual": [
+    "Point to the bar of 12: 4 parts of 3 dots.",
+    "Point to the 1 blue part: eaten.",
+    "Count the dots in the 3 white parts: 9."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the bar with dots; fixed '1 groups' and '1 parts'."
+ },
+ {
+  "id": 5376,
+  "set": {
+   "concrete": [
+    "Count 24 counters. Share them into 4 groups: 6 each.",
+    "Take away 1 group: 18 left.",
+    "Share the 18 into 3 groups: 6 each.",
+    "Give away 1 group: 12 left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each line now one action."
+ },
+ {
+  "id": 5377,
+  "set": {
+   "concrete": [
+    "Count out 15 counters for the cakes.",
+    "Share them into 5 equal groups.",
+    "Take away 2 groups for the iced cakes.",
+    "Count the counters left."
+   ],
+   "visual": [
+    "Point to the bar of 15 with 5 parts.",
+    "Find 15 ÷ 5. Write it in each box.",
+    "Add the white parts under the ?."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit question slide gave away 9; slide already shows the bar."
+ },
+ {
+  "id": 5378,
+  "set": {
+   "concrete": [
+    "Lay out 20 cubes in a row for the 20 km walk.",
+    "Split them into 4 equal parts.",
+    "3 parts are walked. Count the cubes in the part left."
+   ],
+   "visual": [
+    "Point to the bar of 20 km with 4 parts.",
+    "Find 20 ÷ 4. Write it in each box.",
+    "Point to the white part under the ?."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Question slide gave away 5 km; one action per line; slide shows the bar."
+ },
+ {
+  "id": 5379,
+  "set": {
+   "concrete": [
+    "Share 8 counters into 4 groups.",
+    "Take 3 groups and 1 group. Count them all.",
+    "Share 9 counters into 3 groups.",
+    "Take 1 group and 2 groups. Count them all."
+   ],
+   "visual": [
+    "Draw a bar of 8 in 4 parts and a bar of 9 in 3 parts.",
+    "Shade the parts in each sum.",
+    "Count what the shaded parts make."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide gave away True and False; one action per line."
+ },
+ {
+  "id": 5380,
+  "set": {
+   "concrete": [
+    "Share 20 counters into 5 groups: 4 each.",
+    "Take 2 groups. Take the other 3 groups.",
+    "Count all the groups together."
+   ],
+   "visual": [
+    "Point to the bar of 20 on the slide.",
+    "Count the 2 blue parts: 8.",
+    "Count the 3 white parts.",
+    "Add all 5 parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture"
+  ],
+  "why": "Question slide gave away 12; removed bracket asides; slide shows the bar."
+ },
+ {
+  "id": 5381,
+  "set": {
+   "concrete": [
+    "Lay out 8 play QR 1 bills: 8 riyals. It is 2 equal parts.",
+    "Share them into 2 groups.",
+    "The whole is 3 groups. Make a third group the same size.",
+    "Count all the bills."
+   ],
+   "visual": [
+    "Point to the bar: 8 riyals is under 2 parts.",
+    "Find 8 ÷ 2. Write it in each part.",
+    "Add the 3 parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Money is riyals; question slide gave away 12; slide shows the bar."
+ },
+ {
+  "id": 5382,
+  "set": {
+   "concrete": [
+    "Lay out 3 play QR 10 bills: 30 riyals. It is 3 equal parts.",
+    "Each part is 1 bill: QR 10.",
+    "The whole is 4 parts. Add 1 more QR 10 bill.",
+    "Count all the bills."
+   ],
+   "visual": [
+    "Point to the bar: 30 riyals is under 3 parts.",
+    "Find 30 ÷ 3. Write it in each part.",
+    "Add the 4 parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Money is riyals; question slide gave away 40; slide shows the bar."
+ },
+ {
+  "id": 5383,
+  "set": {
+   "concrete": [
+    "Share 10 counters into 5 groups: 2 each.",
+    "Take 3 groups.",
+    "Take 1 more group.",
+    "Count all the counters you took."
+   ],
+   "visual": [
+    "Draw a bar of 10 in 5 parts.",
+    "Shade 3 parts, then 1 more part.",
+    "Count the shaded amount."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide gave away 8; one action per line."
+ }
+]

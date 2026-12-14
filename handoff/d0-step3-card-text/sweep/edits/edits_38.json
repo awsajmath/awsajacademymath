@@ -1,0 +1,3171 @@
+[
+ {
+  "id": 5543,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 90.",
+    "Jump 50, then 25, then 10: 85."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual line was a fragment; made it a clear drawing action."
+ },
+ {
+  "id": 5544,
+  "set": {
+   "concrete": [
+    "Measure and cut 2 paper strips of 5 cm.",
+    "Measure and cut 2 paper strips of 3 cm.",
+    "Make a rectangle with the 4 strips.",
+    "Add the 4 sides: 5 + 3 + 5 + 3 = 16 cm."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Concrete step gave the 16 cm answer as the starting string; now build the sides and add."
+ },
+ {
+  "id": 5545,
+  "set": {
+   "visual": [
+    "Draw an open number line from 56.",
+    "Jump +30 to 86, then +7 to 93."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual first line was a fragment."
+ },
+ {
+  "id": 5546,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the red long hand: it points to 12.",
+    "Point to the blue short hand: it points to 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock and its short hand is blue, not red."
+ },
+ {
+  "id": 5547,
+  "set": {
+   "visual": [
+    "Point to the red long hand: it points to 6.",
+    "Trace the half of the clock from 12 to 6.",
+    "Point to the blue short hand: it is just past 2."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it instead of drawing."
+ },
+ {
+  "id": 5548,
+  "set": {
+   "visual": [
+    "Draw a number track from 1 to 12.",
+    "Put your finger on 10.",
+    "Step back 1 box: 9."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual lines were a fragment and two actions in one line."
+ },
+ {
+  "id": 5549,
+  "set": {
+   "concrete": [
+    "Build I, II and III with 1, 2 and 3 straws.",
+    "Make V with 2 straws: 5.",
+    "Put 1 straw before V: IV is 4.",
+    "Move that straw after V: VI is 6."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Concrete line held two actions and an aside in brackets."
+ },
+ {
+  "id": 5550,
+  "set": {
+   "visual": [
+    "Point to the IV card and the VI card.",
+    "Draw a number line from 1 to 7.",
+    "Write IV under 4 and VI under 6."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual drew V alone and wrote on a number line it never drew; now points to the slide cards."
+ },
+ {
+  "id": 5551,
+  "set": {
+   "visual": [
+    "Point to the long hand: it points to XII.",
+    "Point to the short hand: it points to III.",
+    "III is 3: 3 o'clock."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to the hands instead of drawing a clock."
+ },
+ {
+  "id": 5553,
+  "set": {
+   "concrete": [
+    "Build 2 with 2 straws: II.",
+    "Build 3 with 3 straws: III.",
+    "Cross 2 straws to make 10: X."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Concrete went from Roman to number and skipped 2 and 10; the task writes 2, 3, 10 in Roman numerals."
+ },
+ {
+  "id": 5554,
+  "set": {
+   "visual": [
+    "Draw a number line from 8 to 12.",
+    "Write IX under 9 and XI under 11."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual first line was a fragment."
+ },
+ {
+  "id": 5555,
+  "set": {
+   "visual": [
+    "Point to the long hand: it points to VI.",
+    "Trace the half of the clock from XII to VI.",
+    "Point to the short hand: it is between VII and VIII."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it instead of drawing."
+ },
+ {
+  "id": 5556,
+  "set": {
+   "concrete": [
+    "Build II with 2 straws.",
+    "Build V with 2 straws in a V.",
+    "Build X with 2 crossed straws.",
+    "Find each one on a Roman clock."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "First concrete line held three actions."
+ },
+ {
+  "id": 5558,
+  "set": {
+   "concrete": [
+    "Make V with straws.",
+    "Put 1 straw before V.",
+    "Move that straw after V.",
+    "Make X and put 1 straw after it."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "First concrete line held three actions."
+ },
+ {
+  "id": 5560,
+  "set": {
+   "concrete": [
+    "Build X with straws.",
+    "Put 1 straw before X: IX.",
+    "Move that straw after X: XI.",
+    "Count back or on from 10."
+   ],
+   "visual": [
+    "Draw a number line from 8 to 12.",
+    "Write IX and XI where they belong."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit question slide: steps gave the answers 9 and 11 in brackets."
+ },
+ {
+  "id": 5561,
+  "set": {
+   "concrete": [
+    "Put the long hand of a Roman clock on XII.",
+    "Put the short hand where the slide shows it.",
+    "Read the Roman numeral at the short hand."
+   ],
+   "visual": [
+    "Point to the long hand: it points to XII.",
+    "Point to the short hand.",
+    "Say the Roman numeral it points to."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: card gave the 9 o'clock answer and drew a clock the slide shows."
+ },
+ {
+  "id": 5562,
+  "set": {
+   "concrete": [
+    "Lay numeral cards I, II, III, V and VII in a row.",
+    "Leave a gap after III and after V.",
+    "Count 1, 2, 3 at each card.",
+    "Build the gap numbers with straws."
+   ],
+   "visual": [
+    "Point to the 2 empty boxes on the slide.",
+    "Draw a number track from 1 to 7 below.",
+    "Match each empty box to its number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: card gave IV and VI and drew a track the slide shows."
+ },
+ {
+  "id": 5563,
+  "set": {
+   "concrete": [
+    "Put the long hand of a Roman clock on VI.",
+    "Put the short hand where the slide shows it.",
+    "Find the numeral the short hand has just passed."
+   ],
+   "visual": [
+    "Point to the long hand: it points to VI.",
+    "Point to the short hand.",
+    "Find the numeral it has just passed."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: card placed the short hand for the answer and drew a clock the slide shows."
+ },
+ {
+  "id": 5564,
+  "set": {
+   "concrete": [
+    "Set a Roman clock to 4 o'clock.",
+    "Turn the long hand half way round.",
+    "Watch the short hand move past IV."
+   ],
+   "visual": [
+    "Trace the half of the clock from XII to VI.",
+    "Draw the long hand on the picture.",
+    "Draw the short hand on the picture."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: card told where both hands go, which is the answer."
+ },
+ {
+  "id": 5565,
+  "set": {
+   "concrete": [
+    "Build V with straws: 5.",
+    "Put 1 straw before V to show 1 less.",
+    "Move that straw after V to show 1 more."
+   ],
+   "visual": [
+    "Draw a number line from 3 to 7.",
+    "Write V under 5.",
+    "Find 4 and 6 next to it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: card gave IV and VI."
+ },
+ {
+  "id": 5566,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 5 counters.",
+    "Count in 5s: 5, 10, 15."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was 1 line with 2 actions."
+ },
+ {
+  "id": 5567,
+  "set": {
+   "concrete": [
+    "Build 15: 1 rod and 5 cubes.",
+    "Build another 15 next to it.",
+    "Swap 10 cubes for 1 rod.",
+    "Count 3 rods: 30."
+   ],
+   "visual": [
+    "Draw 15 twice with sticks and dots.",
+    "Count all: 30."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines held several actions."
+ },
+ {
+  "id": 5568,
+  "set": {
+   "concrete": [
+    "Lay out play coins: 25, 25 and 10 dh.",
+    "Count on: 25, 50, 60."
+   ],
+   "visual": [
+    "Point to the coins on the slide.",
+    "Draw a number line from 0 to 60.",
+    "Jump 25, then 25, then 10."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide shows the coins; visual drew them again and the concrete did not name the coins."
+ },
+ {
+  "id": 5569,
+  "set": {
+   "concrete": [
+    "Build 63: 6 rods and 3 cubes.",
+    "Swap 1 rod for 10 cubes.",
+    "Take away 2 rods and 8 cubes.",
+    "Count what is left: 35."
+   ],
+   "visual": [
+    "Draw 6 sticks and 3 dots.",
+    "Cross out 1 stick and draw 10 dots.",
+    "Cross out 2 sticks and 8 dots: 35 is left."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines held several actions."
+ },
+ {
+  "id": 5570,
+  "set": {
+   "concrete": [
+    "Make 2 groups of 5 counters.",
+    "Count all: 10."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was 1 line with 2 actions."
+ },
+ {
+  "id": 5571,
+  "set": {
+   "concrete": [
+    "Put out 3 rods (tens).",
+    "Count in 10s: 10, 20, 30."
+   ],
+   "visual": [
+    "Draw 3 sticks.",
+    "Write 10, 20, 30 under them."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines held two actions each."
+ },
+ {
+  "id": 5572,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide.",
+    "Touch each part as you count: 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar in 3 parts; point to it instead of drawing."
+ },
+ {
+  "id": 5573,
+  "set": {
+   "concrete": [
+    "Make a tower of 3 cubes for Teddy.",
+    "Make 2 towers of 3 cubes for Alex.",
+    "Push Alex's towers together: 6."
+   ],
+   "visual": [
+    "Point to Teddy's bar: 3.",
+    "Point to Alex's 2 parts of 3.",
+    "Add the parts: 3 + 3 = 6."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the bar model; point to it. Concrete line held 2 actions."
+ },
+ {
+  "id": 5574,
+  "set": {
+   "concrete": [
+    "Put 1 rod for Annie: 10.",
+    "Put 3 rods for Ron.",
+    "Count in 10s: 10, 20, 30."
+   ],
+   "visual": [
+    "Point to Annie's bar: 10.",
+    "Point to Ron's 3 parts of 10.",
+    "Count in 10s: 30."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "40 loose cubes is too many; use rods. Slide already shows the bars."
+ },
+ {
+  "id": 5575,
+  "set": {
+   "concrete": [
+    "Make a tower of 3 yellow cubes.",
+    "Make a tower of 9 red cubes.",
+    "Break the red tower into towers of 3.",
+    "Count the red towers: 3."
+   ],
+   "visual": [
+    "Point to the 3 yellow counters.",
+    "Circle the red counters in groups of 3.",
+    "Count the red groups: 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows counters, not a bar; brackets removed."
+ },
+ {
+  "id": 5576,
+  "set": {
+   "concrete": [
+    "Make a tower of 4 cubes for the spotty ribbon.",
+    "Make a tower of 16 cubes for the plain ribbon.",
+    "Break the long tower into towers of 4.",
+    "Count the towers: 4."
+   ],
+   "visual": [
+    "Point to the short spotty ribbon.",
+    "Mark the plain ribbon in spotty lengths.",
+    "Count the parts: 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows 2 ribbons; brackets removed."
+ },
+ {
+  "id": 5577,
+  "set": {
+   "concrete": [
+    "Make a tower of 3 cubes for purple.",
+    "Make 4 towers of 3 cubes for pink.",
+    "Push the pink towers together: 12."
+   ],
+   "visual": [
+    "Point to the purple bar: 3.",
+    "Point to the 4 pink parts of 3.",
+    "Count in 3s: 3, 6, 9, 12."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the bar model; point to it. Concrete line held 2 actions."
+ },
+ {
+  "id": 5578,
+  "set": {
+   "concrete": [
+    "Put 1 cube for the girls.",
+    "Put 3 cubes in a row for the boys.",
+    "Each boys cube matches the girls cube: 3 times as many."
+   ],
+   "visual": [
+    "Point to bar model A.",
+    "Count the parts in the boys bar: 4.",
+    "Point to bar model B.",
+    "Count the parts in the boys bar: 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Visual was a question; now points to boys bars A (4 parts) and B (3 parts)."
+ },
+ {
+  "id": 5579,
+  "set": {
+   "concrete": [
+    "Make a tower of 6 cubes.",
+    "Make 2 towers of 6 cubes for twice: 12.",
+    "Make 6 and 2 more with cubes: 8 is 2 more, not twice."
+   ],
+   "visual": [
+    "Point to the bar of 6.",
+    "Point to the twice bar: 6 and 6.",
+    "Add the parts: 12, not 8."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the bars; lines held several actions."
+ },
+ {
+  "id": 5580,
+  "set": {
+   "concrete": [
+    "Make a tower of 2 cubes for the cats.",
+    "Make a tower of 6 cubes for the dogs.",
+    "Break the dog tower into towers of 2.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Point to the 2 yellow cat counters.",
+    "Circle the red dog counters in groups of 2.",
+    "Count the groups."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows cat and dog counters, not a bar; brackets removed."
+ },
+ {
+  "id": 5581,
+  "set": {
+   "concrete": [
+    "Cut a paper strip for the red rope and write 8 m on it.",
+    "Cut 5 strips the same length for the blue rope.",
+    "Lay the 5 strips end to end.",
+    "Count in 8s along them."
+   ],
+   "visual": [
+    "Point to the red bar: 8.",
+    "Write 8 in each part of the blue bar.",
+    "Count in 8s along the blue bar."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "48 loose cubes is too many; use paper strips. Slide already shows the bars."
+ },
+ {
+  "id": 5582,
+  "set": {
+   "concrete": [
+    "Put 1 rod for Annie: 10.",
+    "Put 3 rods for Ron: 30.",
+    "Line them up at one end.",
+    "Count Ron's extra rods: 20 more."
+   ],
+   "visual": [
+    "Draw a bar of 10 for Annie.",
+    "Draw 3 bars of 10 for Ron below it.",
+    "Circle Ron's extra part: 20."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "40 loose cubes is too many; use rods. Lines held several actions."
+ },
+ {
+  "id": 5583,
+  "set": {
+   "concrete": [
+    "Make a tower of 5 cubes for Ron.",
+    "Make 6 towers of 5 cubes for Esther.",
+    "Count Esther's cubes in 5s."
+   ],
+   "visual": [
+    "Point to Ron's bar: 5.",
+    "Write 5 in each part of Esther's bar.",
+    "Count in 5s along Esther's bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit question slide: card gave 30; slide already shows Esther's 6 empty parts."
+ },
+ {
+  "id": 5584,
+  "set": {
+   "concrete": [
+    "Make a tower of 5 cubes for red.",
+    "Make 2 towers of 5 cubes for blue.",
+    "Push the blue towers together and count."
+   ],
+   "visual": [
+    "Point to the red bar: 5.",
+    "Point to the blue bar: 5 and 5.",
+    "Count on along the blue bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: card gave 10; slide already shows the bars."
+ },
+ {
+  "id": 5585,
+  "set": {
+   "concrete": [
+    "Make a tower of 4 cubes for Sam.",
+    "Make 3 towers of 4 cubes for Lee.",
+    "Push Lee's towers together and count."
+   ],
+   "visual": [
+    "Point to Sam's bar: 4.",
+    "Point to Lee's bar: 4, 4 and 4.",
+    "Count in 4s along Lee's bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: card gave 12; slide already shows the bars."
+ },
+ {
+  "id": 5586,
+  "set": {
+   "concrete": [
+    "Make a tower of 4 cubes for Ron.",
+    "Make 5 towers of 4 cubes for Esther.",
+    "Push Esther's towers together and count."
+   ],
+   "visual": [
+    "Draw a bar of 4 for Ron.",
+    "Draw 5 bars of 4 end to end for Esther.",
+    "Count in 4s along Esther's bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: card gave the answer 20."
+ },
+ {
+  "id": 5587,
+  "set": {
+   "concrete": [
+    "Make a tower of 4 cubes.",
+    "Make 3 towers of 4 cubes.",
+    "Count all the cubes.",
+    "Find that number on the slide."
+   ],
+   "visual": [
+    "Point to the bar of 4.",
+    "Point to the 3 times bar: 4, 4 and 4.",
+    "Count in 4s along it.",
+    "Circle the matching number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: card gave 12; slide already shows the bars."
+ },
+ {
+  "id": 5588,
+  "set": {
+   "concrete": [
+    "Take 24 cubes.",
+    "Share them into 3 equal towers.",
+    "Give Ron 1 tower and Amir 2 towers.",
+    "Count Amir's cubes."
+   ],
+   "visual": [
+    "Draw 1 bar for Ron.",
+    "Draw 2 bars the same size for Amir.",
+    "Write 24 over all 3 bars.",
+    "Find the size of 1 bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: card gave 8 and 16; lines held several actions."
+ },
+ {
+  "id": 5589,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 4 cubes.",
+    "Count all the cubes.",
+    "Make a tower of 4 cubes and add 3 more.",
+    "Compare the two piles."
+   ],
+   "visual": [
+    "Draw 3 bars of 4 end to end.",
+    "Count in 4s along the bars.",
+    "Compare your total with 7."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: card gave the full explanation and 12."
+ },
+ {
+  "id": 5613,
+  "set": {
+   "concrete": [
+    "Lay out play coins: 25, 10 and 5 dh.",
+    "Count on: 25, 35, 40."
+   ],
+   "visual": [
+    "Point to the 25, 10 and 5 dh coins.",
+    "Jump on the number line: 25, 35, 40."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows the coins; point to them. Name the play coins."
+ },
+ {
+  "id": 5614,
+  "set": {
+   "concrete": [
+    "Build 56: 5 rods and 6 cubes.",
+    "Add 1 more rod.",
+    "Count 6 rods and 6 cubes: 66."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 56,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Find 56 on a 100 square.",
+    "Jump down 1 row: 66."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Step names rods, so the bundles tool goes; lines split to one action."
+ },
+ {
+  "id": 5615,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 9 cubes.",
+    "Count all: 18."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Step makes cube towers, so the tool shows 2 towers of 9; line split."
+ },
+ {
+  "id": 5616,
+  "set": {
+   "concrete": [
+    "Build 63 and 29 with rods and cubes.",
+    "Put the ones together: 12 cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count 9 rods and 2 cubes: 92."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 63,
+     "b": 29,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw 63 and 29 with sticks and dots.",
+    "Circle 10 dots to make 1 new ten.",
+    "Count 9 sticks and 2 dots: 92."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Step uses rods and cubes, so the place value counter tool goes; lines split."
+ },
+ {
+  "id": 5617,
+  "set": {
+   "concrete": [
+    "Find the pencil row in the table: 6.",
+    "Measure 6 inches on a ruler.",
+    "Cut a paper strip that long: it is as long as the pencil."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete only read the table; now a hands-on 6 inch strip with a ruler."
+ },
+ {
+  "id": 5618,
+  "set": {
+   "concrete": [
+    "Put a counter on 2 on a printed number line, 2 to 7.",
+    "Jump the counter 1 mark at a time.",
+    "Stop where the slide arrow is: 5."
+   ],
+   "visual": [
+    "Point to the red arrow on the number line.",
+    "Count the marks from 2 to the arrow: 3, 4, 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the number line with numbers; concrete line held 2 actions."
+ },
+ {
+  "id": 5619,
+  "set": {
+   "concrete": [
+    "Write the 5 numbers on cards: 4, 6, 4, 5, 4.",
+    "Put each card above its number on a desk number line, 3 to 7.",
+    "Count the cards above 4: 3."
+   ],
+   "visual": [
+    "Draw a number line from 3 to 7.",
+    "Draw an X above the number for 4, 6, 4, 5 and 4.",
+    "Count the Xs above 4: 3."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Line plot tools did not match card steps; steps now build and draw a line plot."
+ },
+ {
+  "id": 5620,
+  "set": {
+   "concrete": [
+    "Take a printed number line from 3 to 8.",
+    "Put a cube above the number for each X.",
+    "Count the cubes above 6: 3 pencils."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "Not the first number-line card in the lesson, so no floor line; use a printed desk line."
+ },
+ {
+  "id": 5631,
+  "set": {
+   "concrete": [
+    "Write each length on a sticky note: 3, 5, 4, 5, 5.",
+    "Put each note above its number on your desk number line, 2 to 6.",
+    "Stack notes on the same number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 2,
+     "to": 6,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit question slide: steps and line plot tool showed the answer stacks."
+ },
+ {
+  "id": 5632,
+  "set": {
+   "concrete": [
+    "Make the line plot on your desk: a printed line from 5 to 9.",
+    "Put a cube on the line for each X.",
+    "Count the cubes above 7."
+   ],
+   "visual": [
+    "Find 7 on the line.",
+    "Touch each X above it and count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit question slide: steps gave the answer 2."
+ },
+ {
+  "id": 5633,
+  "set": {
+   "concrete": [
+    "Make the line plot on your desk: a printed line from 4 to 8.",
+    "Put a cube on the line for each X.",
+    "Count the cubes above 6."
+   ],
+   "visual": [
+    "Find 6 on the line.",
+    "Touch each X above it and count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: steps gave the answer 2."
+ },
+ {
+  "id": 5634,
+  "set": {
+   "concrete": [
+    "Put a cube for each X on your desk number line, 2 to 6.",
+    "Find the tallest stack."
+   ],
+   "visual": [
+    "Count the Xs above each number.",
+    "Find the tallest column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: steps gave the answer 4."
+ },
+ {
+  "id": 5635,
+  "set": {
+   "concrete": [
+    "Write each length on a sticky note: 5, 7, 5, 6.",
+    "Put each note above its number on your desk number line, 4 to 8.",
+    "Stack notes on the same number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 4,
+     "to": 8,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: steps and line plot tool showed the answer stacks."
+ },
+ {
+  "id": 5636,
+  "set": {
+   "concrete": [
+    "Put a cube for each X on your desk number line, 3 to 8.",
+    "Cover 5 and the numbers before it.",
+    "Count the cubes you can see."
+   ],
+   "visual": [
+    "Draw a box around the Xs after 5.",
+    "Count the Xs in the box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: steps gave 4 and the list; US word around."
+ },
+ {
+  "id": 5661,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 369,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Step names flats, rods and cubes, so the place value counter tool goes from the concrete part."
+ },
+ {
+  "id": 5662,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 70.",
+    "Jump 25, then 25, then 10, then 5: 65."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 70,
+     "step": 5,
+     "labels": [
+      0,
+      25,
+      50,
+      60,
+      65
+     ],
+     "jumps": [
+      [
+       0,
+       25,
+       "+25"
+      ],
+      [
+       25,
+       50,
+       "+25"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ],
+      [
+       60,
+       65,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool line started at 25 and skipped the first jump; text was a fragment."
+ },
+ {
+  "id": 5663,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Step uses a geoboard only, so the dot paper tool goes."
+ },
+ {
+  "id": 5664,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10
+    }
+   ],
+   "visual": [
+    "Point to 10 on top of the bar.",
+    "Point to 6 and the ? below.",
+    "10 − 6 = 4."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Step puts 10 counters but tool showed 6; slide already shows the bar."
+ },
+ {
+  "id": 5665,
+  "set": {
+   "concrete": [
+    "Make 2 piles of counters.",
+    "Push them together.",
+    "Altogether is the whole: add."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "math"
+  ],
+  "why": "Problem has no numbers, so tools with made-up 3 and 4 go."
+ },
+ {
+  "id": 5666,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 35,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 35 to 55.",
+    "Jump in 10s from 35 to 55.",
+    "Count the jumps: 2 jumps is 20."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Step uses rods and cubes, not bundles; visual text was a fragment."
+ },
+ {
+  "id": 5667,
+  "set": {
+   "concrete": [
+    "Build 24 with 2 rods and 4 cubes.",
+    "Build 15 with 1 rod and 5 cubes.",
+    "Push them together: that is the whole.",
+    "Count the rods, then the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 24,
+     "b": 15,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the ? on top: the whole.",
+    "Point to the parts 24 and 15.",
+    "Add the tens, then the ones: 39."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "39 loose cubes is too many; use rods and cubes. Slide already shows the bar."
+ },
+ {
+  "id": 5668,
+  "set": {
+   "concrete": [
+    "Build 48 with 4 rods and 8 cubes.",
+    "Take away 2 rods and 3 cubes.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 48,
+     "b": 23,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 48 on top: the whole.",
+    "Point to 23 and the ? below.",
+    "48 − 23: tens 20, ones 5: 25."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "48 loose cubes is too many; use rods and cubes. Slide already shows the bar."
+ },
+ {
+  "id": 5669,
+  "set": {
+   "concrete": [
+    "Build 36 with rods and cubes.",
+    "Build 52 with rods and cubes.",
+    "Add to 36 until it matches 52.",
+    "Count what you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 52,
+     "b": 36,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to Sam's bar: 36.",
+    "Point to Ana's bar: 52.",
+    "Point to the ? gap.",
+    "Count on from 36 to 52: 16."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "88 loose cubes is too many; use rods and cubes. Slide already shows the bars."
+ },
+ {
+  "id": 5670,
+  "set": {
+   "concrete": [
+    "Build 27 with 2 rods and 7 cubes.",
+    "Build 18 with 1 rod and 8 cubes.",
+    "Push them together: that is the whole.",
+    "Swap 10 cubes for 1 rod and count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 27,
+     "b": 18,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the ? on top: the whole.",
+    "Point to the parts 27 and 18.",
+    "Jump on a number line: 27 + 3 = 30, then + 15 = 45."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "45 loose cubes is too many; use rods and cubes. Slide already shows the bar."
+ },
+ {
+  "id": 5671,
+  "set": {
+   "concrete": [
+    "Build 30 with 3 rods.",
+    "Add rods and cubes until you have 47.",
+    "Count what you added: 17."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to 47 on top: the whole.",
+    "Point to 30 and the ? below.",
+    "Count on from 30 to 47: 17."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "47 loose cubes is too many; use rods and cubes. Slide already shows the bar."
+ },
+ {
+  "id": 5672,
+  "set": {
+   "concrete": [
+    "Put 40 dh in play coins: 25, 10 and 5 dh.",
+    "Put a 65 dh price card beside it.",
+    "Add coins to reach 65: 25 dh more."
+   ],
+   "visual": [
+    "Point to Lee's bar: 40.",
+    "Point to the Toy bar: 65.",
+    "Point to the ? gap: 65 − 40 = 25."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracketed sum removed; slide already shows the bars."
+ },
+ {
+  "id": 5673,
+  "set": {
+   "concrete": [
+    "Build 25 with 2 rods and 5 cubes. They are the birds left.",
+    "Build 12 with 1 rod and 2 cubes. They flew away.",
+    "Push them together: all the birds at first.",
+    "Count: 37."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 25,
+     "b": 12,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the ? on top: the birds at first.",
+    "Point to the parts 12 and 25.",
+    "12 + 25 = 37."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      12,
+      25
+     ],
+     "unit": "birds"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "37 loose counters with bracket asides; use rods and cubes. Visual tool now the bar the slide shows."
+ },
+ {
+  "id": 5674,
+  "set": {
+   "concrete": [
+    "Build 34 with 3 rods and 4 cubes.",
+    "Build 25 with 2 rods and 5 cubes.",
+    "Push them together: that is the whole.",
+    "Count the rods, then the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "b": 25,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the ? on top: the whole.",
+    "Point to the parts 34 and 25.",
+    "Add the tens, then the ones."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "59 loose cubes is too many; use rods and cubes. Slide already shows the bar."
+ },
+ {
+  "id": 5675,
+  "set": {
+   "visual": [
+    "Point to 60 on top: the whole.",
+    "Point to 38 and the ? below.",
+    "Circle each number sentence that finds the missing part."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 60,
+     "parts": [
+      38,
+      "?"
+     ],
+     "unit": "cars"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the bar; visual tool now the bar, not a number line."
+ },
+ {
+  "id": 5676,
+  "set": {
+   "concrete": [
+    "Put out 48 dh in play coins: 25, 10, 10, 1, 1 and 1 dh.",
+    "Put out 26 dh: 25 and 1 dh.",
+    "Push them together: what Pia had at first.",
+    "Count all the coins."
+   ],
+   "visual": [
+    "Write ? in the top of the bar.",
+    "Write 26 and 48 in the parts below.",
+    "26 + 48 = 74."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Bracket asides removed; coins now named to match the tool (48 dh and 26 dh)."
+ },
+ {
+  "id": 5677,
+  "set": {
+   "concrete": [
+    "Build 63 with 6 rods and 3 cubes.",
+    "Swap 1 rod for 10 cubes.",
+    "Take away 2 rods and 8 cubes.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 63,
+     "b": 28,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Write 63 in the top of the bar.",
+    "Write 28 and ? in the parts below.",
+    "Subtract 28 from 63 to find ?."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit question slide: card gave 35; 63 loose cubes too many; tools showed the filled bar."
+ },
+ {
+  "id": 5678,
+  "set": {
+   "concrete": [
+    "Build 56 with 5 rods and 6 cubes.",
+    "Take away 3 rods and 1 cube.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 56,
+     "b": 31,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 56 on top: the whole.",
+    "Point to 31 and the ? below.",
+    "Subtract the tens, then the ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 56,
+     "parts": [
+      31,
+      "?"
+     ],
+     "unit": "pencils"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: card gave 25; 56 loose cubes too many; slide already shows the bar."
+ },
+ {
+  "id": 5679,
+  "set": {
+   "concrete": [
+    "Build 23 with 2 rods and 3 cubes.",
+    "Build 14 with 1 rod and 4 cubes.",
+    "Push them together: that is the whole.",
+    "Count the rods, then the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 23,
+     "b": 14,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Write ? in the top of the bar.",
+    "Write 23 and 14 in the parts below.",
+    "Add the parts to find ?."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: card gave 37; 37 loose cubes; tools showed the filled bar."
+ },
+ {
+  "id": 5680,
+  "set": {
+   "concrete": [
+    "Build 72 with 7 rods and 2 cubes.",
+    "Swap 1 rod for 10 cubes.",
+    "Take away 3 rods and 5 cubes.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 72,
+     "b": 35,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 72 on top: the whole.",
+    "Point to 35 and the ? below.",
+    "Jump back on a number line: 72 − 30, then − 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 80,
+     "step": 1,
+     "labels": "ends",
+     "open": true,
+     "marks": [
+      72
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: card and number line jumps gave 37; 72 loose cubes too many."
+ },
+ {
+  "id": 5681,
+  "set": {
+   "concrete": [
+    "Cut a paper strip 45 cm long for red.",
+    "Cut a paper strip 28 cm long for blue.",
+    "Line up the left ends.",
+    "Measure the extra red part with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 50,
+     "start": 28,
+     "end": 45
+    }
+   ],
+   "visual": [
+    "Point to the blue bar: 28.",
+    "Point to the red bar: 45.",
+    "Count on from 28 to 45 to find the ? gap."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: card gave 17; aside in brackets; ruler now shows the extra red part."
+ },
+ {
+  "id": 5682,
+  "set": {
+   "concrete": [
+    "Build Kay's 44 with 4 rods and 4 cubes.",
+    "Build Tom's: 44, then 19 more with 1 rod and 9 cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count Tom's rods and cubes."
+   ],
+   "visual": [
+    "Point to Kay's bar: 44.",
+    "Point to the 19 after Kay's bar.",
+    "Point to Tom's bar: 44 and 19 together."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: card and number line gave 63; slide already shows the bars."
+ },
+ {
+  "id": 5683,
+  "set": {
+   "concrete": [
+    "Build 61 with 6 rods and 1 cube. This is now.",
+    "Take away the 25 Mom bought.",
+    "Count what is left: the apples at first."
+   ],
+   "visual": [
+    "Point to 61 on top: the whole.",
+    "Point to the ? and 25 below.",
+    "Subtract 25 from 61 to find ?."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 61,
+     "parts": [
+      "?",
+      25
+     ],
+     "unit": "apples"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: card gave 36; bracket aside; visual tool now the bar the slide shows."
+ },
+ {
+  "id": 5590,
+  "set": {
+   "concrete": [
+    "Lay out 3 rods (tens).",
+    "Count in 10s: 10, 20, 30."
+   ],
+   "visual": [
+    "Draw 3 sticks for 3 tens.",
+    "Count in 10s: 10, 20, 30."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held 2 actions each."
+ },
+ {
+  "id": 5591,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 5 cubes: 15.",
+    "Add 1 more tower of 5.",
+    "Count in 5s: 15, 20, 25."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 25 in 5s.",
+    "Start on 15 and jump 5: 20.",
+    "Jump 5 again: 25."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete was 1 line needing 4 hands; visual a fragment."
+ },
+ {
+  "id": 5592,
+  "set": {
+   "concrete": [
+    "Put out 4 paper circles.",
+    "Put 3 counters in each circle.",
+    "Count the groups: 4. Count 1 group: 3."
+   ],
+   "visual": [
+    "Draw 4 circles with 3 dots in each.",
+    "Write: 4 groups of 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Hoop word changed to circle; lines split to one action."
+ },
+ {
+  "id": 5593,
+  "set": {
+   "visual": [
+    "Draw an open number line from 36.",
+    "Jump +20 to 56.",
+    "Jump +4 to 60, then +3 to 63."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual was one long fragment."
+ },
+ {
+  "id": 5594,
+  "set": {
+   "concrete": [
+    "Make 2 pairs of cubes: 4.",
+    "Add 1 pair at a time.",
+    "Count all: 4, 6, 8, 10."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 10.",
+    "Start on 4 and jump 2 at a time: 6, 8, 10."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines held 2 actions; visual a fragment."
+ },
+ {
+  "id": 5595,
+  "set": {
+   "concrete": [
+    "Put 3, 3 and 2 counters on 3 paper circles.",
+    "Line up each group in a row.",
+    "One row is shorter: not equal."
+   ],
+   "visual": [
+    "Point to each circle on the slide.",
+    "Count the red dots in each: 3, 3, 2.",
+    "The last group has fewer: not equal."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the 3 circles of dots; concrete had a question."
+ },
+ {
+  "id": 5596,
+  "set": {
+   "visual": [
+    "Draw 3 circles with 5 dots in each.",
+    "Count in 5s: 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Hoop word changed to circle."
+ },
+ {
+  "id": 5597,
+  "set": {
+   "concrete": [
+    "Take 15 counters and 5 paper circles.",
+    "Deal 1 counter into each circle, again and again.",
+    "Stop when none are left.",
+    "Count 1 circle: 3."
+   ],
+   "visual": [
+    "Point to the 5 circles on the slide.",
+    "Count the counters in 1 circle: 3.",
+    "Check every circle has 3."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket repeat removed; slide shows 5 circles of 3, so point to them."
+ },
+ {
+  "id": 5598,
+  "set": {
+   "concrete": [
+    "Take 15 counters.",
+    "Move 5 at a time onto a paper circle.",
+    "Count the circles: 3."
+   ],
+   "visual": [
+    "Point to the 3 circles on the slide.",
+    "Count the counters in 1 circle: 5.",
+    "Count the circles: 3."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket repeat removed; slide shows 3 circles of 5, so point to them."
+ },
+ {
+  "id": 5599,
+  "set": {
+   "concrete": [
+    "Take 12 counters and 3 paper circles.",
+    "Deal 1 counter into each circle, again and again.",
+    "Stop when none are left.",
+    "Count 1 circle: 4."
+   ],
+   "visual": [
+    "Draw 1 dot in each circle on the slide, again and again.",
+    "Stop at 12 dots.",
+    "Count the dots in 1 circle: 4."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket repeat removed; slide shows 3 empty circles to draw in."
+ },
+ {
+  "id": 5600,
+  "set": {
+   "concrete": [
+    "Take 14 counters.",
+    "Put them in pairs.",
+    "Count the pairs: 7."
+   ],
+   "visual": [
+    "Circle 2 dots at a time on the slide.",
+    "Count the circles: 7."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket repeat removed; slide shows 14 dots to circle in 2s."
+ },
+ {
+  "id": 5601,
+  "set": {
+   "concrete": [
+    "Take 30 counters and 5 paper circles.",
+    "Deal 1 counter into each circle, again and again.",
+    "Stop when none are left.",
+    "Count 1 circle: 6."
+   ],
+   "visual": [
+    "Point to 30 above the bar.",
+    "Count the 5 equal parts.",
+    "Write 6 in each part: 6 + 6 + 6 + 6 + 6 = 30."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket repeat removed; slide already shows the bar of 30 in 5 parts."
+ },
+ {
+  "id": 5602,
+  "set": {
+   "concrete": [
+    "Put 20 counters. They are the children.",
+    "Move 5 counters at a time onto a paper circle.",
+    "Count the circles: 4 teams."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Jump 5 at a time from 0 to 20.",
+    "Count the jumps: 4."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Story object in brackets; visual a fragment."
+ },
+ {
+  "id": 5603,
+  "set": {
+   "concrete": [
+    "Take 10 counters and 2 paper circles.",
+    "Deal 1 counter into each circle, again and again.",
+    "Stop when none are left.",
+    "Count 1 circle."
+   ],
+   "visual": [
+    "Draw 1 dot in each circle on the slide, again and again.",
+    "Stop at 10 dots.",
+    "Count the dots in 1 circle."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket repeat removed; slide shows 2 empty circles to draw in."
+ },
+ {
+  "id": 5604,
+  "set": {
+   "concrete": [
+    "Take 30 cubes.",
+    "Snap 6 cubes at a time into a tower.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Circle 6 cubes at a time on the slide.",
+    "Each row has 6 cubes.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Cubes were called counters; slide shows 30 cubes in rows of 6 to circle."
+ },
+ {
+  "id": 5605,
+  "set": {
+   "concrete": [
+    "Build 35: 3 cube sticks of 10 and 5 cubes.",
+    "Snap off 5 cubes at a time onto a paper circle.",
+    "Count the circles: 7."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 35.",
+    "Jump 5 at a time from 0 to 35.",
+    "Count the jumps: 7."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual was a fragment; hoop word changed to circle."
+ },
+ {
+  "id": 5606,
+  "set": {
+   "concrete": [
+    "Put 16 counters. They are the stickers.",
+    "Two students are Dana and the friend.",
+    "Deal 1 counter to each, again and again.",
+    "Count each pile: 8."
+   ],
+   "visual": [
+    "Draw a bar with 16 on top.",
+    "Split it into 2 equal parts.",
+    "Write 8 in each part: 8 + 8 = 16."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "First line held several sentences; visual first line a fragment."
+ },
+ {
+  "id": 5607,
+  "set": {
+   "concrete": [
+    "Take 20 cubes.",
+    "Snap 4 cubes at a time into a tower.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Circle 4 cubes at a time on the slide.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Exit question slide: card gave 5; slide shows 20 cubes to circle."
+ },
+ {
+  "id": 5608,
+  "set": {
+   "concrete": [
+    "Put 15 counters. They are the candies.",
+    "Put out 3 paper circles. They are the bags.",
+    "Deal 1 counter into each circle, again and again.",
+    "Count 1 circle."
+   ],
+   "visual": [
+    "Draw 3 bags.",
+    "Draw 1 dot in each bag, again and again, up to 15.",
+    "Count the dots in 1 bag."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit question slide: card gave 5; first line held 2 actions."
+ },
+ {
+  "id": 5609,
+  "set": {
+   "concrete": [
+    "Take 18 counters and 2 paper circles.",
+    "Deal 1 counter into each circle, again and again.",
+    "Stop when none are left.",
+    "Count 1 circle."
+   ],
+   "visual": [
+    "Point to 18 above the bar.",
+    "Point to the 2 equal parts.",
+    "Write the same number in each part to make 18."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture"
+  ],
+  "why": "Question slide: card gave 9; bracket repeat; slide already shows the bar."
+ },
+ {
+  "id": 5610,
+  "set": {
+   "concrete": [
+    "Build 40 with cube sticks of 10.",
+    "Each stick of 10 is 1 box.",
+    "Count the boxes."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 40.",
+    "Jump 10 at a time from 0 to 40.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Question slide: card gave 4; 40 loose counters too many; visual a fragment."
+ },
+ {
+  "id": 5611,
+  "set": {
+   "concrete": [
+    "Take 12 counters and 4 paper circles.",
+    "Deal 1 counter into each circle, again and again.",
+    "Stop when none are left.",
+    "Count 1 circle and compare with 3."
+   ],
+   "visual": [
+    "Draw a bar with 12 on top.",
+    "Split it into 4 equal parts.",
+    "Write 3 in each part.",
+    "Add the 4 parts and compare with 12."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: card gave the check answer; bracket repeat; visual a fragment."
+ },
+ {
+  "id": 5612,
+  "set": {
+   "concrete": [
+    "Take 12 counters.",
+    "Share them onto 2 paper circles.",
+    "Share them again onto 3 paper circles, then 4.",
+    "Write a division each time."
+   ],
+   "visual": [
+    "Draw 12 dots in 2 equal rows.",
+    "Draw 12 dots in 3 equal rows.",
+    "Draw 12 dots in 4 equal rows."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Hoop word changed to circle; first line held several actions."
+ },
+ {
+  "id": 5638,
+  "set": {
+   "concrete": [
+    "Make a triangle with 3 straws.",
+    "Put a counter where 2 straws meet.",
+    "Count the counters: 3."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a triangle on dot paper.",
+    "Dot each corner and count: 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was 1 line with 2 actions and its tool showed a shape picture, not straws."
+ },
+ {
+  "id": 5639,
+  "set": {
+   "visual": [
+    "Draw 17 dots on 2 ten frames.",
+    "Pair the dots: 1 dot is alone."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed ten frames but the step drew 2 rows; step now uses ten frames."
+ },
+ {
+  "id": 5640,
+  "set": {
+   "concrete": [
+    "Build 67 with rods and cubes.",
+    "Build 76 with rods and cubes.",
+    "Count the rods: 6 and 7. 76 has more."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 67,
+     "b": 76,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 60 to 80.",
+    "Mark 67 and 76.",
+    "76 is further right: 76 is bigger."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Bundles tool did not match rods; base 10 now shows both numbers. Visual made one action per line."
+ },
+ {
+  "id": 5641,
+  "set": {
+   "concrete": [
+    "Build 45: 4 rods and 5 cubes.",
+    "Take away 2 rods.",
+    "Count what is left: 25."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "b": 20,
+     "op": "-"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Bundles tool did not match base 10 rods; lines split."
+ },
+ {
+  "id": 5642,
+  "set": {
+   "concrete": [
+    "Cut a 12 cm paper strip.",
+    "Cut a 9 cm paper strip.",
+    "Line up the left ends.",
+    "The 12 cm strip sticks out: it is longer."
+   ],
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "9 cm",
+       "value": 9
+      },
+      {
+       "label": "12 cm",
+       "value": 12
+      }
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools added a difference of 3 the problem does not ask; strips are not a bar picture."
+ },
+ {
+  "id": 5643,
+  "set": {
+   "concrete": [
+    "Make a tower of 20 cubes.",
+    "Break off 12 cubes.",
+    "Count the cubes left: 8."
+   ],
+   "visual": [
+    "Point to 20 on top of the bar.",
+    "Point to 12 and the ? below.",
+    "20 − 12 = 8."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Lines held 2 actions; slide already shows the bar."
+ },
+ {
+  "id": 5644,
+  "set": {
+   "concrete": [
+    "Cut a 28 cm paper strip for blue.",
+    "Cut a 45 cm paper strip for red.",
+    "Line up the left ends.",
+    "Measure the part that sticks out: 17 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 50,
+     "start": 28,
+     "end": 45
+    }
+   ],
+   "visual": [
+    "Point to the blue bar: 28.",
+    "Point to the red bar: 45.",
+    "Point to the ? gap: 45 − 28 = 17."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "blue",
+       "value": 28
+      },
+      {
+       "label": "red",
+       "value": 45
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 17
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Bracket labels; strips now open a ruler; slide already shows the bars."
+ },
+ {
+  "id": 5645,
+  "set": {
+   "concrete": [
+    "Build 30 with 3 rods in a row for the red rope.",
+    "Put 1 rod and 5 cubes on the end: 15 more.",
+    "Count the whole row: 45."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 15,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the red bar: 30.",
+    "Point to the 15 after it.",
+    "Point to the blue bar: 30 + 15 = 45."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "red rope",
+       "value": 30
+      },
+      {
+       "label": "blue rope",
+       "value": "?"
+      }
+     ],
+     "diff": 15,
+     "unit": "inches",
+     "answer": 45
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "45 inch strips are not practical; use rods in a row. Tool gap is 15, not ?."
+ },
+ {
+  "id": 5646,
+  "set": {
+   "concrete": [
+    "Cut a 5 inch paper strip for the crayon.",
+    "Cut a 9 inch paper strip for the pencil.",
+    "Line up the left ends.",
+    "Measure the part that sticks out: 4 inches."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 10,
+     "start": 5,
+     "end": 9
+    }
+   ],
+   "visual": [
+    "Point to the pencil: it ends at 9.",
+    "Point to the crayon: it ends at 5.",
+    "Count on from 5 to 9: 4 inches."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": [
+      0,
+      5,
+      9
+     ],
+     "jumps": [
+      [
+       5,
+       9,
+       "+4"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Bracket labels; strips now open a ruler; slide shows the ruler picture."
+ },
+ {
+  "id": 5647,
+  "set": {
+   "concrete": [
+    "Cut a 36 cm paper strip for Sara.",
+    "Cut a 52 cm paper strip for Omar.",
+    "Line up the left ends.",
+    "Measure the part that sticks out: 16 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 60,
+     "start": 36,
+     "end": 52
+    }
+   ],
+   "visual": [
+    "Point to Sara's bar: 36.",
+    "Point to Omar's bar: 52.",
+    "Point to the ? gap: 52 − 36 = 16."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Sara",
+       "value": 36
+      },
+      {
+       "label": "Omar",
+       "value": 52
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 16
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Bracket labels; strips now open a ruler; slide already shows the bars."
+ },
+ {
+  "id": 5648,
+  "set": {
+   "concrete": [
+    "Cut a 2 inch paper strip for the eraser.",
+    "Cut a 7 inch paper strip for the straw.",
+    "Line up the left ends.",
+    "Measure the part that sticks out: 5 inches."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 8,
+     "start": 2,
+     "end": 7
+    }
+   ],
+   "visual": [
+    "Point to the straw: it ends at 7.",
+    "Point to the eraser: it ends at 2.",
+    "Count on from 2 to 7: 5 inches."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8,
+     "step": 1,
+     "labels": [
+      0,
+      2,
+      7
+     ],
+     "jumps": [
+      [
+       2,
+       7,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Bracket labels; strips now open a ruler; slide shows the ruler picture."
+ },
+ {
+  "id": 5649,
+  "set": {
+   "concrete": [
+    "Cut a 24 cm paper strip for the green ribbon.",
+    "Cut an 18 cm paper strip.",
+    "Put it on the end: this is the yellow ribbon.",
+    "Measure both strips together: 42 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 50,
+     "start": 0,
+     "end": 42
+    }
+   ],
+   "visual": [
+    "Point to the green bar: 24.",
+    "Point to the 18 after it.",
+    "Point to the yellow bar: 24 + 18 = 42."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "green ribbon",
+       "value": 24
+      },
+      {
+       "label": "yellow ribbon",
+       "value": "?"
+      }
+     ],
+     "diff": 18,
+     "unit": "cm",
+     "answer": 42
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Strips now open a ruler; tool gap is 18, not ?; slide already shows the bars."
+ },
+ {
+  "id": 5650,
+  "set": {
+   "concrete": [
+    "Build 48 with rods and cubes in a row for the desk.",
+    "Build 60 with 6 rods in a row below it for the table.",
+    "Line up the left ends.",
+    "Count the extra on the table row: 12."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 60,
+     "b": 48,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Write 48 in the desk bar.",
+    "Write 60 in the table bar.",
+    "Point to the ? gap: 60 − 48 = 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "desk",
+       "value": 48
+      },
+      {
+       "label": "table",
+       "value": 60
+      }
+     ],
+     "diff": "?",
+     "unit": "inches",
+     "answer": 12
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "60 inch strips are not practical; use rods in a row. Slide bars are empty to fill."
+ },
+ {
+  "id": 5651,
+  "set": {
+   "concrete": [
+    "Cut a 8 cm paper strip for the crayon.",
+    "Cut a 15 cm paper strip for the pencil.",
+    "Line up the left ends.",
+    "Measure the part that sticks out: 7 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 20,
+     "start": 8,
+     "end": 15
+    }
+   ],
+   "visual": [
+    "Point to the crayon bar: 8.",
+    "Point to the pencil bar: 15.",
+    "Point to the ? gap: 15 − 8 = 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "crayon",
+       "value": 8
+      },
+      {
+       "label": "pencil",
+       "value": 15
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 7
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Bracket labels; strips now open a ruler; slide already shows the bars."
+ },
+ {
+  "id": 5652,
+  "set": {
+   "concrete": [
+    "Cut a 2 inch paper strip for the eraser.",
+    "Cut a 6 inch paper strip for the marker.",
+    "Line up the left ends.",
+    "Measure the part that sticks out: 4 inches."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 8,
+     "start": 2,
+     "end": 6
+    }
+   ],
+   "visual": [
+    "Point to the marker: it ends at 6.",
+    "Point to the eraser: it ends at 2.",
+    "Count on from 2 to 6: 4 inches."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Bracket labels; strips now open a ruler; slide shows the ruler picture."
+ },
+ {
+  "id": 5653,
+  "set": {
+   "concrete": [
+    "Put a counter on 17 on a printed number line, 0 to 60.",
+    "Jump 3 to 20.",
+    "Jump 30 to 50, then 4 to 54.",
+    "Add the jumps: 37 m."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 60,
+     "step": 1,
+     "labels": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60
+     ],
+     "marks": [
+      17,
+      54
+     ],
+     "jumps": [
+      [
+       17,
+       20,
+       "+3"
+      ],
+      [
+       20,
+       50,
+       "+30"
+      ],
+      [
+       50,
+       54,
+       "+4"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the dot at 17 and the flag at 54.",
+    "Draw an open number line from 17 to 54.",
+    "Jump 3, then 30, then 4.",
+    "Add the jumps: 37 m."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 17,
+     "to": 54,
+     "open": true,
+     "jumps": [
+      [
+       17,
+       20,
+       "+3"
+      ],
+      [
+       20,
+       50,
+       "+30"
+      ],
+      [
+       50,
+       54,
+       "+4"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "tool",
+   "picture"
+  ],
+  "why": "No floor walk on You Do; visual tool now the open number line the step draws."
+ },
+ {
+  "id": 5654,
+  "set": {
+   "concrete": [
+    "Cut a 47 cm paper strip for Fatima.",
+    "Measure 9 cm from one end and cut it off.",
+    "Measure the rest: Yusuf's ribbon is 38 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 50,
+     "start": 0,
+     "end": 47
+    }
+   ],
+   "visual": [
+    "Point to Fatima's bar: 47.",
+    "Point to the 9 at the end of Yusuf's bar.",
+    "Yusuf's bar is 47 − 9 = 38."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Yusuf",
+       "value": "?"
+      },
+      {
+       "label": "Fatima",
+       "value": 47
+      }
+     ],
+     "diff": 9,
+     "unit": "cm",
+     "answer": 38
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "Line held 2 actions; tools now a ruler and the slide's compare bar, not column subtraction."
+ },
+ {
+  "id": 5655,
+  "set": {
+   "concrete": [
+    "Cut a 29 cm paper strip for green.",
+    "Cut a 64 cm paper strip for black.",
+    "Line up the left ends.",
+    "Measure the part that sticks out."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 70,
+     "start": 29,
+     "end": 64
+    }
+   ],
+   "visual": [
+    "Point to the green bar: 29.",
+    "Point to the black bar: 64.",
+    "Point to the ? gap.",
+    "Subtract: 64 − 29."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "green",
+       "value": 29
+      },
+      {
+       "label": "black",
+       "value": 64
+      }
+     ],
+     "diff": "?",
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Exit question slide: card and tools gave 35; slide already shows the bars."
+ },
+ {
+  "id": 5656,
+  "set": {
+   "concrete": [
+    "Cut a 20 cm paper strip for blue.",
+    "Cut a 50 cm paper strip for red.",
+    "Line up the left ends.",
+    "Measure the part that sticks out."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 60,
+     "start": 20,
+     "end": 50
+    }
+   ],
+   "visual": [
+    "Point to the blue bar: 20.",
+    "Point to the red bar: 50.",
+    "Point to the ? gap.",
+    "Subtract: 50 − 20."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "blue",
+       "value": 20
+      },
+      {
+       "label": "red",
+       "value": 50
+      }
+     ],
+     "diff": "?",
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: card and tools gave 30; slide already shows the bars."
+ },
+ {
+  "id": 5657,
+  "set": {
+   "concrete": [
+    "Build 34 with rods and cubes in a row for Ali.",
+    "Build 61 with rods and cubes in a row below it for Noor.",
+    "Line up the left ends.",
+    "Count the extra on Noor's row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 61,
+     "b": 34,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to Ali's bar: 34.",
+    "Point to Noor's bar: 61.",
+    "Point to the ? gap.",
+    "Subtract: 61 − 34."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Ali",
+       "value": 34
+      },
+      {
+       "label": "Noor",
+       "value": 61
+      }
+     ],
+     "diff": "?",
+     "unit": "inches"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: card gave 27; 61 inch strips not practical, use rods; slide shows the bars."
+ },
+ {
+  "id": 5658,
+  "set": {
+   "concrete": [
+    "Build 56 with rods and cubes in a row for the blue rope.",
+    "Put 17 more on the end: 1 rod and 7 cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Count the whole row: the red rope."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 56,
+     "b": 17,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the blue bar: 56.",
+    "Point to the 17 after it.",
+    "The red bar is 56 and 17 together: add."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "blue rope",
+       "value": 56
+      },
+      {
+       "label": "red rope",
+       "value": "?"
+      }
+     ],
+     "diff": 17,
+     "unit": "inches"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: card gave 73; long strips not practical, use rods; slide shows the bars."
+ },
+ {
+  "id": 5659,
+  "set": {
+   "concrete": [
+    "Build 40 with 4 rods in a row for the mat.",
+    "Put 26 more on the end: 2 rods and 6 cubes.",
+    "Count the whole row: the rug."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "b": 26,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the mat bar: 40.",
+    "Point to the 26 after it.",
+    "The rug bar is 40 and 26 together: add."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "mat",
+       "value": 40
+      },
+      {
+       "label": "rug",
+       "value": "?"
+      }
+     ],
+     "diff": 26,
+     "unit": "inches"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "Question slide: card gave 66; long strips not practical, use rods; slide shows the bars."
+ }
+]

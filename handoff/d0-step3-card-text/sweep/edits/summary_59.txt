@@ -1,0 +1,4 @@
+Chunk 59
+Items checked: 142
+Items changed: 96
+Kinds: math 24, picture 35, steps 41, floor 0, k_picture 0, tool 32, wording 42

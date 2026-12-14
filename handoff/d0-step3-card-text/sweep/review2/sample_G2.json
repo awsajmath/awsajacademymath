@@ -1,0 +1,1660 @@
+[
+ {
+  "id": 3194,
+  "slug": "g2-add-lengths",
+  "slide": 18,
+  "section": "Exit",
+  "slide_text": "Exit ticket Add lengths 1 A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm. 54 cm + 72 cm = cm ___ cm = m and cm 2 Find the total. Convert first. 50 mm + 8 cm = 1 3 cm Then tick: ☐ I can do this.   ☐ I need more practice. Answer: 126 cm = 1 m and 26 cm | 13 cm (50 mm = 5 cm)",
+  "old": {
+   "concrete": [
+    "Look at 50 mm on a ruler: it ends at 5 cm.",
+    "Add an 8 cm strip: 13 cm."
+   ],
+   "visual": [
+    "Draw a ruler line. Mark 5 cm.",
+    "Jump on 8 cm to 13 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "start": 0,
+     "end": 13,
+     "object": "ribbon",
+     "length": 15,
+     "mm": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "convert",
+     "pair": "cm-mm",
+     "rows": [
+      1,
+      5
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Find 50 mm on a ruler. Read the cm.",
+    "Lay an 8 cm strip after it.",
+    "Read where the strip ends."
+   ],
+   "visual": [
+    "Draw a ruler line. Mark 50 mm.",
+    "Jump on 8 cm.",
+    "Read where you land."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "start": 0,
+     "end": 5,
+     "object": "ribbon",
+     "length": 15,
+     "mm": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 15,
+     "labels": "all"
+    }
+   ]
+  },
+  "fix": "math, tool: Exit is a question slide; steps and tool gave 13 cm; visual tool now a line.",
+  "all_slides": [
+   18
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-add-lengths",
+    "grade": "G2",
+    "slide": 18,
+    "q": 2,
+    "concrete": [
+     "Find 50 mm on a ruler. Read the cm.",
+     "Lay an 8 cm strip after it.",
+     "Read where the strip ends."
+    ],
+    "concrete_tool": [
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "start": 0,
+      "end": 5,
+      "object": "ribbon",
+      "length": 15,
+      "mm": true
+     }
+    ],
+    "visual": [
+     "Draw a ruler line. Mark 50 mm.",
+     "Jump on 8 cm.",
+     "Read where you land."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 15,
+      "labels": "all"
+     }
+    ],
+    "teacher": "“Convert first, then add.”",
+    "intro": "In this problem we convert, then add.",
+    "point": "50 mm = 5 cm. 5 + 8 = 13 cm."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-add-lengths_s18.png"
+ },
+ {
+  "id": 3977,
+  "slug": "g2-equivalent-fractions-on-a-number-line",
+  "slide": 11,
+  "section": "We Do",
+  "slide_text": "We Do Equivalent fractions on a number line 2 Find the tenths in line with 1 2 . 0 1 2 1 0 1 10 2 10 3 10 4 10 5 10 6 10 7 10 8 10 9 10 1 1 2 = 10 Answer: 1 2 = 5 10",
+  "old": {
+   "concrete": [
+    "Take the printed halves and tenths strips.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the line under 1 of 2: it is 5 of 10."
+   ],
+   "visual": [
+    "Draw 2 lines the same length, 0 and 1 lined up.",
+    "Mark 2 parts on one and 10 parts on the other. Draw a line straight down."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Take the printed halves and tenths strips.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the line under 1 of 2: it is 5 of 10."
+   ],
+   "visual": [
+    "Point to the halves line and the tenths line.",
+    "Lay a ruler straight down from 1 half.",
+    "Read the tenth under the ruler: 5 tenths."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "picture: The slide shows both lines, so point to them.",
+  "all_slides": [
+   11
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-equivalent-fractions-on-a-number-line",
+    "grade": "G2",
+    "slide": 11,
+    "q": 1,
+    "concrete": [
+     "Take the printed halves and tenths strips.",
+     "Lay them one above the other, 0 ends lined up.",
+     "Find the line under 1 of 2: it is 5 of 10."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the halves line and the tenths line.",
+     "Lay a ruler straight down from 1 half.",
+     "Read the tenth under the ruler: 5 tenths."
+    ],
+    "visual_tool": null,
+    "teacher": "“In line means the same place, so the same amount.”",
+    "intro": "In this problem we find the tenths in line with   1  2  .",
+    "point": "Half of the line is 5 tenths:   1  2   =   5  10  ."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-equivalent-fractions-on-a-number-line_s11.png"
+ },
+ {
+  "id": 4132,
+  "slug": "g2-find-change-us-dollars-cents",
+  "slide": 1,
+  "section": "Warm-up",
+  "slide_text": "Warm-up Find change (riyals and dirhams) 1 Subtraction 100 − 40 = 6 0 2 Number bonds 50 + 5 0 = 100 3 Place value 512 521 4 Multiplication 5 × 10 = 5 0",
+  "old": {
+   "concrete": [
+    "Put out 5 rods. Count in 10s."
+   ],
+   "visual": [
+    "Draw 5 sticks of 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "op": "show"
+    },
+    {
+     "k": "pvchart",
+     "digits": 50
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 0
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put out 5 rods.",
+    "Count in 10s: 10, 20, 30, 40, 50."
+   ],
+   "visual": [
+    "Draw 5 sticks of 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 0
+    }
+   ]
+  },
+  "fix": "tool, wording: Extra counter tool did not match rods; line packed two actions.",
+  "all_slides": [
+   1,
+   2
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-find-change-us-dollars-cents",
+    "grade": "G2",
+    "slide": 1,
+    "q": 4,
+    "concrete": [
+     "Put out 5 rods.",
+     "Count in 10s: 10, 20, 30, 40, 50."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 50,
+      "op": "show"
+     }
+    ],
+    "visual": [
+     "Draw 5 sticks of 10."
+    ],
+    "visual_tool": [
+     {
+      "k": "bundles",
+      "tens": 5,
+      "ones": 0
+     }
+    ],
+    "teacher": "“5 tens is 50.”",
+    "intro": "In this box we find 5 × 10.",
+    "point": "5 tens is 50."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-find-change-us-dollars-cents_s1.png"
+ },
+ {
+  "id": 4024,
+  "slug": "g2-equivalent-lengths-metres-and-centimetres",
+  "slide": 11,
+  "section": "We Do",
+  "slide_text": "We Do Equivalent lengths (meters and centimeters) 2 1 m and half a meter. Find the length in cm. 1 m 100 cm 50 cm 1 m 50 cm = 1 5 0 cm Answer: 150 cm",
+  "old": {
+   "concrete": [
+    "Lay a meter stick and fold a 100 cm strip in half.",
+    "Add the half: 100 + 50."
+   ],
+   "visual": [
+    "Draw a 1 m bar and half a bar.",
+    "Label 100 cm and 50 cm."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Lay a meter stick: 100 cm.",
+    "Fold a 100 cm strip in half: 50 cm.",
+    "Lay the half after the meter stick.",
+    "Count: 100, then 50 more."
+   ],
+   "visual": [
+    "Point to the 1 m bar: 100 cm.",
+    "Point to the half bar: 50 cm.",
+    "Add: 100 + 50."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "steps, picture: Concrete line had two actions; the slide shows the bars.",
+  "all_slides": [
+   11
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-equivalent-lengths-metres-and-centimetres",
+    "grade": "G2",
+    "slide": 11,
+    "q": 1,
+    "concrete": [
+     "Lay a meter stick: 100 cm.",
+     "Fold a 100 cm strip in half: 50 cm.",
+     "Lay the half after the meter stick.",
+     "Count: 100, then 50 more."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the 1 m bar: 100 cm.",
+     "Point to the half bar: 50 cm.",
+     "Add: 100 + 50."
+    ],
+    "visual_tool": null,
+    "teacher": "“Half of 100 cm is 50 cm.”",
+    "intro": "In this problem we find 1 m 50 cm in cm.",
+    "point": "Half a meter is half of 100 cm: 50 cm. 100 + 50 = 150 cm."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-equivalent-lengths-metres-and-centimetres_s11.png"
+ },
+ {
+  "id": 4276,
+  "slug": "g2-hours-and-minutes-use-start-and-end-times",
+  "slide": 7,
+  "section": "I Do",
+  "slide_text": "I Do Hours and minutes - use start and end times 1 Find the duration. 1 2 3 4 5 6 7 8 9 10 11 12 start 1 2 3 4 5 6 7 8 9 10 11 12 finish From 2:10 to 2:40 is 3 0 minutes. Answer: 30",
+  "old": {
+   "concrete": [
+    "Set a clock to 2:10. Move the minute hand on in 5s to 2:40.",
+    "Count the jumps of 5 minutes (past the hour: keep counting)."
+   ],
+   "visual": [
+    "Draw a time line from 2:10 to 2:40.",
+    "Jump to the next hour first if you pass it. Add the jumps."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Set a clock to 2:10.",
+    "Move the minute hand on in 5s to 2:40.",
+    "Count the jumps: 6 jumps of 5 is 30."
+   ],
+   "visual": [
+    "Point to the start clock: 2:10.",
+    "Point to the finish clock: 2:40.",
+    "Count in 5s from 10 to 40 minutes: 30 minutes."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "wording, picture: Removed the bracket aside and the generic line; steps now fit this problem. Points to the slide clocks.",
+  "all_slides": [
+   7
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-hours-and-minutes-use-start-and-end-times",
+    "grade": "G2",
+    "slide": 7,
+    "q": 1,
+    "concrete": [
+     "Set a clock to 2:10.",
+     "Move the minute hand on in 5s to 2:40.",
+     "Count the jumps: 6 jumps of 5 is 30."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the start clock: 2:10.",
+     "Point to the finish clock: 2:40.",
+     "Count in 5s from 10 to 40 minutes: 30 minutes."
+    ],
+    "visual_tool": null,
+    "teacher": "“Count on from the start time to the end time.”",
+    "intro": "In this problem we count on inside 1 hour.",
+    "point": "The minute hand moves from 10 minutes past to 40 minutes past: 6 jumps of 5 is 30 minutes."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-hours-and-minutes-use-start-and-end-times_s7.png"
+ },
+ {
+  "id": 5158,
+  "slug": "g2-parallel-and-perpendicular",
+  "slide": 14,
+  "section": "You Do",
+  "slide_text": "You Do Parallel and perpendicular 2 ★★ 1. Draw 2 parallel lines. 2. Draw 2 perpendicular lines. Answer: Parallel: 2 lines the same distance apart. Perpendicular: 2 lines that meet at a right angle.",
+  "old": {
+   "concrete": [
+    "Make train tracks with 2 straws: parallel.",
+    "Make a letter L with 2 straws: perpendicular."
+   ],
+   "visual": [
+    "Draw = for parallel. Draw L for perpendicular."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Make train tracks with 2 straws: parallel.",
+    "Make a letter L with 2 straws: perpendicular."
+   ],
+   "visual": [
+    "Draw = for parallel. Draw L for perpendicular."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "unchanged in the sweep",
+  "all_slides": [
+   14,
+   16
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-parallel-and-perpendicular",
+    "grade": "G2",
+    "slide": 14,
+    "q": 1,
+    "concrete": [
+     "Make train tracks with 2 straws: parallel.",
+     "Make a letter L with 2 straws: perpendicular."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw = for parallel. Draw L for perpendicular."
+    ],
+    "visual_tool": null,
+    "teacher": "“= is parallel. L is perpendicular.”",
+    "intro": "In this problem we draw both kinds of lines.",
+    "point": "Parallel lines keep the same gap; perpendicular lines meet at a right angle. The grid lines help with both."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-parallel-and-perpendicular_s14.png"
+ },
+ {
+  "id": 6059,
+  "slug": "g2-the-3-times-table",
+  "slide": 9,
+  "section": "We Do",
+  "slide_text": "We Do The 3 times table 1 Count in 3s. Fill in the track. 3 6 12 18 27 33 Answer: 9, 15, 21, 24, 30, 36",
+  "old": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 36. A student walks to 36 in 3s.",
+    "Put a counter on 0 on your desk number line, 0 to 36.",
+    "Jump in 3s. Say the missing numbers: 9, 15, 21, 24, 30, 36.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Draw jumps of 3. Write each number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 36,
+     "step": 3,
+     "labels": [
+      0,
+      3,
+      6,
+      12,
+      18,
+      27,
+      33
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 36,
+     "step": 3,
+     "labels": [
+      0,
+      3,
+      6,
+      12,
+      18,
+      27,
+      33
+     ],
+     "jumps": [
+      [
+       0,
+       3,
+       "+3"
+      ],
+      [
+       3,
+       6,
+       "+3"
+      ],
+      [
+       6,
+       9,
+       "+3"
+      ],
+      [
+       9,
+       12,
+       "+3"
+      ],
+      [
+       12,
+       15,
+       "+3"
+      ],
+      [
+       15,
+       18,
+       "+3"
+      ],
+      [
+       18,
+       21,
+       "+3"
+      ],
+      [
+       21,
+       24,
+       "+3"
+      ],
+      [
+       24,
+       27,
+       "+3"
+      ],
+      [
+       27,
+       30,
+       "+3"
+      ],
+      [
+       30,
+       33,
+       "+3"
+      ],
+      [
+       33,
+       36,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line from 0 to 36.",
+    "Jump the counter in 3s.",
+    "Say each number you land on.",
+    "Say the missing numbers: 9, 15, 21, 24, 30, 36."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 36.",
+    "Draw jumps of 3.",
+    "Write the number under each jump."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 36,
+     "step": 3,
+     "labels": [
+      0,
+      3,
+      6,
+      12,
+      18,
+      27,
+      33
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 36,
+     "step": 3,
+     "labels": [
+      0,
+      3,
+      6,
+      12,
+      18,
+      27,
+      33
+     ],
+     "jumps": [
+      [
+       0,
+       3,
+       "+3"
+      ],
+      [
+       3,
+       6,
+       "+3"
+      ],
+      [
+       6,
+       9,
+       "+3"
+      ],
+      [
+       9,
+       12,
+       "+3"
+      ],
+      [
+       12,
+       15,
+       "+3"
+      ],
+      [
+       15,
+       18,
+       "+3"
+      ],
+      [
+       18,
+       21,
+       "+3"
+      ],
+      [
+       21,
+       24,
+       "+3"
+      ],
+      [
+       24,
+       27,
+       "+3"
+      ],
+      [
+       27,
+       30,
+       "+3"
+      ],
+      [
+       30,
+       33,
+       "+3"
+      ],
+      [
+       33,
+       36,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "fix": "floor, steps: Not the first number line card: no floor walk; one action per line.",
+  "all_slides": [
+   9
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-the-3-times-table",
+    "grade": "G2",
+    "slide": 9,
+    "q": 1,
+    "concrete": [
+     "Put a counter on 0 on a desk number line from 0 to 36.",
+     "Jump the counter in 3s.",
+     "Say each number you land on.",
+     "Say the missing numbers: 9, 15, 21, 24, 30, 36."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 36,
+      "step": 3,
+      "labels": [
+       0,
+       3,
+       6,
+       12,
+       18,
+       27,
+       33
+      ]
+     }
+    ],
+    "visual": [
+     "Draw a number line from 0 to 36.",
+     "Draw jumps of 3.",
+     "Write the number under each jump."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 36,
+      "step": 3,
+      "labels": [
+       0,
+       3,
+       6,
+       12,
+       18,
+       27,
+       33
+      ],
+      "jumps": [
+       [
+        0,
+        3,
+        "+3"
+       ],
+       [
+        3,
+        6,
+        "+3"
+       ],
+       [
+        6,
+        9,
+        "+3"
+       ],
+       [
+        9,
+        12,
+        "+3"
+       ],
+       [
+        12,
+        15,
+        "+3"
+       ],
+       [
+        15,
+        18,
+        "+3"
+       ],
+       [
+        18,
+        21,
+        "+3"
+       ],
+       [
+        21,
+        24,
+        "+3"
+       ],
+       [
+        24,
+        27,
+        "+3"
+       ],
+       [
+        27,
+        30,
+        "+3"
+       ],
+       [
+        30,
+        33,
+        "+3"
+       ],
+       [
+        33,
+        36,
+        "+3"
+       ]
+      ]
+     }
+    ],
+    "teacher": "“3 more each time.”",
+    "intro": "In this problem we count in 3s to fill the track.",
+    "point": "Count on in 3s: add 3 each time."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-the-3-times-table_s9.png"
+ },
+ {
+  "id": 6026,
+  "slug": "g2-tell-the-time-to-the-minute",
+  "slide": 22,
+  "section": "You Do",
+  "slide_text": "Extra Practice Tell the time to the minute 4 ★★ Draw the hands. Show the time. 2:17 1 2 3 4 5 6 7 8 9 10 11 12 Answer: minute hand 2 marks past 3; hour hand just past 2",
+  "old": {
+   "concrete": [
+    "Set a geared clock to 2:00.",
+    "Turn the minute hand to the 3 (15), then 2 marks: 17.",
+    "See the hour hand just past 2."
+   ],
+   "visual": [
+    "Draw the long hand 2 marks past the 3.",
+    "Draw the short hand just past 2."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Set a geared clock to 2:00.",
+    "Turn the minute hand in 5s, then in 1s, to 17 minutes.",
+    "Look where the hour hand is now."
+   ],
+   "visual": [
+    "Draw the long hand on the 17 minute mark.",
+    "Draw the short hand where your clock shows it."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "math, wording: Question slide: do not give the hand places; no brackets.",
+  "all_slides": [
+   22
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-tell-the-time-to-the-minute",
+    "grade": "G2",
+    "slide": 22,
+    "q": 1,
+    "concrete": [
+     "Set a geared clock to 2:00.",
+     "Turn the minute hand in 5s, then in 1s, to 17 minutes.",
+     "Look where the hour hand is now."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw the long hand on the 17 minute mark.",
+     "Draw the short hand where your clock shows it."
+    ],
+    "visual_tool": null,
+    "teacher": "“15 and 2 more is 17.”",
+    "intro": "In this problem we draw 2:17.",
+    "point": "17 minutes: 15 is the 3, then 2 marks. The hour hand is just past 2."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-tell-the-time-to-the-minute_s22.png"
+ },
+ {
+  "id": 4088,
+  "slug": "g2-estimate-on-a-number-line-to-1000",
+  "slide": 10,
+  "section": "We Do",
+  "slide_text": "We Do Estimate on a number line to 1,000 2 Write the missing numbers. 100 110 150 200 Answer: 120 · 185 (halfway between 180 and 190)",
+  "old": {
+   "concrete": [
+    "Put a counter on 100 on your desk number line, 100 to 200.",
+    "Move the counter 2 jumps of 10: 120.",
+    "Move on to 180. Half a jump more: 185."
+   ],
+   "visual": [
+    "Count the marks from 100 in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      110,
+      150,
+      200
+     ],
+     "marks": [
+      {
+       "at": 120,
+       "show": "?"
+      },
+      {
+       "at": 185,
+       "show": "?"
+      }
+     ],
+     "answers": [
+      120,
+      185
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      110,
+      150,
+      200
+     ],
+     "marks": [
+      {
+       "at": 120,
+       "show": "?"
+      },
+      {
+       "at": 185,
+       "show": "?"
+      }
+     ],
+     "answers": [
+      120,
+      185
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put a counter on 100 on your desk number line, 100 to 200.",
+    "Move the counter 2 jumps of 10: 120.",
+    "Move on to 180. Half a jump more: 185."
+   ],
+   "visual": [
+    "Point to 100 on the line.",
+    "Count the marks in 10s to each arrow.",
+    "Write the numbers in the boxes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      110,
+      150,
+      200
+     ],
+     "marks": [
+      {
+       "at": 120,
+       "show": "?",
+       "answer": 120
+      },
+      {
+       "at": 185,
+       "show": "?",
+       "answer": 185
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      110,
+      150,
+      200
+     ],
+     "marks": [
+      {
+       "at": 120,
+       "show": "?",
+       "answer": 120
+      },
+      {
+       "at": 185,
+       "show": "?",
+       "answer": 185
+      }
+     ]
+    }
+   ]
+  },
+  "fix": "picture, tool: Visual now points to the slide line; answers moved into marks.",
+  "all_slides": [
+   10
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-estimate-on-a-number-line-to-1000",
+    "grade": "G2",
+    "slide": 10,
+    "q": 1,
+    "concrete": [
+     "Put a counter on 100 on your desk number line, 100 to 200.",
+     "Move the counter 2 jumps of 10: 120.",
+     "Move on to 180. Half a jump more: 185."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 100,
+      "to": 200,
+      "step": 10,
+      "labels": [
+       100,
+       110,
+       150,
+       200
+      ],
+      "marks": [
+       {
+        "at": 120,
+        "show": "?",
+        "answer": 120
+       },
+       {
+        "at": 185,
+        "show": "?",
+        "answer": 185
+       }
+      ]
+     }
+    ],
+    "visual": [
+     "Point to 100 on the line.",
+     "Count the marks in 10s to each arrow.",
+     "Write the numbers in the boxes."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 100,
+      "to": 200,
+      "step": 10,
+      "labels": [
+       100,
+       110,
+       150,
+       200
+      ],
+      "marks": [
+       {
+        "at": 120,
+        "show": "?",
+        "answer": 120
+       },
+       {
+        "at": 185,
+        "show": "?",
+        "answer": 185
+       }
+      ]
+     }
+    ],
+    "teacher": "“Each mark is 10.”",
+    "intro": "In this problem we read a line from 100 to 200 that counts in 10s.",
+    "point": "Read exact values, then a halfway point: 185 is halfway between 180 and 190, because half of 10 is 5."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-estimate-on-a-number-line-to-1000_s10.png"
+ },
+ {
+  "id": 4109,
+  "slug": "g2-find-1-10-or-100-more-or-less",
+  "slide": 4,
+  "section": "Check",
+  "slide_text": "Check: what do I already know? Find 1, 10 or 100 more or less 5 1 more than 49 is 5 0 6 10 less than 70 is 6 0 7 2 hundreds, 4 tens and 1 one. Circle: 214, 241 or 412?",
+  "old": {
+   "concrete": [
+    "Build 70: 7 rods.",
+    "Take away 1 rod.",
+    "Read the blocks: 60."
+   ],
+   "visual": [
+    "Draw a number line 60 to 70 in 10s.",
+    "Jump back 10: land on 60."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 70,
+     "op": "show"
+    },
+    {
+     "k": "bundles",
+     "tens": 7,
+     "ones": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 80,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       70,
+       60,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Build 70: 7 rods.",
+    "Take away 1 rod.",
+    "Read the blocks: 60."
+   ],
+   "visual": [
+    "Draw a number line 60 to 70 in 10s.",
+    "Jump back 10: land on 60."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 70,
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 80,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       70,
+       60,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "fix": "tool: Bundles tool did not match rods.",
+  "all_slides": [
+   4,
+   5
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-find-1-10-or-100-more-or-less",
+    "grade": "G2",
+    "slide": 4,
+    "q": 2,
+    "concrete": [
+     "Build 70: 7 rods.",
+     "Take away 1 rod.",
+     "Read the blocks: 60."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 70,
+      "op": "show"
+     }
+    ],
+    "visual": [
+     "Draw a number line 60 to 70 in 10s.",
+     "Jump back 10: land on 60."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 50,
+      "to": 80,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        70,
+        60,
+        "−10"
+       ]
+      ]
+     }
+    ],
+    "teacher": "“10 less changes the tens: we take away 1 rod.”",
+    "intro": "In this problem we find 10 less than 70.",
+    "point": "10 less: the tens digit changes."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-find-1-10-or-100-more-or-less_s4.png"
+ },
+ {
+  "id": 6100,
+  "slug": "g2-the-8-times-table",
+  "slide": 4,
+  "section": "Check",
+  "slide_text": "Check: what do I already know? The 8 times-table 5 2 × 8 = 1 6 6 16 ÷ 8 = 2 7 4 × 4 = 1 6",
+  "old": {
+   "concrete": [
+    "Take 16 cubes. Snap them into towers of 8.",
+    "Count the towers: 2."
+   ],
+   "visual": [
+    "Number line 0 to 16: jumps of 8. Count the jumps: 2."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Take 16 cubes.",
+    "Snap them into towers of 8.",
+    "Count the towers: 2."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 16.",
+    "Draw jumps of 8.",
+    "Count the jumps: 2."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "steps: One action per line.",
+  "all_slides": [
+   4,
+   5
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-the-8-times-table",
+    "grade": "G2",
+    "slide": 4,
+    "q": 2,
+    "concrete": [
+     "Take 16 cubes.",
+     "Snap them into towers of 8.",
+     "Count the towers: 2."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a number line from 0 to 16.",
+     "Draw jumps of 8.",
+     "Count the jumps: 2."
+    ],
+    "visual_tool": null,
+    "teacher": "“16 ÷ 8 asks how many 8s make 16. 2 × 8 = 16.”",
+    "intro": "In this problem we divide by 8.",
+    "point": "16 in groups of 8: 2."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-the-8-times-table_s4.png"
+ },
+ {
+  "id": 5811,
+  "slug": "g2-subtract-1s-across-a-10",
+  "slide": 11,
+  "section": "We Do",
+  "slide_text": "We Do Subtract 1s across a 10 3 Circle all that cross a 10. a) 95 − 8 b) 613 − 5 c) 238 − 7 d) 452 − 6 Answer: a), b) and d). 238 − 7 = 231 stays in the same ten.",
+  "old": {
+   "concrete": [
+    "Build the ones of each with cubes: 5, 3, 8, 2.",
+    "Try to take away 8, 5, 7, 6 cubes. Not enough? Then it crosses a 10."
+   ],
+   "visual": [
+    "Write the ones digit and the number we take.",
+    "Ring the ones that are less."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put out the ones of each with cubes: 5, 3, 8, 2.",
+    "Try to take away 8, 5, 7 and 6 cubes.",
+    "Where there are not enough cubes, it crosses a 10."
+   ],
+   "visual": [
+    "Write the ones digit and the number we take.",
+    "Circle the ones that are less."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 5
+    }
+   ],
+   "visual_tool": null
+  },
+  "fix": "wording, tool: Now says Circle; question removed; tools match.",
+  "all_slides": [
+   11
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-subtract-1s-across-a-10",
+    "grade": "G2",
+    "slide": 11,
+    "q": 1,
+    "concrete": [
+     "Put out the ones of each with cubes: 5, 3, 8, 2.",
+     "Try to take away 8, 5, 7 and 6 cubes.",
+     "Where there are not enough cubes, it crosses a 10."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "n": 5
+     }
+    ],
+    "visual": [
+     "Write the ones digit and the number we take.",
+     "Circle the ones that are less."
+    ],
+    "visual_tool": null,
+    "teacher": "“The ones run out when there are fewer ones than we take.”",
+    "intro": "In this problem we circle all that cross a 10.",
+    "point": "The ones run out when there are fewer ones than we take: 5 < 8, 3 < 5, 2 < 6. 238 − 7 has 8 ones, enough."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-subtract-1s-across-a-10_s11.png"
+ },
+ {
+  "id": 4233,
+  "slug": "g2-horizontal-and-vertical",
+  "slide": 11,
+  "section": "We Do",
+  "slide_text": "We Do Horizontal and vertical 3 Draw a horizontal line 4 squares long. 4 squares Answer: a line straight across, 4 squares long",
+  "old": {
+   "concrete": [
+    "Put a finger on a grid corner.",
+    "Slide it straight across 4 squares.",
+    "Draw along that grid line with a ruler."
+   ],
+   "visual": [
+    "Count the squares under the line: 1, 2, 3, 4."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Put a finger on a grid corner.",
+    "Slide it straight across 4 squares.",
+    "Draw along that grid line with a ruler."
+   ],
+   "visual": [
+    "Count the squares under the line: 1, 2, 3, 4."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "unchanged in the sweep",
+  "all_slides": [
+   11
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-horizontal-and-vertical",
+    "grade": "G2",
+    "slide": 11,
+    "q": 1,
+    "concrete": [
+     "Put a finger on a grid corner.",
+     "Slide it straight across 4 squares.",
+     "Draw along that grid line with a ruler."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Count the squares under the line: 1, 2, 3, 4."
+    ],
+    "visual_tool": null,
+    "teacher": "“Straight across, 4 squares.”",
+    "intro": "In this problem we draw a horizontal line.",
+    "point": "Follow a grid line straight across for 4 squares."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-horizontal-and-vertical_s11.png"
+ },
+ {
+  "id": 3070,
+  "slug": "g2-add-and-subtract-1s",
+  "slide": 11,
+  "section": "We Do",
+  "slide_text": "We Do Add and subtract 1s 2 Start at 475. Count on 4. Where do you end? 470 471 472 473 474 475 476 477 478 479 480 start 4 7 9 Answer: 479",
+  "old": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 470 to 480. A student walks to 479.",
+    "Put a counter on 475 on your desk number line, 470 to 480.",
+    "Move the counter 4 jumps of 1: 476, 477, 478, 479.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Draw 4 jumps from 475 on the line.",
+    "Write the end number: 479."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 470,
+     "to": 480,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      475
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 470,
+     "to": 480,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      475
+     ],
+     "jumps": [
+      [
+       475,
+       476,
+       "+1"
+      ],
+      [
+       476,
+       477,
+       "+1"
+      ],
+      [
+       477,
+       478,
+       "+1"
+      ],
+      [
+       478,
+       479,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put a counter on 475 on your desk number line, 470 to 480.",
+    "Move the counter 4 jumps of 1: 476, 477, 478, 479.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to start at 475 on the line.",
+    "Jump 4 times to the right.",
+    "Write the end number: 479."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 470,
+     "to": 480,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      475
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 470,
+     "to": 480,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      475
+     ],
+     "jumps": [
+      [
+       475,
+       476,
+       "+1"
+      ],
+      [
+       476,
+       477,
+       "+1"
+      ],
+      [
+       477,
+       478,
+       "+1"
+      ],
+      [
+       478,
+       479,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "fix": "floor, picture: Floor walk is only for the first number line card; slide already shows the line.",
+  "all_slides": [
+   11
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-add-and-subtract-1s",
+    "grade": "G2",
+    "slide": 11,
+    "q": 1,
+    "concrete": [
+     "Put a counter on 475 on your desk number line, 470 to 480.",
+     "Move the counter 4 jumps of 1: 476, 477, 478, 479.",
+     "Move to the picture when you are ready."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 470,
+      "to": 480,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       475
+      ]
+     }
+    ],
+    "visual": [
+     "Point to start at 475 on the line.",
+     "Jump 4 times to the right.",
+     "Write the end number: 479."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 470,
+      "to": 480,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       475
+      ],
+      "jumps": [
+       [
+        475,
+        476,
+        "+1"
+       ],
+       [
+        476,
+        477,
+        "+1"
+       ],
+       [
+        477,
+        478,
+        "+1"
+       ],
+       [
+        478,
+        479,
+        "+1"
+       ]
+      ]
+     }
+    ],
+    "teacher": "“Each jump is 1 more. 4 jumps is 4 more.”",
+    "intro": "In this problem we count on.",
+    "point": "Start at 475. Count on 4: 476, 477, 478, 479. Only the ones change."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-add-and-subtract-1s_s11.png"
+ },
+ {
+  "id": 4438,
+  "slug": "g2-link-multiplication-and-division",
+  "slide": 12,
+  "section": "You Do",
+  "slide_text": "You Do Link multiplication and division 1 ★ Write 4 facts for the array. 5 × 4 = 4 × 5 = 20 ÷ 5 = 20 ÷ 4 = Answer: 20; 20; 4; 5",
+  "old": {
+   "concrete": [
+    "Build 5 rows of 4 counters.",
+    "Count the rows: 5 × 4 = 20. Turn the mat: 4 × 5.",
+    "Cover all but 1 row: 20 ÷ 5 = 4. Cover all but 1 column: 20 ÷ 4 = 5."
+   ],
+   "visual": [
+    "Draw 5 rows of 4 dots.",
+    "Ring the rows, then the columns. Write a fact for each."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Build 5 rows of 4 counters.",
+    "Count all the counters.",
+    "Turn the mat and count again.",
+    "Count 1 row, then 1 column."
+   ],
+   "visual": [
+    "Point to the 5 rows of 4 red counters.",
+    "Circle each row.",
+    "Circle each column.",
+    "Write a fact for each."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "math, picture, wording: You Do answers removed; slide already shows the array; Circle wording.",
+  "all_slides": [
+   12,
+   16
+  ],
+  "live_cards": [
+   {
+    "slug": "g2-link-multiplication-and-division",
+    "grade": "G2",
+    "slide": 12,
+    "q": 1,
+    "concrete": [
+     "Build 5 rows of 4 counters.",
+     "Count all the counters.",
+     "Turn the mat and count again.",
+     "Count 1 row, then 1 column."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the 5 rows of 4 red counters.",
+     "Circle each row.",
+     "Circle each column.",
+     "Write a fact for each."
+    ],
+    "visual_tool": null,
+    "teacher": "“One array, 20 counters. Rows and columns give 2 × facts and 2 ÷ facts.”",
+    "intro": "In this problem we write 4 facts.",
+    "point": "5 rows of 4 = 20."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g2-link-multiplication-and-division_s12.png"
+ }
+]

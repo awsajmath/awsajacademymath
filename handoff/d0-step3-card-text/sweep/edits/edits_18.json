@@ -1,0 +1,2081 @@
+[
+ {
+  "id": 2663,
+  "set": {
+   "concrete": [
+    "Shade the left half of a paper clock: the “to” side.",
+    "Set your clock like the slide clock.",
+    "Count in 5s from the long hand to 12.",
+    "Find the hour the short hand is nearly at."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Draw a number line 0 to 60 in 5s.",
+    "Start at 60. Jump back 5 for each number from 12 to the long hand."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the hidden answer on a question slide."
+ },
+ {
+  "id": 2664,
+  "set": {
+   "concrete": [
+    "Shade the left half of a paper clock: the “to” side.",
+    "Set your clock like the slide clock.",
+    "Count in 5s from the long hand to 12.",
+    "Find the hour the short hand is nearly at."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Draw a number line 0 to 60 in 5s.",
+    "Start at 60. Jump back 5 for each number from 12 to the long hand."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the hidden answer on a question slide."
+ },
+ {
+  "id": 2666,
+  "set": {
+   "concrete": [
+    "Shade the left half of a paper clock: the “to” side.",
+    "Set your clock like the slide clock.",
+    "Count in 5s from the long hand to 12.",
+    "Find the hour the short hand is nearly at."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Draw a number line 0 to 60 in 5s.",
+    "Start at 60. Jump back 5 for each number from 12 to the long hand."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the hidden answer on a question slide."
+ },
+ {
+  "id": 2668,
+  "set": {
+   "concrete": [
+    "Shade the left half of a paper clock: the “to” side.",
+    "Set your clock like the slide clock.",
+    "Count in 5s from the long hand to 12.",
+    "Find the hour the short hand is nearly at."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Draw a number line 0 to 60 in 5s.",
+    "Start at 60. Jump back 5 for each number from 12 to the long hand."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the hidden answer on a question slide."
+ },
+ {
+  "id": 2669,
+  "set": {
+   "concrete": [
+    "Shade the left half of a paper clock: the “to” side.",
+    "Set your clock like the slide clock.",
+    "Count in 5s from the long hand to 12.",
+    "Find the hour the short hand is nearly at."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Draw a number line 0 to 60 in 5s.",
+    "Start at 60. Jump back 5 for each number from 12 to the long hand."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the hidden answer on a question slide."
+ },
+ {
+  "id": 2671,
+  "set": {
+   "concrete": [
+    "Shade the left half of a paper clock: the “to” side.",
+    "Set your clock like the slide clock.",
+    "Count in 5s from the long hand to 12.",
+    "Find the hour the short hand is nearly at."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Draw a number line 0 to 60 in 5s.",
+    "Start at 60. Jump back 5 for each number from 12 to the long hand."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the hidden answer on a question slide."
+ },
+ {
+  "id": 2653,
+  "set": {
+   "concrete": [
+    "Set your clock like the slide clock.",
+    "Move a finger from 12 to the long hand.",
+    "Count in 5s for each number you pass.",
+    "Read the hour from the short hand."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Draw a number line 0 to 60 in 5s.",
+    "Jump 5 for each number from 12 to the long hand."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Check answer of 20 minutes past."
+ },
+ {
+  "id": 2654,
+  "set": {
+   "concrete": [
+    "Set a clock to 7 o’clock.",
+    "Turn the long hand back a quarter of the way round.",
+    "Look at the number the long hand points to."
+   ],
+   "visual": [
+    "Shade the quarter of a clock face just before 12."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Check answer, the minute hand on 9."
+ },
+ {
+  "id": 2655,
+  "set": {
+   "concrete": [
+    "Make 4 towers of 5 cubes: 20.",
+    "Take 1 tower away.",
+    "Count the cubes left each time."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Check answer of 5."
+ },
+ {
+  "id": 2660,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 60 in 5s.",
+    "Start at 60. Jump back to 55: 1 jump of 5.",
+    "5 minutes are left to the hour."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Fixed the grammar 1 jumps."
+ },
+ {
+  "id": 2665,
+  "set": {
+   "concrete": [
+    "Set a clock to 7 o’clock.",
+    "Look at where each hand points."
+   ],
+   "visual": [
+    "Point to the 12 on the slide clock.",
+    "Point to the 7 on the slide clock.",
+    "Draw each hand on the slide clock."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Visual gave away the hand positions and drew a clock the slide already shows."
+ },
+ {
+  "id": 2670,
+  "set": {
+   "concrete": [
+    "Shade the left half of a paper clock: the “to” side.",
+    "Start the long hand at 12.",
+    "Move it back one number at a time until you count 10 minutes.",
+    "Put the short hand a little before the hour."
+   ],
+   "visual": [
+    "Draw a number line 0 to 60 in 5s.",
+    "Start at 60. Jump back 5 at a time until you count 10."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away where the hands go on a question slide."
+ },
+ {
+  "id": 2672,
+  "set": {
+   "concrete": [
+    "Shade the left half of a paper clock: the “to” side.",
+    "Start the long hand at 12.",
+    "Move it back one number at a time until you count 15 minutes.",
+    "Put the short hand a little before the hour."
+   ],
+   "visual": [
+    "Draw a number line 0 to 60 in 5s.",
+    "Start at 60. Jump back 5 at a time until you count 15."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away where the hands go on a question slide."
+ },
+ {
+  "id": 2675,
+  "set": {
+   "concrete": [
+    "Take 2 ten rods.",
+    "Count the rods in 10s: 10, 20."
+   ],
+   "visual": [
+    "Draw 2 sticks for 2 tens.",
+    "Count the sticks in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "20 has no ones, but the steps said to count on cubes and dots."
+ },
+ {
+  "id": 2677,
+  "set": {
+   "concrete": [
+    "Make 5 towers of 10 cubes.",
+    "Count the towers in 10s.",
+    "Say the missing number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Check answer of 40."
+ },
+ {
+  "id": 2678,
+  "set": {
+   "concrete": [
+    "Put 8 counters in pairs.",
+    "Count the pairs in 2s.",
+    "Say the missing number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Check answer of 6."
+ },
+ {
+  "id": 2679,
+  "set": {
+   "concrete": [
+    "Build 25 with ten rods and cubes.",
+    "Build 18 with ten rods and cubes.",
+    "Count the tens in each."
+   ],
+   "visual": [
+    "Mark 18 and 25 on a number line 0 to 30.",
+    "Find the one further along."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Check answer."
+ },
+ {
+  "id": 2684,
+  "set": {
+   "visual": [
+    "Draw marks of 2 from 30 to 40.",
+    "Circle 38.",
+    "Find 35: it is between 2 marks."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 2,
+     "labels": "all",
+     "marks": [
+      38
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool used a key numberline does not have, and the step circled a mark that is not there."
+ },
+ {
+  "id": 2685,
+  "set": {
+   "concrete": [
+    "Cut a red paper strip 18 squares long for A.",
+    "Cut a red paper strip 24 squares long for B.",
+    "Stand them side by side.",
+    "The longer strip is warmer."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "marks": [
+      18,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete line was unclear and the visual tool started at 10, not 0."
+ },
+ {
+  "id": 2686,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "jumps": [
+      [
+       12,
+       17,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool did not show the 10 to 20 line with the jump of 5 from 12."
+ },
+ {
+  "id": 2687,
+  "set": {
+   "concrete": [
+    "Lay a paper strip number line 0 to 20 beside the thermometer.",
+    "Count the jumps between 2 numbers: each mark is 1.",
+    "Run a finger up in 1s to the end of the red line."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20 with marks of 1.",
+    "Jump in 1s to the end of the red line. Mark it."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool gave away the You Do answer."
+ },
+ {
+  "id": 2688,
+  "set": {
+   "concrete": [
+    "Lay a paper strip number line 0 to 50 beside the thermometer.",
+    "Count the jumps between 2 numbers: each mark is 10.",
+    "Run a finger up in 10s to the end of the red line."
+   ],
+   "visual": [
+    "Draw a number line 0 to 50 with marks of 10.",
+    "Jump in 10s to the end of the red line. Mark it."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool gave away the You Do answer."
+ },
+ {
+  "id": 2689,
+  "set": {
+   "concrete": [
+    "Lay a paper strip number line 0 to 20 beside the thermometer.",
+    "Count the jumps between 2 numbers: each mark is 2.",
+    "Run a finger up in 2s to the end of the red line."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20 with marks of 2.",
+    "Jump in 2s to the end of the red line. Mark it."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 2,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool gave away the You Do answer."
+ },
+ {
+  "id": 2690,
+  "set": {
+   "concrete": [
+    "Put a counter on 14 on your desk number line.",
+    "Move it on to 20: count the jumps.",
+    "Move it on from 20 to 32: count the jumps.",
+    "Add the 2 jumps."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 14,
+     "to": 32,
+     "labels": "all"
+    }
+   ],
+   "visual": [
+    "Draw a number line 14 to 32.",
+    "Jump +6 to 20, then +12 to 32."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 14,
+     "to": 32,
+     "labels": "ends",
+     "jumps": [
+      [
+       14,
+       20,
+       "+6"
+      ],
+      [
+       20,
+       32,
+       "+12"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave away the You Do answer and the tools did not match the 14 to 32 line."
+ },
+ {
+  "id": 2691,
+  "set": {
+   "concrete": [
+    "Lay a paper strip number line 0 to 20 beside the thermometer.",
+    "Count the jumps from 0 to 10 to find each mark.",
+    "Run a finger up, mark by mark, to the arrow."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20 with the same marks.",
+    "Jump mark by mark to the arrow. Mark it."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 2,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool gave away the Exit answer."
+ },
+ {
+  "id": 2692,
+  "set": {
+   "concrete": [
+    "Lay a paper strip number line 0 to 100 beside the thermometer.",
+    "Count the jumps between 2 numbers: each mark is 10.",
+    "Run a finger along in 10s to the end of the red line."
+   ],
+   "visual": [
+    "Draw a number line 0 to 100 with marks of 10.",
+    "Jump in 10s to the end of the red line. Mark it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Extra Practice answer."
+ },
+ {
+  "id": 2694,
+  "set": {
+   "concrete": [
+    "Put counters on 9, 25 and 31 on your desk number line, 0 to 40.",
+    "Touch each one.",
+    "Find the one nearest 0: it is the coldest."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Extra Practice answer."
+ },
+ {
+  "id": 2695,
+  "set": {
+   "concrete": [
+    "Lay a paper strip number line 0 to 20 beside the thermometer.",
+    "Count the jumps between 2 numbers: each mark is 1.",
+    "Run a finger up in 1s to the end of the red line."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20 with marks of 1.",
+    "Mark 18 and 20.",
+    "Find the number between them."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool gave away the Extra Practice answer."
+ },
+ {
+  "id": 2696,
+  "set": {
+   "concrete": [
+    "Put a counter on 17 on your desk number line.",
+    "Move it back 3 jumps.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete steps gave away the Extra Practice answer."
+ },
+ {
+  "id": 2719,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Start at 6.",
+    "Jump 4 to 10, then 1 more."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The number line jumps did not say where to start."
+ },
+ {
+  "id": 2721,
+  "set": {
+   "concrete": [
+    "Make 2 cube trains like the lines.",
+    "Line up the ends.",
+    "Find the train that sticks out."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "A step was a question."
+ },
+ {
+  "id": 2723,
+  "set": {
+   "concrete": [
+    "Put out 4 pairs of cubes.",
+    "Count the pairs in 2s.",
+    "Say the next number."
+   ],
+   "visual": [
+    "Draw a number line from 0.",
+    "Jump 2 at a time to 6.",
+    "Jump 2 once more."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave away the Check answer and used brackets."
+ },
+ {
+  "id": 2724,
+  "set": {
+   "concrete": [
+    "Put 8 counters in groups of 2.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Point to each circle of 2 blue dots.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Steps gave away the Check answer, used the wrong word for circles, and redrew the slide picture."
+ },
+ {
+  "id": 2725,
+  "set": {
+   "concrete": [
+    "Make a pair of cubes for each 2.",
+    "Count the pairs."
+   ],
+   "visual": [
+    "Draw a circle for each 2 in 2 + 2 + 2.",
+    "Put 2 dots in each circle.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave away the Check answer 3 × 2."
+ },
+ {
+  "id": 2726,
+  "set": {
+   "visual": [
+    "Point to each circle of 2 blue dots.",
+    "Count in 2s: 2, 4, 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual drew groups the slide already shows."
+ },
+ {
+  "id": 2727,
+  "set": {
+   "visual": [
+    "Point to each column of the slide array.",
+    "Count the columns in 2s: 2, 4, 6, 8."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual drew the array the slide already shows."
+ },
+ {
+  "id": 2728,
+  "set": {
+   "concrete": [
+    "Put 7 pairs of cubes. They are the shoes.",
+    "Count in 2s: 2, 4, 6, 8, 10, 12, 14.",
+    "7 groups of 2 is 14."
+   ],
+   "visual": [
+    "Point to each pair of shoes.",
+    "Count in 2s: 2, 4, 6, 8, 10, 12, 14."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Brackets in a step, and the visual redrew the shoes the slide shows."
+ },
+ {
+  "id": 2730,
+  "set": {
+   "visual": [
+    "Point to each column of 2 green dots.",
+    "Count the columns in 2s: 2, 4, 6, 8, 10."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual drew the array the slide already shows."
+ },
+ {
+  "id": 2732,
+  "set": {
+   "concrete": [
+    "Make 5 pairs of cubes.",
+    "Count in 2s.",
+    "Say how many cubes in all."
+   ],
+   "visual": [
+    "Point to each circle of 2 red dots.",
+    "Count in 2s as you touch each one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave away the You Do answer and redrew the slide groups."
+ },
+ {
+  "id": 2733,
+  "set": {
+   "concrete": [
+    "Make 10 pairs of cubes.",
+    "Count in 2s.",
+    "Say how many cubes in all."
+   ],
+   "visual": [
+    "Draw 10 circles with 2 dots in each.",
+    "Count the dots in 2s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the You Do answer."
+ },
+ {
+  "id": 2734,
+  "set": {
+   "concrete": [
+    "Put 8 cubes. They are Omar's stickers.",
+    "Put 8 cubes and 8 more cubes. They are Sara's stickers.",
+    "Count Sara's cubes."
+   ],
+   "visual": [
+    "Point to Omar's bar: 8.",
+    "Point to Sara's 2 parts: 8 and 8.",
+    "Add the 2 parts of Sara's bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Steps gave away the You Do answer and redrew the bars the slide shows."
+ },
+ {
+  "id": 2735,
+  "set": {
+   "concrete": [
+    "Make 6 pairs of cubes.",
+    "Count in 2s.",
+    "Say how many cubes in all."
+   ],
+   "visual": [
+    "Draw 6 circles with 2 dots in each.",
+    "Count the dots in 2s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Exit answer."
+ },
+ {
+  "id": 2736,
+  "set": {
+   "concrete": [
+    "Count out 14 cubes.",
+    "Put them in pairs.",
+    "Count the pairs."
+   ],
+   "visual": [
+    "Draw jumps of 2 from 0 to 14.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Exit answer."
+ },
+ {
+  "id": 2737,
+  "set": {
+   "concrete": [
+    "Make 3 pairs of cubes.",
+    "Count in 2s.",
+    "Say how many cubes in all."
+   ],
+   "visual": [
+    "Point to each column of the slide array.",
+    "Count the columns in 2s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave away the answer and redrew the slide array."
+ },
+ {
+  "id": 2738,
+  "set": {
+   "concrete": [
+    "Make 8 pairs of cubes.",
+    "Count in 2s.",
+    "Say how many cubes in all."
+   ],
+   "visual": [
+    "Draw 8 circles with 2 dots in each.",
+    "Count the dots in 2s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Extra Practice answer."
+ },
+ {
+  "id": 2739,
+  "set": {
+   "concrete": [
+    "Count out 8 cubes.",
+    "Put them in pairs.",
+    "Count the pairs."
+   ],
+   "visual": [
+    "Draw jumps of 2 from 0 to 8.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Extra Practice answer."
+ },
+ {
+  "id": 2740,
+  "set": {
+   "concrete": [
+    "Make 7 with cubes. Put them in pairs.",
+    "Do the same for 12, 15, 16 and 20, one at a time.",
+    "Find the numbers with no cube left over."
+   ],
+   "visual": [
+    "Shade the 2s on a hundred square.",
+    "Find 7, 12, 15, 16 and 20.",
+    "Look at which ones are shaded."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Steps gave away the answer, used too many loose cubes, and asked a question."
+ },
+ {
+  "id": 2741,
+  "set": {
+   "concrete": [
+    "Make 11 pairs of cubes.",
+    "Check if every cube has a partner."
+   ],
+   "visual": [
+    "Draw 11 circles of 2 dots.",
+    "Look for a dot left over."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Extra Practice answer."
+ },
+ {
+  "id": 2782,
+  "set": {
+   "concrete": [
+    "Put out a QR 5 bill and 2 coins of 50 dh.",
+    "Exchange the 2 coins for a QR 1 bill.",
+    "QR 5 and QR 1: QR 6."
+   ],
+   "visual": [
+    "Point to the QR 5 bill and the 2 coins of 50 dh.",
+    "Circle the 2 coins: QR 1."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Used notes and the wrong word for circle, and redrew the money the slide shows."
+ },
+ {
+  "id": 2785,
+  "set": {
+   "concrete": [
+    "Show QR 15 with a QR 10 bill and 5 QR 1 bills.",
+    "Show QR 12 with a QR 10 bill and 2 QR 1 bills.",
+    "Count the QR 10 bills, then the QR 1 bills."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the Check answer and used notes for bills."
+ },
+ {
+  "id": 2786,
+  "set": {
+   "concrete": [
+    "Put out 20 counters. They are QR 1 bills.",
+    "Take 7 away.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the Check answer, used notes and brackets."
+ },
+ {
+  "id": 2787,
+  "set": {
+   "concrete": [
+    "Lay 10 counters in a row. They are QR 1 bills.",
+    "Cover 6.",
+    "Count the rest."
+   ],
+   "visual": [
+    "Point to the bar: QR 10 whole and a part of QR 6.",
+    "Find the other part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave away the Check answer, used notes, and redrew the slide bar."
+ },
+ {
+  "id": 2788,
+  "set": {
+   "concrete": [
+    "Give Sam QR 15, then QR 12 in play bills.",
+    "Count it all: QR 27. Put it in one pile.",
+    "Take QR 17 away for the ball.",
+    "Count what is left: QR 10."
+   ],
+   "visual": [
+    "Point to the step 1 bar: 15 and 12, total ?.",
+    "Point to the step 2 bar: 27 whole, 17 and ?."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Used the wrong word for circle and notes, and redrew the bars the slide shows."
+ },
+ {
+  "id": 2789,
+  "set": {
+   "concrete": [
+    "Put out coins for 36 dh and 25 dh: 61 dh.",
+    "Lay a QR 1 bill: 100 dh.",
+    "Count on from 61 with coins: 9 to 70, 30 to 100.",
+    "Change: 39 dh."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used notes for bills."
+ },
+ {
+  "id": 2790,
+  "set": {
+   "concrete": [
+    "Give Tom 2 play QR 10 bills: QR 20.",
+    "Exchange a QR 10 bill for 10 QR 1 bills.",
+    "Take QR 12 away for the cap.",
+    "Count what is left: QR 8."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Used notes for bills and put 2 actions in one line."
+ },
+ {
+  "id": 2792,
+  "set": {
+   "concrete": [
+    "Build 25 and 32 with base 10 rods and cubes: 57.",
+    "Add 19 more: 7 tens and 6 ones.",
+    "QR 76."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the wrong word for circle."
+ },
+ {
+  "id": 2794,
+  "set": {
+   "concrete": [
+    "Lay 5 QR 10 bills: QR 50.",
+    "Take 2 bills for the first QR 20.",
+    "Take 2 bills for the next QR 20.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the QR 50 bar.",
+    "Point to the 2 parts of QR 20.",
+    "Find the ? part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave away the You Do answer, used notes, and redrew the slide bar."
+ },
+ {
+  "id": 2795,
+  "set": {
+   "concrete": [
+    "Build 47 and 26 with base 10 rods and cubes.",
+    "Join the ones. Exchange 10 ones for 1 ten.",
+    "Count the tens and ones."
+   ],
+   "visual": [
+    "Draw sticks and dots for both.",
+    "Circle 10 dots: a new ten.",
+    "Count the sticks and dots."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the You Do answer and used the wrong word for circle."
+ },
+ {
+  "id": 2796,
+  "set": {
+   "concrete": [
+    "Put out QR 9 and QR 7 in play bills: that is the cost.",
+    "Pay with QR 20.",
+    "Count on from the cost to QR 20: that is the change."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the You Do answer."
+ },
+ {
+  "id": 2797,
+  "set": {
+   "concrete": [
+    "Give Lina QR 30, then QR 15 in play bills.",
+    "Count it all.",
+    "Take QR 20 away.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw the step 1 bar: 30 and 15, total ?.",
+    "Draw the step 2 bar: that total, 20 and ?."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Exit answer."
+ },
+ {
+  "id": 2798,
+  "set": {
+   "concrete": [
+    "Give Sara QR 20, then QR 5 in play bills.",
+    "Count it all.",
+    "Take QR 10 away.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw the step 1 bar: 20 and 5, total ?.",
+    "Draw the step 2 bar: that total, 10 and ?."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the answer and used the wrong word for circle."
+ },
+ {
+  "id": 2799,
+  "set": {
+   "concrete": [
+    "Put out play bills for the ball, QR 6, and the kite, QR 3.",
+    "Count the cost.",
+    "Pay with a QR 10 bill.",
+    "Count on from the cost to 10."
+   ],
+   "visual": [
+    "Draw a number line 0 to 10.",
+    "Mark the cost.",
+    "Count the gap to 10."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the answer and used notes for bills."
+ },
+ {
+  "id": 2800,
+  "set": {
+   "concrete": [
+    "Put out 80 dh: 3 coins of 25 dh and 1 coin of 5 dh.",
+    "Pay 25 dh for the apple.",
+    "Pay 30 dh for the juice.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Gave away the answer, and 25 dh cannot be paid with 10 dh coins."
+ },
+ {
+  "id": 2801,
+  "set": {
+   "concrete": [
+    "Make a tower of 6 cubes and 12 cubes joined.",
+    "Make a tower of 9 cubes.",
+    "Stand them side by side.",
+    "Count the extra cubes."
+   ],
+   "visual": [
+    "Draw a bar of 6 and 12 joined.",
+    "Draw a bar of 9 under it.",
+    "Shade the gap."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Extra Practice answer."
+ },
+ {
+  "id": 2802,
+  "set": {
+   "concrete": [
+    "Put out QR 8 and QR 5 in play bills.",
+    "Count the cost.",
+    "Pay with a QR 20 bill.",
+    "Count on from the cost to 20."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Mark the cost.",
+    "Jump on to 20. Count the jump."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Extra Practice answer."
+ },
+ {
+  "id": 2803,
+  "set": {
+   "concrete": [
+    "Build 83 with base 10 rods and cubes.",
+    "Take 22 away.",
+    "Take 37 away: exchange 1 ten.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the answer and used the wrong word for circle."
+ },
+ {
+  "id": 2701,
+  "set": {
+   "concrete": [
+    "Put out 3 ten rods. Count in 10s.",
+    "Put out 1 more rod.",
+    "Say the new number."
+   ],
+   "visual": [
+    "Draw a number line in 10s.",
+    "Fill in the next number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Check answer of 40."
+ },
+ {
+  "id": 2702,
+  "set": {
+   "concrete": [
+    "Put out 3 ten rods.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Point to each rod on the slide.",
+    "Count in 10s as you touch each one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the Check answer and redrew the rods the slide shows."
+ },
+ {
+  "id": 2703,
+  "set": {
+   "concrete": [
+    "Put out 2 cups. They are the jars.",
+    "Put 5 counters in each cup.",
+    "Count in 5s."
+   ],
+   "visual": [
+    "Point to each jar on the slide.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave away the Check answer, used brackets, and redrew the jars."
+ },
+ {
+  "id": 2704,
+  "set": {
+   "concrete": [
+    "Put out 6 ten rods. They are the jars of 10 cookies.",
+    "Count in 10s: 10, 20, 30, 40, 50, 60.",
+    "6 groups of 10 is 60."
+   ],
+   "visual": [
+    "Point to each jar of 10.",
+    "Count in 10s: 10, 20, 30, 40, 50, 60."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "wording"
+  ],
+  "why": "Brackets, 60 loose counters, and the visual redrew the jars."
+ },
+ {
+  "id": 2705,
+  "set": {
+   "concrete": [
+    "Put out 4 ten rods.",
+    "Count in 10s: 10, 20, 30, 40.",
+    "4 groups of 10 is 40."
+   ],
+   "visual": [
+    "Point to each 10 in the bar.",
+    "Count in 10s to the whole: 40."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Brackets, and the visual did not use the slide bar model."
+ },
+ {
+  "id": 2706,
+  "set": {
+   "concrete": [
+    "Put out 7 ten rods.",
+    "Count in 10s: 10, 20, 30, 40, 50, 60, 70.",
+    "7 groups of 10 is 70."
+   ],
+   "visual": [
+    "Point to each +10 jump on the slide line.",
+    "Say the number at the end of each jump."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Brackets, and the visual redrew the number line the slide shows."
+ },
+ {
+  "id": 2707,
+  "set": {
+   "concrete": [
+    "Put out 5 ten rods.",
+    "Count in 10s: 10, 20, 30, 40, 50.",
+    "5 groups of 10 is 50."
+   ],
+   "visual": [
+    "Point to each rod on the slide.",
+    "Count in 10s: 10, 20, 30, 40, 50."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Brackets, and the visual redrew the rods the slide shows."
+ },
+ {
+  "id": 2709,
+  "set": {
+   "visual": [
+    "Point to each 10 in the bar.",
+    "Count in 10s: 70."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual redrew the bar of tens the slide shows."
+ },
+ {
+  "id": 2710,
+  "set": {
+   "concrete": [
+    "Put out 3 ten rods. They are the jars of 10 cookies.",
+    "Count in 10s.",
+    "Say how many cookies."
+   ],
+   "visual": [
+    "Point to each jar of 10.",
+    "Count in 10s as you touch each one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave away the You Do answer, used brackets, and redrew the jars."
+ },
+ {
+  "id": 2711,
+  "set": {
+   "concrete": [
+    "Put out 2 ten rods.",
+    "Count in 10s.",
+    "Say how many cubes."
+   ],
+   "visual": [
+    "Draw 2 sticks of 10.",
+    "Count in 10s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the You Do answer and used brackets."
+ },
+ {
+  "id": 2712,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line, 0 to 60.",
+    "Move it 10 at a time.",
+    "Say each number you land on."
+   ],
+   "visual": [
+    "Point to each +10 jump on the slide line.",
+    "Find the number for each empty box."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "math",
+   "picture"
+  ],
+  "why": "Floor walk on You Do, the answer given, and the visual redrew the slide line."
+ },
+ {
+  "id": 2713,
+  "set": {
+   "concrete": [
+    "Shade the 10s on a hundred square: 10, 20, 30 and on.",
+    "Find each slide number on the square.",
+    "Circle the numbers that are shaded."
+   ],
+   "visual": [
+    "Point to each number on the slide.",
+    "Look at the ones digit of each.",
+    "The 10 times-table ends in 0."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the You Do answer and asked a question."
+ },
+ {
+  "id": 2714,
+  "set": {
+   "concrete": [
+    "Put out 4 ten rods. They are the jars of 10 cookies.",
+    "Count in 10s.",
+    "Say how many cookies."
+   ],
+   "visual": [
+    "Point to each jar of 10.",
+    "Count in 10s as you touch each one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave away the Exit answer, used brackets, and redrew the jars."
+ },
+ {
+  "id": 2715,
+  "set": {
+   "concrete": [
+    "Make Kim's age: 6 cubes.",
+    "10 times as old: 6 ten rods.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw 6 sticks of 10.",
+    "Count in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Exit answer."
+ },
+ {
+  "id": 2716,
+  "set": {
+   "concrete": [
+    "Put out 9 ten rods.",
+    "Count in 10s.",
+    "Say how many cubes."
+   ],
+   "visual": [
+    "Draw 9 sticks of 10.",
+    "Count in 10s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the answer and used brackets."
+ },
+ {
+  "id": 2717,
+  "set": {
+   "concrete": [
+    "Put out 3 bags of 10 cubes.",
+    "Take all the bags away.",
+    "Count the cubes left."
+   ],
+   "visual": [
+    "Draw 0 groups.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Gave away the answer, asked a question, and had no real action."
+ },
+ {
+  "id": 2718,
+  "set": {
+   "concrete": [
+    "Put out 3 ten rods for Ali's bags.",
+    "Put out 2 ten rods for Sara's bags.",
+    "Count all the rods in 10s."
+   ],
+   "visual": [
+    "Draw 3 sticks and 2 sticks.",
+    "Count all the sticks in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Extra Practice answer."
+ },
+ {
+  "id": 2746,
+  "set": {
+   "concrete": [
+    "Line up 3 ten rods: 10, 20, 30.",
+    "Add 1 more rod.",
+    "Say the new number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Check answer of 40."
+ },
+ {
+  "id": 2747,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 5 cubes.",
+    "Count the towers in 5s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Check answer of 15."
+ },
+ {
+  "id": 2748,
+  "set": {
+   "concrete": [
+    "Put out 4 ten rods.",
+    "Count the rods in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Check answer of 40."
+ },
+ {
+  "id": 2749,
+  "set": {
+   "visual": [
+    "Point to the 6 blue rows of 5.",
+    "Circle each 2 blue rows: 1 ten.",
+    "Point to the 3 red rows of 10.",
+    "Count the tens: 10, 20, 30."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Used the wrong word for circle and redrew the counters the slide shows."
+ },
+ {
+  "id": 2750,
+  "set": {
+   "concrete": [
+    "Make towers of 5 cubes and towers of 10 cubes.",
+    "Stand them in 2 rows. Count: 5, 10, 15 and 10, 20, 30.",
+    "Find where the tops match: 10, 20, 30."
+   ],
+   "visual": [
+    "Shade the 5s yellow on a hundred square.",
+    "Circle the 10s.",
+    "Every circle is on a yellow square."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the wrong word for circle and asked a question."
+ },
+ {
+  "id": 2751,
+  "set": {
+   "concrete": [
+    "Find 35, 80 and 65 on a hundred square with the 5s shaded and the 10s circled.",
+    "Shaded and circled: both.",
+    "Shaded only: 5s only."
+   ],
+   "visual": [
+    "Count in 5s on a number line to 80.",
+    "Circle the jumps that land on 10s."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the wrong word for circle."
+ },
+ {
+  "id": 2752,
+  "set": {
+   "visual": [
+    "Draw 4 rows of 5 dots.",
+    "Circle each 2 rows: 1 ten.",
+    "Count the tens: 10, 20."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the wrong word for circle."
+ },
+ {
+  "id": 2754,
+  "set": {
+   "concrete": [
+    "Put out 4 coins of 10 dh.",
+    "Touch each coin and count in 10s."
+   ],
+   "visual": [
+    "Point to each 10 dh coin on the slide.",
+    "Jump 4 times in 10s on a number line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the You Do answer and redrew the coins the slide shows."
+ },
+ {
+  "id": 2755,
+  "set": {
+   "concrete": [
+    "Find each number on a hundred square.",
+    "Put a counter on every 5th square: the 5s.",
+    "Circle the slide numbers that have a counter."
+   ],
+   "visual": [
+    "Count in 5s on a number line to 60.",
+    "Mark each slide number.",
+    "Look for the marks that are on a jump."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the You Do answer and asked a question."
+ },
+ {
+  "id": 2756,
+  "set": {
+   "concrete": [
+    "Put out 3 coins of 5 dh for the pens.",
+    "Put out 2 coins of 10 dh for the books.",
+    "Count all the coins."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: pens and books.",
+    "Write the cost of each part.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the You Do answer."
+ },
+ {
+  "id": 2757,
+  "set": {
+   "concrete": [
+    "Make 7 towers of 5 cubes. Count in 5s.",
+    "Make 7 towers of 10 cubes. Count in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Exit answers."
+ },
+ {
+  "id": 2758,
+  "set": {
+   "concrete": [
+    "Make 4 towers of 10 cubes.",
+    "Break each tower into 2 towers of 5.",
+    "Count the towers of 5."
+   ],
+   "visual": [
+    "Draw 4 bars of 10.",
+    "Split each bar into 2 fives.",
+    "Count the fives."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the Exit answer of 8 and used the wrong word for circle."
+ },
+ {
+  "id": 2759,
+  "set": {
+   "concrete": [
+    "Make 5 towers of 5 cubes. Count in 5s.",
+    "Make 5 towers of 10 cubes. Count in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Extra Practice answers."
+ },
+ {
+  "id": 2760,
+  "set": {
+   "concrete": [
+    "Find each number on a hundred square.",
+    "Put a counter on every 10th square: the 10s.",
+    "Circle the slide numbers that have a counter."
+   ],
+   "visual": [
+    "Count in 10s on a number line to 60.",
+    "Mark each slide number.",
+    "Look for the marks that are on a jump."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the answer and asked a question."
+ },
+ {
+  "id": 2761,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 5 cubes.",
+    "Snap them together. Count the tens.",
+    "Make 5 towers of 10 cubes.",
+    "Break each into 2 towers of 5. Count the fives."
+   ],
+   "visual": [
+    "Draw a bar of 10. Split it into 2 fives.",
+    "Draw 5 bars of 10. Split each into 2 fives.",
+    "Count the fives."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Extra Practice answers."
+ },
+ {
+  "id": 2762,
+  "set": {
+   "concrete": [
+    "Find 25, 40 and 45 on a hundred square.",
+    "Put a counter on every 10th square: the 10s.",
+    "Circle the number that has a counter."
+   ],
+   "visual": [
+    "Count in 10s on a number line to 60.",
+    "Mark 25, 40 and 45.",
+    "Look for the mark that is on a jump."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the answer and asked a question."
+ },
+ {
+  "id": 2763,
+  "set": {
+   "concrete": [
+    "Make 7 ten rods. Count in 10s.",
+    "Make 10 towers of 5 and 5 towers of 10. Count each.",
+    "Find 35 on a hundred square with the 10s shaded."
+   ],
+   "visual": [
+    "Count in 10s on a number line.",
+    "Look for 35 on a jump."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Extra Practice answers."
+ },
+ {
+  "id": 2767,
+  "set": {
+   "visual": [
+    "Draw 2 rows of 3 dots.",
+    "Circle each row."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the wrong word for circle."
+ },
+ {
+  "id": 2768,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 5 cubes.",
+    "Count the towers in 5s: 5, 10, 15.",
+    "Add 1 more tower. Say the new number."
+   ],
+   "visual": [
+    "Draw a number line in 5s from 0.",
+    "Jump 3 times in 5s: 15.",
+    "Jump once more."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Check answer of 20."
+ },
+ {
+  "id": 2769,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 5 cubes.",
+    "Count the towers in 5s."
+   ],
+   "visual": [
+    "Point to each circle of 5 blue dots.",
+    "Count in 5s as you touch each one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the Check answer and redrew the groups the slide shows."
+ },
+ {
+  "id": 2770,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 5 cubes.",
+    "Count the towers in 5s."
+   ],
+   "visual": [
+    "Draw 3 rows of 5 dots.",
+    "Jump 3 times in 5s on a number line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Check answer of 15."
+ },
+ {
+  "id": 2771,
+  "set": {
+   "visual": [
+    "Point to each +5 jump on the slide line.",
+    "Say the number at the end of each jump: 5, 10, 15, 20, 25, 30, 35."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual drew a new line and dots instead of using the slide number line."
+ },
+ {
+  "id": 2772,
+  "set": {
+   "visual": [
+    "Point to each 5 dh coin on the slide.",
+    "Count in 5s: 5, 10, 15, 20, 25, 30."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual drew dots instead of using the coins on the slide."
+ },
+ {
+  "id": 2775,
+  "set": {
+   "concrete": [
+    "Make 11 towers of 5 cubes.",
+    "Count all 11 towers in 5s.",
+    "Count towers in 5s to 35. Count the towers.",
+    "Count towers in 5s to 10. Count the towers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the You Do answers."
+ },
+ {
+  "id": 2776,
+  "set": {
+   "concrete": [
+    "Put out 10 coins of 5 dh: 50 dh.",
+    "Take away 4 coins for the sandwiches.",
+    "Count what is left: the change."
+   ],
+   "visual": [
+    "Draw a bar of 50.",
+    "Mark 4 parts of 5 at one end.",
+    "Find the rest of the bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "steps"
+  ],
+  "why": "Gave away the You Do answer, used note, and a 50 dh coin cannot be split."
+ },
+ {
+  "id": 2777,
+  "set": {
+   "concrete": [
+    "Make 10 towers of 5 cubes.",
+    "Count the towers in 5s."
+   ],
+   "visual": [
+    "Draw 10 rows of 5 dots.",
+    "Jump 10 times in 5s on a number line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Exit answer."
+ },
+ {
+  "id": 2778,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line.",
+    "Move it like the slide jumps: to 5, 10, 15.",
+    "Count the steps in each jump."
+   ],
+   "visual": [
+    "Point to each jump on the slide line.",
+    "Read the label on each jump."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the answer instead of using the slide jumps."
+ },
+ {
+  "id": 2779,
+  "set": {
+   "concrete": [
+    "Make 4 towers of 5 and 2 towers of 5.",
+    "Make 6 towers of 5 in a second row.",
+    "Count each row in 5s. Compare."
+   ],
+   "visual": [
+    "Draw 4 jumps of 5, then 2 more.",
+    "Draw 6 jumps of 5 under them.",
+    "Compare where they end."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the Extra Practice answer."
+ },
+ {
+  "id": 2780,
+  "set": {
+   "concrete": [
+    "Make 5 towers of 5 cubes.",
+    "Count the towers in 5s."
+   ],
+   "visual": [
+    "Point to each 5 dh coin on the slide.",
+    "Count in 5s as you touch each one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the answer and drew dots instead of using the slide coins."
+ }
+]

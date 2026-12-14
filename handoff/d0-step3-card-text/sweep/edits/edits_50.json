@@ -1,0 +1,3223 @@
+[
+ {
+  "id": 7275,
+  "set": {
+   "concrete": [
+    "Build 2,436 and 1,258 with place value counters.",
+    "Push the ones together: 14 ones.",
+    "Exchange 10 ones for 1 ten.",
+    "Push each column together and read: 3,694."
+   ],
+   "visual": [
+    "Draw a place value chart. Draw dots for both numbers.",
+    "Circle 10 dots in the ones. Draw 1 dot in the tens.",
+    "Read: 3,694."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 2436
+    },
+    {
+     "k": "pvchart",
+     "digits": 1258
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Wrong word for circle and a question in the steps; visual tool showed only the sum."
+ },
+ {
+  "id": 7276,
+  "set": {
+   "visual": [
+    "Point to the 4 coins: 25, 25, 10, 5.",
+    "Draw a number line. Jump 25, 25, 10, then 5.",
+    "Read where you land: 65."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 65,
+     "step": 5,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       25,
+       "+25"
+      ],
+      [
+       25,
+       50,
+       "+25"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ],
+      [
+       60,
+       65,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the coins; number line tool was not named and used a bad key."
+ },
+ {
+  "id": 7277,
+  "set": {
+   "concrete": [
+    "Build 30 with 3 ten rods.",
+    "Exchange each rod for 10 cubes: 30 cubes.",
+    "Share the 30 cubes into 10 equal groups.",
+    "Count 1 group: 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "A question and several actions in one line."
+ },
+ {
+  "id": 7279,
+  "set": {
+   "concrete": [
+    "Build 300 with 3 hundred flats.",
+    "Exchange each flat for 10 ten rods: 30 tens.",
+    "Share the 30 tens into 10 equal groups.",
+    "Count 1 group: 3 tens is 30."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Number aside in brackets."
+ },
+ {
+  "id": 7280,
+  "set": {
+   "concrete": [
+    "Put 1 one counter in a place value chart.",
+    "Exchange it for 10 tenth counters.",
+    "Share the 10 tenths into 10 equal groups: 1 tenth in each. 1 ÷ 10 = 0.1."
+   ],
+   "visual": [
+    "Point to the red 1 counter.",
+    "Point to the 10 pink 0.1 counters: 1 one is 10 tenths.",
+    "Point to 1 pink counter: 1 ÷ 10 = 0.1."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 1,
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Slide already shows 1 one as 10 tenth counters; grammar fix."
+ },
+ {
+  "id": 7281,
+  "set": {
+   "concrete": [
+    "Put 5 one counters in the ones column.",
+    "Divide by 10: each one counter becomes 1 tenth counter.",
+    "Swap them for 5 tenth counters in the tenths column.",
+    "Read it: 5 ÷ 10 = 0.5."
+   ],
+   "visual": [
+    "Point to the 5 rows of 0.1 counters. Each row is 1 one.",
+    "Point to the circled column: 1 tenth from each row.",
+    "Count the circled counters: 5 tenths, 0.5."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 10,
+     "split": 1
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "50 loose tenth counters; slide already shows the rows of tenths."
+ },
+ {
+  "id": 7282,
+  "set": {
+   "visual": [
+    "Point to the 3 in the ones place.",
+    "Follow the arrow: the 3 moves 1 place right.",
+    "The 3 is now in the tenths: 0.3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the chart; point to it."
+ },
+ {
+  "id": 7283,
+  "set": {
+   "concrete": [
+    "Put 4 one counters in the ones column.",
+    "Divide by 10: each one counter becomes 1 tenth counter.",
+    "Swap them for 4 tenth counters in the tenths column.",
+    "Read it: 4 ÷ 10 = 0.4."
+   ],
+   "visual": [
+    "Point to the 4 rows of 0.1 counters. Each row is 1 one.",
+    "Point to the circled column: 1 tenth from each row.",
+    "Count the circled counters: 4 tenths, 0.4."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 10,
+     "split": 1
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "40 loose tenth counters; slide already shows the rows of tenths."
+ },
+ {
+  "id": 7284,
+  "set": {
+   "concrete": [
+    "Put 7 one counters in the ones column.",
+    "Divide by 10: each one counter becomes 1 tenth counter.",
+    "Swap them for 7 tenth counters in the tenths column.",
+    "Read it: 7 ÷ 10 = 0.7."
+   ],
+   "visual": [
+    "Point to the 7 in the ones place.",
+    "Follow the arrow: the 7 moves 1 place right.",
+    "The 7 is now in the tenths: 0.7."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "70 loose tenth counters; slide already shows the chart."
+ },
+ {
+  "id": 7285,
+  "set": {
+   "concrete": [
+    "Put 2 one counters in a place value chart.",
+    "Dora: swap them for 20 tenths. Share into 10 groups: 2 tenths each.",
+    "Alex: move the 2 counters 1 place right: 2 tenths.",
+    "Both get 0.2."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 2,
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 2 bars of 10 parts. Circle 1 part in each bar: Dora gets 2 tenths.",
+    "Draw an O t chart. Move the 2 from ones to tenths: Alex gets 0.2.",
+    "Both pictures show 0.2."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 10,
+     "split": 1
+    },
+    {
+     "k": "pvchart",
+     "digits": 2,
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was talk only; visual and tool did not show both ways."
+ },
+ {
+  "id": 7286,
+  "set": {
+   "concrete": [
+    "Put 2 one counters in the ones column.",
+    "Divide by 10: move them to the tenths column: 0.2.",
+    "Share 10 counters onto 2 plates: 5 on each.",
+    "0.2 is less than 1. 5 is more than 1."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 2,
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "sharemat",
+     "total": 10,
+     "groups": 2,
+     "mode": "share"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was talk; tool was a number line the steps did not name."
+ },
+ {
+  "id": 7287,
+  "set": {
+   "concrete": [
+    "Put 6 one counters in the ones column.",
+    "Divide by 10: each one counter becomes 1 tenth counter.",
+    "Swap them for 6 tenth counters in the tenths column.",
+    "Read the chart."
+   ],
+   "visual": [
+    "Point to the 6 in the ones place.",
+    "Follow the arrow: the 6 moves 1 place right.",
+    "Say the place it lands in."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "60 loose tenth counters; slide already shows the chart."
+ },
+ {
+  "id": 7288,
+  "set": {
+   "visual": [
+    "Point to the 2 rows of 0.1 counters. Each row is 1 one.",
+    "Point to the circled column: 1 tenth from each row.",
+    "Count the circled counters."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 10,
+     "split": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the rows of tenths with one column circled."
+ },
+ {
+  "id": 7289,
+  "set": {
+   "concrete": [
+    "Put 7 one counters in the ones column.",
+    "Divide by 10: move them 1 place right.",
+    "Put 8 tenth counters in the tenths column.",
+    "Move them 1 place left to find the missing number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 7,
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 0.8,
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw an O t chart. Write 7 in the ones.",
+    "Draw an arrow 1 place right. Write the 7 there.",
+    "Write 8 in the tenths. Draw an arrow 1 place left."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 7,
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 0.8,
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was talk only and the tool showed one part."
+ },
+ {
+  "id": 7290,
+  "set": {
+   "concrete": [
+    "Build 5 ÷ 10: move 5 one counters to the tenths column.",
+    "Build 50 ÷ 10: move 5 ten counters to the ones column.",
+    "Build 5 tenths: put 5 counters in the tenths column.",
+    "Build 0.05: put 5 counters in the hundredths column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 0.5,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 0.5,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Build each card was vague; chart had no tens or hundredths for 50 and 0.05."
+ },
+ {
+  "id": 7291,
+  "set": {
+   "concrete": [
+    "Put 7 one counters in the ones column.",
+    "Divide by 10: move them 1 place right.",
+    "Put 8 tenth counters in the tenths column.",
+    "Move them 1 place left to find the missing number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 7,
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 0.8,
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit card gave away the answers."
+ },
+ {
+  "id": 7292,
+  "set": {
+   "concrete": [
+    "Put 9 one counters in the ones column.",
+    "Divide by 10: each one counter becomes 1 tenth counter.",
+    "Swap them for 9 tenth counters in the tenths column.",
+    "Read the chart."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Gave away the hidden answer; 90 loose tenth counters."
+ },
+ {
+  "id": 7293,
+  "set": {
+   "concrete": [
+    "Put 4 one counters in the ones column.",
+    "Divide by 10: move them 1 place right. Read the number.",
+    "Do the same with 6 and with 1.",
+    "Check each card."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 4,
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 6,
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 1,
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the false card; tool showed only one number."
+ },
+ {
+  "id": 7294,
+  "set": {
+   "concrete": [
+    "Shade 7 tenths on a printed tenths strip.",
+    "Shade 3 tenths on a second strip.",
+    "Shade 4 tenths for 4 ÷ 10 and 4 tenths for 0.4.",
+    "Compare each pair of strips."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      10
+     ],
+     "shade": {
+      "10": 7
+     }
+    },
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      10
+     ],
+     "shade": {
+      "10": 3
+     }
+    },
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      10
+     ],
+     "shade": {
+      "10": 4
+     }
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "step": 0.1,
+     "labels": "ends",
+     "decimals": 1,
+     "marks": [
+      0.7,
+      0.3,
+      0.4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the comparison; tools did not match the strips or all 3 numbers."
+ },
+ {
+  "id": 7295,
+  "set": {
+   "concrete": [
+    "Put 4 cubes. They are 4 kg of rice.",
+    "Add 3 more cubes. Count all the kg.",
+    "Put that many one counters in the ones column.",
+    "Divide by 10: move the counters 1 place right."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      3
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 7,
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar for 4 kg and 3 kg.",
+    "Split the whole bar into 10 equal bags.",
+    "Shade 1 bag. Find its mass in tenths."
+   ],
+   "visual_tool": [
+    {
+     "k": "bar",
+     "parts": [
+      4,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; decimal grid tool showed the answer."
+ },
+ {
+  "id": 7296,
+  "set": {
+   "visual": [
+    "Draw an 8 by 3 array of dots.",
+    "Count row by row."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Grammar: an 8."
+ },
+ {
+  "id": 7297,
+  "set": {
+   "concrete": [
+    "Put 6 one counters in the ones column.",
+    "Divide by 10: move them 1 place right to the tenths.",
+    "Read: 0.6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "60 loose tenth counters."
+ },
+ {
+  "id": 7299,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "convert",
+     "pair": "m-cm",
+     "rows": [
+      1
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "doublenumberline",
+     "top": {
+      "from": 0,
+      "to": 1,
+      "step": 1,
+      "label": "m"
+     },
+     "bottom": {
+      "from": 0,
+      "to": 100,
+      "step": 10,
+      "label": "cm"
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools used 2 m and 300 cm, not the 1 m bar of 10 parts."
+ },
+ {
+  "id": 7300,
+  "set": {
+   "concrete": [
+    "Build 40 with 4 ten rods on a T O mat.",
+    "Divide by 10: each rod becomes 1 cube.",
+    "Swap each rod for 1 cube in the ones: 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "40 loose ones and two actions in one line."
+ },
+ {
+  "id": 7301,
+  "set": {
+   "concrete": [
+    "Put 4 one counters in the ones column.",
+    "Divide by 10: move them 1 place right to the tenths.",
+    "Read: 0.4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "40 loose tenth counters."
+ },
+ {
+  "id": 7303,
+  "set": {
+   "concrete": [
+    "Put 8 one counters in the ones column.",
+    "Divide by 10: move the counters 1 place right.",
+    "Divide by 10 again: move them 1 more place right.",
+    "Read: 8 ÷ 100 = 0.08."
+   ],
+   "visual": [
+    "Point to the 8 in the ones column.",
+    "Follow the first ÷ 10: the 8 moves to the tenths.",
+    "Follow the second ÷ 10: the 8 moves to the hundredths."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 8,
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Slide shows the chart; visual drew hundred squares in long lines."
+ },
+ {
+  "id": 7304,
+  "set": {
+   "concrete": [
+    "Build 32 with counters: 3 tens and 2 ones.",
+    "Divide by 10: move the counters 1 place right.",
+    "Divide by 10 again: move them 1 more place right.",
+    "Read: 32 ÷ 100 = 0.32."
+   ],
+   "visual": [
+    "Point to the 3 tens and the 2 ones on the chart.",
+    "Follow the 2 arrows: each digit moves 2 places right.",
+    "Read the new number: 0.32."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 32,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Slide shows the chart; visual drew hundred squares in long lines."
+ },
+ {
+  "id": 7305,
+  "set": {
+   "concrete": [
+    "Build 48 with counters: 4 tens and 8 ones.",
+    "Divide by 100: move both counters 2 places right.",
+    "Read: 4 tenths and 8 hundredths, 0.48."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Capital letters for stress."
+ },
+ {
+  "id": 7306,
+  "set": {
+   "concrete": [
+    "Build 90 with 9 ten counters.",
+    "Divide by 10: move the counters 1 place right.",
+    "Divide by 10 again: move them 1 more place right.",
+    "Read: 90 ÷ 100 = 0.90 = 0.9."
+   ],
+   "visual": [
+    "Point to the 9 tens and the 0 ones on the chart.",
+    "Follow the 2 arrows: each digit moves 2 places right.",
+    "Read the new number: 0.9."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 90,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Slide shows the chart; visual drew hundred squares in long lines."
+ },
+ {
+  "id": 7307,
+  "set": {
+   "concrete": [
+    "Put 5 one counters in the ones column.",
+    "Divide by 10: move the counters 1 place right.",
+    "Divide by 10 again: move them 1 more place right.",
+    "Read the chart."
+   ],
+   "visual": [
+    "Point to the 5 in the ones on the chart.",
+    "Follow the 2 arrows: each digit moves 2 places right.",
+    "Read the new number."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 5,
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Slide shows the chart; visual drew hundred squares in long lines."
+ },
+ {
+  "id": 7308,
+  "set": {
+   "concrete": [
+    "Put 5 tenth counters in the tenths column.",
+    "Multiply by 100: move them 2 places left. Read the number.",
+    "Put 2 tenth counters and 9 hundredth counters.",
+    "Move them 2 places left. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 0.5,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 0.29,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a T O t h chart. Write 0.5 in it.",
+    "Draw arrows 2 places left from each digit.",
+    "Do the same for 0.29."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 0.5,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 0.29,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was talk only; visual was not a picture step."
+ },
+ {
+  "id": 7309,
+  "set": {
+   "concrete": [
+    "Build 40 ÷ 100: move 4 ten counters 2 places right.",
+    "Build 4 ÷ 100: move 4 one counters 2 places right.",
+    "Build 4 ÷ 10: move 4 one counters 1 place right.",
+    "Build 0.40: put 4 tenth counters in the tenths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Build each card was vague and gave a list of answers."
+ },
+ {
+  "id": 7310,
+  "set": {
+   "concrete": [
+    "Build 45 with counters: 4 tens and 5 ones.",
+    "Divide by 10: move the counters 1 place right.",
+    "Divide by 10 again: move them 1 more place right.",
+    "Read the chart."
+   ],
+   "visual": [
+    "Draw a T O t h chart. Write 4 and 5.",
+    "Draw arrows: move each digit 2 places right.",
+    "Write the new number."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 45,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit card gave away the answer; visual drew 45 hundred squares."
+ },
+ {
+  "id": 7311,
+  "set": {
+   "concrete": [
+    "Put 5 tenth counters in the tenths column.",
+    "Multiply by 100: move them 2 places left.",
+    "Read the missing number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit card gave away the answer."
+ },
+ {
+  "id": 7312,
+  "set": {
+   "concrete": [
+    "Build 64 with counters: 6 tens and 4 ones.",
+    "Divide by 10: move the counters 1 place right.",
+    "Divide by 10 again: move them 1 more place right.",
+    "Read the chart."
+   ],
+   "visual": [
+    "Point to the 6 tens and the 4 ones on the chart.",
+    "Follow the 2 arrows: each digit moves 2 places right.",
+    "Read the new number."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 64,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; slide shows the chart."
+ },
+ {
+  "id": 7313,
+  "set": {
+   "concrete": [
+    "Build 86 with counters: 8 tens and 6 ones.",
+    "Divide by 10: move the counters 1 place right.",
+    "Divide by 10 again: move them 1 more place right.",
+    "Read the chart. Circle the matching answer."
+   ],
+   "visual": [
+    "Draw a T O t h chart. Write 8 and 6.",
+    "Draw arrows: move each digit 2 places right.",
+    "Circle the matching answer."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 86,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; visual drew 86 hundred squares."
+ },
+ {
+  "id": 7314,
+  "set": {
+   "concrete": [
+    "Put 7 one counters in the ones column.",
+    "Divide by 100: move them 2 places right. Read the number.",
+    "Do the same with 45 and with 60.",
+    "Check each card."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 7,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 45,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 60,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a T O t h chart for each number.",
+    "Draw arrows 2 places right from each digit.",
+    "Circle True or False."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 7,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 45,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 60,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Gave away the answers; brackets aside; tools showed one number."
+ },
+ {
+  "id": 7315,
+  "set": {
+   "concrete": [
+    "Put 23 dh in coins: 10, 10, 1, 1, 1.",
+    "Put 35 dh in coins: 25, 10.",
+    "Count all the coins in dh.",
+    "100 dh make QR 1. Write the total as hundredths of QR 1."
+   ],
+   "visual": [
+    "Draw a hundred square. It is QR 1.",
+    "Shade 1 small square for each dh.",
+    "Write the shaded part as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "grid": 100,
+     "shaded": 23,
+     "shaded2": 35
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answers; tool showed the total."
+ },
+ {
+  "id": 7318,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 3405
+    },
+    {
+     "k": "pvchart",
+     "digits": 3450
+    }
+   ],
+   "visual": [
+    "Write both numbers in a chart.",
+    "Circle the first column that is different.",
+    "5 tens > 0 tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 3405
+    },
+    {
+     "k": "pvchart",
+     "digits": 3450
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Wrong word for circle; tools showed only 3,405."
+ },
+ {
+  "id": 7319,
+  "set": {
+   "visual": [
+    "Point to the 4 coins: 10, 10, 10, 5.",
+    "Draw a number line. Jump 10, 10, 10, then 5.",
+    "Read where you land: 35."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 35,
+     "step": 5,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       20,
+       "+10"
+      ],
+      [
+       20,
+       30,
+       "+10"
+      ],
+      [
+       30,
+       35,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the coins; number line tool was not named and used a bad key."
+ },
+ {
+  "id": 7320,
+  "set": {
+   "concrete": [
+    "Build 40 with 4 ten rods on a T O mat.",
+    "Divide by 10: each rod becomes 1 cube.",
+    "Swap each rod for 1 cube in the ones: 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "40 loose ones and two actions in one line."
+ },
+ {
+  "id": 7321,
+  "set": {
+   "concrete": [
+    "Build 37 with 3 ten rods and 7 cubes.",
+    "Take away the 3 rods: that is 30.",
+    "Count the cubes left: 7."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 37,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 37 circle and the 30 circle.",
+    "Point to the empty circle: it holds the ones.",
+    "The ones are 7."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the part-whole model; tool did not match rods and cubes; bracket aside."
+ },
+ {
+  "id": 7323,
+  "set": {
+   "visual": [
+    "Point to the 4 in the ones on the chart.",
+    "Follow the arrow: each digit moves 1 place right.",
+    "Read: 0.4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the chart; drawing a bar did not fit."
+ },
+ {
+  "id": 7324,
+  "set": {
+   "visual": [
+    "Point to the 3 tens and the 2 ones on the chart.",
+    "Follow the arrow: each digit moves 1 place right.",
+    "Read: 3.2."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 32,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the chart, not a part-whole model."
+ },
+ {
+  "id": 7325,
+  "set": {
+   "visual": [
+    "Point to 43 split into 40 and 3.",
+    "Divide each part by 10.",
+    "Add the parts: 4 + 0.3 = 4.3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model."
+ },
+ {
+  "id": 7326,
+  "set": {
+   "visual": [
+    "Point to the 3 tens and the 5 ones on the chart.",
+    "Follow the arrow: each digit moves 1 place right.",
+    "Read: 3.5."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 35,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the chart, not a part-whole model."
+ },
+ {
+  "id": 7327,
+  "set": {
+   "concrete": [
+    "Build 13 with counters on a T O t chart.",
+    "Divide by 10: the 1 ten becomes 1 one. The 3 ones become 3 tenths.",
+    "13 ÷ 10 = 1.3."
+   ],
+   "visual": [
+    "Point to the 1 ten and the 3 ones on the chart.",
+    "Follow the arrow: each digit moves 1 place right.",
+    "Read: 1.3."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 13,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the chart; grammar fix."
+ },
+ {
+  "id": 7328,
+  "set": {
+   "visual": [
+    "Point to 56 split into 50 and 6.",
+    "Divide each part by 10.",
+    "Add the parts: 5 + 0.6 = 5.6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model."
+ },
+ {
+  "id": 7329,
+  "set": {
+   "visual": [
+    "Point to the 3 tens and the 7 ones on the chart.",
+    "Follow the arrow: each digit moves 1 place right.",
+    "Read: 3.7, not 370."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 37,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the chart, not a part-whole model."
+ },
+ {
+  "id": 7330,
+  "set": {
+   "concrete": [
+    "Put 8 ten counters in the tens column.",
+    "Divide by 10: move them 1 place right. Read the number.",
+    "Put 8 one counters in the ones column.",
+    "Divide by 10: move them 1 place right. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 80,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 8,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 80,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 8,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was talk only; tool showed one number."
+ },
+ {
+  "id": 7331,
+  "set": {
+   "visual": [
+    "Point to the 2 tens and the 4 ones on the chart.",
+    "Follow the arrow: each digit moves 1 place right.",
+    "Read the new number."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 24,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the chart, not a part-whole model."
+ },
+ {
+  "id": 7332,
+  "set": {
+   "concrete": [
+    "Build 37 with counters on a T O t chart.",
+    "Move every counter 1 place right. Read the number.",
+    "Do the same with 48 and with 99."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 37,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 48,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 99,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 37,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 48,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 99,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed only 37 of the 3 numbers."
+ },
+ {
+  "id": 7333,
+  "set": {
+   "concrete": [
+    "Build 45 ÷ 10: move 4 tens and 5 ones 1 place right.",
+    "Build 54 ÷ 10: move 5 tens and 4 ones 1 place right.",
+    "Build 4 + 0.5: put 4 ones and 5 tenths.",
+    "Build 4.05: put 4 ones and 5 hundredths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 45,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 45,
+     "cols": [
+      "T",
+      "O",
+      "t",
+      "h"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Build steps were vague; chart had no hundredths for 4.05."
+ },
+ {
+  "id": 7334,
+  "set": {
+   "concrete": [
+    "Build 52 with counters on a T O t chart.",
+    "Divide by 10: the 5 tens become 5 ones and the 2 ones become 2 tenths.",
+    "Read the chart."
+   ],
+   "visual": [
+    "Point to the 5 tens and the 2 ones on the chart.",
+    "Follow the arrow: each digit moves 1 place right.",
+    "Read the new number."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 52,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit card gave away the answer; slide shows the chart."
+ },
+ {
+  "id": 7335,
+  "set": {
+   "concrete": [
+    "Build 71 with counters on a T O t chart.",
+    "Divide by 10: the 7 tens become 7 ones. The 1 one becomes 1 tenth.",
+    "Read the chart."
+   ],
+   "visual": [
+    "Point to 71 split into 70 and 1.",
+    "Divide each part by 10.",
+    "Add the 2 new parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave away the hidden answer; slide shows the part-whole model."
+ },
+ {
+  "id": 7336,
+  "set": {
+   "concrete": [
+    "Put 6 one counters and 3 tenth counters.",
+    "Multiply by 10: move them 1 place left. Read the number.",
+    "Build 29 with 2 tens and 9 ones.",
+    "Divide by 10: move them 1 place right. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 6.3,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 29,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a T O t chart. Write 6.3 in it.",
+    "Draw arrows 1 place left from each digit.",
+    "Write 29. Draw arrows 1 place right."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 6.3,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 29,
+     "cols": [
+      "T",
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Gave away the hidden answers; visual was not a picture step."
+ },
+ {
+  "id": 7337,
+  "set": {
+   "concrete": [
+    "Build 11: 1 ten counter and 1 one counter.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart. Check the card."
+   ],
+   "visual": [
+    "Draw a part-whole model: 11 = 10 + 1.",
+    "Divide each part by 10.",
+    "Add the parts. Check the card."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the hidden answer; grammar fix."
+ },
+ {
+  "id": 7338,
+  "set": {
+   "concrete": [
+    "Build 68 with 6 ten counters and 8 one counters. They are the 68 cm.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart: the cm in each piece."
+   ],
+   "visual": [
+    "Draw a bar for 68 cm.",
+    "Split it into 10 equal pieces.",
+    "Label 1 piece with 68 ÷ 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 68,
+     "groups": 10,
+     "each": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Cutting a 68 cm strip into tenths is not practical; gave away the hidden answer."
+ },
+ {
+  "id": 7339,
+  "set": {
+   "concrete": [
+    "Build 47 with counters on a T O t chart.",
+    "Divide by 10: move each counter 1 place right.",
+    "Read the chart. Say where the 7 went."
+   ],
+   "visual": [
+    "Draw a part-whole model: 47 = 40 + 7.",
+    "Divide each part by 10.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer and explanation."
+ },
+ {
+  "id": 7342,
+  "set": {
+   "concrete": [
+    "Take a printed fifths strip.",
+    "Color 1 part.",
+    "Color 2 more parts.",
+    "Count: 3 fifths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      5
+     ],
+     "shade": {
+      "5": 3
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Paper cut into 5 parts; use a printed fifths strip."
+ },
+ {
+  "id": 7343,
+  "set": {
+   "visual": [
+    "Point to the 4 coins: 50, 25, 10, 10.",
+    "Draw a number line. Jump 50, 25, 10, then 10.",
+    "Read where you land: 95."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       50,
+       "+50"
+      ],
+      [
+       50,
+       75,
+       "+25"
+      ],
+      [
+       75,
+       85,
+       "+10"
+      ],
+      [
+       85,
+       95,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the coins; number line tool was not named and used a bad key."
+ },
+ {
+  "id": 7344,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 84,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 84, 80 and the empty circle.",
+    "Draw 8 sticks and 4 dots.",
+    "Circle the sticks: 80. Circle the dots: 4."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Wrong word for circle; slide shows the part-whole model; tool did not show the counters."
+ },
+ {
+  "id": 7345,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 80,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed plates of 20, not 8 ten counters."
+ },
+ {
+  "id": 7347,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 84,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 4 rows in the chart.",
+    "Each row has 2 tens and 1 one.",
+    "Read one row: 21."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 4 rows; tool did not show ten and one counters."
+ },
+ {
+  "id": 7348,
+  "set": {
+   "concrete": [
+    "Build 96: 9 tens and 6 ones.",
+    "Deal the 9 tens into 4 rows: 1 ten is left.",
+    "Exchange that ten for 10 ones: 16 ones.",
+    "Deal the 16 ones: 4 each. One row is 24."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 96,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 4 rows: 2 tens in each.",
+    "Point to the 4 ones in each row: the 16 ones shared.",
+    "Read one row: 24."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Slide already shows the shared rows; two actions in one line."
+ },
+ {
+  "id": 7349,
+  "set": {
+   "concrete": [
+    "Build 51: 5 tens and 1 one.",
+    "Deal the 5 tens into 3 rows: 2 tens are left.",
+    "Exchange 2 tens for 20 ones: 21 ones.",
+    "Deal the 21 ones: 7 each. One row is 17."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 51,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 51 split into 30 and 21.",
+    "30 ÷ 3 = 10. 21 ÷ 3 = 7.",
+    "10 + 7 = 17."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Slide already shows the part-whole model; two actions in one line."
+ },
+ {
+  "id": 7350,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 66,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 66,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed plates and rods, not ten and one counters."
+ },
+ {
+  "id": 7351,
+  "set": {
+   "concrete": [
+    "Build 52: 5 tens and 2 ones.",
+    "Deal 4 tens into 4 rows: 1 ten and 2 ones are left.",
+    "Exchange the ten for 10 ones: 12 ones.",
+    "Deal the 12 ones: 3 each. One row is 13."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 52,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 1 ten and 2 ones left over.",
+    "Draw 10 ones for the ten: now 12 ones.",
+    "Draw 3 ones in each row."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 52,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the leftover counters; part-whole tool used 40 and 12 not named in the steps."
+ },
+ {
+  "id": 7352,
+  "set": {
+   "concrete": [
+    "Build 30 with 3 ten counters.",
+    "Deal the 3 tens into 3 rows: 10 each.",
+    "Put 27 one counters. Deal them into the 3 rows: 9 each.",
+    "One row: 10 + 9 = 19."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 30,
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "sharemat",
+     "total": 27,
+     "groups": 3,
+     "mode": "share"
+    }
+   ],
+   "visual": [
+    "Point to 57 split into 30 and 27.",
+    "30 ÷ 3 = 10. 27 ÷ 3 = 9.",
+    "10 + 9 = 19."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 57,
+     "parts": [
+      30,
+      27
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "57 loose counters; slide shows the part-whole model."
+ },
+ {
+  "id": 7353,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 68,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 68 split into 60 and 8.",
+    "Write 15 under 60 and 2 under 8.",
+    "15 + 2 = 17."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the part-whole model; tool showed plates."
+ },
+ {
+  "id": 7354,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 86,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 86 split into 80 and 6.",
+    "Divide each part by 2.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the part-whole model; tool showed plates."
+ },
+ {
+  "id": 7355,
+  "set": {
+   "concrete": [
+    "Deal 4 tens and 8 ones into 4 rows.",
+    "Cover all rows but one.",
+    "Count the row."
+   ],
+   "visual": [
+    "Point to the circled row.",
+    "Count it: 1 ten and 2 ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": 48,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Wrong word for circle; the slide already circles one row; tool showed rods."
+ },
+ {
+  "id": 7356,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 69,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Write 60 and 9 in the 2 empty circles.",
+    "Divide each part by 3.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the part-whole model; tool did not match counters."
+ },
+ {
+  "id": 7357,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 72,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 72 split into 60 and 12.",
+    "Divide each part by 3.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the part-whole model; tool did not match counters."
+ },
+ {
+  "id": 7358,
+  "set": {
+   "concrete": [
+    "Build 92: 9 tens and 2 ones.",
+    "Deal the 9 tens into 4 rows: 1 ten is left.",
+    "Exchange it for 10 ones: 12 ones.",
+    "Deal the 12 ones: 3 each. Read one row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 92,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Swap it was unclear; tool showed plates."
+ },
+ {
+  "id": 7359,
+  "set": {
+   "concrete": [
+    "Build 90 with 9 ten counters. Deal them into 6 rows.",
+    "Exchange the 3 tens left for 30 ones. Deal them. Read one row.",
+    "Build 64. Deal it into 4 rows. Read one row.",
+    "Compare the 2 rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 90,
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": 64,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 90,
+     "parts": [
+      60,
+      30
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": 64,
+     "parts": [
+      40,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "90 loose counters; tools showed only 90."
+ },
+ {
+  "id": 7360,
+  "set": {
+   "concrete": [
+    "Build 63: 6 tens and 3 ones.",
+    "Split it into 60 and 3.",
+    "Deal each part into 3 rows. Read one row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 63,
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Write 60 and 3 in the 2 empty circles.",
+    "Divide each part by 3.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit card gave away the answer; tool did not match counters."
+ },
+ {
+  "id": 7361,
+  "set": {
+   "concrete": [
+    "Make 84 beads: 8 ten rods and 4 cubes.",
+    "Share 6 rods onto 6 plates.",
+    "Swap the 2 rods left for 20 cubes: 24 cubes.",
+    "Share the 24 cubes onto the 6 plates. Count 1 plate."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 84,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Write 60 and 24 in the 2 empty circles.",
+    "Divide each part by 6.",
+    "Add the 2 answers."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 84,
+     "parts": [
+      60,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; slide shows an empty part-whole model."
+ },
+ {
+  "id": 7362,
+  "set": {
+   "concrete": [
+    "Build 78 with 7 ten rods and 8 cubes.",
+    "Try 70 and 8: deal 7 rods onto 6 plates.",
+    "Try 60 and 18: deal 6 rods, then 18 cubes onto 6 plates.",
+    "Find the split that shares equally."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 78,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model for each split.",
+    "Divide each part by 6.",
+    "Circle the split where both parts divide."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 78,
+     "parts": [
+      70,
+      8
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": 78,
+     "parts": [
+      60,
+      18
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; tools showed only the right split."
+ },
+ {
+  "id": 7363,
+  "set": {
+   "concrete": [
+    "Build 30 with 3 ten counters. Deal them into 3 rows.",
+    "Put 24 one counters. Deal them into the 3 rows.",
+    "Count one row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 30,
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "sharemat",
+     "total": 24,
+     "groups": 3,
+     "mode": "share"
+    }
+   ],
+   "visual": [
+    "Point to 54 split into 30 and 24.",
+    "Divide each part by 3.",
+    "Add the 2 answers."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 54,
+     "parts": [
+      30,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; 54 loose counters; slide shows the part-whole model."
+ },
+ {
+  "id": 7364,
+  "set": {
+   "concrete": [
+    "Make 8 cube sticks of 7.",
+    "Count in 7s: 7, 14, 21, 28, 35, 42, 49, 56."
+   ],
+   "visual": [
+    "Draw an 8 by 7 array of dots.",
+    "Count row by row."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "56 loose counters; grammar fix."
+ },
+ {
+  "id": 7366,
+  "set": {
+   "concrete": [
+    "Build 2,345 and 1,236 with place value counters.",
+    "Push the ones together: 11 ones.",
+    "Exchange 10 ones for 1 ten.",
+    "Push each column together and read: 3,581."
+   ],
+   "visual": [
+    "Draw a place value chart. Draw dots for both numbers.",
+    "Circle 10 dots in the ones. Draw 1 dot in the tens.",
+    "Read: 3,581."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Wrong word for circle and a question in the steps."
+ },
+ {
+  "id": 7367,
+  "set": {
+   "visual": [
+    "Point to the minute hand on the 8.",
+    "Count in 5s from 12 to 8: 40 minutes.",
+    "Point to the hour hand: just past 9. Say 9:40."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it."
+ },
+ {
+  "id": 7371,
+  "set": {
+   "visual": [
+    "Point to the 3 circled groups of 5.",
+    "Point to the 1 red cube left over.",
+    "16 ÷ 5 = 3 r 1."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the circled groups; Wrong word for circle."
+ },
+ {
+  "id": 7372,
+  "set": {
+   "visual": [
+    "Point to the 3 rows: 2 tens and 4 ones in each.",
+    "Point to the 1 one left over.",
+    "Read one row and the left over: 24 r 1."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the shared rows."
+ },
+ {
+  "id": 7373,
+  "set": {
+   "concrete": [
+    "Build 87: 8 ten counters and 7 one counters.",
+    "Share the 8 tens into 4 groups: 20 each.",
+    "Share the 7 ones into 4 groups: 1 each, 3 left.",
+    "87 ÷ 4 = 21 r 3."
+   ],
+   "visual": [
+    "Point to 87 split into 80 and 7.",
+    "Point to 20 and 1 r 3 under the parts.",
+    "Add: 21 r 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "87 loose counters; slide already shows the part-whole model."
+ },
+ {
+  "id": 7374,
+  "set": {
+   "visual": [
+    "Point to the 5 circled groups of 4.",
+    "Point to the 3 red cubes left over.",
+    "23 ÷ 4 = 5 r 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the circled groups; Wrong word for circle."
+ },
+ {
+  "id": 7375,
+  "set": {
+   "concrete": [
+    "Build 58 with 5 tens and 8 ones.",
+    "Share the tens into 3 rows: 1 in each, 2 tens left.",
+    "Exchange the 2 tens for 20 ones: 28 ones.",
+    "Share the 28 ones: 9 in each, 1 left over. 58 ÷ 3 = 19 r 1."
+   ],
+   "visual": [
+    "Point to the 3 rows: 1 ten and 9 ones in each.",
+    "Point to the 1 one left over.",
+    "Read one row and the left over: 19 r 1."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the shared rows; grammar fix."
+ },
+ {
+  "id": 7376,
+  "set": {
+   "concrete": [
+    "Build 56: 5 tens and 6 ones.",
+    "Share the tens into 4 rows: 1 each, 1 ten left.",
+    "Exchange the ten for 10 ones: 16 ones.",
+    "Share the 16 ones: 4 each, none left. 56 ÷ 4 = 14."
+   ],
+   "visual": [
+    "Point to the 4 rows: 1 ten and 4 ones in each.",
+    "Point to the empty left over box.",
+    "Tiny forgot to exchange the ten that was left."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Two actions in a line; slide already shows the shared rows."
+ },
+ {
+  "id": 7378,
+  "set": {
+   "visual": [
+    "Point to the 3 circled groups of 5.",
+    "Point to the red cubes left over.",
+    "Count them."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the circled groups; Wrong word for circle."
+ },
+ {
+  "id": 7379,
+  "set": {
+   "concrete": [
+    "Build 60 with 6 ten counters. Share them into 3 groups: 20 each.",
+    "Put 14 one counters. Share them into 3 groups: 4 each, 2 left.",
+    "Add: 24 r 2."
+   ],
+   "visual": [
+    "Point to 74 split into 60 and 14.",
+    "Divide each part by 3.",
+    "Add the answers. Keep the remainder."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "74 loose counters; slide already shows the part-whole model."
+ },
+ {
+  "id": 7380,
+  "set": {
+   "concrete": [
+    "Take a printed sheet of 75 dots in rows of 6. The dots are eggs.",
+    "Count the full rows: 12 boxes.",
+    "Count the dots left: 3."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Story object in brackets."
+ },
+ {
+  "id": 7381,
+  "set": {
+   "concrete": [
+    "Build 47 with 4 tens and 7 ones.",
+    "Share the tens into 3 rows: 1 in each, 1 ten left.",
+    "Exchange the 1 ten for 10 ones: 17 ones.",
+    "Share the 17 ones. Read one row and the left over."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit card gave away the answer."
+ },
+ {
+  "id": 7382,
+  "set": {
+   "concrete": [
+    "Take a printed sheet of 50 dots in rows of 6. The dots are dates.",
+    "Count the full rows: each row is 1 box.",
+    "Count the dots left."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 50.",
+    "Jump in 6s until the next jump passes 50.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit card gave away the answer; 50 loose dates; visual was not a picture."
+ },
+ {
+  "id": 7383,
+  "set": {
+   "concrete": [
+    "Build 79 with 7 tens and 9 ones.",
+    "Share the tens into 3 rows: 2 in each, 1 ten left.",
+    "Exchange the 1 ten for 10 ones: 19 ones.",
+    "Share the 19 ones. Read one row and the left over."
+   ],
+   "visual": [
+    "Point to the 3 rows of tens and ones.",
+    "Point to the 1 one left over.",
+    "Read one row and the left over."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Gave away the hidden answer; slide already shows the rows."
+ },
+ {
+  "id": 7384,
+  "set": {
+   "concrete": [
+    "Build 65 with 6 tens and 5 ones.",
+    "Share the tens into 2 rows: 3 in each.",
+    "Share the 5 ones into the 2 rows.",
+    "Read one row and the left over."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 7385,
+  "set": {
+   "concrete": [
+    "Build 89 with 8 tens and 9 ones.",
+    "Share the tens into 4 rows: 2 in each.",
+    "Share the 9 ones into the 4 rows.",
+    "Read one row and the left over."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 7386,
+  "set": {
+   "concrete": [
+    "Take 5 cube sticks of 10: 50 cubes.",
+    "Break them into sticks of 6.",
+    "Count the sticks and the cubes left.",
+    "Circle the matching answer."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 50.",
+    "Jump in 6s until the next jump passes 50.",
+    "Count the jumps and what is left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the hidden answer; Wrong word for circle."
+ },
+ {
+  "id": 7387,
+  "set": {
+   "concrete": [
+    "Make 29 cubes into sticks of 4. Count the sticks and the cubes left.",
+    "Build 38 with 3 cube sticks of 10 and 8 cubes.",
+    "Break them into sticks of 5. Count the sticks and the cubes left.",
+    "Check each card."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 40.",
+    "Jump in 5s until the next jump passes 38.",
+    "Count the jumps and what is left. Check the card."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said Not 7 r 2 for a 6 r 8 card and gave away the hidden answer."
+ },
+ {
+  "id": 7388,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 8.",
+    "Count 5 sticks: 40.",
+    "Count 2 sticks: 16. Add: 56."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "56 loose counters."
+ },
+ {
+  "id": 7392,
+  "set": {
+   "visual": [
+    "Draw 8 tens.",
+    "Circle 4 equal groups."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Wrong word for circle."
+ },
+ {
+  "id": 7393,
+  "set": {
+   "visual": [
+    "Draw 6 hundred squares.",
+    "Circle 3 equal groups."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Wrong word for circle."
+ },
+ {
+  "id": 7394,
+  "set": {
+   "concrete": [
+    "Make 844 with base 10: 8 flats, 4 rods, 4 cubes.",
+    "Push each place apart: 800, 40, 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "3-digit numbers use base 10 flats and rods."
+ },
+ {
+  "id": 7395,
+  "set": {
+   "concrete": [
+    "Make 844 with base 10: 8 flats, 4 rods, 4 cubes.",
+    "Share the 8 flats into 4 groups.",
+    "Share the 4 rods, then the 4 cubes.",
+    "Count 1 group: 211."
+   ],
+   "visual": [
+    "Point to 844 split into 800, 40 and 4.",
+    "Divide each part by 4.",
+    "Add the answers: 211."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "3-digit numbers use base 10; slide already shows the part-whole model."
+ },
+ {
+  "id": 7396,
+  "set": {
+   "concrete": [
+    "Make 576 with base 10: 5 flats, 7 rods, 6 cubes.",
+    "Share the flats into 4 groups: 1 each, 1 flat left.",
+    "Exchange the flat for 10 rods: 17 rods. Share them: 4 each, 1 rod left.",
+    "Exchange the rod for 10 cubes: 16 cubes. Share them: 4 each. 1 group is 144."
+   ],
+   "visual": [
+    "Point to 576 split into 400, 160 and 16.",
+    "Divide each part by 4.",
+    "Add the answers: 144."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Steps counted the answer before the exchanges; slide already shows the part-whole model."
+ },
+ {
+  "id": 7397,
+  "set": {
+   "concrete": [
+    "Make 639 with base 10: 6 flats, 3 rods, 9 cubes.",
+    "Share each place into 3 equal groups: flats, then rods, then cubes.",
+    "Count 1 group: 213."
+   ],
+   "visual": [
+    "Write 600, 30 and 9 in the 3 empty circles.",
+    "Divide each part by 3.",
+    "Add the answers."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "3-digit numbers use base 10; slide already shows the empty part-whole model."
+ },
+ {
+  "id": 7398,
+  "set": {
+   "concrete": [
+    "Make 456 with base 10: 4 flats, 5 rods, 6 cubes.",
+    "Share the flats into 3 groups: 1 each, 1 flat left.",
+    "Exchange the flat for 10 rods: 15 rods. Share them: 5 each.",
+    "Share the 6 cubes: 2 each. 1 group is 152."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps counted the answer before the exchange; 3-digit numbers use base 10."
+ },
+ {
+  "id": 7399,
+  "set": {
+   "concrete": [
+    "Make 638 with base 10: 6 flats, 3 rods, 8 cubes.",
+    "Share the flats, rods and cubes into 3 groups.",
+    "Each group: 2 flats, 1 rod, 2 cubes.",
+    "2 cubes are left over: the remainder."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "3-digit numbers use base 10 flats and rods."
+ },
+ {
+  "id": 7400,
+  "set": {
+   "concrete": [
+    "Make 486 with base 10: 4 flats, 8 rods, 6 cubes.",
+    "Share each place into 2 equal groups: flats, then rods, then cubes.",
+    "Count 1 group: 243."
+   ],
+   "visual": [
+    "Write 400, 80 and 6 in the 3 empty circles.",
+    "Divide each part by 2.",
+    "Add the answers."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "3-digit numbers use base 10; slide already shows the empty part-whole model."
+ },
+ {
+  "id": 7401,
+  "set": {
+   "concrete": [
+    "Make 963 with base 10: 9 flats, 6 rods, 3 cubes.",
+    "Share each place into 3 equal groups.",
+    "Count 1 group.",
+    "Do the same with 884 in 4 groups."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "3-digit numbers use base 10; last line was talk."
+ },
+ {
+  "id": 7402,
+  "set": {
+   "concrete": [
+    "Make 525 with base 10: 5 flats, 2 rods, 5 cubes.",
+    "Exchange the 2 rods for 20 cubes: 25 cubes.",
+    "Share the 5 flats into 5 groups. Then share the 25 cubes.",
+    "Each group: 1 flat and 5 cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "3-digit numbers use base 10 flats and rods."
+ },
+ {
+  "id": 7403,
+  "set": {
+   "concrete": [
+    "Make 728 with base 10: 7 flats, 2 rods, 8 cubes.",
+    "Share the 7 flats into 7 groups: 1 each.",
+    "Exchange the 2 rods for 20 cubes: 28 cubes.",
+    "Share the 28 cubes: 4 each. 1 group has 1 flat, 0 rods, 4 cubes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "2 rods do not share into 7 without an exchange; 3-digit numbers use base 10."
+ },
+ {
+  "id": 7404,
+  "set": {
+   "concrete": [
+    "Make 365 with base 10: 3 flats, 6 rods, 5 cubes. They are the pencils.",
+    "Exchange the 3 flats for 30 rods: 36 rods. Share them into 5 cups: 7 each, 1 left.",
+    "Exchange the rod for 10 cubes: 15 cubes. Share them: 3 each.",
+    "Take 20 away from 1 cup. Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "3-digit numbers use base 10; swap when you need to was unclear."
+ },
+ {
+  "id": 7405,
+  "set": {
+   "concrete": [
+    "Make 636 with base 10: 6 flats, 3 rods, 6 cubes.",
+    "Share the 6 flats into 6 groups.",
+    "Exchange the 3 rods for 30 cubes: 36 cubes.",
+    "Share the 36 cubes. Count 1 group."
+   ],
+   "visual": [
+    "Draw a part-whole model: 600 + 36.",
+    "Write ÷ 6 under each part.",
+    "Add the answers."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Said 1 one in each group (should be 6) and gave away the Exit answer."
+ },
+ {
+  "id": 7406,
+  "set": {
+   "concrete": [
+    "Make 848 with base 10: 8 flats, 4 rods, 8 cubes. They are the 848 cm.",
+    "Share them into 4 equal groups.",
+    "Count 1 group in cm."
+   ],
+   "visual": [
+    "Draw a bar of 848 with 4 equal parts.",
+    "Write 848 = 800 + 40 + 8.",
+    "Divide each part by 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A paper strip cannot be 848 cm; steps did not reach the answer."
+ },
+ {
+  "id": 7407,
+  "set": {
+   "concrete": [
+    "Make 862 with base 10. Share it into 2 groups. Count 1 group.",
+    "Do the same for 369 in 3 groups.",
+    "Do the same for 408 in 4 groups.",
+    "Check each card."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Gave away the false card; 3-digit numbers use base 10."
+ },
+ {
+  "id": 7408,
+  "set": {
+   "concrete": [
+    "Make 375 with base 10: 3 flats, 7 rods, 5 cubes.",
+    "Share the flats into 3 groups: 1 each.",
+    "Share 6 rods: 2 each. Exchange the last rod for 10 cubes: 15 cubes.",
+    "Share the 15 cubes. Count 1 group."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Gave away the hidden answer and skipped the exchange."
+ },
+ {
+  "id": 7409,
+  "set": {
+   "concrete": [
+    "Make 5 groups of 63 with place value counters.",
+    "Count all the counters.",
+    "Add 2 more. Compare with 317."
+   ],
+   "visual": [
+    "Draw a bar of 5 parts of 63 and a small part of 2.",
+    "Find the whole. Compare with 317."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ }
+]
