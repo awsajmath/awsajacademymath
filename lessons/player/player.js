@@ -1235,20 +1235,45 @@
       if (reg[py * W + px]) for (let k = Math.max(0, px - r); k <= Math.min(W - 1, px + r); k++) a[py * W + k] = 1;
     for (let px = Math.max(0, x0 - r); px <= Math.min(W - 1, x1 + r); px++) for (let py = Math.max(0, y0 - 1); py <= Math.min(H - 1, y1 + 1); py++)
       if (a[py * W + px]) for (let k = Math.max(0, py - r); k <= Math.min(H - 1, py + r); k++) b[k * W + px] = 1;
-    return { m: b, W, H };
+    // bb: the area's box in the page's own units (a new pen line far from it cannot change it)
+    return { m: b, W, H, bb: [(x0 - r - 1) / INK_Q, (y0 - r - 1) / INK_Q, (x1 + r + 1) / INK_Q, (y1 + r + 1) / INK_Q] };
   }
-  const inkSig = list => list.filter(s => !s.f).map(s => s.p.length).join(',');
+  const inkSig = list => list.filter(s => !s.f && !s.hl).map(s => s.p.length).join(',');
+  // a pen line's box (kept with it while its points stay the same; not saved)
+  function inkBox(s) {
+    if (s._bb && s._bb.n === s.p.length) return s._bb;
+    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    s.p.forEach(q => { if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; });
+    Object.defineProperty(s, '_bb', { value: { n: s.p.length, x0, y0, x1, y1 }, writable: true, configurable: true, enumerable: false });
+    return s._bb;
+  }
+  // what a fill's area depends on: the pen lines near it only (Tim, 14 Dec: pen lag). Before, any new line anywhere on
+  // the page made every fill work its area out again, on every frame of the stroke.
+  function inkSigNear(list, bb, lw) {
+    const m = 2 * inkGap(lw) + 2;
+    return list.filter(s => !s.f && !s.hl && s.p.length > 1).filter(s => { const b = inkBox(s), e = s.w / 2 + m;
+      return b.x1 + e >= bb[0] && b.x0 - e <= bb[2] && b.y1 + e >= bb[1] && b.y0 - e <= bb[3]; }).map(s => s.p.length + '@' + s.p[0]).join(',');
+  }
+  const fillSig = (list, v, lw) => (v ? inkSigNear(list, v.bb, lw) : 'all:' + inkSig(list)) + '|' + lw;
   function inkMaskOf(s, list, lw, lh) {
-    const sig = inkSig(list) + '|' + lw;
-    if (!s._m || s._m.sig !== sig) Object.defineProperty(s, '_m', { value: { sig, v: inkFillMask(list, s.p[0][0], s.p[0][1], lw, lh) }, writable: true, configurable: true, enumerable: false });   // not saved
+    if (!s._m || s._m.lw !== lw || s._m.sig !== fillSig(list, s._m.v, lw)) {
+      const v = inkFillMask(list, s.p[0][0], s.p[0][1], lw, lh);
+      Object.defineProperty(s, '_m', { value: { sig: fillSig(list, v, lw), v, lw }, writable: true, configurable: true, enumerable: false });   // not saved
+    }
     return s._m.v;
   }
+  // the fill's coloured picture is kept with it (not saved) until its area or colour changes: building it walks every
+  // pixel, and the page is redrawn on every frame of a highlighter stroke (Tim, 14 Dec: pen lag with fills on the slide)
   function drawInkFill(c, s, list, lw, lh) {
     const v = inkMaskOf(s, list, lw, lh); if (!v) return;              // its line was rubbed out: the fill waits, unseen
-    const cv = document.createElement('canvas'); cv.width = v.W; cv.height = v.H;
-    const g = cv.getContext('2d'), im = g.createImageData(v.W, v.H), n = parseInt(s.c.slice(1), 16);
-    for (let i = 0; i < v.m.length; i++) if (v.m[i]) { im.data[i * 4] = n >> 16 & 255; im.data[i * 4 + 1] = n >> 8 & 255; im.data[i * 4 + 2] = n & 255; im.data[i * 4 + 3] = 255; }
-    g.putImageData(im, 0, 0);
+    let cv = s._fc && s._fc.v === v && s._fc.c === s.c ? s._fc.cv : null;
+    if (!cv) {
+      cv = document.createElement('canvas'); cv.width = v.W; cv.height = v.H;
+      const g = cv.getContext('2d'), im = g.createImageData(v.W, v.H), n = parseInt(s.c.slice(1), 16);
+      for (let i = 0; i < v.m.length; i++) if (v.m[i]) { im.data[i * 4] = n >> 16 & 255; im.data[i * 4 + 1] = n >> 8 & 255; im.data[i * 4 + 2] = n & 255; im.data[i * 4 + 3] = 255; }
+      g.putImageData(im, 0, 0);
+      Object.defineProperty(s, '_fc', { value: { v, c: s.c, cv }, writable: true, configurable: true, enumerable: false });
+    }
     c.save(); c.globalAlpha = Math.min(INK_A, s.a == null ? 1 : s.a); c.imageSmoothingEnabled = true; c.drawImage(cv, 0, 0, lw, lh); c.restore();
   }
   // a Magic color tap (magic.js): inside a closed pen shape on the slide, the You Do pop-up or a sheet / PDF view page,
@@ -1352,13 +1377,28 @@
     const fingers = new Map();                // touch pointers down now (two on the sheet: scroll it)
     const pos = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv._lw / r.width, (e.clientY - r.top) * cv._lh / r.height]; };
     const isPalm = e => e.pointerType === 'touch' && (performance.now() - penAt < 1500 || (e.width > 60 && e.height > 60));
-    const frame = () => {                     // draw what is new since the last frame (the highlighter redraws, so it stays even)
+    /* Tim (14 Dec): pen lag. Each frame draws only what is new. A see-through stroke (the highlighter, a see-through
+       pen) has to be drawn whole each frame so it stays even where it crosses itself: it used to redraw the WHOLE page
+       (every stroke, every Magic fill) each frame. Now the page as it was when the stroke began is kept as a picture
+       (base) and each frame is that picture plus the one stroke. An opaque pen's first dot no longer redraws the page. */
+    let base = null;
+    const frame = () => {
       raf = 0; if (!drawing || drawing.erase) return;
-      if (drawing.hl || drawing.a != null || drawing.p.length < 3) { redrawFn(); drawn = drawing.p.length - 1; return; }
-      const c = cv.getContext('2d'); c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
+      const c = cv.getContext('2d');
+      if (drawing.hl || drawing.a != null) {
+        if (!base || base.width !== cv.width || base.height !== cv.height) { redrawFn(); drawn = drawing.p.length - 1; return; }
+        c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height); c.drawImage(base, 0, 0);
+        c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0); drawStroke(c, drawing); drawn = drawing.p.length - 1; return;
+      }
+      c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
+      if (drawing.p.length < 3) { drawStroke(c, drawing); drawn = drawing.p.length - 1; return; }
       const from = Math.max(1, drawn - 1); drawStroke(c, { c: drawing.c, w: drawing.w, hl: false, p: drawing.p.slice(from - 1) }, 1); drawn = drawing.p.length - 1;
     };
-    const cancel = () => { if (drawing && !drawing.erase) { setList(getList().filter(s => s !== drawing)); redrawFn(); } drawing = null; act = null; };
+    // the page now, as a picture (before a see-through stroke is added to it)
+    const snap = () => {
+      try { if (!cv.width || !cv.height) return null; const b = document.createElement('canvas'); b.width = cv.width; b.height = cv.height; b.getContext('2d').drawImage(cv, 0, 0); return b; } catch (x) { return null; }
+    };
+    const cancel = () => { if (drawing && !drawing.erase) { setList(getList().filter(s => s !== drawing)); redrawFn(); } drawing = null; act = null; base = null; };
     cv.addEventListener('pointerdown', e => {
       if (tool === 'point' || spaceDown) return;           // Space held: the drag moves the page (aplus.js)
       e.preventDefault();
@@ -1379,7 +1419,8 @@
       act = { id: e.pointerId, type: e.pointerType, t: performance.now() };
       const p = pos(e);
       if (tool === 'eraser') { const before = getList().slice(); setList(hit(getList(), p, eraseR() * k)); redrawFn(); drawing = { erase: true, before }; return; }
-      drawing = newStroke(p, k); drawn = 0; const l = getList(); l.push(drawing); setList(l); onDraw(cv); frame();
+      drawing = newStroke(p, k); drawn = 0; base = drawing.hl || drawing.a != null ? snap() : null;
+      const l = getList(); l.push(drawing); setList(l); onDraw(cv); frame();
     });
     cv.addEventListener('pointermove', e => {
       if (e.pointerType === 'pen') penAt = performance.now();
@@ -1402,7 +1443,7 @@
       if (!act || e.pointerId !== act.id) return;
       if (raf) { cancelAnimationFrame(raf); raf = 0; }
       if (drawing && !drawing.erase) redrawFn();
-      act = null; if (drawing) { const d = drawing; drawing = null; save(); remember(d); }
+      act = null; base = null; if (drawing) { const d = drawing; drawing = null; save(); remember(d); }
     };
     // Undo and Redo: a stroke drawn, or the strokes one eraser drag rubbed out
     function remember(d) {
