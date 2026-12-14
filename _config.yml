@@ -10,6 +10,8 @@ exclude:
   - "lessons/tests/*/paper"
   - "lessons/tests/quiz-*/*.html"
   - "lessons/tests/quiz-*/items.json"
+  - "lessons/tests/*/*-key.html"
+  - "lessons/*/cards.html"
   - "*.bundle"
   - "*.lock"
   - "README.md"
