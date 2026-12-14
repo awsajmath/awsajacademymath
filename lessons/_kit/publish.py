@@ -107,6 +107,53 @@ def bundle(write=True):
     return stale
 
 
+# Each lesson's sheet.html and extra.html carried its own copy of a big style block (about 40 KB; only 27 different
+# blocks across the 1,870 pages). publish.py --write moves each into one shared file, lessons/styles/<kind>-<hash>.css,
+# and links it in the same place (Tim, 14 Dec: GitHub Pages' 1 GB limit). The builders still write the style inline:
+# run --write after a rebuild; --check fails while a page holds the inline copy again. Readers that copy a sheet's
+# style (nav.js, shortprint.js, player.js) also read the linked file.
+STYLE_DIR = 'lessons/styles'
+STYLE_PAGES = re.compile(r'^lessons/[^/]+/(sheet|extra)\.html$')
+STYLE_RE = re.compile(r'<style>([^<]{4000,})</style>')
+STYLE_LINK_RE = re.compile(r'<link rel="stylesheet" href="\.\./styles/([\w.-]+\.css)" data-shared-style>')
+
+
+def share_styles(write=True):
+    """Move big inline style blocks of lesson sheet/extra pages into lessons/styles/ (write) or list what is out of date."""
+    import hashlib
+    tracked = subprocess.run(['git', 'ls-files', 'lessons'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split('\n')
+    stale, used, want = [], set(), {}
+    for f in tracked:
+        m = STYLE_PAGES.match(f); p = os.path.join(ROOT, f)
+        if not m or not os.path.isfile(p):
+            continue
+        h = open(p, encoding='utf-8').read()
+        used |= set(STYLE_LINK_RE.findall(h))
+        def link(mm):
+            name = f'{m.group(1)}-{hashlib.sha1(mm.group(1).encode("utf-8")).hexdigest()[:10]}.css'
+            want[name] = mm.group(1); used.add(name)
+            return f'<link rel="stylesheet" href="../styles/{name}" data-shared-style>'
+        h2 = STYLE_RE.sub(link, h)
+        if h2 != h:
+            stale.append(f)
+            if write:
+                open(p, 'w', encoding='utf-8').write(h2)
+    d = os.path.join(ROOT, STYLE_DIR)
+    for name, css in want.items():
+        q = os.path.join(d, name)
+        if not os.path.isfile(q) or open(q, encoding='utf-8').read() != css:
+            if write:
+                os.makedirs(d, exist_ok=True); open(q, 'w', encoding='utf-8').write(css)
+    have = set(os.listdir(d)) if os.path.isdir(d) else set()
+    for name in sorted(used - have - set(want)):
+        stale.append(STYLE_DIR + '/' + name + ' (missing)')
+    for name in sorted(have - used):
+        stale.append(STYLE_DIR + '/' + name + ' (not used)')
+        if write:
+            os.remove(os.path.join(d, name))
+    return stale
+
+
 def published():
     files = subprocess.run(['git', 'ls-files'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split('\n')
     return [f for f in files if f and not excluded(f) and os.path.isfile(os.path.join(ROOT, f))]
@@ -125,6 +172,8 @@ def write():
     ign += ['_*/', '**/_*/', '.*'] + [f'!{p}/' for p in INCLUDE]
     open(os.path.join(ROOT, '.assetsignore'), 'w').write('\n'.join(ign) + '\n')
     print('wrote _config.yml and .assetsignore')
+    n = share_styles(write=True)
+    print(f'moved the style of {len(n)} sheet/extra pages to {STYLE_DIR}/' if n else f'{STYLE_DIR}/ already up to date')
     n = bundle(write=True)
     print(f'wrote {len(n)} changed lesson files in {BUNDLE_DIR}/' if n else f'{BUNDLE_DIR}/ already up to date')
 
@@ -141,6 +190,10 @@ def check():
     print(f"cloudflare: {len(files)} of {c['files']} files, largest under 25 MiB: {'OK' if r else 'OVER'}"); ok &= r
     r = total <= g['bytes'] and big[1] <= g['file_bytes']
     print(f"github pages: {total / 1e9:.3f} of 1.000 GB: {'OK' if r else 'OVER'}"); ok &= r
+    stale = share_styles(write=False)
+    r = not stale
+    print(f"{STYLE_DIR}: {'up to date' if r else 'OUT OF DATE (' + str(len(stale)) + ', e.g. ' + stale[0] + '): run publish.py --write and commit'}")
+    ok &= r
     stale = bundle(write=False)
     r = not stale
     print(f"{BUNDLE_DIR}: {'up to date' if r else 'OUT OF DATE (' + str(len(stale)) + ' files, e.g. ' + stale[0] + '): run publish.py --write and commit'}")
