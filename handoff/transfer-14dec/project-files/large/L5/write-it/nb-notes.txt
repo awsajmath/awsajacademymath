@@ -1,0 +1,28 @@
+g1-bonds-to-10 youdo-0: CARD shows no numbers and no answer key; numbers (6 red, 4 yellow) taken from GUIDE.
+g1-bonds-to-10 youdo-3: CARD shows no numbers and no answer key; numbers (2, draw 8) taken from GUIDE.
+g1-bonds-to-10 youdo-6: CARD shows no numbers and no answer key; facts (6 + 2, 7 − 4, 14 − 8) taken from GUIDE.
+g1-bonds-to-100-tens youdo-0: CARD shows no numbers and no answer key; numbers (60 + 40) taken from GUIDE.
+g1-bonds-to-100-tens youdo-3: CARD shows no numbers and no answer key; facts and answers (90, 60, 80) taken from GUIDE. TODAY So line had 100 = 40 + 80, which is wrong.
+g1-bonds-to-100-tens youdo-6: CARD shows no answer key; answer (No) taken from GUIDE.
+g1-bonds-to-100-tens youdo-7: Open answer: any 3 bonds of tens to 100 are correct.
+g1-fact-families-addition-and-subtraction-bonds-within-20 youdo-6: Open answer: 5 + 2 = 7, 2 + 5 = 7, 7 + 6 = 13 or 6 + 7 = 13 are all correct.
+g1-partition-numbers-to-100 youdo-0: CARD shows no numbers and no answer key; number (34) taken from GUIDE.
+g1-partition-numbers-to-100 youdo-1: CARD shows no numbers and no answer key; number (41) taken from GUIDE.
+g1-partition-numbers-to-100 youdo-2: CARD shows no numbers and no answer key; number (72) taken from GUIDE.
+g1-partition-numbers-to-100 youdo-9: Open answer: 15, 19, 51, 59, 91 or 95, each split into tens + ones, are all correct.
+g2-apply-number-bonds-within-10 youdo-4: Open answer: 40 + 20 = 60 and 60 − 40 = 20 are also correct.
+g2-apply-number-bonds-within-10 youdo-6: Open answer: any 3 additions of two tens numbers that make 70 are correct. TODAY So line was garbled (answer key pasted into the blanks).
+g2-partition-the-whole pre-0: GUIDE teaching point says 'today the whole is 1'; on this card the whole is 10.
+g2-partition-the-whole exit-0: CARD shows no answer key; answer (4/9) taken from GUIDE.
+g2-partition-the-whole exit-1: CARD shows no answer key; answer (True) taken from GUIDE.
+k-add-ones-using-number-bonds youdo-2: card sets 14 + 3 in a column; steps keep ones under ones but use the bond, no column routine (K)
+k-fact-families-the-eight-facts pre-0: today Steps show a make-10 worked example, not this problem
+k-fact-families-the-eight-facts wedo-0: today Steps show a make-10 counting example, not this problem
+k-fact-families-the-eight-facts wedo-2: today Steps show a cross-out take-away example, not this problem
+k-fact-families-the-eight-facts youdo-4: card fact text reads '6 = 9 − 6' and '3 = 9 − 3' (false); answer key 3 = 9 − 6, 6 = 9 − 3 used. TODAY So line repeats the error
+k-fact-families-the-eight-facts exit-0: today Steps show a generic find-a-part example, not these 2 subtract facts
+k-number-bonds-to-10 wedo-2: CARD shows the sentence as 0 + 10 = 10, but the story is 10 red and 0 yellow and the answer key says 10 + 0 = 10. I followed the answer key; the card sentence should read 10 + 0 = 10.
+k-number-bonds-to-10 youdo-5: CARD answer box says "Mo has 6 sweets." but the question says candies. Change "sweets" to "candies" (US English).
+k-number-bonds-within-10 wedo-2: CARD shows 3 + 1 = 4 in both answer boxes; the two ways should differ (e.g. 3 + 1 = 4 and 2 + 2 = 4, as the answer key says).
+k-number-bonds-within-10 youdo-2: CARD boxes read "___ + = 6" (one blank shown as ___, the other missing); both parts should be blanks: ___ + ___ = 6.
+k-systematic-number-bonds-within-10 pre-1: card text shows no answer key; 7 is from the guide
