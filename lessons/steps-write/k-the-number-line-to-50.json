@@ -1,0 +1,35 @@
+{
+ "warm-2": {
+  "goal": "We find: 10, 20, 30, ? Is it 31 or 40?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "31 is only 1 more. It is not 31.",
+   "So the next number is 40."
+  ],
+  "why": "40 is 10 more than 30.",
+  "say": [
+   "In 10s, each number is 10 more.",
+   "10, 20, 30, 40.",
+   "Not 31."
+  ],
+  "answer": "The next number is 40."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers from 30 to 35. 30, 31, ?, ?, ?, 35",
+  "steps": [
+   "Each mark is 1 more.",
+   "Start at 31. Jump +1: 32.",
+   "Count on: 33, 34.",
+   "Check: 34, then 35.",
+   "So the missing numbers are 32, 33 and 34."
+  ],
+  "why": "30, 31, 32, 33, 34, 35: each mark is 1 more.",
+  "say": [
+   "Each mark is 1 more.",
+   "30, 31, 32, 33, 34, 35."
+  ],
+  "answer": "The missing numbers are 32, 33 and 34."
+ }
+}

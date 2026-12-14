@@ -1,0 +1,20 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many red cubes?",
+  "steps": [
+   "1 and 2 are counted.",
+   "Find the next red cube. Say 3.",
+   "Skip the yellow cubes.",
+   "Touch the next red cubes: 4, 5.",
+   "So there are 5 red cubes."
+  ],
+  "why": "The last number we said for a red cube was 5.",
+  "say": [
+   "1, 2 are done.",
+   "I touch only red.",
+   "3, 4, 5.",
+   "There are 5 red cubes."
+  ],
+  "answer": "There are 5 red cubes."
+ }
+}

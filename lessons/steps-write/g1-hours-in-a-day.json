@@ -1,0 +1,17 @@
+{
+ "warm-2": {
+  "goal": "We find: the next number in 2s: 18, 20, 22, ?",
+  "steps": [
+   "Read 18, 20, 22.",
+   "Each jump is +2.",
+   "Jump +2 from 22: 24.",
+   "So 18, 20, 22, 24."
+  ],
+  "why": "22 and 2 more is 24.",
+  "say": [
+   "Count in 2s: 2 more each time.",
+   "18, 20, 22, 24."
+  ],
+  "answer": "The next number is 24."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "pre-0": {
+  "goal": "We find: which number comes after 18?",
+  "steps": [
+   "Count 16, 17, 18.",
+   "Jump +1 from 18.",
+   "18 + 1 = 19.",
+   "So 19 comes after 18. Circle 19."
+  ],
+  "why": "After means count on 1: 18, then 19.",
+  "say": [
+   "After is the next number.",
+   "After 18 comes 19."
+  ],
+  "answer": "19 comes after 18."
+ },
+ "pre-1": {
+  "goal": "We find: which number comes before 10?",
+  "steps": [
+   "Find 10 on the track.",
+   "Jump −1 from 10.",
+   "10 − 1 = 9.",
+   "So 9 comes before 10. Circle 9."
+  ],
+  "why": "Before means count back 1: 10, then 9.",
+  "say": [
+   "Before is 1 step back.",
+   "Before 10 is 9."
+  ],
+  "answer": "9 comes before 10."
+ }
+}

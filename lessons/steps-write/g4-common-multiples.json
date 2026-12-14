@@ -1,0 +1,19 @@
+{
+ "pre-0": {
+  "goal": "We find: 9, 18, ?, ?, ?",
+  "steps": [
+   "Count in 9s. Jump +9 each time.",
+   "18 + 9 = 27.",
+   "27 + 9 = 36.",
+   "36 + 9 = 45.",
+   "So 9, 18, 27, 36, 45."
+  ],
+  "why": "Each number is 9 more: 3 × 9 = 27, 4 × 9 = 36, 5 × 9 = 45.",
+  "say": [
+   "I count in 9s.",
+   "Each step is 9.",
+   "9, 18, 27, 36, 45."
+  ],
+  "answer": "The missing numbers are 27, 36 and 45."
+ }
+}

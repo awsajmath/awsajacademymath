@@ -1,0 +1,33 @@
+{
+ "warm-1": {
+  "goal": "We find: 3, 6, 9, ?",
+  "steps": [
+   "Count in 3s. Each jump is +3.",
+   "The last number is 9.",
+   "Count on 3 from 9: 10, 11, 12.",
+   "So 3, 6, 9, 12."
+  ],
+  "why": "12 is 3 more than 9.",
+  "say": [
+   "Each jump is 3 more.",
+   "3, 6, 9, 12."
+  ],
+  "answer": "The next number is 12."
+ },
+ "pre-0": {
+  "goal": "We find: 20, ?, 40",
+  "steps": [
+   "Count in 10s. Each jump is +10.",
+   "Start at 20.",
+   "Jump +10: 20 + 10 = 30.",
+   "Check: 30 + 10 = 40.",
+   "So 20, 30, 40."
+  ],
+  "why": "30 is 10 more than 20. 40 is 10 more than 30.",
+  "say": [
+   "Each count is 1 more ten.",
+   "20, 30, 40."
+  ],
+  "answer": "The missing number is 30."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "warm-0": {
+  "goal": "We find: 5, 10, ?, 20",
+  "steps": [
+   "Each number is 5 more.",
+   "Start at 10. Jump +5.",
+   "10 + 5 = 15.",
+   "Check: 15 + 5 = 20.",
+   "So the missing number is 15."
+  ],
+  "why": "15 is 5 more than 10 and 5 less than 20.",
+  "say": [
+   "Count in 5s: add 5 each time.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The missing number is 15."
+ }
+}

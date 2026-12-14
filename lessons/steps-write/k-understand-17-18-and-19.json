@@ -1,0 +1,19 @@
+{
+ "wedo-4": {
+  "goal": "We find: the missing number from 11 to 19.",
+  "steps": [
+   "From 11 to 19, each number comes once.",
+   "Read the cards: 11, 12, 13 ... 17.",
+   "The next card is 19.",
+   "We count 17, 18, 19. 18 is not there.",
+   "So the missing number is 18."
+  ],
+  "why": "18 comes between 17 and 19.",
+  "say": [
+   "Each number comes once.",
+   "17, 18, 19.",
+   "18 is missing."
+  ],
+  "answer": "The missing number is 18."
+ }
+}

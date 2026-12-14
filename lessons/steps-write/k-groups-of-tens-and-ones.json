@@ -1,0 +1,33 @@
+{
+ "pre-1": {
+  "goal": "We find: the number after 39.",
+  "steps": [
+   "Read 38, 39.",
+   "39 and 1 more makes a new ten.",
+   "39 + 1 = 40.",
+   "So 40 comes after 39."
+  ],
+  "why": "39 and 1 more is 40. 10 ones make a new ten.",
+  "say": [
+   "After 39 comes a new ten.",
+   "38, 39, 40."
+  ],
+  "answer": "The number after 39 is 40."
+ },
+ "pre-2": {
+  "goal": "We find: 5 tens. Count in 10s.",
+  "steps": [
+   "Each rod is 10.",
+   "There are 5 rods.",
+   "Count in 10s: 10, 20, 30, 40, 50.",
+   "So 5 tens is 50."
+  ],
+  "why": "5 jumps of 10 land on 50.",
+  "say": [
+   "A rod is 1 ten.",
+   "I count in 10s.",
+   "10, 20, 30, 40, 50."
+  ],
+  "answer": "5 tens is 50."
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "pre-0": {
+  "goal": "We find: 15, 20, ?, ?",
+  "steps": [
+   "Count in 5s. Each jump is 5 more.",
+   "20 + 5 = 25.",
+   "25 + 5 = 30.",
+   "So 15, 20, 25, 30."
+  ],
+  "why": "Each number is 5 more than the one before.",
+  "say": [
+   "I count in 5s.",
+   "Each jump is 5 more.",
+   "15, 20, 25, 30."
+  ],
+  "answer": "The next 2 numbers are 25 and 30."
+ },
+ "youdo-6": {
+  "goal": "We find: the rule and the missing numbers.",
+  "steps": [
+   "48 − 3 = 45. The rule is subtract 3.",
+   "45 − 3 = 42.",
+   "Check: 42 − 3 = 39. 39 is in the pattern.",
+   "39 − 3 = 36.",
+   "Check: 36 − 3 = 33.",
+   "So the rule is subtract 3. The missing numbers are 42 and 36."
+  ],
+  "why": "39 to 33 is 2 jumps of 3, so the rule is subtract 3.",
+  "say": [
+   "48 to 45 is subtract 3.",
+   "39 to 33 is 2 jumps.",
+   "The rule is subtract 3.",
+   "The missing numbers are 42 and 36."
+  ],
+  "answer": "The rule is subtract 3. The missing numbers are 42 and 36."
+ },
+ "exit-1": {
+  "goal": "We find: the rule and the next number.",
+  "steps": [
+   "The numbers get smaller: 50, 46, 42, 38.",
+   "50 − 4 = 46. 46 − 4 = 42.",
+   "Check: 42 − 4 = 38. The rule is subtract 4.",
+   "38 − 4 = 34.",
+   "So the rule is subtract 4. The next number is 34."
+  ],
+  "why": "Every jump takes away 4, so after 38 comes 34.",
+  "say": [
+   "I find the rule from each jump.",
+   "The rule is subtract 4.",
+   "38 − 4 = 34."
+  ],
+  "answer": "The rule is subtract 4. The next number is 34."
+ }
+}

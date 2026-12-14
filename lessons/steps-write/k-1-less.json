@@ -1,0 +1,17 @@
+{
+ "pre-2": {
+  "goal": "We find: what comes before 5?",
+  "steps": [
+   "Find 5 on the track.",
+   "Step back 1 box.",
+   "We land on 4.",
+   "So before 5 is 4."
+  ],
+  "why": "4 is 1 step back from 5.",
+  "say": [
+   "Before is 1 step back.",
+   "Before 5 is 4."
+  ],
+  "answer": "Before 5 is 4."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: the next 2 numbers in 100s: 100, 200, 300, ?, ?",
+  "steps": [
+   "Read 100, 200, 300.",
+   "Each jump is +100.",
+   "Jump +100 from 300: 400.",
+   "Jump +100 from 400: 500.",
+   "So 100, 200, 300, 400, 500."
+  ],
+  "why": "Each jump adds 100: 300, 400, 500.",
+  "say": [
+   "Each step adds 1 hundred.",
+   "100, 200, 300, 400, 500."
+  ],
+  "answer": "The next numbers are 400 and 500."
+ }
+}

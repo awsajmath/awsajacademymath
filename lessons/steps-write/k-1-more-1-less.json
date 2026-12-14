@@ -1,0 +1,18 @@
+{
+ "pre-2": {
+  "goal": "We find: what comes after 29?",
+  "steps": [
+   "Count 27, 28, 29.",
+   "Jump +1 from 29.",
+   "29 + 1 = 30.",
+   "So 30 comes after 29."
+  ],
+  "why": "1 more than 29 is a new ten: 30.",
+  "say": [
+   "After is the next number.",
+   "27, 28, 29, 30.",
+   "After 29 comes 30."
+  ],
+  "answer": "30 comes after 29."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: 10, 20, ?, 40",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 20. Jump +10.",
+   "20 + 10 = 30.",
+   "Check: 30 + 10 = 40.",
+   "So the missing number is 30."
+  ],
+  "why": "30 is 10 more than 20 and 10 less than 40.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The missing number is 30."
+ }
+}

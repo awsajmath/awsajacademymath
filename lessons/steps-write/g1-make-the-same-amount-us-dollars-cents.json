@@ -1,0 +1,18 @@
+{
+ "warm-2": {
+  "goal": "We find: the next 2 numbers in 2s: 12, 14, 16, ?, ?",
+  "steps": [
+   "Read 12, 14, 16.",
+   "Each jump is +2.",
+   "Jump +2 from 16: 18.",
+   "Jump +2 from 18: 20.",
+   "So 12, 14, 16, 18, 20."
+  ],
+  "why": "Each jump adds 2: 16, 18, 20.",
+  "say": [
+   "Count in 2s: 2 more each time.",
+   "12, 14, 16, 18, 20."
+  ],
+  "answer": "The next numbers are 18 and 20."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "pre-0": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "Each number is 2 more.",
+   "Start at 6. Jump +2.",
+   "6 + 2 = 8.",
+   "So the next number is 8."
+  ],
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "Count in 2s: add 2 each time.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ }
+}

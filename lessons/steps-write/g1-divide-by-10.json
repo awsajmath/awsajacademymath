@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: the next 2 numbers in 5s: 5, 10, 15, ?, ?",
+  "steps": [
+   "Read 5, 10, 15.",
+   "Each jump is +5.",
+   "Jump +5 from 15: 20.",
+   "Jump +5 from 20: 25.",
+   "So 5, 10, 15, 20, 25."
+  ],
+  "why": "Each jump adds 5: 15, 20, 25.",
+  "say": [
+   "Count in 5s: 5 more each time.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "The next numbers are 20 and 25."
+ }
+}

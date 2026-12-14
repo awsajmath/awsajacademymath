@@ -1,0 +1,18 @@
+{
+ "warm-2": {
+  "goal": "We find: the next 2 numbers in 10s: 10, 20, 30, ?, ?",
+  "steps": [
+   "Read 10, 20, 30.",
+   "Each jump is +10.",
+   "Jump +10 from 30: 40.",
+   "Jump +10 from 40: 50.",
+   "So 10, 20, 30, 40, 50."
+  ],
+  "why": "Each jump adds 10: 30, 40, 50.",
+  "say": [
+   "Each step adds 1 ten.",
+   "10, 20, 30, 40, 50."
+  ],
+  "answer": "The next numbers are 40 and 50."
+ }
+}

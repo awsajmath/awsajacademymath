@@ -1,0 +1,16 @@
+{
+ "pre-2": {
+  "goal": "We find: which number comes after 3?",
+  "steps": [
+   "Count 1, 2, 3.",
+   "The next number is 4.",
+   "So 4 comes after 3. Circle 4."
+  ],
+  "why": "We say 4 right after 3.",
+  "say": [
+   "Next is the number after.",
+   "After 3 comes 4."
+  ],
+  "answer": "4 comes after 3."
+ }
+}

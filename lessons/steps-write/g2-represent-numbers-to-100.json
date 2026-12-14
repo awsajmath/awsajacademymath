@@ -1,0 +1,32 @@
+{
+ "warm-1": {
+  "goal": "We find: 2, 4, 6, ?",
+  "steps": [
+   "Count in 2s. Each step adds 2.",
+   "Start at 6. Jump +2.",
+   "6 + 2 = 8.",
+   "So 2, 4, 6, 8."
+  ],
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "Each step adds 2 more.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
+ },
+ "warm-3": {
+  "goal": "We find: 5, 10, 15, ?",
+  "steps": [
+   "Count in 5s. Each step adds 5.",
+   "Start at 15. Jump +5.",
+   "15 + 5 = 20.",
+   "So 5, 10, 15, 20."
+  ],
+  "why": "20 is 5 more than 15.",
+  "say": [
+   "Each step adds 5 more.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "The next number is 20."
+ }
+}

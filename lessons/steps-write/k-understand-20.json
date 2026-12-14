@@ -1,0 +1,17 @@
+{
+ "wedo-3": {
+  "goal": "We find: the missing number. 16, 17, 18, 19, ?",
+  "steps": [
+   "Each number is 1 more.",
+   "Start at 19. Jump +1.",
+   "19 + 1 = 20.",
+   "So the missing number is 20."
+  ],
+  "why": "19 and 1 more is 20.",
+  "say": [
+   "Each number is 1 more.",
+   "16, 17, 18, 19, 20."
+  ],
+  "answer": "The missing number is 20."
+ }
+}

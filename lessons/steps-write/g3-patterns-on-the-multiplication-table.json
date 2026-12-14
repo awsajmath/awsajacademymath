@@ -1,0 +1,18 @@
+{
+ "youdo-0": {
+  "goal": "We find: the missing numbers in the 2 column.",
+  "steps": [
+   "Look down the 2 column: 2, 4.",
+   "Each row down adds 2.",
+   "4 + 2 = 6.",
+   "6 + 2 = 8.",
+   "So the missing numbers are 6 and 8."
+  ],
+  "why": "3 × 2 = 6 and 4 × 2 = 8.",
+  "say": [
+   "Each step down adds 2.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The missing numbers are 6 and 8."
+ }
+}

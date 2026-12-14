@@ -1,0 +1,17 @@
+{
+ "pre-0": {
+  "goal": "We find: 50, 60, ?",
+  "steps": [
+   "Count in 10s. Each step adds 1 ten.",
+   "Start at 60. Jump +10.",
+   "60 + 10 = 70.",
+   "So 50, 60, 70."
+  ],
+  "why": "70 is 1 ten more than 60.",
+  "say": [
+   "Each step adds 1 ten.",
+   "50, 60, 70."
+  ],
+  "answer": "The next number is 70."
+ }
+}

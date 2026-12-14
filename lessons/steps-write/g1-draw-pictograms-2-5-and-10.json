@@ -1,0 +1,32 @@
+{
+ "pre-0": {
+  "goal": "We find: the next number in 10s: 20, 30, ?",
+  "steps": [
+   "Read 20, 30.",
+   "Each jump is +10.",
+   "Jump +10 from 30: 40.",
+   "So 20, 30, 40."
+  ],
+  "why": "30 and 10 more is 40.",
+  "say": [
+   "Each step adds 1 ten.",
+   "20, 30, 40."
+  ],
+  "answer": "The next number is 40."
+ },
+ "pre-1": {
+  "goal": "We find: the next number in 5s: 15, 20, ?",
+  "steps": [
+   "Read 15, 20.",
+   "Each jump is +5.",
+   "Jump +5 from 20: 25.",
+   "So 15, 20, 25."
+  ],
+  "why": "20 and 5 more is 25.",
+  "say": [
+   "Count in 5s: 5 more each time.",
+   "15, 20, 25."
+  ],
+  "answer": "The next number is 25."
+ }
+}

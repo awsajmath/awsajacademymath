@@ -1,0 +1,125 @@
+{
+ "pre-1": {
+  "goal": "We find: 200, 300, ?",
+  "steps": [
+   "Count in 100s. Each step adds 1 hundred.",
+   "Start at 300. Jump +100.",
+   "300 + 100 = 400.",
+   "So 200, 300, 400."
+  ],
+  "why": "400 is 1 hundred more than 300.",
+  "say": [
+   "Each step adds 1 hundred.",
+   "200, 300, 400."
+  ],
+  "answer": "The next number is 400."
+ },
+ "pre-2": {
+  "goal": "We find: 50, 100, ?",
+  "steps": [
+   "Count in 50s. Each step adds 50.",
+   "Start at 100. Jump +50.",
+   "100 + 50 = 150.",
+   "So 50, 100, 150."
+  ],
+  "why": "150 is 50 more than 100.",
+  "say": [
+   "Each step adds 50.",
+   "2 fifties make 100.",
+   "50, 100, 150."
+  ],
+  "answer": "The next number is 150."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers, and what each interval is.",
+  "steps": [
+   "The line starts at 0. It ends at 1,000.",
+   "Count the intervals: 10.",
+   "10 intervals share 1,000. Each interval is 100.",
+   "Count in 100s: 100, 200, 300, 400.",
+   "Keep going: 500, 600, 700.",
+   "So the missing numbers are 400 and 700. Each interval is 100."
+  ],
+  "why": "10 jumps of 100 go from 0 to 1,000.",
+  "say": [
+   "Start 0, end 1,000.",
+   "10 intervals.",
+   "Each interval is 100.",
+   "400 and 700."
+  ],
+  "answer": "The missing numbers are 400 and 700. Each interval is 100."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers on the line from 200 to 300.",
+  "steps": [
+   "The line starts at 200. It ends at 300.",
+   "200 to 300 is 100.",
+   "10 intervals share 100. Each interval is 10.",
+   "Count in 10s: 210, 220, 230, 240.",
+   "Keep going: 250, 260, 270.",
+   "So the missing numbers are 240 and 270."
+  ],
+  "why": "10 jumps of 10 go from 200 to 300.",
+  "say": [
+   "200 to 300 is 100.",
+   "10 intervals.",
+   "Each interval is 10.",
+   "240 and 270."
+  ],
+  "answer": "The missing numbers are 240 and 270."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers on the line from 0 to 1,000.",
+  "steps": [
+   "The line starts at 0. It ends at 1,000.",
+   "10 intervals share 1,000. Each interval is 100.",
+   "Count in 100s: 100, 200.",
+   "Keep going: 300, 400, 500.",
+   "Keep going: 600, 700, 800.",
+   "So the missing numbers are 200, 500 and 800."
+  ],
+  "why": "Each interval is 100, so the marks go up in 100s.",
+  "say": [
+   "10 intervals share 1,000.",
+   "Each interval is 100.",
+   "200, 500, 800."
+  ],
+  "answer": "The missing numbers are 200, 500 and 800."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers on the line from 100 to 200.",
+  "steps": [
+   "The line starts at 100. It ends at 200.",
+   "100 to 200 is 100.",
+   "10 intervals share 100. Each interval is 10.",
+   "Count in 10s: 110, 120, 130.",
+   "Keep going: 140, 150, 160, 170, 180.",
+   "So the missing numbers are 130 and 180."
+  ],
+  "why": "10 jumps of 10 go from 100 to 200.",
+  "say": [
+   "100 to 200 is 100.",
+   "Each interval is 10.",
+   "130 and 180."
+  ],
+  "answer": "The missing numbers are 130 and 180."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers on the line from 0 to 1,000.",
+  "steps": [
+   "The line starts at 0. It ends at 1,000.",
+   "Count the intervals: 10.",
+   "10 intervals share 1,000. Each interval is 100.",
+   "Count in 100s: 100, 200, 300.",
+   "Keep going: 400, 500, 600, 700.",
+   "So the missing numbers are 300 and 700."
+  ],
+  "why": "Each interval is 100, so the marks go up in 100s.",
+  "say": [
+   "10 intervals share 1,000.",
+   "Each interval is 100.",
+   "300 and 700."
+  ],
+  "answer": "The missing numbers are 300 and 700."
+ }
+}

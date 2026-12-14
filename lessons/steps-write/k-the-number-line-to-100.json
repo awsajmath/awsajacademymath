@@ -1,0 +1,84 @@
+{
+ "warm-3": {
+  "goal": "We find: 40, 50, 60, ?",
+  "steps": [
+   "Each number is 10 more.",
+   "Start at 60. Jump +10.",
+   "60 + 10 = 70.",
+   "So the next number is 70."
+  ],
+  "why": "70 is 10 more than 60.",
+  "say": [
+   "Count in 10s: add 10 each time.",
+   "40, 50, 60, 70."
+  ],
+  "answer": "The next number is 70."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers from 80 to 90. Then the number after 85.",
+  "steps": [
+   "The marks go up by 1.",
+   "Start at 83. Count on: 84.",
+   "Start at 85. Count on: 86, 87.",
+   "Check: 87, then 88.",
+   "So the missing numbers are 84, 86 and 87. After 85 is 86."
+  ],
+  "why": "Each mark is 1 more: 83, 84, 85, 86, 87, 88.",
+  "say": [
+   "The marks go up by 1.",
+   "83, 84, 85, 86, 87.",
+   "After 85 is 86."
+  ],
+  "answer": "The missing numbers are 84, 86 and 87. After 85 is 86."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers from 60 to 70. Then the number after 67.",
+  "steps": [
+   "The marks go up by 1.",
+   "63 and 65 are done.",
+   "Finger on 67. The next mark is 1 more.",
+   "Count on: 68. Check: 68, then 69.",
+   "So the missing numbers are 63, 65 and 68. After 67 is 68."
+  ],
+  "why": "67 and 1 more is 68. 68 comes before 69.",
+  "say": [
+   "The marks go up by 1.",
+   "63, 65, 68.",
+   "After 67 is 68."
+  ],
+  "answer": "The missing numbers are 63, 65 and 68. After 67 is 68."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers. Count in 10s from 0 to 100.",
+  "steps": [
+   "Each mark is 10 more.",
+   "Count in 10s from 0: 10, 20.",
+   "Keep going: 30, 40, 50.",
+   "Keep going: 60, 70, 80, 90, 100.",
+   "So the missing numbers are 20, 40, 60 and 80."
+  ],
+  "why": "Each number is 10 more than the one before. 50 is the middle.",
+  "say": [
+   "It goes up in 10s.",
+   "50 is the middle.",
+   "20, 40, 60, 80."
+  ],
+  "answer": "The missing numbers are 20, 40, 60 and 80."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers. Count in 10s from 0 to 100.",
+  "steps": [
+   "Each mark is 10 more.",
+   "Count in 10s from 0: 10, 20, 30.",
+   "Keep going: 40, 50, 60.",
+   "Keep going: 70, 80, 90, 100.",
+   "So the missing numbers are 30, 50, 70 and 90."
+  ],
+  "why": "Each number is 10 more than the one before.",
+  "say": [
+   "It goes up in 10s.",
+   "30, 50, 70, 90."
+  ],
+  "answer": "The missing numbers are 30, 50, 70 and 90."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "pre-2": {
+  "goal": "We find: 25, 50, 75, ?",
+  "steps": [
+   "Count in 25s. Each jump is +25.",
+   "The last number is 75.",
+   "Jump +25: 75 + 25 = 100.",
+   "So 25, 50, 75, 100."
+  ],
+  "why": "75 and 25 more is 100. That is 4 jumps of 25.",
+  "say": [
+   "Count in 25s: add 25.",
+   "25, 50, 75, 100."
+  ],
+  "answer": "The next number is 100."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "pre-1": {
+  "goal": "We find: what number comes after 14?",
+  "steps": [
+   "Find 14 on the track.",
+   "The number after is 1 more.",
+   "Jump +1 from 14: 15.",
+   "So 15 comes after 14."
+  ],
+  "why": "14 and 1 more is 15.",
+  "say": [
+   "The number after is 1 more.",
+   "After 14 comes 15."
+  ],
+  "answer": "15 comes after 14."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers on the number track.",
+  "steps": [
+   "Read 10, 11 and 14.",
+   "The first box is 1 less than 10: 9.",
+   "Jump +1 from 11: 12. Jump +1: 13.",
+   "Read 14. Jump +1: 15.",
+   "So the missing numbers are 9, 12, 13 and 15."
+  ],
+  "why": "Each box is 1 more: 9, 10, 11, 12, 13, 14, 15.",
+  "say": [
+   "Each number is 1 more.",
+   "9, 10, 11, 12,",
+   "13, 14, 15."
+  ],
+  "answer": "The missing numbers are 9, 12, 13 and 15."
+ }
+}

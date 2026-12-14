@@ -1,0 +1,17 @@
+{
+ "pre-2": {
+  "goal": "We find: 10, 11, ?",
+  "steps": [
+   "Count on. Each number is 1 more.",
+   "Start at 11. Jump +1.",
+   "11 + 1 = 12.",
+   "So the next number is 12."
+  ],
+  "why": "12 is 1 more than 11.",
+  "say": [
+   "Counting on, each is 1 more.",
+   "10, 11, 12."
+  ],
+  "answer": "The next number is 12."
+ }
+}
