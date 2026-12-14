@@ -578,5 +578,289 @@
     }
   };
 
+  // ================================================================ 4. circle the time: a digital card and time words
+  // Tim, 13 Dec (mockup l4c-circletime-mockup.png, survey.md group 2). The lessons' own digital card (CARDS above: G2
+  // _yb46.dclock 'dframe', G3 and the a.m. / p.m. lesson _yb47.dclock 'light'). G2 times are 12-hour, no a.m. / p.m.
+  //   time_words    card -> words ("Circle the time the digital clock shows."). Easier: circle 1 of 3 word times (wrong:
+  //                 hours and minutes swapped, "to" for "past"); Same: write the card's time in boxes with printed
+  //                 words ("[] minutes past []", mixed with "to" and "quarter" as the lessons do); Harder MIXES (by the
+  //                 version code): A writes the time in words on a line (the key lists every right form: minutes past,
+  //                 minutes to, quarter, numbers as words, the spelling slips "quater", "minuts"), B goes the other way:
+  //                 "The time is 15 minutes to 9. Write the digital time." (key 8:45 or 8.45), under an empty card
+  //   time_digital  words -> digital ("Circle the digital time for 20 minutes to 3."). Easier: circle 1 of 3 small cards
+  //                 (wrong: "to" read as "past", the hour not taken back); Same: an empty card and "[]:[]" boxes;
+  //                 Harder: in the morning / afternoon / evening, on a line (key 6:45 p.m., 6:45 pm, 18:45).
+  //                 params.part: the lesson's words have "in the evening" (Same prints the a.m. or p.m.)
+  //   time_ampm     a.m. or p.m. for a card ("Circle a.m. or p.m.", "School starts in the morning. Write a.m. or p.m.").
+  //                 Easier: the card and the lesson's sun or moon tile, a clue with the time of day, circle a.m. or p.m.;
+  //                 Same: the clue, no tile, "7:30 a.m. p.m." to circle (the answer is a word, so no number boxes);
+  //                 Harder: only the job ("Ali eats breakfast."), write the time with a.m. or p.m. (key 7:30 a.m., 7:30 am)
+  // params.look: the lesson's card (dframe | light ...). Every picture is labelled "a digital clock" (the same model at
+  // every level). Solvers: clockmoney_test.js reads the card's own digits and the words, never the engine's values.
+  var NUMW = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen',
+    'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+  var TENW = ['', '', 'twenty', 'thirty', 'forty', 'fifty'];
+  function numWord(n) { return n < 20 ? NUMW[n] : TENW[Math.floor(n / 10)] + (n % 10 ? '-' + NUMW[n % 10] : ''); }
+  function lookOf(P, dflt) { return CARDS[P.look] ? P.look : dflt || LOOKS[P.grade] || 'light'; }
+  // one card (txt '' = an empty screen), with the lesson's sky tile on the left when sky is 'day' or 'night'
+  function cardPic(look, txt, sky, width) {
+    var cd = card(look, txt, sky), w = width || (sky ? 340 : 260), h = Math.round(w * cd.h / cd.w);
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + cd.w + ' ' + cd.h + '" width="' + w + '" height="' + h + '" role="img" aria-label="a digital clock">' + cd.b + '</svg>';
+  }
+  // 3 small cards in a row, a letter under each (row 2 Easier)
+  function threeCards(look, txts) {
+    var c = CARDS[look] || CARDS.light, cw = 150, ch = Math.round(cw * c.h / c.w), gap = 18, body = '';
+    txts.forEach(function (t, i) {
+      var x = 4 + i * (cw + gap), cd = card(look, t, '');
+      body += '<g data-part="card' + 'ABC'[i] + '"><svg x="' + x + '" y="4" width="' + cw + '" height="' + ch + '" viewBox="0 0 ' + cd.w + ' ' + cd.h + '">' + cd.b + '</svg></g>' +
+        '<text x="' + (x + cw / 2) + '" y="' + (ch + 38) + '" text-anchor="middle" font-family="Andika, Lexend, Arial, sans-serif" font-weight="700" font-size="26">' + 'ABC'[i] + '</text>';
+    });
+    var W = 8 + 3 * cw + 2 * gap, Hh = ch + 48;
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + Hh + '" width="' + W + '" height="' + Hh + '" role="img" aria-label="a digital clock">' + body + '</svg>';
+  }
+  // a time in words: wk past | to | qpast | qto | half
+  function timeWords(h, m, wk) {
+    var nx = NEXT(h);
+    if (wk === 'qpast') return 'quarter past ' + h;
+    if (wk === 'qto') return 'quarter to ' + nx;
+    if (wk === 'half') return 'half past ' + h;
+    if (wk === 'to') return (60 - m) + ' minutes to ' + nx;
+    return m + ' minutes past ' + h;
+  }
+  // every right way to write a card's time in words (time_words Harder A): figures, number words, simple spelling slips
+  function wordWays(h, m) {
+    var nx = NEXT(h), w = [];
+    if (m <= 30) {
+      w.push(m + ' minutes past ' + h);
+      if (m === 15) w.push('quarter past ' + h, 'a quarter past ' + h);
+      if (m === 30) w.push('half past ' + h);
+      w.push(m + ' past ' + h, numWord(m) + ' minutes past ' + numWord(h));
+      if (m === 15) w.push('quarter past ' + numWord(h), 'quater past ' + h);
+      if (m === 30) w.push('half past ' + numWord(h));
+      w.push(m + ' minuts past ' + h);
+    } else {
+      w.push(m + ' minutes past ' + h, (60 - m) + ' minutes to ' + nx);
+      if (m === 45) w.push('quarter to ' + nx, 'a quarter to ' + nx);
+      w.push((60 - m) + ' to ' + nx, numWord(m) + ' minutes past ' + numWord(h), numWord(60 - m) + ' minutes to ' + numWord(nx));
+      if (m === 45) w.push('quarter to ' + numWord(nx), 'quater to ' + nx);
+      w.push((60 - m) + ' minuts to ' + nx);
+    }
+    return w;
+  }
+  var FIVES = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55];
+  var readHour = function (h) { return { text: 'Read the hour: the number before the colon.', change: 'hour ' + h, say: 'The hour is ' + h + '.' }; };
+  var readMin = function (h, m) { return { text: 'Read the minutes: the number after the colon.', change: m + ' minutes', say: 'It is ' + m + ' minutes past ' + h + '.' }; };
+
+  D.time_words = {
+    label: 'Circle the time the digital clock shows', grades: ['G2', 'G3'], formLadder: true,
+    defaults: { G2: 1, G3: 1 },
+    demo: [
+      { label: 'G2 Read time on a digital clock, You Do 3: Circle the time the digital clock shows.', params: { grade: 'G2', look: 'dframe', s: 0, af: 'box', tier: 1 },
+        values: { h: 9, m: 15, look: 'dframe', af: 'abc', fr: 'past', hv: 'A', wk: 'past', order: [0, 1, 2], lesson: ['15 minutes past 9', '9 minutes past 15', '15 minutes to 9'] }, src: 'G2_Read_time_on_a_digital_clock youdo 3 (9:15)' }
+    ],
+    tiers: function () { return forms([{ s: 0 }]); },
+    defaultTier: function (P, list) { return ownTier(P, list); },
+    pick: function (r, t, P) {
+      var look = lookOf(P);
+      for (var i = 0; i < 200; i++) {
+        var h = ri(r, 1, 12), m, fr = 'past', hv = 'A', wk = 'past';
+        if (t.af === 'abc') { m = pick(r, [5, 10, 15, 20, 25]); if (h === m) continue; }
+        else if (t.af === 'box') {
+          m = pick(r, FIVES);
+          fr = m < 30 ? (m === 15 && r() < 0.35 ? 'qpast' : 'past') : m === 30 ? 'past' : pick(r, m === 45 ? ['past', 'to', 'qto'] : ['past', 'to']);
+        } else {
+          hv = r() < 0.5 ? 'A' : 'B';
+          if (hv === 'A') m = pick(r, FIVES);
+          else { m = pick(r, [35, 40, 45, 50, 55]); wk = m === 45 && r() < 0.5 ? 'qto' : 'to'; }
+        }
+        return { h: h, m: m, look: look, af: t.af, fr: fr, hv: hv, wk: wk, order: shuffle(r, [0, 1, 2]) };
+      }
+      throw new Error('time_words');
+    },
+    build: function (v) {
+      var h = v.h, m = v.m, nx = NEXT(h), txt = h + ':' + two0(m), core = { meta: { h: h, m: m, look: v.look } };
+      if (v.af === 'abc') {
+        var right = m + ' minutes past ' + h, M = [[mins(h) + ' past ' + m, 'swapped the hours and the minutes'], [m + ' minutes to ' + h, 'said "to" for "past"'],
+          [m + ' minutes past ' + nx, 'read the next hour']];
+        var ch;
+        if (v.lesson) {
+          // the lesson's own 3 choices, in its order (the Original card)
+          ch = { items: v.lesson.slice(), right: v.lesson.indexOf(right), why: v.lesson.map(function (x) { var w = M.filter(function (y) { return y[0] === x; })[0]; return w ? w[1] : ''; }) };
+        } else ch = choicesOf(h * 61 + m * 7 + v.order[0], right, M);
+        core.picture = cardPic(v.look, txt);
+        core.prompt = 'Circle the time the digital clock shows.';
+        core.choices = ch; core.ans = [right];
+        core.steps = [readHour(h), readMin(h, m), { text: 'Circle the time.', change: right, say: txt + ' is ' + right + '.' }];
+        core.mistake = M[0][0] + ' = ' + M[0][1] + '.';
+        return core;
+      }
+      if (v.af === 'box') {
+        var fr = v.fr, frame, ans, at;
+        if (fr === 'to') { frame = '[] minutes to []'; ans = [String(60 - m), String(nx)]; at = (60 - m) + ' minutes to ' + nx; }
+        else if (fr === 'qpast') { frame = 'quarter past []'; ans = [String(h)]; at = 'quarter past ' + h; }
+        else if (fr === 'qto') { frame = 'quarter to []'; ans = [String(nx)]; at = 'quarter to ' + nx; }
+        else { frame = '[] minutes past []'; ans = [String(m), String(h)]; at = m + ' minutes past ' + h; }
+        var st = [readHour(h), readMin(h, m)];
+        if (fr === 'to' || fr === 'qto') st.push({ text: 'Count on to the next hour.', change: '60 − ' + m + ' = ' + (60 - m), say: (60 - m) + ' more minutes make ' + nx + " o'clock." });
+        if (fr === 'qpast') st.push({ text: '15 minutes is a quarter of an hour.', change: '15 = quarter', say: '15 minutes past is quarter past.' });
+        st.push({ text: 'Write the time.', change: at, say: txt + ' is ' + at + '.' });
+        core.picture = cardPic(v.look, txt);
+        core.prompt = 'Write the time the digital clock shows.';
+        core.frame = frame; core.ans = ans; core.leak = 'joined'; core.meta.answerText = at;
+        core.steps = st;
+        core.mistake = fr === 'to' || fr === 'qto' ? (60 - m) + ' minutes to ' + h + ' = forgot to go on to the next hour.' : mins(h) + ' past ' + m + ' = swapped the hours and the minutes.';
+        return core;
+      }
+      if (v.hv === 'A') {
+        var acc = wordWays(h, m);
+        core.picture = cardPic(v.look, txt);
+        core.prompt = 'Write the time the digital clock shows in words.';
+        core.ans = [acc[0]]; core.line = acc;
+        core.steps = [readHour(h), readMin(h, m)].concat(m > 30 ? [{ text: 'Or count on to the next hour.', change: '60 − ' + m + ' = ' + (60 - m), say: 'It is also ' + (60 - m) + ' minutes to ' + nx + '.' }] : [])
+          .concat([{ text: 'Write the time in words.', change: acc[0], say: 'Any right way is good: ' + acc[0] + '.' }]);
+        core.mistake = m > 30 ? m + ' minutes to ' + nx + ' = mixed up "past" and "to".' : mins(h) + ' past ' + m + ' = swapped the hours and the minutes.';
+        return core;
+      }
+      // B: the other way round, words to the digital time, under an empty card
+      var words = timeWords(h, m, v.wk), dg = [txt, h + '.' + two0(m)];
+      core.picture = cardPic(v.look, '');
+      core.prompt = 'The time is ' + words + '. Write the digital time.';
+      core.ans = [dg[0]]; core.line = dg;
+      core.steps = [{ text: v.wk === 'qto' ? 'A quarter is 15 minutes.' : '"To" means before the next hour.', change: (60 - m) + ' minutes before ' + nx, say: 'It is not ' + nx + " o'clock yet." },
+        { text: 'Find the minutes past.', change: '60 − ' + (60 - m) + ' = ' + m, say: 'It is ' + m + ' minutes past ' + h + '.' },
+        { text: 'The hour is one less.', change: nx + ' → ' + h, say: 'The hour is still ' + h + '.' },
+        { text: 'Write the digital time.', change: txt, say: words + ' is ' + txt + '.' }];
+      core.mistake = nx + ':' + two0(60 - m) + ' = read "to" as "past".';
+      return core;
+    }
+  };
+
+  var PARTH = { morning: [6, 11], afternoon: [12, 16], evening: [17, 21] };
+  D.time_digital = {
+    label: 'Circle the digital time for the words', grades: ['G3'], formLadder: true,
+    defaults: { G3: 1 },
+    demo: [
+      { label: 'G3 Analogue and digital times, You Do 4: Circle the digital time for 20 minutes to 3.', params: { grade: 'G3', look: 'light', s: 0, af: 'box', tier: 1 },
+        values: { h: 2, m: 40, H: 14, wk: 'to', part: '', af: 'abc', look: 'light', wrong: ['as_past', 'no_back'], order: [0, 1, 2] }, src: 'G3_Convert_between_analogue_and_digital_times youdo 4 (2:40)' },
+      { label: 'G3 Analogue and digital times, You Do 5: Write the digital time for quarter past 9 in the evening.', params: { grade: 'G3', look: 'light', s: 0, af: 'box', part: true, tier: 1 },
+        values: { h: 9, m: 15, H: 21, wk: 'qpast', part: 'evening', af: 'box', look: 'light', wrong: [], order: [0, 1, 2] }, src: 'G3_Convert_between_analogue_and_digital_times youdo 5 (9:15 p.m.)' }
+    ],
+    tiers: function () { return forms([{ s: 0 }]); },
+    defaultTier: function (P, list) { return ownTier(P, list); },
+    pick: function (r, t, P) {
+      var look = lookOf(P, 'light');
+      for (var i = 0; i < 300; i++) {
+        var wk, m;
+        if (t.af === 'abc') wk = r() < 0.25 ? 'qto' : 'to';
+        else wk = pick(r, ['to', 'to', 'to', 'past', 'qpast', 'qto', 'half']);
+        m = wk === 'to' ? pick(r, [35, 40, 50, 55]) : wk === 'qto' ? 45 : wk === 'qpast' ? 15 : wk === 'half' ? 30 : pick(r, [5, 10, 20, 25]);
+        var part = t.af === 'line' || (t.af === 'box' && P.part) ? pick(r, ['morning', 'afternoon', 'evening']) : '';
+        var H = part ? ri(r, PARTH[part][0], PARTH[part][1]) : ri(r, 1, 12), h = H % 12 || 12;
+        if (part && H === 12 && (wk === 'to' || wk === 'qto')) continue;      // "to 1 in the afternoon" is fine, but keep 12 o'clock times plain
+        var wrong = [];
+        if (t.af === 'abc') {
+          wrong = ['as_past', 'no_back'];
+        }
+        return { h: h, m: m, H: part ? H : h, wk: wk, part: part, af: t.af, look: look, wrong: wrong, order: shuffle(r, [0, 1, 2]) };
+      }
+      throw new Error('time_digital');
+    },
+    build: function (v) {
+      var h = v.h, m = v.m, nx = NEXT(h), txt = h + ':' + two0(m), words = timeWords(h, m, v.wk), ap = v.H >= 12 ? 'p.m.' : 'a.m.';
+      var core = { meta: { h: h, m: m, H: v.H, look: v.look } }, toward = v.wk === 'to' || v.wk === 'qto';
+      var st = [];
+      if (v.wk === 'qto' || v.wk === 'qpast') st.push({ text: 'A quarter is 15 minutes.', change: 'quarter = 15 minutes', say: 'A quarter of an hour is 15 minutes.' });
+      if (v.wk === 'half') st.push({ text: 'Half past is 30 minutes past.', change: 'half = 30 minutes', say: 'Half an hour is 30 minutes.' });
+      if (toward) st.push({ text: '"To" means before the next hour.', change: '60 − ' + (60 - m) + ' = ' + m, say: (60 - m) + ' minutes before ' + nx + ' is ' + m + ' minutes past ' + h + '.' },
+        { text: 'The hour is one less.', change: nx + ' → ' + h, say: 'It is not ' + nx + " o'clock yet, so the hour is " + h + '.' });
+      else st.push({ text: '"Past" means after the hour.', change: 'hour ' + h + ', ' + m + ' minutes', say: 'The hour is ' + h + '. The minutes are ' + m + '.' });
+      if (v.part) st.push({ text: 'In the ' + v.part + ': ' + ap, change: ap, say: ap === 'a.m.' ? 'Morning times are a.m.' : 'After 12 noon the times are p.m.' });
+      if (v.af === 'abc') {
+        var cand = { right: [txt, ''], as_past: [nx + ':' + two0(60 - m), 'read "to" as "past"'], no_back: [nx + ':' + two0(m), 'did not take the hour back'] };
+        var list = [cand.right].concat(v.wrong.map(function (k) { return cand[k]; })), items = [], why = [], txts = [], right = -1;
+        v.order.forEach(function (fi, i) { txts.push(list[fi][0]); items.push('ABC'[i]); why.push(list[fi][1]); if (fi === 0) right = i; });
+        core.picture = threeCards(v.look, txts);
+        core.prompt = 'Circle the digital time for ' + words + '.';
+        core.choices = { style: 'circle', items: items, right: right, why: why };
+        core.ans = [items[right]];
+        st.push({ text: 'Circle the card.', change: items[right] + ' (' + txt + ')', say: 'Card ' + items[right] + ' shows ' + txt + '.' });
+        core.steps = st;
+        core.mistake = '';
+        return core;
+      }
+      var pt = v.part ? ' in the ' + v.part : '';
+      core.picture = cardPic(v.look, '');
+      if (v.af === 'box') {
+        core.prompt = 'Write the digital time for ' + words + pt + '.';
+        core.frame = '[]:[]' + (v.part ? ' ' + ap : ''); core.join = ':'; core.leak = 'joined';
+        core.ans = [String(h), two0(m)]; core.meta.answerText = txt + (v.part ? ' ' + ap : '');
+        st.push({ text: 'Write the digital time.', change: txt, say: words + ' is ' + txt + '.' });
+      } else {
+        // the 24-hour time too, for a time after 1 p.m. (18:45); a time without a.m. or p.m. (11:30, 12:45) is not enough
+        var acc = [txt + ' ' + ap, txt + ' ' + ap.replace(/\./g, '')].concat(v.H >= 13 ? [two0(v.H) + ':' + two0(m)] : []);
+        core.prompt = 'Write the digital time for ' + words + pt + '.';
+        core.ans = [acc[0]]; core.line = acc;
+        st.push({ text: 'Write the time with ' + ap, change: acc[0], say: words + pt + ' is ' + acc[0] + '.' });
+      }
+      core.steps = st.slice(-6);
+      core.mistake = toward ? nx + ':' + two0(60 - m) + ' = read "to" as "past"; ' + nx + ':' + two0(m) + ' = did not take the hour back.' : (h === 1 ? 12 : h - 1) + ':' + two0(60 - m) + ' = read "past" as "to".';
+      if (v.af === 'line') core.mistake = (txt + ' ' + (ap === 'a.m.' ? 'p.m.' : 'a.m.')) + ' = mixed up a.m. and p.m.; ' + core.mistake;
+      return core;
+    }
+  };
+
+  // the jobs of a day: [the job, the time of day, the hours it can be (24-hour, inclusive), minutes]
+  var JOBS = [
+    ['School starts', 'morning', 7, 7, [0, 15, 30, 45]], ['Ali eats breakfast', 'morning', 6, 8, FIVES], ['Noor wakes up', 'morning', 6, 7, FIVES],
+    ['Sara eats lunch', 'afternoon', 12, 13, [10, 15, 20, 30, 40, 45]], ['School ends', 'afternoon', 13, 14, [0, 15, 30, 45]],
+    ['Omar eats dinner', 'evening', 18, 19, FIVES], ['Noor goes to bed', 'evening', 19, 21, [0, 15, 30, 45]]
+  ];
+  D.time_ampm = {
+    label: 'a.m. or p.m. for the digital clock', grades: ['G2', 'G3'], formLadder: true,
+    defaults: { G2: 1, G3: 1 },
+    demo: [
+      { label: 'G2 Use a.m. and p.m., I Do 1: Circle a.m. or p.m.', params: { grade: 'G2', look: 'light', s: 0, af: 'box', tier: 1 },
+        values: { h: 7, m: 0, H: 7, job: -1, af: 'abc', look: 'light', tile: true, order: [0, 1] }, src: 'G2_Use_am_and_pm ido 1 (7:00, a.m.)' },
+      { label: 'G2 Use a.m. and p.m., You Do 3: School starts in the morning. Write a.m. or p.m.', params: { grade: 'G2', look: 'light', s: 0, af: 'box', tier: 1 },
+        values: { h: 7, m: 30, H: 7, job: 0, af: 'box', look: 'light', tile: true, order: [0, 1] }, src: 'G2_Use_am_and_pm youdo 3 (7:30, a.m.)' }
+    ],
+    tiers: function () { return forms([{ s: 0 }]); },
+    defaultTier: function (P, list) { return ownTier(P, list); },
+    pick: function (r, t, P) {
+      var look = lookOf(P, 'light'), j = ri(r, 0, JOBS.length - 1), J = JOBS[j];
+      var H = ri(r, J[2], J[3]), m = pick(r, J[4]);
+      if (H === 12 && m === 0) m = 30;
+      return { h: H % 12 || 12, m: m, H: H, job: j, af: t.af, look: look, tile: t.af === 'abc', order: [0, 1] };
+    },
+    build: function (v) {
+      var h = v.h, m = v.m, txt = h + ':' + two0(m), ap = v.H >= 12 ? 'p.m.' : 'a.m.', J = JOBS[v.job] || null, sky = v.H < 17 ? 'day' : 'night';
+      var part = J ? J[1] : v.H < 12 ? 'morning' : v.H < 17 ? 'afternoon' : 'evening', core = { meta: { h: h, m: m, H: v.H, look: v.look } };
+      var noon = ap === 'a.m.' ? { text: 'Before 12 noon is a.m.', change: ap, say: 'The ' + part + ' is before 12 noon, so it is a.m.' } :
+        { text: 'After 12 noon is p.m.', change: ap, say: (v.H === 12 ? txt + ' is just after 12 noon' : 'The ' + part + ' is after 12 noon') + ', so it is p.m.' };
+      var other = ap === 'a.m.' ? 'p.m.' : 'a.m.', why = 'mixed up a.m. and p.m. (it is the ' + part + ')';
+      if (v.af === 'line') {
+        var acc = [txt + ' ' + ap, txt + ' ' + ap.replace(/\./g, '')];
+        core.picture = cardPic(v.look, txt);
+        core.prompt = J[0] + '. Write the time with a.m. or p.m.';
+        core.ans = [acc[0]]; core.line = acc;
+        core.steps = [{ text: 'When in the day is it?', change: 'in the ' + part, say: J[0] + ' in the ' + part + '.' }, noon,
+          { text: 'Write the time and ' + ap, change: acc[0], say: 'It is ' + acc[0] + '.' }];
+        core.mistake = txt + ' ' + other + ' = ' + why + '.';
+        return core;
+      }
+      var clue = J ? J[0] + ' in the ' + part + '. ' : '';
+      core.picture = v.af === 'abc' && v.tile ? cardPic(v.look, txt, sky) : cardPic(v.look, txt);
+      core.prompt = clue + 'Circle a.m. or p.m.';
+      core.choices = { style: 'circle', items: ['a.m.', 'p.m.'], right: ap === 'a.m.' ? 0 : 1, why: ap === 'a.m.' ? ['', why] : [why, ''] };
+      if (v.af === 'box') { core.choices.pre = txt; core.choices.post = ''; }
+      core.ans = [ap];
+      var first = v.af === 'abc' && v.tile ? { text: sky === 'day' ? 'Look at the sky: the sun is up.' : 'Look at the sky: the moon is out.', change: sky === 'day' ? 'sun' : 'moon', say: J ? 'It is the ' + part + '.' : 'The sun is up at ' + txt + ': it is the morning.' } :
+        { text: 'Read the clue: in the ' + part + '.', change: part, say: J[0] + ' in the ' + part + '.' };
+      core.steps = [first, noon, { text: 'Circle ' + ap, change: ap, say: 'It is ' + txt + ' ' + ap + '.' }];
+      core.mistake = other + ' = ' + why + '.';
+      return core;
+    }
+  };
+
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
 })(typeof window !== 'undefined' ? window : this);
