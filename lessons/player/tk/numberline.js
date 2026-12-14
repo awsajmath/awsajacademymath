@@ -242,7 +242,13 @@
       const why = E.miss ? `The jump is ${SP('a', F(E.b))}.` : split ? `${parts.join(' + ')} = ${F(E.b)}. We jumped ${opw} ${F(E.b)}.` : ones && J.length === E.b ? `We counted ${opw} ${F(E.b)}.` : `We jumped ${opw} ${F(E.b)} from ${F(E.a)}.`;
       const so = E.miss ? `So ${F(E.a)} ${E.op === '+' ? '+' : '−'} ${SP('a', F(E.b))} = ${F(E.r)}.` : `So ${F(E.a)} ${E.op === '+' ? '+' : '−'} ${F(E.b)} = ${SP('a', F(E.r))}.`;
       steps.push({ say: `${why}<br>${so}`, run: S => { set(S, J.length - 1); S.col['v' + key(rEnd)] = C_A; } });
-    } else if (chained && ansHit) { const L = steps[steps.length - 1], r0 = L.run; L.say += ' That is the answer.'; L.run = S => { r0(S); S.col['v' + key(rEnd)] = C_A; }; }
+    } else if (!many && TK.FJ && (() => { const FJ = TK.FJ, Q = FJ.parse(); if (!Q || Q.op !== '+' || Q.n.length !== J.length || J.some((j, k) => Math.abs((j.b - j.a) * Q.d - Q.n[k]) > 1e-6)) return false;
+      // Tim 14 Dec (3/8 + 4/8): after the jumps, put the parts together, in the jumps' own colors (FJ)
+      const W = n => FJ.words(n, Q.d), un = n => FJ.unit(Q.d, n);
+      steps.push({ say: `Put them together: ${Q.n.map((n, k) => SP(pc(k), W(n))).join(' + ')} = ${SP('a', W(Q.total))}.` + TK.EQ.end(`Same size parts: add the ${un(2)}.`, `${Q.n.map(n => '<b>' + n + '</b> ' + un(n)).join(' plus ')} is <b>${Q.total}</b> ${un(Q.total)}.`),
+        run: S => { set(S, J.length - 1); S.col['v' + key(rEnd)] = C_A; } });
+      return true; })()) { /* the join step */ }
+    else if (chained && ansHit) { const L = steps[steps.length - 1], r0 = L.run; L.say += ' That is the answer.'; L.run = S => { r0(S); S.col['v' + key(rEnd)] = C_A; }; }
     if (steps.length > 6 && split) steps.splice(1, 1);
     const eq = E ? done => E.miss ? `${TK.EQ.g(F(E.a))}${TK.EQ.op(E.op)}${TK.EQ.a(F(E.b), done)}<span class="eq-op">=</span>${TK.EQ.g(F(E.r))}`
       : `${TK.EQ.g(F(E.a))}${TK.EQ.op(E.op)}${TK.EQ.g(F(E.b))}<span class="eq-op">=</span>${TK.EQ.a(F(E.r), done)}` : null;

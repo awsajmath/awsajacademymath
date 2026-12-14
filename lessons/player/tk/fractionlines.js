@@ -43,7 +43,7 @@
         return { li, k: Math.round(v * dens[li]), q: !!(m && typeof m === 'object' && String(m.show).trim() === '?') };
       }).filter(Boolean).slice(0, 4);
       marks.forEach((m, i) => { if (!m.q) rev['m' + i] = true; delete m.q; });
-      return { dens, to, marks, labels: cfg.labels !== false, align: cfg.align !== false, guide: null, hid: [], rev };
+      return { dens, to, marks, labels: cfg.labels !== false, align: cfg.align !== false, guide: null, hid: [], rev, sc: {} };
     },
     // each mark's fraction is on the picture (a "?" until shown): no readings row, so the picture keeps its room
     read: () => [],
@@ -90,7 +90,7 @@
         li >= 0 && !m ? (this.lineHid(s, li) ? { t: 'btn', k: 'lab', label: 'Show its labels', ic: 'eye', run: () => { keepL(); s.hid = s.hid.filter(id => +id.split('_')[0] !== li); } }
           : { t: 'btn', k: 'lab', label: 'Hide its labels', ic: 'eyeoff', run: () => { keepL(); this.hideLine(s, li); } }) : null,
         { t: 'seg', k: 'dens', label: 'The lines (parts in a whole)', val: s.dens.join(','), opt: true, opts: setsOf.map(a => [a.join(','), a.join(', ')]),
-          pick: v => { const dd = String(v).split(',').map(Number); s.marks = s.marks.map(mm => { const x = val(s, mm), j = Math.max(0, dd.findIndex(q => onTick(x, q))); return { li: j, k: clamp(Math.round(x * dd[j]), 0, s.to * dd[j]) }; }); s.dens = dd; s.hid = []; s.guide = null; s.col = {}; ctx.sel = null; } },
+          pick: v => { const dd = String(v).split(',').map(Number); s.marks = s.marks.map(mm => { const x = val(s, mm), j = Math.max(0, dd.findIndex(q => onTick(x, q))); return { li: j, k: clamp(Math.round(x * dd[j]), 0, s.to * dd[j]) }; }); s.dens = dd; s.hid = []; s.guide = null; s.col = {}; s.sc = {}; ctx.sel = null; } },
         { t: 'step', k: 'to', label: 'Wholes', val: s.to, min: 1, max: 3, opt: true,
           inc: () => { s.to++; s.hid = []; }, dec: () => { if (s.marks.some(mm => val(s, mm) > s.to - 1 + 1e-9)) { ctx.toast('Move the marks back first'); return false; } s.to--; s.hid = []; if (s.guide != null && s.guide > s.to) s.guide = null; } },
         { t: 'seg', k: 'labels', label: 'Labels', val: s.labels ? 1 : 0, opt: true, opts: [[1, 'On'], [0, 'Off']], pick: v => { s.labels = !!+v; } },
@@ -103,6 +103,7 @@
     // a few a step when there are many), lit, with the count so far; the last step gives the mark's fraction. With no
     // "?": each mark lit with its fraction, then which is greater
     steps(ctx) {
+      const J0 = TK.FJ ? TK.FJ.parse() : null, js = J0 && this.joinSteps(ctx, J0); if (js) return js;
       const s = ctx.s, L2 = [], MK = i => `[data-mark="${i}"] .fl-mk`, hq = s.marks.filter((m, i) => this.hidM(ctx, i)).length;
       s.marks.forEach((m, i) => {
         if (!this.hidM(ctx, i)) return; const d = s.dens[m.li], v = val(s, m), o = this.others(s, v, m.li);
@@ -121,6 +122,29 @@
       }
       return L2.length > 10 ? L2.slice(0, 9).concat(L2[L2.length - 1]) : L2;
     },
+    // 3/8 + 4/8 (Tim 14 Dec): on the line of that size, part 1's pieces in blue, part 2's in orange, then put together at
+    // the total (its mark shown); take away: the whole amount, the part to take away marked, then what is left
+    joinSteps(ctx, J) {
+      const s = ctx.s, li = s.dens.indexOf(J.d), big = Math.max(J.total, J.n[0]), F = TK.FJ.fill;
+      if (li < 0 || big > s.to * J.d) return null;
+      const mi = s.marks.findIndex(m => Math.abs(val(s, m) - J.total / J.d) < 1e-9); if (s.marks.length && mi < 0) return null;
+      const ids = (a, b) => { const l = []; for (let k = a; k < b; k++) l.push(`[data-seg="${li}_${k}"]`); return l; };
+      const set = (S, rg, at) => { S.sc = {}; rg.forEach(([a, b, f]) => { for (let k = a; k < b; k++) S.sc[li + '_' + k] = f; }); S.guide = at / J.d; };
+      const done = S => { if (mi >= 0) S.rev['m' + mi] = true; }, out = [];
+      if (J.op === '+') {
+        let at = 0; const rg = J.n.map((n, i) => { const r = [at, at + n, F[i % 4]]; at += n; return r; });
+        rg.forEach((r, k) => out.push({ say: TK.FJ.say(J, k), html: true, hi: ids(r[0], r[1]), run: S => set(S, rg.slice(0, k + 1), r[1]) }));
+        out.push({ say: TK.FJ.say(J, J.n.length), html: true, hi: ids(0, J.total), run: S => { set(S, rg, J.total); done(S); } });
+      } else {
+        const a = J.n[0], b = J.n[1];
+        out.push({ say: TK.FJ.say(J, 0), html: true, hi: ids(0, a), run: S => set(S, [[0, a, F[0]]], a) });
+        out.push({ say: TK.FJ.say(J, 1), html: true, hi: ids(a - b, a), run: S => set(S, [[0, a - b, F[0]], [a - b, a, F[1]]], a) });
+        out.push({ say: TK.FJ.say(J, 2), html: true, hi: ids(0, J.total), run: S => { set(S, [[0, J.total, F[0]]], J.total); done(S); } });
+      }
+      return out;
+    },
+    joinFirst: true,
+    fromFJ: J => J.d <= 24 ? { dens: [J.d], to: Math.max(1, Math.ceil(Math.max(J.total, J.n[0]) / J.d)), marks: [{ at: J.total + '/' + J.d, show: '?' }] } : null,
     summary: ctx => { const s = ctx.s; return { dens: s.dens.slice(), to: s.to, marks: s.marks.map(m => m.k + '/' + s.dens[m.li]), values: s.marks.map(m => Math.round(val(s, m) * 1e6) / 1e6), guide: s.guide, hidden: s.hid.slice(), labels: s.labels, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     lineY: (s, li) => TOP + li * RH,
     draw(ctx) {
@@ -133,7 +157,7 @@
         const y = this.lineY(s, li), n = s.to * d, sp = L / n, c = s.col['l' + li], fs = clamp(sp * 0.4, 15, 24), every = sp >= 30 ? 1 : d;
         g += `<text class="w3-mut" x="${X0 - 16}" y="${y - 8}" font-size="22" text-anchor="end" dominant-baseline="middle">${word(d)}</text>`;
         g += `<g data-line="${li}">`;
-        for (let k = 0; k < n; k++) g += `<rect data-seg="${li}_${k}" class="fl-seg${k % 2 ? ' b' : ''}${sel.line === li ? ' hi' : ''}" x="${px(s, k / d)}" y="${y - 22}" width="${sp}" height="22"${c ? ` style="fill:${c}"` : ''}/>`;
+        for (let k = 0; k < n; k++) g += `<rect data-seg="${li}_${k}" class="fl-seg${k % 2 ? ' b' : ''}${sel.line === li ? ' hi' : ''}" x="${px(s, k / d)}" y="${y - 22}" width="${sp}" height="22"${(s.sc || {})[li + '_' + k] || c ? ` style="fill:${(s.sc || {})[li + '_' + k] || c}"` : ''}/>`;
         g += '</g>';
         for (let k = 0; k <= n; k++) {
           const x = px(s, k / d), id = li + '_' + k, whole = k % d === 0, q = s.hid.includes(id) || this.qTick(ctx, li, k) >= 0;
