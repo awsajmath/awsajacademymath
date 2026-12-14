@@ -1,3 +1,295 @@
+/* per-lesson data from one file per lesson: the source and notes are in lessons/player/databundles.js */
+/* databundles:start */
+(function () {
+  'use strict';
+  if (typeof window === 'undefined' || window.__awsajBundles || !window.fetch) return;
+  window.__awsajBundles = true;
+  var real = window.fetch, pending = {}, data = {};
+  var G = '((?:pk|k|g[1-5])-[^/]+)';
+  var RULES = [   // [path pattern, the key in the lesson's file]
+    [new RegExp('/lessons/papers/' + G + '/([a-z0-9-]+)\\.json$'), function (m) { return 'papers/' + m[2]; }],
+    [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
+    [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
+    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }]
+  ];
+  // tiny-inflate 1.0.3 (MIT, (c) 2015-present Devon Govett, https://github.com/foliojs/tiny-inflate), comments taken out
+  var TINF_OK = 0;
+  var TINF_DATA_ERROR = -3;
+  function Tree() {
+    this.table = new Uint16Array(16);   
+    this.trans = new Uint16Array(288);  
+  }
+  function Data(source, dest) {
+    this.source = source;
+    this.sourceIndex = 0;
+    this.tag = 0;
+    this.bitcount = 0;
+    this.dest = dest;
+    this.destLen = 0;
+    this.ltree = new Tree();  
+    this.dtree = new Tree();  
+  }
+  var sltree = new Tree();
+  var sdtree = new Tree();
+  var length_bits = new Uint8Array(30);
+  var length_base = new Uint16Array(30);
+  var dist_bits = new Uint8Array(30);
+  var dist_base = new Uint16Array(30);
+  var clcidx = new Uint8Array([
+    16, 17, 18, 0, 8, 7, 9, 6,
+    10, 5, 11, 4, 12, 3, 13, 2,
+    14, 1, 15
+  ]);
+  var code_tree = new Tree();
+  var lengths = new Uint8Array(288 + 32);
+  function tinf_build_bits_base(bits, base, delta, first) {
+    var i, sum;
+    for (i = 0; i < delta; ++i) bits[i] = 0;
+    for (i = 0; i < 30 - delta; ++i) bits[i + delta] = i / delta | 0;
+    for (sum = first, i = 0; i < 30; ++i) {
+      base[i] = sum;
+      sum += 1 << bits[i];
+    }
+  }
+  function tinf_build_fixed_trees(lt, dt) {
+    var i;
+    for (i = 0; i < 7; ++i) lt.table[i] = 0;
+    lt.table[7] = 24;
+    lt.table[8] = 152;
+    lt.table[9] = 112;
+    for (i = 0; i < 24; ++i) lt.trans[i] = 256 + i;
+    for (i = 0; i < 144; ++i) lt.trans[24 + i] = i;
+    for (i = 0; i < 8; ++i) lt.trans[24 + 144 + i] = 280 + i;
+    for (i = 0; i < 112; ++i) lt.trans[24 + 144 + 8 + i] = 144 + i;
+    for (i = 0; i < 5; ++i) dt.table[i] = 0;
+    dt.table[5] = 32;
+    for (i = 0; i < 32; ++i) dt.trans[i] = i;
+  }
+  var offs = new Uint16Array(16);
+  function tinf_build_tree(t, lengths, off, num) {
+    var i, sum;
+    for (i = 0; i < 16; ++i) t.table[i] = 0;
+    for (i = 0; i < num; ++i) t.table[lengths[off + i]]++;
+    t.table[0] = 0;
+    for (sum = 0, i = 0; i < 16; ++i) {
+      offs[i] = sum;
+      sum += t.table[i];
+    }
+    for (i = 0; i < num; ++i) {
+      if (lengths[off + i]) t.trans[offs[lengths[off + i]]++] = i;
+    }
+  }
+  function tinf_getbit(d) {
+    if (!d.bitcount--) {
+      d.tag = d.source[d.sourceIndex++];
+      d.bitcount = 7;
+    }
+    var bit = d.tag & 1;
+    d.tag >>>= 1;
+    return bit;
+  }
+  function tinf_read_bits(d, num, base) {
+    if (!num)
+      return base;
+    while (d.bitcount < 24) {
+      d.tag |= d.source[d.sourceIndex++] << d.bitcount;
+      d.bitcount += 8;
+    }
+    var val = d.tag & (0xffff >>> (16 - num));
+    d.tag >>>= num;
+    d.bitcount -= num;
+    return val + base;
+  }
+  function tinf_decode_symbol(d, t) {
+    while (d.bitcount < 24) {
+      d.tag |= d.source[d.sourceIndex++] << d.bitcount;
+      d.bitcount += 8;
+    }
+    var sum = 0, cur = 0, len = 0;
+    var tag = d.tag;
+    do {
+      cur = 2 * cur + (tag & 1);
+      tag >>>= 1;
+      ++len;
+      sum += t.table[len];
+      cur -= t.table[len];
+    } while (cur >= 0);
+    d.tag = tag;
+    d.bitcount -= len;
+    return t.trans[sum + cur];
+  }
+  function tinf_decode_trees(d, lt, dt) {
+    var hlit, hdist, hclen;
+    var i, num, length;
+    hlit = tinf_read_bits(d, 5, 257);
+    hdist = tinf_read_bits(d, 5, 1);
+    hclen = tinf_read_bits(d, 4, 4);
+    for (i = 0; i < 19; ++i) lengths[i] = 0;
+    for (i = 0; i < hclen; ++i) {
+      var clen = tinf_read_bits(d, 3, 0);
+      lengths[clcidx[i]] = clen;
+    }
+    tinf_build_tree(code_tree, lengths, 0, 19);
+    for (num = 0; num < hlit + hdist;) {
+      var sym = tinf_decode_symbol(d, code_tree);
+      switch (sym) {
+        case 16:
+          var prev = lengths[num - 1];
+          for (length = tinf_read_bits(d, 2, 3); length; --length) {
+            lengths[num++] = prev;
+          }
+          break;
+        case 17:
+          for (length = tinf_read_bits(d, 3, 3); length; --length) {
+            lengths[num++] = 0;
+          }
+          break;
+        case 18:
+          for (length = tinf_read_bits(d, 7, 11); length; --length) {
+            lengths[num++] = 0;
+          }
+          break;
+        default:
+          lengths[num++] = sym;
+          break;
+      }
+    }
+    tinf_build_tree(lt, lengths, 0, hlit);
+    tinf_build_tree(dt, lengths, hlit, hdist);
+  }
+  function tinf_inflate_block_data(d, lt, dt) {
+    while (1) {
+      var sym = tinf_decode_symbol(d, lt);
+      if (sym === 256) {
+        return TINF_OK;
+      }
+      if (sym < 256) {
+        d.dest[d.destLen++] = sym;
+      } else {
+        var length, dist, offs;
+        var i;
+        sym -= 257;
+        length = tinf_read_bits(d, length_bits[sym], length_base[sym]);
+        dist = tinf_decode_symbol(d, dt);
+        offs = d.destLen - tinf_read_bits(d, dist_bits[dist], dist_base[dist]);
+        for (i = offs; i < offs + length; ++i) {
+          d.dest[d.destLen++] = d.dest[i];
+        }
+      }
+    }
+  }
+  function tinf_inflate_uncompressed_block(d) {
+    var length, invlength;
+    var i;
+    while (d.bitcount > 8) {
+      d.sourceIndex--;
+      d.bitcount -= 8;
+    }
+    length = d.source[d.sourceIndex + 1];
+    length = 256 * length + d.source[d.sourceIndex];
+    invlength = d.source[d.sourceIndex + 3];
+    invlength = 256 * invlength + d.source[d.sourceIndex + 2];
+    if (length !== (~invlength & 0x0000ffff))
+      return TINF_DATA_ERROR;
+    d.sourceIndex += 4;
+    for (i = length; i; --i)
+      d.dest[d.destLen++] = d.source[d.sourceIndex++];
+    d.bitcount = 0;
+    return TINF_OK;
+  }
+  function tinf_uncompress(source, dest) {
+    var d = new Data(source, dest);
+    var bfinal, btype, res;
+    do {
+      bfinal = tinf_getbit(d);
+      btype = tinf_read_bits(d, 2, 0);
+      switch (btype) {
+        case 0:
+          res = tinf_inflate_uncompressed_block(d);
+          break;
+        case 1:
+          res = tinf_inflate_block_data(d, sltree, sdtree);
+          break;
+        case 2:
+          tinf_decode_trees(d, d.ltree, d.dtree);
+          res = tinf_inflate_block_data(d, d.ltree, d.dtree);
+          break;
+        default:
+          res = TINF_DATA_ERROR;
+      }
+      if (res !== TINF_OK)
+        throw new Error('Data error');
+    } while (!bfinal);
+    if (d.destLen < d.dest.length) {
+      if (typeof d.dest.slice === 'function')
+        return d.dest.slice(0, d.destLen);
+      else
+        return d.dest.subarray(0, d.destLen);
+    }
+    return d.dest;
+  }
+  tinf_build_fixed_trees(sltree, sdtree);
+  tinf_build_bits_base(length_bits, length_base, 4, 3);
+  tinf_build_bits_base(dist_bits, dist_base, 2, 1);
+  length_bits[28] = 0;
+  length_base[28] = 258;
+  // a lesson file is "AWZ1", the JSON's byte length (4 bytes, little-endian), then the JSON deflated (raw deflate)
+  function decode(bytes) {
+    if (bytes.length > 8 && bytes[0] === 65 && bytes[1] === 87 && bytes[2] === 90 && bytes[3] === 49) {
+      var n = bytes[4] | (bytes[5] << 8) | (bytes[6] << 16) | (bytes[7] << 24) >>> 0, out = new Uint8Array(n);
+      bytes = tinf_uncompress(bytes.subarray(8), out);
+    }
+    return JSON.parse(new TextDecoder('utf-8').decode(bytes));
+  }
+  function load(url) {
+    if (data[url]) return Promise.resolve(data[url]);
+    if (!pending[url]) pending[url] = real.call(window, url).then(function (r) { return r.ok ? r.arrayBuffer() : null; })
+      .then(function (b) { return (data[url] = b ? decode(new Uint8Array(b)) : {}); })
+      .catch(function () { delete pending[url]; return {}; });
+    return pending[url];
+  }
+  function loadSync(url) {
+    if (!data[url]) {
+      var x = new XMLHttpRequest(); x.open('GET', url, false); x.overrideMimeType('text/plain; charset=x-user-defined'); x.send();
+      if (x.status !== 200) return (data[url] = {});
+      var s = x.responseText, b = new Uint8Array(s.length);
+      for (var i = 0; i < s.length; i++) b[i] = s.charCodeAt(i) & 255;
+      data[url] = decode(b);
+    }
+    return data[url];
+  }
+  function match(url) {
+    var u = new URL(url, location.href);
+    if (u.origin !== location.origin || u.search) return null;
+    var p = decodeURIComponent(u.pathname);
+    for (var i = 0; i < RULES.length; i++) {
+      var m = RULES[i][0].exec(p);
+      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + m[1] + '.z', u.href).href, key: RULES[i][1](m) };
+    }
+    return null;
+  }
+  // the same answer for code that must read synchronously (the paper player's print view): the lesson's JSON text,
+  // or null when it is not in the lesson's file (then read the per-lesson path as before)
+  window.awsajBundleText = function (url) {
+    try {
+      var t = match(url); if (!t) return null;
+      var d = loadSync(t.bundle);
+      return Object.prototype.hasOwnProperty.call(d, t.key) ? JSON.stringify(d[t.key]) : null;
+    } catch (e) { return null; }
+  };
+  window.fetch = function (input, init) {
+    try {
+      var t = match(typeof input === 'string' ? input : (input && input.url) || String(input)), args = arguments, self = this;
+      if (t) return load(t.bundle).then(function (d) {
+        if (d && Object.prototype.hasOwnProperty.call(d, t.key))
+          return new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
+        return real.apply(self, args);
+      });
+    } catch (e) { }
+    return real.apply(this, arguments);
+  };
+})();
+/* databundles:end */
 /* Awsaj lesson player: one shared script for every customized lesson.
    A lesson page holds its slides (<section data-sec="...">) and sets window.LESSON:
      { id, grade, gradeName, title, wrm, ccss, tools: [...], notes: [...per slide],
@@ -943,20 +1235,45 @@
       if (reg[py * W + px]) for (let k = Math.max(0, px - r); k <= Math.min(W - 1, px + r); k++) a[py * W + k] = 1;
     for (let px = Math.max(0, x0 - r); px <= Math.min(W - 1, x1 + r); px++) for (let py = Math.max(0, y0 - 1); py <= Math.min(H - 1, y1 + 1); py++)
       if (a[py * W + px]) for (let k = Math.max(0, py - r); k <= Math.min(H - 1, py + r); k++) b[k * W + px] = 1;
-    return { m: b, W, H };
+    // bb: the area's box in the page's own units (a new pen line far from it cannot change it)
+    return { m: b, W, H, bb: [(x0 - r - 1) / INK_Q, (y0 - r - 1) / INK_Q, (x1 + r + 1) / INK_Q, (y1 + r + 1) / INK_Q] };
   }
-  const inkSig = list => list.filter(s => !s.f).map(s => s.p.length).join(',');
+  const inkSig = list => list.filter(s => !s.f && !s.hl).map(s => s.p.length).join(',');
+  // a pen line's box (kept with it while its points stay the same; not saved)
+  function inkBox(s) {
+    if (s._bb && s._bb.n === s.p.length) return s._bb;
+    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    s.p.forEach(q => { if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; });
+    Object.defineProperty(s, '_bb', { value: { n: s.p.length, x0, y0, x1, y1 }, writable: true, configurable: true, enumerable: false });
+    return s._bb;
+  }
+  // what a fill's area depends on: the pen lines near it only (Tim, 14 Dec: pen lag). Before, any new line anywhere on
+  // the page made every fill work its area out again, on every frame of the stroke.
+  function inkSigNear(list, bb, lw) {
+    const m = 2 * inkGap(lw) + 2;
+    return list.filter(s => !s.f && !s.hl && s.p.length > 1).filter(s => { const b = inkBox(s), e = s.w / 2 + m;
+      return b.x1 + e >= bb[0] && b.x0 - e <= bb[2] && b.y1 + e >= bb[1] && b.y0 - e <= bb[3]; }).map(s => s.p.length + '@' + s.p[0]).join(',');
+  }
+  const fillSig = (list, v, lw) => (v ? inkSigNear(list, v.bb, lw) : 'all:' + inkSig(list)) + '|' + lw;
   function inkMaskOf(s, list, lw, lh) {
-    const sig = inkSig(list) + '|' + lw;
-    if (!s._m || s._m.sig !== sig) Object.defineProperty(s, '_m', { value: { sig, v: inkFillMask(list, s.p[0][0], s.p[0][1], lw, lh) }, writable: true, configurable: true, enumerable: false });   // not saved
+    if (!s._m || s._m.lw !== lw || s._m.sig !== fillSig(list, s._m.v, lw)) {
+      const v = inkFillMask(list, s.p[0][0], s.p[0][1], lw, lh);
+      Object.defineProperty(s, '_m', { value: { sig: fillSig(list, v, lw), v, lw }, writable: true, configurable: true, enumerable: false });   // not saved
+    }
     return s._m.v;
   }
+  // the fill's coloured picture is kept with it (not saved) until its area or colour changes: building it walks every
+  // pixel, and the page is redrawn on every frame of a highlighter stroke (Tim, 14 Dec: pen lag with fills on the slide)
   function drawInkFill(c, s, list, lw, lh) {
     const v = inkMaskOf(s, list, lw, lh); if (!v) return;              // its line was rubbed out: the fill waits, unseen
-    const cv = document.createElement('canvas'); cv.width = v.W; cv.height = v.H;
-    const g = cv.getContext('2d'), im = g.createImageData(v.W, v.H), n = parseInt(s.c.slice(1), 16);
-    for (let i = 0; i < v.m.length; i++) if (v.m[i]) { im.data[i * 4] = n >> 16 & 255; im.data[i * 4 + 1] = n >> 8 & 255; im.data[i * 4 + 2] = n & 255; im.data[i * 4 + 3] = 255; }
-    g.putImageData(im, 0, 0);
+    let cv = s._fc && s._fc.v === v && s._fc.c === s.c ? s._fc.cv : null;
+    if (!cv) {
+      cv = document.createElement('canvas'); cv.width = v.W; cv.height = v.H;
+      const g = cv.getContext('2d'), im = g.createImageData(v.W, v.H), n = parseInt(s.c.slice(1), 16);
+      for (let i = 0; i < v.m.length; i++) if (v.m[i]) { im.data[i * 4] = n >> 16 & 255; im.data[i * 4 + 1] = n >> 8 & 255; im.data[i * 4 + 2] = n & 255; im.data[i * 4 + 3] = 255; }
+      g.putImageData(im, 0, 0);
+      Object.defineProperty(s, '_fc', { value: { v, c: s.c, cv }, writable: true, configurable: true, enumerable: false });
+    }
     c.save(); c.globalAlpha = Math.min(INK_A, s.a == null ? 1 : s.a); c.imageSmoothingEnabled = true; c.drawImage(cv, 0, 0, lw, lh); c.restore();
   }
   // a Magic color tap (magic.js): inside a closed pen shape on the slide, the You Do pop-up or a sheet / PDF view page,
@@ -1060,13 +1377,28 @@
     const fingers = new Map();                // touch pointers down now (two on the sheet: scroll it)
     const pos = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv._lw / r.width, (e.clientY - r.top) * cv._lh / r.height]; };
     const isPalm = e => e.pointerType === 'touch' && (performance.now() - penAt < 1500 || (e.width > 60 && e.height > 60));
-    const frame = () => {                     // draw what is new since the last frame (the highlighter redraws, so it stays even)
+    /* Tim (14 Dec): pen lag. Each frame draws only what is new. A see-through stroke (the highlighter, a see-through
+       pen) has to be drawn whole each frame so it stays even where it crosses itself: it used to redraw the WHOLE page
+       (every stroke, every Magic fill) each frame. Now the page as it was when the stroke began is kept as a picture
+       (base) and each frame is that picture plus the one stroke. An opaque pen's first dot no longer redraws the page. */
+    let base = null;
+    const frame = () => {
       raf = 0; if (!drawing || drawing.erase) return;
-      if (drawing.hl || drawing.a != null || drawing.p.length < 3) { redrawFn(); drawn = drawing.p.length - 1; return; }
-      const c = cv.getContext('2d'); c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
+      const c = cv.getContext('2d');
+      if (drawing.hl || drawing.a != null) {
+        if (!base || base.width !== cv.width || base.height !== cv.height) { redrawFn(); drawn = drawing.p.length - 1; return; }
+        c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height); c.drawImage(base, 0, 0);
+        c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0); drawStroke(c, drawing); drawn = drawing.p.length - 1; return;
+      }
+      c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
+      if (drawing.p.length < 3) { drawStroke(c, drawing); drawn = drawing.p.length - 1; return; }
       const from = Math.max(1, drawn - 1); drawStroke(c, { c: drawing.c, w: drawing.w, hl: false, p: drawing.p.slice(from - 1) }, 1); drawn = drawing.p.length - 1;
     };
-    const cancel = () => { if (drawing && !drawing.erase) { setList(getList().filter(s => s !== drawing)); redrawFn(); } drawing = null; act = null; };
+    // the page now, as a picture (before a see-through stroke is added to it)
+    const snap = () => {
+      try { if (!cv.width || !cv.height) return null; const b = document.createElement('canvas'); b.width = cv.width; b.height = cv.height; b.getContext('2d').drawImage(cv, 0, 0); return b; } catch (x) { return null; }
+    };
+    const cancel = () => { if (drawing && !drawing.erase) { setList(getList().filter(s => s !== drawing)); redrawFn(); } drawing = null; act = null; base = null; };
     cv.addEventListener('pointerdown', e => {
       if (tool === 'point' || spaceDown) return;           // Space held: the drag moves the page (aplus.js)
       e.preventDefault();
@@ -1087,7 +1419,8 @@
       act = { id: e.pointerId, type: e.pointerType, t: performance.now() };
       const p = pos(e);
       if (tool === 'eraser') { const before = getList().slice(); setList(hit(getList(), p, eraseR() * k)); redrawFn(); drawing = { erase: true, before }; return; }
-      drawing = newStroke(p, k); drawn = 0; const l = getList(); l.push(drawing); setList(l); onDraw(cv); frame();
+      drawing = newStroke(p, k); drawn = 0; base = drawing.hl || drawing.a != null ? snap() : null;
+      const l = getList(); l.push(drawing); setList(l); onDraw(cv); frame();
     });
     cv.addEventListener('pointermove', e => {
       if (e.pointerType === 'pen') penAt = performance.now();
@@ -1110,7 +1443,7 @@
       if (!act || e.pointerId !== act.id) return;
       if (raf) { cancelAnimationFrame(raf); raf = 0; }
       if (drawing && !drawing.erase) redrawFn();
-      act = null; if (drawing) { const d = drawing; drawing = null; save(); remember(d); }
+      act = null; base = null; if (drawing) { const d = drawing; drawing = null; save(); remember(d); }
     };
     // Undo and Redo: a stroke drawn, or the strokes one eraser drag rubbed out
     function remember(d) {
@@ -2040,7 +2373,8 @@
     for (let t = 0; t < 150 && !w.__report; t++) await new Promise(r => setTimeout(r, 100));
     const pages = [...d.querySelectorAll('#pages > .page, .page')].filter((x, i, a) => a.indexOf(x) === i);
     if (!pages.length) { fr.remove(); throw new Error('no pages'); }
-    const css = [...d.querySelectorAll('style')].map(x => x.outerHTML).join('');
+    // its style blocks and the shared style file it links (lessons/styles/; the frame below has <base href> = the sheet)
+    const css = [...d.querySelectorAll('style, link[data-shared-style]')].map(x => x.outerHTML).join('');
     const base = new URL(src, location.href).href, lvl = d.body.dataset.level || '';
     // the sheet's own <body> class and style (e.g. "fillg g2"): its CSS sizes the pictures and answer boxes by them, so a
     // page shown without them lays out differently from the sheet (pictures spilled out of their problem)
@@ -2644,6 +2978,7 @@
       tl = T && T.cfg && cfgText(T.cfg) ? 'Settings: ' + cfgText(T.cfg) : '';      // the label already names the tool
       txt = T && T.q ? 'Opened for: ' + T.q.label + (T.q.text ? ' · ' + T.q.text : '') : '';
     } else if (s === 'slide') lab = w.label;
+    else if (fb.part) { lab = fb.part; txt = 'Ideas, bugs, or anything about this part of the lesson player.'; }
     else { lab = 'The site and the lesson player overall'; txt = 'Ideas, bugs, or anything that is not about one problem or tool.'; }
     $('fbOnLabel').textContent = lab; $('fbOnText').textContent = txt; $('fbOnTool').textContent = tl;
     $('fbOnSent').textContent = s === 'tool' && T ? 'Sent with your note: this tool' + (T.cfg ? ', its settings' : '') + (T.state ? ', what it shows now' : '') +
@@ -2656,7 +2991,7 @@
   // opt: { type: 'problem' | 'tool' | 'slide' | 'general', problem: { key, label, text }, tool: { k, cfg, q, state }, title, planned }
   function openFb(opt) {
     opt = opt && typeof opt === 'object' && !(opt instanceof Event) ? opt : {};
-    fbVerLoad(); fb = { where: where(), planned: !!opt.planned, title: opt.title || '' };
+    fbVerLoad(); fb = { where: where(), planned: !!opt.planned, title: opt.title || '', part: opt.part || '' };   // part: a panel's name (panelfb.js)
     const ot = opt.tool ? { tool: opt.tool, title: opt.title } : openTool();
     fb.tool = ot ? ot.tool : null; if (!opt.tool && ot) fb.title = ot.title;
     fb.prob = opt.problem || (opt.tool && opt.tool.q) || currentProblem();
@@ -2665,8 +3000,9 @@
     document.querySelectorAll('#fbScope button').forEach(b => {
       const s = b.dataset.s; b.hidden = (s === 'problem' && !fb.prob) || (s === 'tool' && !fb.tool);
       if (s === 'slide') b.textContent = sheet ? 'This page' : 'This slide';
+      if (s === 'general') b.textContent = fb.part || 'General';
     });
-    let type = opt.type || (opt.tool ? 'tool' : fb.prob ? 'problem' : 'slide');
+    let type = opt.type || (opt.part ? 'general' : opt.tool ? 'tool' : fb.prob ? 'problem' : 'slide');
     if ((type === 'tool' && !fb.tool) || (type === 'problem' && !fb.prob)) type = 'slide';
     fbScope(type, type === 'tool' && fb.planned ? ['Need a feature'] : []);
     $('fbNameRow').style.display = trkAuth().teacher ? 'none' : '';
@@ -2687,7 +3023,7 @@
     const Tl = s === 'tool' ? fb.tool : null;
     const ctx = [P ? 'Problem: ' + P.label + (P.key ? ' [' + P.key + ']' : '') + (P.text ? ' · ' + P.text : '') : '',
       Tl ? 'Tool: ' + Tl.k + (fb.planned ? ' (planned)' : '') + (Tl.cfg ? ' · ' + JSON.stringify(Tl.cfg) : '') + (Tl.state ? ' · now ' + JSON.stringify(Tl.state) : '') : '',
-      s === 'general' ? 'General feedback (the site / player)' : ''].filter(Boolean).join('\n');
+      s === 'general' ? (fb.part ? 'Part: ' + fb.part : 'General feedback (the site / player)') : ''].filter(Boolean).join('\n');
     const item = Object.assign({ type: s, lesson: L.id || location.pathname, grade: L.grade || null, title: L.title || null,
       kind: tags.join(', ') || 'Other', note: (note || '(no note)') + (ctx ? '\n\n' + ctx : ''),
       name: T ? (T.name || T.email || '') : $('fbName').value.trim(), teacher: T ? (T.name || T.email || null) : null, teacherId: T ? (T.id || null) : null,
@@ -2870,6 +3206,8 @@
   if (PLAYER_DIR && !window.AwsajShort) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'short.js'; document.body.appendChild(sc); }
   // the station timer (stationtimer.js, Tim 5 Dec): the same rotation timer as the Stations page, a chip in the top bar
   if (PLAYER_DIR && !window.AwsajStationTimer) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stationtimer.js'; document.body.appendChild(sc); }
+  // a Feedback button on every panel that has none (panelfb.js, Tim 14 Dec: feedback everywhere)
+  if (PLAYER_DIR && !window.AwsajPanelFb) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'panelfb.js'; document.body.appendChild(sc); }
   // the simple toolbar (simplebar.js, Tim 4 Dec, Simplify item 3): 7 big buttons + More, over either layout's bar
   if (PLAYER_DIR && !window.AwsajBar) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'simplebar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'simplebar.js'; document.body.appendChild(sc); }

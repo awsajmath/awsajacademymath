@@ -446,6 +446,7 @@ def page(i, g):
 <p class="foot mono">Awsaj Academy Math · Guide {n} of {len(G)} · {DATE}</p>
 </main>
 <script src="../../lessons/player/fullscreen-link.js" defer></script>
+<script src="../../lessons/player/sitefb.js" defer></script>
 </body></html>"""
 
 def index():
@@ -462,6 +463,7 @@ def index():
 <ol class="cards">{cards}</ol>
 </main>
 <script src="../../lessons/player/fullscreen-link.js" defer></script>
+<script src="../../lessons/player/sitefb.js" defer></script>
 </body></html>"""
 
 for i, g in enumerate(G):

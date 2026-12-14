@@ -44,6 +44,7 @@ PAGE = '''<!doctype html>
 <script src="{up}../../home/wsprev.js"></script>
 <script src="{up}../player/progress_api.js"></script>
 <script src="{up}pathway.js"></script>
+<script src="{up}../player/sitefb.js" defer></script>
 </body>
 </html>
 '''
