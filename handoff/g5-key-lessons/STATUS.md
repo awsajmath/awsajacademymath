@@ -13,20 +13,26 @@ Three key lessons for struggling learners, built like the area model division le
 - Rebuild everything with `bash lessons/_kit/g6_key_build.sh` from lessons/_kit
 - Checks: students_say 0 faults, tier23 0 faults, check_guide3 0 failures, check_layout 0 FAIL
 
-## Waits for PR 66 (pacing lock) to merge
+## In the calendar (14 Dec, branch claude/project-thread-55k2sr)
 
-Tim picked option A on 13 Dec: each lesson goes right after the lesson it builds on.
+PR 66 merged, so the three lessons now have their option A slots (Tim, 13 Dec):
 
-- Ratios: after "Multiplication as scaling" (G5 W14/W15)
-- Percents: after "Fractions as division" (G5 W17)
-- Equations: after "1-step function machines" (G5 W29)
+- Ratios: after "Multiplication as scaling" (Standard W14; Priority and Essential W15). Units tab: it joins that
+  lesson's unit, "Awsaj supplement lessons" (Number & Operations: Fractions), which is right: the lesson it builds on lives there.
+- Percents: after "Fractions as division" (W17, all three pacings, before the domain exam)
+- Equations: after "1-step function machines" (W29, all three pacings)
 
-Steps after PR 66 merges:
+Done, in order:
 
-1. Pull main, then `python3 lessons/_kit/patch_site_g6_key.py --dry` and check the result. The ratio lesson's unit currently lands in "Awsaj supplement lessons": check that is right.
-2. Run it without --dry.
-3. Fill where_we_are (slide 4 Before / Next) for the three lessons.
-4. Run patch_site_lessons.py for the READY links.
-5. Re-run the warm-up papers so fluency_week matches the slotted week.
-6. Run build_lesson_res.js (local server on port 8811) for the Resources page.
-7. Add the lessons to home/sequence.json if that file lists them.
+1. `python3 lessons/_kit/patch_site_g6_key.py` (pacing, Units tab, CCSS map in index.html; pacing.json; schedule.json)
+2. `python3 lessons/_kit/patch_site_lessons.py index.html lessons/index.json` (READY links on the new rows)
+3. `NODE_PATH=$(npm root -g) node home/build_sequence.js` (home/sequence.json; the intervention file changed only its date, so it was left out)
+4. `python3 -I lessons/_kit/where_we_are.py --refresh` on the 3 lessons and their 6 neighbours (Last / Next cards)
+5. Warm-up and homework papers: the 3 lessons are not prereq.json steps, so the warm-up builder used week 20 for them.
+   Added them to WEEK_EXTRA in lessons/_kit/warmup/catalog.py (14, 17, 29) and re-rendered
+   (`WARMUP_OUT=/tmp/x python3 -m warmup.render <slugs>`, then `land_papers.py --dir /tmp/x --only <slugs>`).
+   The two area model division lessons (PR 73) had the same week 20 problem: added them too (G4 W7, G5 W4) and re-rendered.
+6. `node lessons/_kit/build_lesson_res.js 8811` (lessons/player/res for the 3 lessons; no other file changed)
+
+Left for later: the ratio and percent lessons' IXL links (Resources) are a weak G4 match and an IXL search;
+an IXL_PIN entry in index.html with Grade 6 skills would be better.
