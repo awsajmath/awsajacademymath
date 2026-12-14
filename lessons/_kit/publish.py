@@ -190,6 +190,8 @@ def check():
     print(f"cloudflare: {len(files)} of {c['files']} files, largest under 25 MiB: {'OK' if r else 'OVER'}"); ok &= r
     r = total <= g['bytes'] and big[1] <= g['file_bytes']
     print(f"github pages: {total / 1e9:.3f} of 1.000 GB: {'OK' if r else 'OVER'}"); ok &= r
+    if r and total > 900_000_000:   # Tim, 14 Dec: compress the Guide notes in lesson pages once the site passes 900 MB
+        print('WARNING: over 900 MB. Time for the size plan option 3 (Guide notes compressed): handoff/SITE_SIZE_OPTION3.md')
     stale = share_styles(write=False)
     r = not stale
     print(f"{STYLE_DIR}: {'up to date' if r else 'OUT OF DATE (' + str(len(stale)) + ', e.g. ' + stale[0] + '): run publish.py --write and commit'}")
