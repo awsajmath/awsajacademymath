@@ -1,9 +1,9 @@
 {
  "slug": "g2-hours-and-minutes-use-durations",
  "scripts": {
-  "572f9a1100": "9 groups of 2 / is *double* 9. | 9 + 9 = 18. / 9 × 2 = [18].",
+  "572f9a1100": "*Multiply* is equal groups. / 9 groups of 2 / is double 9. | 9 + 9 = 18. / 9 × 2 = [18].",
   "039bc381b6": "The hour hand / goes around *twice* / in 1 day. | 12 + 12 = 24. / 1 day is [24] hours.",
-  "c126349bce": "6 + 7 = 13. / I *exchange*. | 5 + 3 + 1 = 9. / 56 + 37 = [93].",
+  "c126349bce": "13 ones is / 1 ten and 3 ones. / I *exchange*. | 6 + 7 = 13. / 5 + 3 + 1 = 9. / 56 + 37 = [93].",
   "de0a99525c": "I compare in / the *same unit*. / 1 kg is 1,000 g. | 2 kg is 2,000 g. / [2 kg] is heavier.",
   "0ed91ae42a": "I count on in *5s* / to the o'clock. | 45 to 60 / is [15] minutes.",
   "883603e743": "The minute hand / goes around *once*. | 1 hour is / [60] minutes.",
@@ -25,7 +25,7 @@
   "df9a67c303": "I *count on* / from the start time. | 12:00 + 40 minutes / = [12:40]. / I circle [b].",
   "ef8c1e77db": "I stop at / the *o'clock*. | 10 minutes to 11:00. / 25 more is [11:25].",
   "8972f5e396": "I *count back* / for the start time. | 10:50 − 30 minutes / = [10:20].",
-  "b136443afb": "60 minutes / make *1 hour*. | 90 = 60 + 30. / 1 hour 30 after 3:00 / is [4:30]. I circle [Yes].",
+  "b136443afb": "60 minutes / make *1 hour*. | 90 = 60 + 30. / 3:00 + 1 hour 30 / = 4:30. Omar is right: [yes].",
   "c8a75cb391": "I *count on* / from the start time. | 3:10 + 20 minutes / = [3:30]. / The long hand is on [6].",
   "97420832e0": "I stop at / the *o'clock*. | 10 minutes to 11:00. / 25 more is [11:25]."
  }

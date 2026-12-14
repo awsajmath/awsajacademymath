@@ -8,8 +8,8 @@
   "33ac8ed029": "Each step adds / *1 ten*. | 50, 60, [70].",
   "d9528ea013": "10 groups of 10 / make *100*. | 100 ÷ 10 = [10].",
   "373efb8341": "I count the *intervals*, / the spaces, not the marks. | There are [4] intervals.",
-  "813c1c3f0f": "I count the *intervals*, / then divide. | 40 ÷ 4 = [10]. / Each interval is worth [10].",
-  "1477c14482": "0 to 20, / *10 intervals*. | 20 ÷ 10 = [2] each. / [2], [4], [6] to [18].",
+  "813c1c3f0f": "I read the start / and the end. / I count the *intervals*. | 40 ÷ 4 = [10]. / Each interval is worth [10].",
+  "1477c14482": "Start 0, end 20. / *10 intervals*. | 20 ÷ 10 = [2]. / Each interval is worth [2]. / Count up: [2], [4], [6] to [18].",
   "ba81b7783d": "Start 20, end 40. / 40 − 20 = 20. / *4 intervals*. | 20 ÷ 4 = [5] each. / [25], [30], [35].",
   "eb9dcc5db3": "The arrow is *halfway* / between 60 and 70. | Half of 10 is [5]. / 60 + 5 = [65].",
   "283de56c09": "4 intervals share 40. / Each *interval* is worth 10. | [10], [20], [30].",
@@ -23,9 +23,9 @@
   "59d2cf0fba": "*5 intervals* / share 50. | 50 ÷ 5 = [10]. / Each interval is worth [10].",
   "b65b1dd3a9": "Each *interval* is worth 10. | [20], [60], [90].",
   "8ef0e6188f": "70 − 60 = 10. / 10 intervals, / each *worth 1*. | [63], [66], [69].",
-  "cb80f62303": "Each *interval* is worth 5. | 10 is the [2nd] mark. / 35 is the [7th] mark. / 45 is the [9th] mark.",
+  "cb80f62303": "50 ÷ 10 = 5. / Each *interval* is worth 5. | 10 is the [2nd] mark. / 35 is the [7th] mark. / 45 is the [9th] mark.",
   "016e521f6e": "Each arrow is *halfway* / between 2 marks. | About [15], / about [45], / about [85].",
-  "8ccc1221ad": "Which ten is *closer*? | 27 is closer to [30]. / 48 is just before [50]. / 79 is just before [80].",
+  "8ccc1221ad": "I find the 2 tens. / Which ten is it *closer* to? | 27 is closer to [30]. / 48 is just before [50]. / 79 is just before [80].",
   "6357857ee2": "75 is not on a mark, / so I *estimate*. | 75 is [halfway] / between 70 and 80.",
   "117cb9a384": "Each *interval* is worth 10. | 30 is the [3rd] mark. / 80 is the [8th] mark."
  }

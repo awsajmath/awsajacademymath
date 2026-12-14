@@ -1,7 +1,7 @@
 {
  "slug": "g4-thousandths-as-decimals",
  "scripts": {
-  "b850bbeba5": "9 *groups* of 6. / 10 sixes are 60. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "b850bbeba5": "9 × 6 is / 9 *groups* of 6. / 10 sixes are 60. | 60 − 6 = [54]. / 9 × 6 = [54].",
   "5cd124497f": "10 hundredths make *1 tenth*. / 47 hundredths is / 4 tenths, 7 hundredths. | 47 hundredths / = [0.47].",
   "9e7e8c3186": "1 *fourth* is 1 of / 4 equal parts. | 20 ÷ 4 = [5]. / 1 fourth of 20 is [5].",
   "99428633ad": "10 ones make 1 ten. / I *exchange*. | 4 + 8 = 12. / 624 + 758 = [1,382].",
@@ -18,12 +18,12 @@
   "c5fd922cf9": "0 hundredths is a / *placeholder zero*. | Tiny is [not right]. / The number is [3.501].",
   "0fc4a788d9": "*One digit* / for each column. | 2 tenths, 1 hundredth, / 6 thousandths / is [0.216].",
   "5a059be4a9": "The *third place* / after the point / is thousandths. | 1 thousandth / is [0.001]. / I circle [c].",
-  "d88a6770d2": "I use *columns*. / 0 holds an empty place. | 0.5 + 0.06 + 0.008 = [0.568]. / 0.004 + 0.3 = [0.304].",
-  "57c2ee6d0c": "Each step is / *1 thousandth*. | A is [2] steps on. / B is [5] steps on. / C is [8] steps on.",
+  "d88a6770d2": "Each part goes / in its *column*. / 0 holds an empty place. | 0.5 + 0.06 + 0.008 / = [0.568]. / 0.004 + 0.3 = [0.304].",
+  "57c2ee6d0c": "0.53 = 0.530. / Each step is / *1 thousandth*. | A is [2] steps on. / B is [5] steps on. / C is [8] steps on.",
   "cb3af1045b": "The digit's *place* / gives its value. | 0.009: [true]. / 0.05 is 5 hundredths, so [false]. / 0.47 = 0.470: [true].",
   "0c3e43b50f": "*One digit* / in each column. | 6 tenths, 2 hundredths, / 5 thousandths / is [0.625].",
   "1eabf90b11": "0 hundredths is a / *placeholder zero*. | 2 ones, 4 tenths, / 0 hundredths, 2 thousandths / is [2.402].",
-  "bc8aaca69b": "*0* fills a gap. | 2 + 7 hundredths + 1 thousandth / = [2.071]. / 2 tenths + 7 thousandths = [0.207].",
+  "bc8aaca69b": "Each part goes / in its column. / A *0* holds an empty place. | 2 + 7 hundredths + 1 thousandth / = [2.071]. / The other is [0.207].",
   "64f2b7489f": "Each digit times / its *place value*. | 6 × 1 hundredth. / 2 × 1 thousandth. / [Seven and 462 thousandths].",
   "dcb2be15dc": "1 tenth = *100 thousandths*. | 0.5 + 0.004 = [0.504]. / 0.4 + 0.104 = [0.504]. / [Both] are right."
  }

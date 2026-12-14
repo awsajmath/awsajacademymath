@@ -1,7 +1,7 @@
 {
  "slug": "g2-compare-numbers-to-1000",
  "scripts": {
-  "7fc49ccd51": "I add the *tens*. / The ones stay. | 4 tens + 3 tens / = 7 tens. / 45 + 30 = [75].",
+  "7fc49ccd51": "I add *tens* to tens. / The ones stay. | 4 tens + 3 tens / = 7 tens. / 45 + 30 = [75].",
   "76581152c3": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 3 × 5 = [15].",
   "a7ec3610b0": "50 and 50 / *make 100*. | 150 + 50 = [200].",
   "9ecffe64bf": "*10 more*: / the tens digit / goes up by 1. | 4 tens become 5 tens. / 10 more than 46 / is [56].",
@@ -24,7 +24,7 @@
   "f384ace771": "I compare / the *hundreds* first. | 2 hundreds is more / than 1 hundred. / [A], 203 is greater.",
   "5d84c0ddf2": "I compare / the *hundreds* first. / Then tens, then ones. | [634], [715] and [66] / are less than 718.",
   "e0f58ba537": "I put the *parts* together. / 300 + 90 + 2 is 392. | 392 [=] 392.",
-  "0235058c93": "I compare / the *hundreds* first. | 8 hundreds is most. / 4 tens is more than 3 tens. / [849] is the greatest.",
+  "0235058c93": "I compare / the *hundreds* first. / Same? Then the *tens*. | 8 hundreds is most. / 4 tens is more than 3 tens. / [849] is the greatest.",
   "e47b37926e": "I compare / the *hundreds* first. | 2 hundreds is more / than 1 hundred. / Film [A] is longer.",
   "e53a072bde": "Same hundreds, / so I compare the *tens*. / The tens must be *less than 2*. | The digit is / [0] or [1]."
  }

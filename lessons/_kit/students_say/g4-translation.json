@@ -1,8 +1,8 @@
 {
  "slug": "g4-translation",
  "scripts": {
-  "df61ed2207": "7 *groups* of 8. / 5 eights and 2 eights. | 40 + 16 = [56]. / 7 × 8 = [56].",
-  "8f1a251bf2": "*Perimeter* is the distance around. / 6 equal sides. | 6 × 4 = [24]. / The perimeter is [24] cm.",
+  "df61ed2207": "7 × 8 is / 7 *groups* of 8. / 5 eights and 2 eights. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "8f1a251bf2": "*Perimeter* is the distance around. / 6 equal sides of 4 cm. | 6 × 4 = [24]. / The perimeter is [24] cm.",
   "e2f6efda14": "The last digit / is in the *hundredths*. | 0.35 is / [35 hundredths].",
   "e0230e7b7d": "10 ones make 1 ten. / 10 tens make 1 hundred. / I *exchange* twice. | 456 + 378 = [834].",
   "e003a4b00b": "I count the *jumps*, / not the dots. | B is [5] squares / from A.",

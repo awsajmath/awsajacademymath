@@ -1,7 +1,7 @@
 {
  "slug": "g3-order-numbers-to-10000",
  "scripts": {
-  "443113e05f": "I *exchange* 1 ten. | 12 − 8 = [4]. / 6 − 3 = [3]. / 72 − 38 = [34].",
+  "443113e05f": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | Ones: 12 − 8 = [4]. / Tens: 6 − 3 = [3]. / 72 − 38 = [34].",
   "8dc2599f33": "46 is between 40 and 50. / It is *closer* to 50. | 6 ones: round up. / 46 rounds to [50].",
   "d222ad9db6": "*100 more* changes / the hundreds digit. | 4 hundreds become 5 hundreds. / 100 more than 450 / is [550].",
   "8e1854747a": "I start with / the *greatest* coin / and count on. | 50, 60, 70, 75. / The total is [75] dh.",
@@ -25,6 +25,6 @@
   "289b1fd15c": "Same thousands, / then the *hundreds*, / then the tens decide. | 7 tens is the least. / [6,175] is the least.",
   "396bc1fa02": "I check / *each pair*. | 3,190 is greater / than 3,109. / It is [False].",
   "08c7711117": "*Lightest* means / the least number. / Same thousands? Hundreds. | [1,025] g, [1,250] g, / [1,520] g.",
-  "8e2f34dd10": "*0* cannot go / in the thousands. | 2 goes first, then 0, 6, 9. / The least is [2,069]."
+  "8e2f34dd10": "*0* cannot go / in the thousands. / Then the least digits. | 2 goes first, then 0, 6, 9. / The least is [2,069]."
  }
 }

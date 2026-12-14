@@ -9,7 +9,7 @@
   "309b19a6b4": "3 × 5 is / 3 *groups of 5*. | 5, 10, 15. / 3 × 5 = [15].",
   "81fa57d50f": "A rod is *1 ten*. / 4 rods are 4 tens. | 10, 20, 30, 40. / 4 × 10 = [40].",
   "3ce63ffdf3": "*10 is double 5*. / 2 fives make 1 ten. | 4 × 5 = [20]. / 2 × 10 = [20].",
-  "a92ea25e2f": "2 fives make *1 ten*. / 6 fives make 3 tens. | 6 × 5 = [30]. / 3 × 10 = [30].",
+  "a92ea25e2f": "2 fives make *1 ten*. / So 6 fives / make 3 tens. | 6 × 5 = [30]. / 3 × 10 = [30].",
   "a70aa08b12": "*Multiples of 10* / are also multiples of 5. | 5s: [20], [25], [30]. / 10s: [40], [50], [60]. / Both: [10], [20], [30].",
   "cf217021c0": "Ends in 0: / *both* tables. / Ends in 5: 5s only. | 35: [5s only]. / 80: [both]. / 65: [5s only].",
   "6cdf0742d6": "4 fives make / *2 tens*. | 2 × 10 = [20]. / 4 × 5 = [20].",
@@ -24,6 +24,6 @@
   "0002d47024": "*Multiples of 10* / end in 0. | The answers are / [20], [40] and [60].",
   "befd5093c8": "2 fives make *1 ten*. | [1] × 10 = 2 × 5. / 5 × 10 = [10] × 5.",
   "658d6933c5": "Only *multiples of 10* / are in both. | 40 ends in 0. / I circle [b) 40].",
-  "6b4020b290": "*10s* end in 0. | 7 × 10 = 70: [true]. / Both are 50: [true]. / 35 ends in 5: [false]."
+  "6b4020b290": "I *check* each fact. / 10s end in 0. | 7 × 10 = 70: [true]. / Both are 50: [true]. / 35 ends in 5: [false]."
  }
 }

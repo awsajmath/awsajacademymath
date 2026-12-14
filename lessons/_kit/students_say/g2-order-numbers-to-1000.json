@@ -1,7 +1,7 @@
 {
  "slug": "g2-order-numbers-to-1000",
  "scripts": {
-  "05e710b3d8": "7 and 3 *make 10*. / 8 is 3 and 5. | 10 + 5 = [15]. / 7 + 8 = [15].",
+  "05e710b3d8": "7 needs 3 / to *make 10*. / 8 is 3 and 5. | 7 + 3 = 10. / 10 + 5 = [15].",
   "dbca5e4d3b": "4 × 5 is / *4 equal groups* of 5. | 5, 10, 15, 20. / 4 × 5 = [20].",
   "1cf9ec08f2": "I count *each side* once. | A hexagon has [6] sides.",
   "1cee2c46dd": "Adding tens / changes only the *tens*. | 45, [55], [65], [75]. / 45 + 30 = [75].",

@@ -1,14 +1,14 @@
 {
  "slug": "k-compare-volume",
  "scripts": {
-  "ec690cc8f1": "I start at 3. / I *count on* 3. | 3 + 3 = [6].",
-  "9bf0b534aa": "Near the top / is *nearly full*. | The glass is / [nearly full].",
+  "ec690cc8f1": "*Add* makes it more. / I count on from 3. | 3 + 3 = [6].",
+  "9bf0b534aa": "Near the top, / not at the top, / is *nearly full*. | The glass is / [nearly full].",
   "db5bbf5735": "I touch each cube *once*. | The ball balances / [6] cubes.",
   "2f660fbdfa": "The *difference* / is how many more. | 9 is [3] more / than 6.",
   "32395878ad": "Water to the top / is *full*. | The glass is [full].",
   "fb6c67aa64": "A little water / is *nearly empty*. | The glass is / [nearly empty].",
   "d02f8082a0": "7 comes *after* 4. | [7] is bigger / than 4.",
-  "8e60c604b2": "Same glasses: / *higher* water is more. | Glass A has [more] / water than glass B.",
+  "8e60c604b2": "Same glasses: / *higher* water is more. / Volume is the amount inside. | Glass A has [more] / water than glass B.",
   "5b6ab5588e": "Same glasses: / *higher* water is more. | Glass A has [more] / water than glass B.",
   "dfc2256adc": "*Lower* water is less. | Glass A has [less] / water than glass B.",
   "c55915e67e": "*Half full* is / halfway up. | Glass [B] / is half full.",

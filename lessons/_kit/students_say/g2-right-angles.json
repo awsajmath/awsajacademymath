@@ -3,8 +3,8 @@
  "scripts": {
   "dfed91ee14": "*Multiply* is equal groups. / 6 groups of 5. | 5, 10, 15, 20, 25, 30. / 6 × 5 = [30].",
   "12d3e380fd": "The arrow faces N. / I make a *quarter turn* / the way clock hands go. | Now it faces [E].",
-  "a720ca8860": "*Ones from ones*, / tens from tens. | 4 − 3 = [1]. / 5 − 2 = [3]. / It is [31].",
-  "2972046f83": "*Ones to ones*, / tens to tens. | 6 + 2 = [8]. / 3 + 4 = [7]. / It is [78].",
+  "a720ca8860": "I subtract *ones from ones*, / tens from tens. | 4 − 3 = [1]. / 5 − 2 = [3]. / 54 − 23 = [31].",
+  "2972046f83": "I add *ones to ones*, / tens to tens. | 6 + 2 = [8]. / 3 + 4 = [7]. / 36 + 42 = [78].",
   "22f7aed892": "I make a *quarter turn* / 4 times. | 4 quarter turns / make a [full] turn.",
   "b5803cf8ac": "I touch / each *corner* / and count. | A rectangle has / [4] corners.",
   "bc100e1070": "I make a *quarter turn*, / then 1 more. | 2 quarter turns / make a [half] turn.",
@@ -23,7 +23,7 @@
   "5c7f074659": "A turned right angle / is *still* a right angle. | [A] and [C] / are right angles.",
   "d72282a78a": "I test / *each corner*. | This triangle has / [1] right angle.",
   "a48cb058bc": "A *right angle* / is a quarter turn. | [True]. [True]. / [False]: a turned one / is still a right angle.",
-  "1e60dbf771": "I add the *right angles*. | A quarter turn is [1]. / A half turn is [2]. / [3] in all.",
+  "1e60dbf771": "A *quarter turn* is 1 right angle. / A half turn is 2. | 1 + 2 = [3]. / Sam turned [3] right angles.",
   "48e60110ce": "A *right angle* / is a quarter turn. | The checker [fits]. / I circle [Yes]."
  }
 }

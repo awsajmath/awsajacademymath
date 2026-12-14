@@ -1,14 +1,14 @@
 {
  "slug": "g1-block-diagrams",
  "scripts": {
-  "94d17b0977": "7 is 2 and 5. / 8 and 2 *make 10*. | 8 + 7 = [15].",
+  "94d17b0977": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
   "9283697b18": "A gate is *5*. / Count in 5s, / then count on. | 5, 10, [11]. / There are [11] tally marks.",
-  "79f28cafbe": "5 is 2 and 3. / Take 2 to *get to 10*. | 12 − 5 = [7].",
+  "79f28cafbe": "5 is 2 and 3. / Take 2 to get / *back to 10*. | 12 − 2 = 10. / 10 − 3 = [7].",
   "f8ae614752": "*Double* means / the same number again. | 4 + 4 = [8]. / Double 4 is [8].",
   "ce554e668c": "Each block is *1*. | There are [6] blocks.",
   "7b93929eb5": "The *tallest* tower / has the most blocks. | [B] is the tallest.",
   "a0f8c05b24": "I *count on* / from 7 to 9. | 8, 9. / 9 − 7 = [2].",
-  "f30b09acbd": "Each block is 1. / Read across to the *scale*. | The tallest column / shows [the most].",
+  "f30b09acbd": "Each block is *1*. / Go to the top. / Read across to the *scale*. | The tallest column / shows [the most].",
   "23b82218ff": "Go to the top. / Read across / to the *scale*. | [7] children / chose strawberry.",
   "30e84f14fa": "The *gap* between the tops / is the difference. | 9 − 7 = [2]. / [2] more chose chocolate.",
   "db98147df7": "No blocks shaded / means *0*. | [Lemon] has 0 blocks. / 0 children chose lemon.",

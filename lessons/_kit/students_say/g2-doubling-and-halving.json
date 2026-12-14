@@ -1,7 +1,7 @@
 {
  "slug": "g2-doubling-and-halving",
  "scripts": {
-  "0987c370d3": "9 and 1 *make 10*. / 6 is 1 and 5. | 10 + 5 = [15]. / 9 + 6 = [15].",
+  "0987c370d3": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
   "33711c325a": "A rod is *1 ten*. / Count tens, then ones. | 5 tens and 6 ones / is [56].",
   "38e9d6d20a": "I count on / from the *greatest* coin. | 10, 20, 25, 26. / That is [26] dirhams.",
   "6301899937": "The long hand on 6 / means *half past*. | It is half past [7].",
@@ -9,9 +9,9 @@
   "50a00bf1fe": "I add 6 / to *itself*. | 6 + 6 = [12].",
   "8138ec4154": "*Equal* means / the same amount. | 4 and 3 are [not equal]. / I say [No].",
   "2cb1c99829": "*Double* is the same again. / *Half* is 2 equal parts. | Double 3 is 6. / Half of 6 is [3].",
-  "cd798aded6": "*Double* is the same again. | 4 + 4 = [8]. / 4 × 2 = [8]. / Double 4 is [8].",
+  "cd798aded6": "*Double* is the same again. / 4 and 4 more. | 4 + 4 = [8]. / 4 × 2 = [8]. / Double 4 is [8].",
   "07987fd1d0": "*Half* is 2 equal parts. / 8 shared into 2. | 8 ÷ 2 = [4]. / Half of 8 is [4].",
-  "a2f55b98e8": "*Double* is the same again. | 6 + 6 = [12]. / 6 × 2 = [12]. / Double 6 is [12].",
+  "a2f55b98e8": "*Double* is the same again. / 6 and 6 more. | 6 + 6 = [12]. / 6 × 2 = [12]. / Double 6 is [12].",
   "af869bc882": "*Half* is 2 equal parts. / Halving *undoes* doubling. | 12 ÷ 2 = [6]. / So double 6 = [12].",
   "cb2628c763": "40 is 4 *tens*. / Double 4 = 8. | Double 4 tens / is [8] tens. / Double 40 = [80].",
   "c1676b867b": "*Doubling* is the same again. / It is not add 2. | 3 and 3 more is 6. / [A] shows doubling.",

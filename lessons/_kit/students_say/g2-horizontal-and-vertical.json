@@ -1,9 +1,9 @@
 {
  "slug": "g2-horizontal-and-vertical",
  "scripts": {
-  "2984b3408c": "6 × 4 is / *double* 3 × 4. | 3 × 4 = 12. / 12 + 12 = [24].",
+  "2984b3408c": "*Multiply* is equal groups. / 6 groups of 4. | 3 × 4 = 12. / Double 12 is 24. / 6 × 4 = [24].",
   "4825ef3f37": "The long hand / moves in *5s*. | 2 to 9 is 7 jumps. / 7 jumps of 5 / is [35] minutes.",
-  "89edeeafa5": "Ones with *ones*. / Tens with *tens*. | 4 + 5 = 9. / 30 + 20 = 50. / So it is [59].",
+  "89edeeafa5": "Ones with *ones*. / Tens with *tens*. | 4 + 5 = 9. / 30 + 20 = 50. / 34 + 25 = [59].",
   "2c0eeeaca5": "A *corner* is where / 2 sides meet. | 4 sides, / so [4] corners.",
   "18d3a829f3": "A *right angle* / is a square corner. | The corner fits. / It is a right angle: / [yes].",
   "a1bc683d5f": "An *acute* angle / is less than / a right angle. | [B] is acute.",

@@ -1,7 +1,7 @@
 {
  "slug": "g2-count-in-50s",
  "scripts": {
-  "8853b39f61": "I take 1 from 6 / to *make 10*. | 10 + 5 = [15], / so 6 + 9 = [15].",
+  "8853b39f61": "9 needs 1 / to *make 10*. / 6 is 5 and 1. | 9 + 1 = 10. / 10 + 5 = [15]. / 6 + 9 = [15].",
   "b16204e9ea": "The long hand is on 6. / That is *half past*. | It is half past [4].",
   "50af80c2d5": "*0 holds* / the tens place. | 3 hundreds, 0 tens, / 7 ones is [307].",
   "d4fa697e01": "10 tens make / *1 hundred*. | 10 more than 295 / is [305].",
@@ -25,10 +25,10 @@
   "aa197bfa2f": "*Take away 50* / each time. | [650], 600, 550, [500], / 450, [400], [350], 300.",
   "9cebb5ce5a": "In 50s we say / numbers ending in *50* or *00*. | We say [750], [350], / [800] and [950].",
   "9f322de8c2": "2 coins *make 100*. / 10 coins make 500. | 500 + 50 = [550]. / There are [550] dirhams.",
-  "ad279baeaa": "*50 less*: take away 50. / *50 more*: add 50. | 200 − 50 = [150]. / 950 + 50 = [1,000].",
+  "ad279baeaa": "*50 less* means take away 50. / *50 more* means add 50. | 50 less than 200 / is [150]. / 50 more than 950 is [1,000].",
   "c7bc218454": "2 fifties *make 100*. / 900 and 100 / make 1,000. | Tiny is [not right]. / After 950 / comes [1,000].",
   "f38db372a3": "Each *step* is 50. | 500, 550, 600, 650, [700]. / The next arrow / points to [850].",
-  "dc5b2e858d": "I jump *50* each time. | 150 + 50 = [200]. / 350 + 50 = [400]. / 600 − 50 = [550].",
+  "dc5b2e858d": "*50 more* means add 50. / *50 less* means take away 50. | 150 + 50 = [200]. / 350 + 50 = [400]. / 600 − 50 = [550].",
   "033af88f2b": "5 tens and 5 tens / make *10 tens*. | 50 + 50 = [100]."
  }
 }

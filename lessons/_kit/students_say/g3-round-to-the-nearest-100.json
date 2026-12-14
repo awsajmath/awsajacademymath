@@ -22,12 +22,12 @@
   "6b6edcfa7d": "750 is *halfway*. / Halfway goes / to the next hundred. | 750 rounds to [800].",
   "2da7eafe0d": "713 is between / 700 and 800. / It is *closer* to 700. | 713 rounds to [700].",
   "7fbb68210e": "44 is *closer* to 0. / 250 is halfway. | 44 rounds to [0]. / 250 rounds to [300].",
-  "029a365b80": "The *tens digit* decides. | 432 rounds to [400]. / 167 rounds to [200]. / 819 rounds to [800].",
-  "dedbc8a6ed": "95 is *closer* to 100. / 450 is halfway. | 95 rounds to [100]. / 450 rounds to [500]. / 909 rounds to [900].",
+  "029a365b80": "The *tens digit* decides. / 0 to 4 back, / 5 to 9 on. | 432 rounds to [400]. / 167 rounds to [200]. / 819 rounds to [800].",
+  "dedbc8a6ed": "95 is between 0 and 100. / 450 is *halfway*. | 95 rounds to [100]. / 450 rounds to [500]. / 909 rounds to [900].",
   "49d669ee6d": "6 tens and 3 ones / is 63. / 63 is *after halfway*. | The number is [63]. / 63 rounds to [100].",
   "27ca4d8a61": "350 to 449 / round to *400*. / 450 goes to 500. | The smallest is [350]. / The greatest is [449].",
   "fcd302f40f": "*0 is a multiple* of 100. / 40 is closer to 0. | 40 rounds to [0]. / Omar is [not right].",
   "dccaaaac18": "How much longer / is the *difference*. / I count on from 48. | 48 to 50 is 2. / 50 to 76 is 26. / The desk is [28] cm longer.",
-  "8aa135d1a9": "Longer means the *difference*. | 48 to 50 is 2. / 50 to 76 is 26. / The desk is [28] cm longer."
+  "8aa135d1a9": "How much longer / is the *difference*. / I count on from 48. | 48 to 50 is 2. / 50 to 76 is 26. / The desk is [28] cm longer."
  }
 }

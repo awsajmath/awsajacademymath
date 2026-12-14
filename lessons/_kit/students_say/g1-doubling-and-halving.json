@@ -1,15 +1,15 @@
 {
  "slug": "g1-doubling-and-halving",
  "scripts": {
-  "54fb15c097": "5 is 1 and 4. / 9 + 1 *makes 10*. | 10 + 4 = [14].",
+  "54fb15c097": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 1 = 10. / 10 + 4 = [14].",
   "56d7cbea74": "Count *tens*, then ones. | 4 tens and 3 ones / is [43].",
   "7a0a6ab45a": "A rod is *1 ten*. / Count the ten first. | 1 ten and 7 ones / is [17].",
   "4c5eeb124c": "Minute hand on 12 / means *o'clock*. | It is [4] o'clock.",
   "780312b888": "5 and 5 more / is *double* 5. | 5 + 5 = [10].",
   "6d0cd04560": "4 × 2 is / 4 *groups of* 2. | 2, 4, 6, 8. / 4 × 2 = [8].",
   "ec9ac2cfba": "*Equal parts* have / the same number. | 4 and 2 / are not equal. / I circle [No].",
-  "c3d446e5ea": "*Double* is the same again. / *Half* undoes double. | Double 5 is [10]. / Half of 10 is [5].",
-  "e0e0c61702": "*Double* is / the same amount again. | 3 + 3 = 3 × 2. / Double 3 is [6].",
+  "c3d446e5ea": "*Double* is the same again. / *Half* is 2 equal parts. | Double 5 is [10]. / Half of 10 is [5].",
+  "e0e0c61702": "*Double* is / the same amount again. | 3 + 3 = [6]. / 3 × 2 = [6]. / Double 3 is [6].",
   "c1dc8216d7": "*Half* means / 2 equal parts. | 10 ÷ 2 = [5]. / Half of 10 is [5].",
   "b35978bca6": "*Double* adds / the same amount again. | 4 and 4 more. / I circle [B].",
   "43d1c3bd6f": "*Double* 5 is / 5 and 5 more. | 5 + 5 = [10]. / 5 × 2 = [10].",

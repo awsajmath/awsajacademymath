@@ -1,7 +1,7 @@
 {
  "slug": "g2-metres-centimetres-and-millimetres",
  "scripts": {
-  "fb8752abc6": "I take away *to 10* first, / then the rest. | 16 − 6 = [10]. / 10 − 3 = [7].",
+  "fb8752abc6": "I take away *to 10* first, / then the rest. / 9 is 6 and 3. | 16 − 6 = [10]. / 10 − 3 = [7]. / So 16 − 9 = [7].",
   "904293608a": "I count the *biggest coins* first, / then count on. | 25, 50, 60. / It is [60] dirhams.",
   "dda6a42909": "*Odd* means 1 is left over / when I make pairs. | [17] is odd.",
   "98cb90b5ef": "5 × 7 is / 7 *groups of 5*. | 5, 10, 15, 20, 25, 30, 35. / 5 × 7 = [35].",
@@ -21,7 +21,7 @@
   "0fa07a4659": "1 cm is *10 mm*. / 10 is greater than 1. | 1 cm [>] 1 mm.",
   "8b54d4a15f": "*100 cm* make 1 m. | [100] cm = 1 m.",
   "749900a736": "I change to the *same unit*. / 1 m is 100 cm. | 131 is greater than 100. / [Omar] is taller.",
-  "6d755e1010": "Same unit: 1 m is *100 cm*. | 50 is less than 100. / 50 cm [<] 1 m.",
+  "6d755e1010": "I change to the *same unit*. / 1 m is 100 cm. | 50 is less than 100. / 50 cm [<] 1 m.",
   "1b7be3c507": "I change to the *same unit*. / 8 cm is [80] mm. | 94 is greater than 80. / [94 mm] is longer.",
   "4ae31cdd63": "m is the *longest* unit. / Then I compare the cm. | [2 cm], [98 cm], [3 m].",
   "93146712a1": "I change to the *same unit*. / 6 cm is 60 mm. | 60 is greater than 50. / [6 cm] is longer.",

@@ -1,10 +1,10 @@
 {
  "slug": "g1-measure-in-centimetres",
  "scripts": {
-  "e6f47d5fac": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 10 + 3 = [13].",
+  "e6f47d5fac": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
   "9e571e6750": "A side is / a *straight* edge. / I count each side once. | A hexagon has / [6] sides.",
   "b067a54006": "A rod is *1 ten*. / A cube is *1 one*. | 5 tens and 7 ones / is [57].",
-  "64fb642537": "7 is 5 and 2. / *Get to 10* first. | 15 − 5 = 10. / 10 − 2 = [8].",
+  "64fb642537": "7 is 5 and 2. / Take 5 / to *get to 10*. | 15 − 5 = 10. / 10 − 2 = [8].",
   "d1a032fb28": "Same-size cubes / *touch*: no gaps. / I count each cube once. | The pencil is / [4] cubes long.",
   "8fd368430e": "*Length* is how long. / *Height* is how tall. | Bottom to top / is [height].",
   "63afe3c390": "Each number / is *1 more*. | 1, 2, 3, 4, / [5].",

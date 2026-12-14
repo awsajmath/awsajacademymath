@@ -14,16 +14,16 @@
   "ca7d27b7aa": "Every *row* has 5 squares. / I add the rows. | [3] rows of [5]. / 5 + 5 + 5 = [15].",
   "96f012d848": "Lines across make *rows*. / Lines down make *columns*. | 2 rows of 3. / 3 + 3 = [6] squares.",
   "2d8c72347d": "Squares must be / the *same size*. | These parts are different sizes. / I circle [No].",
-  "b9fcf56e21": "Lines across make *rows*. | [4] rows of 2. / 2 + 2 + 2 + 2 / = [8] squares.",
+  "b9fcf56e21": "Lines across make *rows*. / Each row has 2 squares. | 4 rows of 2. / 2 + 2 + 2 + 2 / = [8] squares.",
   "6958356cdd": "Every *row* has 5 squares. / I add the rows. | [2] rows of [5]. / 5 + 5 = [10] squares.",
   "9e749fb84c": "Lines across make *rows*. / Lines down make *columns*. | 2 rows of 2. / 2 + 2 = [4] squares.",
   "3b9eb5c6ab": "Lines across make *rows*. / Lines down make *columns*. | 3 rows of 4. / 4 + 4 + 4 = [12].",
-  "972225571e": "Each *row* has 5 tiles. / I add the rows. | 5 + 5 + 5 = [15]. / There are [15] tiles.",
+  "972225571e": "Each *row* has 5 tiles. / I add the 3 rows. | 5 + 5 + 5 = [15]. / There are [15] tiles.",
   "eea4d8c148": "Rows across, columns down. / *Same-size* squares. | 2 rows of 4. / 4 + 4 = [8] squares.",
   "e8dfd02fdb": "Every *row* has 2 squares. / I add the rows. | [3] rows of [2]. / 2 + 2 + 2 = [6].",
   "4a52e619dc": "Squares are the *same size*, / with 4 equal sides. | All the same size. / I circle [Yes].",
-  "8a9806775d": "*3 columns*, / so 3 in each row. | 3 + 3 + 3 + 3 / = [12] squares.",
+  "8a9806775d": "Lines down make / *3 columns*. / Each row has 3 squares. | 4 rows of 3. / 3 + 3 + 3 + 3 / = [12] squares.",
   "85c3b28ce9": "I add *every* row. | 4 + 4 + 4 + 4 / = [16], not 8. / Hamad is [not right].",
-  "606a1a5137": "Every *row* has 3 squares. | [4] rows of [3]. / 3 + 3 + 3 + 3 / = [12] squares."
+  "606a1a5137": "Every *row* has 3 squares. / I add the 4 rows. | [4] rows, [3] in each row. / 3 + 3 + 3 + 3 / = [12] squares."
  }
 }

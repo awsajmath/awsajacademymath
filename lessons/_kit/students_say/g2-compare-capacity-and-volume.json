@@ -2,7 +2,7 @@
  "slug": "g2-compare-capacity-and-volume",
  "scripts": {
   "e2dd6ebfdc": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 5 × 3 = [15].",
-  "2768c9ada0": "*Ones under ones*. | 6 + 2 = [8] ones. / 5 + 3 = [8] tens. / 56 + 32 = [88].",
+  "2768c9ada0": "Ones under ones, / *tens under tens*. | 6 + 2 = [8] ones. / 5 + 3 = [8] tens. / 56 + 32 = [88].",
   "490eb1c906": "*Perimeter*: I add / all 4 sides. | 5 + 3 + 5 + 3 / = [16] cm.",
   "a15a17634b": "A foot ruler / is *12 inches* long. | 1 foot is / [12] inches.",
   "42efdfd202": "I compare the *hundreds* first. | 3 hundreds is less / than 4 hundreds. / 350 [<] 400.",
@@ -25,6 +25,6 @@
   "88cb4d2b2e": "*Capacity* is / the top mark. | The capacity is [500] mL.",
   "c06d7ece27": "Same units first. / 1 L is *1,000 mL*. | 1,000 mL > 900 mL. / 1 L [>] 900 mL.",
   "a956f6d5a8": "Same units first. / 1 L is *1,000 mL*. | 1,000 is the greatest. / [1 L] is the greatest.",
-  "c28e622511": "1 L is *1,000 mL*. | 2 L = 2,000 mL: [true]. / 4 L < 400 mL: [false]."
+  "c28e622511": "Same units first. / 1 L is *1,000 mL*. | 2 L = 2,000 mL: [true]. / 4 L is 4,000 mL. / 4 L < 400 mL: [false]."
  }
 }

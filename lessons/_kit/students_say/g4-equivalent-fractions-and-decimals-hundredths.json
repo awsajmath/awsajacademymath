@@ -1,7 +1,7 @@
 {
  "slug": "g4-equivalent-fractions-and-decimals-hundredths",
  "scripts": {
-  "bb510fa28d": "6 × 9 is / 6 × 10 *take away 6*. | 60 − 6 = [54]. / 6 × 9 = [54].",
+  "bb510fa28d": "6 × 9 is / 1 *group of 6* less / than 6 × 10. | 60 − 6 = [54]. / 6 × 9 = [54].",
   "a49529ba8e": "A *factor* fits / with none left over. | 6 × 7 = [42], / so 7 [is] a factor of 42.",
   "a7e88241ec": "Same denominator: / the parts are the *same size*. | 4 fifths is [greater] / than 2 fifths.",
   "533a8a2b68": "*Area* counts / the squares inside. | 6 × 8 = [48] cm².",
@@ -19,7 +19,7 @@
   "730e5d582f": "6 columns and 3 squares / are 63 *hundredths*. | 63 hundredths = [0.63].",
   "0ab9034984": "5 squares are / 5 *hundredths*. / A 0 holds the tenths. | 5 hundredths = [0.05].",
   "92f8495172": "Hundredths fill / *2 places* / after the point. | 0.39 = [39] hundredths. / 0.04 = [4] hundredths.",
-  "0fafcfbbc8": "1 tenth is 10 *hundredths*. | 0.6 = 60 hundredths / is [true]. / 0.06 = 6 tenths is [false].",
+  "0fafcfbbc8": "6 tenths = 60 hundredths. / 0.06 is 6 *hundredths*. | 0.6 = 60 hundredths / is [true]. / 0.06 = 6 tenths is [false].",
   "b8a60ec7bf": "Hundredths fill / *2 places* / after the point. | 3 hundredths = [0.03]. / 0.06 = [6] hundredths.",
   "f88fb3790c": "I look at the *denominator*: / tenths or hundredths. | 52 hundredths = [0.52]. / 7 tenths = [0.7].",
   "6b1b12a1f8": "A full square / is *1 whole*. | 2 and 23 hundredths / = [2.23].",

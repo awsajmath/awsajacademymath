@@ -16,14 +16,14 @@
   "27d9a797bd": "× 1,000 is / *3 places* left. / 3,800 is only 2 places. | 38 × 1,000 = [38,000]. / I circle [No].",
   "01fda9b577": "The 2 moved from / tens to thousands: / *2 places* left. | 26 × [100] = 2,600.",
   "573a28c60a": "× 10: every digit moves / *1 place* left. | 25 × 10 = [250].",
-  "ee3153eb40": "*1, 2, 3 places* left. | 7 × 10 = [70]. / 7 × 100 = [700]. / 7 × 1,000 = [7,000].",
+  "ee3153eb40": "*1, 2, 3 places* left / for 10, 100, 1,000. | 7 × 10 = [70]. / 7 × 100 = [700]. / 7 × 1,000 = [7,000].",
   "8887ea02cf": "× 100: every digit moves / *2 places* left. | 62 × 100 = [6,200].",
-  "466dc0c493": "*1, 2, 3 places* left. | 47 × 10 = [470]. / 47 × 100 = [4,700]. / 47 × 1,000 = [47,000].",
+  "466dc0c493": "*1, 2, 3 places* left / for 10, 100, 1,000. | 47 × 10 = [470]. / 47 × 100 = [4,700]. / 47 × 1,000 = [47,000].",
   "cdf2490d14": "× 100: every digit moves / *2 places* left. | 58 × 100 = 5,800. / It is [True].",
-  "742e77fff2": "6,500 is *65 hundreds*, / or *650 tens*. | 65 × 100 = [6,500]. / 650 × 10 = [6,500].",
+  "742e77fff2": "6,500 is *65 hundreds*, / or *650 tens*. | 65 × 100 = [6,500]. / 650 × 10 = [6,500]. / I circle [these 2].",
   "0846894b89": "*1 m = 100 cm*, / so I multiply by 100. | 13 × 100 = [1,300]. / 13 m = [1,300] cm.",
   "7c1ad6c8e4": "× 100: every digit moves / *2 places* left. | 45 × 100 = [4,500].",
-  "25e4dbbaf6": "× 1,000: *3 places* left. | The 8 moves to the [thousands]. / 0s fill the rest. / 8 × 1,000 = [8,000].",
+  "25e4dbbaf6": "× 1,000: the 8 moves / *3 places* left. / 0s hold hundreds, tens, ones. | 8 × 1,000 = [8,000]. / The 8 moves to the [thousands].",
   "2bf73a0cc3": "*100 times as tall* / means × 100. | 15 × 100 = [1,500]. / The tree is [1,500] cm."
  }
 }

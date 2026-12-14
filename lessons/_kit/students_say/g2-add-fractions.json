@@ -2,7 +2,7 @@
  "slug": "g2-add-fractions",
  "scripts": {
   "3476c1ba6d": "*The digit's place* / gives its value. | 6 hundreds, 3 tens, 2 ones / is [632].",
-  "a75ce9ea0c": "5 + 8 = 13 ones. / I *exchange* 10 ones / for 1 ten. | 45 + 38 = [83].",
+  "a75ce9ea0c": "5 + 8 = 13. / *10 ones make 1 ten*. / The tens go up by 1. | 4 + 3 + 1 = [8]. / 45 + 38 = [83].",
   "965d62ba70": "I start with the *greatest* coin / and count on. | 50, 60, 70, 75, / [76]. / The total is [76] dirhams.",
   "6db7d4b940": "Short hand just before 9: / the hour is *8*. / Long hand on 9: 45 minutes. | It is [8:45].",
   "77b3716fd3": "The *word stays* the same. / I add the numbers. | 2 apples + 4 apples / = [6] apples.",
@@ -17,14 +17,14 @@
   "b45ca66808": "Put together: I *add*. / Twelfths stay twelfths. | 5 + 1 = [6]. / They eat [6 twelfths].",
   "115cba0fd5": "Thirds *stay thirds*. / I add the numerators. | 1 + 1 = [2]. / 1 third + 1 third / = [2 thirds].",
   "b082a7e572": "The *whole* is the parts added. / Ninths stay ninths. | 4 + 3 = [7]. / The whole is [7 ninths].",
-  "7fd570b066": "I find the missing *numerator*. | 7 − 4 = [3]. / [3] ninths + 4 ninths / = 7 ninths.",
+  "7fd570b066": "Ninths *stay ninths*. / I find the missing numerator. | 7 − 4 = [3]. / [3] ninths + 4 ninths / = 7 ninths.",
   "0fee7e0674": "Eighths *stay eighths*. / I add the numerators. | 5 + 2 = [7]. / The total is [7 eighths].",
   "cd476c5d6d": "Fifths *stay fifths*. / I add the numerators. | 1 + 2 = [3]. / The total is [3 fifths].",
   "46b3a04765": "Sixths *stay sixths*. / I add the numerators. | 1 + 4 = [5]. / The total is [5 sixths].",
-  "4805a55c1c": "I *add the numerators*. / The denominator stays. | 1 + 2 = [3]. / I circle [b], [3 fourths].",
+  "4805a55c1c": "I *add the numerators*. / The denominator stays the same. | 1 + 2 = [3]. / The total is [3 fourths]. / I circle [b].",
   "3669b7264e": "Tenths *stay tenths*. / I add the numerators. | 2 + 5 = [7]. / I land on [7 tenths].",
   "3892c3d303": "Sevenths *stay sevenths*. / I add all the numerators. | 2 + 3 + 1 = [6]. / The total is [6 sevenths].",
-  "4562a07aeb": "I *add the numerators*. / The denominator stays the same. | It is [3 fifths], / not 3 tenths. / It is [false].",
+  "4562a07aeb": "I *add the numerators*. / The denominator stays the same. | 2 + 1 = [3]. / The total is [3 fifths], / not 3 tenths. It is [false].",
   "9ad21624c2": "I start with the *greatest* coin / and count on. | 50, 60, 70, 75, / [76]. / The total is [76] dirhams."
  }
 }

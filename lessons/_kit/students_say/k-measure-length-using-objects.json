@@ -6,11 +6,11 @@
   "09019e171d": "*1 more* is / the next number. | 1 more than 15 / is [16].",
   "93d4f8c2c8": "*Add* makes it more. | 4 and 2 make [6].",
   "b161a28cc4": "I count / each cube *once*. | There are [6] cubes.",
-  "f0e8649493": "Same start, / I look at the *ends*. | The [top] ribbon / is longer.",
-  "2ceb255cee": "Same start, / I look at the *tops*. | The tower of [6] / is taller.",
-  "3ff105ef75": "I count *equal units* / end to end. | Measure means find / [how long] it is.",
+  "f0e8649493": "Both start / at the *same place*. / I look at the ends. | The [top] ribbon / is longer.",
+  "2ceb255cee": "Both start / on the floor. / I look at the *tops*. | The tower of [6] / is taller.",
+  "3ff105ef75": "To *measure*, / I count equal units / end to end. | Measure means find / [how long] it is.",
   "7fef9ae5da": "Start level. / Cubes end to end, / *no gaps*. | The pencil is / [6] cubes long.",
-  "67dfa3e1cb": "Longer unit, / *fewer* units. | The pencil is / [3] paper clips long.",
+  "67dfa3e1cb": "A paper clip / is as long as 2 cubes. / Longer unit, *fewer* units. | The pencil is / [3] paper clips long.",
   "9758927c0e": "Start level. / Cubes end to end, / *no gaps*. | The ribbon is / [4] cubes long.",
   "6dd8d97aa4": "Units must be / the *same size*. | Tiny used different objects. / I circle [No].",
   "1004b79be1": "Cubes must touch, / *no gaps*. | There are gaps. / I circle [No]. / With no gaps, it is [5] cubes.",
@@ -23,7 +23,7 @@
   "71faa67e12": "*Same unit*: / the greater number / is longer. | 6 cubes is more / than 3 cubes. / The [straw] is longer.",
   "a2cd85f47c": "Cubes must touch, / *no gaps*. | There are gaps. / I circle [No]. / With no gaps, it is [6] cubes.",
   "4a3040b005": "To compare, / I use the *same unit*. | A paper clip is / longer than a cube. / I circle [No].",
-  "0372e11820": "Start at the line. / Stop after *5* cubes. | The ribbon ends / at the end of cube [5].",
+  "0372e11820": "I start at the line. / I stop after *5* cubes. | The ribbon ends / at the end of cube [5].",
   "fa808cca58": "I start / *level* with the pen. | It does not start level. / I circle [No]. / It is [4] cubes long."
  }
 }

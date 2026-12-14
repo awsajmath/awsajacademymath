@@ -1,7 +1,7 @@
 {
  "slug": "g1-recognise-a-third",
  "scripts": {
-  "cceb14110b": "6 is 1 and 5. / 9 and 1 *make 10*. | 10 + 5 = 15 / 9 + 6 = [15].",
+  "cceb14110b": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
   "631e0c805c": "4 tens is 40. / 7 *ones* more. | 4 tens and 7 ones / is [47].",
   "3babb1f914": "Counting in *10s* / adds 1 ten each time. | 20, 30, [40].",
   "dba2d01e95": "Subtract *tens* like ones. / 7 − 3 = 4. | 7 tens − 3 tens / = [4] tens / = [40].",
@@ -19,7 +19,7 @@
   "f04fd3e58b": "A *third* is 1 / of 3 equal parts. | 1 third is shaded. / I circle [yes].",
   "6016dd6de1": "A third needs / 3 *equal* parts. / 1 is shaded. | I circle [A] and [C].",
   "fe697469f0": "The whole / is *3 thirds*. | I draw [3] pieces / the same size.",
-  "806789316b": "A *third* is 1 / of 3 equal parts. | I circle [Yes] / It is [1 third] / [1] over [3].",
+  "806789316b": "A *third* is 1 / of 3 equal parts. | I circle [Yes]. / It is [1 third]: [1] over [3].",
   "9f54067ea8": "A *half* is 1 / of 2 equal parts. | I circle [A], / [one half].",
   "0d01dd315b": "I count the *equal parts* / to name them. | 4 equal parts / are [fourths].",
   "722fa80055": "*Equal parts* / are the same size. | I draw [2 lines]: / [3] equal parts. / I color [1].",

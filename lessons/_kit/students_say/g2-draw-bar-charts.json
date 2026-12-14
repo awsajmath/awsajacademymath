@@ -1,7 +1,7 @@
 {
  "slug": "g2-draw-bar-charts",
  "scripts": {
-  "a1beb4cd8f": "9 and 1 *make 10*. / 6 is 1 and 5. | 10 + 5 = [15]. / 9 + 6 = [15].",
+  "a1beb4cd8f": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
   "47c82713d4": "The *key* says / 1 circle is 1 child. | [4] children / chose cat.",
   "e3d0e5abf7": "I *count on* 5 / from 25. | 25 dh + 5 dh / = [30] dh.",
   "692fc52094": "I take away 18 / in *parts*: 10, then 8. | 52 − 10 = [42]. / 42 − 8 = [34].",
@@ -24,7 +24,7 @@
   "ba295d84b3": "I read *across* / from the top of the bar. | [7] children / chose dog.",
   "d122d2b900": "The scale goes up in *2s*. / 5 is halfway / between 4 and 6. | The Run bar / reaches [5].",
   "e50fe1af0f": "Each bar must match / the *table*. | Walk is 3, / not 5. / The wrong bar is [Walk].",
-  "eaa5b64158": "*In all* means add. | 6 + 7 + 5 + 2 / = [20] votes. / 7 − 2 = [5] more.",
+  "eaa5b64158": "*In all* means add. / *How many more* / means compare. | 6 + 7 + 5 + 2 / = [20] votes. / 7 − 2 = [5] more.",
   "b26e8effb5": "*How many more* / means find the difference. | 7 − 4 = [3]. / [3] more chose red."
  }
 }

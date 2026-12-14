@@ -1,9 +1,9 @@
 {
  "slug": "g3-correspondence-problems",
  "scripts": {
-  "eca20087b4": "6 × 7 is / 5 × 7 and *1 more 7*. | 35 + 7 = [42].",
+  "eca20087b4": "6 groups of 7 / is 5 groups / and *1 more 7*. | 5 × 7 = 35. / 35 + 7 = [42]. / So 6 × 7 = [42].",
   "dba0190524": "I read the *hour hand*, / then count minutes in 5s. | 25 minutes past 2 / is [2:25].",
-  "3b5383634b": "I count *riyals*, / then dirhams. | 50 + 25 = [75] dh. / It is [QR 1 and 75 dh].",
+  "3b5383634b": "QR 1 is *100 dh*. / Count riyals, then dirhams. | 50 + 25 = [75] dh. / It is [QR 1 and 75 dh].",
   "bc35fca2a0": "I multiply / *2 numbers first*, / then the next. | 2 × 3 = [6]. / 6 × 5 = [30].",
   "3f4aa78a88": "3 × 2 is / 3 *groups of 2*. | 2, 4, [6]. / 3 × 2 = [6].",
   "24df4d7d2f": "5 × 4 is / 5 *groups of 4*. | 5 × 4 = [20].",

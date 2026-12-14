@@ -1,8 +1,8 @@
 {
  "slug": "g3-identify-angles",
  "scripts": {
-  "6876f8e4a8": "9 × 6 is / *10 × 6* / take away 6. | 60 − 6 = [54]. / 9 × 6 = [54].",
-  "c0774806cc": "I add / 1 long and 1 short side, / then *double*. | 7 + 2 = 9. / The perimeter is [18] cm.",
+  "6876f8e4a8": "9 × 6 is / 1 group less / than *10 × 6*. | 10 × 6 = 60. / 60 − 6 = [54]. / So 9 × 6 = [54].",
+  "c0774806cc": "*Perimeter* is the distance around. / 1 long side and 1 short side, / then double. | 7 + 2 = 9. / 2 × 9 = [18]. / The perimeter is [18] cm.",
   "601f74ec6d": "*Divide undoes* multiply. | 24 × 3 = 72, / so 72 ÷ 3 = [24].",
   "d42ce9ed0f": "Up to right, / clockwise, / is a *quarter turn*. | The arrow makes / a [quarter] turn.",
   "edc2ce2e57": "A *right angle* / is a quarter turn. / It has a square mark. | [A] is a right angle.",

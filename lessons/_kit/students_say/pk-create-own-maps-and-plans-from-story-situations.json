@@ -8,7 +8,7 @@
   "2f1456abf1": "A route goes / *in order* / from the start. | First we pass / the [shop].",
   "4fb7fca35e": "Stories go / *in order*. | The [egg] / comes first.",
   "f93347d91d": "A *story map* / shows the route. | Finally is / the [last] part.",
-  "de57263c0c": "The path *ends* / where she goes. | She is going / to [Grandma's house].",
+  "de57263c0c": "The *end* of the path / is where she goes. | She is going / to [Grandma's house].",
   "607328825c": "I say the places / *in order*. | First [trees], next [ducks], / then the [wolf], / finally [Grandma's house].",
   "4f71bdbaae": "*Next* is the next place / on the path. | After the ducks / is the [wolf].",
   "14126357b1": "A new story / makes a *new map*. | The park goes / at the [end] / of the path.",
@@ -18,6 +18,6 @@
   "0878e115ce": "*After* is the next place / going forward. | After the river / is the [mud].",
   "f9e66268c5": "I follow the map / from start to *end*. | It leads / to the [park].",
   "e2a5b975c8": "The map ends / where the *path stops*. | It leads / to the [cave].",
-  "a3f74becbd": "The new place goes / at the *end*. | I draw my place / [in the box]."
+  "a3f74becbd": "The new place goes / at the *end* / of the path. | I draw my place / [in the box]."
  }
 }

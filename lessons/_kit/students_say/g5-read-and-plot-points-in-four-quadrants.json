@@ -1,14 +1,14 @@
 {
  "slug": "g5-read-and-plot-points-in-four-quadrants",
  "scripts": {
-  "e8258131ec": "12 is *10 and 2*. | 8 × 10 = 80. / 8 × 2 = 16. / 8 × 12 = [96].",
+  "e8258131ec": "12 is *10 and 2*. | 8 × 10 = 80. / 8 × 2 = 16. / So 8 × 12 = [96].",
   "98e10213a6": "The same distance / each hour, / so I *multiply*. | 3 × 4 = [12] km.",
   "a4ec13f721": "The 3 angles / of a triangle / *make 180°*. | 50 + 60 = 110. / 180 − 110 = [70]°.",
   "c4385e3634": "The first place / after the point / is *tenths*. | 7 tenths / is [0.7].",
   "46d6178ca5": "*Left of 0* / is negative. | 3 steps left of 0 / is [−3].",
   "2594c60520": "I go *across first*, / then up. | Across 4, up 2. / A is at [(4, 2)].",
   "d1d6d2d374": "I count back / *past 0*. | 3 back 3 is 0. / Back 2 more. / 3 − 5 = [−2].",
-  "c075504e67": "x is across. / y is up or down. / The axes make *4 quadrants*. | Negative x is / [left] of 0.",
+  "c075504e67": "I go *across first*: x. / Then up or down: y. / The axes make *4 quadrants*. | Negative x is / [left] of 0.",
   "566585506b": "I go *across first*, / then up. | Right 3, up 2. / The point is [(3, 2)].",
   "897c162ab3": "*Left of 0* / is negative. | Left 4, up 2. / B is at [(−4, 2)].",
   "dd531baa44": "*Left and down* / are both negative. | Left 2, down 3. / The point is / [(−2, −3)].",
