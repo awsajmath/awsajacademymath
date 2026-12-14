@@ -1,0 +1,28 @@
+# STATUS: D0 step 3, K-3 card text (PR 86)
+
+Updated: 14 Dec 2026 (new account, thread session).
+
+## Branch
+`claude/project-thread-tfhk8y`, draft PR 86. Main (858680844e) merged in on 14 Dec: clean, no lesson pages touched.
+
+## Checks after the main merge (14 Dec)
+- card_text_k3.py check: 543 lessons, 0 card copies would change
+- outside.py: 543 files; only g1-o-clock-and-half-past changes outside cards (the known hand fix)
+- escape_scan_test: 4,268 pages, 0 failed
+- check_guide3: 37 failures (same as main)
+- publish.py --check: OK (Cloudflare 18,572 of 19,000 files; GitHub Pages 0.893 GB)
+- PR 96 is not on main yet, so no bundles rebuild is needed.
+
+## Extra-high pass on question-slide cards (38 batches of 200, `sweep/final/`)
+Done before the move: 00 to 14, 18, 19 (17 batches).
+Left: 15, 16, 17, 20 to 37 (21 batches).
+
+| Batch | State |
+|---|---|
+| 15, 16, 17, 20-37 | to do |
+
+## Then
+1. merge_final.py (all 38 + 5 sample-3 fixes), rebuild.sh, checks
+2. Browser tests vs main
+3. Fable sample 4 (bar: no fails)
+4. NOTE.md counts, PR body, tell L6, decision card for Ana
