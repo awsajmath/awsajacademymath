@@ -261,15 +261,29 @@
       out.push({ v, d, gaps: (m[1].match(/,/g) || []).length }); }
     return out.sort((x, y) => y.v.length - x.v.length);
   }
+  function unitPic(step, x, base, col, gone) {   // one unit of the step standing on base: ten rod (10 cubes), hundreds flat, thousands cube, else a bar
+    const st = gone ? MUTE : INK, dash = gone ? 'stroke-dasharray="5 4"' : '';
+    if (step === 10) { let s = ''; for (let c = 0; c < 10; c++) s += `<rect x="${x + 11}" y="${base - 16 * (c + 1)}" width="24" height="16" fill="${col}" stroke="${st}" stroke-width="1.4" ${dash}/>`; return s; }
+    if (step === 100) { let s = `<rect x="${x}" y="${base - 46}" width="46" height="46" fill="${col}" stroke="${st}" stroke-width="2" ${dash}/>`;
+      for (let c = 1; c < 10; c++) s += `<path d="M${x + c * 4.6} ${base - 46}V${base}M${x} ${base - c * 4.6}H${x + 46}" stroke="${gone ? MUTE : '#0D3C78'}" stroke-width="0.8"/>`; return s; }
+    if (step === 1000) { const w = 38, d = 10, y = base - w;
+      return `<rect x="${x}" y="${y}" width="${w}" height="${w}" fill="${col}" stroke="${st}" stroke-width="2" ${dash}/>` +
+        `<path d="M${x} ${y}L${x + d} ${y - d}H${x + w + d}L${x + w} ${y}Z" fill="${gone ? '#fff' : '#4F8AD6'}" stroke="${st}" stroke-width="2" ${dash}/>` +
+        `<path d="M${x + w} ${y}L${x + w + d} ${y - d}V${base - d}L${x + w} ${base}Z" fill="${gone ? '#fff' : '#0D47A1'}" stroke="${st}" stroke-width="2" ${dash}/>`; }
+    return `<rect x="${x + 8}" y="${base - 150}" width="30" height="150" rx="3" fill="${col}" stroke="${st}" stroke-width="2" ${dash}/>`;
+  }
   function towersPic(step, k, start, o) {   // start (a box) then k towers of step, each with its running total
-    o = o || {}; const big = step >= 10, cw = big ? 26 : 24, ch = big ? 0 : 24, tw = 46, gap = 18, sx = start ? 130 : 30;
-    const H = big ? 260 : Math.min(12, step) * ch + 120, W = sx + k * (tw + gap) + 50; let s = '';
+    o = o || {}; const big = step >= 10, cw = 24, ch = 24, tw = big ? 52 : 46, gap = 18, sx = start ? 130 : 30;
+    const uh = step === 10 ? 160 : step === 100 ? 46 : step === 1000 ? 48 : 150;
+    const H = big ? uh + 150 : Math.min(12, step) * ch + 120, W = sx + k * (tw + gap) + 50, base = H - 60; let s = '';
     if (start) s += box(72, H - 90, fmt(start), RED, 24) + txt(72, H - 50, 'start', { size: 18, w: 500, fill: '#5F6B7A' });
+    if (big && step !== 10) s += txt(sx - 6, base - uh - 30, `each = ${fmt(step)}`, { size: 18, w: 600, fill: '#5F6B7A', anchor: 'start' });
     for (let t = 0; t < k; t++) { const x = sx + t * (tw + gap), gone = o.back && t >= k - (o.gone || 0), col = gone ? '#fff' : t === k - 1 && o.now ? '#F2B705' : BLUE;
-      if (big) s += `<rect x="${x + 8}" y="${H - 220}" width="${cw}" height="160" rx="3" fill="${col}" stroke="${gone ? MUTE : INK}" stroke-width="2" ${gone ? 'stroke-dasharray="5 4"' : ''}/>` + `<text x="${x + 21}" y="${H - 140}" font-family="Lexend,Andika,sans-serif" font-size="${step >= 100 ? 14 : 17}" font-weight="700" fill="${gone ? MUTE : '#fff'}" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 ${x + 21} ${H - 140})">${fmt(step)}</text>`;
+      if (big) s += unitPic(step, x, base, col, gone);
       else for (let c = 0; c < step; c++) s += `<rect x="${x + 11}" y="${H - 84 - c * ch}" width="${cw}" height="${ch}" fill="${col}" stroke="${gone ? MUTE : INK}" stroke-width="1.6" ${gone ? 'stroke-dasharray="4 3"' : ''}/>`;
-      const v = o.vals ? o.vals[t] : null; if (v != null) s += txt(x + 23, H - 34, fmt(v), { size: v >= 1000 ? 16 : 22, w: 700, fill: gone ? MUTE : INK });
-      if (gone) s += `<path d="M${x + 6} ${H - 90}L${x + 40} ${H - 60}" stroke="${GOLD}" stroke-width="4"/>`; }
+      const v = o.vals ? o.vals[t] : null; if (v != null) s += txt(x + 23, H - 34, fmt(v), { size: v >= 1000 ? 18 : 22, w: 700, fill: gone ? MUTE : INK });
+      if (gone) { const top = big ? base - uh : H - 84 - (step - 1) * ch, bot = big ? base : H - 60;
+        s += `<path d="M${x + 4} ${top}L${x + 44} ${bot}M${x + 44} ${top}L${x + 4} ${bot}" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`; } }
     if (o.dots) s += txt(W - 26, H - 60, '...', { size: 30 });
     return svg(W, H, s);
   }
@@ -311,7 +325,7 @@
     let step = stepOf(t) || stepOf(tp);
     const both2 = /forwards? and backwards?|\bon,? (then|and) back|on\. then count back/i.test(t);
     const back = !both2 && /\bback|backwards?|before\b|\bdown\b/i.test(t) && !(/before/i.test(t) && /after/i.test(t));
-    let runs = runsOf(t, step); const fromT = runs.length > 0; if (!runs.length) runs = runsOf([tp].concat(card.make || [], card.see || []).join(' . '), step).filter(r => r.v.length >= 3);
+    let runs = runsOf(t, step); let fromT = runs.length > 0; if (!runs.length) runs = runsOf([tp].concat(card.make || [], card.see || []).join(' . '), step).filter(r => r.v.length >= 3);
     if (!step) step = runs.length ? Math.abs(runs[0].d) : /count(s|ing)? (on|up|forwards?|backwards?|back|from)|after|before/i.test(t) ? 1 : 0;
     if (!step || step > 1000) return null;
     runs = runs.filter(r => Math.abs(r.d) === step);
@@ -326,33 +340,42 @@
       return v; };
     const dirs = both2 ? [1, -1] : [back ? -1 : 1];
     const startM = /\b(?:from|Start at|starts at|after|before) ([\d,]+)/i.exec(t), start0 = startM ? +startM[1].replace(/,/g, '') : null;
-    const seqs = dirs.map(dd => pick(dd)).filter(Boolean).map(v => start0 != null && v[0] !== start0 && v[0] - (v[1] - v[0]) === start0 ? [start0].concat(v) : v);
+    let seqs = dirs.map(dd => pick(dd)).filter(Boolean).map(v => start0 != null && v[0] !== start0 && v[0] - (v[1] - v[0]) === start0 ? [start0].concat(v) : v);
+    // "Start at 5. Count on to 10": the problem's own start and end beat a guide-line run; only the start is given
+    const endM = /\b(?:on to|up to|back to|down to|to|until) ([\d,]+)\b/i.exec(t), end0 = endM ? +endM[1].replace(/,/g, '') : null;
+    let onlyFirst = false;
+    if (start0 != null && end0 != null && end0 !== start0 && (end0 - start0) % step === 0 && Math.abs(end0 - start0) / step <= 12 && (!fromT || !seqs.length || !seqs[0].includes(start0))) {
+      const d = end0 > start0 ? step : -step, v = []; for (let x = start0; d > 0 ? x <= end0 : x >= end0; x += d) v.push(x);
+      seqs = [v]; fromT = true; onlyFirst = true;
+    } else if (start0 != null && !fromT && seqs.length && !seqs[0].includes(start0)) seqs = [];
+    const givenOf = v => { const g = onlyFirst ? v.map((x, i) => !i) : v.map(x => shownN.includes(x)); if (!g.some(Boolean)) g[0] = true; if (fromT && g.every(Boolean)) g[g.length - 1] = false; return g; };
     const make = [], see = [], [units, one] = UNIT(step);
     const seq = seqs[0] || null, sgn = d => (d < 0 ? '−' : '+') + fmt(step), word = back ? 'back' : 'on';
-    const say = v => v.slice(0, 6).map(fmt).join(', ') + (v.length > 6 ? ' ...' : '.');
+    const jump = d => K ? `Jump ${d < 0 ? 'back' : 'on'} ${fmt(step)} each time.` : `Jump ${sgn(d)} each time.`;
+    const say = v => (v.length > 6 ? v.slice(0, 3).map(fmt).join(', ') + ' ... ' + fmt(v[v.length - 1]) : v.map(fmt).join(', ')) + '.';
     const towersTaught = /\btowers?\b|\bcubes?\b/i.test(tp + ' ' + (card.make || []).join(' '));
     if (step === 1 && seq && towersTaught && Math.max(...seq) <= 10 && Math.min(...seq) >= 1) {
       const known = Math.max(1, seq.filter(x => shownN.includes(x)).length), more = seq[1] > seq[0] ? 'more' : 'less';
       make.push({ text: `Make towers of ${seq.slice(0, known).map(fmt).join(', ')} cubes.`, pic: () => stairPic(seq.slice(0, known), known) },
         { text: `Make the next towers, 1 cube ${more} each. Say ${say(seq)}`, pic: () => stairPic(seq, seq.length) });
     } else if (step === 1) {
-      const a = seq ? seq[0] : start0, z = seq ? seq[seq.length - 1] : null;
+      const gv = seq ? givenOf(seq) : null, gap = gv ? gv.indexOf(false) : -1, a = seq ? (fromT && gap > 0 ? seq[gap - 1] : seq[0]) : start0, z = seq ? seq[seq.length - 1] : null;
       if (a != null && z != null) { const lo = Math.min(a, z), hi = Math.max(a, z);
         make.push({ text: `Put a counter on ${fmt(a)} on a number track.`, pic: () => counterTrack(lo, hi, a) },
-          { text: `Move it ${back ? 'back' : 'on'} 1 square at a time. Say ${say(seq)}`, pic: () => counterTrack(lo, hi, z, { path: seq }) }); }
-      else if (a != null) make.push({ text: `Put a counter on ${fmt(a)} on a number track. Move it ${word} 1 square at a time.`, pic: () => counterTrack(Math.max(0, a - 3), a + 3, a) });
-      else make.push({ text: `Put a counter on the start number. Move it ${word} 1 square at a time.`, pic: () => counterTrack(1, 6, 1) });
+          { text: `Move it ${seq[1] < seq[0] ? 'back' : 'on'} 1 box at a time. Say ${say(seq.slice(seq.indexOf(a)))}`, pic: () => counterTrack(lo, hi, z, { path: seq }) }); }
+      else if (a != null) make.push({ text: `Put a counter on ${fmt(a)} on a number track. Move it ${word} 1 box at a time.`, pic: () => counterTrack(Math.max(0, a - 3), a + 3, a) });
+      else make.push({ text: `Put a counter on the start number. Move it ${word} 1 box at a time.`, pic: () => counterTrack(1, 6, 1) });
     } else if (seq) {
       const up = seq[1] > seq[0], lo = up ? seq[0] : seq[seq.length - 1], k = Math.min(seq.length, 8);
       // towers: up from lo (forward) or down from the start (back); a start box holds what is under the first tower
       // counting back from a small number of units (6,000 = 6 big cubes): make it all from units, no start box
-      const whole = !up && seq[0] % step === 0 && seq[0] / step <= 8, kk = whole ? seq[0] / step : k;
+      const whole = !up && seq[0] % step === 0 && seq[0] / step <= 10, kk = whole ? seq[0] / step : k;
       const top = up ? lo + step * (kk - 1) : seq[0], base = top - step * kk, sb = base > 0 ? base : 0, vals = Array.from({ length: kk }, (_, i) => sb + step * (i + 1));
       if (base < 0) return null;
-      if (up) make.push({ text: sb ? `Start at ${fmt(sb)}. Use ${units}.` : `Use ${units}.`, pic: () => towersPic(step, k, sb, {}) },
+      if (up) make.push({ text: sb ? `Start at ${fmt(sb)}. Use ${k} ${units}.` : `Use ${k} ${units}.`, pic: () => towersPic(step, k, sb, {}) },
         { text: `Add 1 ${one} at a time. Say ${say(seq)}`, pic: () => towersPic(step, k, sb, { vals, now: true, dots: seq.length > k }) });
       else make.push({ text: `Make ${fmt(seq[0])}${sb ? `: start at ${fmt(sb)}, then ${kk} ${one}s of ${fmt(step)}` : ` with ${kk} ${one}${kk > 1 ? 's' : ''} of ${fmt(step)}`}.`, pic: () => towersPic(step, kk, sb, { vals }) },
-        { text: `Take away 1 ${one} at a time. Say ${say(seq)}`, pic: () => towersPic(step, kk, sb, { vals, back: true, gone: Math.min(kk - 1, whole ? seq.length - 1 : 2) }) });
+        { text: `Take away 1 ${one} at a time. Say ${say(seq)}`, pic: () => towersPic(step, kk, sb, { vals, back: true, gone: Math.min(whole && seq[seq.length - 1] === 0 ? kk : kk - 1, whole ? seq.length - 1 : 2) }) });
     } else {
       const vals = [step, 2 * step, 3 * step];
       if (back) make.push({ text: `Make a number with ${units}.`, pic: () => towersPic(step, 3, 0, { vals }) },
@@ -361,15 +384,15 @@
         { text: `Add 1 ${one} at a time. Count in ${fmt(step)}s.`, pic: () => towersPic(step, 3, 0, { vals, now: true, dots: true }) });
     }
     if (seqs.length) {
-      seqs.forEach((v, j) => { const given = v.map(x => shownN.includes(x) || (!fromT && false)); if (!given.some(Boolean)) given[0] = true;
-        if (given.every(Boolean)) given[given.length - 1] = false;
+      seqs.forEach((v, j) => { const given = givenOf(v), nGap = given.filter(x => !x).length;
+        const fillW = K ? 'Write the missing numbers.' : nGap === 1 ? 'Fill the gap.' : 'Fill the gaps.', trackT = /track|number line/i.test(t);
         const lead = seqs.length > 1 ? (j ? 'Then count back. ' : 'Count on first. ') : '';
-        if (!fromT) { if (!j) see.push({ text: `${K ? 'Look at' : 'Draw'} a number track. Jump ${sgn(v[1] - v[0])} each time. Say the numbers.`, pic: () => trackPic(v, v.map(() => true), { step: sgn(v[1] - v[0]) }) }); return; }
-        if (!j) see.push({ text: K ? `Look at the number track. Say the numbers.` : `Draw a number track. Write the numbers you know.`, pic: () => trackPic(v, given) });
-        see.push({ text: `${lead}Jump ${sgn(v[1] - v[0])} each time. Fill the gaps.`, pic: () => trackPic(v, given, { fill: true, step: sgn(v[1] - v[0]) }) }); });
+        if (!fromT) { if (!j) see.push({ text: `${K || trackT ? 'Look at the' : 'Draw a'} number track. ${jump(v[1] - v[0])} Say the numbers.`, pic: () => trackPic(v, v.map(() => true), { step: sgn(v[1] - v[0]) }) }); return; }
+        if (!j && !onlyFirst) see.push({ text: K ? `Look at the number track. Say the numbers.` : trackT ? `Look at the number track. Find the numbers you know.` : `Draw a number track. Write the numbers you know.`, pic: () => trackPic(v, given) });
+        see.push({ text: onlyFirst ? `Start at ${fmt(v[0])}. ${jump(v[1] - v[0])} Say ${say(v)}` : `${lead}${jump(v[1] - v[0])} ${fillW}`, pic: () => trackPic(v, given, { fill: true, step: sgn(v[1] - v[0]) }) }); });
     } else {
       const v = back ? [5 * step, 4 * step, 3 * step] : [step, 2 * step, 3 * step];
-      see.push({ text: `Count ${word} in ${fmt(step)}s on a number track: jump ${sgn(back ? -1 : 1)} each time.`, pic: () => trackPic(v, v.map(() => true), { step: sgn(back ? -1 : 1), more: true }) });
+      see.push({ text: `Count ${word} in ${fmt(step)}s on a number track. ${jump(back ? -1 : 1)}`, pic: () => trackPic(v, v.map(() => true), { step: sgn(back ? -1 : 1), more: true }) });
     }
     if (ctx.mode === 'quick') return { type: 'count-sequence', make: [], see: see.slice(-1) };
     return { type: 'count-sequence', make, see };

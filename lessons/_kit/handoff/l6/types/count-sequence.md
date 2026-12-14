@@ -1,6 +1,6 @@
 # count-sequence: the problems (L6 type 4)
 
-314 problems in 123 lessons, typed by their own text (count on, count back, count in 2s to 1,000s, number tracks, comes before/after). Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = last See it step only, pill = Exit. Made by the L6 thread on 14 Dec from the l6 branch (main merged at 078afde514).
+314 problems in 123 lessons, typed by their own text (count on, count back, count in 2s to 1,000s, number tracks, comes before/after). Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = last See it step only, pill = Exit. Made by the L6 thread on 14 Dec from the l6 branch (main merged at c7417fb829). L5 Write it text for these and the core counting lessons: 409 entries on the L5 branch (fdfc324989).
 
 | lesson | slide | part | mode | problem |
 |---|---|---|---|---|
