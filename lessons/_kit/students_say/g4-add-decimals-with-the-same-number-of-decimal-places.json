@@ -8,7 +8,7 @@
   "45c5a4bf56": "13 ones: I *exchange* / 10 ones for 1 ten. / 14 tens: I exchange again. | 457 + 286 = [743].",
   "3bf3ef41aa": "The digit's place / gives its *value*. / The 4 is in the tenths. | The 4 is worth [0.4], / [4 tenths].",
   "6301aa366d": "10 hundredths make / *1 tenth*. | 10 hundredths = [1] tenth.",
-  "5f1e24a287": "I add the hundredths first. / 10 hundredths make 1 tenth. | 5 + 6 = 11 hundredths. / I *exchange* 10 for [1 tenth]. / 0.85 + 0.26 = [1.11].",
+  "5f1e24a287": "10 hundredths make *1 tenth*. | I add the [hundredths] first. / 0.85 + 0.26 = [1.11].",
   "b2b17967c8": "*Points under points*. / I add each place. | [6] hundredths, [6] tenths, / [7] ones. / 4.45 + 3.21 = [7.66].",
   "3cccb16818": "11 hundredths: I *exchange* / 10 for 1 tenth. / 11 tenths: exchange again. | 0.85 + 0.26 = [1.11].",
   "ee0abf00a7": "I *exchange* 3 times. / 10 ones make 1 ten. | 7.75 + 2.46 = [10.21].",
@@ -24,7 +24,7 @@
   "09f1c1f583": "13 hundredths is / 1 tenth and 3 hundredths. / I *exchange* 10 for 1 tenth. | 2.37 + 1.46 = [3.83].",
   "2c7ac664a4": "12 hundredths is / 1 tenth and 2 hundredths. / I *exchange* 10 for 1 tenth. | 3.14 + 5.78 = [8.92].",
   "53f71b4bea": "5.5 is the same as 5.50. / I add *each pair*. | 2.25 + 3.25 = [5.5]. / 1.9 + 3.6 = [5.5]. / I circle these [2].",
-  "5f4d36d9ef": "10 hundredths make 1 tenth, / so 0 hundredths are left. / 2.80 is the *same* as 2.8. | 1.62 + 1.18 = [2.80]. / 2.80 = 2.8. Tiny is [false].",
+  "5f4d36d9ef": "2.80 is the *same* as 2.8. | 1.62 + 1.18 = [2.80] = [2.8]. / Tiny is [not right].",
   "75d275889c": "*Points under points*. / I add each place. | [3] ones, [8] tenths, / [5] hundredths. / 2.43 + 1.42 = 3.85 is [true].",
   "78bf8be8ca": "13 tenths is / 1 one and 3 tenths. / I *exchange* 10 tenths for 1 one. | 8.95 + 4.43 = [13.38]."
  }

@@ -431,7 +431,7 @@
   }
   const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
   const bestTop = () => document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
-  const bestNames = () => { const t = bestTop(); return t ? [...t.querySelectorAll('.gbb')].map(b => txt(b.querySelector('.gbt') || b).replace(/^\d+\s*/, '')).filter(Boolean) : []; };
+  const bestNames = () => { const t = bestTop(); return t ? [...t.querySelectorAll('.gbb:not(.gbecho)')].map(b => txt(b.querySelector('.gbt') || b).replace(/^\d+\s*/, '')).filter(Boolean) : []; };
 
   /* ---------- Your groups (ELL, Tier 2-3): which group lines go up with "Always show" ---------- */
   const GROUPS = [['ell', 'ELL', 'ELL access'], ['tier23', 'Tier 2-3', 'Tier 2-3 access']];

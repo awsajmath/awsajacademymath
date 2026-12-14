@@ -14,7 +14,7 @@
   "5019454c13": "Subtract 3 from 10 / is *10 − 3*. / It goes in ( ) first. | Then multiply by 4: / [4 × (10 − 3)].",
   "73f8ee00ee": "The *first step* goes in ( ). / Then divide by 3 outside. | Add 6 and 9: (6 + 9). / Then divide by 3: / [(6 + 9) ÷ 3].",
   "74257a332c": "I say the *inside* first, / then the outside. | Subtract 4 from 12, / then multiply by 5. / I circle [B].",
-  "96edc13a00": "÷ 2 makes it *half as large*. / I do not work it out. | It is [half as large]. / I circle [B].",
+  "96edc13a00": "÷ 2 means / *half* of it. / I do not work it out. | It is [half as large]. / I circle [B].",
   "d117a223fa": "The *first step* goes in ( ). / Then the second step / goes outside. | Add 4 and 5: (4 + 5). / Then multiply by 3: / [3 × (4 + 5)].",
   "382644e2fa": "Subtract 2 from 9 / is *9 − 2*. / It goes in ( ) first. | Then multiply by 6: / [6 × (9 − 2)].",
   "adb807b22a": "*Sum* means add: (20 + 30). / *Double* means × 2. | Double the sum: / [2 × (20 + 30)]. / I circle [B].",
@@ -24,6 +24,6 @@
   "4eee64dc72": "The *first step* goes in ( ). / Then the second step / goes outside. | Add 9 and 6: (9 + 6). / Then multiply by 5: / [5 × (9 + 6)].",
   "45a61ccd74": "2 × ( ) is *2 of them*. / I do not work it out. | It is [2] times as large.",
   "68e2ae80ce": "The inside is *the same*. / 7 of them is more / than 5 of them. | The larger one is / [7 × (48 + 25)]. / I circle [A].",
-  "cb79768efc": "+ 3 only *adds 3*. / 3 times as large / means 3 × ( ). | Tiny is not right: [No]. / Fix: [3 × (1,250 + 375)]."
+  "cb79768efc": "+ 3 adds 3. / 3 times is *3 × ( )*. | Tiny is [not right]. / Fix: [3 × (1,250 + 375)]."
  }
 }

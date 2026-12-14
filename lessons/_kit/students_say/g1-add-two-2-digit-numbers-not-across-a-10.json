@@ -10,7 +10,7 @@
   "ec9a77fbac": "Add 30 / means add *3 tens*. / The ones stay. | 42 + 30 = [72].",
   "57dfe72dea": "*Ones with ones*, / tens with tens. / Then put them together. | 4 + 5 = [9] ones. / 3 + 2 = [5] tens. / So [59].",
   "19789eb2f4": "*Ones* first, / then tens. | 4 + 5 = [9] ones. / 3 + 2 = [5] tens. / 34 + 25 = [59].",
-  "b0e5715ac9": "*Ones with ones*, / tens with tens. | 1 + 6 = 7 ones. / 2 + 4 = 6 tens. / 21 + 46 = [67], not 58.",
+  "b0e5715ac9": "Add *ones* first, / then tens. | 21 + 46 = [67]. / Tiny is [not right].",
   "806b257124": "*Ones* first, / then tens. | 1 + 5 = [6] ones. / 4 + 3 = [7] tens. / 41 + 35 = [76].",
   "42f221b72a": "A pack is *1 ten*. / A pencil is 1 one. | 6 tens and 9 ones. / 46 + 23 = [69] pencils.",
   "2ecee8f23b": "The parts change places. / The *whole stays* the same. | 11 + 36 = [47]. / 36 + 11 = [47].",
@@ -22,6 +22,6 @@
   "15dcc974c7": "*Ones with ones*, / tens with tens. | 21 + 13 = [34]. / 17 + 32 = [49].",
   "3cc1690e5b": "*14 more than* 11 / is 11 + 14. / Then add both. | Noor has [25]. / 11 + 25 = [36] / altogether.",
   "774b3ead4c": "Find the *missing* ones, / then the missing tens. | 4 and [2] make 6. / 3 and [4] make 7. / 34 + [42] = 76.",
-  "f29e7003c2": "A pack is *1 ten*. / A pencil is 1 one. | 6 tens and 9 ones. / 46 + 23 = [69] pencils."
+  "f29e7003c2": "A pack is *1 ten*. / A pencil is 1 one. | 46 + 23 = [69] pencils."
  }
 }

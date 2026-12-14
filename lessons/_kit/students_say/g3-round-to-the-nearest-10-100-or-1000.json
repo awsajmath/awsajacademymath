@@ -1,14 +1,14 @@
 {
  "slug": "g3-round-to-the-nearest-10-100-or-1000",
  "scripts": {
-  "f14efe8388": "*Multiply* is equal groups. / 8 groups of 6 / is 6 groups of 8. | 8, 16, 24, 32, 40, 48. / 8 × 6 = [48].",
-  "449b13e434": "The long hand counts / minutes in *5s*. / On the 3 is 15 minutes. | It is quarter past 7. / The time is [7:15].",
+  "f14efe8388": "8 groups of 6 / is *6 groups of 8*. | 8, 16, 24, 32, 40, [48]. / 8 × 6 = [48].",
+  "449b13e434": "Long hand on 3: / *3 fives* is 15. | It is [quarter past 7]. / The time is [7:15].",
   "73fb5c3df9": "A pentagon has 5 sides. / An octagon has *8 sides*. | 5 + 8 = [13]. / There are [13] sides.",
   "392bcb9af2": "I *start with* QR 1, / then count on. / 100 dh make QR 1. | QR 1.50, QR 1.75, QR 1.80. / The total is QR [1] / and [80] dh.",
   "4bf32d16e5": "2,478 has 2 thousands. / The *next thousand* is 3,000. | 2,478 is between / 2,000 and [3,000].",
   "e78637e863": "I check the *ones digit*. / 8 is 5 or more. | 628 rounds to [630].",
   "120b563788": "Thousands, hundreds, / tens, ones. / The *place* gives the value. | The hundreds digit / in 3,851 is [8].",
-  "012dc18a41": "Nearest 10: check the ones. / Nearest 100: the tens. / Nearest 1,000: the *hundreds*. | To round to 1,000, / I check the [hundreds digit].",
+  "012dc18a41": "I check the digit / *to the right* of the place. | To round to 1,000, / I check the [hundreds digit].",
   "a7a59bbcc0": "Nearest 10: / I check the *ones*. / 8 is 5 or more. | 2,478 rounds to [2,480].",
   "34fbd2e403": "Nearest 100: / I check the *tens*. / 7 is 5 or more. | 2,478 rounds to [2,500].",
   "cb777a9bfa": "Nearest 1,000: / I check the *hundreds*. / 4 is less than 5. | 2,478 rounds to [2,000].",

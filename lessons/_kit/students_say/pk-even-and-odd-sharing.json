@@ -6,17 +6,17 @@
   "8f928c6c45": "*On* means / on top of. | The [second picture]. / The ball is on.",
   "df135aa435": "The pattern *repeats*. / Apple, ball. | Apple, ball, / apple, ball, [apple].",
   "6148c7c653": "*Fair* means / the same on each plate. | 3 and 3. / It is fair: [yes].",
-  "6cb9cb5302": "The *last* number / is how many. | 1, 2, 3, 4, 5, 6. / [This group] has 6.",
-  "3addcfa94c": "*Even*: 2 equal groups. / *Odd*: 1 left over. | Odd means / [1 is left over].",
-  "c7abe8e1f4": "One to you, / one to me. / 2 *equal* groups. | 3 and 3. / 6 is [even].",
-  "26955d835f": "One to you, / one to me. / 1 *left over*. | 2 and 2, 1 left over. / 5 is [odd].",
+  "6cb9cb5302": "The *last* number / is how many. | 1, 2, 3, 4, 5, 6. / [The group on the left] / has 6.",
+  "3addcfa94c": "I share into / *2 equal groups*. | Odd means / [1 is left over].",
+  "c7abe8e1f4": "One to you, / one to me. | [3 and 3], / 2 *equal* groups. / 6 is [even].",
+  "26955d835f": "One to you, / one to me. | [2 and 2], / 1 *left over*. / 5 is [odd].",
   "5f32d86c19": "One to you, / one to me. / 2 *equal* groups. | [4 and 4]. / 8 is [even].",
-  "8bc09b3075": "One to you, / one to me. / 1 *left over*. | 1 and 1, 1 left over. / 3 is [odd].",
+  "8bc09b3075": "One to you, / one to me. | [1 and 1], / 1 *left over*. / 3 is [odd].",
   "366c6209a6": "Equal groups: *even*. / 1 left over: *odd*. | 4 is [even]. / 7 is [odd].",
   "3ab08b37aa": "One on each plate, / *again and again*. | [2 and 2]. / It is fair.",
-  "3b95f08937": "1 *left over* / means odd. | 2 and 2, 1 left over. / It is [odd].",
+  "3b95f08937": "1 is *left over*: / not 2 equal groups. | 2 and 2, 1 left over. / It is [odd].",
   "174e0625bf": "One to you, / one to me. / 2 *equal* groups. | [4 and 4]. / 8 is [even].",
-  "e7895a01c7": "No left over. / 2 *equal* groups: even. | 3 and 3. / It is [even].",
-  "8ad6ed5c9c": "One on each plate. / 1 *left over*: odd. | [4 and 4], 1 left over. / 9 is [odd]."
+  "e7895a01c7": "None left over. / 2 *equal* groups. | 3 and 3. / It is [even].",
+  "8ad6ed5c9c": "One on each plate. / Is 1 *left over*? | [4 and 4], 1 left over. / 9 is [odd]."
  }
 }

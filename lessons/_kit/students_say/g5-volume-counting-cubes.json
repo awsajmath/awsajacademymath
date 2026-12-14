@@ -15,7 +15,7 @@
   "4796d181c6": "Cubes in 1 layer / *× the layers*. | 12 × 2 = [24]. / The volume is [24] cubic inches.",
   "f4a6380e12": "Cubes in 1 layer / *× the layers*. | 10 × 2 = [20]. / The volume is [20] cubic cm.",
   "f84bedd491": "I count the big part / in *layers*, then add the top. | 2 layers of 6 = [12]. / 12 + 2 = [14]. / The volume is [14] cubic units.",
-  "b3c93a1aa4": "*Hidden cubes* count too. / Cubes in 1 layer × the layers. | 9 × 2 = [18] cubic cm, / not 11. / Tiny is not right: [No].",
+  "b3c93a1aa4": "1 layer is 9, / *2 layers*. | 9 × 2 = [18], / not 9 + 2. / Tiny is [not right].",
   "c843b45c66": "I count *each row*. / Hidden cubes count too. | 4 + 4 = [8]. / The volume is [8] cubic cm.",
   "d1d70185a6": "Cubes in 1 layer / *× the layers*. | 4 × 3 = [12]. / The volume is [12] cubic cm.",
   "1199fe4613": "I find *each volume*. | A is [12] cubic cm. / B is 8, C is 6. / I circle [A].",

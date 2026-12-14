@@ -1,7 +1,7 @@
 {
  "slug": "g1-estimate-numbers-on-a-number-line",
  "scripts": {
-  "e76b21c8f2": "6 and 4 *make 10*. | 10 − 6 = [4].",
+  "e76b21c8f2": "6 and [4] *make 10*. | 10 − 6 = [4].",
   "7aa7d98be7": "A *corner* is where / 2 sides meet. | A square has / [4] corners.",
   "13800a9dc6": "Long hand on 6 / means *half past*. | It is half past [7].",
   "8b5d63f292": "A rod is *1 ten*. / Count tens, then ones. | 2 tens and 6 ones / is [26].",
@@ -20,7 +20,7 @@
   "bb82a90a6b": "Halfway is 55. / The arrow is before it, / *closer to* 50. | It is about [52].",
   "8dedb22ad3": "Halfway is 85. / The arrow is past it, / *closer to* 90. | It is about [87].",
   "d93c859b63": "65 is between / 60 and 70. / It is *halfway*. | The arrow goes in the [middle] / of 60 and 70.",
-  "f457db092f": "A 5 number / is *halfway* / between two 10s. | 15, 55 and 95 / go in the [middle].",
+  "f457db092f": "A number with 5 ones / is *halfway* / between two 10s. | 15, 55 and 95 / go in the [middle].",
   "ae2c6f5f8b": "Past *halfway* / is closer / to the next 10. | 38 is closer to [40]. / 62 is closer to [60].",
   "648cae8bee": "Halfway is 35. / The arrow is before it, / *closer to* 30. | It is about [33].",
   "c9a78cb258": "Find the two 10s / for each *number*. | 36 is [C]. / 63 is [A]. / 84 is [B].",

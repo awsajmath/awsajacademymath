@@ -1,8 +1,8 @@
 {
  "slug": "g4-numbers-to-1000000",
  "scripts": {
-  "7662ed0a01": "*Divide* undoes multiply. / 7 times what is 56? | 7 × 8 = 56. / 56 ÷ 7 = [8].",
-  "a08c37c686": "The long hand / goes *once round*. / 12 fives is 60. | 1 hour is / [60] minutes.",
+  "7662ed0a01": "*Divide* undoes multiply. / 7 times what is 56? | 7 × [8] = 56. / 56 ÷ 7 = [8].",
+  "a08c37c686": "The long hand / goes *once around*. | 12 fives is [60]. / 1 hour is [60] minutes.",
   "1539f79cd7": "*Area* is the squares / that cover the shape. | 3 rows of 4. / 3 × 4 = [12] squares.",
   "16a41f22cb": "*Hexa* means 6. | A hexagon has / [6] sides.",
   "416f4b9276": "The *0 holds* / the empty tens. | 4 ten thousands, 2 thousands, / 3 hundreds, 5 ones / is [42,305].",
@@ -27,7 +27,7 @@
   "96b571de79": "*More digits* / means greater. | 99,999 has 5 digits. / 100,000 has 6. / 99,999 [<] 100,000.",
   "f558d9f805": "2 more hundred thousands. / *Only that digit* changes. | 3 becomes 5. / The number is [504,521].",
   "31b63e6fb8": "The digit's *place* / gives its value. | The 8 is worth [8,000]. / The 7 is worth [70,000]. / I circle [False].",
-  "ffa083f63d": "The least 6-digit number / is *100,000*. | 100,000 is [1] / more than 99,999. / So every one is [greater].",
+  "ffa083f63d": "Every 6-digit number / has a *hundred thousands* digit. | The least is [100,000], / [1] more than 99,999.",
   "400e3d0d1e": "The *0s hold* / the empty places. | 300 thousand, 42 / is [300,042]."
  }
 }

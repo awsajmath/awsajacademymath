@@ -2706,7 +2706,7 @@
     const put = el => box.insertBefore(el, band ? gb : gb.firstChild);
     document.querySelectorAll('#guide > .gbest-top[data-copy], #guideBody > .gbest-top[data-copy]').forEach(x => x.remove());
     const mine = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
-    if (mine) { if (mine.parentElement !== box) put(mine); return; }      // a one-problem note: its own row is already on top
+    if (mine) { if (mine.parentElement !== box) put(mine); try { window.AwsajStems && window.AwsajStems.chip && window.AwsajStems.chip(); } catch (e) { } return; }      // a one-problem note: its own row is already on top
     if (guideWhole) return;
     const th = gb.querySelector('.gthis'); if (!th) return;
     const qs = [...th.querySelectorAll('.gq')];
@@ -2722,13 +2722,16 @@
     else if (own) { el = document.createElement('div'); el.className = 'gbest'; el.dataset.best = own.dataset.best; el.dataset.src = own.dataset.src || 'best';
       if (own.dataset.meta) el.dataset.meta = own.dataset.meta; el.dataset.copy = '1'; }
     else {
-      const g = [...host.querySelectorAll('.gtools')].find(out); if (!g) return;
-      let l = []; try { l = JSON.parse(g.dataset.tools || '[]'); } catch (e) { }
-      l = (Array.isArray(l) ? l : []).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length) return;
+      // no tools: the row still comes when the problem has a Class echo script (its button is the row's chip, Tim 14 Dec)
+      const S = window.AwsajStems, echo = !!(S && S.hasScript && S.hasScript());
+      const g = [...host.querySelectorAll('.gtools')].find(out); if (!g && !echo) return;
+      let l = []; try { l = JSON.parse((g && g.dataset.tools) || '[]'); } catch (e) { }
+      l = (Array.isArray(l) ? l : []).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo) return;
       el = document.createElement('div'); el.className = 'gbest'; el.dataset.src = 'tools'; el.dataset.best = JSON.stringify(l); el.dataset.copy = '1';
     }
     el.classList.add('gbest-top'); bestFill(el, label); put(el);
     npChip(el, host);
+    try { window.AwsajStems && window.AwsajStems.chip && window.AwsajStems.chip(); } catch (e) { }     // Class echo: tool 4
   }
   // the problem has a ✋ No-pencil way: a small chip on its best-tools top row opens it in Additional supports (Tim, 28 Nov)
   function npChip(el, host) {
