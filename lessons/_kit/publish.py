@@ -12,7 +12,7 @@ files, which the site does not publish): after a builder changes those files, ru
 --check fails while lessons/bundles/ is out of date.
 Jekyll also skips every path part that starts with "_" or "." by itself: a RUNTIME folder whose name starts with "_"
 must be added to INCLUDE (e.g. "lessons/_pp" if a pilot folder ever goes live)."""
-import fnmatch, json, os, re, shutil, struct, subprocess, sys, zlib
+import fnmatch, json, os, posixpath, re, shutil, struct, subprocess, sys, zlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -113,9 +113,11 @@ def bundle(write=True):
 # run --write after a rebuild; --check fails while a page holds the inline copy again. Readers that copy a sheet's
 # style (nav.js, shortprint.js, player.js) also read the linked file.
 STYLE_DIR = 'lessons/styles'
-STYLE_PAGES = re.compile(r'^lessons/[^/]+/(sheet|extra)\.html$')
+# lesson sheet / extra pages, and the assessments' HTML twins (Tim, 14 Dec, option 2b; the paper player reads only their
+# drawings, not their style)
+STYLE_PAGES = re.compile(r'^lessons/(?:tests/.+/[^/]+|[^/]+/(?:sheet|extra))\.html$')
 STYLE_RE = re.compile(r'<style>([^<]{4000,})</style>')
-STYLE_LINK_RE = re.compile(r'<link rel="stylesheet" href="\.\./styles/([\w.-]+\.css)" data-shared-style>')
+STYLE_LINK_RE = re.compile(r'<link rel="stylesheet" href="(?:\.\./)+styles/([\w.-]+\.css)" data-shared-style>')
 
 
 def share_styles(write=True):
@@ -125,14 +127,23 @@ def share_styles(write=True):
     stale, used, want = [], set(), {}
     for f in tracked:
         m = STYLE_PAGES.match(f); p = os.path.join(ROOT, f)
-        if not m or not os.path.isfile(p):
+        if not m or not os.path.isfile(p) or excluded(f):
             continue
         h = open(p, encoding='utf-8').read()
         used |= set(STYLE_LINK_RE.findall(h))
+        kind = 'test' if f.startswith('lessons/tests/') else f.rsplit('/', 1)[1][:-5]
+        pdir = f.rsplit('/', 1)[0]
+        up = '../' * (f.count('/') - 1)                       # from the page's folder back to lessons/
+        def rebase(u):                                        # a url() relative to the page, made relative to lessons/styles
+            v = u.group(2)
+            if re.match(r'^(?:[a-z]+:|/|#)', v, re.I):
+                return u.group(0)
+            return f"url({u.group(1)}{posixpath.relpath(posixpath.normpath(posixpath.join(pdir, v)), STYLE_DIR)}{u.group(1)})"
         def link(mm):
-            name = f'{m.group(1)}-{hashlib.sha1(mm.group(1).encode("utf-8")).hexdigest()[:10]}.css'
-            want[name] = mm.group(1); used.add(name)
-            return f'<link rel="stylesheet" href="../styles/{name}" data-shared-style>'
+            css = re.sub(r'url\((["\']?)([^)"\']+)\1\)', rebase, mm.group(1))
+            name = f'{kind}-{hashlib.sha1(css.encode("utf-8")).hexdigest()[:10]}.css'
+            want[name] = css; used.add(name)
+            return f'<link rel="stylesheet" href="{up}styles/{name}" data-shared-style>'
         h2 = STYLE_RE.sub(link, h)
         if h2 != h:
             stale.append(f)
@@ -173,7 +184,7 @@ def write():
     open(os.path.join(ROOT, '.assetsignore'), 'w').write('\n'.join(ign) + '\n')
     print('wrote _config.yml and .assetsignore')
     n = share_styles(write=True)
-    print(f'moved the style of {len(n)} sheet/extra pages to {STYLE_DIR}/' if n else f'{STYLE_DIR}/ already up to date')
+    print(f'moved the style of {len(n)} sheet, extra and assessment pages to {STYLE_DIR}/' if n else f'{STYLE_DIR}/ already up to date')
     n = bundle(write=True)
     print(f'wrote {len(n)} changed lesson files in {BUNDLE_DIR}/' if n else f'{BUNDLE_DIR}/ already up to date')
 
