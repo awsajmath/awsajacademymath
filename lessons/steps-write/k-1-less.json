@@ -13,5 +13,21 @@
    "Before 5 is 4."
   ],
   "answer": "Before 5 is 4."
+ },
+ "warm-1": {
+  "goal": "We find: the square.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Run your finger along each side.",
+   "Find 4 straight sides, all the same.",
+   "So circle the square. It is in the middle."
+  ],
+  "why": "The shape in the middle has 4 straight sides, all the same length.",
+  "say": [
+   "A square has 4 sides,",
+   "all the same.",
+   "The square is in the middle."
+  ],
+  "answer": "The square is the shape in the middle."
  }
 }

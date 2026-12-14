@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is in the middle. Circle it."
+  ],
+  "why": "The middle shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "in the middle."
+  ],
+  "answer": "The circle is in the middle."
+ }
+}

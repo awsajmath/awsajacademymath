@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: the shape with 3 sides.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle on the right has 3 sides. Circle it."
+  ],
+  "why": "The shape on the right has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "on the right."
+  ],
+  "answer": "The shape with 3 sides is the triangle on the right."
+ }
+}

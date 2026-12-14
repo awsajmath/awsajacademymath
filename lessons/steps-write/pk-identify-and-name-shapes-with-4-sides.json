@@ -1,0 +1,191 @@
+{
+ "exit-0": {
+  "goal": "We find: the shapes with 4 sides. We circle them.",
+  "steps": [
+   "Point to each shape.",
+   "Put a finger on one side. Count each side once.",
+   "Square: 1, 2, 3, 4 sides. Circle it.",
+   "Rectangle: 1, 2, 3, 4 sides. Circle it.",
+   "Other shapes: not 4 sides. Do not circle them.",
+   "So circle the square and the rectangle."
+  ],
+  "why": "The square and the rectangle each have 4 straight sides.",
+  "say": [
+   "Count the sides.",
+   "The square and the rectangle",
+   "have 4 sides."
+  ],
+  "answer": "I circle the square and the rectangle because they have 4 sides.",
+  "note": "Answer key is empty; answer taken from the guide (square and rectangle). The other shapes on the card are not named."
+ },
+ "ido-0": {
+  "goal": "We find: how many sides the square has.",
+  "steps": [
+   "Put a finger on side 1. Mark the start.",
+   "Trace sides 2, 3 and 4.",
+   "Stop back at the start.",
+   "So the square has 4 sides."
+  ],
+  "why": "We traced each side once and counted 4, all the same.",
+  "say": [
+   "A square has 4 sides,",
+   "all the same.",
+   "1, 2, 3, 4 sides.",
+   "It is a square."
+  ],
+  "answer": "This shape is a square. It has 4 sides."
+ },
+ "ido-1": {
+  "goal": "We find: how many sides the rectangle has.",
+  "steps": [
+   "Put a finger on side 1. Mark the start.",
+   "Trace each side once: 1, 2, 3, 4.",
+   "Find the 2 long sides and the 2 short sides.",
+   "So the rectangle has 4 sides."
+  ],
+  "why": "It has 2 long sides and 2 short sides: 4 sides in all.",
+  "say": [
+   "A rectangle has",
+   "2 long sides, 2 short sides.",
+   "1, 2, 3, 4 sides.",
+   "It is a rectangle."
+  ],
+  "answer": "This shape is a rectangle. It has 4 sides."
+ },
+ "wedo-0": {
+  "goal": "We find: the shapes with 4 sides.",
+  "steps": [
+   "Point to one shape. Count its sides.",
+   "Square: 4 sides.",
+   "Tall rectangle: 4 sides.",
+   "Wide rectangle: 4 sides.",
+   "The other 2 shapes: not 4 sides.",
+   "So the square, the tall rectangle and the wide rectangle have 4 sides."
+  ],
+  "why": "Each of them has 4 straight sides. Color does not matter.",
+  "say": [
+   "Count the sides.",
+   "The square and the 2 rectangles",
+   "have 4 sides."
+  ],
+  "answer": "The square, the tall rectangle and the wide rectangle have 4 sides."
+ },
+ "wedo-1": {
+  "goal": "We decide: which shapes have 4 sides, and which do not.",
+  "steps": [
+   "Rectangle: 4 sides. It goes in the 4 sides hoop.",
+   "Turned square: 4 sides. It goes in the 4 sides hoop.",
+   "Circle: no straight sides. Not 4 sides.",
+   "Triangle: 3 sides. Not 4 sides.",
+   "So 4 sides: rectangle, square. Not 4 sides: circle, triangle."
+  ],
+  "why": "The rectangle and the square have 4 sides; the circle has 0 and the triangle has 3.",
+  "say": [
+   "Count the sides.",
+   "Then pick the hoop.",
+   "The rectangle and the square",
+   "have 4 sides."
+  ],
+  "answer": "The rectangle and the turned square have 4 sides. The circle and the triangle do not have 4 sides."
+ },
+ "wedo-2": {
+  "goal": "We decide: is the turned shape still a square?",
+  "steps": [
+   "Count the sides of the square: 4.",
+   "Turn it onto a corner.",
+   "Count the sides again: 1, 2, 3, 4.",
+   "Check: the sides are still all the same.",
+   "So yes, it is still a square."
+  ],
+  "why": "Turning does not change it: it still has 4 sides, all the same.",
+  "say": [
+   "Turning does not change the shape.",
+   "1, 2, 3, 4.",
+   "Yes, it is still a square."
+  ],
+  "answer": "Yes, it still has 4 sides, so it is still a square."
+ },
+ "wedo-3": {
+  "goal": "We find: how many sticks make a square.",
+  "steps": [
+   "A square has 4 sides.",
+   "Each stick makes 1 side.",
+   "Join the ends at the corners. Leave no gaps.",
+   "Count the sticks: 1, 2, 3, 4.",
+   "So 4 sticks make a square."
+  ],
+  "why": "A square has 4 sides, and each stick is 1 side.",
+  "say": [
+   "4 sticks make 4 sides.",
+   "1, 2, 3, 4.",
+   "I make a square."
+  ],
+  "answer": "4 sticks make a square."
+ },
+ "youdo-0": {
+  "goal": "We find: the square. We circle it.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "Find the shape with 4 straight sides, all the same.",
+   "So the square is in the middle. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same, so it is a square.",
+  "say": [
+   "A square has 4 sides,",
+   "all the same.",
+   "I circle the square."
+  ],
+  "answer": "I circle the square in the middle."
+ },
+ "youdo-1": {
+  "goal": "We find: the shapes with 4 sides. We color them.",
+  "steps": [
+   "Count the sides of each shape.",
+   "Rectangle: 4 sides. Color it.",
+   "Square: 4 sides. Color it.",
+   "Other shapes: not 4 sides. Do not color them.",
+   "So color the rectangle and the square."
+  ],
+  "why": "The rectangle and the square each have 4 straight sides.",
+  "say": [
+   "Count the sides.",
+   "The rectangle and the square",
+   "have 4 sides."
+  ],
+  "answer": "I color the rectangle and the square."
+ },
+ "youdo-2": {
+  "goal": "We find: the rectangle. We circle it.",
+  "steps": [
+   "Count the sides of each shape.",
+   "Find 2 long sides and 2 short sides.",
+   "It stands up tall. It is still a rectangle.",
+   "So the tall rectangle is on the right. Circle it."
+  ],
+  "why": "It has 2 long sides and 2 short sides, so it is a rectangle.",
+  "say": [
+   "A rectangle has",
+   "2 long sides, 2 short sides.",
+   "The tall shape is a rectangle."
+  ],
+  "answer": "I circle the tall rectangle on the right."
+ },
+ "youdo-3": {
+  "goal": "We decide: how to draw a shape with 4 sides.",
+  "steps": [
+   "Draw 4 dots, like the corners of a box.",
+   "Join 2 dots with a straight line.",
+   "Join the other dots. Make 4 straight sides.",
+   "Count the sides: 1, 2, 3, 4.",
+   "So my shape has 4 sides. It is a square or a rectangle."
+  ],
+  "why": "It has 4 straight sides that join at 4 corners.",
+  "say": [
+   "4 straight sides",
+   "join at 4 corners.",
+   "A square or a rectangle."
+  ],
+  "answer": "I draw a square or a rectangle with 4 straight sides."
+ }
+}

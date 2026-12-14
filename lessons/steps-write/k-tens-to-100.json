@@ -14,5 +14,22 @@
    "10, 20, 30, 40."
   ],
   "answer": "The missing number is 30."
+ },
+ "warm-1": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "The middle shape has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "in the middle."
+  ],
+  "answer": "The triangle is in the middle."
  }
 }

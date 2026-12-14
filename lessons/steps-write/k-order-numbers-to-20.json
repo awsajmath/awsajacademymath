@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The shape in the middle has 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ }
+}

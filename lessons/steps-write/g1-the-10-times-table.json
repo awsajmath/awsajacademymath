@@ -1,0 +1,19 @@
+{
+ "warm-3": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a finger on one side. Mark it as the start.",
+   "Count each side once as you go round.",
+   "1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the start.",
+   "So the shape has 6 sides."
+  ],
+  "why": "Each side counted once makes 6, so the shape has 6 sides: it is a hexagon.",
+  "say": [
+   "I count each side once.",
+   "1, 2, 3, 4, 5, 6.",
+   "The shape has 6 sides."
+  ],
+  "answer": "The shape has 6 sides."
+ }
+}

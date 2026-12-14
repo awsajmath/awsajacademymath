@@ -13,5 +13,22 @@
    "2, 4, 6, 8."
   ],
   "answer": "The next number is 8."
+ },
+ "warm-2": {
+  "goal": "We find: how many vertices a quadrilateral has.",
+  "steps": [
+   "A vertex is a corner, where 2 sides meet.",
+   "Put a dot on one vertex to start.",
+   "Touch each vertex once: 1, 2, 3, 4.",
+   "Count only the vertices, not the sides.",
+   "So a quadrilateral has 4 vertices."
+  ],
+  "why": "A quadrilateral has 4 sides, and they meet at 4 vertices.",
+  "say": [
+   "A vertex is a corner.",
+   "I touch each vertex once.",
+   "A quadrilateral has 4 vertices."
+  ],
+  "answer": "A quadrilateral has 4 vertices."
  }
 }

@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: how many sides this shape has.",
+  "steps": [
+   "Put a finger on one side. Mark it as the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the start.",
+   "So the shape has 5 sides. It is a pentagon."
+  ],
+  "why": "It has 5 straight sides, each counted once, so it is a pentagon.",
+  "say": [
+   "A side is a straight line.",
+   "I count each side once.",
+   "It has 5 sides.",
+   "It is a pentagon."
+  ],
+  "answer": "The shape has 5 sides."
+ }
+}

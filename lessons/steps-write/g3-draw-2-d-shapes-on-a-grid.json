@@ -1,0 +1,107 @@
+{
+ "ido-2": {
+  "goal": "We find: D, the 4th vertex of the rectangle. We plot it.",
+  "steps": [
+   "A rectangle has 4 right angles. Opposite sides are equal.",
+   "Use a ruler. Draw a line across from A.",
+   "Draw a line down from C.",
+   "D is where the lines meet: 5 across, 1 up.",
+   "So D is at (5, 1)."
+  ],
+  "why": "D is level with A and right below C, so all 4 angles are right angles.",
+  "say": [
+   "A rectangle has square corners.",
+   "D is under C,",
+   "level with A.",
+   "D is at (5, 1)."
+  ],
+  "answer": "D is at (5, 1)."
+ },
+ "pre-2": {
+  "goal": "We find: how many vertices a triangle has.",
+  "steps": [
+   "A vertex is a point where 2 sides meet.",
+   "Put a dot on each vertex.",
+   "Count the dots: 1, 2, 3.",
+   "So a triangle has 3 vertices."
+  ],
+  "why": "A triangle has 3 points where its sides meet, so it has 3 vertices.",
+  "say": [
+   "A vertex is where 2 sides meet.",
+   "A triangle has 3 vertices."
+  ],
+  "answer": "A triangle has 3 vertices."
+ },
+ "wedo-2": {
+  "goal": "We find: D, the 4th vertex of the square. We plot it.",
+  "steps": [
+   "Count the squares from A to B: 3.",
+   "A square has 4 equal sides, so each side is 3.",
+   "Count up 3 squares from A.",
+   "D is level with C: 2 across, 4 up.",
+   "So D is at (2, 4)."
+  ],
+  "why": "D is 3 squares above A and level with C, so all 4 sides are 3 squares long.",
+  "say": [
+   "A square has 4 equal sides.",
+   "Each side is 3 squares.",
+   "D is above A.",
+   "D is at (2, 4)."
+  ],
+  "answer": "D is at (2, 4)."
+ },
+ "youdo-2": {
+  "goal": "We find: how many vertices the shape has, and its name.",
+  "steps": [
+   "Put a dot on each vertex.",
+   "Count the dots once: 1, 2, 3, 4, 5.",
+   "5 vertices: a pentagon.",
+   "So it has 5 vertices. It is a pentagon."
+  ],
+  "why": "It has 5 vertices, so it has 5 sides and is a pentagon.",
+  "say": [
+   "I count the vertices",
+   "to name the shape.",
+   "It has 5 vertices.",
+   "It is a pentagon."
+  ],
+  "answer": "It has 5 vertices, so it is a pentagon."
+ },
+ "youdo-3": {
+  "goal": "We find: D, the 4th vertex of the rectangle. We plot it.",
+  "steps": [
+   "A rectangle has 4 right angles. Opposite sides are equal.",
+   "Use a ruler. Draw a line across from A.",
+   "Draw a line down from C.",
+   "D is where the lines meet: 6 across, 2 up.",
+   "So D is at (6, 2)."
+  ],
+  "why": "D is level with A and right below C, so all 4 angles are right angles.",
+  "say": [
+   "A rectangle has square corners.",
+   "D is under C,",
+   "level with A.",
+   "D is at (6, 2)."
+  ],
+  "answer": "D is at (6, 2)."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Tiny right that this is not a square? Circle True or False.",
+  "steps": [
+   "Measure each side with a paper strip. All 4 are equal.",
+   "Put a paper corner at each vertex. All 4 are right angles.",
+   "Turning a shape does not change it.",
+   "Tiny is not right.",
+   "So circle False. It is a square, just turned."
+  ],
+  "why": "It has 4 equal sides and 4 right angles, so it is a square even when turned.",
+  "say": [
+   "A turned square",
+   "is still a square.",
+   "4 equal sides, 4 right angles.",
+   "Tiny is not right."
+  ],
+  "answer": "False: it is a turned square with 4 equal sides and 4 right angles.",
+  "note": "The card's explain line reads \"It has 4 equal and 4 right angles.\" (the word \"sides\" is missing). The guide's class echo says \"Tiny is [false]\"; the say lines use \"Tiny is not right.\""
+ }
+}

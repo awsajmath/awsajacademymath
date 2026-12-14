@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: how many corners a square has.",
+  "steps": [
+   "A corner (vertex) is where 2 sides meet.",
+   "Put a finger on one corner. Mark the start.",
+   "Go round and count: 1, 2, 3, 4.",
+   "Stop at your start.",
+   "So a square has 4 corners."
+  ],
+  "why": "2 sides meet at 4 places on a square, so it has 4 corners.",
+  "say": [
+   "A corner is where",
+   "2 sides meet.",
+   "A square has 4 corners."
+  ],
+  "answer": "A square has 4 corners."
+ }
+}

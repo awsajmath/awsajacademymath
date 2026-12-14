@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: the hexagon.",
+  "steps": [
+   "A hexagon has 6 straight sides.",
+   "Count the sides of each shape. Count each side once.",
+   "The 3rd shape has 6 straight sides.",
+   "So circle the hexagon, the 3rd shape."
+  ],
+  "why": "The 3rd shape has 6 straight sides, so it is the hexagon.",
+  "say": [
+   "A hexagon has",
+   "6 straight sides.",
+   "I circle the hexagon."
+  ],
+  "answer": "The hexagon is the 3rd shape."
+ }
+}

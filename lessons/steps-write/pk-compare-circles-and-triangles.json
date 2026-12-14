@@ -1,0 +1,208 @@
+{
+ "exit-0": {
+  "goal": "We decide: is this a triangle? How do we know?",
+  "steps": [
+   "Count the corners: 1, 2, 3.",
+   "Trace the sides: 3 straight sides.",
+   "The shape is turned. Turning does not change it.",
+   "So yes, it is a triangle: 3 sides, 3 corners."
+  ],
+  "why": "It has 3 straight sides and 3 corners, and turning does not change the shape.",
+  "say": [
+   "Turning does not",
+   "change the shape.",
+   "Yes. It has 3 sides",
+   "and 3 corners."
+  ],
+  "answer": "Yes, it is a triangle: it has 3 straight sides and 3 corners.",
+  "note": "The answer key is empty; the answer here is taken from the guide (yes, 3 straight sides and 3 corners)."
+ },
+ "ido-0": {
+  "goal": "We find: what we notice about the shapes.",
+  "steps": [
+   "Point to each shape.",
+   "Is it round with no corners? It is a circle.",
+   "Does it have 3 corners? It is a triangle.",
+   "Look at color, size and turn: they are different.",
+   "So there are circles and triangles, in different sizes, colors and turns."
+  ],
+  "why": "We name each shape by its sides and corners, so color, size and turn do not change it.",
+  "say": [
+   "I look at sides and corners,",
+   "not color or size.",
+   "Circles and triangles."
+  ],
+  "answer": "There are circles and triangles, and they are different sizes, colors and turns."
+ },
+ "ido-1": {
+  "goal": "We decide: is this a triangle?",
+  "steps": [
+   "Count the corners: 1, 2, 3.",
+   "Trace the sides: 3 straight sides.",
+   "It points down. Turning does not change the shape.",
+   "So yes, it is still a triangle."
+  ],
+  "why": "It still has 3 straight sides and 3 corners, so it is a triangle, even pointing down.",
+  "say": [
+   "Turning does not",
+   "change the shape.",
+   "1, 2, 3 corners.",
+   "Yes, it is a triangle."
+  ],
+  "answer": "Yes, it is a triangle: it has 3 straight sides and 3 corners."
+ },
+ "pre-0": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Touch and count the corners of each shape.",
+   "Find the shape with 3 corners.",
+   "So the triangle is on the right. Circle it."
+  ],
+  "why": "The shape on the right has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 corners.",
+   "1, 2, 3 corners.",
+   "The triangle is",
+   "on the right."
+  ],
+  "answer": "The triangle is on the right."
+ },
+ "wedo-0": {
+  "goal": "We find: a shape the same as mine.",
+  "steps": [
+   "Look at my shape: round, with no corners.",
+   "Look at the other shapes. Find a round one.",
+   "Color does not matter. Shape matters.",
+   "So the yellow circle is the same. It is round."
+  ],
+  "why": "The yellow circle is round with no corners, like my circle; only the color is different.",
+  "say": [
+   "Round, no corners:",
+   "a circle.",
+   "The yellow circle.",
+   "It is round."
+  ],
+  "answer": "The yellow circle is the same, because it is round."
+ },
+ "wedo-1": {
+  "goal": "We find: a shape that is different from my triangle.",
+  "steps": [
+   "Look at my shape: 3 corners. It is a triangle.",
+   "Check each shape: count the corners.",
+   "The thin shape has 3 corners. It is a triangle too.",
+   "The circle is round. It has no corners.",
+   "So the circle is different."
+  ],
+  "why": "My shape has 3 corners, and the circle is round with no corners.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is different."
+  ],
+  "answer": "The circle is different, because it is round and has no corners."
+ },
+ "wedo-2": {
+  "goal": "We find: how to sort the shapes into circles and triangles.",
+  "steps": [
+   "Take a shape. Run your finger around it.",
+   "Round, with no corners? Put it in the circle hoop.",
+   "3 corners? Put it in the triangle hoop.",
+   "Do the same for every shape. Color does not matter.",
+   "So circles go in the circle hoop, triangles in the triangle hoop."
+  ],
+  "why": "Round shapes with no corners are circles, and shapes with 3 corners are triangles.",
+  "say": [
+   "Round goes with circles.",
+   "3 corners goes with triangles.",
+   "Circles here.",
+   "Triangles here."
+  ],
+  "answer": "The circles go in the circle hoop and the triangles go in the triangle hoop."
+ },
+ "wedo-3": {
+  "goal": "We find: how to sort the shapes into big and small.",
+  "steps": [
+   "Take a shape. Is it big or small?",
+   "Put a small one on a big one. Big sticks out.",
+   "The big circle and big triangle go in big.",
+   "The small circle and small triangle go in small.",
+   "So big: big circle, big triangle. Small: small circle, small triangle."
+  ],
+  "why": "The rule is size now, and a small circle is still a circle.",
+  "say": [
+   "A small circle",
+   "is still a circle.",
+   "Big here.",
+   "Small here."
+  ],
+  "answer": "The big circle and big triangle go in big, and the small circle and small triangle go in small."
+ },
+ "youdo-0": {
+  "goal": "We find: the shape that is different.",
+  "steps": [
+   "Look at each shape. Look at corners, not color.",
+   "The 1st, 2nd and 4th shapes have 3 corners.",
+   "The 3rd shape is round. It has no corners.",
+   "So the circle, the 3rd shape, is different. Circle it."
+  ],
+  "why": "The other shapes are triangles with 3 corners, and the circle is round with no corners.",
+  "say": [
+   "Round, no corners.",
+   "The others have 3.",
+   "The circle is different."
+  ],
+  "answer": "The circle, the 3rd shape, is different."
+ },
+ "youdo-1": {
+  "goal": "We find: the shapes that are the same, and match them.",
+  "steps": [
+   "Look at a shape. Round, or 3 corners?",
+   "Find the shape that is the same.",
+   "Draw a line from circle to circle.",
+   "Draw a line from triangle to triangle.",
+   "So circle matches circle, and triangle matches triangle."
+  ],
+  "why": "We match by shape: round with round, 3 corners with 3 corners, whatever the color.",
+  "say": [
+   "I match by shape,",
+   "not color.",
+   "Circle to circle.",
+   "Triangle to triangle."
+  ],
+  "answer": "The circle matches the circle, and the triangle matches the triangle."
+ },
+ "youdo-2": {
+  "goal": "We find: all the triangles, and color them.",
+  "steps": [
+   "Count the corners of each shape.",
+   "1st shape: 3 corners. A triangle.",
+   "3rd shape: 3 corners. 4th shape: 3 corners. Triangles too.",
+   "Any other shape: not 3 corners. Not a triangle.",
+   "So color the 1st, 3rd and 4th shapes: the 3 triangles."
+  ],
+  "why": "The 1st, 3rd and 4th shapes each have 3 straight sides and 3 corners, even thin or turned.",
+  "say": [
+   "3 sides, 3 corners:",
+   "a triangle.",
+   "Thin or turned.",
+   "I color the 3 triangles."
+  ],
+  "answer": "The 3 triangles are the 1st, 3rd and 4th shapes."
+ },
+ "youdo-3": {
+  "goal": "We find: how to draw a small triangle.",
+  "steps": [
+   "Draw 3 dots close together.",
+   "Join the dots with straight lines.",
+   "Check: 3 straight sides and 3 corners.",
+   "So I drew a small triangle."
+  ],
+  "why": "It has 3 straight sides and 3 corners, and a triangle can be any size.",
+  "say": [
+   "A triangle can be any size.",
+   "3 sides, 3 corners."
+  ],
+  "answer": "My small triangle has 3 straight sides and 3 corners."
+ }
+}

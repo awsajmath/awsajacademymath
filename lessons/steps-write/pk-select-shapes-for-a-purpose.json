@@ -1,0 +1,18 @@
+{
+ "pre-0": {
+  "goal": "We find: the triangle. We circle it.",
+  "steps": [
+   "Look at each shape.",
+   "Touch each corner once. Count the corners.",
+   "Find the shape with 3 corners.",
+   "So the triangle is on the right. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 sides, 3 corners.",
+   "I circle the triangle."
+  ],
+  "answer": "I circle the triangle on the right."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "warm-1": {
+  "goal": "We decide: which shape is always a parallelogram.",
+  "steps": [
+   "A parallelogram has 2 pairs of parallel sides.",
+   "Rhombus: always 2 pairs of parallel sides. Yes.",
+   "Trapezoid: often only 1 pair of parallel sides. No.",
+   "Kite: its sides are usually not parallel. No.",
+   "So rhombus yes, trapezoid no, kite no. Circle rhombus."
+  ],
+  "why": "Every rhombus has 2 pairs of parallel sides, so it is always a parallelogram.",
+  "say": [
+   "A parallelogram has",
+   "2 pairs of parallel sides.",
+   "A rhombus is always",
+   "a parallelogram."
+  ],
+  "answer": "A rhombus is always a parallelogram."
+ },
+ "wedo-1": {
+  "goal": "We decide: is a rectangle always, sometimes or never a square?",
+  "steps": [
+   "A square is a rectangle with 4 equal sides.",
+   "A long rectangle: 4 right angles, sides not equal. Not a square.",
+   "A rectangle with 4 equal sides: it is a square.",
+   "So circle sometimes: only some rectangles are squares."
+  ],
+  "why": "Only rectangles with 4 equal sides are squares, so it is sometimes.",
+  "say": [
+   "A square is a rectangle",
+   "with 4 equal sides.",
+   "A rectangle is sometimes",
+   "a square."
+  ],
+  "answer": "A rectangle is sometimes a square, only when all 4 sides are equal."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "warm-2": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "A triangle has 3 straight sides and 3 corners.",
+   "Count the sides of each shape. Count each side once.",
+   "The shape in the middle has 3 straight sides.",
+   "So circle the triangle in the middle."
+  ],
+  "why": "The middle shape has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "I circle the triangle."
+  ],
+  "answer": "The triangle is the shape in the middle."
+ }
+}

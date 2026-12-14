@@ -1,0 +1,19 @@
+{
+ "warm-3": {
+  "goal": "We find: the rectangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find 4 straight sides: 2 long and 2 short.",
+   "So the rectangle is in the middle. Circle it."
+  ],
+  "why": "The middle shape has 4 straight sides, 2 long and 2 short, and 4 square corners, so it is a rectangle.",
+  "say": [
+   "A rectangle has 4 sides",
+   "and 4 square corners.",
+   "The rectangle is",
+   "in the middle."
+  ],
+  "answer": "The rectangle is in the middle."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "pre-1": {
+  "goal": "We find: the circle. We circle it.",
+  "steps": [
+   "Look at each flat shape.",
+   "Run your finger around each edge.",
+   "Find the round one with no corners.",
+   "So the circle is in the middle. Circle it."
+  ],
+  "why": "It is round with no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "No corners.",
+   "I circle the circle."
+  ],
+  "answer": "I circle the circle in the middle."
+ }
+}

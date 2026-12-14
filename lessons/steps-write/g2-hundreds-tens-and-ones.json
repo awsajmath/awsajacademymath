@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a dot on one side. It is the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the start.",
+   "So the shape has 5 sides."
+  ],
+  "why": "Each straight side counted once makes 5 sides.",
+  "say": [
+   "I count each side once.",
+   "It has 5 sides."
+  ],
+  "answer": "The shape has 5 sides."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: the square. We circle it.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Run your finger along each side. Count the sides.",
+   "Find the shape with 4 straight sides, all the same.",
+   "So this is the square. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same, so it is a square.",
+  "say": [
+   "A square has 4 sides,",
+   "all the same.",
+   "I circle the square."
+  ],
+  "answer": "I circle the square."
+ }
+}

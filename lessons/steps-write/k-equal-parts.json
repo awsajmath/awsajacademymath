@@ -1,0 +1,19 @@
+{
+ "warm-2": {
+  "goal": "We find: which shape is the square.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "The 2nd shape has 4 straight sides.",
+   "Check: the 4 sides are all the same length.",
+   "So the square is the 2nd shape. Circle it."
+  ],
+  "why": "It has 4 straight sides, all the same length, so it is a square.",
+  "say": [
+   "A square has 4 sides.",
+   "The sides are all the same.",
+   "The square is the 2nd shape."
+  ],
+  "answer": "The square is the 2nd shape."
+ }
+}

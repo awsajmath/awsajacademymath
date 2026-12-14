@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: how many vertices a triangle has.",
+  "steps": [
+   "A vertex is a corner where 2 sides meet.",
+   "Put a dot on each vertex of the triangle.",
+   "Count the dots: 1, 2, 3.",
+   "So a triangle has 3 vertices."
+  ],
+  "why": "A triangle has 3 sides, and they meet at 3 vertices.",
+  "say": [
+   "A vertex is a corner.",
+   "A triangle has 3 vertices."
+  ],
+  "answer": "A triangle has 3 vertices."
+ }
+}

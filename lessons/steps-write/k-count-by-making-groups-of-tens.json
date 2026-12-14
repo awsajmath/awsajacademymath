@@ -311,5 +311,21 @@
    "21 in all."
   ],
   "answer": "False: there are 21 in all, not 24."
+ },
+ "warm-1": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side. Count the sides.",
+   "Find the shape with 3 straight sides.",
+   "So the shape with 3 straight sides is the triangle. Circle it."
+  ],
+  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "I circle the triangle."
+  ],
+  "answer": "The shape with 3 straight sides is the triangle."
  }
 }

@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: which shape is the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around the edge of each shape.",
+   "Look for corners and straight sides.",
+   "The 3rd shape is round. It has no corners.",
+   "So the circle is the 3rd shape. Circle it."
+  ],
+  "why": "It is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is the 3rd shape."
+  ],
+  "answer": "The circle is the 3rd shape."
+ }
+}

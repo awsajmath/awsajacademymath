@@ -1,0 +1,21 @@
+{
+ "warm-1": {
+  "goal": "We find: the circles. We color them.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Run your finger around each edge.",
+   "1st shape: round, no corners. A circle.",
+   "2nd shape: 3 corners. Not a circle.",
+   "3rd shape: round, no corners. A circle.",
+   "So color the 1st and 3rd shapes. They are circles."
+  ],
+  "why": "The 1st and 3rd shapes are round with no corners, so they are circles.",
+  "say": [
+   "A circle is round.",
+   "No corners.",
+   "I color the 1st",
+   "and the 3rd shapes."
+  ],
+  "answer": "I color the 1st and 3rd shapes, the circles."
+ }
+}

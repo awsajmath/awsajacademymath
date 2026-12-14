@@ -1,0 +1,36 @@
+{
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is the 3rd shape. Circle it."
+  ],
+  "why": "The 3rd shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "the 3rd shape."
+  ],
+  "answer": "The circle is the 3rd shape."
+ },
+ "wedo-0": {
+  "goal": "We find: the rule for the hoops.",
+  "steps": [
+   "Read the hoops: all circles, all triangles.",
+   "Check the colors: red, blue, yellow. Not the same.",
+   "Check the shapes: each hoop has 1 shape.",
+   "So the rule is shape. Circle shape."
+  ],
+  "why": "Each hoop has only 1 shape, but the colors are mixed, so the rule is shape.",
+  "say": [
+   "Each hoop has 1 shape.",
+   "The colors are mixed.",
+   "Circles and triangles.",
+   "The rule is shape."
+  ],
+  "answer": "The rule is shape: circles in one hoop, triangles in the other."
+ }
+}

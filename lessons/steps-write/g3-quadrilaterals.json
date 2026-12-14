@@ -1,0 +1,308 @@
+{
+ "exit-0": {
+  "goal": "We find: all the rectangles, rhombuses and squares.",
+  "steps": [
+   "Check each shape: 4 right angles? 4 equal sides?",
+   "A: 4 right angles and 4 equal sides. A square. Yes.",
+   "C: 4 equal sides, no right angles. A rhombus. Yes.",
+   "The other shapes: not 4 right angles, not 4 equal sides. No.",
+   "So circle A and C."
+  ],
+  "why": "A is a square and C is a rhombus; no other shape has 4 right angles or 4 equal sides.",
+  "say": [
+   "I check for right angles",
+   "and equal sides.",
+   "I circle A and C."
+  ],
+  "answer": "I circle A and C.",
+  "note": "The answer key is empty. The answer (A and C) is taken from the guide, which does not say what the other shapes are, so the steps test them together."
+ },
+ "exit-1": {
+  "goal": "We decide: the name of a shape with 4 equal sides and no right angles.",
+  "steps": [
+   "A square has 4 right angles. Not this one.",
+   "A rectangle has 4 right angles. Not this one.",
+   "A rhombus: 4 equal sides, no right angles. Yes.",
+   "So circle b) rhombus."
+  ],
+  "why": "It has 4 equal sides but no right angles, so it is a rhombus, not a square.",
+  "say": [
+   "4 equal sides,",
+   "no right angles.",
+   "I circle b, rhombus."
+  ],
+  "answer": "The shape is a rhombus.",
+  "note": "The answer key is empty. The answer (b, rhombus) is taken from the guide."
+ },
+ "ido-0": {
+  "goal": "We decide: is each shape a quadrilateral?",
+  "steps": [
+   "A quadrilateral is closed, with 4 straight sides.",
+   "A: closed, 4 straight sides. Yes.",
+   "B: not a closed shape with 4 straight sides. No.",
+   "C: the top side is curved. No.",
+   "So A is Yes, B is No and C is No."
+  ],
+  "why": "Only A is closed with 4 straight sides; B does not have them and C has a curved side.",
+  "say": [
+   "A quadrilateral is closed.",
+   "It has 4 straight sides.",
+   "A is Yes.",
+   "B and C are No."
+  ],
+  "answer": "A is a quadrilateral; B and C are not.",
+  "note": "The guide does not say what is wrong with B; the step says it is not a closed shape with 4 straight sides."
+ },
+ "ido-1": {
+  "goal": "We decide: the name of the shape.",
+  "steps": [
+   "Test each angle with a paper corner: 4 right angles.",
+   "Compare the sides: 2 long, 2 short. Not all equal.",
+   "4 right angles, sides not all equal: a rectangle.",
+   "So circle rectangle."
+  ],
+  "why": "It has 4 right angles but its sides are not all equal, so it is a rectangle, not a square.",
+  "say": [
+   "4 right angles,",
+   "sides not all equal.",
+   "It is a rectangle."
+  ],
+  "answer": "The shape is a rectangle."
+ },
+ "ido-2": {
+  "goal": "We decide: the name of the shape.",
+  "steps": [
+   "Look at the ticks: all 4 sides are equal.",
+   "Test the angles with a paper corner: no right angles.",
+   "4 equal sides, no right angles: a rhombus.",
+   "So circle rhombus."
+  ],
+  "why": "It has 4 equal sides but no right angles, so it is a rhombus, not a square.",
+  "say": [
+   "4 equal sides,",
+   "no right angles.",
+   "It is a rhombus."
+  ],
+  "answer": "The shape is a rhombus."
+ },
+ "pre-1": {
+  "goal": "We find: how many right angles a rectangle has.",
+  "steps": [
+   "A right angle is a square corner.",
+   "Fit a paper corner at each vertex of the rectangle.",
+   "It fits at all 4 vertices.",
+   "So a rectangle has 4 right angles."
+  ],
+  "why": "All 4 angles of a rectangle are square corners.",
+  "say": [
+   "A right angle",
+   "is a square corner.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "A rectangle has 4 right angles."
+ },
+ "wedo-0": {
+  "goal": "We find: all the quadrilaterals.",
+  "steps": [
+   "Count the straight sides of each shape.",
+   "A: 4 straight sides. A turned square still counts. Yes.",
+   "B: 4 straight sides. Yes.",
+   "D and F: 4 straight sides each. Yes.",
+   "C and E: not 4 straight sides. No.",
+   "So circle A, B, D and F."
+  ],
+  "why": "A, B, D and F each have 4 straight sides; C and E do not.",
+  "say": [
+   "A quadrilateral has",
+   "4 straight sides.",
+   "I circle A, B, D and F."
+  ],
+  "answer": "The quadrilaterals are A, B, D and F.",
+  "note": "The guide does not say what C and E are, so the steps test them together."
+ },
+ "wedo-1": {
+  "goal": "We decide: the name of the shape.",
+  "steps": [
+   "The arrows show parallel sides. Parallel sides never meet.",
+   "Only 1 pair of sides has arrows.",
+   "A parallelogram needs 2 pairs of parallel sides. Not this one.",
+   "1 pair of parallel sides: a trapezoid.",
+   "So circle trapezoid."
+  ],
+  "why": "It has exactly 1 pair of parallel sides, so it is a trapezoid.",
+  "say": [
+   "Parallel sides never meet.",
+   "1 pair of parallel sides.",
+   "It is a trapezoid."
+  ],
+  "answer": "The shape is a trapezoid."
+ },
+ "wedo-2": {
+  "goal": "We decide: is a square a rectangle?",
+  "steps": [
+   "A rectangle has 4 sides and 4 right angles.",
+   "A square has 4 sides and 4 right angles too.",
+   "So circle True. A square is a special rectangle."
+  ],
+  "why": "A square has everything a rectangle needs: 4 sides and 4 right angles.",
+  "say": [
+   "A rectangle has 4 right angles.",
+   "A square does too.",
+   "A square is a special rectangle."
+  ],
+  "answer": "True: a square is a special rectangle."
+ },
+ "wedo-3": {
+  "goal": "We find: 2 attributes of this shape.",
+  "steps": [
+   "Put a finger on one side. Count each side once: 4.",
+   "Test each angle with a paper corner.",
+   "All 4 angles fit: 4 right angles.",
+   "So it has 4 sides. It has 4 right angles."
+  ],
+  "why": "It has 4 straight sides, and all 4 angles are square corners.",
+  "say": [
+   "An attribute is",
+   "something true about the shape.",
+   "It has 4 sides.",
+   "It has 4 right angles."
+  ],
+  "answer": "It has 4 sides and 4 right angles."
+ },
+ "youdo-0": {
+  "goal": "We decide: the best name for the shape.",
+  "steps": [
+   "Look at the ticks: all 4 sides are equal.",
+   "Test the angles with a paper corner: 4 right angles.",
+   "4 equal sides and 4 right angles: a square.",
+   "So circle square."
+  ],
+  "why": "It has 4 equal sides and 4 right angles, so square is the best name.",
+  "say": [
+   "4 equal sides",
+   "and 4 right angles.",
+   "It is a square."
+  ],
+  "answer": "The best name is square."
+ },
+ "youdo-1": {
+  "goal": "We decide: the name of the shape.",
+  "steps": [
+   "Find the arrows: 2 pairs of parallel sides.",
+   "A trapezoid has only 1 pair. Not this one.",
+   "Compare the sides: not all 4 are equal. Not a rhombus.",
+   "So circle parallelogram."
+  ],
+  "why": "It has 2 pairs of parallel sides but not 4 equal sides, so it is a parallelogram.",
+  "say": [
+   "2 pairs of parallel sides,",
+   "no right angles.",
+   "It is a parallelogram."
+  ],
+  "answer": "The shape is a parallelogram."
+ },
+ "youdo-2": {
+  "goal": "We find: how many right angles the shape has.",
+  "steps": [
+   "Test each angle with a paper corner.",
+   "The 2 angles on the left fit: right angles.",
+   "The other 2 angles do not fit.",
+   "So the shape has 2 right angles."
+  ],
+  "why": "Only the 2 angles on the left are square corners.",
+  "say": [
+   "A right angle",
+   "is a square corner.",
+   "It has 2 right angles."
+  ],
+  "answer": "The shape has 2 right angles."
+ },
+ "youdo-3": {
+  "goal": "We find: all the rectangles, rhombuses and squares.",
+  "steps": [
+   "Check each shape: 4 right angles? 4 equal sides?",
+   "A and F: 4 right angles. Rectangles. Yes.",
+   "C: 4 equal sides, no right angles. A rhombus. Yes.",
+   "E: a turned square. Yes.",
+   "B and D: not 4 right angles, not 4 equal sides. No.",
+   "So circle A, C, E and F."
+  ],
+  "why": "A and F are rectangles, C is a rhombus and E is a turned square; B and D are none of these.",
+  "say": [
+   "I check for right angles",
+   "and equal sides.",
+   "I circle A, C, E and F."
+  ],
+  "answer": "I circle A, C, E and F.",
+  "note": "The guide does not say what B and D are (one is a kite), so the steps test them together."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 attributes of this shape.",
+  "steps": [
+   "Put a finger on one side. Count each side once: 4.",
+   "Lay a ruler on the top and the bottom. They never meet.",
+   "The 2 slanted sides are not parallel.",
+   "So it has 4 sides. It has 1 pair of parallel sides."
+  ],
+  "why": "Only the top and bottom sides are parallel, so there is 1 pair.",
+  "say": [
+   "A trapezoid has",
+   "1 pair of parallel sides.",
+   "It has 4 sides."
+  ],
+  "answer": "It has 4 sides and 1 pair of parallel sides."
+ },
+ "youdo-5": {
+  "goal": "We decide: is Tiny right?",
+  "steps": [
+   "Check the sides: all 4 are equal.",
+   "Test the angles with a paper corner: no right angles.",
+   "A square needs 4 right angles. Tiny is not right.",
+   "So circle False. It is a rhombus. It has no right angles."
+  ],
+  "why": "It has 4 equal sides but no right angles, so it is a rhombus, not a square.",
+  "say": [
+   "A square needs 4 right angles.",
+   "This shape has none.",
+   "Tiny is not right.",
+   "It is a rhombus."
+  ],
+  "answer": "False: it is a rhombus, because it has no right angles.",
+  "note": "The guide's class echo says \"Tiny is [False]\"; the say lines use \"Tiny is not right.\""
+ },
+ "youdo-6": {
+  "goal": "We find: a way to draw 2 different quadrilaterals, then 2 shapes that are not quadrilaterals.",
+  "steps": [
+   "Use a ruler. Join 4 dots: a square.",
+   "Join 4 other dots: a kite. Different from the square.",
+   "Join 3 dots: a triangle.",
+   "Join 5 dots: a pentagon.",
+   "Check: count the sides of each shape.",
+   "So 1: a square and a kite. 2: a triangle, a pentagon."
+  ],
+  "why": "The square and the kite have 4 straight sides; the triangle and the pentagon do not.",
+  "say": [
+   "A quadrilateral has",
+   "4 straight sides.",
+   "A square and a kite.",
+   "A triangle and a pentagon."
+  ],
+  "answer": "For example, a square and a kite are quadrilaterals; a triangle and a pentagon are not."
+ },
+ "youdo-7": {
+  "goal": "We decide: the name of a shape with 4 sides, 4 right angles and sides not all equal.",
+  "steps": [
+   "4 right angles: a square or a rectangle.",
+   "A rhombus does not need right angles. Cross it out.",
+   "A square has all sides equal. Cross it out.",
+   "So circle b) rectangle."
+  ],
+  "why": "It has 4 right angles but its sides are not all equal, so it is a rectangle.",
+  "say": [
+   "4 right angles,",
+   "sides not all equal.",
+   "I circle b, rectangle."
+  ],
+  "answer": "The shape is a rectangle."
+ }
+}

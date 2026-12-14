@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We decide: the name of a shape with 4 sides.",
+  "steps": [
+   "A triangle has 3 sides.",
+   "A pentagon has 5 sides.",
+   "A shape with 4 straight sides is a quadrilateral.",
+   "So it is a quadrilateral."
+  ],
+  "why": "It has 4 straight sides, so it is a quadrilateral.",
+  "say": [
+   "4 straight sides",
+   "is a quadrilateral.",
+   "It is a quadrilateral."
+  ],
+  "answer": "It is a quadrilateral."
+ }
+}

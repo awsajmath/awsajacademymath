@@ -333,5 +333,21 @@
    "6, 12 and 18 are in both."
   ],
   "answer": "6, 12 and 18 are in both counts."
+ },
+ "warm-2": {
+  "goal": "We find: the shape with 3 sides.",
+  "steps": [
+   "Put a finger on one side. Count each side once.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 sides.",
+   "So circle the triangle."
+  ],
+  "why": "The triangle is the shape with 3 straight sides.",
+  "say": [
+   "A triangle has 3 sides.",
+   "I count each side once.",
+   "I circle the triangle."
+  ],
+  "answer": "The triangle has 3 sides."
  }
 }

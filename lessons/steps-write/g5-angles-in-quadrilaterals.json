@@ -1,0 +1,20 @@
+{
+ "youdo-6": {
+  "goal": "We find: x, the 2 equal angles of the kite.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the 2 known angles: 104 + 68 = 172.",
+   "Find what is left: 360 − 172 = 188.",
+   "The 2 x angles are equal: 188 ÷ 2 = 94.",
+   "So x is 94°."
+  ],
+  "why": "104 + 68 + 94 + 94 = 360, so x = 94° fits the kite.",
+  "say": [
+   "Same letter means same size.",
+   "360 − 172 = 188.",
+   "188 ÷ 2 = 94.",
+   "x is 94°."
+  ],
+  "answer": "x is 94°."
+ }
+}

@@ -51,5 +51,23 @@
    "240, 250, 260."
   ],
   "answer": "The missing numbers are 220, 240 and 250."
+ },
+ "warm-2": {
+  "goal": "We find: how many vertices an octagon has.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Put a dot on one vertex to start.",
+   "Count each vertex once: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "Stop when you get back to the dot.",
+   "So an octagon has 8 vertices."
+  ],
+  "why": "An octagon has 8 sides, and each side meets the next at a vertex: 8 vertices.",
+  "say": [
+   "A vertex is where",
+   "2 sides meet.",
+   "I count each one once.",
+   "An octagon has 8 vertices."
+  ],
+  "answer": "An octagon has 8 vertices."
  }
 }

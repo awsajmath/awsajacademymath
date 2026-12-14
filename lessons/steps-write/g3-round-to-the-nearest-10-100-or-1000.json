@@ -1,0 +1,18 @@
+{
+ "warm-2": {
+  "goal": "We find: how many sides a pentagon and an octagon have in all.",
+  "steps": [
+   "Count the sides of the pentagon: 5.",
+   "Count the sides of the octagon: 8.",
+   "Add the sides: 5 + 8 = 13.",
+   "So there are 13 sides in all."
+  ],
+  "why": "A pentagon has 5 sides and an octagon has 8, and 5 + 8 = 13.",
+  "say": [
+   "A pentagon has 5 sides.",
+   "An octagon has 8 sides.",
+   "5 + 8 = 13 sides."
+  ],
+  "answer": "There are 13 sides in all."
+ }
+}

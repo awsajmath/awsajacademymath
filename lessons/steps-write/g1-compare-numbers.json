@@ -1,0 +1,18 @@
+{
+ "warm-0": {
+  "goal": "We find: the shape with 4 sides.",
+  "steps": [
+   "Put a finger on one side. Count each side once.",
+   "The triangle has 3 sides.",
+   "The square on the right has 4 sides.",
+   "So circle the square on the right."
+  ],
+  "why": "The square has 4 straight sides. The triangle has only 3.",
+  "say": [
+   "A square has",
+   "4 straight sides.",
+   "I circle the square."
+  ],
+  "answer": "The square on the right has 4 sides."
+ }
+}

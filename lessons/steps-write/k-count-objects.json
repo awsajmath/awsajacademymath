@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: how many corners a triangle has.",
+  "steps": [
+   "A corner is where 2 sides meet.",
+   "Put a dot on the top corner to start.",
+   "Touch each corner once: 1, 2, 3.",
+   "Stop when you get back to the dot.",
+   "So a triangle has 3 corners."
+  ],
+  "why": "Its 3 sides meet at 3 corners, so a triangle has 3 corners.",
+  "say": [
+   "A corner is where 2 sides meet.",
+   "A triangle has 3 corners."
+  ],
+  "answer": "A triangle has 3 corners."
+ }
+}

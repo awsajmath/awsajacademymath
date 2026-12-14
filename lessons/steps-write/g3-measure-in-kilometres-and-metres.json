@@ -1,0 +1,18 @@
+{
+ "warm-2": {
+  "goal": "We find: how many sides a pentagon has.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the mark.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "A pentagon is a shape with 5 straight sides.",
+  "say": [
+   "A pentagon has",
+   "5 straight sides.",
+   "I count 5 sides."
+  ],
+  "answer": "A pentagon has 5 sides."
+ }
+}

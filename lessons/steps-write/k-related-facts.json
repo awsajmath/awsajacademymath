@@ -14,5 +14,22 @@
    "30, 40, 50, 60."
   ],
   "answer": "The missing number is 50."
+ },
+ "warm-1": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger around each shape.",
+   "Find the round shape with no corners.",
+   "So the circle is the 3rd shape. Circle it."
+  ],
+  "why": "The 3rd shape is round, with no straight sides and no corners, so it is a circle.",
+  "say": [
+   "A circle is round.",
+   "It has no corners.",
+   "The circle is",
+   "the 3rd shape."
+  ],
+  "answer": "The circle is the 3rd shape."
  }
 }

@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: how many right angles a rectangle has.",
+  "steps": [
+   "A right angle is a square corner.",
+   "Put a paper corner at each vertex of the rectangle.",
+   "It fits at all 4 vertices.",
+   "So a rectangle has 4 right angles."
+  ],
+  "why": "All 4 angles of a rectangle are square corners, so it has 4 right angles.",
+  "say": [
+   "A right angle",
+   "is a square corner.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "A rectangle has 4 right angles."
+ }
+}

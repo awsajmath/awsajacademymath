@@ -49,5 +49,23 @@
    "60, 70, 80."
   ],
   "answer": "The missing numbers are 30, 50, 60 and 80."
+ },
+ "warm-1": {
+  "goal": "We find: how many vertices the shape has.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Put a dot on one vertex to start.",
+   "Count each vertex once: 1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the dot.",
+   "So the shape has 6 vertices."
+  ],
+  "why": "The shape is a hexagon: its 6 sides meet at 6 vertices.",
+  "say": [
+   "A vertex is where",
+   "2 sides meet.",
+   "I count each one once.",
+   "A hexagon has 6 vertices."
+  ],
+  "answer": "The shape has 6 vertices."
  }
 }

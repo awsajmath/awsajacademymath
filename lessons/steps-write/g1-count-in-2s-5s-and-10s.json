@@ -334,5 +334,22 @@
    "I circle No."
   ],
   "answer": "No. Mariam does not say 32, because 32 ends in 2."
+ },
+ "warm-1": {
+  "goal": "We find: the shape with 6 sides.",
+  "steps": [
+   "Put a finger on one side. Count each side once.",
+   "Count the square: 4 sides.",
+   "Count the middle shape: 6 sides.",
+   "Count the triangle: 3 sides.",
+   "So circle the hexagon in the middle."
+  ],
+  "why": "The hexagon in the middle has 6 straight sides.",
+  "say": [
+   "A hexagon has 6 sides.",
+   "I count each side once.",
+   "The hexagon is in the middle."
+  ],
+  "answer": "The hexagon in the middle has 6 sides."
  }
 }

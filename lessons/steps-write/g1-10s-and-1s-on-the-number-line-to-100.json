@@ -13,5 +13,21 @@
    "30, 40, 50, 60."
   ],
   "answer": "The next number is 60."
+ },
+ "warm-0": {
+  "goal": "We find: the shape with 3 sides.",
+  "steps": [
+   "Put a finger on one side. Count each side once.",
+   "Count the square: 4 sides.",
+   "Count the circle: 0 straight sides.",
+   "Count the middle shape: 3 sides.",
+   "So circle the triangle in the middle."
+  ],
+  "why": "The triangle is the only shape with 3 straight sides.",
+  "say": [
+   "A triangle has 3 straight sides.",
+   "I circle the triangle."
+  ],
+  "answer": "The triangle in the middle has 3 sides."
  }
 }

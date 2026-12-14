@@ -1,0 +1,19 @@
+{
+ "warm-2": {
+  "goal": "We find: the shape with 4 corners.",
+  "steps": [
+   "Draw a dot on each corner (vertex).",
+   "Count the dots on each shape.",
+   "The triangle has 3 corners.",
+   "The square has 4 corners.",
+   "So circle the square."
+  ],
+  "why": "The square has 4 corners, one where each 2 sides meet.",
+  "say": [
+   "A square has 4 corners",
+   "and 4 sides.",
+   "I circle the square."
+  ],
+  "answer": "The square has 4 corners."
+ }
+}

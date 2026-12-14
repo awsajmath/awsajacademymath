@@ -89,5 +89,20 @@
    "600, 500."
   ],
   "answer": "The missing numbers are 800 and 600."
+ },
+ "warm-0": {
+  "goal": "We find: how many sides the pentagon has.",
+  "steps": [
+   "Put a dot on one side. It is the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the start.",
+   "So the pentagon has 5 sides."
+  ],
+  "why": "Each side of the pentagon counted once makes 5 sides.",
+  "say": [
+   "I count each side once.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "The pentagon has 5 sides."
  }
 }

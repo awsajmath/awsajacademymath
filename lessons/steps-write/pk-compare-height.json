@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: the shape with 4 sides.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 4 straight sides.",
+   "So the square in the middle has 4 sides. Circle it."
+  ],
+  "why": "The middle shape has 4 straight sides, so it is the square.",
+  "say": [
+   "A square has 4 sides.",
+   "1, 2, 3, 4 sides.",
+   "The square."
+  ],
+  "answer": "The shape with 4 sides is the square in the middle."
+ }
+}

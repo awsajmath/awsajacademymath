@@ -13,5 +13,22 @@
    "9, 8, 7, 6."
   ],
   "answer": "The next number is 6."
+ },
+ "warm-2": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle is the 2nd shape. Circle it."
+  ],
+  "why": "The 2nd shape has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "the 2nd shape."
+  ],
+  "answer": "The triangle is the 2nd shape."
  }
 }

@@ -1,0 +1,17 @@
+{
+ "warm-3": {
+  "goal": "We find: how many right angles are in a square.",
+  "steps": [
+   "Find the 4 vertices of the square.",
+   "Fit a paper corner at each vertex.",
+   "It fits every time. Count: 1, 2, 3, 4.",
+   "So a square has 4 right angles."
+  ],
+  "why": "A paper corner fits at all 4 vertices of a square, so it has 4 right angles.",
+  "say": [
+   "A square has 4 square corners.",
+   "A square has 4 right angles."
+  ],
+  "answer": "A square has 4 right angles."
+ }
+}

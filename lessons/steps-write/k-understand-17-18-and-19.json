@@ -15,5 +15,22 @@
    "18 is missing."
   ],
   "answer": "The missing number is 18."
+ },
+ "warm-1": {
+  "goal": "We find: how many sides a triangle has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3.",
+   "Stop when you get back to the start.",
+   "So a triangle has 3 sides. Write 3."
+  ],
+  "why": "We counted each straight side once and got 3, so a triangle has 3 sides.",
+  "say": [
+   "I count",
+   "each side once.",
+   "A triangle has",
+   "3 sides."
+  ],
+  "answer": "A triangle has 3 sides."
  }
 }

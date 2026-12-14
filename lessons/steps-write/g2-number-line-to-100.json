@@ -13,5 +13,22 @@
    "50, 60, 70."
   ],
   "answer": "The next number is 70."
+ },
+ "warm-1": {
+  "goal": "We find: which shape has 4 sides.",
+  "steps": [
+   "Count the sides of each shape, one side at a time.",
+   "Triangle: 3 sides. Not 4.",
+   "Square: 4 sides. Yes.",
+   "Pentagon: 5 sides. Not 4.",
+   "So circle the square."
+  ],
+  "why": "The square has 4 straight sides; the triangle has 3 and the pentagon has 5.",
+  "say": [
+   "I count the sides.",
+   "Triangle 3, square 4, pentagon 5.",
+   "The square has 4 sides."
+  ],
+  "answer": "The square has 4 sides."
  }
 }

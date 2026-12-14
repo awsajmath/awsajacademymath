@@ -13,5 +13,22 @@
    "16, 17, 18, 19, 20."
   ],
   "answer": "The missing number is 20."
+ },
+ "warm-1": {
+  "goal": "We find: how many corners a square has.",
+  "steps": [
+   "Put a finger on 1 corner. Mark it with a dot.",
+   "Go around the square. Touch each corner once.",
+   "Count: 1, 2, 3, 4. Stop at the dot.",
+   "So a square has 4 corners. Write 4."
+  ],
+  "why": "A corner is where 2 sides meet, and the square has 4 of them.",
+  "say": [
+   "A corner is where",
+   "2 sides meet.",
+   "A square has",
+   "4 corners."
+  ],
+  "answer": "A square has 4 corners."
  }
 }
