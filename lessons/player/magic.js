@@ -141,42 +141,88 @@
   const popIdx = () => { const m = (($('ydhead') || {}).textContent || '').match(/You Do (\d+) of/); return m ? +m[1] - 1 : -1; };
   const rgOpen = () => { const o = $('rgpop'); return o && !o.hidden ? o.querySelector('.rgp-i') : null; };
 
-  /* ---------- taps: act on pointerup of a short, still press (a drag still scrolls the sheet) ---------- */
+  /* ---------- taps: act on pointerup of a short press (a drag still scrolls the sheet) ----------
+     Tim (14 Dec): on the board the wand only worked with a hard press. A light finger drifts a few pixels while it
+     touches, and the browser took that drift as the start of a scroll: it cancelled the touch (pointercancel), so the
+     tap never came. Now, while a magic tool is on, the browser does not scroll under it (touch-action:none in
+     magic.css; a one-finger drag still scrolls what it is on, done here), a finger may drift up to TAP_TOUCH px, and a
+     tap that just misses a thin line or a small number takes the nearest thing within NEAR px (touch and stylus). */
+  const TAP_MOUSE = 16, TAP_TOUCH = 30, TAP_MS = 1500, NEAR = [10, 20];
+  const UI_SEL = '#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, .rgp-head, .ps-head';
   let down = null, swallow = null;
+  // the box a one-finger drag scrolls (the Steps view, the You Do pop-up, the Regenerate pop-up); the slide and the
+  // A+ sheet move with their own camera (aplus.js), so they are left to it
+  function scroller(el) {
+    for (let e = el; e && e !== document.body && e.nodeType === 1; e = e.parentElement) {
+      if (e.id === 'sheet' || e.id === 'wrap' || e.id === 'stage') return null;
+      const cs = getComputedStyle(e);
+      if (/(auto|scroll)/.test(cs.overflowY + cs.overflowX) && (e.scrollHeight > e.clientHeight + 2 || e.scrollWidth > e.clientWidth + 2)) return e;
+    }
+    return null;
+  }
   window.addEventListener('pointerdown', e => {
-    if (!mode || !e.isPrimary || e.button > 0) { down = null; return; }
+    if (!mode || e.button > 0) { down = null; return; }
+    if (down && !e.isPrimary) return;                        // a second finger (or a palm) does not undo the first
     // where the finger really is (a touch can be "adjusted" onto a nearby button: e.target may be that button)
     const at = document.elementFromPoint(e.clientX, e.clientY);
-    if (!at || at.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, .rgp-head, .ps-head')) { down = null; return; }
-    down = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now() };
+    if (!at || at.closest(UI_SEL)) { down = null; return; }
+    down = { id: e.pointerId, type: e.pointerType, x: e.clientX, y: e.clientY, lx: e.clientX, ly: e.clientY, t: performance.now(), drag: false, sc: e.pointerType === 'mouse' ? null : scroller(at) };
   }, true);
+  window.addEventListener('pointermove', e => {
+    if (!mode || !down || e.pointerId !== down.id) return;
+    const tol = down.type === 'mouse' ? TAP_MOUSE : TAP_TOUCH;
+    if (!down.drag && Math.hypot(e.clientX - down.x, e.clientY - down.y) > tol) down.drag = true;
+    if (down.drag && down.sc) { down.sc.scrollTop -= e.clientY - down.ly; down.sc.scrollLeft -= e.clientX - down.lx; }
+    down.lx = e.clientX; down.ly = e.clientY;
+  }, true);
+  window.addEventListener('pointercancel', e => { if (down && e.pointerId === down.id) down = null; }, true);
+  // no long-press menu under the wand (a slow, firm tap on a touch board is a long press)
+  window.addEventListener('contextmenu', e => { if (mode && e.pointerType !== 'mouse' && !(e.target.closest && e.target.closest(UI_SEL))) e.preventDefault(); }, true);
   window.addEventListener('pointerup', e => {
     if (!mode || !down || e.pointerId !== down.id) return;
     const d = down; down = null;
-    if (Math.hypot(e.clientX - d.x, e.clientY - d.y) > 16 || performance.now() - d.t > 1200) return;
+    const tol = d.type === 'mouse' ? TAP_MOUSE : TAP_TOUCH;
+    if (d.drag || Math.hypot(e.clientX - d.x, e.clientY - d.y) > tol || performance.now() - d.t > TAP_MS) return;
+    // the tap is where the finger first touched (a light touch drifts as it lifts)
+    const x0 = d.type === 'mouse' ? e.clientX : d.x, y0 = d.type === 'mouse' ? e.clientY : d.y;
+    const r0 = tapAt(x0, y0);
+    if (r0) { if (r0 === true) swallow = { t: performance.now(), x: x0, y: y0 }; return; }
+    if (d.type === 'mouse') return;
+    // just missed: the nearest thing around the tap (rings of 8 points), as a finger is wider than a thin line
+    for (const r of NEAR) for (let k = 0; k < 8; k++) {
+      const a = k * Math.PI / 4, x = x0 + r * Math.cos(a), y = y0 + r * Math.sin(a);
+      const at = document.elementFromPoint(x, y); if (!at || at.closest(UI_SEL)) continue;
+      if (tapAt(x, y, true) === true) { swallow = { t: performance.now(), x: x0, y: y0 }; return; }
+    }
+  }, true);
+  // one tap at (x, y): true when it coloured or revealed something, 'stop' on a kit tool's window with nothing to colour. near: a try around a missed tap (no pen-shape fill,
+  // which is a whole area and would fill from the wrong place)
+  function tapAt(x, y, near) {
     // a kit tool window (lessons/player/tk): the colour belongs to the tool's part (stable id), so it survives redraws
     if (mode === 'color') {
-      const at = document.elementFromPoint(e.clientX, e.clientY), w = at && at.closest && at.closest('.wyt');
+      const at = document.elementFromPoint(x, y), w = at && at.closest && at.closest('.wyt');
       if (w && w._tk) {
         const T = w._tk, id = T.partAt(at);
-        if (id) { T.setColour(id, T.getColour(id) === col ? null : col); swallow = { t: performance.now(), x: e.clientX, y: e.clientY }; }
-        return;
+        if (id) { T.setColour(id, T.getColour(id) === col ? null : col); return true; }
+        return near ? false : 'stop';                        // a tap on the tool's own window does nothing else
       }
       // S13: inside a closed shape the teacher drew with the pen (the slide's ink): that shape fills, under the ink
-      let inked = false;
-      try { inked = !!(P.inkApi && P.inkApi.fillAt && !(at && at.closest && at.closest('#bar, #sbar, #penpal, #mgPal, .ap-ui, #guide, .panel')) && P.inkApi.fillAt(e.clientX, e.clientY, col, alpha())); } catch (err) { console.warn('magic ink', err); }
-      if (inked) { swallow = { t: performance.now(), x: e.clientX, y: e.clientY }; return; }
+      if (!near) {
+        let inked = false;
+        try { inked = !!(P.inkApi && P.inkApi.fillAt && !(at && at.closest && at.closest('#bar, #sbar, #penpal, #mgPal, .ap-ui, #guide, .panel')) && P.inkApi.fillAt(x, y, col, alpha())); } catch (err) { console.warn('magic ink', err); }
+        if (inked) return true;
+      }
     }
-    const ctx = locate(e.clientX, e.clientY); if (!ctx) return;
+    const ctx = locate(x, y); if (!ctx) return false;
     let done = false;
     try { done = mode === 'color' ? colorAt(ctx) : answerAt(ctx); } catch (err) { console.warn('magic', err); }
-    if (done) swallow = { t: performance.now(), x: e.clientX, y: e.clientY };
-  }, true);
+    return !!done;
+  }
   // the click after a handled tap does not also pick a problem, open the pop-up or press a button it was snapped to
   window.addEventListener('click', e => {
     if (!mode || !swallow || performance.now() - swallow.t > 700) return;
     const near = Math.hypot(e.clientX - swallow.x, e.clientY - swallow.y) < 48;
-    if (near || !(e.target.closest && e.target.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, .rgp-head, .ps-head'))) { e.stopPropagation(); e.preventDefault(); }
+    if (near || !(e.target.closest && e.target.closest(UI_SEL))) { e.stopPropagation(); e.preventDefault(); }
   }, true);
 
   /* ---------- history (Undo and Redo): the player's one history for the pen and the Magic pen (player.js P.hist) ---------- */
