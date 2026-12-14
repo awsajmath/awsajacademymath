@@ -301,6 +301,151 @@ const pages = [
   [[{ type: 'money_count', params: { grade: 'G2', kind: 'qrdhw', s: 1 } }], { count: 6, level: 'mixed' }]
 ];
 
+// ---------------------------------------------------------- circle the time: the digital card's own digits and the words
+const cardsIn = (svg) => [...String(svg || '').matchAll(/<text[^>]*data-digital="1"[^>]*>([^<]*)<\/text>/g)].map((x) => x[1]);
+const NW = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14,
+  fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50 };
+// a time a child writes in words: number words, "a quarter", "20 past 6", the slips "quater" and "minuts" -> timeOf
+function wordsTime(s) {
+  let x = String(s).trim().toLowerCase().replace(/^a /, '').replace(/\bquater\b/g, 'quarter').replace(/\bminuts\b/g, 'minutes');
+  x = x.replace(/\b(twenty|thirty|forty|fifty)-(one|two|three|four|five|six|seven|eight|nine)\b/g, (m0, a, b) => String(NW[a] + NW[b]));
+  x = x.replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty)\b/g, (w) => String(NW[w]));
+  x = x.replace(/^(\d+) (past|to) (\d+)$/, '$1 minutes $2 $3');
+  if (/^\d{1,2}[:.]\d\d/.test(x)) return null;            // a digital time is not words
+  return timeOf(x);
+}
+const CT_PARTS = { morning: [6, 11], afternoon: [12, 16], evening: [17, 21] };
+const CT_JOBS = { 'School starts': 'morning', 'Ali eats breakfast': 'morning', 'Noor wakes up': 'morning', 'Sara eats lunch': 'afternoon', 'School ends': 'afternoon',
+  'Omar eats dinner': 'evening', 'Noor goes to bed': 'evening' };
+const nextH = (h) => h % 12 + 1;
+function oneCard(p, H) {
+  const c = cardsIn(p.picture);
+  H.ok(c.length === 1, 'circle time: one digital card');
+  const x = /^(\d{1,2}):(\d\d)$/.exec(c[0] || '');
+  if (!x) return null;
+  H.ok(+x[1] >= 1 && +x[1] <= 12 && +x[2] < 60, 'circle time: a 12-hour card');
+  return { h: +x[1], m: +x[2] };
+}
+Object.assign(solve, {
+  time_words(p, H) {
+    const form = formOf(p), out = { score: [FORM[form]] };
+    H.ok(/aria-label="a digital clock"/.test(p.picture), 'time_words: the picture is the digital card');
+    if (form === 'line' && /^The time is /.test(p.prompt)) {
+      // Harder B: words -> the digital time, under an empty card
+      H.ok(cardsIn(p.picture).length === 1 && cardsIn(p.picture)[0] === '', 'time_words: B has an empty card');
+      const w = /^The time is (.+)\. Write the digital time\.$/.exec(p.prompt), t = w && timeOf(w[1]);
+      H.ok(!!t && /\bto\b/.test(w[1]), 'time_words: B reads a "to" time');
+      out.value = (a) => { const x = /^(\d{1,2})[:.](\d\d)$/.exec(a); return !!x && +x[1] === t.h && +x[2] === t.m; };
+      out.answer = [p.line.accept[0]];
+      H.ok(p.line.accept[0] === t.h + ':' + two0(t.m), 'time_words: B writes the digital time first');
+      return out;
+    }
+    const c = oneCard(p, H);
+    const same = (t) => !!t && t.h === c.h && t.m === c.m;
+    if (form === 'abc') {
+      const hits = p.choices.items.map((x, i) => (same(timeOf(x)) ? i : -1)).filter((i) => i >= 0);
+      H.ok(hits.length === 1, 'time_words: exactly one choice is the card\'s time');
+      p.choices.items.forEach((x, i) => {
+        if (i === hits[0]) return;
+        const y = /^(\d+) minutes? (past|to) (\d+)$/.exec(x);
+        H.ok(!!y && ((+y[1] === c.h && +y[3] === c.m && y[2] === 'past') || (+y[1] === c.m && +y[3] === c.h && y[2] === 'to') || (+y[1] === c.m && +y[3] === nextH(c.h) && y[2] === 'past')),
+          'time_words: every wrong choice is a real mistake (swapped, "to" for "past", the next hour)');
+      });
+      out.right = hits[0]; out.answer = [L(hits[0])];
+      return out;
+    }
+    if (form === 'line') {
+      H.ok(p.prompt === 'Write the time the digital clock shows in words.', 'time_words: A asks for words');
+      out.value = (a) => same(wordsTime(a));
+      out.answer = [p.line.accept[0]];
+      H.ok(p.line.accept.length >= 4 && p.line.accept.some((a) => /[a-z]-?[a-z]* minutes (past|to) [a-z]+$/.test(a) && !/\d/.test(a)), 'time_words: the key has numbers as words');
+      return out;
+    }
+    const f = p.frame;
+    if (f === '[] minutes past []') out.answer = [String(c.m), String(c.h)];
+    else if (f === '[] minutes to []') { H.ok(c.m > 30, 'time_words: "to" only after half past'); out.answer = [String(60 - c.m), String(nextH(c.h))]; }
+    else if (f === 'quarter past []') { H.ok(c.m === 15, 'time_words: quarter past is :15'); out.answer = [String(c.h)]; }
+    else if (f === 'quarter to []') { H.ok(c.m === 45, 'time_words: quarter to is :45'); out.answer = [String(nextH(c.h))]; }
+    else H.ok(false, 'time_words: reads the frame ' + f);
+    return out;
+  },
+  time_digital(p, H) {
+    const form = formOf(p), out = { score: [FORM[form]] };
+    H.ok(/aria-label="a digital clock"/.test(p.picture), 'time_digital: the picture is the digital card');
+    const w = /^(?:Circle|Write) the digital time for (.+?)(?: in the (morning|afternoon|evening))?\.$/.exec(p.prompt);
+    H.ok(!!w, 'time_digital: reads the words');
+    const t = timeOf(w[1]), part = w[2];
+    H.ok(!!t && !/^\d{1,2}:\d\d/.test(w[1]), 'time_digital: the words are a time in words');
+    let H24 = null;
+    if (part) { const [lo, hi] = CT_PARTS[part], cand = [t.h % 12, t.h % 12 + 12].filter((x) => x >= lo && x <= hi); H.ok(cand.length === 1, 'time_digital: the time of day fixes a.m. or p.m.'); H24 = cand[0]; }
+    const ap = H24 == null ? '' : H24 < 12 ? 'a.m.' : 'p.m.';
+    if (form === 'abc') {
+      H.ok(!part, 'time_digital: Easier has no time of day');
+      const hits = [];
+      ['A', 'B', 'C'].forEach((Lt, i) => {
+        const c = cardsIn(H.part(p.picture, 'card' + Lt)), x = /^(\d{1,2}):(\d\d)$/.exec(c[0] || '');
+        H.ok(c.length === 1 && !!x, 'time_digital: each card shows a time');
+        if (!x) return;
+        if (+x[1] === t.h && +x[2] === t.m) hits.push(i);
+        else {
+          const nx = nextH(t.h);
+          H.ok(+x[1] === nx && (+x[2] === 60 - t.m || +x[2] === t.m), 'time_digital: every wrong card is a real mistake ("to" as "past", the hour not taken back)');
+          H.ok(!!p.choices.why[i], 'time_digital: every wrong card names its mistake');
+        }
+      });
+      H.ok(hits.length === 1, 'time_digital: exactly one card is the time');
+      H.ok(p.choices.style === 'circle' && p.choices.items.join() === 'A,B,C', 'time_digital: circle A, B or C');
+      out.right = hits[0]; out.answer = ['ABC'[hits[0]]];
+      return out;
+    }
+    H.ok(cardsIn(p.picture).length === 1 && cardsIn(p.picture)[0] === '', 'time_digital: an empty card to fill');
+    if (form === 'line') {
+      H.ok(!!part, 'time_digital: Harder adds the time of day');
+      out.value = (a) => {
+        let x = /^(\d{1,2}):(\d\d) (a\.m\.|am|p\.m\.|pm)$/.exec(a);
+        if (x) return +x[1] === t.h && +x[2] === t.m && x[3].replace(/\./g, '') === ap.replace(/\./g, '');
+        x = /^(\d\d):(\d\d)$/.exec(a);
+        return !!x && +x[1] === H24 && H24 >= 13 && +x[2] === t.m;
+      };
+      out.answer = [p.line.accept[0]];
+      return out;
+    }
+    H.ok(p.frame === '[]:[]' + (part ? ' ' + ap : ''), 'time_digital: Same boxes, the a.m. or p.m. printed when the words say the time of day');
+    out.answer = [String(t.h), two0(t.m)];
+    return out;
+  },
+  time_ampm(p, H) {
+    const form = formOf(p), out = { score: [form === 'line' ? 2 : p.choices.pre != null ? 1 : 0] };
+    H.ok(/aria-label="a digital clock"/.test(p.picture), 'time_ampm: the picture is the digital card');
+    const c = oneCard(p, H), sky = (/data-sky="(day|night)"/.exec(p.picture) || [])[1] || '';
+    let part = (/ in the (morning|afternoon|evening)\. /.exec(p.prompt) || [])[1];
+    const job = /^(.+?)(?: in the (?:morning|afternoon|evening))?\. (?:Circle|Write)/.exec(p.prompt);
+    if (!part && job) part = CT_JOBS[job[1]];
+    if (!part && !job) { H.ok(sky === 'day' && c.h >= 6 && c.h <= 11, 'time_ampm: with no words, the sun and a morning hour'); part = 'morning'; }
+    H.ok(!!part, 'time_ampm: the words give the time of day');
+    const [lo, hi] = CT_PARTS[part], cand = [c.h % 12, c.h % 12 + 12].filter((x) => x >= lo && x <= hi);
+    H.ok(cand.length === 1, 'time_ampm: the card fits the time of day');
+    const H24 = cand[0], ap = H24 < 12 ? 'a.m.' : 'p.m.';
+    if (sky) H.ok(sky === (H24 < 17 ? 'day' : 'night'), 'time_ampm: the sun or moon tile fits the time');
+    if (out.score[0] === 0) H.ok(!!sky, 'time_ampm: Easier has the sun or moon tile'); else H.ok(!sky, 'time_ampm: no tile on Same and Harder');
+    if (form === 'line') {
+      H.ok(!/ in the /.test(p.prompt) && /Write the time with a\.m\. or p\.m\.$/.test(p.prompt), 'time_ampm: Harder gives only the job');
+      out.value = (a) => { const x = /^(\d{1,2}):(\d\d) (a\.m\.|am|p\.m\.|pm)$/.exec(a); return !!x && +x[1] === c.h && +x[2] === c.m && x[3].replace(/\./g, '') === ap.replace(/\./g, ''); };
+      out.answer = [p.line.accept[0]];
+      return out;
+    }
+    H.ok(p.choices.style === 'circle' && p.choices.items.join() === 'a.m.,p.m.', 'time_ampm: circle a.m. or p.m.');
+    if (out.score[0] === 1) H.ok(p.choices.pre === c.h + ':' + two0(c.m), 'time_ampm: Same prints the card time before a.m. p.m.');
+    out.right = p.choices.items.indexOf(ap); out.answer = [ap];
+    return out;
+  }
+});
+params.time_words = [{ look: 'dframe', s: 0, af: 'box', grades: ['G2'] }, { s: 0, af: 'box', grades: ['G3'] }];
+params.time_digital = [{ look: 'light', s: 0, af: 'box' }, { look: 'light', s: 0, af: 'box', part: true }];
+params.time_ampm = [{ look: 'light', s: 0, af: 'box' }];
+pages.push([[{ type: 'time_words', params: { grade: 'G2', look: 'dframe', s: 0, af: 'box' } }, { type: 'time_digital', params: { grade: 'G3', s: 0, af: 'box' } }], { count: 6, level: 'mixed' }],
+  [[{ type: 'time_ampm', params: { grade: 'G2', s: 0, af: 'box' } }], { count: 4, level: 'mixed' }]);
+
 // ---------------------------------------------------------- strand checks the shared runner calls (extra)
 function extra(H) {
   const R = H.R;
@@ -315,6 +460,14 @@ function extra(H) {
     H.ok(list[s.tier].af === 'box' && list[e.tier].af === 'abc' && list[h.tier].af === 'draw' && e.tier === s.tier - 1 && h.tier === s.tier + 1, 'clock_match: Easier circles, Same boxes, Harder draws, one step each');
     H.ok(h.meta.check === 'teacher' && !h.choices && !h.line && h.boxes.length === 0, 'clock_match: Harder is a drawing the teacher checks');
   }
+  // circle the time: Easier choices, Same boxes (a.m. / p.m.: the card time and a.m. p.m. to circle), Harder a line, one step each;
+  // time_words Harder mixes A (words) and B (words -> digital) by the version code
+  for (const [t, P] of [['time_words', { grade: 'G2', look: 'dframe', s: 0, af: 'box' }], ['time_digital', { grade: 'G3', s: 0, af: 'box', part: true }], ['time_ampm', { grade: 'G2', s: 0, af: 'box' }]]) {
+    const list = R.tiers(t, P), e = R.generate(t, P, 'easier', 'v3'), s = R.generate(t, P, 'same', 'v3'), h = R.generate(t, P, 'harder', 'v3');
+    H.ok(list[s.tier].af === 'box' && list[e.tier].af === 'abc' && list[h.tier].af === 'line' && e.tier === s.tier - 1 && h.tier === s.tier + 1 && !!e.choices && !!h.line, t + ': Easier is choices, Same boxes, Harder a line, one step each');
+  }
+  const kinds = new Set(); for (let sd = 1; sd <= 40; sd++) kinds.add(/^The time is /.test(R.generate('time_words', { grade: 'G2', look: 'dframe', s: 0, af: 'box' }, 'harder', sd).prompt) ? 'B' : 'A');
+  H.ok(kinds.size === 2, 'time_words: Harder mixes A (write the words) and B (write the digital time)');
   // the one house clock: the same drawing as lessons/_kit/clock.js (blue hour hand, red minute hand)
   const C = require('../../_kit/clock.js'), p = R.generate('clock_read', { grade: 'G2', kind: 'past' }, 'same', 'v5');
   H.ok(p.picture === C.clockSVG(p.meta.h, p.meta.m, { size: 200, label: 'a clock' }), 'clock_read: Same draws the shared house clock exactly');
@@ -322,7 +475,7 @@ function extra(H) {
   H.ok(fs.readFileSync(path.join(__dirname, '../../paper/clock.js'), 'utf8') === fs.readFileSync(path.join(__dirname, '../../_kit/clock.js'), 'utf8'), 'clock_read: lessons/paper/clock.js is the house clock');
 }
 
-module.exports = { strand: 'clockmoney', strandId: 'measurement', solve, params, pages, extra, readers: { readClock, timeOf, readMoney, amountOf, usual } };
+module.exports = { strand: 'clockmoney', strandId: 'measurement', solve, params, pages, extra, readers: { readClock, timeOf, readMoney, amountOf, usual, wordsTime, cardsIn } };
 
 if (require.main === module) {
   const cp = require('child_process'), path = require('path');

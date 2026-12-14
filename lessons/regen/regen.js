@@ -1184,8 +1184,9 @@
   function tokens(s) { return (String(s).match(/\d[\d,.]*\d|\d/g) || []).map(function (x) { return x.replace(/,/g, ''); }); }
   function leaks(p) {
     // the numbers of a measuring scale (a chart's axis, a pictogram key's "= 2") are marked data-scale="1": they are part
-    // of the tool the student reads, not the answer, so they are left out of the check
-    if (/data-scale="1"/.test(p.picture || '')) return leaks(Object.assign({}, p, { picture: p.picture.replace(/<text[^>]*data-scale="1"[^>]*>[^<]*<\/text>/g, '') }));
+    // of the tool the student reads, not the answer, so they are left out of the check; so are a chart's labels when the
+    // answer is one of them (data-tool="1": "Which sport ...? Write it.", strands/charts.js)
+    if (/data-(?:scale|tool)="1"/.test(p.picture || '')) return leaks(Object.assign({}, p, { picture: p.picture.replace(/<text[^>]*data-(?:scale|tool)="1"[^>]*>[^<]*<\/text>/g, '') }));
     var text = studentText(p), tk = tokens(text);
     if (p.choices) return false; // the choices are on the page by design; the checker proves exactly one is right
     // a writing line (p.line): no right way to write the answer may be on the page

@@ -84,7 +84,8 @@ function checkProblem(mod, p, what) {
   const s = mod.solve[p.type](p, H);
   const strip = (a) => String(a).replace(/[,.]/g, '');
   if (p.line) ok(s.answer.length === 1 && s.answer[0] === p.answerParts[0], what + ': answer is correct');
-  else ok(JSON.stringify(s.answer.map(strip)) === JSON.stringify(p.answerParts), what + ': answer is correct');
+  // (a circled word may carry points, "a.m.": a choice's parts are compared without them too)
+  else ok(JSON.stringify(s.answer.map(strip)) === JSON.stringify(p.choices ? p.answerParts.map(strip) : p.answerParts), what + ': answer is correct');
   // a choice card (A True / B False, circle one): no digit boxes; the solver's own right choice must be the card's
   if (p.choices) {
     ok(p.boxes.length === 0 && p.answerDigits.length === 0, what + ': a choice card has no digit boxes');
