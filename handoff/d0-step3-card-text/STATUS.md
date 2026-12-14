@@ -38,3 +38,8 @@ All 38 batches done.
 2. Browser tests vs main
 3. Fable sample 4 (bar: no fails)
 4. NOTE.md counts, PR body, tell L6, decision card for Ana
+
+## Main merge with PR 96 and 98 (14 Dec, after the batch merge)
+- Main 1217dd7c1 (PR 96 bundles, PR 98 shared styles, PR 99 G5 key lessons) merged in. The shallow clone gave an old merge base, so 9 QA screenshots in lessons/_kit/handoff/team/qa/guide_tabs conflicted; they now match main.
+- After the merge: card_text_k3.py check 0 would change; verify_final 4 known mismatches; escape_scan 4,268 pages 0 failed; check_guide3 37 (= main); outside.py only the o'clock hand fix.
+- publish.py --check: lessons/bundles and lessons/styles up to date (card text lives in index.html, not in the bundled papers, guide3, res or paper_matches files), so no bundle rebuild was needed. Published 11,164 files, 0.696 GB.
