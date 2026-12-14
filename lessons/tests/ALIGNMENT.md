@@ -8,13 +8,13 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 |---|---|---|---|---|---|
 | PK | 17 | 102 | 574 | 29 (5%) | 0 |
 | K | 11 | 66 | 410 | 184 (44%) | 0 |
-| G1 | 8 | 48 | 306 | 138 (45%) | 0 |
-| G2 | 11 | 66 | 384 | 168 (43%) | 0 |
-| G3 | 12 | 68 | 458 | 108 (23%) | 0 |
+| G1 | 7 | 42 | 282 | 132 (46%) | 0 |
+| G2 | 10 | 60 | 354 | 152 (42%) | 0 |
+| G3 | 11 | 66 | 452 | 108 (23%) | 0 |
 | G4 | 13 | 78 | 553 | 170 (30%) | 0 |
 | G5 | 13 | 70 | 416 | 190 (45%) | 0 |
 
-No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Patterns & Relationships, K.MD.4 Time, G1.OA.2 Multiplication and Division, G4.MD.4 Volume.
+No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Patterns & Relationships, K.MD.4 Time, G1.MD.3 Mass, Capacity and Temperature, G1.OA.2 Multiplication and Division, G2.OA.2 Multiplication and Division B, G3.MD.3 Money, G4.MD.4 Volume.
 
 ## PK.CC.1 Match, Sort & Compare
 
@@ -1777,64 +1777,6 @@ Pre Part 1 (all pacings): grades PK, K; 4 questions; thin; gate 0 FAIL, 4 WARN.
 | Compare lengths and heights | `G1_Compare_lengths_and_heights` | W21 | 1.MD.A.1, 2.MD.A.4 | 3 (1.MD.A.1; Exit ticket 1; as in the lesson, no number to change); 4 (1.MD.A.1; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 3) |
 | Order lengths and heights | `G1_Order_lengths_and_heights` | W22 | 1.MD.A.1, 2.MD.A.4 | 5 (1.MD.A.1; Exit ticket 2; numbers changed); 6 (1.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2); 6 (You Do 1) |
 
-## G1.MD.3 Mass, Capacity and Temperature
-
-Pre Part 1: none (no lower-grade question).
-
-| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
-|---|---|---|---|---|---|---|
-| Standard pacing | 2 | 2 | 4 / 4 | 2 of 8 | W22 | 0 FAIL, 15 WARN |
-| Priority pacing | 2 | 2 | 4 / 4 | 2 of 8 | W22 | 0 FAIL, 15 WARN |
-| Essential pacing | 2 | 2 | 4 / 4 | 2 of 8 | W23 | 0 FAIL, 15 WARN |
-
-### Standard pacing
-
-| Lesson | Id | Week | Lesson codes | Pre | Post |
-|---|---|---|---|---|---|
-| Compare mass | `G1_Compare_mass` | W22 | K.MD.A.2 | 1 (K.MD.A.2; Exit ticket 2; numbers changed); 2 (K.MD.A.2; You Do 5; as in the lesson, no number to change, choices in a new order) | 1 (Exit ticket 2); 2 (You Do 5) |
-| Compare volume and capacity | `G1_Compare_volume_and_capacity` | W22 | K.MD.A.2, 1.MD.A.1 (readiness), 3.MD.A.2 | 3 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 4 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 3 (Exit ticket 2); 4 (You Do 2) |
-
-- WARN ccss: G1.MD.3 Standard pre 1: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Standard pre 2: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Standard pre 3: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Standard pre 4: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Standard post 1: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Standard post 2: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Standard post 3: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Standard post 4: K.MD.A.2 is below G1 (the lesson has no G1 code)
-
-### Priority pacing
-
-| Lesson | Id | Week | Lesson codes | Pre | Post |
-|---|---|---|---|---|---|
-| Compare mass | `G1_Compare_mass` | W22 | K.MD.A.2 | 1 (K.MD.A.2; Exit ticket 2; numbers changed); 2 (K.MD.A.2; You Do 5; as in the lesson, no number to change, choices in a new order) | 1 (Exit ticket 2); 2 (You Do 5) |
-| Compare volume and capacity | `G1_Compare_volume_and_capacity` | W22 | K.MD.A.2, 1.MD.A.1 (readiness), 3.MD.A.2 | 3 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 4 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 3 (Exit ticket 2); 4 (You Do 2) |
-
-- WARN ccss: G1.MD.3 Priority pre 1: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Priority pre 2: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Priority pre 3: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Priority pre 4: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Priority post 1: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Priority post 2: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Priority post 3: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Priority post 4: K.MD.A.2 is below G1 (the lesson has no G1 code)
-
-### Essential pacing
-
-| Lesson | Id | Week | Lesson codes | Pre | Post |
-|---|---|---|---|---|---|
-| Compare mass | `G1_Compare_mass` | W22 | K.MD.A.2 | 1 (K.MD.A.2; Exit ticket 2; numbers changed); 2 (K.MD.A.2; You Do 5; as in the lesson, no number to change, choices in a new order) | 1 (Exit ticket 2); 2 (You Do 5) |
-| Compare volume and capacity | `G1_Compare_volume_and_capacity` | W23 | K.MD.A.2, 1.MD.A.1 (readiness), 3.MD.A.2 | 3 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 4 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 3 (Exit ticket 2); 4 (You Do 2) |
-
-- WARN ccss: G1.MD.3 Essential pre 1: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Essential pre 2: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Essential pre 3: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Essential pre 4: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Essential post 1: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Essential post 2: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Essential post 3: K.MD.A.2 is below G1 (the lesson has no G1 code)
-- WARN ccss: G1.MD.3 Essential post 4: K.MD.A.2 is below G1 (the lesson has no G1 code)
-
 ## G1.MD.4 Time
 
 Pre Part 1 (all pacings): grades PK, K; 2 questions; thin; gate 0 FAIL, 3 WARN.
@@ -2066,36 +2008,6 @@ Pre Part 1 (all pacings): grades PK, K, G1; 9 questions; gate 0 FAIL, 5 WARN.
 | Make decisions | `G2_Make_decisions` | W09 | 2.NBT.B.5, 2.NBT.B.7 | 6 (2.NBT.B.5, 2.NBT.B.7; You Do 1; numbers changed) | 6 (You Do 1) |
 | Add up to four two-digit numbers | `G2_Add_up_to_four_two_digit_numbers` | W09 | 2.NBT.B.6 | 7 (2.NBT.B.6; You Do 1; as in the lesson, no number to change) | 7 (You Do 2) |
 | Apply number bonds within 10 | `G2_Apply_number_bonds_within_10` | W09 | 2.OA.B.2 | 8 (2.OA.B.2; You Do 1; numbers changed) | 8 (You Do 1) |
-
-## G2.OA.2 Multiplication and Division B
-
-Pre Part 1: none (no lower-grade question).
-
-| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
-|---|---|---|---|---|---|---|
-| Standard pacing | 2 | 2 | 6 / 6 | 8 of 12 | W12 | 0 FAIL, 4 WARN |
-| Priority pacing | 2 | 2 | 6 / 6 | 8 of 12 | W13 | 0 FAIL, 4 WARN |
-| Essential pacing | 1 | 1 | 3 / 3 | 0 of 6 | W12 | 0 FAIL, 6 WARN |
-
-### Standard pacing
-
-| Lesson | Id | Week | Lesson codes | Pre | Post |
-|---|---|---|---|---|---|
-| Multiples of 10 | `G2_Multiples_of_10` | W09 | 2.NBT.A.2, 3.NBT.A.3 | 1 (2.NBT.A.2; You Do 1; as in the lesson, no number to change); 2 (2.NBT.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
-| Reasoning about multiplication | `G2_Reasoning_about_multiplication` | W12 | 2.OA.C.4, 3.OA.B.5 | 3 (2.OA.C.4; You Do 1; numbers changed); 4 (2.OA.C.4; You Do 6; numbers changed); 5 (2.OA.C.4; You Do 6; numbers changed); 6 (2.OA.C.4; You Do 6; numbers changed) | 3 (You Do 1); 4 (You Do 6); 5 (You Do 6); 6 (You Do 6) |
-
-### Priority pacing
-
-| Lesson | Id | Week | Lesson codes | Pre | Post |
-|---|---|---|---|---|---|
-| Multiples of 10 | `G2_Multiples_of_10` | W09 | 2.NBT.A.2, 3.NBT.A.3 | 1 (2.NBT.A.2; You Do 1; as in the lesson, no number to change); 2 (2.NBT.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
-| Reasoning about multiplication | `G2_Reasoning_about_multiplication` | W13 | 2.OA.C.4, 3.OA.B.5 | 3 (2.OA.C.4; You Do 1; numbers changed); 4 (2.OA.C.4; You Do 6; numbers changed); 5 (2.OA.C.4; You Do 6; numbers changed); 6 (2.OA.C.4; You Do 6; numbers changed) | 3 (You Do 1); 4 (You Do 6); 5 (You Do 6); 6 (You Do 6) |
-
-### Essential pacing
-
-| Lesson | Id | Week | Lesson codes | Pre | Post |
-|---|---|---|---|---|---|
-| Multiples of 10 | `G2_Multiples_of_10` | W09 | 2.NBT.A.2, 3.NBT.A.3 | 1 (2.NBT.A.2; You Do 1; as in the lesson, no number to change); 2 (2.NBT.A.2; You Do 2; as in the lesson, no number to change); 3 (2.NBT.A.2; You Do 3; as in the lesson, no number to change) | 1 (Exit ticket 1); 2 (Exit ticket 2); 3 (You Do 4) |
 
 ## G2.OA.1 Multiplication and Division A
 
@@ -2789,27 +2701,6 @@ Pre Part 1 (all pacings): grades K, G1, G2; 12 questions; gate 0 FAIL, 6 WARN.
 | Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W22 | 3.MD.A.2 | 6 (3.MD.A.2; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
 | Measure to the half and quarter inch | `G3_Measure_to_the_half_and_quarter_inch` | W27 | 3.MD.B.4 | 7 (3.MD.B.4; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
 | Build a line plot from inch measurements | `G3_Build_a_line_plot_from_inch_measurements` | W27 | 3.MD.B.4 | 8 (3.MD.B.4; Exit ticket 2; as in the lesson, no number to change) | 8 (You Do 1) |
-
-## G3.MD.3 Money
-
-Pre Part 1: none (no lower-grade question).
-
-| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
-|---|---|---|---|---|---|---|
-| Standard pacing | 1 | 1 | 3 / 3 | 0 of 6 | W23 | 0 FAIL, 12 WARN |
-
-### Standard pacing
-
-| Lesson | Id | Week | Lesson codes | Pre | Post |
-|---|---|---|---|---|---|
-| Compare amounts of money | `G3_Compare_amounts_of_money` | W22 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 2; as in the lesson, no number to change); 2 (2.MD.C.8; You Do 3; as in the lesson, no number to change); 3 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 5); 2 (You Do 1); 3 (You Do 2) |
-
-- WARN ccss: G3.MD.3 Standard pre 1: 2.MD.C.8 is below G3 (the lesson has no G3 code)
-- WARN ccss: G3.MD.3 Standard pre 2: 2.MD.C.8 is below G3 (the lesson has no G3 code)
-- WARN ccss: G3.MD.3 Standard pre 3: 2.MD.C.8 is below G3 (the lesson has no G3 code)
-- WARN ccss: G3.MD.3 Standard post 1: 2.MD.C.8 is below G3 (the lesson has no G3 code)
-- WARN ccss: G3.MD.3 Standard post 2: 2.MD.C.8 is below G3 (the lesson has no G3 code)
-- WARN ccss: G3.MD.3 Standard post 3: 2.MD.C.8 is below G3 (the lesson has no G3 code)
 
 ## G3.MD.4 Time
 

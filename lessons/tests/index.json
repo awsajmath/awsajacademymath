@@ -199,7 +199,7 @@
  },
  "unit_tests": {
   "about": "Lesson-focused unit assessments, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. Built by lessons/_kit/render_unit_test.py; items from real lesson problems (tests/lesson_items.py).",
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "units": [
    {
     "unit": "PK.CC.1",
@@ -3320,84 +3320,6 @@
     }
    },
    {
-    "unit": "G1.MD.3",
-    "name": "Mass, Capacity and Temperature",
-    "grade": "G1",
-    "strand": "Measurement",
-    "items": "g1-mass-capacity-and-temperature/items.json",
-    "part1": {
-     "grades": [],
-     "skills": [],
-     "items": 0,
-     "thin": true
-    },
-    "versions": {
-     "standard": {
-      "test_week": "W22",
-      "lessons": [
-       "G1_Compare_mass",
-       "G1_Compare_volume_and_capacity"
-      ],
-      "files": {
-       "pre": {
-        "paper": "g1-mass-capacity-and-temperature/standard-pre.pdf",
-        "key": "g1-mass-capacity-and-temperature/standard-pre-key.pdf",
-        "items": 4,
-        "pages": 2
-       },
-       "post": {
-        "paper": "g1-mass-capacity-and-temperature/standard-post.pdf",
-        "key": "g1-mass-capacity-and-temperature/standard-post-key.pdf",
-        "items": 4,
-        "pages": 2
-       }
-      }
-     },
-     "priority": {
-      "test_week": "W22",
-      "lessons": [
-       "G1_Compare_mass",
-       "G1_Compare_volume_and_capacity"
-      ],
-      "files": {
-       "pre": {
-        "paper": "g1-mass-capacity-and-temperature/priority-pre.pdf",
-        "key": "g1-mass-capacity-and-temperature/priority-pre-key.pdf",
-        "items": 4,
-        "pages": 2
-       },
-       "post": {
-        "paper": "g1-mass-capacity-and-temperature/priority-post.pdf",
-        "key": "g1-mass-capacity-and-temperature/priority-post-key.pdf",
-        "items": 4,
-        "pages": 2
-       }
-      }
-     },
-     "essential": {
-      "test_week": "W23",
-      "lessons": [
-       "G1_Compare_mass",
-       "G1_Compare_volume_and_capacity"
-      ],
-      "files": {
-       "pre": {
-        "paper": "g1-mass-capacity-and-temperature/essential-pre.pdf",
-        "key": "g1-mass-capacity-and-temperature/essential-pre-key.pdf",
-        "items": 4,
-        "pages": 2
-       },
-       "post": {
-        "paper": "g1-mass-capacity-and-temperature/essential-post.pdf",
-        "key": "g1-mass-capacity-and-temperature/essential-post-key.pdf",
-        "items": 4,
-        "pages": 2
-       }
-      }
-     }
-    }
-   },
-   {
     "unit": "G1.MD.4",
     "name": "Time",
     "grade": "G1",
@@ -3818,83 +3740,6 @@
         "key": "g2-addition-and-subtraction/essential-post-key.pdf",
         "items": 8,
         "pages": 3
-       }
-      }
-     }
-    }
-   },
-   {
-    "unit": "G2.OA.2",
-    "name": "Multiplication and Division B",
-    "grade": "G2",
-    "strand": "Multiplication, Division, Operations",
-    "items": "g2-multiplication-and-division-b/items.json",
-    "part1": {
-     "grades": [],
-     "skills": [],
-     "items": 0,
-     "thin": true
-    },
-    "versions": {
-     "standard": {
-      "test_week": "W12",
-      "lessons": [
-       "G2_Multiples_of_10",
-       "G2_Reasoning_about_multiplication"
-      ],
-      "files": {
-       "pre": {
-        "paper": "g2-multiplication-and-division-b/standard-pre.pdf",
-        "key": "g2-multiplication-and-division-b/standard-pre-key.pdf",
-        "items": 6,
-        "pages": 3
-       },
-       "post": {
-        "paper": "g2-multiplication-and-division-b/standard-post.pdf",
-        "key": "g2-multiplication-and-division-b/standard-post-key.pdf",
-        "items": 6,
-        "pages": 3
-       }
-      }
-     },
-     "priority": {
-      "test_week": "W13",
-      "lessons": [
-       "G2_Multiples_of_10",
-       "G2_Reasoning_about_multiplication"
-      ],
-      "files": {
-       "pre": {
-        "paper": "g2-multiplication-and-division-b/priority-pre.pdf",
-        "key": "g2-multiplication-and-division-b/priority-pre-key.pdf",
-        "items": 6,
-        "pages": 3
-       },
-       "post": {
-        "paper": "g2-multiplication-and-division-b/priority-post.pdf",
-        "key": "g2-multiplication-and-division-b/priority-post-key.pdf",
-        "items": 6,
-        "pages": 3
-       }
-      }
-     },
-     "essential": {
-      "test_week": "W12",
-      "lessons": [
-       "G2_Multiples_of_10"
-      ],
-      "files": {
-       "pre": {
-        "paper": "g2-multiplication-and-division-b/essential-pre.pdf",
-        "key": "g2-multiplication-and-division-b/essential-pre-key.pdf",
-        "items": 3,
-        "pages": 2
-       },
-       "post": {
-        "paper": "g2-multiplication-and-division-b/essential-post.pdf",
-        "key": "g2-multiplication-and-division-b/essential-post-key.pdf",
-        "items": 3,
-        "pages": 2
        }
       }
      }
@@ -5325,41 +5170,6 @@
         "key": "g3-length-and-perimeter/essential-post-key.pdf",
         "items": 8,
         "pages": 2
-       }
-      }
-     }
-    }
-   },
-   {
-    "unit": "G3.MD.3",
-    "name": "Money",
-    "grade": "G3",
-    "strand": "Measurement",
-    "items": "g3-money/items.json",
-    "part1": {
-     "grades": [],
-     "skills": [],
-     "items": 0,
-     "thin": true
-    },
-    "versions": {
-     "standard": {
-      "test_week": "W23",
-      "lessons": [
-       "G3_Compare_amounts_of_money"
-      ],
-      "files": {
-       "pre": {
-        "paper": "g3-money/standard-pre.pdf",
-        "key": "g3-money/standard-pre-key.pdf",
-        "items": 3,
-        "pages": 1
-       },
-       "post": {
-        "paper": "g3-money/standard-post.pdf",
-        "key": "g3-money/standard-post-key.pdf",
-        "items": 3,
-        "pages": 1
        }
       }
      }
@@ -8216,8 +8026,23 @@
     "why": "no lessons of its own on the calendar"
    },
    {
+    "unit": "G1.MD.3",
+    "name": "Mass, Capacity and Temperature",
+    "why": "no lessons of its own on the calendar"
+   },
+   {
     "unit": "G1.OA.2",
     "name": "Multiplication and Division",
+    "why": "no lessons of its own on the calendar"
+   },
+   {
+    "unit": "G2.OA.2",
+    "name": "Multiplication and Division B",
+    "why": "no lessons of its own on the calendar"
+   },
+   {
+    "unit": "G3.MD.3",
+    "name": "Money",
     "why": "no lessons of its own on the calendar"
    },
    {

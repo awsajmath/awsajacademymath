@@ -3,11 +3,11 @@
  "site": "https://awsaj-math.tjm-my-worker.workers.dev",
  "generated": "2026-11-29",
  "counts": {
-  "forms": 142,
+  "forms": 139,
   "strand": 14,
   "rung": 43,
-  "unit": 85,
-  "questions": 3994
+  "unit": 82,
+  "questions": 3934
  },
  "forms": [
   {
@@ -66,25 +66,6 @@
    ],
    "paper": "https://awsaj-math.tjm-my-worker.workers.dev/lessons/tests/g1-length-and-height/standard-pre.pdf",
    "questions": 36
-  },
-  {
-   "form": "Unit assessment G1 G1.MD.3 Mass, Capacity and Temperature",
-   "type": "unit",
-   "grade": "G1",
-   "unit": "G1.MD.3",
-   "name": "Mass, Capacity and Temperature",
-   "items_json": "https://awsaj-math.tjm-my-worker.workers.dev/lessons/tests/g1-mass-capacity-and-temperature/items.json",
-   "path": "versions.{standard,priority,essential}.forms.{pre,post}.items",
-   "sections": [
-    "standard-pre",
-    "standard-post",
-    "priority-pre",
-    "priority-post",
-    "essential-pre",
-    "essential-post"
-   ],
-   "paper": "https://awsaj-math.tjm-my-worker.workers.dev/lessons/tests/g1-mass-capacity-and-temperature/standard-pre.pdf",
-   "questions": 24
   },
   {
    "form": "Unit assessment G1 G1.NBT.1 Place Value",
@@ -277,25 +258,6 @@
    "questions": 48
   },
   {
-   "form": "Unit assessment G2 G2.OA.2 Multiplication and Division B",
-   "type": "unit",
-   "grade": "G2",
-   "unit": "G2.OA.2",
-   "name": "Multiplication and Division B",
-   "items_json": "https://awsaj-math.tjm-my-worker.workers.dev/lessons/tests/g2-multiplication-and-division-b/items.json",
-   "path": "versions.{standard,priority,essential}.forms.{pre,post}.items",
-   "sections": [
-    "standard-pre",
-    "standard-post",
-    "priority-pre",
-    "priority-post",
-    "essential-pre",
-    "essential-post"
-   ],
-   "paper": "https://awsaj-math.tjm-my-worker.workers.dev/lessons/tests/g2-multiplication-and-division-b/standard-pre.pdf",
-   "questions": 30
-  },
-  {
    "form": "Unit assessment G2 G2.NBT.1 Place Value",
    "type": "unit",
    "grade": "G2",
@@ -446,21 +408,6 @@
    ],
    "paper": "https://awsaj-math.tjm-my-worker.workers.dev/lessons/tests/g3-length-and-perimeter/standard-pre.pdf",
    "questions": 48
-  },
-  {
-   "form": "Unit assessment G3 G3.MD.3 Money",
-   "type": "unit",
-   "grade": "G3",
-   "unit": "G3.MD.3",
-   "name": "Money",
-   "items_json": "https://awsaj-math.tjm-my-worker.workers.dev/lessons/tests/g3-money/items.json",
-   "path": "versions.{standard,priority,essential}.forms.{pre,post}.items",
-   "sections": [
-    "standard-pre",
-    "standard-post"
-   ],
-   "paper": "https://awsaj-math.tjm-my-worker.workers.dev/lessons/tests/g3-money/standard-pre.pdf",
-   "questions": 6
   },
   {
    "form": "Unit assessment G3 G3.OA.1 Multiplication and Division A",
