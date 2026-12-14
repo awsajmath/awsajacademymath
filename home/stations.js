@@ -30,7 +30,6 @@
     });
   }
   function papers(path) { var k = String(path).replace(/\/$/, "").split("/").pop(); return once("P" + k, function () { return fetch("lessons/papers/" + k + "/parts.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }); }
-  function ladder(gid) { return once("F" + gid, function () { return fetch("lessons/papers/fluency/" + gid + ".json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }); }
   var strip = function (s) { return String(s || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim(); };
   // the SAY lines of a lesson: the quoted lines in its guide (lesson in one sentence, I Do, We Do) and slide guides, without repeats
   function sayLines(Ld, n) {
@@ -55,29 +54,10 @@
   }
 
   // ---------- the fluency page (the back of the independent paper): the ladder level's facts with joined digit boxes,
-  // and an answer card page; one A4 page each, sized to fill the station
-  var BOX = { PK: 20, K: 20, G1: 15, G2: 15, G3: 12, G4: 12, G5: 12 };
+  // and an answer card page; one A4 page each. Built by the shared lessons/player/fluencypage.js (also used by the
+  // Short lesson's print), loaded by index.html before this file.
   function fluencyPage(gid, slug, title) {
-    var w = window.open("", "_blank");
-    ladder(gid).then(function (F) {
-      if (!F || !w) { if (w) w.close(); return; }
-      var lv = (F.lessons || {})[slug] || 1, L = (F.levels || []).find(function (x) { return x.level === lv; }) || (F.levels || [])[0];
-      var items = (L.items || []).slice(0, 40), mm = BOX[gid] || 12;
-      var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-      var box = function (n, a) { var s = ""; for (var i = 0; i < n; i++) s += '<span class="d"' + (i ? ' style="border-left:2px dashed #888"' : "") + ">" + (a ? esc(String(a).padStart(n, " ").charAt(i)) : "") + "</span>"; return '<span class="bx">' + s + "</span>"; };
-      var grid = function (key) { return items.map(function (it) { return '<div class="it"><b>' + it.n + '</b><span class="p">' + esc(it.prompt) + "</span>" + box(it.boxes || String(it.answer || "").length || 2, key ? it.paper_answer || it.answer : "") + "</div>"; }).join(""); };
-      var head = function (k) { return '<div class="hd"><span>Name: ____________________</span><b>Fluency' + (k ? ": answer card" : "") + "</b><span>" + esc(title) + " · Level " + lv + "</span></div>"; };
-      w.document.write('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Fluency · ' + esc(title) + '</title><style>' +
-        '@page{size:A4;margin:10mm}body{margin:0;font-family:Lexend,Andika,system-ui,sans-serif;color:#111}.pg{page-break-after:always;padding:4mm}.pg:last-child{page-break-after:auto}' +
-        '.hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #111;padding-bottom:2mm;margin-bottom:3mm;font-size:12pt}.hd b{font-size:15pt}' +
-        '.g{display:grid;grid-template-columns:1fr 1fr;gap:2.2mm 8mm}.it{display:flex;align-items:center;gap:3mm;font-size:15pt;min-height:' + (mm + 0.5) + 'mm}.it b{font-size:10pt;color:#555;width:7mm}.p{flex:1}' +
-        '.bx{display:inline-flex;border:2.5px solid #111;border-radius:3px}.d{width:' + mm + 'mm;height:' + mm + 'mm;display:inline-grid;place-items:center;font-size:14pt;font-weight:700}' +
-        '.key .d{color:#c00}.ft{margin-top:3mm;font-size:10pt;color:#444}.tools{padding:8px;font:14px system-ui}@media print{.tools{display:none}}</style></head><body>' +
-        '<div class="tools"><button onclick="print()">Print or save as PDF</button> Print double-sided: the warm-up on the front, this page on the back. The answer card is page 2.</div>' +
-        '<div class="pg">' + head(false) + '<div class="g">' + grid(false) + '</div><div class="ft">Get it. Answer. Check with the answer card.</div></div>' +
-        '<div class="pg key">' + head(true) + '<div class="g">' + grid(true) + "</div></div></body></html>");
-      w.document.close();
-    });
+    var FP = window.AwsajFluencyPage; if (FP) return FP.open(gid, slug, title, "");
   }
 
   // ---------- the view

@@ -153,8 +153,9 @@
         for (var k = 0; k < 400; k++) {
           var a = 0, b, len;
           if (t.st && !mm) {
-            // part way: the length first (4 or more, 5 or more on the writing line), then a start that leaves room
-            var sl = ri(r, Math.min(t.af === 'line' ? 5 : 4, n - 2), n - 2);
+            // part way: the length first (4 or more, 5 or more on the writing line), then a start that leaves room.
+            // A short inch ruler (6 inches, the lesson's own) has room for 4 only: there 2 or more, so the lengths vary
+            var sl = ri(r, Math.min(t.af === 'line' ? 5 : u === 'in' && n <= 6 ? 2 : 4, n - 2), n - 2);
             var amax = Math.min(n - 1 - sl, 6);
             a = ri(r, Math.min(2, amax), amax);   // 2 or more when there is room: the end number and the mark count differ
           } else if (t.st) a = ri(r, 1, Math.max(1, Math.min(n - 3, 6)));
