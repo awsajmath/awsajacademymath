@@ -2332,7 +2332,8 @@
     for (let t = 0; t < 150 && !w.__report; t++) await new Promise(r => setTimeout(r, 100));
     const pages = [...d.querySelectorAll('#pages > .page, .page')].filter((x, i, a) => a.indexOf(x) === i);
     if (!pages.length) { fr.remove(); throw new Error('no pages'); }
-    const css = [...d.querySelectorAll('style')].map(x => x.outerHTML).join('');
+    // its style blocks and the shared style file it links (lessons/styles/; the frame below has <base href> = the sheet)
+    const css = [...d.querySelectorAll('style, link[data-shared-style]')].map(x => x.outerHTML).join('');
     const base = new URL(src, location.href).href, lvl = d.body.dataset.level || '';
     // the sheet's own <body> class and style (e.g. "fillg g2"): its CSS sizes the pictures and answer boxes by them, so a
     // page shown without them lays out differently from the sheet (pictures spilled out of their problem)
