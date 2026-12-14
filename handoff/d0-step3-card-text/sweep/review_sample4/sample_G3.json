@@ -1,0 +1,1450 @@
+[
+ {
+  "cat": "q",
+  "id": "g3-multiply-and-divide-by-6|12|1",
+  "slug": "g3-multiply-and-divide-by-6",
+  "slide": 12,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 12,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "30"
+   },
+   {
+    "n": 17,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false,
+    "hidden_answer": "30 5 24 24 6 4"
+   }
+  ],
+  "slide_text": "You Do Multiply and divide by 6 1 ★ Count the dice. Complete the sentence. 5 × 6 = Answer: 30",
+  "hidden_answer": "30",
+  "new": {
+   "concrete": [
+    "Take 5 dice.",
+    "Turn each die to 6.",
+    "Count in 6s."
+   ],
+   "visual": [
+    "Point to the 5 dice.",
+    "Count the 6 dots on 1 die.",
+    "Count in 6s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 6,
+     "total": "?",
+     "answer": 30,
+     "item": "dots"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 6,
+     "total": "?",
+     "answer": 30
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Take 5 dice.",
+     "Turn each die to 6.",
+     "Count in 6s."
+    ],
+    "visual": [
+     "Point to the 5 dice.",
+     "Count the 6 dots on 1 die.",
+     "Count in 6s."
+    ],
+    "concrete_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 5,
+      "each": 6,
+      "total": "?",
+      "answer": 30,
+      "item": "dots"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 5,
+      "each": 6,
+      "total": "?",
+      "answer": 30
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-multiply-and-divide-by-6_s12.html",
+   "/tmp/s3/review4/html/g3-multiply-and-divide-by-6_s17.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "g3-multiply-a-3-digit-number-by-a-1-digit-number|4|2",
+  "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "section": "Check",
+    "question_slide": true,
+    "hidden_answer": "102 42 1"
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "section": "Check",
+    "question_slide": false,
+    "hidden_answer": "102 42 1"
+   }
+  ],
+  "slide_text": "Check: what do I already know? Multiply a 3-digit number by a 1-digit number 5 34 × 3 = 34 × 3 = 6 7 × 6 = 7 × 6 = 7 10 tens = hundred",
+  "hidden_answer": "102 42 1",
+  "new": {
+   "concrete": [
+    "Make 7 groups of 6 counters.",
+    "Count in 6s."
+   ],
+   "visual": [
+    "Draw 7 rows of 6 dots.",
+    "Circle 5 rows: 30.",
+    "Circle the other 2 rows: 12.",
+    "Add the 2 parts."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 3 rows of 34 with base 10 rods and cubes.",
+     "Exchange 10 of the 12 ones for 1 ten.",
+     "Exchange 10 tens for a flat.",
+     "Read the total."
+    ],
+    "visual": [
+     "Draw a bar split into 30 and 4.",
+     "Multiply each part by 3: 90 and 12.",
+     "Add the parts."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Make 7 groups of 6 counters.",
+     "Count in 6s."
+    ],
+    "visual": [
+     "Draw 7 rows of 6 dots.",
+     "Circle 5 rows: 30.",
+     "Circle the other 2 rows: 12.",
+     "Add the 2 parts."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Count 10 ten rods.",
+     "Lay them on a hundred flat.",
+     "Count the flats they cover."
+    ],
+    "visual": [
+     "Draw 10 rods side by side.",
+     "Draw a square around them.",
+     "Count the squares."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-multiply-a-3-digit-number-by-a-1-digit-number_s4.html",
+   "/tmp/s3/review4/html/g3-multiply-a-3-digit-number-by-a-1-digit-number_s5.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "g3-roman-numerals|13|1",
+  "slug": "g3-roman-numerals",
+  "slide": 13,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "10 Answer: Yes. VI = 6, IV = 4, 6 + 4 = 10 = X."
+   },
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "10 Answer: Yes. VI = 6, IV = 4, 6 + 4 = 10 = X."
+   }
+  ],
+  "slide_text": "We Do Roman numerals 4 Tiny says VI + IV = X. Is Tiny correct? V I + I V = X Yes No 6 + 4 =",
+  "hidden_answer": "10 Answer: Yes. VI = 6, IV = 4, 6 + 4 = 10 = X.",
+  "new": {
+   "concrete": [
+    "Lay out letter cards: V I and I V.",
+    "Turn each card over: V = 5, I = 1.",
+    "Find each number: V I = 6, I V = 4.",
+    "Add 6 + 4 and check it against X."
+   ],
+   "visual": [
+    "Point to V I and I V on the slide.",
+    "Circle the small-before-big pair in I V.",
+    "Add 6 + 4."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay out letter cards: V I and I V.",
+     "Turn each card over: V = 5, I = 1.",
+     "Find each number: V I = 6, I V = 4.",
+     "Add 6 + 4 and check it against X."
+    ],
+    "visual": [
+     "Point to V I and I V on the slide.",
+     "Circle the small-before-big pair in I V.",
+     "Add 6 + 4."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-roman-numerals_s13.html",
+   "/tmp/s3/review4/html/g3-roman-numerals_s20.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "g3-add-two-or-more-fractions|20|1",
+  "slug": "g3-add-two-or-more-fractions",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "Answer: 4 7"
+   }
+  ],
+  "slide_text": "Extra Practice Add two or more fractions 2 ★ Complete the part-whole model. 2 7 2 7",
+  "hidden_answer": "Answer: 4 7",
+  "new": {
+   "concrete": [
+    "Take the printed sevenths strip.",
+    "Shade 2 parts, then 2 more.",
+    "Count the shaded sevenths."
+   ],
+   "visual": [
+    "Point to the 2 parts: 2 sevenths and 2 sevenths.",
+    "Draw a bar in sevenths.",
+    "Shade 2 parts, then 2 more.",
+    "Count the shaded parts."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Take the printed sevenths strip.",
+     "Shade 2 parts, then 2 more.",
+     "Count the shaded sevenths."
+    ],
+    "visual": [
+     "Point to the 2 parts: 2 sevenths and 2 sevenths.",
+     "Draw a bar in sevenths.",
+     "Shade 2 parts, then 2 more.",
+     "Count the shaded parts."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-add-two-or-more-fractions_s20.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "g3-round-to-the-nearest-10|19|2",
+  "slug": "g3-round-to-the-nearest-10",
+  "slide": 19,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 19,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true,
+    "hidden_answer": "30 150 900 Answer: 34 → 30 · 145 → 150 · 898 → 900 | 761 and 763 (765 and 767 round to 770)"
+   }
+  ],
+  "slide_text": "Exit ticket Round to the nearest 10 1 Round each number to the nearest 10. Write it in the box. 34 → 145 → 898 → 2 Circle the numbers that round to 760. 761 765 763 767 Then tick: ☐ I can do this. ☐ I need more practice.",
+  "hidden_answer": "30 150 900 Answer: 34 → 30 · 145 → 150 · 898 → 900 | 761 and 763 (765 and 767 round to 770)",
+  "new": {
+   "concrete": [
+    "Write each number on a card.",
+    "Put a counter on each number on your desk number line, 750 to 770.",
+    "Keep the cards where 760 is the closest ten."
+   ],
+   "visual": [
+    "Draw a line 750 to 770 with 755 and 765 in red.",
+    "Mark each number.",
+    "Circle each number that is closest to 760."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 750,
+     "to": 770,
+     "step": 1,
+     "labels": [
+      750,
+      755,
+      760,
+      765,
+      770
+     ],
+     "marks": [
+      761,
+      763,
+      765,
+      767
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 750,
+     "to": 770,
+     "step": 1,
+     "labels": [
+      750,
+      755,
+      760,
+      765,
+      770
+     ],
+     "marks": [
+      761,
+      763,
+      765,
+      767
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put a counter on 145 on your desk number line, 140 to 150.",
+     "Count the jumps back to 140.",
+     "Count the jumps on to 150.",
+     "Say if it is before, on or past halfway, 145."
+    ],
+    "visual": [
+     "Draw a line from 140 to 150 with 145 in the middle.",
+     "Mark 145.",
+     "Circle the ten it rounds to."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 140,
+      "to": 150,
+      "step": 1,
+      "labels": [
+       140,
+       145,
+       150
+      ],
+      "marks": [
+       145
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 140,
+      "to": 150,
+      "step": 1,
+      "labels": [
+       140,
+       145,
+       150
+      ],
+      "marks": [
+       145
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Write each number on a card.",
+     "Put a counter on each number on your desk number line, 750 to 770.",
+     "Keep the cards where 760 is the closest ten."
+    ],
+    "visual": [
+     "Draw a line 750 to 770 with 755 and 765 in red.",
+     "Mark each number.",
+     "Circle each number that is closest to 760."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 750,
+      "to": 770,
+      "step": 1,
+      "labels": [
+       750,
+       755,
+       760,
+       765,
+       770
+      ],
+      "marks": [
+       761,
+       763,
+       765,
+       767
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 750,
+      "to": 770,
+      "step": 1,
+      "labels": [
+       750,
+       755,
+       760,
+       765,
+       770
+      ],
+      "marks": [
+       761,
+       763,
+       765,
+       767
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-round-to-the-nearest-10_s19.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "g3-11-times-table-and-division-facts|21|1",
+  "slug": "g3-11-times-table-and-division-facts",
+  "slide": 21,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 21,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "Answer: True; False (110); True"
+   }
+  ],
+  "slide_text": "Extra Practice 11 times-table and division facts 4 ★★ Circle True or False. 11 × 8 = 88 True False 11 × 10 = 1,010 True False 99 ÷ 11 = 9 True False",
+  "hidden_answer": "Answer: True; False (110); True",
+  "new": {
+   "concrete": [
+    "Make 11 × 8: 8 bundles of 10 and 8 single straws.",
+    "Make 11 × 10: 10 bundles of 10 and 10 single straws.",
+    "Bundle the 10 single straws into 1 more ten.",
+    "Count each set."
+   ],
+   "visual": [
+    "Draw a place value chart: hundreds, tens, ones.",
+    "Draw counters in it for 11 tens.",
+    "Exchange 10 tens for 1 hundred."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 8,
+     "ones": 8
+    },
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 10
+    }
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 11 × 8: 8 bundles of 10 and 8 single straws.",
+     "Make 11 × 10: 10 bundles of 10 and 10 single straws.",
+     "Bundle the 10 single straws into 1 more ten.",
+     "Count each set."
+    ],
+    "visual": [
+     "Draw a place value chart: hundreds, tens, ones.",
+     "Draw counters in it for 11 tens.",
+     "Exchange 10 tens for 1 hundred."
+    ],
+    "concrete_tool": [
+     {
+      "k": "bundles",
+      "tens": 8,
+      "ones": 8
+     },
+     {
+      "k": "bundles",
+      "tens": 10,
+      "ones": 10
+     }
+    ],
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-11-times-table-and-division-facts_s21.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "g3-perimeter-of-rectilinear-shapes|19|1",
+  "slug": "g3-perimeter-of-rectilinear-shapes",
+  "slide": 19,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 19,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "18"
+   }
+  ],
+  "slide_text": "Extra Practice Perimeter of rectilinear shapes 1 ★ Find the perimeter. 5 cm 3 cm 2 cm 2 cm 2 cm 4 cm The perimeter is cm. Answer: 18 cm",
+  "hidden_answer": "18",
+  "new": {
+   "concrete": [
+    "Cut straws: 5, 2, 3, 2, 2 and 4 cm.",
+    "Make the shape with the straws.",
+    "Lay the straws end to end.",
+    "Measure the line with a ruler."
+   ],
+   "visual": [
+    "Number the sides 1 to 6 around the shape.",
+    "Write each length: 5 + 2 + 3 + 2 + 2 + 4.",
+    "Add the 6 lengths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 25,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       7,
+       "+2"
+      ],
+      [
+       7,
+       10,
+       "+3"
+      ],
+      [
+       10,
+       12,
+       "+2"
+      ],
+      [
+       12,
+       14,
+       "+2"
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      5,
+      2,
+      3,
+      2,
+      2,
+      4
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Cut straws: 5, 2, 3, 2, 2 and 4 cm.",
+     "Make the shape with the straws.",
+     "Lay the straws end to end.",
+     "Measure the line with a ruler."
+    ],
+    "visual": [
+     "Number the sides 1 to 6 around the shape.",
+     "Write each length: 5 + 2 + 3 + 2 + 2 + 4.",
+     "Add the 6 lengths."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 25,
+      "step": 1,
+      "labels": [
+       0
+      ],
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        7,
+        "+2"
+       ],
+       [
+        7,
+        10,
+        "+3"
+       ],
+       [
+        10,
+        12,
+        "+2"
+       ],
+       [
+        12,
+        14,
+        "+2"
+       ]
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       5,
+       2,
+       3,
+       2,
+       2,
+       4
+      ],
+      "unit": "cm"
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-perimeter-of-rectilinear-shapes_s19.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "g3-12-times-table-and-division-facts|1|4",
+  "slug": "g3-12-times-table-and-division-facts",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "28 495 603 470"
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "28 495 603 470"
+   }
+  ],
+  "slide_text": "Warm-up 12 times-table and division facts 1 Multiplication facts 4 × 7 = 2 Place value 10 more than 485 = 3 Add 3-digit numbers 356 + 247 = 4 Rounding Round 467 to the nearest 10.",
+  "hidden_answer": "28 495 603 470",
+  "new": {
+   "concrete": [
+    "Put a counter on 467 on your desk number line, 460 to 470.",
+    "Count the steps to 460 and to 470: 7 and 3.",
+    "Slide it to the nearer ten: 470."
+   ],
+   "visual": [
+    "Draw a number line from 460 to 470.",
+    "Mark 467.",
+    "Circle the closer ten."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 460,
+     "to": 470,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      467
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 460,
+     "to": 470,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      467
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 4 groups of 7 counters.",
+     "Count in 7s: 7, 14, 21, 28."
+    ],
+    "visual": [
+     "Draw 4 rows of 7 dots.",
+     "Count each row in 7s."
+    ],
+    "concrete_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 7,
+      "total": 28
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 7,
+      "showTotal": true
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Make 485 with base 10.",
+     "Add 1 ten.",
+     "Count: 4 hundreds, 9 tens, 5 ones: 495."
+    ],
+    "visual": [
+     "Draw a number line from 470 to 510.",
+     "Jump 10 from 485."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 485,
+      "b": 10,
+      "op": "+"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 470,
+      "to": 510,
+      "step": 5,
+      "marks": [
+       485
+      ],
+      "jumps": [
+       [
+        485,
+        495,
+        "+10"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Make 356 and 247 with base 10.",
+     "Put the ones together: 13. Exchange 10 ones for 1 ten.",
+     "Put the tens together: 10. Exchange for 1 hundred.",
+     "Count: 603."
+    ],
+    "visual": [
+     "Draw 356 and 247 with flats, rods and cubes.",
+     "Circle 10 ones. Swap them for 1 rod.",
+     "Circle 10 rods. Swap them for 1 flat."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 356,
+      "b": 247,
+      "op": "+"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "base10",
+      "a": 356,
+      "b": 247,
+      "op": "+"
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Put a counter on 467 on your desk number line, 460 to 470.",
+     "Count the steps to 460 and to 470: 7 and 3.",
+     "Slide it to the nearer ten: 470."
+    ],
+    "visual": [
+     "Draw a number line from 460 to 470.",
+     "Mark 467.",
+     "Circle the closer ten."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 460,
+      "to": 470,
+      "step": 1,
+      "labels": "ends",
+      "marks": [
+       467
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 460,
+      "to": 470,
+      "step": 1,
+      "labels": "ends",
+      "marks": [
+       467
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-12-times-table-and-division-facts_s1.html",
+   "/tmp/s3/review4/html/g3-12-times-table-and-division-facts_s2.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "g3-order-numbers-to-10000|13|1",
+  "slug": "g3-order-numbers-to-10000",
+  "slide": 13,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "1,750 1,780 2,304 2,600"
+   },
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "1,750 1,780 2,304 2,600"
+   }
+  ],
+  "slide_text": "We Do Order numbers to 10,000 4 Order the numbers from smallest to greatest. 2,600 1,750 1,780 2,304 < < < Answer: 1,750 < 1,780 < 2,304 < 2,600",
+  "hidden_answer": "1,750 1,780 2,304 2,600",
+  "new": {
+   "concrete": [
+    "Write each number on a card.",
+    "Sort the cards into 2 groups: 1 thousand and 2 thousands.",
+    "Order each group by its hundreds, then its tens.",
+    "Line up all 4 cards from smallest to greatest."
+   ],
+   "visual": [
+    "Draw a number line 1,000 to 3,000.",
+    "Mark each number.",
+    "Read left to right."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Write each number on a card.",
+     "Sort the cards into 2 groups: 1 thousand and 2 thousands.",
+     "Order each group by its hundreds, then its tens.",
+     "Line up all 4 cards from smallest to greatest."
+    ],
+    "visual": [
+     "Draw a number line 1,000 to 3,000.",
+     "Mark each number.",
+     "Read left to right."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-order-numbers-to-10000_s13.html",
+   "/tmp/s3/review4/html/g3-order-numbers-to-10000_s20.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "g3-what-is-area|10|1",
+  "slug": "g3-what-is-area",
+  "slide": 10,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 10,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "Answer: No. Circles leave gaps. The gaps are not counted. Use squares to measure area."
+   }
+  ],
+  "slide_text": "We Do What is area? 2 Tiny covers a rectangle with 20 counters. Is the area exactly 20? Explain. Yes No",
+  "hidden_answer": "Answer: No. Circles leave gaps. The gaps are not counted. Use squares to measure area.",
+  "new": {
+   "concrete": [
+    "Cover a paper rectangle with 20 counters.",
+    "Look at the gaps between the counters.",
+    "Cover it again with square tiles.",
+    "The tiles fit with no gaps."
+   ],
+   "visual": [
+    "Point to the 20 counters in the rectangle.",
+    "Point to the gaps between the counters.",
+    "The gaps are not counted."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 5,
+     "rows": 4
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 20,
+     "rows": 5
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Cover a paper rectangle with 20 counters.",
+     "Look at the gaps between the counters.",
+     "Cover it again with square tiles.",
+     "The tiles fit with no gaps."
+    ],
+    "visual": [
+     "Point to the 20 counters in the rectangle.",
+     "Point to the gaps between the counters.",
+     "The gaps are not counted."
+    ],
+    "concrete_tool": [
+     {
+      "k": "areatiles",
+      "cols": 5,
+      "rows": 4
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "counters",
+      "n": 20,
+      "rows": 5
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-what-is-area_s10.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "g3-comparison-sum-and-difference|9|1",
+  "slug": "g3-comparison-sum-and-difference",
+  "slide": 9,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 9,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "13"
+   }
+  ],
+  "slide_text": "We Do Comparison, sum and difference 1 How many points did Team C score? Team A Team B Team C Team D Key: = 4 points points Answer: 13",
+  "hidden_answer": "13",
+  "new": {
+   "concrete": [
+    "Put 4 counters on each whole circle of Team C: 12.",
+    "The quarter circle is 1 counter. Count: 13."
+   ],
+   "visual": [
+    "Write 4 in each whole circle.",
+    "Write 1 in the fourth. Count on in 4s: 4, 8, 12, 13."
+   ],
+   "concrete_tool": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Team A",
+      "Team B",
+      "Team C",
+      "Team D"
+     ],
+     "vals": [
+      6,
+      6,
+      13,
+      7
+     ],
+     "key": 4,
+     "unit": "points"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "picturegraph",
+     "cats": [
+      "Team A",
+      "Team B",
+      "Team C",
+      "Team D"
+     ],
+     "vals": [
+      6,
+      6,
+      13,
+      7
+     ],
+     "key": 4,
+     "unit": "points"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 4 counters on each whole circle of Team C: 12.",
+     "The quarter circle is 1 counter. Count: 13."
+    ],
+    "visual": [
+     "Write 4 in each whole circle.",
+     "Write 1 in the fourth. Count on in 4s: 4, 8, 12, 13."
+    ],
+    "concrete_tool": [
+     {
+      "k": "picturegraph",
+      "cats": [
+       "Team A",
+       "Team B",
+       "Team C",
+       "Team D"
+      ],
+      "vals": [
+       6,
+       6,
+       13,
+       7
+      ],
+      "key": 4,
+      "unit": "points"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "picturegraph",
+      "cats": [
+       "Team A",
+       "Team B",
+       "Team C",
+       "Team D"
+      ],
+      "vals": [
+       6,
+       6,
+       13,
+       7
+      ],
+      "key": 4,
+      "unit": "points"
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-comparison-sum-and-difference_s9.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "g3-divide-a-2-digit-number-by-a-1-digit-number-2|13|1",
+  "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-2",
+  "slide": 13,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "Answer: 3. A remainder of 4 or more makes another group of 4."
+   }
+  ],
+  "slide_text": "We Do Divide a 2-digit number by a 1-digit number (2) 4 We divide by 4. What is the greatest remainder? Circle. 3 4 5",
+  "hidden_answer": "Answer: 3. A remainder of 4 or more makes another group of 4.",
+  "new": {
+   "concrete": [
+    "Share 11 cubes into groups of 4: 2 groups, 3 left.",
+    "Add 1 more cube: 4 left makes a new group."
+   ],
+   "visual": [
+    "Draw groups of 4 dots.",
+    "Leftovers: 1, 2 or 3. 4 makes a group."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Share 11 cubes into groups of 4: 2 groups, 3 left.",
+     "Add 1 more cube: 4 left makes a new group."
+    ],
+    "visual": [
+     "Draw groups of 4 dots.",
+     "Leftovers: 1, 2 or 3. 4 makes a group."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-divide-a-2-digit-number-by-a-1-digit-number-2_s13.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "g3-partition-shapes-into-equal-areas|9|1",
+  "slug": "g3-partition-shapes-into-equal-areas",
+  "slide": 9,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 9,
+    "title": "I Do",
+    "section": "I Do",
+    "question_slide": false,
+    "hidden_answer": "Answer: No. The parts have 1, 2, 2 and 3 squares. They are not equal."
+   }
+  ],
+  "slide_text": "I Do Partition shapes into equal areas 3 Is each part 1 4 of the area? Yes No",
+  "hidden_answer": "Answer: No. The parts have 1, 2, 2 and 3 squares. They are not equal.",
+  "new": {
+   "concrete": [
+    "Build each part with square tiles, one color for each part.",
+    "Count the tiles in each part: 1, 2, 2, 3.",
+    "Not the same number: not equal parts."
+   ],
+   "visual": [
+    "Write the number of squares inside each part.",
+    "Compare the numbers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 4,
+     "rows": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "rows": 2,
+     "cols": 4
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build each part with square tiles, one color for each part.",
+     "Count the tiles in each part: 1, 2, 2, 3.",
+     "Not the same number: not equal parts."
+    ],
+    "visual": [
+     "Write the number of squares inside each part.",
+     "Compare the numbers."
+    ],
+    "concrete_tool": [
+     {
+      "k": "areatiles",
+      "cols": 4,
+      "rows": 2
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "grid",
+      "rows": 2,
+      "cols": 4
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-partition-shapes-into-equal-areas_s9.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "g3-count-squares|18|2",
+  "slug": "g3-count-squares",
+  "slide": 18,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 18,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true,
+    "hidden_answer": "11 12 Answer: 11 squares | 12 squares"
+   }
+  ],
+  "slide_text": "Exit ticket Count squares 1 Find the area of the shape. The area is squares. 2 A rectangle has 3 rows of 4 squares. Find the area. The area is squares. Then tick: ☐ I can do this. ☐ I need more practice.",
+  "hidden_answer": "11 12 Answer: 11 squares | 12 squares",
+  "new": {
+   "concrete": [
+    "Make 3 rows of 4 square tiles.",
+    "Count in 4s, one row at a time."
+   ],
+   "visual": [
+    "Draw 3 rows of 4 squares.",
+    "Write 4 at the end of each row.",
+    "Add the rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 4,
+     "rows": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 4,
+     "rows": 3
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Cover the shape with square tiles. No gaps, no overlaps.",
+     "Move each tile off as you count it.",
+     "Count the tiles."
+    ],
+    "visual": [
+     "Point to the shape on the slide.",
+     "Write 1, 2, 3 in each square.",
+     "The last number is the area."
+    ],
+    "concrete_tool": [
+     {
+      "k": "areatiles",
+      "cols": 6,
+      "rows": 4
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "grid",
+      "cols": 6,
+      "rows": 4
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Make 3 rows of 4 square tiles.",
+     "Count in 4s, one row at a time."
+    ],
+    "visual": [
+     "Draw 3 rows of 4 squares.",
+     "Write 4 at the end of each row.",
+     "Add the rows."
+    ],
+    "concrete_tool": [
+     {
+      "k": "areatiles",
+      "cols": 4,
+      "rows": 3
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "grid",
+      "cols": 4,
+      "rows": 3
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-count-squares_s18.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "g3-describe-translation-on-a-grid|13|1",
+  "slug": "g3-describe-translation-on-a-grid",
+  "slide": 13,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "Answer: a) 4 squares right and 2 squares up"
+   },
+   {
+    "n": 21,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "Answer: a) 4 squares right and 2 squares up"
+   }
+  ],
+  "slide_text": "We Do Describe translation on a grid 4 Which describes the translation from X to Y? Circle it. a) 4 right and 2 up b) 2 right and 4 up c) 4 left and 2 up d) 5 right and 3 up x y 0 1 2 3 4 5 6 7 8 1 2 3 4 5 6 X Y",
+  "hidden_answer": "Answer: a) 4 squares right and 2 squares up",
+  "new": {
+   "concrete": [
+    "Put a counter on X.",
+    "Count the squares as you slide it right to under Y.",
+    "Count the squares as you slide it up to Y.",
+    "Say the 2 counts."
+   ],
+   "visual": [
+    "Draw an arrow across from X, then an arrow up.",
+    "Count the squares under each arrow, not the dots."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put a counter on X.",
+     "Count the squares as you slide it right to under Y.",
+     "Count the squares as you slide it up to Y.",
+     "Say the 2 counts."
+    ],
+    "visual": [
+     "Draw an arrow across from X, then an arrow up.",
+     "Count the squares under each arrow, not the dots."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g3-describe-translation-on-a-grid_s13.html",
+   "/tmp/s3/review4/html/g3-describe-translation-on-a-grid_s21.html"
+  ]
+ }
+]

@@ -1,0 +1,257 @@
+[
+ {
+  "id": "k-write-number-sentences|13|1",
+  "slug": "k-write-number-sentences",
+  "slide": 13,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-number-bonds-to-10|4|2",
+  "slug": "k-number-bonds-to-10",
+  "slide": 4,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "concrete tool loads only the 3 red, not the 2 yellow the step names",
+   "wording": "ok"
+  },
+  "problem": "The concrete tool opens a ten frame with 3 counters only, while the step (and the slide picture) is 3 red and 2 yellow.",
+  "suggested": "Text unchanged. concrete_tool: [{\"k\":\"tenframe\",\"count\":3,\"count2\":2,\"frames\":1}] (this is the slide's own picture, not the hidden total)."
+ },
+ {
+  "id": "k-compare-lengths-and-heights|14|1",
+  "slug": "k-compare-lengths-and-heights",
+  "slide": 14,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-subtraction-on-a-number-line|22|1",
+  "slug": "k-subtraction-on-a-number-line",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-subtract-ones-using-number-bonds|12|1",
+  "slug": "k-subtract-ones-using-number-bonds",
+  "slide": 12,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-partition-into-tens-and-ones|20|1",
+  "slug": "k-partition-into-tens-and-ones",
+  "slide": 20,
+  "verdict": "fail",
+  "checks": {
+   "math": "\"2 rods and 3 cubes\" names the hidden answer 3 on a question slide",
+   "picture": "ok",
+   "pedagogy": "build step does the partition for the student",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Extra Practice question slide (hidden answer 3): the first concrete line says \"3 cubes\", which is the missing part.",
+  "suggested": "concrete: [\"Build 23 with ten rods and cubes.\", \"Take the ten rods away: that part is 20.\", \"Count the cubes left: the other part.\"] visual: [\"Point to 23 and 20 on the slide.\", \"Draw 23 as rods and squares.\", \"Circle the rods.\", \"Count the squares not circled.\"] Tools unchanged (partmat keeps the part under the cup; base10 shows the given 23)."
+ },
+ {
+  "id": "k-doubles|15|1",
+  "slug": "k-doubles",
+  "slide": 15,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-count-by-making-groups-of-tens|26|1",
+  "slug": "k-count-by-making-groups-of-tens",
+  "slide": 26,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "rods cannot be laid on a projected slide",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual tool opens an empty stick-bundles board; the visual steps name the balls on the slide, not sticks",
+   "wording": "ok"
+  },
+  "problem": "Visual tool (empty bundles) does not match the visual text, which points at the slide's balls, and the concrete step asks students to lay rods on the slide itself.",
+  "suggested": "concrete: [\"Put 1 ten rod on your desk for each group of 10 balls.\", \"Put 1 cube for each ball left over.\", \"Count the rods in tens.\", \"Count on the cubes.\"] visual text unchanged. visual_tool: null (or add a line \"Show each group of 10 as a bundle of sticks.\" if bundles stays)."
+ },
+ {
+  "id": "k-recognise-notes-us-dollars-cents|4|3",
+  "slug": "k-recognise-notes-us-dollars-cents",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-recognise-a-half-of-a-quantity|1|1",
+  "slug": "k-recognise-a-half-of-a-quantity",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "\"tower of 5\" states the count that the warm-up answer box hides until the answers slide",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "\"Put a dot on each cube\" should be a point-to-the-picture step",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Warm-up slide 1 hides its answer (5) until the answers slide, yet the card says \"tower of 5\"; the visual step marks dots instead of pointing to the slide's cubes.",
+  "suggested": "concrete: [\"Build a tower to match the cubes on the slide.\", \"Take each cube off as you count it.\"] visual: [\"Point to each cube on the slide as you count.\"] Tools unchanged (they show the same 5 cubes the slide shows)."
+ },
+ {
+  "id": "k-understand-10|10|1",
+  "slug": "k-understand-10",
+  "slide": 10,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-order-objects-and-numbers|7|1",
+  "slug": "k-order-objects-and-numbers",
+  "slide": 7,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-recognise-and-name-3d-shapes|11|1",
+  "slug": "k-recognise-and-name-3d-shapes",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-count-on-from-any-number|1|2",
+  "slug": "k-count-on-from-any-number",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-introduce-parts-and-wholes|1|2",
+  "slug": "k-introduce-parts-and-wholes",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

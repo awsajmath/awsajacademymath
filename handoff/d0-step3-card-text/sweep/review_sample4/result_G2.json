@@ -1,0 +1,302 @@
+[
+ {
+  "id": "g2-measure-and-draw-accurately|19|1",
+  "slug": "g2-measure-and-draw-accurately",
+  "slide": 19,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-measure-capacity-and-volume-in-millilitres|12|1",
+  "slug": "g2-measure-capacity-and-volume-in-millilitres",
+  "slide": 12,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-understand-the-denominators-of-unit-fractions|18|1",
+  "slug": "g2-understand-the-denominators-of-unit-fractions",
+  "slide": 18,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-number-line-to-100|26|1",
+  "slug": "g2-number-line-to-100",
+  "slide": 26,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Zoom in:' and 'Place the number.' are vague; the task is to read the arrow, not place a number"
+  },
+  "problem": "The last visual step 'Place the number.' does not fit the task (read where the arrow is) and 'Zoom in:' is not a plain action.",
+  "suggested": {
+   "visual": [
+    "Draw the 2 marks the arrow is between.",
+    "Draw 10 small steps between them.",
+    "Mark halfway.",
+    "Draw the arrow where it is on the slide."
+   ],
+   "concrete": "unchanged",
+   "tools": "unchanged"
+  }
+ },
+ {
+  "id": "g2-count-in-fractions-on-a-number-line|24|1",
+  "slug": "g2-count-in-fractions-on-a-number-line",
+  "slide": 24,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-solve-one-step-word-problems-using-bar-models|20|1",
+  "slug": "g2-solve-one-step-word-problems-using-bar-models",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-show-measurement-data-on-a-line-plot|4|1",
+  "slug": "g2-show-measurement-data-on-a-line-plot",
+  "slide": 4,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "concrete ruler tool opens with a pencil already ending at 6, the hidden answer, on a Check question slide",
+   "wording": "ok"
+  },
+  "problem": "The ruler tool is preset to a 6 inch pencil, so it shows the answer without the student reading the table.",
+  "suggested": {
+   "concrete": "unchanged",
+   "visual": "unchanged",
+   "concrete_tool": "null (or a ruler with no preset end), keep visual_tool datatable"
+  }
+ },
+ {
+  "id": "g2-understand-the-whole|19|1",
+  "slug": "g2-understand-the-whole",
+  "slide": 19,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-add-and-subtract-capacity-and-volume|4|2",
+  "slug": "g2-add-and-subtract-capacity-and-volume",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "visual is not tied to a picture the student has; the 10 boxes can only be drawn if the answer is known",
+   "pedagogy": "visual step gives the answer away by its shape: 10 boxes of 100 mL is 1,000",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "On this Check question slide the visual 'Draw 10 boxes in a bar, each 100 mL. Count the boxes in 100s.' hands over the hidden answer 1,000.",
+  "suggested": {
+   "concrete": "unchanged",
+   "visual": [
+    "Look at a picture of a 1 liter jug marked in mL.",
+    "Point to the top mark.",
+    "Read the number."
+   ],
+   "tools": "null"
+  }
+ },
+ {
+  "id": "g2-compare-numbers-to-1000|18|1",
+  "slug": "g2-compare-numbers-to-1000",
+  "slide": 18,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-measure-and-estimate-in-inches-and-feet|11|1",
+  "slug": "g2-measure-and-estimate-in-inches-and-feet",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-hundreds|13|1",
+  "slug": "g2-hundreds",
+  "slide": 13,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual barmodel carries \"answer\": 700 and the card also shows on Extra Practice slide 26, a question slide",
+   "wording": "ok"
+  },
+  "problem": "The bar model tool setup holds the hidden answer 700 while the card is reused on question slide 26.",
+  "suggested": {
+   "concrete": "unchanged",
+   "visual": "unchanged",
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      500,
+      200
+     ],
+     "unit": "counters"
+    }
+   ]
+  }
+ },
+ {
+  "id": "g2-apply-number-bonds-within-10|11|1",
+  "slug": "g2-apply-number-bonds-within-10",
+  "slide": 11,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "counters are not tied to the story (pencils)",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The concrete step uses hundreds counters but never says they stand for Kim's pencils.",
+  "suggested": {
+   "concrete": [
+    "Take 4 hundreds counters. They are Kim's 400 pencils.",
+    "Take 5 more hundreds counters. They are the 500 new pencils.",
+    "Push them together.",
+    "Count in hundreds: 900."
+   ],
+   "visual": "unchanged",
+   "tools": "unchanged"
+  }
+ },
+ {
+  "id": "g2-use-arrays|1|2",
+  "slug": "g2-use-arrays",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange|1|1",
+  "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

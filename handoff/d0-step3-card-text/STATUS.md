@@ -43,3 +43,15 @@ All 38 batches done.
 - Main 1217dd7c1 (PR 96 bundles, PR 98 shared styles, PR 99 G5 key lessons) merged in. The shallow clone gave an old merge base, so 9 QA screenshots in lessons/_kit/handoff/team/qa/guide_tabs conflicted; they now match main.
 - After the merge: card_text_k3.py check 0 would change; verify_final 4 known mismatches; escape_scan 4,268 pages 0 failed; check_guide3 37 (= main); outside.py only the o'clock hand fix.
 - publish.py --check: lessons/bundles and lessons/styles up to date (card text lives in index.html, not in the bundled papers, guide3, res or paper_matches files), so no bundle rebuild was needed. Published 11,164 files, 0.696 GB.
+
+## Fable sample 4 (14 Dec; seed 20261218, medium, 15 per grade: 6 question, 5 teaching, 4 reused; `sweep/review_sample4/`)
+Reviewers read each slide's HTML (no renderer here). K 11 pass / 3 minor / 1 fail; G1 7/8/0; G2 10/4/1; G3 6/6/3. **5 fails, all on question slides (5 of 24 question-slide cards).** Bar (no fails) not met.
+- k-partition-into-tens-and-ones s20: "2 rods and 3 cubes" named the missing part 3.
+- g2-add-and-subtract-capacity-and-volume s4: "10 boxes of 100 mL, count in 100s" handed over 1,000.
+- g3-multiply-a-3-digit-number-by-a-1-digit-number s4: visual stated 30 and 12 (one add from 42); 42 loose counters.
+- g3-11-times-table-and-division-facts s21: steps and bundles tool built 88 and 110 for a True/False item.
+- g3-perimeter-of-rectilinear-shapes s19: number line tool left out the 4 cm side.
+All 5 fixed in `final/edits_s4.json`, merged and re-applied (checks unchanged: 0 would change, escape 0, guide3 37, outside only o'clock, bundles and styles up to date).
+3 of the 5 were cards the extra-high pass did not change (1885, 4944, 5256); 2 it changed for other reasons (6932, 3852).
+Slide bugs seen (not card text): g2-understand-the-whole s19 Q1 answer box shows 1 (should be 3); g2-compare-numbers-to-1000 s18 Q1 sign box shows 583 instead of <.
+NEXT: extra high was the last redo level, so the next step is a decision for Tim or Ana (asked 14 Dec).

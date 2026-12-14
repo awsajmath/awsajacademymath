@@ -1,0 +1,443 @@
+[
+ {
+  "id": "g1-recognise-a-third|13|1",
+  "slug": "g1-recognise-a-third",
+  "slide": 13,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-add-equal-groups|5|1",
+  "slug": "g1-add-equal-groups",
+  "slide": 5,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-four-operations-with-lengths-and-heights|19|1",
+  "slug": "g1-four-operations-with-lengths-and-heights",
+  "slide": 19,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual text shares dots into the wall's 6 blocks, tool opens a bar model; no tool for the 12 cubes",
+   "wording": "ok"
+  },
+  "problem": "The visual tool is a bar model while the step deals 12 dots into the 6 blocks of the wall, and the cube train has no tool.",
+  "suggested": {
+   "concrete": [
+    "Make a train of 12 cubes.",
+    "Share it into 6 equal blocks.",
+    "Count the cubes in 1 block."
+   ],
+   "visual": [
+    "Point to the wall of 6 equal blocks.",
+    "Share 12 dots into the 6 blocks, 1 at a time.",
+    "Count the dots in 1 block."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 12
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 12,
+     "groups": 6,
+     "mode": "share",
+     "plate": "box"
+    }
+   ]
+  }
+ },
+ {
+  "id": "g1-minutes-in-an-hour|22|3",
+  "slug": "g1-minutes-in-an-hour",
+  "slide": 22,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual tool is the same clock, it cannot be shaded",
+   "wording": "'Count the 5s in the shaded part' can be read as how many 5s (3), not count in 5s"
+  },
+  "problem": "The last visual line can be read as counting how many 5s there are instead of counting in 5s, and the clock tool does not shade.",
+  "suggested": {
+   "concrete": [
+    "Set a toy clock to 12 o'clock.",
+    "Move the minute hand a quarter of the way around to 3.",
+    "Count in 5s as it moves."
+   ],
+   "visual": [
+    "Use a printed clock face with the 5s.",
+    "Shade from 12 a quarter of the way around to 3.",
+    "Count in 5s around the shaded part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "digital": false,
+     "hands": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "g1-order-objects-and-numbers|25|1",
+  "slug": "g1-order-objects-and-numbers",
+  "slide": 25,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-subtract-across-10|22|1",
+  "slug": "g1-subtract-across-10",
+  "slide": 22,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Cross out the bottom number' reads as crossing out the digit, and no line says to draw the top number as dots"
+  },
+  "problem": "The visual steps never say to draw the top number as dots and 'Cross out the bottom number' sounds like crossing out the digit.",
+  "suggested": {
+   "concrete": [
+    "Show the top number with counters on 2 ten frames.",
+    "Take away the bottom number: the ones first, then from the 10.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 2 ten frames beside each problem.",
+    "Draw dots for the top number.",
+    "Cross out as many dots as the bottom number.",
+    "Count the dots that are left. Write the number under the line."
+   ],
+   "tools": "keep as they are"
+  }
+ },
+ {
+  "id": "g1-introduction-to-parts-and-whole|4|2",
+  "slug": "g1-introduction-to-parts-and-whole",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-measure-in-grams|4|3",
+  "slug": "g1-measure-in-grams",
+  "slide": 4,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "concrete does not say how many pairs; visual is one vague line with no start number",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Put out pairs of cubes' gives no number"
+  },
+  "problem": "Both lists are too vague to follow: no number of pairs, and the number line has no start, end or last step.",
+  "suggested": {
+   "concrete": [
+    "Make 7 pairs of cubes.",
+    "Count the pairs in 2s up to 14.",
+    "Add 1 more pair.",
+    "Say the next number."
+   ],
+   "visual": [
+    "Draw a number line from 10 to 20.",
+    "Start at 10.",
+    "Jump 2, then 2 more: 12, 14.",
+    "Jump 2 more. Read where you land."
+   ],
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1
+    }
+   ]
+  }
+ },
+ {
+  "id": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10|11|3",
+  "slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+  "slide": 11,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "the page already shows a number line 26 to 34 with 30 circled; the card draws a new 25 to 35 line and never says start at 34",
+   "pedagogy": "concrete has no last 'count what is left' step",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The visual ignores the printed number line (26 to 34, 30 circled), never says to start at 34, and the concrete list stops before counting what is left.",
+  "suggested": {
+   "concrete": [
+    "Build 34: 3 rods and 4 cubes.",
+    "Take away 4 cubes: 30.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 more cubes.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to 34 on the number line on your page.",
+    "Jump back 4 to 30.",
+    "Jump back 3 more.",
+    "Read the number you land on."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  }
+ },
+ {
+  "id": "g1-choose-notes-and-coins|22|1",
+  "slug": "g1-choose-notes-and-coins",
+  "slide": 22,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "visual does not use the 3 coins shown on the slide",
+   "pedagogy": "visual goes from the jumps straight to 'Circle True or False' with no step to read the total and compare it with 3",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The visual skips reading where the jumps land before circling, and does not use the 3 coins in the picture.",
+  "suggested": {
+   "concrete": [
+    "Put out play coins: 25 dh, 5 dh, 1 dh.",
+    "Start at 25.",
+    "Count on 5, then 1."
+   ],
+   "visual": [
+    "Point to the 3 coins on the slide.",
+    "Draw a number line from 0 to 35.",
+    "Jump 25, then 5, then 1.",
+    "Read the number you land on.",
+    "Circle True or False."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      25,
+      5,
+      1
+     ]
+    }
+   ],
+   "visual_tool": null
+  }
+ },
+ {
+  "id": "g1-make-the-same-amount-us-dollars-cents|1|2",
+  "slug": "g1-make-the-same-amount-us-dollars-cents",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "visual does not point to the 2 bills on the slide",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Lay a QR 10 and a QR 5 play bill' is hard to parse; both lists give 15 before the Warm-up answers slide"
+  },
+  "problem": "Wording is clipped, the visual ignores the 2 bills in the picture, and both lists say 15 although answers come on the next slide.",
+  "suggested": {
+   "concrete": [
+    "Put a QR 10 play bill and a QR 5 play bill.",
+    "Start at 10.",
+    "Count on 5."
+   ],
+   "visual": [
+    "Point to the QR 10 bill and the QR 5 bill on the slide.",
+    "Draw a number line from 0 to 20.",
+    "Jump 10, then 5.",
+    "Read where you land."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      10,
+      5
+     ]
+    }
+   ],
+   "visual_tool": null
+  }
+ },
+ {
+  "id": "g1-order-lengths-and-heights|8|1",
+  "slug": "g1-order-lengths-and-heights",
+  "slide": 8,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-missing-number-problems|12|1",
+  "slug": "g1-missing-number-problems",
+  "slide": 12,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "slide says 'Use Kim's way' (42 is 1 less, so the other number is 1 more); the card builds both sides to 48 instead",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Draw a bar for each side, both 48 long' is abstract"
+  },
+  "problem": "The card works out 48 on both sides instead of showing Kim's way that the slide asks for (it does not give away 6 on the Extra Practice slide).",
+  "suggested": {
+   "concrete": [
+    "Build 43 with rods and cubes. Put 5 more cubes beside it.",
+    "Move 1 cube from 43 to the 5 pile.",
+    "Now the first pile is 42.",
+    "Count the cubes in the other pile."
+   ],
+   "visual": [
+    "Draw 2 bars the same length, one under the other.",
+    "Split the top bar into 43 and 5.",
+    "Split the bottom bar into 42 and a missing part.",
+    "42 is 1 less than 43. Make the missing part 1 more than 5."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 43,
+     "b": 5,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 48,
+     "parts": [
+      42,
+      "?"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "g1-divide-by-5|9|1",
+  "slug": "g1-divide-by-5",
+  "slide": 9,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-tables|10|1",
+  "slug": "g1-tables",
+  "slide": 10,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

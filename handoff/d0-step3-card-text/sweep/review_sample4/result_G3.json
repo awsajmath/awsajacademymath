@@ -1,0 +1,477 @@
+[
+ {
+  "id": "g3-multiply-and-divide-by-6|12|1",
+  "slug": "g3-multiply-and-divide-by-6",
+  "slide": 12,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-multiply-a-3-digit-number-by-a-1-digit-number|4|2",
+  "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "visual gives the partial products 30 and 12 on a question slide, one add from the hidden 42",
+   "picture": "ok",
+   "pedagogy": "42 loose counters, over the 30 limit",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "On the Check question slide the visual states 30 and 12 (the answer in two parts) and the concrete uses 42 loose counters.",
+  "suggested": {
+   "concrete": [
+    "Make 7 sticks of 6 cubes.",
+    "Count in 6s, one stick at a time."
+   ],
+   "visual": [
+    "Draw 7 rows of 6 dots.",
+    "Circle 5 rows.",
+    "Circle the other 2 rows.",
+    "Count each part.",
+    "Add the 2 parts."
+   ],
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 6,
+     "split": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": "g3-roman-numerals|13|1",
+  "slug": "g3-roman-numerals",
+  "slide": 13,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'small-before-big pair' is hard for ELL; last concrete line holds 2 actions"
+  },
+  "problem": "Math and picture are right and nothing hidden is given on slide 20, but 'small-before-big pair' and the 2-action last line need plainer words.",
+  "suggested": {
+   "concrete": [
+    "Lay out letter cards: V I and I V.",
+    "Turn each card over: V = 5, I = 1.",
+    "Find each number: V I = 6, I V = 4.",
+    "Add 6 + 4.",
+    "Check the total against X."
+   ],
+   "visual": [
+    "Point to V I and I V on the slide.",
+    "Circle the I that comes before the V in I V.",
+    "Add 6 + 4."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  }
+ },
+ {
+  "id": "g3-add-two-or-more-fractions|20|1",
+  "slug": "g3-add-two-or-more-fractions",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-round-to-the-nearest-10|19|2",
+  "slug": "g3-round-to-the-nearest-10",
+  "slide": 19,
+  "verdict": "minor",
+  "checks": {
+   "math": "765 is the same distance from 760 and 770, so 'closest to 760' does not settle it; the halfway rule is missing",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "The steps never say what to do with 765, which sits on the halfway mark, so a student can circle it.",
+  "suggested": {
+   "concrete": [
+    "Write each number on a card.",
+    "Put a counter on each number on your desk number line, 750 to 770.",
+    "A number on a halfway mark rounds up.",
+    "Keep the cards that round to 760."
+   ],
+   "visual": [
+    "Draw a line 750 to 770 with 755 and 765 in red.",
+    "Mark each number.",
+    "A number on a red mark rounds up.",
+    "Circle each number that rounds to 760."
+   ],
+   "tools": "keep as is"
+  }
+ },
+ {
+  "id": "g3-11-times-table-and-division-facts|21|1",
+  "slug": "g3-11-times-table-and-division-facts",
+  "slide": 21,
+  "verdict": "fail",
+  "checks": {
+   "math": "step shape gives the hidden answers: '8 bundles of 10 and 8 single straws' is 88 (True) and '11 tens, exchange 10 tens for 1 hundred' is 110 (False)",
+   "picture": "ok",
+   "pedagogy": "visual covers only 11 x 10 and does not say so; 99 / 11 has no step",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "bundles 8 tens 8 ones opens showing 88, the checked answer",
+   "wording": "ok"
+  },
+  "problem": "On this Extra Practice question slide the steps and the bundles tool build 88 and 110 directly, which gives away True and False.",
+  "suggested": {
+   "concrete": [
+    "Make 1 group of 11: 1 ten rod and 1 cube.",
+    "Make 8 groups of 11.",
+    "Put the rods together. Put the cubes together.",
+    "Count. Check it against the slide.",
+    "Do the same with 10 groups of 11."
+   ],
+   "visual": [
+    "Draw a place value chart: hundreds, tens, ones.",
+    "Draw 1 ten and 1 one for each group of 11.",
+    "Exchange when a column has 10.",
+    "Read the number. Check it against the slide."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 8,
+     "each": 11,
+     "total": "?"
+    },
+    {
+     "k": "equalgroups",
+     "groups": 10,
+     "each": 11,
+     "total": "?"
+    }
+   ],
+   "visual_tool": null
+  }
+ },
+ {
+  "id": "g3-perimeter-of-rectilinear-shapes|19|1",
+  "slug": "g3-perimeter-of-rectilinear-shapes",
+  "slide": 19,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "concrete number line has 5 jumps (5, 2, 3, 2, 2) and stops at 14; the last side, +4, is missing; it is also a number line, not the ruler the step names",
+   "wording": "ok"
+  },
+  "problem": "Text and picture match (sides 5, 2, 3, 2, 2, 4), but the concrete tool leaves out the 4 cm side, so it ends at 14, not the perimeter.",
+  "suggested": {
+   "concrete": "keep",
+   "visual": "keep",
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 25,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       7,
+       "+2"
+      ],
+      [
+       7,
+       10,
+       "+3"
+      ],
+      [
+       10,
+       12,
+       "+2"
+      ],
+      [
+       12,
+       14,
+       "+2"
+      ],
+      [
+       14,
+       18,
+       "+4"
+      ]
+     ]
+    }
+   ],
+   "visual_tool": "keep"
+  }
+ },
+ {
+  "id": "g3-12-times-table-and-division-facts|1|4",
+  "slug": "g3-12-times-table-and-division-facts",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-order-numbers-to-10000|13|1",
+  "slug": "g3-order-numbers-to-10000",
+  "slide": 13,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "no hands-on make-it step; 4-digit numbers should be made with place value counters, not only written on cards",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "no tool; pvchart would fit",
+   "wording": "ok"
+  },
+  "problem": "Usable and no answer is given on slide 20, but the concrete is only card sorting with no place value counters for the 4-digit numbers.",
+  "suggested": {
+   "concrete": [
+    "Make each number with place value counters on a chart.",
+    "Compare the thousands counters first.",
+    "Same thousands: compare the hundreds, then the tens.",
+    "Line up the 4 charts from smallest to greatest."
+   ],
+   "visual": [
+    "Draw a number line 1,000 to 3,000.",
+    "Mark each number.",
+    "Read left to right."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "2,600"
+    },
+    {
+     "k": "pvchart",
+     "digits": "1,750"
+    },
+    {
+     "k": "pvchart",
+     "digits": "1,780"
+    },
+    {
+     "k": "pvchart",
+     "digits": "2,304"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 1000,
+     "to": 3000,
+     "step": 100,
+     "labels": [
+      1000,
+      2000,
+      3000
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "g3-what-is-area|10|1",
+  "slug": "g3-what-is-area",
+  "slide": 10,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-comparison-sum-and-difference|9|1",
+  "slug": "g3-comparison-sum-and-difference",
+  "slide": 9,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'the fourth' in the visual means the quarter circle but reads as the 4th circle; concrete calls it 'quarter circle'; lines hold 2 actions"
+  },
+  "problem": "Math, picture and tool are right (3 whole circles and a quarter, key 4, total 13), but 'the fourth' is unclear and differs from 'quarter circle'.",
+  "suggested": {
+   "concrete": [
+    "Put 4 counters on each whole circle of Team C.",
+    "Count them: 12.",
+    "Put 1 counter on the quarter circle.",
+    "Count all: 13."
+   ],
+   "visual": [
+    "Write 4 in each whole circle.",
+    "Write 1 in the quarter circle.",
+    "Count on: 4, 8, 12, 13."
+   ],
+   "tools": "keep as is"
+  }
+ },
+ {
+  "id": "g3-divide-a-2-digit-number-by-a-1-digit-number-2|13|1",
+  "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-2",
+  "slide": 13,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "visual is not a clear picture step: no number of dots, and the second line is a statement, not an action",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Share 11 cubes into groups of 4' mixes sharing and grouping"
+  },
+  "problem": "Math is right, but the visual does not tell the student what to draw and the concrete says 'share' for a grouping action.",
+  "suggested": {
+   "concrete": [
+    "Put 11 cubes into groups of 4.",
+    "Count: 2 groups and 3 left.",
+    "Add 1 more cube.",
+    "4 left makes a new group."
+   ],
+   "visual": [
+    "Draw 11 dots.",
+    "Circle groups of 4.",
+    "Count the dots left: 3.",
+    "Draw 1 more dot. Circle the new group of 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 4,
+     "remainder": 3,
+     "total": 11
+    }
+   ],
+   "visual_tool": null
+  }
+ },
+ {
+  "id": "g3-partition-shapes-into-equal-areas|9|1",
+  "slug": "g3-partition-shapes-into-equal-areas",
+  "slide": 9,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-count-squares|18|2",
+  "slug": "g3-count-squares",
+  "slide": 18,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g3-describe-translation-on-a-grid|13|1",
+  "slug": "g3-describe-translation-on-a-grid",
+  "slide": 13,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Count the squares under each arrow' does not fit the up arrow; 'across' should be 'right'; concrete does not say the counter goes on a printed grid"
+  },
+  "problem": "Correct and gives no answer on slide 21 (X at 1,1 and Y at 5,3), but the arrow wording is unclear and the concrete needs a printed grid.",
+  "suggested": {
+   "concrete": [
+    "Take a printed grid with X and Y.",
+    "Put a counter on X.",
+    "Slide it right until it is under Y. Count the squares.",
+    "Slide it up to Y. Count the squares.",
+    "Say the 2 counts."
+   ],
+   "visual": [
+    "Draw an arrow right from X until it is under Y.",
+    "Draw an arrow up to Y.",
+    "Count the squares along each arrow."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  }
+ }
+]

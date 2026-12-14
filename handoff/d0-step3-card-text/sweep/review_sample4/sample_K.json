@@ -1,0 +1,1760 @@
+[
+ {
+  "cat": "q",
+  "id": "k-write-number-sentences|13|1",
+  "slug": "k-write-number-sentences",
+  "slide": 13,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "9 Answer: 9 = 6 + 3"
+   },
+   {
+    "n": 14,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false,
+    "hidden_answer": "5 9"
+   }
+  ],
+  "slide_text": "You Do Write number sentences 2 ★★ Find the whole. Write it first. 6 3 = 6 + 3",
+  "hidden_answer": "9 Answer: 9 = 6 + 3",
+  "new": {
+   "concrete": [
+    "Put 6 red counters on one part circle and 3 yellow on the other.",
+    "Slide them all up to the whole circle.",
+    "Count them all."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide: 6 and 3.",
+    "Count on from 6 to find the whole.",
+    "Write the whole first in the box."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 9,
+     "parts": [
+      6,
+      3
+     ],
+     "start": "parts",
+     "hide": "whole"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      6,
+      3
+     ],
+     "answer": 9
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 6 red counters on one part circle and 3 yellow on the other.",
+     "Slide them all up to the whole circle.",
+     "Count them all."
+    ],
+    "visual": [
+     "Point to the part-whole model on the slide: 6 and 3.",
+     "Count on from 6 to find the whole.",
+     "Write the whole first in the box."
+    ],
+    "concrete_tool": [
+     {
+      "k": "partmat",
+      "whole": 9,
+      "parts": [
+       6,
+       3
+      ],
+      "start": "parts",
+      "hide": "whole"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       6,
+       3
+      ],
+      "answer": 9
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-write-number-sentences_s13.html",
+   "/tmp/s3/review4/html/k-write-number-sentences_s14.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "k-number-bonds-to-10|4|2",
+  "slug": "k-number-bonds-to-10",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "section": "Check",
+    "question_slide": true,
+    "hidden_answer": "10 5"
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "section": "Check",
+    "question_slide": false,
+    "hidden_answer": "10 5"
+   }
+  ],
+  "slide_text": "Check: what do I already know? Number bonds to 10 5 Count the ten frame. How many? 6 3 red and 2 yellow. How many in all? 7 The whole is 8. One part is 6. Find the other part. 8 6",
+  "hidden_answer": "10 5",
+  "new": {
+   "concrete": [
+    "Put 3 red and 2 yellow counters on a ten frame.",
+    "Count them all."
+   ],
+   "visual": [
+    "Point to the 3 red and 2 yellow on the slide.",
+    "Count all the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "frames": 1
+    }
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 1 counter in each square of a ten frame.",
+     "Count as you place them."
+    ],
+    "visual": [
+     "Point to each counter in the ten frame.",
+     "Count the counters."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 0,
+      "frames": 1
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "dotcards",
+      "n": 10,
+      "layout": "frame"
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Put 3 red and 2 yellow counters on a ten frame.",
+     "Count them all."
+    ],
+    "visual": [
+     "Point to the 3 red and 2 yellow on the slide.",
+     "Count all the counters."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 3,
+      "frames": 1
+     }
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Put 8 counters on the whole circle of a part-whole mat.",
+     "Move 6 counters to one part.",
+     "Move the rest to the other part.",
+     "Count the other part."
+    ],
+    "visual": [
+     "Point to the whole, 8, and the part, 6, on the slide.",
+     "Point to the empty part.",
+     "Count on from 6 to 8.",
+     "Write how many you counted on in the empty part."
+    ],
+    "concrete_tool": [
+     {
+      "k": "partmat",
+      "whole": 8,
+      "parts": [
+       6,
+       "?"
+      ],
+      "answer": 2,
+      "start": "whole"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "partwhole",
+      "whole": 8,
+      "parts": [
+       6,
+       "?"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-number-bonds-to-10_s4.html",
+   "/tmp/s3/review4/html/k-number-bonds-to-10_s5.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "k-compare-lengths-and-heights|14|1",
+  "slug": "k-compare-lengths-and-heights",
+  "slide": 14,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 14,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "Answer: B"
+   },
+   {
+    "n": 16,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false,
+    "hidden_answer": ""
+   }
+  ],
+  "slide_text": "You Do Compare lengths and heights 2 ★ Circle the shorter tree. A B",
+  "hidden_answer": "Answer: B",
+  "new": {
+   "concrete": [
+    "Stand 2 cube towers of 6 and 4 for the trees.",
+    "Point to the lower top."
+   ],
+   "visual": [
+    "Point to the top of each tree on the slide.",
+    "Circle the lower one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      6,
+      4
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Stand 2 cube towers of 6 and 4 for the trees.",
+     "Point to the lower top."
+    ],
+    "visual": [
+     "Point to the top of each tree on the slide.",
+     "Circle the lower one."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       4
+      ]
+     }
+    ],
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-compare-lengths-and-heights_s14.html",
+   "/tmp/s3/review4/html/k-compare-lengths-and-heights_s16.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "k-subtraction-on-a-number-line|22|1",
+  "slug": "k-subtraction-on-a-number-line",
+  "slide": 22,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 22,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "2 Answer: 4 − 2 = 2. Sam has 2 stickers left."
+   }
+  ],
+  "slide_text": "Extra Practice Subtraction on a number line 1 Sam has 4 stickers. Sam gives 2 away. Find how many are left. 0 1 2 3 4 5 6 7 8 9 10 4 − 2 =",
+  "hidden_answer": "2 Answer: 4 − 2 = 2. Sam has 2 stickers left.",
+  "new": {
+   "concrete": [
+    "Put out 4 counters. They are Sam's stickers.",
+    "Take 2 away.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the circled 4 on the line.",
+    "Point to each jump back.",
+    "Say the number you land on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 4,
+     "rows": 4
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      4
+     ],
+     "jumps": [
+      [
+       4,
+       3,
+       ""
+      ],
+      [
+       3,
+       2,
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put out 4 counters. They are Sam's stickers.",
+     "Take 2 away.",
+     "Count what is left."
+    ],
+    "visual": [
+     "Point to the circled 4 on the line.",
+     "Point to each jump back.",
+     "Say the number you land on."
+    ],
+    "concrete_tool": [
+     {
+      "k": "counters",
+      "n": 4,
+      "rows": 4
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       4
+      ],
+      "jumps": [
+       [
+        4,
+        3,
+        ""
+       ],
+       [
+        3,
+        2,
+        ""
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-subtraction-on-a-number-line_s22.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "k-subtract-ones-using-number-bonds|12|1",
+  "slug": "k-subtract-ones-using-number-bonds",
+  "slide": 12,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 12,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "2 12"
+   },
+   {
+    "n": 24,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "2 12"
+   }
+  ],
+  "slide_text": "We Do Subtract ones using number bonds 4 Complete. 6 − 4 = 16 − 4 = Answer: 2. 12.",
+  "hidden_answer": "2 12",
+  "new": {
+   "concrete": [
+    "Make 16: a full ten frame and 6 counters in a second frame.",
+    "Take 4 counters from the frame with 6.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ],
+   "visual": [
+    "Draw a full ten frame and a frame with 6 dots.",
+    "Cross out 4 dots in the ones frame only.",
+    "Count the dots left in the ones frame.",
+    "Count all the dots that are left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 6,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 6,
+     "frames": 2
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 16: a full ten frame and 6 counters in a second frame.",
+     "Take 4 counters from the frame with 6.",
+     "Count the counters left in that frame.",
+     "Count all the counters left."
+    ],
+    "visual": [
+     "Draw a full ten frame and a frame with 6 dots.",
+     "Cross out 4 dots in the ones frame only.",
+     "Count the dots left in the ones frame.",
+     "Count all the dots that are left."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 6,
+      "frames": 2
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 6,
+      "frames": 2
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-subtract-ones-using-number-bonds_s12.html",
+   "/tmp/s3/review4/html/k-subtract-ones-using-number-bonds_s24.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "k-partition-into-tens-and-ones|20|1",
+  "slug": "k-partition-into-tens-and-ones",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "Answer: 3"
+   }
+  ],
+  "slide_text": "Extra Practice Partition into tens and ones 4 ★★ Find the missing part. 23 20",
+  "hidden_answer": "Answer: 3",
+  "new": {
+   "concrete": [
+    "Build 23 with 2 rods and 3 cubes.",
+    "Take the 2 rods away: that part is 20.",
+    "Count the cubes left: the other part."
+   ],
+   "visual": [
+    "Point to 23 and 20 on the slide.",
+    "Draw 23 as rods and squares.",
+    "Circle the 2 rods.",
+    "Count the squares not circled."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 23,
+     "parts": [
+      20,
+      3
+     ],
+     "kind": "ten",
+     "start": "whole",
+     "hide": "part"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 23,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 23 with 2 rods and 3 cubes.",
+     "Take the 2 rods away: that part is 20.",
+     "Count the cubes left: the other part."
+    ],
+    "visual": [
+     "Point to 23 and 20 on the slide.",
+     "Draw 23 as rods and squares.",
+     "Circle the 2 rods.",
+     "Count the squares not circled."
+    ],
+    "concrete_tool": [
+     {
+      "k": "partmat",
+      "whole": 23,
+      "parts": [
+       20,
+       3
+      ],
+      "kind": "ten",
+      "start": "whole",
+      "hide": "part"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "base10",
+      "a": 23,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-partition-into-tens-and-ones_s20.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "k-doubles|15|1",
+  "slug": "k-doubles",
+  "slide": 15,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 15,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "2 Answer: 2. Double 2 is 4."
+   },
+   {
+    "n": 17,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false,
+    "hidden_answer": "2 2 0"
+   }
+  ],
+  "slide_text": "You Do Doubles 3 ★★ Use counters to help. Complete. Double is 4.",
+  "hidden_answer": "2 Answer: 2. Double 2 is 4.",
+  "new": {
+   "concrete": [
+    "Take 4 counters.",
+    "Share them into 2 rows, 1 at a time.",
+    "Count the counters in 1 row."
+   ],
+   "visual": [
+    "Draw 4 dots in 2 rows.",
+    "Make the rows the same.",
+    "Count the dots in 1 row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "countmat",
+     "n": 4,
+     "kind": "counter",
+     "layout": "line"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 4,
+     "layout": "line"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Take 4 counters.",
+     "Share them into 2 rows, 1 at a time.",
+     "Count the counters in 1 row."
+    ],
+    "visual": [
+     "Draw 4 dots in 2 rows.",
+     "Make the rows the same.",
+     "Count the dots in 1 row."
+    ],
+    "concrete_tool": [
+     {
+      "k": "countmat",
+      "n": 4,
+      "kind": "counter",
+      "layout": "line"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "dotcards",
+      "n": 4,
+      "layout": "line"
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-doubles_s15.html",
+   "/tmp/s3/review4/html/k-doubles_s17.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "k-count-by-making-groups-of-tens|26|1",
+  "slug": "k-count-by-making-groups-of-tens",
+  "slide": 26,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 26,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "41"
+   },
+   {
+    "n": 11,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "41"
+   }
+  ],
+  "slide_text": "Extra Practice Count by making groups of tens 10 Circle groups of ten. Count. in all Answer: 41",
+  "hidden_answer": "41",
+  "new": {
+   "concrete": [
+    "Lay 1 ten rod on each group of 10 balls on the slide.",
+    "Put 1 cube on each ball left over.",
+    "Count the rods in tens.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to the first 10 balls: 5 on top, 5 below.",
+    "Circle each group of 10 with your finger.",
+    "Count the groups in tens.",
+    "Count on the balls left over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod"
+    },
+    {
+     "k": "cube"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay 1 ten rod on each group of 10 balls on the slide.",
+     "Put 1 cube on each ball left over.",
+     "Count the rods in tens.",
+     "Count on the cubes."
+    ],
+    "visual": [
+     "Point to the first 10 balls: 5 on top, 5 below.",
+     "Circle each group of 10 with your finger.",
+     "Count the groups in tens.",
+     "Count on the balls left over."
+    ],
+    "concrete_tool": [
+     {
+      "k": "rod"
+     },
+     {
+      "k": "cube"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "bundles",
+      "tens": 0,
+      "ones": 0
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-count-by-making-groups-of-tens_s26.html",
+   "/tmp/s3/review4/html/k-count-by-making-groups-of-tens_s11.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "k-recognise-notes-us-dollars-cents|4|3",
+  "slug": "k-recognise-notes-us-dollars-cents",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "section": "Check",
+    "question_slide": true,
+    "hidden_answer": "20"
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "section": "Check",
+    "question_slide": false,
+    "hidden_answer": "20"
+   }
+  ],
+  "slide_text": "Check: what do I already know? Recognize notes (QR riyals) 5 Circle the greater number: 5 or 10. 6 Count in 5s: 5, 10, 15, 5 10 15 7 Circle the smaller number: 50 or 10.",
+  "hidden_answer": "20",
+  "new": {
+   "concrete": [
+    "Put counters on 10 and 50 on your desk number line, 0 to 50.",
+    "Point to the one that comes first."
+   ],
+   "visual": [
+    "Point to 10 and 50 on a number line.",
+    "Point to the number nearer to 0."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "marks": [
+      10,
+      50
+     ],
+     "step": 10
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "marks": [
+      10,
+      50
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build towers of 5 and 10 cubes.",
+     "Point to the taller tower."
+    ],
+    "visual": [
+     "Find 5 and 10 on a number line.",
+     "Point to the number farther along."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       5,
+       10
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "marks": [
+       5,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Show 1 hand: 5.",
+     "Add a hand each time: 10, 15.",
+     "Add 1 more hand.",
+     "Say the number."
+    ],
+    "visual": [
+     "Point to 5, 10, 15 on the track on the slide.",
+     "Find 5, 10, 15 on a hundred chart.",
+     "Jump 5 more.",
+     "Say the number you land on."
+    ],
+    "concrete_tool": [
+     {
+      "k": "fingers",
+      "n": 10
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "hundred",
+      "shade": [
+       5,
+       10,
+       15
+      ],
+      "window": [
+       1,
+       30
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Put counters on 10 and 50 on your desk number line, 0 to 50.",
+     "Point to the one that comes first."
+    ],
+    "visual": [
+     "Point to 10 and 50 on a number line.",
+     "Point to the number nearer to 0."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "marks": [
+       10,
+       50
+      ],
+      "step": 10
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "step": 10,
+      "marks": [
+       10,
+       50
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-recognise-notes-us-dollars-cents_s4.html",
+   "/tmp/s3/review4/html/k-recognise-notes-us-dollars-cents_s5.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "k-recognise-a-half-of-a-quantity|1|1",
+  "slug": "k-recognise-a-half-of-a-quantity",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "5 8"
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "5 8"
+   }
+  ],
+  "slide_text": "Warm-up Recognize a half of a quantity 1 Counting Count the cubes. 2 Shape Circle the triangle. 3 Compare Circle the greater number: 12, 21. 4 Doubles Double 4 is",
+  "hidden_answer": "5 8",
+  "new": {
+   "concrete": [
+    "Build a tower of 5 cubes.",
+    "Take each cube off as you count it."
+   ],
+   "visual": [
+    "Put a dot on each cube as you count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 5,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build a tower of 5 cubes.",
+     "Take each cube off as you count it."
+    ],
+    "visual": [
+     "Put a dot on each cube as you count."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "n": 5
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "countmat",
+      "n": 5,
+      "kind": "cube",
+      "layout": "line"
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Feel a triangle, a square and a circle block.",
+     "Count the sides of each."
+    ],
+    "visual": [
+     "Trace the triangle. Number its sides 1, 2, 3."
+    ],
+    "concrete_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "triangle",
+       "square",
+       "circle"
+      ],
+      "show": [
+       "sides"
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shape": "triangle",
+      "show": [
+       "sides"
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build 12 and 21 with bundles of 10 straws and single straws.",
+     "21 has 2 bundles; 12 has 1. 21 is greater."
+    ],
+    "visual": [
+     "Find 12 and 21 on a number track.",
+     "21 is further along."
+    ],
+    "concrete_tool": [
+     {
+      "k": "bundles",
+      "tens": 2,
+      "ones": 1
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numbertrack",
+      "from": 10,
+      "to": 21,
+      "marker": 12
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Put 4 counters on one plate and 4 on another.",
+     "Count them all: 8."
+    ],
+    "visual": [
+     "Draw 4 dots and 4 dots.",
+     "Count all: 8."
+    ],
+    "concrete_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 4,
+      "total": 8,
+      "item": "counters"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "dotcards",
+      "n": 8,
+      "layout": "domino",
+      "parts": [
+       4,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-recognise-a-half-of-a-quantity_s1.html",
+   "/tmp/s3/review4/html/k-recognise-a-half-of-a-quantity_s2.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "k-understand-10|10|1",
+  "slug": "k-understand-10",
+  "slide": 10,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 10,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "10"
+   }
+  ],
+  "slide_text": "We Do Understand 10 1 Is the ten frame full? How many? Yes. The ten frame is full. There are . Answer: 10",
+  "hidden_answer": "10",
+  "new": {
+   "concrete": [
+    "Put 7 red cubes on a ten frame, 1 in each space.",
+    "Fill the empty spaces with yellow cubes.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Point to the 7 red counters on the slide's ten frame.",
+    "Point to the 3 yellow counters.",
+    "Count all the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 3,
+     "frames": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 3,
+     "frames": 1
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 7 red cubes on a ten frame, 1 in each space.",
+     "Fill the empty spaces with yellow cubes.",
+     "Count all the cubes."
+    ],
+    "visual": [
+     "Point to the 7 red counters on the slide's ten frame.",
+     "Point to the 3 yellow counters.",
+     "Count all the counters."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 7,
+      "count2": 3,
+      "frames": 1
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 7,
+      "count2": 3,
+      "frames": 1
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-understand-10_s10.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "k-order-objects-and-numbers|7|1",
+  "slug": "k-order-objects-and-numbers",
+  "slide": 7,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 7,
+    "title": "I Do",
+    "section": "I Do",
+    "question_slide": false,
+    "hidden_answer": "Answer: B (5)"
+   }
+  ],
+  "slide_text": "I Do Order objects and numbers 1 Count each group. Circle the greatest group. A B C",
+  "hidden_answer": "Answer: B (5)",
+  "new": {
+   "concrete": [
+    "Put a cube on each picture in each group.",
+    "Snap each group's cubes into a tower: 2, 5, 3.",
+    "Stand the towers side by side.",
+    "The tallest tower is group B: 5."
+   ],
+   "visual": [
+    "Point to each group on the slide and count: 2, 5, 3.",
+    "Circle group B. It has the most."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      5,
+      3
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "star",
+       "n": 2,
+       "color": "yellow"
+      },
+      {
+       "kind": "apple",
+       "n": 5,
+       "color": "red"
+      },
+      {
+       "kind": "ball",
+       "n": 3,
+       "color": "yellow"
+      }
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put a cube on each picture in each group.",
+     "Snap each group's cubes into a tower: 2, 5, 3.",
+     "Stand the towers side by side.",
+     "The tallest tower is group B: 5."
+    ],
+    "visual": [
+     "Point to each group on the slide and count: 2, 5, 3.",
+     "Circle group B. It has the most."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       2,
+       5,
+       3
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "star",
+        "n": 2,
+        "color": "yellow"
+       },
+       {
+        "kind": "apple",
+        "n": 5,
+        "color": "red"
+       },
+       {
+        "kind": "ball",
+        "n": 3,
+        "color": "yellow"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-order-objects-and-numbers_s7.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "k-recognise-and-name-3d-shapes|11|1",
+  "slug": "k-recognise-and-name-3d-shapes",
+  "slide": 11,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 11,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "Answer: B"
+   }
+  ],
+  "slide_text": "We Do Recognize and name 3D shapes 3 Circle the sphere. A B C",
+  "hidden_answer": "Answer: B",
+  "new": {
+   "concrete": [
+    "Put real solids on the table: cone, sphere, cylinder.",
+    "Feel the faces of each one.",
+    "Round all over, no flat face: a sphere.",
+    "Put every sphere in a hoop."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Find the shape that is round all over.",
+    "Circle the sphere."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "cone",
+      "sphere",
+      "cylinder"
+     ],
+     "groups": [
+      "sphere",
+      "not a sphere"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cone",
+      "sphere",
+      "cylinder"
+     ],
+     "show": [
+      "faces"
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put real solids on the table: cone, sphere, cylinder.",
+     "Feel the faces of each one.",
+     "Round all over, no flat face: a sphere.",
+     "Put every sphere in a hoop."
+    ],
+    "visual": [
+     "Point to each shape on the slide.",
+     "Find the shape that is round all over.",
+     "Circle the sphere."
+    ],
+    "concrete_tool": [
+     {
+      "k": "sorter",
+      "items": [
+       "cone",
+       "sphere",
+       "cylinder"
+      ],
+      "groups": [
+       "sphere",
+       "not a sphere"
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cone",
+       "sphere",
+       "cylinder"
+      ],
+      "show": [
+       "faces"
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-recognise-and-name-3d-shapes_s11.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "k-count-on-from-any-number|1|2",
+  "slug": "k-count-on-from-any-number",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "5"
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "5"
+   }
+  ],
+  "slide_text": "Warm-up Count on from any number 1 Counting Count the counters. 2 Shape Circle the circle. 3 Compare Circle the smaller number. 9 4 4 Number words Circle the word for 5. two five four",
+  "hidden_answer": "5",
+  "new": {
+   "concrete": [
+    "Hold a circle, square and triangle block.",
+    "Roll each one. The circle rolls."
+   ],
+   "visual": [
+    "Point to the circle on the slide.",
+    "Trace it with a finger: no corners."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle"
+     ],
+     "show": [
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 5 counters on a ten frame.",
+     "Touch each one: 1 to 5."
+    ],
+    "visual": [
+     "Point to each counter on the slide.",
+     "Count: 5."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 5
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 5
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Hold a circle, square and triangle block.",
+     "Roll each one. The circle rolls."
+    ],
+    "visual": [
+     "Point to the circle on the slide.",
+     "Trace it with a finger: no corners."
+    ],
+    "concrete_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square",
+       "triangle",
+       "circle"
+      ],
+      "hideNames": true
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square",
+       "triangle",
+       "circle"
+      ],
+      "show": [
+       "vertices"
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build towers of 9 and 4 cubes.",
+     "Stand them side by side."
+    ],
+    "visual": [
+     "Draw 9 dots and 4 dots in rows.",
+     "Match them. 4 runs out first."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       9,
+       4
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "matchline",
+      "a": 9,
+      "b": 4,
+      "kind_a": "counter",
+      "kind_b": "counter"
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Lay word cards two, five and four.",
+     "Put 5 counters in a row.",
+     "Read each card.",
+     "Put the 5 counters by five."
+    ],
+    "visual": [
+     "Point to the 3 word cards on the slide.",
+     "Read each word: two, five, four.",
+     "Show 5 dots. Point to five."
+    ],
+    "concrete_tool": [
+     {
+      "k": "countmat",
+      "n": 5,
+      "kind": "counter",
+      "layout": "line"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "dotcards",
+      "n": 5,
+      "layout": "line"
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-count-on-from-any-number_s1.html",
+   "/tmp/s3/review4/html/k-count-on-from-any-number_s2.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "k-introduce-parts-and-wholes|1|2",
+  "slug": "k-introduce-parts-and-wholes",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "8 6"
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "8 6"
+   }
+  ],
+  "slide_text": "Warm-up Introduce parts and wholes 1 Counting Count the counters. 2 Shape Circle the triangle. 3 Compare Circle the greater number: 6, 9. 4 Count back Count back. 9, 8, 7, 9 8 7",
+  "hidden_answer": "8 6",
+  "new": {
+   "concrete": [
+    "Hold a circle, triangle and square block.",
+    "Count the sides of each."
+   ],
+   "visual": [
+    "Point to the triangle on the slide.",
+    "Count its 3 sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "triangle",
+      "square"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "triangle",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 8 counters on a ten frame.",
+     "Say 5 for the full row, then 6, 7, 8."
+    ],
+    "visual": [
+     "Point to each counter on the slide.",
+     "Count: 1 to 8. Say 8."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 8
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "countmat",
+      "n": 8,
+      "kind": "counter"
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Hold a circle, triangle and square block.",
+     "Count the sides of each."
+    ],
+    "visual": [
+     "Point to the triangle on the slide.",
+     "Count its 3 sides."
+    ],
+    "concrete_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "circle",
+       "triangle",
+       "square"
+      ],
+      "hideNames": true
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "circle",
+       "triangle",
+       "square"
+      ],
+      "show": [
+       "sides"
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build towers of 6 and 9 cubes.",
+     "Stand them side by side."
+    ],
+    "visual": [
+     "Draw 6 dots and 9 dots in rows.",
+     "Match them. 9 has more."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       9
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "matchline",
+      "a": 6,
+      "b": 9,
+      "kind_a": "counter",
+      "kind_b": "counter"
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build a tower of 9 cubes.",
+     "Take 1 off at a time: 8, 7, 6."
+    ],
+    "visual": [
+     "Point to the track 9, 8, 7 on the slide.",
+     "Jump back 1 box: 6."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "n": 9
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numbertrack",
+      "from": 9,
+      "to": 6,
+      "hide": [
+       6
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/k-introduce-parts-and-wholes_s1.html",
+   "/tmp/s3/review4/html/k-introduce-parts-and-wholes_s2.html"
+  ]
+ }
+]

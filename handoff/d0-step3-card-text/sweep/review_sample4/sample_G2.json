@@ -1,0 +1,1543 @@
+[
+ {
+  "cat": "q",
+  "id": "g2-measure-and-draw-accurately|19|1",
+  "slug": "g2-measure-and-draw-accurately",
+  "slide": 19,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 19,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "3"
+   }
+  ],
+  "slide_text": "Extra Practice Measure and draw accurately 2 ★ How long is the line? 0 1 2 3 4 5 6 cm cm Answer: 3 cm",
+  "hidden_answer": "3",
+  "new": {
+   "concrete": [
+    "Lay 1 cm cubes along the line.",
+    "Count the cubes.",
+    "Check on a real ruler from 0."
+   ],
+   "visual": [
+    "Point to the blue line above the ruler.",
+    "Follow the dashed lines down from each end.",
+    "Read the number at the end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 3,
+     "mm": true,
+     "object": "stick"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 3,
+     "mm": true,
+     "object": "stick"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay 1 cm cubes along the line.",
+     "Count the cubes.",
+     "Check on a real ruler from 0."
+    ],
+    "visual": [
+     "Point to the blue line above the ruler.",
+     "Follow the dashed lines down from each end.",
+     "Read the number at the end."
+    ],
+    "concrete_tool": [
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 3,
+      "mm": true,
+      "object": "stick"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 3,
+      "mm": true,
+      "object": "stick"
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-measure-and-draw-accurately_s19.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "g2-measure-capacity-and-volume-in-millilitres|12|1",
+  "slug": "g2-measure-capacity-and-volume-in-millilitres",
+  "slide": 12,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 12,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "Answer: Shade up to the 3rd mark (300 mL)."
+   }
+  ],
+  "slide_text": "We Do Measure capacity and volume in milliliters 3 Shade the jug to show 300 mL. 500 mL 1,000 mL",
+  "hidden_answer": "Answer: Shade up to the 3rd mark (300 mL).",
+  "new": {
+   "concrete": [
+    "Use a 1,000 mL jug with 100 mL marks.",
+    "Count the marks in 100s up to 300 mL.",
+    "Pour water up to that mark."
+   ],
+   "visual": [
+    "Point to the 500 mL and 1,000 mL marks.",
+    "Find what 1 mark is worth.",
+    "Count the marks in 100s from the bottom to 300 mL.",
+    "Shade the jug up to that mark."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Use a 1,000 mL jug with 100 mL marks.",
+     "Count the marks in 100s up to 300 mL.",
+     "Pour water up to that mark."
+    ],
+    "visual": [
+     "Point to the 500 mL and 1,000 mL marks.",
+     "Find what 1 mark is worth.",
+     "Count the marks in 100s from the bottom to 300 mL.",
+     "Shade the jug up to that mark."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-measure-capacity-and-volume-in-millilitres_s12.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "g2-understand-the-denominators-of-unit-fractions|18|1",
+  "slug": "g2-understand-the-denominators-of-unit-fractions",
+  "slide": 18,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 18,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true,
+    "hidden_answer": "Answer: A circle cut by 2 lines through the middle (like a plus sign) into 4 equal parts."
+   }
+  ],
+  "slide_text": "Exit ticket Understand the denominators of unit fractions 1 Draw a circle. Split it into 4 equal parts (fourths). Then tick: ☐ I can do this. ☐ I need more practice.",
+  "hidden_answer": "Answer: A circle cut by 2 lines through the middle (like a plus sign) into 4 equal parts.",
+  "new": {
+   "concrete": [
+    "Fold a paper circle in half.",
+    "Fold it in half again.",
+    "Open it.",
+    "Count the equal parts."
+   ],
+   "visual": [
+    "Draw a circle.",
+    "Split it into 2 equal parts.",
+    "Split each part in half again.",
+    "Count the equal parts."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Fold a paper circle in half.",
+     "Fold it in half again.",
+     "Open it.",
+     "Count the equal parts."
+    ],
+    "visual": [
+     "Draw a circle.",
+     "Split it into 2 equal parts.",
+     "Split each part in half again.",
+     "Count the equal parts."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-understand-the-denominators-of-unit-fractions_s18.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "g2-number-line-to-100|26|1",
+  "slug": "g2-number-line-to-100",
+  "slide": 26,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 26,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "Answer: about 28 (between 20 and 30, closer to 30)"
+   }
+  ],
+  "slide_text": "Extra Practice Number line to 100 7 Estimate the number the arrow is pointing to. 0 10 20 30 40 50 It is between and . It is closer to",
+  "hidden_answer": "Answer: about 28 (between 20 and 30, closer to 30)",
+  "new": {
+   "concrete": [
+    "Lay 5 rods along the line: each rod is 10.",
+    "Find the 2 marks the arrow is between.",
+    "Put a cube at halfway.",
+    "Say if the arrow is before or after the cube."
+   ],
+   "visual": [
+    "Zoom in: draw the 2 marks with 10 small steps between them.",
+    "Mark halfway.",
+    "Place the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 1,
+     "labels": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay 5 rods along the line: each rod is 10.",
+     "Find the 2 marks the arrow is between.",
+     "Put a cube at halfway.",
+     "Say if the arrow is before or after the cube."
+    ],
+    "visual": [
+     "Zoom in: draw the 2 marks with 10 small steps between them.",
+     "Mark halfway.",
+     "Place the number."
+    ],
+    "concrete_tool": [
+     {
+      "k": "rod",
+      "n": 5
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "step": 1,
+      "labels": [
+       0,
+       10,
+       20,
+       30,
+       40,
+       50
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-number-line-to-100_s26.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "g2-count-in-fractions-on-a-number-line|24|1",
+  "slug": "g2-count-in-fractions-on-a-number-line",
+  "slide": 24,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 24,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "Answer: 6 10 , 7 10"
+   }
+  ],
+  "slide_text": "Extra Practice Count in fractions on a number line 6 ★★★ Count on in tenths. Write the next 2 fractions. 3 10 4 10 5 10",
+  "hidden_answer": "Answer: 6 10 , 7 10",
+  "new": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade 5 parts.",
+    "Shade 1 more part, then 1 more.",
+    "Say each fraction."
+   ],
+   "visual": [
+    "Draw a 0 to 1 line in tenths.",
+    "Jump forward 1 tenth from 5 tenths twice."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Take the printed tenths strip.",
+     "Shade 5 parts.",
+     "Shade 1 more part, then 1 more.",
+     "Say each fraction."
+    ],
+    "visual": [
+     "Draw a 0 to 1 line in tenths.",
+     "Jump forward 1 tenth from 5 tenths twice."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-count-in-fractions-on-a-number-line_s24.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "g2-solve-one-step-word-problems-using-bar-models|20|1",
+  "slug": "g2-solve-one-step-word-problems-using-bar-models",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "37 Answer: ? − 12 = 25 · ? = 37 birds"
+   },
+   {
+    "n": 13,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "37 Answer: ? − 12 = 25 · ? = 37 birds"
+   }
+  ],
+  "slide_text": "Extra Practice Solve one-step word problems using bar models 2 Some birds are in a tree. 12 fly away. 25 are left. How many birds were there at first? ? 12 25 ? − 12 = 25 ? =",
+  "hidden_answer": "37 Answer: ? − 12 = 25 · ? = 37 birds",
+  "new": {
+   "concrete": [
+    "Build 25 with 2 rods and 5 cubes. They are the birds left.",
+    "Build 12 with 1 rod and 2 cubes. They flew away.",
+    "Push them together: all the birds at first.",
+    "Count the rods, then the cubes."
+   ],
+   "visual": [
+    "Point to the ? on top: the birds at first.",
+    "Point to the parts 12 and 25.",
+    "Add the parts to find ?."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 25,
+     "b": 12,
+     "op": "+"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      12,
+      25
+     ],
+     "unit": "birds"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 25 with 2 rods and 5 cubes. They are the birds left.",
+     "Build 12 with 1 rod and 2 cubes. They flew away.",
+     "Push them together: all the birds at first.",
+     "Count the rods, then the cubes."
+    ],
+    "visual": [
+     "Point to the ? on top: the birds at first.",
+     "Point to the parts 12 and 25.",
+     "Add the parts to find ?."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 25,
+      "b": 12,
+      "op": "+"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       12,
+       25
+      ],
+      "unit": "birds"
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-solve-one-step-word-problems-using-bar-models_s20.html",
+   "/tmp/s3/review4/html/g2-solve-one-step-word-problems-using-bar-models_s13.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "g2-show-measurement-data-on-a-line-plot|4|1",
+  "slug": "g2-show-measurement-data-on-a-line-plot",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "section": "Check",
+    "question_slide": true,
+    "hidden_answer": "6 5 3"
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "section": "Check",
+    "question_slide": false,
+    "hidden_answer": "6 5 3"
+   }
+  ],
+  "slide_text": "Check: what do I already know? Show measurement data on a line plot 5 Read the table. How long is the pencil? Object Length (in) pencil 6 crayon 3 6 Which number is the arrow at? Circle. 2 3 4 5 6 7 7 How many 4s? 4, 6, 4, 5, 4",
+  "hidden_answer": "6 5 3",
+  "new": {
+   "concrete": [
+    "Find the pencil row in the table.",
+    "Read across to the length.",
+    "Measure that many inches on a ruler.",
+    "Cut a paper strip that long."
+   ],
+   "visual": [
+    "Point to pencil.",
+    "Slide your finger right to the length."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 8,
+     "start": 0,
+     "end": 6,
+     "object": "pencil"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Length (in)"
+     ],
+     "rows": [
+      "pencil",
+      "crayon"
+     ],
+     "data": [
+      [
+       6
+      ],
+      [
+       3
+      ]
+     ],
+     "corner": "Object"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Find the pencil row in the table.",
+     "Read across to the length.",
+     "Measure that many inches on a ruler.",
+     "Cut a paper strip that long."
+    ],
+    "visual": [
+     "Point to pencil.",
+     "Slide your finger right to the length."
+    ],
+    "concrete_tool": [
+     {
+      "k": "ruler",
+      "unit": "in",
+      "length": 8,
+      "start": 0,
+      "end": 6,
+      "object": "pencil"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "datatable",
+      "cols": [
+       "Length (in)"
+      ],
+      "rows": [
+       "pencil",
+       "crayon"
+      ],
+      "data": [
+       [
+        6
+       ],
+       [
+        3
+       ]
+      ],
+      "corner": "Object"
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Put a counter on 2 on a printed number line, 2 to 7.",
+     "Jump the counter 1 mark at a time.",
+     "Stop where the slide arrow is.",
+     "Read the number under the counter."
+    ],
+    "visual": [
+     "Point to the red arrow on the number line.",
+     "Count the marks from 2 to the arrow."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 2,
+      "to": 7,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 5,
+        "show": "?"
+       }
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 2,
+      "to": 7,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       {
+        "at": 5,
+        "show": "?"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Write the 5 numbers on cards: 4, 6, 4, 5, 4.",
+     "Put each card above its number on a desk number line, 3 to 7.",
+     "Count the cards above 4."
+    ],
+    "visual": [
+     "Draw a number line from 3 to 7.",
+     "Draw an X above the number for 4, 6, 4, 5 and 4.",
+     "Count the Xs above 4."
+    ],
+    "concrete_tool": [
+     {
+      "k": "lineplot",
+      "from": 3,
+      "to": 7,
+      "den": 1,
+      "data": [
+       4,
+       6,
+       4,
+       5,
+       4
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "lineplot",
+      "from": 3,
+      "to": 7,
+      "den": 1,
+      "data": [
+       4,
+       6,
+       4,
+       5,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-show-measurement-data-on-a-line-plot_s4.html",
+   "/tmp/s3/review4/html/g2-show-measurement-data-on-a-line-plot_s5.html"
+  ]
+ },
+ {
+  "cat": "m",
+  "id": "g2-understand-the-whole|19|1",
+  "slug": "g2-understand-the-whole",
+  "slide": 19,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 19,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true,
+    "hidden_answer": "1 Answer: 3 thirds = 1 whole | 1 half"
+   }
+  ],
+  "slide_text": "Exit ticket Understand the whole 1 All 3 parts are shaded. Complete. thirds = 1 whole 2 1 half is shaded. How much more makes 1 whole? 1 half 1 third 2 halves Then tick: ☐ I can do this. ☐ I need more practice.",
+  "hidden_answer": "1 Answer: 3 thirds = 1 whole | 1 half",
+  "new": {
+   "concrete": [
+    "Fold a paper strip into 3 equal parts.",
+    "Color every part.",
+    "The whole strip is colored: 1 whole."
+   ],
+   "visual": [
+    "Point to the bar in box 1.",
+    "Count the shaded parts.",
+    "All of the bar is shaded: 1 whole."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 3,
+     "shade": 3,
+     "line": true
+    },
+    {
+     "k": "fractionbar",
+     "den": 3,
+     "shaded": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 3,
+     "shaded": 3
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Fold a paper strip into 3 equal parts.",
+     "Color every part.",
+     "The whole strip is colored: 1 whole."
+    ],
+    "visual": [
+     "Point to the bar in box 1.",
+     "Count the shaded parts.",
+     "All of the bar is shaded: 1 whole."
+    ],
+    "concrete_tool": [
+     {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 3,
+      "shade": 3,
+      "line": true
+     },
+     {
+      "k": "fractionbar",
+      "den": 3,
+      "shaded": 3
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "fractionbar",
+      "den": 3,
+      "shaded": 3
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Fold a strip into 2 equal parts.",
+     "Color 1 part.",
+     "Count the parts still white."
+    ],
+    "visual": [
+     "Point to the bar in 2 parts.",
+     "Point to the white part.",
+     "Name the white part."
+    ],
+    "concrete_tool": [
+     {
+      "k": "partition",
+      "shape": "rectangle",
+      "parts": 2,
+      "shade": 1
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "fractionbar",
+      "den": 2,
+      "shaded": 1
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-understand-the-whole_s19.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "g2-add-and-subtract-capacity-and-volume|4|2",
+  "slug": "g2-add-and-subtract-capacity-and-volume",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "section": "Check",
+    "question_slide": true,
+    "hidden_answer": "400 1,000 900"
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "section": "Check",
+    "question_slide": false,
+    "hidden_answer": "400 1,000 900"
+   }
+  ],
+  "slide_text": "Check: what do I already know? Add and subtract capacity and volume 5 Read the jug. How many milliliters? 500 mL 1,000 mL 6 1 liter is how many milliliters? 7 300 + 600 =",
+  "hidden_answer": "400 1,000 900",
+  "new": {
+   "concrete": [
+    "Pour a 1 liter bottle into a jug marked in mL.",
+    "Read the mark at the top of the water."
+   ],
+   "visual": [
+    "Draw 10 boxes in a bar, each 100 mL.",
+    "Count the boxes in 100s."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Pour water into a jug marked in 100 mL.",
+     "Stop when it matches the jug on the slide.",
+     "Count up the marks in 100s."
+    ],
+    "visual": [
+     "Point to the jug on the slide.",
+     "Count up the marks in 100s.",
+     "Circle the mark at the top of the water."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Pour a 1 liter bottle into a jug marked in mL.",
+     "Read the mark at the top of the water."
+    ],
+    "visual": [
+     "Draw 10 boxes in a bar, each 100 mL.",
+     "Count the boxes in 100s."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Put out 3 hundred flats.",
+     "Put out 6 more flats.",
+     "Count the flats in hundreds."
+    ],
+    "visual": [
+     "Draw 3 squares and 6 squares.",
+     "Count the squares in hundreds."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-add-and-subtract-capacity-and-volume_s4.html",
+   "/tmp/s3/review4/html/g2-add-and-subtract-capacity-and-volume_s5.html"
+  ]
+ },
+ {
+  "cat": "q",
+  "id": "g2-compare-numbers-to-1000|18|1",
+  "slug": "g2-compare-numbers-to-1000",
+  "slide": 18,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 18,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true,
+    "hidden_answer": "583 Answer: 538 < 583 | 540 and 454"
+   }
+  ],
+  "slide_text": "Exit ticket Compare numbers to 1,000 1 Write or =. 538 583 2 Circle all the numbers greater than 450. 405 540 454 445 Then tick: ☐ I can do this. ☐ I need more practice.",
+  "hidden_answer": "583 Answer: 538 < 583 | 540 and 454",
+  "new": {
+   "concrete": [
+    "Build 538 and 583 with base 10.",
+    "Compare the flats.",
+    "Compare the rods: 3 and 8."
+   ],
+   "visual": [
+    "Draw 538 and 583 with squares, sticks and dots.",
+    "Circle the sticks: 3 and 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 538,
+     "b": 583,
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 538,
+     "b": 583,
+     "op": "show"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 538 and 583 with base 10.",
+     "Compare the flats.",
+     "Compare the rods: 3 and 8."
+    ],
+    "visual": [
+     "Draw 538 and 583 with squares, sticks and dots.",
+     "Circle the sticks: 3 and 8."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 538,
+      "b": 583,
+      "op": "show"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "base10",
+      "a": 538,
+      "b": 583,
+      "op": "show"
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Mark 450 on a 0 to 1,000 line.",
+     "Put each number card on the line."
+    ],
+    "visual": [
+     "Draw 450 with 4 squares and 5 sticks.",
+     "Compare each number with it: hundreds first."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1000,
+      "step": 100,
+      "labels": [
+       0,
+       1000
+      ],
+      "marks": [
+       450
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "base10",
+      "a": 450,
+      "op": "show"
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-compare-numbers-to-1000_s18.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "g2-measure-and-estimate-in-inches-and-feet|11|1",
+  "slug": "g2-measure-and-estimate-in-inches-and-feet",
+  "slide": 11,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 11,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "2 Answer: 2 inches"
+   },
+   {
+    "n": 14,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "2 Answer: 2 inches"
+   },
+   {
+    "n": 22,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false,
+    "hidden_answer": "2 6 3 5"
+   }
+  ],
+  "slide_text": "We Do Measure and estimate in inches and feet 2 Find the length of the key. 0 1 2 3 4 5 6 inches inches",
+  "hidden_answer": "2 Answer: 2 inches",
+  "new": {
+   "concrete": [
+    "Put an inch ruler on the desk.",
+    "Lay a paper strip on the ruler like the object on the slide.",
+    "Count the inch spaces under the strip."
+   ],
+   "visual": [
+    "Point to the left end of the object at 0.",
+    "Point to its other end.",
+    "Count the inch spaces under it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 6,
+     "start": 0,
+     "end": 2,
+     "object": "stick"
+    }
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put an inch ruler on the desk.",
+     "Lay a paper strip on the ruler like the object on the slide.",
+     "Count the inch spaces under the strip."
+    ],
+    "visual": [
+     "Point to the left end of the object at 0.",
+     "Point to its other end.",
+     "Count the inch spaces under it."
+    ],
+    "concrete_tool": [
+     {
+      "k": "ruler",
+      "unit": "in",
+      "length": 6,
+      "start": 0,
+      "end": 2,
+      "object": "stick"
+     }
+    ],
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-measure-and-estimate-in-inches-and-feet_s11.html",
+   "/tmp/s3/review4/html/g2-measure-and-estimate-in-inches-and-feet_s14.html",
+   "/tmp/s3/review4/html/g2-measure-and-estimate-in-inches-and-feet_s22.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "g2-hundreds|13|1",
+  "slug": "g2-hundreds",
+  "slide": 13,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "700 Answer: 700 counters (5 hundreds + 2 hundreds = 7 hundreds)"
+   },
+   {
+    "n": 26,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true,
+    "hidden_answer": "700 Answer: 700 counters (5 hundreds + 2 hundreds = 7 hundreds)"
+   }
+  ],
+  "slide_text": "We Do Hundreds 5 Aisha has 5 bags. Each bag has 100 counters. Aisha gets 2 more bags. How many counters does Aisha have now? 100 100 100 100 100 100 100 counters",
+  "hidden_answer": "700 Answer: 700 counters (5 hundreds + 2 hundreds = 7 hundreds)",
+  "new": {
+   "concrete": [
+    "Put out 5 hundreds flats. They are the bags.",
+    "Add 2 more flats for the 2 new bags.",
+    "Count in 100s from 500."
+   ],
+   "visual": [
+    "Look at the 5 blue cards and 2 yellow cards. Each is 100.",
+    "Draw a bar: 500 and 200.",
+    "Write ? on top."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 500,
+     "b": 200,
+     "op": "+"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      500,
+      200
+     ],
+     "answer": 700
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put out 5 hundreds flats. They are the bags.",
+     "Add 2 more flats for the 2 new bags.",
+     "Count in 100s from 500."
+    ],
+    "visual": [
+     "Look at the 5 blue cards and 2 yellow cards. Each is 100.",
+     "Draw a bar: 500 and 200.",
+     "Write ? on top."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 500,
+      "b": 200,
+      "op": "+"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       500,
+       200
+      ],
+      "answer": 700
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-hundreds_s13.html",
+   "/tmp/s3/review4/html/g2-hundreds_s26.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "g2-apply-number-bonds-within-10|11|1",
+  "slug": "g2-apply-number-bonds-within-10",
+  "slide": 11,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 11,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false,
+    "hidden_answer": "900 Answer: 900 pencils (4 + 5 = 9, so 400 + 500 = 900)"
+   }
+  ],
+  "slide_text": "We Do Apply number bonds within 10 3 Kim has 400 pencils. Kim buys 500 more. Find how many pencils now. ? 400 500 Kim has pencils.",
+  "hidden_answer": "900 Answer: 900 pencils (4 + 5 = 9, so 400 + 500 = 900)",
+  "new": {
+   "concrete": [
+    "Take 4 hundreds counters and 5 hundreds counters.",
+    "Push them together.",
+    "Count in hundreds: 900."
+   ],
+   "visual": [
+    "Point to the bar on the slide: 400 and 500.",
+    "Write 900 in the whole."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 400
+    },
+    {
+     "k": "pvchart",
+     "digits": 500
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      400,
+      500
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Take 4 hundreds counters and 5 hundreds counters.",
+     "Push them together.",
+     "Count in hundreds: 900."
+    ],
+    "visual": [
+     "Point to the bar on the slide: 400 and 500.",
+     "Write 900 in the whole."
+    ],
+    "concrete_tool": [
+     {
+      "k": "pvchart",
+      "digits": 400
+     },
+     {
+      "k": "pvchart",
+      "digits": 500
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       400,
+       500
+      ]
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-apply-number-bonds-within-10_s11.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "g2-use-arrays|1|2",
+  "slug": "g2-use-arrays",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "8 253 28"
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "8 253 28"
+   }
+  ],
+  "slide_text": "Warm-up Use arrays 1 Subtract 14 − 6 = 2 Place value Write the number: 2 hundreds, 5 tens, 3 ones. Hundreds 100 100 Tens 10 10 10 10 10 Ones 1 1 1 3 Money Count the money: 10 dh, 10 dh, 5 dh, 1 dh, 1 dh, 1 dh. dirhams 10 dh 10 dh 5 dh 1 dh 1 dh 1 dh 4 Time Write the time. o’clock 1 2 3 4 5 6 7 8 9 10 11 12",
+  "hidden_answer": "8 253 28",
+  "new": {
+   "concrete": [
+    "Put 2 flats, 5 rods, 3 cubes on a chart.",
+    "Read each column."
+   ],
+   "visual": [
+    "Point to the 2 hundreds counters in the slide chart.",
+    "Point to the 5 tens and the 3 ones.",
+    "Write 2, 5, 3 under them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 253,
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "253"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 14 counters on 2 ten frames.",
+     "Take 4 from the second frame.",
+     "Take 2 more from the first frame.",
+     "Count what is left: 8."
+    ],
+    "visual": [
+     "Draw a number line from 5 to 15.",
+     "Start at 14. Jump back 4 to 10.",
+     "Jump back 2 more to 8."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 4
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 5,
+      "to": 15,
+      "step": 1,
+      "labels": "all",
+      "jumps": [
+       [
+        14,
+        10,
+        "-4"
+       ],
+       [
+        10,
+        8,
+        "-2"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Put 2 flats, 5 rods, 3 cubes on a chart.",
+     "Read each column."
+    ],
+    "visual": [
+     "Point to the 2 hundreds counters in the slide chart.",
+     "Point to the 5 tens and the 3 ones.",
+     "Write 2, 5, 3 under them."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 253,
+      "op": "show"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "pvchart",
+      "digits": "253"
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Lay out play coins: 10 dh, 10 dh, 5 dh, 1 dh, 1 dh, 1 dh.",
+     "Count on from the biggest: 10, 20, 25, 26, 27, 28."
+    ],
+    "visual": [
+     "Draw a number line from 0 to 30.",
+     "Jump 10, 10, 5, 1, 1, 1."
+    ],
+    "concrete_tool": [
+     {
+      "k": "coins",
+      "coins": [
+       10,
+       10,
+       5,
+       1,
+       1,
+       1
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 30,
+      "step": 1,
+      "labels": [
+       0,
+       10,
+       20,
+       25,
+       28,
+       30
+      ],
+      "jumps": [
+       [
+        0,
+        10,
+        "+10"
+       ],
+       [
+        10,
+        20,
+        "+10"
+       ],
+       [
+        20,
+        25,
+        "+5"
+       ],
+       [
+        25,
+        26,
+        "+1"
+       ],
+       [
+        26,
+        27,
+        "+1"
+       ],
+       [
+        27,
+        28,
+        "+1"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Set a real clock to 11 o’clock.",
+     "Point to the short hand: 11."
+    ],
+    "visual": [
+     "Point to the long hand on the slide clock: it is on 12.",
+     "Point to the short hand: it is on 11."
+    ],
+    "concrete_tool": [
+     {
+      "k": "clock",
+      "time": "11:00"
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "clock",
+      "time": "11:00"
+     }
+    ]
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-use-arrays_s1.html",
+   "/tmp/s3/review4/html/g2-use-arrays_s2.html"
+  ]
+ },
+ {
+  "cat": "t",
+  "id": "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange|1|1",
+  "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "53 406 80"
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false,
+    "hidden_answer": "53 406 80"
+   }
+  ],
+  "slide_text": "Warm-up Multiply a 2-digit number by a 1-digit number - with exchange 1 Add 45 + 8 = 2 Place value Write the number: 4 hundreds, 0 tens, 6 ones. Hundreds 100 100 100 100 Tens Ones 1 1 1 1 1 1 3 Money Count the money: 50 dh, 25 dh, 5 dh. dirhams 50 dh 25 dh 5 dh 4 Time Write the time. Half past 2 or 2 o’clock? 1 2 3 4 5 6 7 8 9 10 11 12",
+  "hidden_answer": "53 406 80",
+  "new": {
+   "concrete": [
+    "Build 45: 4 rods and 5 cubes.",
+    "Add 8 cubes.",
+    "Exchange 10 cubes for 1 rod: 53."
+   ],
+   "visual": [
+    "Draw a number line from 45 to 55.",
+    "Jump 5 from 45 to 50.",
+    "Jump 3 more to 53."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass, reused-card pass and extra-high question-slide pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 45: 4 rods and 5 cubes.",
+     "Add 8 cubes.",
+     "Exchange 10 cubes for 1 rod: 53."
+    ],
+    "visual": [
+     "Draw a number line from 45 to 55.",
+     "Jump 5 from 45 to 50.",
+     "Jump 3 more to 53."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Put 4 hundreds counters on a place value chart.",
+     "Put 6 ones counters on it.",
+     "The tens column is empty: write 0."
+    ],
+    "visual": [
+     "Point to the 4 hundreds counters.",
+     "Point to the empty tens column.",
+     "Point to the 6 ones counters."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Lay out 50 dh, 25 dh and 5 dh.",
+     "Count on: 50, 75, 80."
+    ],
+    "visual": [
+     "Point to the 3 coins.",
+     "Draw a number line from 0 to 80.",
+     "Jump 50, then 25, then 5."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Set a toy clock to 2 o’clock.",
+     "Move the long hand half way round, to 6."
+    ],
+    "visual": [
+     "Point to the long hand on 6.",
+     "Shade the half of the clock from 12 to 6."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null
+   }
+  ],
+  "slide_html": [
+   "/tmp/s3/review4/html/g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange_s1.html",
+   "/tmp/s3/review4/html/g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange_s2.html"
+  ]
+ }
+]
