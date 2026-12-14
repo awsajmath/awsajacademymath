@@ -2,10 +2,10 @@
  "slug": "pk-create-simple-patterns",
  "scripts": {
   "567a946a0e": "I touch each dot / *once*. | 1, 2. / [2] dots.",
-  "02fa5510e4": "3 are teddies. / The ball is *different*. | [The ball] / is different.",
+  "02fa5510e4": "3 are teddies. / 1 is *different*. | [The ball] / is different.",
   "b861c5359a": "*Big* takes up / more space. | [The big ball] / is on the left.",
   "f097479c9f": "The *heavier* side / goes down. | [The brick] / is heavier.",
-  "0eebfdd462": "Star, ball, / star, ball. / After star comes *ball*. | [The ball] / comes next.",
+  "0eebfdd462": "Star, ball / *repeats*. | After star, / the [ball] comes next.",
   "99dc506331": "I *copy* it / the same, / in the same order. | [Red, yellow, red, yellow].",
   "92c6dd8c68": "A *pattern* goes / again and again. / A mistake breaks it. | I read it / to [check] it.",
   "23537412fd": "I choose *2* fruits. / Again and again. | [Strawberry, banana], / again and again.",

@@ -1,7 +1,7 @@
 {
  "slug": "g3-compare-numbers-to-10000",
  "scripts": {
-  "427a9b3f7d": "I add *tens*, then ones. / 13 ones is 1 ten, 3 ones. | 40 + 30 = [70]. / 6 + 7 = [13]. / 70 + 13 = [83].",
+  "f07e2e7d3d": "I add *ones*, then tens. / 13 ones is 1 ten, 3 ones. | 6 + 7 = [13]. / 40 + 30 = [70]. / 70 + 13 = [83].",
   "cdeb05f6ec": "0 hundreds still needs a *0*. / It keeps each digit in place. | 3 thousands, 0 hundreds, / 4 tens, 6 ones / is [3,046].",
   "7d7d293fe0": "7 ones is 5 or more, / so I *round up*. | 47 is between 40 and 50. / 47 rounds to [50].",
   "4eefb16607": "I add the coins / worth the *most* first. | 25 + 25 = [50] dh. / 50 + 10 = [60] dh.",

@@ -15,7 +15,7 @@
   "9547666089": "The *mean* is the total / shared equally. | 2 + 6 + 4 = [12]. / 12 ÷ 3 = [4]. / The mean is [4].",
   "0637a58cf7": "I add *all the values*. / I divide by 3 numbers. | 12 + 15 + 9 = [36]. / 36 ÷ 3 = [12].",
   "8859206b6c": "*Multiply undoes divide*. / Total = mean × number of items. | 6 × 5 = [30]. / The total is [30].",
-  "e03baf17e5": "I divide by the *number of items*, / not the greatest number. | 3 + 5 + 10 = 18. / 18 ÷ 3 = [6]. / Tiny is [False].",
+  "e03baf17e5": "I divide by the *number of items*, / not the greatest number. | 18 ÷ 3 = [6]. / It is [false].",
   "5e6fa964a0": "The *mean* is the total / shared equally. | 6 + 2 + 4 = [12]. / 12 ÷ 3 = [4].",
   "7d4bf17331": "I add *all the values*. / I divide by 3 numbers. | 10 + 20 + 30 = [60]. / 60 ÷ 3 = [20].",
   "f641495bf8": "I add *all the values*. / I divide by 4 glasses. | The total is [800] mL. / 800 ÷ 4 = [200]. / The mean is [200] mL.",

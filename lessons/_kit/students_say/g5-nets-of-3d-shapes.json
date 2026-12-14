@@ -12,20 +12,20 @@
   "31a5450edd": "A *net* folds / into a 3D shape. / Each square is 1 face. | A cube has 6 faces. / Its net has [6] squares.",
   "4eb8913e76": "A cube has *6 square faces*. / The net folds / with no overlap. | [A] and [C] are nets / of a cube.",
   "b1d9934c45": "3 rectangles fold / into a *tube*. / 2 triangles close the ends. | It makes a [triangular prism].",
-  "c11d0dc93a": "A cube has *6 faces*. / This net has 5 squares. | 1 face is missing. / Tiny is [false].",
+  "c11d0dc93a": "A cube has *6 faces*. / This net has 5 squares. | 1 face is missing. / Tiny is [not right].",
   "487c3daf6f": "4 triangles fold up / and *meet at a point*. / 1 square is the base. | It is a [square-based pyramid]. / I circle [b].",
   "fa3205ce75": "Not all faces are squares, / so it is a *cuboid*. | The net has [6] faces. / It makes a [cuboid].",
   "0eaa8c4ef8": "A cube has *6 square faces*. / The net folds / with no overlap. | [A] and [C] are nets / of a cube.",
   "d61e141aec": "6 faces, / *not all squares*: / a cuboid. | It makes a [cuboid]. / I circle [b].",
   "ee138d0963": "Each square / is *1 face*. | The net has [6] squares. / The shape has [6] faces.",
   "96cab4538c": "A cube has *6 square faces*. / The net folds / with no overlap. | [B] and [C] are nets / of a cube.",
-  "fdb3cc5c16": "A square-based pyramid / has 1 square / and *4 triangles*. | This net has [3] triangles. / Tiny is [false].",
+  "fdb3cc5c16": "A square-based pyramid / has 1 square / and *4 triangles*. | This net has [3] triangles. / Tiny is [not right].",
   "46473be800": "A cube has / *6 square faces*. | The net of a cube / has [6] squares.",
   "85a394e487": "6 faces, / *not all squares*: / a cuboid. | It makes a [cuboid]. / I circle [b].",
   "3c4b070833": "1 triangle is the base. / 3 triangles fold up / to a *point*. | It is a [triangular-based pyramid]. / I circle [a].",
   "af02dce2e9": "6 faces, / *not all squares*: / a cuboid. | It makes a [cuboid]. / I circle [b].",
   "e90555534b": "A triangular prism / has 3 rectangle faces / and *2 triangle ends*. | [3] rectangles / and [2] triangles.",
   "3ba57c536a": "A square base, / 4 triangles / *meet at a point*. | It is a [square-based pyramid]. / I circle [B].",
-  "6175f2581e": "A cube has *6 square faces*. / The net folds / with no overlap. | 4 in a row, / 1 above and 1 below. / It folds into a [cube]."
+  "6175f2581e": "6 squares fold / with *no overlap*. | I draw [4 in a row], / [1 above and 1 below]."
  }
 }

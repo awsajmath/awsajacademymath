@@ -1,7 +1,7 @@
 {
  "slug": "g2-add-lengths",
  "scripts": {
-  "459798e407": "1 m is *100 cm*. / 2 m is 2 groups of 100. | 1 m = [100] cm. / 2 m = [200] cm.",
+  "459798e407": "2 m is / 2 groups of *1 m*. | 1 m = [100] cm. / 2 m = [200] cm.",
   "b3cd587e8e": "*Double* means / 2 of the same. | 8 + 8 = [16].",
   "0c5e79a017": "I add *3 tens*. / Only the tens change. | 47 + 30 = [77].",
   "381c738b50": "1 m is *100 cm*. / 100 is greater than 90. | [1 m] is longer.",
@@ -18,7 +18,7 @@
   "89ef943ae3": "The *units are the same*, / so I can add. | 34 cm + 25 cm / = [59] cm.",
   "22c1f1e1e0": "8 + 5 = 13. / I *exchange* 10 ones / for 1 ten. | 4 + 3 + 1 = [8]. / 48 + 35 = [83] cm.",
   "8fbe291f9b": "I add, then split. / *100 cm is 1 m*. | 85 + 47 = [132] cm. / 132 cm is / [1] m and [32] cm.",
-  "decdbcfa31": "The units are *different*. / I convert first. / 30 mm is 3 cm. | 3 + 6 = [9] cm, / not 36 cm. / I circle [No].",
+  "decdbcfa31": "30 mm is *3 cm*. | 3 + 6 = [9] cm, / not 36 cm. / Sara is [not right].",
   "bb434566ef": "I add, then split. / *100 cm is 1 m*. | 54 + 72 = [126] cm. / 126 cm is / [1] m and [26] cm.",
   "d0da9bb142": "The units are *different*. / I convert first. | 50 mm = [5] cm. / 5 + 8 = [13] cm.",
   "c3fb334ed2": "The *whole* is both ribbons. / 6 and 4 make 10. | 26 cm + 14 cm / = [40] cm.",

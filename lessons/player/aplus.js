@@ -45,7 +45,7 @@
   // stroke 2, currentColor, round caps. The keys callers use -> the Lucide icon (table: lessons/_kit/handoff/ICONS.md)
   const ICP = {
     menu: 'menu', x: 'x', check: 'check', down: 'chevron-down', up: 'chevron-up', prev: 'chevron-left', next: 'chevron-right',
-    guide: 'notebook-text', support: 'puzzle', list: 'list', sun: 'sun', moon: 'moon', auto: 'sun-moon', print: 'printer', gear: 'settings',
+    guide: 'notebook-text', support: 'hand-helping', list: 'list', sun: 'sun', moon: 'moon', auto: 'sun-moon', print: 'printer', gear: 'settings',
     slides: 'presentation', sheet: 'file-text', pdf: 'file-down', point: 'pointer', pen: 'pen-line', hl: 'highlighter', eraser: 'eraser',
     wand: 'paintbrush', spark: 'scan-eye', eye: 'eye', hide: 'eye-off', undo: 'undo-2', redo: 'redo-2', tidy: 'shrink', tools: 'toolbox', chat: 'message-square',
     plus: 'plus', notes: 'notepad-text', big: 'maximize-2', small: 'minimize-2', fs: 'maximize', book: 'book-open', two: 'columns-2',
@@ -570,7 +570,7 @@
     /* ================================================================ the deck: tabs and panes */
     function meta(id) {
       if (id === 'guide') return { icon: '📘', name: 'Guide', full: 'Guide (teacher wording)' };
-      if (id === 'support') return { icon: '🧩', name: 'Additional supports', full: 'Additional supports (No writing access, ELL access, Tier 2-3 access, Concrete/visual access, if stuck)' };
+      if (id === 'support') return { icon: '🤝', name: 'Support', full: 'Support (ELL access, Tier 2-3 access, No writing access, Concrete/visual, If stuck), always open' };
       if (id === 'contents') return { icon: '☰', name: 'Contents', full: 'Contents (parts and problems)' };
       const w = W[kOf(id)], t = w && TOOLS[w.k];
       const full = w ? ((w.el.querySelector('.ph .pt') || {}).textContent || (t ? t[0] : w.k)).trim() : id;
@@ -721,6 +721,7 @@
     }
     function supCount(host) { const n = host && +host.dataset.sups; return n || (host ? $$('.gss-c', host).length : 0) || (supItems(host).length); }
     function supBadge(host) {
+      if (window.AwsajGuide3) return;               // guide3.js fills the Support tab and its badge (Tim, 14 Dec)
       const t = tabEl('support'); if (!t) return;
       const n = host ? supCount(host) : 0;
       let b = $('.tbadge', t); if (!b) { b = h('span', 'tbadge'); b.setAttribute('aria-hidden', 'true'); t.appendChild(b); }
@@ -728,6 +729,7 @@
       t.setAttribute('aria-label', 'Additional supports' + (n ? `: ${n} for this problem` : ''));
     }
     function renderSupport(force) {
+      if (window.AwsajGuide3) { if (force) window.AwsajGuide3.sched(); return; }   // guide3.js owns the Support tab (Tim, 14 Dec)
       const p = pane('support', false), doc = p && $('.doc', p); if (!doc) return;
       const host = hostNote(), items = supItems(host);
       supBadge(host);
@@ -754,18 +756,19 @@
       });
       swap(p.querySelector('.apdoc'));
     }
-    // a chip of the guide's "Additional supports" strip (or the ✋ chip on the best-tools row): this tab, at that support
+    // a chip of the guide's supports strip (or the ✋ chip on the best-tools row): this tab, at that support
     A.supports = (k, host) => {
       const qs = $$('#guideBody .gthis .gq');
       if (host && host.matches('.gq') && !host.classList.contains('gpick') && view === 'slides' && qs.includes(host)) N.go(N.cur(), qs.indexOf(host));
       activate('support'); renderSupport(true);
-      const doc = $('#apSupport .doc'), t = doc && k && NAV.supportTarget ? NAV.supportTarget(doc, k) : null;
-      if (t) { t.scrollIntoView({ block: 'start', behavior: 'smooth' }); t.classList.add('gsi-flash'); setTimeout(() => t.classList.remove('gsi-flash'), 1200); }
+      const doc = $('#apSupport .doc'), sk = k === 'concrete' || k === 'visual' ? 'cv' : k;
+      const go = () => { const t = doc && sk ? (doc.querySelector(`.g3sec-${sk}`) || (NAV.supportTarget ? NAV.supportTarget(doc, k) : null)) : null;
+        if (t) { t.scrollIntoView({ block: 'start', behavior: 'smooth' }); t.classList.add('gsi-flash'); setTimeout(() => t.classList.remove('gsi-flash'), 1200); } };
+      setTimeout(go, 60);
     };
     // the tab's name: "Additional supports", "Supports" when the deck is narrow
     function supName() { const t = tabEl('support'), tn = t && $('.tn', t); if (!tn) return;
-      tn.textContent = 'Additional supports';
-      if (folded() || deck.getBoundingClientRect().width < 420 || tn.scrollWidth > tn.clientWidth + 1) tn.textContent = 'Supports'; }
+      tn.textContent = 'Support'; }
     if (window.ResizeObserver) new ResizeObserver(() => supName()).observe(deck);
     /* ---------------- Contents: every part and problem; a tap goes there in the current view */
     function renderContents() {
@@ -1246,7 +1249,7 @@
       const m = lmenu;
       if (show) {
         const row = (cmd, icon, label, key, extra = '') => `<button class="ap-mm" role="menuitem" data-cmd="${esc(cmd)}"${extra}>${ic(icon)}<span>${label}</span>${key ? `<kbd>${esc(key)}</kbd>` : ''}</button>`;
-        const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: 'ELL access, Tier 2-3 access, Concrete/visual access', contents: 'parts and problems' })[t.id] || '';
+        const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: 'ELL, Tier 2-3, No writing access, Concrete/visual, If stuck', contents: 'parts and problems' })[t.id] || '';
           const icon = t.id === 'guide' ? 'guide' : t.id === 'support' ? 'support' : t.id === 'contents' ? 'list' : toolIc(w ? w.k : t.id, mm.full);
           const on = t.id === S.active && !folded();
           return `<button class="ap-mm${on ? ' sel' : ''}" role="menuitemradio" aria-checked="${on}" data-cmd="go:${esc(t.id)}">${ic(icon)}<span>${esc(PINNED.includes(t.id) ? mm.name : mm.full)}${st ? `<small>${esc(st)}</small>` : ''}</span>${on ? ic('check') : t.id === 'contents' ? '<kbd>C</kbd>' : t.id === 'guide' ? '<kbd>G</kbd>' : ''}</button>`; };

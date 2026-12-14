@@ -3,7 +3,7 @@
  "scripts": {
   "f13783312c": "5 in a row, / then I *count on*. | 5, 6, 7, 8. / There are [8].",
   "cc4267f419": "A *circle* is round. / It has no corners. | The circle is / [in the middle].",
-  "dfcdc5f8d3": "17 comes after 12, / so 17 is *bigger*. | [17] is bigger / than 12.",
+  "dfcdc5f8d3": "A number that comes *after* / is bigger. | [17] is bigger / than 12.",
   "10cd4f2193": "The parts *make* / the whole. | 5 and 3 / make [8].",
   "49c3c5954d": "*After* is / the next number. | After 18 / comes [19].",
   "687ccc6dc1": "*Before* is / 1 step back. | Before 10 / is [9].",
@@ -26,7 +26,7 @@
   "16ce0aaae7": "15 is *1 less* / than the number. / So I go on 1. | The number / is [16].",
   "3ea29864d3": "I say it / *both ways*. | 13 is 1 more than [12]. / 12 is 1 less than [13].",
   "8e26328ba3": "The numbers are / *2 apart*. | 1 less than [12] / is 1 more / than [10].",
-  "99801b938a": "15 is 1 ten / and 5 ones. / *1 less* and *1 more*. | [14], 15, [16].",
+  "99801b938a": "*1 less* is before. / *1 more* is after. | 1 less than 15 is [14]. / 1 more is [16].",
   "0afee5d809": "*1 less* is / 1 step left. | 1 less than 20 / is [19].",
   "119ac59ae6": "10 and 7 is 17. / *1 more* is the next number. | 1 more than 17 / is [18].",
   "5e42dc3fed": "The numbers are / *2 apart*. | 1 less than [12] / is 1 more / than [10]."

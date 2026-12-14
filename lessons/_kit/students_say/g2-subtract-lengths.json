@@ -18,7 +18,7 @@
   "3b57815a17": "*Convert* first. / 20 mm is 2 cm. / 1 m is 100 cm. | 6 − 2 = 4 cm, / not 4 mm: [false]. / 100 − 30 = 70: [true].",
   "022e3ab9c2": "Length is / *end take away start*. | 7 − 3 = [4]. / The pencil is [4] cm.",
   "fbf2885692": "*Convert* first. / 2 m is 200 cm. / I take away two times. | 200 − 65 = [135]. / 135 − 40 = [95]. / [95] cm is left.",
-  "062a69a36e": "Length is / *end take away start*. / It starts at 2, not 0. | 7 − 2 = [5]. / The crayon is [5] cm. / Omar is wrong: [No].",
+  "062a69a36e": "It starts at *2*, not 0. | 7 − 2 = [5] cm. / Omar is [not right].",
   "6351156859": "*Convert* first. / 3 m 60 cm is 360 cm. | 360 − 125 = [235]. / The difference is [235] cm.",
   "d17a2b9327": "*Convert* first. / 20 mm is 2 cm. | 5 cm − 2 cm / = [3] cm.",
   "5c59016baa": "Both are cm. / *Ones* first, / then tens. | 5 − 3 = [2]. / 6 − 2 = [4]. / 65 − 23 = [42] cm.",

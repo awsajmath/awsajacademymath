@@ -19,10 +19,10 @@
   "2dd7246905": "The dashed line / shows the *pieces*. | I see [2] triangles.",
   "ab2972e5ea": "The dashed lines / show the *pieces*. | I see [4] squares.",
   "dcd7e4f034": "The dashed lines / show the *pieces*. / I count the middle one too. | I see [4] triangles.",
-  "cd6ddcb132": "A line down the *middle* / cuts the square / into 2 pieces. | I draw a line / [across the middle]. / I made 2 rectangles.",
+  "cd6ddcb132": "A line through the *middle* / makes 2 rectangles. | I draw a line / [through the middle].",
   "ffaeea05ce": "The dashed lines / show the *pieces*. / Top row, then bottom. | I see [4] squares.",
   "e62eac3758": "I *join* the long sides. / 2 long sides, 2 short. | 2 triangles make / a [rectangle].",
-  "395ce2b113": "A triangle has *3 sides*. / The new shape has 4. | Tiny is [false]. / 2 squares make / a [rectangle].",
+  "395ce2b113": "The new shape / has *4 sides*. | Tiny is [not right]. / 2 squares make / a [rectangle].",
   "a4f6322e0d": "Each square has / *2 triangles*. | 2 and 2 / make [4] triangles.",
   "29f5a89f39": "I touch each *piece* once. | I see [4] squares."
  }

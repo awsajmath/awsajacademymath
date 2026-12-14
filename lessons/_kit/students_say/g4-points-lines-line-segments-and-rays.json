@@ -26,6 +26,6 @@
   "3a656b63ec": "A *ray* has / 1 endpoint and 1 arrow. | C has 1 endpoint / and 1 arrow. / I circle [C].",
   "22a8a2b207": "A *line segment* / has 2 endpoints. / No arrows. | I draw from R to S / and stop. / It is [line segment RS].",
   "056866d54e": "A *line segment* / has 2 endpoints. / I count each one once. | 4 in the square, / 2 in the roof. / There are [6] line segments.",
-  "4e821b03a2": "A *ray* has 1 arrow. / A line segment / has no arrows. | Ray MN has [1] arrow, past N. / Line segment NP / has [no] arrows."
+  "4e821b03a2": "*Ray*: 1 arrow. / *Line segment*: no arrows. | Ray MN: [1] arrow, past N. / Line segment NP: [no] arrows."
  }
 }

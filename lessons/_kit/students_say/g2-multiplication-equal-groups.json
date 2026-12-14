@@ -2,7 +2,7 @@
  "slug": "g2-multiplication-equal-groups",
  "scripts": {
   "a62342d7ab": "*The digit's place* / gives its value. | 4 tens is 40. / 40 and 6 make [46].",
-  "fed4b5f465": "I add the tens, then the ones. / 13 ones is / *1 ten and 3 ones*. | 50 + 30 = [80]. / 7 + 6 = [13]. / 80 + 13 = [93].",
+  "c5b7d66907": "I add the ones, then the tens. / 13 ones is / *1 ten and 3 ones*. | 7 + 6 = [13]. / 50 + 30 = [80]. / 80 + 13 = [93].",
   "740a512618": "The long hand on 6 / is *half past*: 30 minutes. | The short hand is past 10. / The time is [10:30].",
   "37942812d4": "I count the *biggest coins* first, / then count on. | 25, 50, 60, 65. / It is [65] dirhams.",
   "9992fae14d": "I touch each one *once*. | There are [6] / in the group.",

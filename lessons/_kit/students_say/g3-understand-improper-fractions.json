@@ -1,7 +1,7 @@
 {
  "slug": "g3-understand-improper-fractions",
  "scripts": {
-  "c1dcacbf92": "I add the *tens*, / then the ones. / 13 ones is 1 ten, 3 ones. | 50 + 20 = 70. / 7 + 6 = [13]. / 57 + 26 = [83].",
+  "05cb6598e9": "*Ones* first: / 7 + 6 = [13]. | Tens: 50 + 20 + 10 / = [80]. / 57 + 26 = [83].",
   "0e8683d3d7": "*100 dirhams* / make QR 1. | QR 1 = [100] dirhams.",
   "e9b9e75e40": "*Same denominator*, / same size parts. / More parts is greater. | [5 sixths] is greater / than 2 sixths.",
   "26f26c6846": "An *array* is equal rows. / 3 rows of 4. | [3 × 4 = 12].",
@@ -15,7 +15,7 @@
   "b03beb6e99": "3 *thirds* in 1 whole. / 3, 6, 9, 12. | There are [12] thirds / in 4 wholes.",
   "045d794ba9": "The *denominator* is the parts / in 1 whole. / I count *all* shaded parts. | [5 halves] / and [9 fourths].",
   "3b6a0b6784": "6 sixths is *1 whole*. / 7 sixths is 1 more sixth. | 7 sixths is [1 and 1 sixth]. / I [disagree].",
-  "e71f64007b": "*Improper* means the numerator / is the same or greater / than the denominator. | Tiny is [not right]. / There are [3]: / [7 fourths], [26 ninths], [5 fifths].",
+  "e71f64007b": "*Improper*: the numerator / is the same or greater / than the denominator. | Tiny is [not right]. / There are [3].",
   "fe79d84568": "4 fourths fill / *1 whole* bar. | 4 fourths = [1] whole. / 8 fourths = [2] wholes.",
   "c3da6f0715": "I shade *1 whole* bar first, / then the rest. | 5 thirds is 1 whole / and [2 thirds]. / 8 fifths: 1 whole, [3 fifths].",
   "919dbbade8": "Same parts, / *2 names*. / 3 thirds in each whole. | [Both] are right. / 11 thirds = [3 and 2 thirds].",

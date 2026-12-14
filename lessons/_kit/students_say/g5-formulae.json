@@ -15,7 +15,7 @@
   "2ce2913842": "9h means *9 × h*. / Multiply first, then add 3. | 9 × 4 = [36]. / 36 + 3 = [39]. / c = QR [39].",
   "af46c11298": "A square has / 4 *equal sides*. / P = 4t. | 4 × 6 = [24]. / P = [24] cm.",
   "aed43cd2a9": "A *formula* / has an = sign. | y = 2x + 5 / has an = sign. / I circle [b].",
-  "bf1198209b": "1 spider has *8 legs*. / Legs = 8 × spiders. | The formula is l = 8s. / Sam is [false].",
+  "bf1198209b": "1 spider has *8 legs*. / Legs = 8 × spiders. | The formula is l = 8s. / Sam is [not right].",
   "5967ef469f": "QR 2 each day / is *2d*. / QR 5 is paid once. | c = [2d + 5].",
   "2d3f5f29df": "s *represents* spiders. | l = 8 × 3 / = [24] legs.",
   "5ae2e44707": "lw means *l × w*. | 7 × 3 = [21]. / A = [21] cm².",
@@ -23,7 +23,7 @@
   "90c2af5956": "Each ant has *6 legs*. / Legs = 6 × ants. | l = [6a]. / 1 ant has [6] legs.",
   "d89ae98d07": "9h means 9 × h. / *Multiply first*, then add 3. | 9 × 2 = [18]. / 18 + 3 = [21].",
   "a6d9061b4d": "5p means 5 × p. / QR 20 is *paid once*. | 5 × 10 = [50]. / 50 + 20 = [70]. / c = QR [70].",
-  "8d72eefec6": "9h means *9 × h*, / not 9 + h. | 9 × 4 = [36]. / 36 + 3 = [39]. / Max is [false].",
+  "8d72eefec6": "9h means *9 × h*, / not 9 + h. | 9 × 4 + 3 = [39]. / Max is [not right].",
   "336a4cead3": "A square has 4 equal sides. / *Area* is side × side. | P = [4t]. / A = [t × t].",
   "74c5a5396b": "QR 2 each km / is *2k*. / QR 3 is paid once. | c = [2k + 3].",
   "ef88610830": "9h means *9 × h*. / Multiply first, then add 3. | 9 × 5 = [45]. / 45 + 3 = [48]."
