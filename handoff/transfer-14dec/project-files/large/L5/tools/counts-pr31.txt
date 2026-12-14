@@ -1,0 +1,97 @@
+== all lessons (cheap pass)
+grade | problems on slides | no Steps | hidden | words only (card picture kept) | picture safety fallback | guide only (not on a slide)
+K | 2677 | 0 | 0 | 609 | 0 | 96
+G1 | 2886 | 0 | 0 | 927 | 3 | 127
+G2 | 3286 | 0 | 1 | 895 | 13 | 224
+G3 | 3217 | 0 | 0 | 721 | 19 | 199
+G4 | 3250 | 0 | 1 | 945 | 32 | 335
+G5 | 2957 | 0 | 0 | 781 | 56 | 255
+All | 18273 | 0 | 2 | 4878 | 123 | 1236
+
+== sample (open pass): problems on slides, opened one by one
+  So line word order or choice letter                   2 3 7 1 6 14 | all 33
+  div fact vis groups                                   0 8 20 23 6 5 | all 62
+  div fact vis pic                                      0 16 12 8 2 2 | all 40
+  div fact vis pwb                                      0 0 3 3 1 2 | all 9
+  div fact vis words                                    0 0 1 3 4 9 | all 17
+  ends on an instruction with no answer                 18 10 23 20 15 13 | all 99
+  frac of amount vis bar                                0 5 5 3 1 4 | all 18
+  frac of amount vis words                              0 10 0 0 0 0 | all 10
+  last step words give no answer (answer chip put beside) 142 142 96 79 148 107 | all 714
+  share/group vis b10                                   5 0 0 0 0 0 | all 5
+  share/group vis choice                                1 0 2 0 0 0 | all 3
+  share/group vis count                                 1 1 0 0 0 1 | all 3
+  share/group vis eq                                    0 0 1 0 0 2 | all 3
+  share/group vis groups                                0 5 4 2 0 0 | all 11
+  share/group vis pic                                   24 23 13 6 1 4 | all 71
+  share/group vis words                                 3 3 3 3 0 1 | all 13
+  times fact vis groups                                 0 3 35 55 29 23 | all 145
+  times fact vis hops                                   0 0 1 0 0 8 | all 9
+  times fact vis pic                                    0 9 9 12 1 1 | all 32
+  times fact vis shift                                  0 0 1 2 0 0 | all 3
+  times fact vis words                                  0 6 4 4 6 5 | all 25
+  word problem vis chips                                0 0 0 0 1 2 | all 3
+  word problem vis clock                                0 0 2 2 2 0 | all 6
+  word problem vis column                               0 2 6 14 3 0 | all 25
+  word problem vis eq                                   0 0 1 0 1 4 | all 6
+  word problem vis groups                               0 2 4 5 5 6 | all 22
+  word problem vis hops                                 1 1 1 0 0 0 | all 3
+  word problem vis pic                                  1 3 4 3 11 10 | all 32
+  word problem vis pwb                                  0 1 3 0 1 1 | all 6
+  word problem vis words                                2 28 30 11 12 12 | all 95
+  written div vis eq                                    0 0 0 1 1 6 | all 8
+  written div vis groups                                0 1 4 3 0 0 | all 8
+  written div vis words                                 0 0 4 0 0 0 | all 4
+MODEL division fact                                     0 25 37 37 13 18 | all 130
+MODEL fraction of an amount                             0 15 5 3 1 8 | all 32
+MODEL share or group (words)                            34 32 25 11 2 8 | all 112
+MODEL times fact                                        0 18 50 75 36 37 | all 216
+MODEL word problem                                      4 37 51 37 37 37 | all 203
+MODEL written division                                  0 1 9 4 1 8 | all 23
+Steps draw another kind of picture than the card        13 12 47 51 31 16 | all 170
+a sum on screen is wrong                                0 1 1 2 0 4 | all 8
+answer-key steps ("Box 1.", "The answer.")              1 0 1 0 1 0 | all 3
+button but no run                                       1 0 0 0 0 0 | all 1
+generic Why                                             498 377 334 329 344 371 | all 2253
+generic goal                                            49 44 104 103 96 99 | all 495
+last line the So builder cannot handle                  162 156 126 100 169 136 | all 849
+no model (words, chips, equation, choice)               179 256 297 231 311 298 | all 1572
+problems                                                659 738 855 825 756 762 | all 4595
+with Steps                                              658 738 855 825 756 762 | all 4594
+worked example only (other numbers)                     14 0 9 5 43 22 | all 93
+
+== examples
+# last line the So builder cannot handle
+    g1-10-more-10-less warm-2: last step words give no answer (answer chip put beside) | Circle B.
+    g1-10-more-10-less warm-3: last step words give no answer (answer chip put beside) | The last number tells how many in all.
+    g1-10-more-10-less wedo-2: last step words give no answer (answer chip put beside) | Write the number.
+    g1-10-more-10-less wedo-3: last step words give no answer (answer chip put beside) | Write the new price.
+    g1-10-more-10-less youdo-0: last step words give no answer (answer chip put beside) | Check the ones are the same.
+    g1-block-diagrams warm-0: last step words give no answer (answer chip put beside) | The last number tells how many in all.
+# Steps draw another kind of picture than the card
+    g1-10-more-10-less youdo-3: card number line, steps words
+    g1-block-diagrams ido-1: card number line, steps words
+    g1-block-diagrams wedo-2: card number line, steps words
+    g1-block-diagrams youdo-3: card number line, steps words
+    g1-block-diagrams youdo-6: card number line, steps words
+    g1-block-diagrams youdo-7: card number line, steps words
+# a sum on screen is wrong
+    g1-choose-notes-and-coins exit-0: 25 + 5 = 35
+    g2-minutes-and-seconds wedo-2: 180 + 27 = 327
+    g3-convert-from-the-24-hour-clock wedo-3: 45 + 15 = 17
+    g3-convert-from-the-24-hour-clock youdo-6: 50 + 10 = 12
+    g5-find-the-area-of-a-rectangle-with-fractional-side-lengths youdo-7: 4 × 1 = 1
+    g5-multiply-fractions-by-fractions warm-1: 5 × 2 = 6
+# worked example only (other numbers)
+    g2-estimate-answers pre-0: Find 231 + 400. 231 + 400 =
+    g2-estimate-answers pre-2: Find 965 − 400. 965 − 400 =
+    g2-multiplication-equal-groups pre-0: How many counters in all? 7 groups of 4 =
+    g2-multiplication-equal-groups wedo-3: How many counters in all? 2 groups of 5 =
+    g2-multiply-by-4 pre-1: Double 9. Double 9 =
+    g2-multiply-by-4 pre-2: How many counters in all? 2 groups of 5 =
+# answer-key steps ("Box 1.", "The answer.")
+    g2-estimate-answers pre-1: The answer.
+    g4-calculate-a-fraction-of-a-quantity pre-2: Box 1. / The answer. So 6 × 4 = 24.
+    k-introduce-parts-and-wholes pre-2: Box 1. / The answer. So 5 is made of 2 and 3.
+# button but no run
+    k-order-objects-and-numbers pre-0: 
