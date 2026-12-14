@@ -159,7 +159,7 @@
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 3 × 5 + 4?",
    "look_for": {
-    "right": "15, then 19",
+    "right": "3 × 5 = 15, 15 + 4 = 19",
     "mistake": "Doing 5 + 4 first and getting 27."
    }
   },
