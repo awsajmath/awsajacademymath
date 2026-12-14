@@ -98,7 +98,7 @@
 .pg-topc{display:inline-flex;align-items:center;gap:6px;max-width:170px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:1px solid var(--line-2);border-radius:999px;padding:3px 10px;font-size:13.5px;background:var(--bg)}
 .pg-topc i{flex:none;width:9px;height:9px;border-radius:50%}
 @media (max-width:760px){.pg-page{padding:20px 14px 60px}.pg-trow{flex-direction:column}.pg-tk{width:auto;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}}
-.pg-tabs.one{border-bottom:0;margin-bottom:8px;margin-top:-58px;pointer-events:none}.pg-tabs.one .pg-tab{pointer-events:auto;margin-right:210px}
+.pg-tabs.one{border-bottom:0;margin-bottom:8px;margin-top:-8px}
 .pg-bars .gb-key span{display:inline-flex;align-items:center;gap:8px}
 .pg-start{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 6px 0 14px;border:2px solid var(--ink);border-radius:12px;background:var(--paper);font-size:15px;font-weight:700}
 .pg-start select{min-height:36px;border:0;background:transparent;font:inherit;font-weight:800;cursor:pointer;color:var(--ink)}
@@ -120,3 +120,7 @@
 .pg-lab{margin:6px 0 6px;font-size:14.5px;font-weight:700;color:var(--ink-2)}
 
 .pg-links{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+.pg-sign{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px}.pg-hello{font-size:17px}
+.pg-sbox{width:min(520px,100%)}.pg-row3{display:flex;gap:10px}.pg-row3 .pg-f{min-width:0}.pg-row3 input{width:100%;box-sizing:border-box}
+.pg-arow2{display:flex;align-items:center;gap:10px;border:1px solid var(--line-2);border-radius:10px;background:#fff;padding:8px 12px;margin-bottom:6px;font-size:16px}
+.pg-arow2 b span{font-weight:500;color:var(--ink-2)}.pg-arow2 small{font-size:13.5px;color:var(--ink-2)}.pg-arow2 svg{color:#2E8B57;flex:none}.pg-reset{max-width:190px;text-align:right}

@@ -321,13 +321,82 @@
             h("button", { type: "button", className: "pg-btn", onClick: function () { props.onOpen(c.id); } }, "Open " + c.name)); }))));
   }
 
+  // ---------- sign in (first name, last initial, class, 4-digit PIN): the same groups and marks on every computer
+  function SignChip(props) {
+    var P = AP(), SY = P.sync, w = SY && SY.who();
+    if (!SY) return null;
+    if (!w) return h("span", { className: "pg-sign" }, h("span", { className: "pg-saved" }, Ic("check", 16), "Saved on this computer only"),
+      h("button", { type: "button", className: "pg-btn pri", "data-pg-signin": 1, onClick: props.onSign, title: "Sign in with your first name, last initial, class and PIN. Then your groups are saved and open on any computer." }, "Sign in to save"));
+    return h("span", { className: "pg-sign", "data-pg-hello": 1 }, h("b", { className: "pg-hello" }, "Hello, " + w.first), h("span", { className: "pg-saved", "data-pg-sync": 1 }, Ic("check", 16), SY.status()),
+      w.admin ? h("button", { type: "button", className: "pg-btn", "data-pg-admin": 1, onClick: props.onAdmin }, "Teacher sign-ins") : null,
+      h("button", { type: "button", className: "pg-btn", "data-pg-signout": 1, title: "Your groups stay saved. This computer is cleared for the next teacher.", onClick: function () { SY.signOut(); } }, "Sign out"));
+  }
+  function SignIn(props) {
+    var P = AP(), SY = P.sync, st = React.useState({ first: "", initial: "", klass: "", pin: "", again: "" }), f = st[0];
+    var stepS = React.useState("in"), errS = React.useState(null), busyS = React.useState(false);
+    var set = function (k, v) { var o = Object.assign({}, f); o[k] = v; st[1](o); errS[1](null); };
+    var letters = function (v) { return v.replace(/[^\p{L}' -]/gu, ""); }, digits = function (v) { return v.replace(/\D/g, "").slice(0, 4); };
+    var go = function (e) { e.preventDefault(); if (busyS[0]) return;
+      if (!f.first.trim()) return errS[1]({ t: "Type your first name." });
+      if (!f.initial) return errS[1]({ t: "Type the first letter of your last name." });
+      if (!f.klass.trim()) return errS[1]({ t: "Type your class, like 5T." });
+      if (f.pin.length !== 4) return errS[1]({ t: "The PIN is 4 digits." });
+      if (stepS[0] !== "in" && f.again !== f.pin) return errS[1]({ t: "The two PINs are not the same. Type them again." });
+      busyS[1](true);
+      SY.signIn({ first: f.first, initial: f.initial, klass: f.klass, pin: f.pin, again: stepS[0] === "in" ? undefined : f.again }).then(function (r) { busyS[1](false);
+        if (r.ok) return props.onClose(r);
+        if (r.need) return stepS[1](r.made ? "new" : "reset");
+        errS[1]({ t: r.error, wrong: r.wrong }); }); };
+    var inp = function (lab, k, w, o) { o = o || {}; return h("label", { className: "pg-f", style: { flex: w } }, h("span", null, lab),
+      h("input", Object.assign({ value: f[k], "data-pg-si": k, autoComplete: "off", onChange: function (e) { set(k, o.fix ? o.fix(e.target.value) : e.target.value); } }, o.p || {}))); };
+    var again = stepS[0] !== "in";
+    return h("div", { className: "pg-dlg", "data-pg-signbox": 1, role: "dialog", "aria-modal": "true", "aria-label": "Sign in" }, h("form", { className: "pg-box pg-sbox", onSubmit: go },
+      h("header", null, h("small", { className: "mono" }, "Sign in"), h("b", null, "Save your groups")),
+      h("div", { className: "pg-bd" },
+        h("div", { className: "pg-row3" }, inp("First name", "first", 3, { fix: function (v) { return letters(v).slice(0, 30); }, p: { autoFocus: true, placeholder: "Tim" } }),
+          inp("Last initial", "initial", 1, { fix: function (v) { return v.replace(/[^\p{L}]/gu, "").slice(0, 1).toUpperCase(); }, p: { maxLength: 1, placeholder: "M", title: "One letter only" } }),
+          inp("Class", "klass", 2, { fix: function (v) { return v.slice(0, 20); }, p: { placeholder: "5T" } })),
+        h("div", { className: "pg-row3" }, inp("4-digit PIN", "pin", 1, { fix: digits, p: { type: "password", inputMode: "numeric", maxLength: 4 } }),
+          again ? inp("Type the PIN again", "again", 1, { fix: digits, p: { type: "password", inputMode: "numeric", maxLength: 4, autoFocus: true } }) : h("span", { style: { flex: 1 } })),
+        again ? h("p", { className: "pg-fine", "data-pg-si-new": stepS[0] }, stepS[0] === "new" ? "This is a new sign-in. Type the PIN one more time and it is yours." : "Your PIN was reset. Type the new PIN one more time and it is yours.") : null,
+        errS[0] ? h("p", { className: "pg-err", role: "alert", "data-pg-si-err": 1 }, errS[0].t) : null,
+        errS[0] && errS[0].wrong ? h("p", { className: "pg-fine" }, h("b", null, "Forgot your PIN? "), "Ask Mr Tim to reset it. Then the next PIN you type becomes yours. Your groups and marks stay.") : null,
+        h("div", { className: "pg-bt" }, h("button", { type: "submit", className: "pri", "data-pg-si-go": 1, disabled: busyS[0] }, busyS[0] ? "Signing in…" : again ? "Make my sign-in" : "Sign in"),
+          h("button", { type: "button", onClick: function () { props.onClose(null); } }, "Not now")),
+        again ? null : h("p", { className: "pg-fine" }, "First time? Type your first name, last initial, class and a PIN. It makes your sign-in. Capital letters and spaces do not matter."))));
+  }
+  // after the first sign-in on a computer that already had groups: they are all in the sign-in now
+  function SavedBox(props) {
+    return h("div", { className: "pg-dlg", "data-pg-savedbox": 1, role: "dialog", "aria-modal": "true" }, h("div", { className: "pg-box pg-sbox" },
+      h("header", null, h("small", { className: "mono" }, "Hello, " + props.res.first), h("b", null, "Your groups are saved")),
+      h("div", { className: "pg-bd" }, h("p", { className: "pg-fine", style: { margin: "0 0 8px" } }, "The groups that were on this computer are now in your sign-in, with their taught marks."),
+        props.res.added.map(function (n, i) { return h("div", { key: i, className: "pg-arow2" }, Ic("check", 18), h("b", null, n)); }),
+        h("div", { className: "pg-bt" }, h("button", { type: "button", className: "pri", autoFocus: true, onClick: props.onClose }, "OK")),
+        h("p", { className: "pg-fine" }, "You can rename or remove a group any time with Change."))));
+  }
+  // admin: every teacher sign-in, with Reset PIN (the PIN only; groups and marks stay)
+  function AdminBox(props) {
+    var SY = AP().sync, itS = React.useState(null), errS = React.useState(null), doneS = React.useState({});
+    var load = function () { SY.adminList().then(itS[1], function (e) { errS[1](e.message); }); };
+    React.useEffect(load, []);
+    return h("div", { className: "pg-dlg", "data-pg-adminbox": 1, role: "dialog", "aria-modal": "true" }, h("div", { className: "pg-box", style: { width: "min(600px,100%)" } },
+      h("header", null, h("small", { className: "mono" }, "Admin"), h("b", null, "Teacher sign-ins")),
+      h("div", { className: "pg-bd" }, errS[0] ? h("p", { className: "pg-err" }, errS[0]) : !itS[0] ? h("p", { className: "pg-fine" }, "Loading…") :
+        itS[0].map(function (t) { return h("div", { key: t.key, className: "pg-arow2", "data-pg-teacher": t.key }, h("b", { style: { flex: 1 } }, t.first + " " + t.initial, h("span", null, " · " + t.klass)),
+          h("small", null, t.groups + (t.groups === 1 ? " group" : " groups")),
+          !t.pin || doneS[0][t.key] ? h("small", { className: "pg-reset" }, "PIN reset: the next PIN they type is theirs") :
+            h("button", { type: "button", className: "pg-btn", "data-pg-reset": t.key, onClick: function () { SY.adminReset(t.key).then(function () { var o = Object.assign({}, doneS[0]); o[t.key] = 1; doneS[1](o); }, function (e) { errS[1](e.message); }); } }, "Reset PIN")); }),
+        h("p", { className: "pg-fine" }, "Reset PIN clears the PIN only. The teacher's next sign-in sets a new one. Groups and marks stay."),
+        h("div", { className: "pg-bt" }, h("button", { type: "button", className: "pri", onClick: props.onClose }, "Close")))));
+  }
+
   // ---------- the page
   function Page() {
-    useStore(); var D = useData(), P = AP(), tabS = React.useState("class"), pickS = React.useState(null);
+    useStore(); var D = useData(), P = AP(), tabS = React.useState("class"), pickS = React.useState(null), signS = React.useState(null);
     if (!P || !P.real) return h("p", { style: { padding: "40px", fontSize: 16 } }, "The Progress page could not load. Please reload the page.");
     var L = P.classes(), cur = L.find(function (c) { return c.id === P.current(); }) || L[0] || null, tab = L.length > 1 && tabS[0] === "all" ? "all" : "class";
     var head = h("div", { className: "pg-head" }, h("div", null, h("div", { className: "mono pg-k" }, "My Teaching"), h("h2", { className: "serif" }, "Progress", cur && tab === "class" ? h("span", null, " · " + cur.name) : null)),
-      h("span", { style: { flex: 1 } }), h("span", { className: "pg-saved", title: "Step 1: saved in this browser on this device. Saving to the database with your name and PIN comes next." }, Ic("check", 16), "Saved in this browser"));
+      h("span", { style: { flex: 1 } }), h(SignChip, { onSign: function () { signS[1]("in"); }, onAdmin: function () { signS[1]("admin"); } }));
     var body;
     if (!D) body = h("p", { className: "pg-none" }, "Loading…");
     else if (!L.length) body = h("div", { className: "pg-empty", "data-pg-empty": 1 }, h("h3", { className: "serif" }, "Make your first instructional group."),
@@ -341,6 +410,9 @@
       tab === "all" ? h(AllClasses, { D: D, classes: L, onOpen: function (id) { P.setCurrent(id); tabS[1]("class"); window.scrollTo(0, 0); } })
         : h(ClassPage, { key: cur.id, c: cur, D: D, onChange: function () { pickS[1](cur.id); } }));
     return h("div", { className: "pg-page", "data-pg-page": 1 }, head, body,
+      signS[0] === "in" ? h(SignIn, { onClose: function (res) { signS[1](res && res.added && res.added.length ? { added: res.added, first: res.first } : null); } }) : null,
+      signS[0] === "admin" ? h(AdminBox, { onClose: function () { signS[1](null); } }) : null,
+      signS[0] && signS[0].added ? h(SavedBox, { res: signS[0], onClose: function () { signS[1](null); } }) : null,
       pickS[0] && D ? h(Picker, { D: D, c: pickS[0] === "new" ? null : L.find(function (c) { return c.id === pickS[0]; }) || null, onClose: function (saved) { if (saved && pickS[0] === "new") tabS[1]("class"); pickS[1](null); } }) : null);
   }
   // the top bar's button: Progress, with the open class beside it
