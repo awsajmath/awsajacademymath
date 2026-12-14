@@ -1,0 +1,6 @@
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const c = await b.newContext({ viewport: { width: 1366, height: 768 } });
+ for (const slug of process.argv.slice(2)) { const p = await c.newPage(); await p.goto(`http://localhost:8977/lessons/${slug}/index.html`); try { await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.list().length && window.AwsajCPA, null, { timeout: 15000 }); } catch (e) { console.log(slug, 'none'); continue; } await p.waitForTimeout(400);
+  const r = await p.evaluate(() => { const S = window.AwsajSteps, P = window.AwsajPlayer; return S.list().map(x => { const el = S._item(x.q).el, sec = el.closest('section'), i = P.slides.indexOf(sec); const cl = el.cloneNode(true); cl.querySelectorAll('.answer, .kd, .bar, .badge, button, svg, .pm, style, script').forEach(y => y.remove()); cl.querySelectorAll('div, p, br, li, .jbox').forEach(y => y.after(' ')); const ty = window.AwsajCPATypes.forProblem(el, { mode: window.AwsajCPA.mode(i) }); return [i, sec.dataset.sec, window.AwsajCPA.mode(i), ty ? ty.type : '-', cl.textContent.replace(/\s+/g, ' ').trim().slice(0, 150)]; }); });
+  r.forEach(x => console.log(slug.slice(0, 28), x.join(' | '))); await p.close(); }
+ await b.close(); })();
