@@ -1,5 +1,17 @@
 # Prompt for Claude Code: finish the K-3 card text pass (D0 step 3)
 
+## UPDATE 14 Dec (second account): read STATUS.md first
+Steps 1 to 4 below are DONE: main merged (incl. PR 96 and 98), all 38 extra-high batches run and merged
+(`sweep/final/edits_*.json`, `sweep/scripts/merge_final.py`, `verify_final.py`), checks match main. Fable sample 4
+(`sweep/review_sample4/`, built by `sweep/scripts/mk_sample4.py`) had 5 fails of 60, all on question slides; fixed in
+`sweep/final/edits_s4.json`. The bar is still not met. The next step is Tim's choice between 3 options in STATUS.md
+(recommended: Fable reviews every question-slide card, Opus applies fixes, then sample 5). This session had no page
+renderer, so agents read each slide's HTML (`sweep/final/FINAL_PROMPT_HTML.md`); chunks need a `slide_html` field
+(see STATUS.md). To rebuild /tmp/s3 and /tmp/w: copy `sweep/scripts/*` to /tmp/w, gunzip the items.json.gz files into
+/tmp/s3/final, /tmp/s3/leak and /tmp/s3/multi, copy the edits files beside them, and symlink the repo to
+/home/user/awsajacademymath (rebuild.sh uses that path). Restore card_text_k3.json from the commit before the final
+merge only if you re-run merge_final.py from scratch. Step 5 onward is still open.
+
 Repo awsajmath/awsajacademymath. Branch **claude/project-thread-tfhk8y**. Draft **PR 86** to main. Keep PR 86 a
 draft, and post no comment to Tim until Ana says yes.
 

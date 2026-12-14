@@ -54,4 +54,12 @@ Reviewers read each slide's HTML (no renderer here). K 11 pass / 3 minor / 1 fai
 All 5 fixed in `final/edits_s4.json`, merged and re-applied (checks unchanged: 0 would change, escape 0, guide3 37, outside only o'clock, bundles and styles up to date).
 3 of the 5 were cards the extra-high pass did not change (1885, 4944, 5256); 2 it changed for other reasons (6932, 3852).
 Slide bugs seen (not card text): g2-understand-the-whole s19 Q1 answer box shows 1 (should be 3); g2-compare-numbers-to-1000 s18 Q1 sign box shows 583 instead of <.
-NEXT: extra high was the last redo level, so the next step is a decision for Tim or Ana (asked 14 Dec).
+
+## Paused 14 Dec (Tim: out of usage; "push what we have and add it to another job later")
+Head with all work: 9c7dd0a3e6 plus this handoff commit. Nothing on main.
+Options put to Tim (no answer yet; ask again in the next job, one decision card with mockups):
+1. RECOMMENDED: Fable reviews all 7,520 question-slide cards with the sample-4 rules (REVIEW_PROMPT in review_sample4, plus the shape-of-the-steps rule) and writes fixes; Opus applies them (merge_final.py reads every edits_*.json in /tmp/s3/final); then Fable sample 5 (new seed) with zero fails as the bar.
+2. Opus pass again with a stricter prompt (add the 5 sample-4 patterns), then sample 5.
+3. Stop: keep the 5 fixes and go to Ana's go-live question.
+Mockup for that question: /mnt/project-files/card-text-mockups/sample4-before-after.png (made with Pillow from the card text).
+Also still open: browser tests vs main (this cloud computer had no headless browser; installing Playwright's Chromium needs Tim's yes), NOTE.md counts, PR 86 body, tell the L6 thread, Ana's go-live decision card.
