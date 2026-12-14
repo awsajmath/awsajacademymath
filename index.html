@@ -926,6 +926,12 @@ function MaMarkBox({ k, open, v }) {
   React.useEffect(() => { const G = (window.AwsajPathway || {}).glance; if (G && ref.current) G.markBox(ref.current, { key: k, open }); }, [k, open, v]);
   return React.createElement("div", { ref, className: "gb-mark", "data-mark-box": 1 });
 }
+// "Mark as given" for a test on the domain panel (Progress page store: give / isGiven; the same box as the strand panel's)
+function MaGiveBox({ k, v }) {
+  const ref = React.useRef(null);
+  React.useEffect(() => { const G = (window.AwsajPathway || {}).glance; if (G && G.giveBox && ref.current) G.giveBox(ref.current, k); }, [k, v]);
+  return React.createElement("div", { ref, className: "gb-mark", "data-give-box": k });
+}
 function MaGlancePop({ at, cls, kicker, title, onClose, children, style }) {
   const ref = React.useRef(null), closeRef = React.useRef(onClose); closeRef.current = onClose;
   // below what was tapped; above it when there is no room below and room above (under the sticky top bar); placed again
@@ -1065,6 +1071,9 @@ function MaGradeLessons({ grade }) {
   const gVars = { "--sf": gFill, "--sd": GL ? GL.darker(gFill) : "#4D5B6B", "--st": GL ? GL.tint(gFill) : "#FFF1C9" };
   const lkOf = st => { const cl = clOf(st); return cl ? String(cl.path).replace(/\/$/, "").split("/").pop() : ""; };
   const isT = st => !!(GL && GL.taught(lkOf(st)));
+  // a test ticked "given" for the shown class (Progress page keys: strand:<strand slug>, upre:<unit>, upost:<unit>, exam:<grade>:<block>)
+  const gKey = (kind, id) => kind === "strand" ? "strand:" + ((UN[id] || {}).strand_slug || "") : kind === "pre" ? "upre:" + id : kind === "post" ? "upost:" + id : "exam:" + grade.id + ":" + b;
+  const isG = key => !!(GL && GL.given && GL.given(key));
   const glance = () => {
     const inBar = {}, bars = B.main.map(id => { const js = rows.map((r, j) => (!r.other && r.id === id ? j : -1)).filter(j => j >= 0); js.forEach(j => { inBar[j] = 1; }); return { id, js }; }).filter(x => x.js.length);
     const rest = rows.map((r, j) => j).filter(j => !inBar[j]), gcls = GL ? GL.shownClass() : null;
@@ -1074,8 +1083,9 @@ function MaGradeLessons({ grade }) {
         "aria-label": "Lesson " + (j + 1) + " of " + N + ": " + st.n + ", " + r.wk + (st.p ? ", critical, a power standard" : "") + (cl ? "" : ", not built yet") + (on ? ", taught" : "") }, j + 1, st.p ? h("i", { className: "gb-dot", "data-critical-dot": 1 }) : null); };
     const wkGroups = js => { const out = []; js.forEach(j => { const L = out[out.length - 1]; if (L && L.wk === rows[j].wk) L.js.push(j); else out.push({ wk: rows[j].wk, js: [j] }); });
       return out.map(W => h("div", { key: "w" + W.js[0], className: "gb-wk", "data-glance-week": W.wk }, h("span", { className: "mono" + (W.wk === wkNow ? " now" : "") }, W.wk), h("div", null, W.js.map(blk)))); };
-    const mk = (kind, label, full, id) => h("button", { key: kind + id, type: "button", className: "gb-as k-" + kind, "data-glance-pop": "a", "data-glance-assess": kind + ":" + id,
-      "aria-haspopup": "dialog", "aria-expanded": isOpen("a" + kind + id), "aria-label": full, onClick: tap({ k: "a", kind, id, src: "a" + kind + id }) }, label);
+    const mk = (kind, label, full, id) => { const on = isG(gKey(kind, id));
+      return h("button", { key: kind + id, type: "button", className: "gb-as k-" + kind + (on ? " given" : ""), "data-glance-pop": "a", "data-glance-assess": kind + ":" + id, "data-give-key": gKey(kind, id),
+        "aria-haspopup": "dialog", "aria-expanded": isOpen("a" + kind + id), "aria-label": full + (on ? ", given" : ""), onClick: tap({ k: "a", kind, id, src: "a" + kind + id }) }, (on ? "\u2713 " : "") + label); };
     const count = (js, id) => h("em", { "data-gb-count": id }, js.filter(j => isT(rows[j].st)).length + " of " + js.length + " taught");
     // Start: one strand assessment button per strand of the units that begin here
     const sU = bars.filter(x => plan.unitInfo[x.id].first.b === b && (UN[x.id] || {}).strand_slug).filter((x, i, a) => a.findIndex(y => UN[y.id].strand_slug === UN[x.id].strand_slug) === i);
@@ -1101,8 +1111,8 @@ function MaGradeLessons({ grade }) {
         h("div", { className: "gb-uh" }, h("strong", null, bars.length ? "Other lessons" : "Lessons"), h("span", null, plural(rest.length, "lesson") + (bars.length ? " · reviews and lessons outside these units" : "")), count(rest, "other")),
         h("div", { className: "gb-line wk" }, h("div", { className: "gb-ls" }, wkGroups(rest)))) : null,
       exOn && lastU ? h("div", { className: "gb-srow end", "data-glance-end": "here" }, h("span", { className: "pwg-lab" }, "End"),
-        h("button", { type: "button", className: "gb-as k-ccss", "data-glance-pop": "a", "data-glance-assess": "ccss:" + lastU, "aria-haspopup": "dialog", "aria-expanded": isOpen("accss" + lastU),
-          "aria-label": "Domain exam, CCSS assessment, " + ex.wk + ", at the end of the domain", onClick: tap({ k: "a", kind: "ccss", id: lastU, src: "accss" + lastU }) }, "Domain exam · CCSS", h("small", { className: "mono" }, ex.wk)),
+        h("button", { type: "button", className: "gb-as k-ccss" + (isG(gKey("ccss")) ? " given" : ""), "data-glance-pop": "a", "data-glance-assess": "ccss:" + lastU, "data-give-key": gKey("ccss"), "aria-haspopup": "dialog", "aria-expanded": isOpen("accss" + lastU),
+          "aria-label": "Domain exam, CCSS assessment, " + ex.wk + ", at the end of the domain" + (isG(gKey("ccss")) ? ", given" : ""), onClick: tap({ k: "a", kind: "ccss", id: lastU, src: "accss" + lastU }) }, (isG(gKey("ccss")) ? "\u2713 " : "") + "Domain exam · CCSS", h("small", { className: "mono" }, ex.wk)),
         h("small", null, "at the end of the domain")) : null,
       exL ? h("div", { className: "gb-srow end", "data-glance-end": "later" }, h("span", { className: "pwg-lab" }, "End"),
         h("span", { className: "gb-as k-ccss later" }, "Domain exam · CCSS", h("small", { className: "mono" }, exL.wk)),
@@ -1151,6 +1161,7 @@ function MaGradeLessons({ grade }) {
     if (gp.k === "a") { const id = gp.id, kind = gp.kind;
       return h(MaGlancePop, { at: gp.at, onClose: close, cls: "gl-k-" + kind + uc(id), kicker: kind === "ccss" ? "Domain: " + u.n : "Unit: " + UNm(id), title: ASK[kind] + (kind === "pre" || kind === "post" ? " (" + pace + ")" : "") },
         h("div", { "data-glance-assess-body": kind, dangerouslySetInnerHTML: { __html: '<div class="as-strip">' + asStep(id, kind) + "</div>" } }),
+        kind === "strand" && !(UN[id] || {}).strand_slug ? null : h(MaGiveBox, { k: gKey(kind, id), v: pv }),
         kind !== "ccss" ? h("button", { type: "button", className: "gl-go", "data-glance-to-unit": id, onClick: () => go({ k: "u", id, src: "b" + id }, '[data-glance-unit="' + id + '"]') }, "The whole unit: its lessons and assessments") : null); }
     return null; };
   const timeline = h("div", { className: "ll-tl" }, weeks.map(W => h("section", { key: W.wk, className: "ll-wk" + (W.wk === wkNow ? " now" : ""), "data-week-block": W.wk },

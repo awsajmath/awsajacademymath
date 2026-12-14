@@ -22,7 +22,9 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
 // the fake class Progress store (test page only)
 const FAKE = () => { const T = window.__taught = {}, C = [{ id: 'c1', name: '3B Grade level group' }, { id: 'c2', name: '3B Pathway group' }];
   window.AwsajProgress = { classes: () => C, current: () => 'c1', isTaught: (c, k) => !!T[c + '|' + k],
-    mark: (c, k, on) => { if (on) T[c + '|' + k] = 1; else delete T[c + '|' + k]; return Promise.resolve(true).then(() => { window.dispatchEvent(new Event('awsaj-progress-change')); }); } }; };
+    mark: (c, k, on) => { if (on) T[c + '|' + k] = 1; else delete T[c + '|' + k]; return Promise.resolve(true).then(() => { window.dispatchEvent(new Event('awsaj-progress-change')); }); },
+    isGiven: (c, k) => !!T['g|' + c + '|' + k],
+    give: (c, k, on) => { if (on) T['g|' + c + '|' + k] = 1; else delete T['g|' + c + '|' + k]; return Promise.resolve(true).then(() => { window.dispatchEvent(new Event('awsaj-progress-change')); }); } }; };
 const rgbOf = hex => 'rgb(' + [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16)).join(', ') + ')';
 // one panel's bars: per row, its ends, blocks (number, top, done, dot, colour) and what follows the last block
 const BARS = sel => [...document.querySelectorAll(sel + ' [data-glance-row]')].map(r => { const ls = r.querySelector('.gb-ls'), line = r.querySelector('.gb-line'), bl = [...r.querySelectorAll('.gb-c')];
@@ -156,6 +158,16 @@ async function domain(b, g, di, fill, fake) {
     ok(P.chip.trim() === '3B Grade level group', `${L}: the class chip names the open class (${P.chip})`);
     await p.click('.gl-pop [data-mark]'); await p.waitForTimeout(100); await p.click('.gl-pop .gb-cl input'); await p.click('.gl-pop [data-mark-save]'); await p.waitForTimeout(250);
     ok((await p.evaluate(BARS, sel)).every(r => r.b.every(x => !x.done)), `${L}: unticking the class and Save takes the mark off`);
+    // a test ticked "given" (Progress page keys: upre:<unit>, strand:<strand slug>)
+    const gk = () => p.evaluate(s => [...document.querySelectorAll(s + ' .gb-as[data-give-key]')].map(e => ({ k: e.dataset.giveKey, on: e.classList.contains('given'), t: e.textContent, al: e.getAttribute('aria-label') })), sel);
+    let G0 = await gk();
+    ok(G0.length >= 2 && G0.every(x => !x.on) && G0.some(x => /^upre:/.test(x.k)) && G0.some(x => /^strand:[a-z-]+$/.test(x.k)), `${L}: the tests carry Progress page keys, none given yet (${G0.map(x => x.k).join(', ')})`);
+    await tap(`${sel} .gb-as.k-pre`); await p.click('.gl-pop [data-give]'); await p.waitForTimeout(250);
+    const G1 = await gk(), pre = G1.find(x => x.k === G0.find(y => /^upre:/.test(y.k)).k);
+    ok(pre && pre.on && /^✓ Pre$/.test(pre.t) && /, given$/.test(pre.al) && G1.filter(x => x.on).length === 1, `${L}: Mark as given ticks the Pre button (${pre && pre.t})`);
+    ok(/Given ✓/.test(await p.evaluate(() => (document.querySelector('.gl-pop [data-give]') || {}).textContent || '')), `${L}: the pop-up says Given ✓`);
+    await p.click('.gl-pop [data-give]'); await p.waitForTimeout(250);
+    ok((await gk()).every(x => !x.on), `${L}: tapping again takes the tick off`);
   }
   await p.keyboard.press('Escape');
   ok(!/taught|progress/i.test(await p.evaluate(() => Object.keys(localStorage).join())), `${L}: no taught marks are written to localStorage`);
