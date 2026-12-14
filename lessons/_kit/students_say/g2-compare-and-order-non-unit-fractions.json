@@ -1,10 +1,10 @@
 {
  "slug": "g2-compare-and-order-non-unit-fractions",
  "scripts": {
-  "60b6d0514d": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13]. / 8 + 5 = [13].",
+  "60b6d0514d": "8 needs 2 to *make 10*. / 5 is 2 and 3. | 8 + 5 = [13].",
   "37605d6f70": "I start with / the *greatest* coin. | 25, 50, 60, 61. / There are [61] dirhams.",
   "f461b1e3fb": "The digit's *place* / gives its value. | The 4 is in the tens. / It is worth [40].",
-  "e499664f27": "I take away 17 / in *parts*: 10, 2, 5. | 52 − 10 = 42. / 42 − 2 = 40. / 40 − 5 = [35].",
+  "e499664f27": "I take 17 / in *parts*. | 52 − 10 = 42. / 42 − 2 = 40. / 40 − 5 = [35].",
   "04fd594edf": "The *denominator* is / all the equal parts. | 3 of 7 parts / are shaded. / The fraction is [3 sevenths].",
   "d36bff65b7": "The *numerator* is / the top number. / It counts the parts we have. | In 5 eighths, / the numerator is [5].",
   "24b480a719": "More equal parts / means *smaller parts*. | 1 fourth is [greater] / than 1 sixth.",
@@ -14,7 +14,7 @@
   "c0490c492b": "Same numerator. / More equal parts / means *smaller parts*. | 3 eighths is [less] / than 3 fifths.",
   "f4ce57862e": "Same-size parts: / *more parts* is greater. | 5 ninths is [less] / than 7 ninths.",
   "f0576c5093": "Same numerator. / Thirds are *bigger parts* / than fifths. | 2 thirds is [greater] / than 2 fifths.",
-  "2576ee9d21": "The denominator names / the *size of the parts*. / Eighths are smaller parts. | 5 eighths is [less] / than 5 sixths. / Dexter's idea is [false].",
+  "2576ee9d21": "Eighths are *smaller parts* / than sixths. | 5 eighths is [less] / than 5 sixths. / Dexter's idea is [false].",
   "96057afdab": "Same-size parts: / *more parts* is greater. | [1 tenth], [3 tenths], / [7 tenths], [9 tenths].",
   "13485f6801": "Same-size parts: / *more parts* is greater. | 4 sixths is [greater] / than 1 sixth.",
   "e7859a13a4": "Same-size parts: / *more parts* is greater. | 2 fifths is [less] / than 4 fifths.",

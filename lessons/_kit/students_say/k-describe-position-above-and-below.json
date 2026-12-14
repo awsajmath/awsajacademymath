@@ -8,7 +8,7 @@
   "25ebc8376e": "*Higher* means / further up. | The [red] balloon / is higher.",
   "1a5f06e55f": "*Under* means / below something. | The cat is [under] / the table.",
   "ee799d49f9": "I look at / which *side*. | The circle is / on the [left].",
-  "98da0f0d57": "*Above* and *below* / compare 2 things. / I say the other thing. | Above means [higher than]. / Below means [lower than].",
+  "98da0f0d57": "*Above* and *below* / compare 2 things. | Above means [higher than]. / Below means [lower than].",
   "5e30b9e745": "*Above* means / higher than. | The star is [above] / the square.",
   "2f1a0336a0": "*Below* means / lower than. | The circle is [below] / the heart.",
   "31e909b12b": "*Below* means / lower than. | Blue is [below] / red.",
@@ -22,7 +22,7 @@
   "5789c825d3": "*Above* means / higher than. | Yellow is [above] / green.",
   "7a66413705": "*Above* means / higher than. | I draw a star / [above] the circle.",
   "34e44523aa": "*Above* means higher. / *Behind* means at the back. | The heart is [above] / the square.",
-  "02972cd8c9": "Green is *lower* / than red. | Green is [below] red, / not above. / Tiny is [false].",
+  "02972cd8c9": "Green is *lower* / than red. | Green is [below] red, / not above. / Tiny is [not right].",
   "f437cc6023": "*Below* is under. / *Above* is over. | A circle [below] the star. / A heart [above] the star.",
   "53530ab9cf": "*Below* means / lower than. | I draw a square / [below] the triangle."
  }

@@ -2,10 +2,10 @@
  "slug": "k-patterns-with-2d-and-3d-shapes",
  "scripts": {
   "100484f33a": "The *last number* / tells how many. | There are [7] balls.",
-  "632469c402": "Line up the ends. / The pencil that goes *further* / is longer. | Pencil [A] / is longer.",
+  "632469c402": "Line up the ends. / *Further* is longer. | Pencil [A] / is longer.",
   "ffa6e6afd6": "I start at 7 / and *count on* 2. | 8, 9. / 7 + 2 = [9].",
-  "f3472efee0": "A *sphere* is round / all over, like a ball. | I circle [the sphere].",
-  "14b2226359": "A *3D shape* is solid. / A 2D shape is flat. | [B] is 3D. / It is a [pyramid].",
+  "f3472efee0": "A *sphere* is round / like a ball. | I circle [the sphere].",
+  "14b2226359": "A *3D shape* is solid, / not flat. | [B] is 3D. / It is a [pyramid].",
   "3fa640868e": "A *cube* has / 6 square faces. | It is a [cube].",
   "bc36e0a1e0": "Up, down / *repeats*. | Up, down, up, down, / [up].",
   "d8e8e68e3a": "A *pattern* has a part / that repeats. | Pattern means / [shapes in an order].",
@@ -23,7 +23,7 @@
   "cdefb82c1e": "Cube, cylinder / *repeats*. | Next comes [cylinder].",
   "6614f0f623": "Circle, circle, square / *repeats*. | I draw it [2] times: / [6] shapes.",
   "8dd7128bd1": "A pattern repeats / in the *same order*. | Square, square / [breaks] the pattern. / I circle [No].",
-  "d919ea117f": "I pick 2 shapes. / I *repeat* them / in the same order. | [Circle, square], / [circle, square].",
+  "d919ea117f": "I *repeat* 2 shapes / in the same order. | [Circle, square], / [circle, square].",
   "2940eeb598": "The *repeating part* / comes again and again. | [Square, triangle] / repeats."
  }
 }

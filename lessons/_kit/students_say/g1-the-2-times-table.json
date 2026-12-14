@@ -1,14 +1,14 @@
 {
  "slug": "g1-the-2-times-table",
  "scripts": {
-  "c7183d49a0": "6 needs 4 / to *make 10*. / 5 is 4 and 1. | 6 + 4 = 10. / 10 + 1 = [11].",
+  "c7183d49a0": "6 needs 4 / to *make 10*. / 5 is 4 and 1. | 10 + 1 = [11].",
   "6f580cd21f": "A *triangle* / has 3 sides. | I circle / [the triangle].",
   "2e74fd7eb1": "*Longer* means / more length. | The [top line] / is longer.",
   "588b929f95": "58 is 5 tens, 8 ones. / Add *1 ten*. | 58 + 10 = [68].",
   "856a5068be": "I *count in 2s*. | 2, 4, 6, [8].",
   "52c399b0f2": "Each plate / is a *group of 2*. | There are [4] / groups of 2.",
-  "a42988f92e": "*Multiply* is equal groups. / 2 + 2 + 2 / is 3 groups of 2. | 2 + 2 + 2 / = [3 × 2].",
-  "15733c5f21": "*Multiply* is equal groups. / Pairs have none left. / 2s answers are *even*. | 5 groups of 2. / 2, 4, 6, 8, 10. / 5 × 2 = [10].",
+  "a42988f92e": "2 + 2 + 2 is / 3 *groups of 2*. | 2 + 2 + 2 / = [3 × 2].",
+  "15733c5f21": "*Multiply* is equal groups. / 2s answers are *even*. | 2, 4, 6, 8, 10. / 5 × 2 = [10].",
   "75a704b970": "3 × 2 is / 3 *groups of 2*. | 2, 4, 6. / 3 × 2 = [6].",
   "93a1205322": "Each column / is a *group of 2*. | 4 × 2 = [8]. / 2 × 4 = [8] too.",
   "3395f3b56c": "A *pair* / is a group of 2. | 7 groups of 2. / 7 × 2 = [14].",

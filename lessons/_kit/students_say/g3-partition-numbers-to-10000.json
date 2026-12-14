@@ -1,7 +1,7 @@
 {
  "slug": "g3-partition-numbers-to-10000",
  "scripts": {
-  "87fb369b13": "8 *groups* of 6. / I split 8 into 5 and 3. | 5 × 6 = [30]. / 3 × 6 = [18]. / 8 × 6 = [48].",
+  "87fb369b13": "8 is *5 and 3*. | 5 × 6 = [30]. / 3 × 6 = [18]. / 8 × 6 = [48].",
   "da39d08b17": "A *right angle* / is a square corner. | A square has / [4] right angles.",
   "c489d60995": "The minute hand goes / *all the way* around. | 1 hour = [60] minutes.",
   "0e0555cd02": "*Perimeter* is the distance / all around. | 6 + 3 + 6 + 3 / = [18] cm.",
@@ -23,8 +23,8 @@
   "817287df0d": "Each *column* gives a part. | 3,421 = [3,000] + [400] / + [20] + [1].",
   "343541fea4": "*Zero* hundreds: / no hundreds part. | 7,039 = [7,000] + [30] + [9].",
   "b6d223bc3b": "The *column* gives the value, / not the color. | The number is [5,308]. / 5,308 = [5,000] + [300] + [8].",
-  "f767ce44f8": "The parts must be / the *column values*, / in any order. | [4,000 + 200 + 80 + 5] / [5 + 80 + 200 + 4,000] / make 4,285.",
-  "6b0b5e990b": "I put each part / in its *column*. / 700 is 7 hundreds. | Tiny is [wrong]. / The number is [7,723].",
+  "f767ce44f8": "*Column values* / in any order. | [4,000 + 200 + 80 + 5]. / [5 + 80 + 200 + 4,000].",
+  "6b0b5e990b": "I put each part / in its *column*. / 700 is 7 hundreds. | Tiny is [not right]. / The number is [7,723].",
   "de509d0e52": "*Zero* tens: / no tens part. | 9,108 = 9,000 + 100 + 8. / I circle [b]."
  }
 }

@@ -1,14 +1,14 @@
 {
  "slug": "g3-identify-angles",
  "scripts": {
-  "6876f8e4a8": "9 × 6 is / 1 group less / than *10 × 6*. | 10 × 6 = 60. / 60 − 6 = [54]. / So 9 × 6 = [54].",
-  "c0774806cc": "*Perimeter* is the distance around. / 1 long side and 1 short side, / then double. | 7 + 2 = 9. / 2 × 9 = [18]. / The perimeter is [18] cm.",
+  "6876f8e4a8": "9 × 6 is / *10 × 6* / take away 6. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "c0774806cc": "I add / 1 long and 1 short side, / then *double*. | 7 + 2 = 9. / The perimeter is [18] cm.",
   "601f74ec6d": "*Divide undoes* multiply. | 24 × 3 = 72, / so 72 ÷ 3 = [24].",
   "d42ce9ed0f": "Up to right, / clockwise, / is a *quarter turn*. | The arrow makes / a [quarter] turn.",
   "edc2ce2e57": "A *right angle* / is a quarter turn. / It has a square mark. | [A] is a right angle.",
   "18c65c94b2": "A rectangle has / a *right angle* / at each vertex. | A rectangle has / [4] right angles.",
   "d32ddcd3f5": "Up to down / is a *half turn*. | The arrow makes / a [half] turn.",
-  "929149bb90": "A *right angle* / is our measuring tool. / Less is acute, greater is obtuse. | This angle is [greater] / than a right angle, / but less than a half turn.",
+  "929149bb90": "Less than a *right angle* / is acute. / Greater is obtuse. | It is [greater], / but less than a half turn.",
   "14e57c3e77": "The lines make / a *quarter turn*. | It is a [right] angle.",
   "e34eaa59ad": "The turn is *less* / than a right angle. | It is [acute].",
   "3e7201d211": "The turn is *greater* / than a right angle. / Less than a half turn. | It is [obtuse].",

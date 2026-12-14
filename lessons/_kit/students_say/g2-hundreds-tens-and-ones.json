@@ -4,7 +4,7 @@
   "a00211461b": "I start at *0*. / The end mark / is the length. | The crayon is / [6] cm long.",
   "4516501dbd": "I count each side / *once*. | It has [5] sides.",
   "ff7d05cd05": "I count the *greatest* coins first. | 25, 35, 45, 46, 47. / There are [47] dirhams.",
-  "709adf21c9": "Gets more / means *add*. / 12 ones: I exchange. | 8 + 4 = 12. / 3 + 2 + 1 = 6. / 38 + 24 = [62].",
+  "709adf21c9": "More means *add*. | 8 + 4 = 12. I exchange. / 3 + 2 + 1 = 6. / So [62] cards.",
   "ad52ab0fa4": "2 *hundreds* and / 5 *tens* / make one number. | 200 + 50 = [250].",
   "f2a7b23e9e": "The digit's *place* / gives its value. | The 8 is in the tens. / It is worth [80].",
   "b119a70c27": "A flat is / *1 hundred*. | 100, 200, 300, 400, 500. / 500 is [5] hundreds.",
@@ -23,9 +23,9 @@
   "b7d9ceebd4": "Each digit says / *how many* / in its column. | I drew [4] hundreds, / [7] tens / and [6] ones.",
   "06d39908ca": "The digit's *place* / gives its value. | 832 has [3] tens. / 457 has [4] hundreds.",
   "bc7d500aab": "A 0 or / no digit / means *none*. | 209 has [0] tens. / 73 has [0] hundreds.",
-  "3d51b282f0": "The *label* / tells the value. | 5 hundreds and 1 one. / The number is [501]. / Tiny is right: [No].",
+  "3d51b282f0": "The *label* / tells the value. | 5 hundreds and 1 one. / The number is [501]. / Tiny is [not right].",
   "27e347c7b2": "10 tens make / *1 hundred*. / 10 ones make 1 ten. | 400 + 210 + 14 / = [624].",
   "5b87ac8f0c": "Each column has / its *own value*. / 3 counters are tens or ones. | Mo can make [330], / [321], [312] or [303].",
-  "ee08506000": "The order we say / does not change / the *number*. | 3 hundreds, 2 tens, / 6 ones is [326]. / Tiny is right: [No]."
+  "ee08506000": "The *order* does not / change the number. | 3 hundreds, 2 tens, / 6 ones is [326]. / Tiny is [not right]."
  }
 }

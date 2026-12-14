@@ -10,7 +10,7 @@
   "846655d14c": "3 *parts* / can make 10. | *None* means / [0].",
   "cb89bfc25f": "3 *parts* / make the whole. | 4, 5 and 1. / [10] in all.",
   "a72b3b3310": "They moved. / The *whole stays* 10. | 2, 5 and 3. / [10] in all.",
-  "e9c94f662a": "4 and 3 / are counted. / Count the last *part*. | 4, 3 and [3]. / 10 in all.",
+  "e9c94f662a": "Count the last *part*. | 4, 3 and [3]. / 10 in all.",
   "5bf8054433": "Count each *part*. / Then count all. | 3, 3 and 4. / [10] in all.",
   "4ee0d7e8c0": "A part / can be *0*. | 0, 8 and 2. / [10] in all.",
   "4165a856eb": "The *empty* boxes / are the last part. | 5, 3 and [2]. / 10 in all.",
@@ -22,7 +22,7 @@
   "46fdb470c6": "Each color / is a *part*. | 6, 2 and 2. / [10] in all.",
   "37f4c0eccc": "1 and 5 is 6. / *Count on* to 10. | 7, 8, 9, 10. / 1, 5 and [4] / make 10.",
   "2e983deaf5": "3 *parts*. / Stop at 10. | For example, / [3], [5] and [2]. / 10 in all.",
-  "b2415e08ca": "4 and 3 is 7. / *Count on* to 10. | 8, 9, 10. / 4, 3 and [3] / make 10.",
-  "b01c223071": "1 and 5 is 6. / *Count on* to 10. | 7, 8, 9, 10. / 1, 5 and [4] / make 10."
+  "b2415e08ca": "*Count on* / from 7 to 10. | 8, 9, 10. / 4, 3 and [3] / make 10.",
+  "b01c223071": "*Count on* / from 6 to 10. | 7, 8, 9, 10. / 1, 5 and [4] / make 10."
  }
 }

@@ -1,9 +1,9 @@
 {
  "slug": "g3-correspondence-problems",
  "scripts": {
-  "eca20087b4": "6 groups of 7 / is 5 groups / and *1 more 7*. | 5 × 7 = 35. / 35 + 7 = [42]. / So 6 × 7 = [42].",
+  "eca20087b4": "6 × 7 is / 5 × 7 and *1 more 7*. | 35 + 7 = [42].",
   "dba0190524": "I read the *hour hand*, / then count minutes in 5s. | 25 minutes past 2 / is [2:25].",
-  "3b5383634b": "QR 1 is *100 dh*. / Count riyals, then dirhams. | 50 + 25 = [75] dh. / It is [QR 1 and 75 dh].",
+  "3b5383634b": "I count *riyals*, / then dirhams. | 50 + 25 = [75] dh. / It is [QR 1 and 75 dh].",
   "bc35fca2a0": "I multiply / *2 numbers first*, / then the next. | 2 × 3 = [6]. / 6 × 5 = [30].",
   "3f4aa78a88": "3 × 2 is / 3 *groups of 2*. | 2, 4, [6]. / 3 × 2 = [6].",
   "24df4d7d2f": "5 × 4 is / 5 *groups of 4*. | 5 × 4 = [20].",
@@ -14,7 +14,7 @@
   "da41c55bae": "A table shows / *rows × columns*. | 4 flavors, 2 sauces. / 4 × 2 = [8] ice creams.",
   "3ab797fcfd": "For each cup / there are *4 juices*. | 2 × 4 = [8] combinations.",
   "fa0dcb8702": "For each crust / there are *3 toppings*. | Thick + [cheese], [olive], [corn]. / 2 × 3 = [6] pizzas.",
-  "8a0fc3f0d2": "*Multiply*, not add. / For each ride, 5 games. | 3 × 5 = [15], not 8. / Mo is [false].",
+  "8a0fc3f0d2": "*Multiply*, not add. / For each ride, 5 games. | 3 × 5 = [15], not 8. / It is [false].",
   "b93ab6252f": "For each shirt / there are *2 shorts*. | 5 × 2 = [10] outfits.",
   "3ad114f503": "For each shirt / there are *2 caps*. | 2 × 2 = [4] combinations.",
   "42303f4a96": "A table shows / *rows × columns*. | 2 × 5 = [10].",

@@ -7,7 +7,7 @@
   "7764c4054b": "*Big* takes up / more space. | The teddy / on the [right] / is big.",
   "29cd339c3d": "The last number / is *how many*. | 1, 2, 3, 4, 5, 6. / [6] children.",
   "db2a1235d0": "A *pair* is / 2 the same. | The 2 [red] socks / match.",
-  "60e2f72106": "None left over is *even*. / One left over is *odd*. | Odd is / [one left over].",
+  "60e2f72106": "Make pairs. / None left over / is *even*. | Odd is / [one left over].",
   "af09ae0bce": "Everyone has / a partner. / That is *even*. | [3] pairs. / 6 is [even].",
   "8ca8d3bb1a": "One is / *left over*. / That is *odd*. | [3] pairs, / [1] left over. / 7 is [odd].",
   "078836f239": "One is / *left over*. / That is *odd*. | [3] pairs, / [1] left over. / 7 is [odd].",
@@ -20,6 +20,6 @@
   "4e856e0788": "No partner / is *left over*. | The [green] sock / is left over.",
   "ee528c2e40": "One is / *left over*. / That is *odd*. | [3] pairs, / [1] left over. / 7 is [odd].",
   "fc2490df4d": "None left over. / That is *even*. | [4] pairs. / 8 is [even].",
-  "9de951c966": "Everyone has a partner: / *even*. / One left over: *odd*. | 6 is [even]. / 7 is [odd]."
+  "9de951c966": "None left over: *even*. / One left over: *odd*. | 6 is [even]. / 7 is [odd]."
  }
 }

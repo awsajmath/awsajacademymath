@@ -9,7 +9,7 @@
   "8c8994e59a": "Each plate has 2. / *Equal groups* of 2. | 2, 4, 6. / 3 groups of 2 / is [6].",
   "0a51043c14": "A *row* goes across. / A column goes down. | It goes across. / It is a [row].",
   "251f8bea9f": "An *array* / has equal rows / and equal columns. | 5 + 5 + 5 = [15]. / 3 × 5 = [15].",
-  "6a72375cc1": "3 rows of 5 / is 5 added 3 times. / *Multiply* is equal groups. | 5 + 5 + 5 = [15]. / 3 × 5 = [15].",
+  "6a72375cc1": "Each *row* / is a group of 5. | 5 + 5 + 5 = [15]. / 3 × 5 = [15].",
   "e2ab3cb7d9": "Same array, / read the *columns*. / 5 columns of 3. | 5 × 3 = [15]. / The total is [the same].",
   "780f2fbe25": "Each *row* / is a group of 6. | 6 + 6 = [12]. / 2 × 6 = [12].",
   "c4a60a19c8": "One array, / *two* multiplications, / same total. | 3 × 4 = [12]. / 4 × 3 = [12].",
