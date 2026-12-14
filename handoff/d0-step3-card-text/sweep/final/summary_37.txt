@@ -1,0 +1,10 @@
+chunk 37
+items checked: 120
+items changed: 85
+answer: 42
+tool: 42
+math: 0
+picture: 0
+steps: 57
+wording: 1
+notes: slide k-understand-10 s24 answer key says A and B show 10 but set B has 9 counters; slide k-understand-10 s29 blank 'The total is' holds 2 instead of 10. Slides not changed.

@@ -1,0 +1,1895 @@
+[
+ {
+  "fid": 7400,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "fingers",
+     "n": 10,
+     "hide": true
+    },
+    {
+     "k": "tenframe",
+     "count": 5,
+     "frames": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "frames": 1
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The ten frame tools loaded 5 and 5, so their Counters count showed the answer 10."
+ },
+ {
+  "fid": 7401,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with cubes, 1 in each space.",
+    "Snap them into 1 rod.",
+    "Count the cubes in the rod."
+   ],
+   "visual": [
+    "Point to the red counters in the frame on the slide.",
+    "Touch each counter as you count.",
+    "Circle True or False."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "frames": 1
+    },
+    {
+     "k": "cube",
+     "n": 10
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 10,
+     "kind": "counter",
+     "layout": "array"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The steps said each cube is 1 one in 1 rod, and the frame tool showed 10, the answer."
+ },
+ {
+  "fid": 7405,
+  "set": {
+   "concrete": [
+    "Put 2 red cubes on a ten frame, 1 in each space.",
+    "Put 8 yellow cubes in the next spaces.",
+    "Look for an empty space."
+   ],
+   "visual": [
+    "Point to the 2 red counters on the slide's ten frame.",
+    "Count the yellow counters.",
+    "Look for an empty space.",
+    "Circle yes or no."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 2,
+     "frames": 1
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "Filling every space built a full frame whatever the slide shows, the tool showed 10, and a line had two actions."
+ },
+ {
+  "fid": 7407,
+  "set": {
+   "visual": [
+    "Point to the 2 rows of apples on the slide.",
+    "Touch each apple as you count.",
+    "Write the number in the box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 7408,
+  "set": {
+   "visual": [
+    "Point to frames A and B on the slide.",
+    "Circle the full one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "frames": 2
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The loaded frames showed 10 for A, which answers the question; a line had two actions."
+ },
+ {
+  "fid": 7409,
+  "set": {
+   "visual": [
+    "Point to the 3 red counters on the slide's frame.",
+    "Count on from 3 as you touch each yellow counter.",
+    "Write how many in all."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "frames": 1
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The visual frame loaded 3 and 7, so its count showed the answer 10; a line had two actions."
+ },
+ {
+  "fid": 7411,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The visual frame tools showed A's count of 10, which answers the question."
+ },
+ {
+  "fid": 7413,
+  "set": {
+   "visual": [
+    "Point to the 3 dice on the slide: 5, 3, 2.",
+    "Start at 5 and count on the dots of the next 2 dice.",
+    "Write the total.",
+    "Circle True or False."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 7414,
+  "set": {
+   "concrete": [
+    "Snap cubes into a rod, like the slide.",
+    "Count each cube."
+   ],
+   "visual": [
+    "Point to the cubes in the ten on the slide.",
+    "Count the cubes from 1.",
+    "Write the number in the box."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The first step said 10, the answer; a visual line had two actions."
+ },
+ {
+  "fid": 7415,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 10,
+     "kind": "counter",
+     "layout": "array"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The full ten frame tools showed the count 10, the answer."
+ },
+ {
+  "fid": 7418,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The frame tools loaded 10 and 1, so they showed 11, the answer on slide 19."
+ },
+ {
+  "fid": 7421,
+  "set": {
+   "visual": [
+    "Point to the full red ten frame on the slide.",
+    "Say 10 and count on the yellow counters.",
+    "Write the ten first, then the ones.",
+    "Circle True or False."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tools showed 13 and the visual steps gave the answer digit by digit."
+ },
+ {
+  "fid": 7422,
+  "set": {
+   "visual": [
+    "Point to the 10 red beads on the slide: 1 ten.",
+    "Count the white beads.",
+    "Write the ones.",
+    "Write how many beads."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 7424,
+  "set": {
+   "visual": [
+    "Point to the yellow rod on the slide.",
+    "Touch each red cube as you count.",
+    "Write how many tens and how many ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 7425,
+  "set": {
+   "concrete": [
+    "Fill 1 ten frame with 10 cubes.",
+    "Count on from 10 to thirteen as you put cubes in a second frame.",
+    "Count the cubes in the second frame.",
+    "Find the number with 1 ten and that many ones."
+   ],
+   "visual": [
+    "Draw a full ten frame.",
+    "Count on from 10 to thirteen as you draw dots next to it.",
+    "Write the tens, then the number of dots.",
+    "Find that number on the slide."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The steps split thirteen into 1 ten and 3 and wrote the digits, and the tools showed 13."
+ },
+ {
+  "fid": 7426,
+  "set": {
+   "concrete": [
+    "Fill 1 ten frame with 10 cubes: that is 1 ten.",
+    "Count on from 10 to 12 as you put cubes in a second frame.",
+    "Count the cubes in the second frame."
+   ],
+   "visual": [
+    "Point to the full frame on the slide: 10.",
+    "Draw a dot in the second frame as you count on from 10 to 12.",
+    "Count the dots you drew."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 7427,
+  "set": {
+   "visual": [
+    "Point to the 10 red beads on the slide: 1 ten.",
+    "Say 10 and count on the white bead.",
+    "Write how many beads."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions and the count-on step was missing."
+ },
+ {
+  "fid": 7428,
+  "set": {
+   "visual": [
+    "Point to the full frame and the 2 yellow counters on the slide.",
+    "Draw 1 more dot in the second frame.",
+    "Count on from 10.",
+    "Write the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 7429,
+  "set": {
+   "visual": [
+    "Count A: the full frame and the yellow counters.",
+    "Count B: the rod and the cubes.",
+    "Read C: 10 and 2.",
+    "Circle each picture that shows 13."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The frame tools showed A's count and drew C as a frame, not the slide's part-whole; a line had two actions."
+ },
+ {
+  "fid": 7430,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The frame tool loaded 10 and 3, so it showed 13, the answer."
+ },
+ {
+  "fid": 7431,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 10,
+     "kind": "counter",
+     "layout": "array"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The full ten frame tools showed the count 10, the answer."
+ },
+ {
+  "fid": 7433,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 red counters: 1 full ten.",
+    "Count on from 10 to 15 as you put yellow counters on a second frame.",
+    "Count the yellow counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 7434,
+  "set": {
+   "visual": [
+    "Point to the full red ten frame on the slide: 10.",
+    "Count on the yellow counters.",
+    "Write the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The frame tools showed 16, the answer; a line had two actions."
+ },
+ {
+  "fid": 7435,
+  "set": {
+   "visual": [
+    "Point to the full red ten frame on the slide: 10.",
+    "Count on the yellow counters.",
+    "Write the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The frame tools showed 15, the answer; a line had two actions."
+ },
+ {
+  "fid": 7436,
+  "set": {
+   "concrete": [
+    "Snap 10 cubes into a rod: 1 ten.",
+    "Put loose cubes next to it, like the slide.",
+    "Say 10, then count on the loose cubes.",
+    "Write the ten first, then the ones."
+   ],
+   "visual": [
+    "Point to the yellow rod on the slide: 10.",
+    "Count on as you touch each red cube.",
+    "Write the number."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "A step gave the tens digit of the answer; a line had two actions."
+ },
+ {
+  "fid": 7437,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 red counters: 1 full ten.",
+    "Copy the yellow counters onto a second frame.",
+    "Say 10 and count on the yellow counters.",
+    "Write the ten first, then the ones."
+   ],
+   "visual": [
+    "Point to the full red ten frame on the slide.",
+    "Say 10 and count on the yellow counters.",
+    "Write the ten first, then the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The steps gave the answer digit by digit and the tools showed 14."
+ },
+ {
+  "fid": 7438,
+  "set": {
+   "visual": [
+    "Point to the yellow rod on the slide.",
+    "Touch each red cube as you count.",
+    "Write how many tens and how many ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 7439,
+  "set": {
+   "concrete": [
+    "Snap 10 cubes into a rod.",
+    "Count on from 10 to fifteen as you put loose cubes next to it.",
+    "Count the loose cubes.",
+    "Find the number with 1 ten and that many ones."
+   ],
+   "visual": [
+    "Draw 1 rod.",
+    "Count on from 10 to fifteen as you draw cubes next to it.",
+    "Write the tens, then the number of cubes.",
+    "Find that number on the slide."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The steps split fifteen into 1 ten and 5 and wrote the digits, and the tools built 15."
+ },
+ {
+  "fid": 7440,
+  "set": {
+   "visual": [
+    "Point to the full red ten frame on the slide: 10.",
+    "Count the yellow counters.",
+    "Write that number in the box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 7441,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 red counters: 1 full ten.",
+    "Count on from 10 to 16 as you put yellow counters on a second frame.",
+    "Count the yellow counters."
+   ],
+   "visual": [
+    "Point to the full frame on the slide: 10.",
+    "Draw a counter in the empty frame as you count on from 10 to 16.",
+    "Count the counters you drew."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 7443,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 red counters: 1 full ten.",
+    "Count on from 10 to 16 as you put yellow counters on a second frame.",
+    "Count the yellow counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 7444,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 red counters: 1 full ten.",
+    "Count on from 10 to 15 as you put yellow counters on a second frame.",
+    "Count the yellow counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 7445,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 red counters: 1 full ten.",
+    "Count on from 10 to 16 as you put yellow counters on a second frame.",
+    "Count the yellow counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 7446,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The frame tools loaded 10 and 6, so they showed 16, the answer."
+ },
+ {
+  "fid": 7448,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 13,
+     "marker": 12,
+     "hide": [
+      13
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The track ended on 13, the answer, in plain view."
+ },
+ {
+  "fid": 7450,
+  "set": {
+   "visual": [
+    "Point to the 2 ten frames on the slide.",
+    "The first is full. Count the counters in the second.",
+    "Write the ten first, then the ones."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The last step gave the tens digit of the answer."
+ },
+ {
+  "fid": 7455,
+  "set": {
+   "visual": [
+    "Point to the 2 ten frames on the slide.",
+    "The red frame is full. Count the yellow counters.",
+    "Write the ten first, then the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The frame tools showed 17 and a step gave the tens digit of the answer."
+ },
+ {
+  "fid": 7456,
+  "set": {
+   "visual": [
+    "Point to the second frame on the slide.",
+    "Circle each empty space.",
+    "Count the spaces you circled."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 7457,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The frame tools loaded 10 and 9, so they showed 19, an answer."
+ },
+ {
+  "fid": 7458,
+  "set": {
+   "visual": [
+    "Point to the yellow rod on the slide: 1 ten.",
+    "Count the red cubes: the ones.",
+    "Circle the number that shows 1 ten and the ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 7459,
+  "set": {
+   "visual": [
+    "Point to the full red frame on the slide.",
+    "Say 10 and count on the yellow counters.",
+    "Write the ten first, then the ones.",
+    "Circle True or False."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The tools showed 18, and the last line gave the tens digit and had two actions."
+ },
+ {
+  "fid": 7460,
+  "set": {
+   "visual": [
+    "Point to the parts on the slide: 10 and 9.",
+    "Count on from 10 as you count the 9.",
+    "Write the whole in the top circle."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 7461,
+  "set": {
+   "visual": [
+    "Point to the full ten frame on the slide: 1 ten.",
+    "Draw 1 counter in the empty frame as you count on from 10 to 18.",
+    "Count the counters you drew."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 7462,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 10,
+     "kind": "counter",
+     "layout": "array"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The full ten frame tools showed the count 10, the answer."
+ },
+ {
+  "fid": 7463,
+  "set": {
+   "visual": [
+    "Point to the full frame and the 4 yellow counters on the slide.",
+    "Say 10 and count on as you touch each yellow counter."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The frame tools showed 14, the answer; a line had two actions."
+ },
+ {
+  "fid": 7464,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 16,
+     "to": 19,
+     "marker": 16,
+     "hide": [
+      19
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The track ended on 19, the answer, in plain view."
+ },
+ {
+  "fid": 7466,
+  "set": {
+   "concrete": [
+    "Put ten rods on a place value mat, like the slide.",
+    "Count the rods in the tens column.",
+    "Count the cubes in the ones column.",
+    "Circle the number with that many tens and ones."
+   ],
+   "visual": [
+    "Point to the rods on the slide.",
+    "Count the rods: the tens.",
+    "Look for single cubes: the ones.",
+    "Circle the number with that many tens and ones."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps read out 2 tens and 0 ones, the answer digit by digit."
+ },
+ {
+  "fid": 7467,
+  "set": {
+   "visual": [
+    "Point to the bundles on the slide.",
+    "Count the bundles.",
+    "Write how many tens."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 7468,
+  "set": {
+   "visual": [
+    "Point to the rods on the slide.",
+    "Each rod is 10 cubes: 1 ten.",
+    "Count the rods.",
+    "Write how many tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 20,
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 20,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The rod tool is titled 2 ten rods, the answer; two lines had two actions."
+ },
+ {
+  "fid": 7469,
+  "set": {
+   "visual": [
+    "Count the full frames on the slide.",
+    "Write the tens.",
+    "Look for counters left over.",
+    "Write the ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 7470,
+  "set": {
+   "visual": [
+    "Point to the 2 full ten frames on the slide.",
+    "Say 10 for each full frame.",
+    "Write the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The frame tools loaded 2 full frames, so they showed 20, the answer; a line had two actions."
+ },
+ {
+  "fid": 7471,
+  "set": {
+   "visual": [
+    "Point to the red and white beads on the slide.",
+    "Circle the 10 red beads.",
+    "Say 10 and count on the white beads.",
+    "Write the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 7473,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "frames": 2
+    },
+    {
+     "k": "rod",
+     "n": 2
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The loaded frames showed 20 for A and 19 for C, which answers the question."
+ },
+ {
+  "fid": 7474,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The loaded frames showed 19 for A and 20 for B, which answers the question."
+ },
+ {
+  "fid": 7475,
+  "set": {
+   "concrete": [
+    "Snap 20 cubes into a long tower for Amir.",
+    "Put 2 ten rods end to end for Noor.",
+    "Lay the tower along the rods."
+   ],
+   "visual": [
+    "Point to Amir's cubes and Noor's rods on the slide.",
+    "Count Amir's cubes.",
+    "Count Noor's rods in tens.",
+    "Circle your answer."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Three lines had two sentences or two actions."
+ },
+ {
+  "fid": 7476,
+  "set": {
+   "concrete": [
+    "Fill 2 ten frames.",
+    "Cover one frame: that is 10.",
+    "Count the counters in the other frame."
+   ],
+   "visual": [
+    "Point to the 2 full frames on the slide.",
+    "Count the counters in each frame.",
+    "Write the missing number in the box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last step could not be done as written; a line had two actions."
+ },
+ {
+  "fid": 7477,
+  "set": {
+   "visual": [
+    "Point to the 2 frames on the slide.",
+    "Count the counters.",
+    "Write the number.",
+    "Circle True or False."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "frames": 2
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The frame tools showed 2, the answer, and a 20 the slide does not show; lines had two actions."
+ },
+ {
+  "fid": 7479,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8,
+     "step": 2,
+     "labels": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "jumps": [
+      [
+       0,
+       2,
+       "+2"
+      ],
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ]
+     ],
+     "marks": [
+      {
+       "at": 8,
+       "show": "?",
+       "answer": 8
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The number line's last jump landed on 8, the answer."
+ },
+ {
+  "fid": 7483,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 2,
+     "labels": [
+      0,
+      2,
+      4,
+      6,
+      8
+     ],
+     "jumps": [
+      [
+       0,
+       2,
+       "+2"
+      ],
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ]
+     ],
+     "marks": [
+      {
+       "at": 10,
+       "show": "?",
+       "answer": 10
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The number line's last jump landed on 10, the answer."
+ },
+ {
+  "fid": 7485,
+  "set": {
+   "concrete": [
+    "Put counters on the table, like the slide.",
+    "Put 1 cube on each counter.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The first step said 3, the answer."
+ },
+ {
+  "fid": 7486,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 15,
+     "step": 5,
+     "labels": [
+      0,
+      5,
+      10
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ]
+     ],
+     "marks": [
+      {
+       "at": 15,
+       "show": "?",
+       "answer": 15
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The number line's last jump landed on 15, the answer."
+ },
+ {
+  "fid": 7487,
+  "set": {
+   "visual": [
+    "Count the dots on the counter.",
+    "Point to each coin.",
+    "Circle the coin with the same number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 7488,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 10,
+     "labels": [
+      0,
+      10,
+      20,
+      30
+     ],
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       20,
+       "+10"
+      ],
+      [
+       20,
+       30,
+       "+10"
+      ]
+     ],
+     "marks": [
+      {
+       "at": 40,
+       "show": "?",
+       "answer": 40
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The number line's last jump landed on 40, the answer."
+ },
+ {
+  "fid": 7489,
+  "set": {
+   "concrete": [
+    "Build A: 2 towers of 5 cubes.",
+    "Build B: 3 towers of 2 cubes.",
+    "Count each set: A in 5s, B in 2s.",
+    "Find the set that makes 10."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 7490,
+  "set": {
+   "visual": [
+    "Count the dots on the counter.",
+    "Point to each coin.",
+    "Circle the coin with the same number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 7494,
+  "set": {
+   "concrete": [
+    "Lay number cards 0 to 10 in a line.",
+    "Put a counter on 0.",
+    "Move it 1 card at a time.",
+    "Stop at the arrow's place."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 3,
+       "show": "?",
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "A line had two actions, and the tool labeled every mark when the slide labels only the ends."
+ },
+ {
+  "fid": 7495,
+  "set": {
+   "visual": [
+    "Touch each crayon on the slide as you count.",
+    "Say the last number.",
+    "Write it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 7496,
+  "set": {
+   "concrete": [
+    "Lay number cards 10 to 20 in a line.",
+    "Put a counter on 10.",
+    "Move it 1 card at a time.",
+    "Stop at the arrow's place."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 11,
+       "show": "?",
+       "answer": 11
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "A line had two actions, and the tool labeled every mark when the slide labels only the ends."
+ },
+ {
+  "fid": 7497,
+  "set": {
+   "concrete": [
+    "Lay number cards 10 to 20 in a line.",
+    "Put a counter on 10.",
+    "Move it 1 card at a time.",
+    "Stop at the arrow's place."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 13,
+       "show": "?",
+       "answer": 13
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "A line had two actions, and the tool labeled every mark when the slide labels only the ends."
+ },
+ {
+  "fid": 7498,
+  "set": {
+   "concrete": [
+    "Lay number cards 0 to 10 in order.",
+    "Turn over the cards for the empty boxes.",
+    "Count along.",
+    "Turn each card up."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numcards",
+     "from": 0,
+     "to": 10,
+     "hide": [
+      3,
+      6,
+      8
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The steps use number cards but the tool opened a number track; a line had two actions."
+ },
+ {
+  "fid": 7499,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      16,
+      {
+       "at": 17,
+       "show": "?",
+       "answer": 17
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tool's jump landed on 17, the answer."
+ },
+ {
+  "fid": 7500,
+  "set": {
+   "visual": [
+    "Point to the red arrow at 13 on the slide.",
+    "Count the jumps from 13 back to 10.",
+    "Count the jumps from 13 on to 20.",
+    "Circle the number with fewer jumps."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 7501,
+  "set": {
+   "concrete": [
+    "Put a counter on 14 on your desk number line, 10 to 20.",
+    "Move it 1 jump forward to find 1 more.",
+    "Move it back to 14.",
+    "Move it 1 jump back to find 1 less."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      14,
+      {
+       "at": 15,
+       "show": "?",
+       "answer": 15
+      },
+      {
+       "at": 13,
+       "show": "?",
+       "answer": 13
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The tool's jumps landed on 15 and 13, the answers; two lines had two actions."
+ },
+ {
+  "fid": 7502,
+  "set": {
+   "concrete": [
+    "Lay number cards 0 to 10 in a line.",
+    "Move a counter from 0, 1 card at a time.",
+    "Stop at the arrow's place.",
+    "Compare the number with 7."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 7503,
+  "set": {
+   "concrete": [
+    "Lay cards 10 to 20, like the slide.",
+    "Turn the cards for the empty boxes face down.",
+    "Count along.",
+    "Turn each card up."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 7505,
+  "set": {
+   "concrete": [
+    "Lay number cards 10 to 20 in a line.",
+    "Put a counter on 10.",
+    "Move it 1 card at a time.",
+    "Stop at the arrow's place."
+   ],
+   "visual": [
+    "Find 15 in the middle of the line on the slide.",
+    "Count on 1 mark at a time from 15 to the arrow.",
+    "Circle True or False."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      10,
+      15,
+      20
+     ],
+     "marks": [
+      15,
+      {
+       "at": 17,
+       "show": "?",
+       "answer": 17
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Two lines had two actions, and the tool labeled every mark when the slide labels 10, 15 and 20."
+ },
+ {
+  "fid": 7506,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      19,
+      {
+       "at": 18,
+       "show": "?",
+       "answer": 18
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tool's jump landed on 18, the answer."
+ },
+ {
+  "fid": 7508,
+  "set": {
+   "visual": [
+    "Touch each crayon on the slide as you count.",
+    "Say the last number.",
+    "Write it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 7512,
+  "set": {
+   "concrete": [
+    "Drop 4 two-color counters on the table.",
+    "Count the red and the yellow.",
+    "Write the number sentence.",
+    "Drop them again for a new way."
+   ],
+   "visual": [
+    "Color some circles red and the rest yellow.",
+    "Write the number sentence.",
+    "Draw 4 circles and color them a new way.",
+    "Write the new number sentence."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines had two actions and blank lines in the text."
+ },
+ {
+  "fid": 7513,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide: 4 and 1.",
+    "Count on from 4 to find the whole.",
+    "Write the whole in the box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 7514,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide: 6 and 3.",
+    "Count on from 6 to find the whole.",
+    "Write the whole first in the box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 7516,
+  "set": {
+   "visual": [
+    "Point to the 2 red and 4 yellow counters on the slide.",
+    "Count them all.",
+    "Write the whole in the top circle.",
+    "Write the number sentence."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 7517,
+  "set": {
+   "concrete": [
+    "Put 9 counters on one part circle.",
+    "Leave the other part empty: 0.",
+    "Slide them up to the whole circle.",
+    "Count them all."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 7518,
+  "set": {
+   "concrete": [
+    "Put 2 red counters on one part circle and 5 yellow on the other.",
+    "Slide them all up to the whole circle.",
+    "Count them all.",
+    "Compare with 8."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 7519,
+  "set": {
+   "visual": [
+    "Point to the whole on the slide: 9.",
+    "Point to the part: 2.",
+    "Count on from 2 to 9 on your fingers.",
+    "Write the number of fingers in the box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ }
+]
