@@ -12,13 +12,14 @@
   window.AwsajPanelFb = true;
   const FBI = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg>';   // Lucide message-square (ISC)
   const css = document.createElement('style');
-  css.textContent = `.pfb2{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 10px;border-radius:15px;border:1.5px solid currentColor;
-background:transparent;color:inherit;font:600 13px Lexend,Andika,system-ui,sans-serif;line-height:1;cursor:pointer;flex:none;opacity:.85;white-space:nowrap;vertical-align:middle;margin:0 6px}
+  css.textContent = `.pfb2{display:inline-flex;align-items:center;gap:5px;min-height:40px;min-width:40px;justify-content:center;padding:0 12px;border-radius:20px;box-sizing:border-box;border:1.5px solid currentColor;
+background:transparent;color:inherit;font:600 14px Lexend,Andika,system-ui,sans-serif;line-height:1;cursor:pointer;flex:none;opacity:.85;white-space:nowrap;vertical-align:middle;margin:0 6px}
 .pfb2:hover,.pfb2:focus-visible{opacity:1}.pfb2 span{pointer-events:none}
 .rh .pfb2{margin-left:auto}.rh:has(.pfb2){display:flex;align-items:center}.rh:has(.pfb2) .rx{margin-left:0}
 .nph .pfb2{margin-left:auto}
 #coachPop > .pfb2,#coachPlan .cp-h .pfb2{margin:8px 0 0}
-#stPanel .pfb2{padding:0 8px;margin:0}#stPanel .pfb2 span{display:none}   /* a narrow header: the bubble alone, its tip says what it is */
+.bd-top > .pfb2{height:40px;flex-shrink:0}
+#stPanel .pfb2{padding:0;margin:0}#stPanel .pfb2 span{display:none}   /* a narrow header: the bubble alone, its tip says what it is */
 #fbm{z-index:99990}
 @media print{.pfb2{display:none!important}}`;
   document.head.appendChild(css);
