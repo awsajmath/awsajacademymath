@@ -1,7 +1,7 @@
 {
  "slug": "g3-understand-improper-fractions",
  "scripts": {
-  "05cb6598e9": "7 + 6 = *13 ones*. / I exchange 10 ones for 1 ten. | 57 + 26 = [83].",
+  "05cb6598e9": "*Ones* first: / 7 + 6 = [13]. | Tens: 50 + 20 + 10 / = [80]. / 57 + 26 = [83].",
   "0e8683d3d7": "*100 dirhams* / make QR 1. | QR 1 = [100] dirhams.",
   "e9b9e75e40": "*Same denominator*, / same size parts. / More parts is greater. | [5 sixths] is greater / than 2 sixths.",
   "26f26c6846": "An *array* is equal rows. / 3 rows of 4. | [3 × 4 = 12].",
