@@ -279,15 +279,24 @@
   /* a new problem (Tim, 29 Nov): every open tool starts again for it: blank, or with the new problem's numbers when the
      "Open tools with this problem's numbers" setting is on. The last problem's work is kept, and comes back with that problem. */
   let lastPk = null;
+  function closeAllTools() {
+    document.querySelectorAll('body .panel').forEach(p => {
+      if (!(p._tk || p.classList.contains('wyp') || p.dataset.tool || p.classList.contains('wy'))) return;
+      try { if (p._tk) closeWin(p, false); else p.remove(); } catch (e) { p.remove(); }
+    });
+    closePops();
+  }
   function problemChanged() {
-    const pk = probKey(); if (pk === 'none') return;
-    // a tool open (Tim, 4 Dec): the new problem's first best tool opens. Only when the teacher moves to another problem:
-    // not on the page's first problem (a reload keeps the tabs and the tab that was open)
-    const moved = lastPk != null && lastPk !== pk; lastPk = pk;
-    const auto = moved && window.AwsajAplus && [...LIVE].some(c => c.win && c.win.isConnected);
-    // a tool the player opened for the last problem (data-tk-auto) is replaced by this problem's (Tim, 6 Dec); a tool the
-    // teacher opened by clicking is never closed: the new problem's tool opens beside it
-    if (moved) document.querySelectorAll('.panel[data-tk-auto="1"]').forEach(p => closeWin(p, false));
+    const pk = probKey();
+    // where the class is: the problem, else (a slide with several problems and none picked) the slide or sheet page
+    let at = pk;
+    if (pk === 'none') { try { const N = window.AwsajPlayer.nav; at = 'none:' + N.mode() + ':' + (N.mode() === 'sheet' && N.sheetQ && N.sheetQ() ? N.sheetQ().q : N.cur()); } catch (e) { at = 'none'; } }
+    // only when the teacher moves on: not on the page's first problem (a reload keeps the tabs and the tab that was open)
+    const moved = lastPk != null && lastPk !== at; lastPk = at;
+    // a new problem closes EVERY open tool (Tim 14 Dec: "a rule to automatically close all tools when a new problem is
+    // got to"): the class starts the new problem clean; each tool's work for the last problem is saved and comes back with it
+    if (moved) { closeAllTools(); return; }
+    if (pk === 'none') return;
     LIVE.forEach(ctx => {
       if (!ctx.root.isConnected || ctx.opts.problem != null || ctx.opts.store || ctx.pk === pk) return;
       try {
@@ -306,7 +315,6 @@
         closePops(); replan(ctx); ctx.draw();
       } catch (e) { }
     });
-    if (auto) openBest(0, true);
   }
   function restore(ctx, o) { const s = ctx.s; Object.keys(s).forEach(x => delete s[x]); Object.assign(s, o); s.rev = s.rev || {}; s.col = s.col || {}; s.ink = s.ink || []; if (ctx.def.fix) ctx.def.fix(ctx); }
   let saveT = 0;
@@ -1423,9 +1431,10 @@
   const PIECES = ['pv100', 'pv10', 'pv1'];
   // Settings > Tools > "When a tool opens" (Tim, 28 Nov): blank (the default) or with this problem's numbers.
   // Automated test browsers keep the problem's numbers, as before.
-  const LOADP = 'awsajTK:loadProblem';
-  // OFF unless a teacher turns it on (TOOLS_PLAN, 4 Dec): opening a tool never loads the problem; "Load this problem" does
-  function loadProblem() { try { return localStorage.getItem(LOADP) === 'true'; } catch (e) { return false; } }
+  // ON for everyone (Tim 14 Dec: "always have the problems loaded on the tool when it opens"); a new key, so a teacher who
+  // had the old default (off) gets the problem loaded too. Settings > Tools can still turn it off on this device.
+  const LOADP = 'awsajTK:loadProblem2';
+  function loadProblem() { try { return localStorage.getItem(LOADP) !== 'false'; } catch (e) { return true; } }
   function setLoadProblem(on) { try { localStorage.setItem(LOADP, on ? 'true' : 'false'); } catch (e) { /* private mode */ } }
   function setupFor(key) {
     const def = DEFS[key]; if (!def) return null;
