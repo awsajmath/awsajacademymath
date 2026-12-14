@@ -55,11 +55,24 @@ All 5 fixed in `final/edits_s4.json`, merged and re-applied (checks unchanged: 0
 3 of the 5 were cards the extra-high pass did not change (1885, 4944, 5256); 2 it changed for other reasons (6932, 3852).
 Slide bugs seen (not card text): g2-understand-the-whole s19 Q1 answer box shows 1 (should be 3); g2-compare-numbers-to-1000 s18 Q1 sign box shows 583 instead of <.
 
-## Paused 14 Dec (Tim: out of usage; "push what we have and add it to another job later")
-Head with all work: 9c7dd0a3e6 plus this handoff commit. Nothing on main.
-Options put to Tim (no answer yet; ask again in the next job, one decision card with mockups):
-1. RECOMMENDED: Fable reviews all 7,520 question-slide cards with the sample-4 rules (REVIEW_PROMPT in review_sample4, plus the shape-of-the-steps rule) and writes fixes; Opus applies them (merge_final.py reads every edits_*.json in /tmp/s3/final); then Fable sample 5 (new seed) with zero fails as the bar.
-2. Opus pass again with a stricter prompt (add the 5 sample-4 patterns), then sample 5.
-3. Stop: keep the 5 fixes and go to Ana's go-live question.
-Mockup for that question: /mnt/project-files/card-text-mockups/sample4-before-after.png (made with Pillow from the card text).
-Also still open: browser tests vs main (this cloud computer had no headless browser; installing Playwright's Chromium needs Tim's yes), NOTE.md counts, PR 86 body, tell the L6 thread, Ana's go-live decision card.
+## Paused 14 Dec, 09:20 (Tim: almost out of usage; record what is left, do not continue)
+Head with all work: 9b3790a2 (9c7dd0a3e6 plus handoff notes) and this notes commit. Nothing on main.
+
+Where things stand:
+- All 38 card text batches are done and merged into the lessons. Every check matched main: 0 cards would change,
+  escape scan 0 fails, guide check the same 37 failures as main. PR 96 is on main and was merged in.
+- Fable sample 4 found 5 fails in 60 cards, all on question slides: the card still gave the answer away (a number in
+  a step, or building the answer outright), and one tool left out a side. All 5 are fixed and pushed.
+- The bar is zero fails, so the job is NOT finished.
+
+Still to do later (in this order; nothing started):
+1. RECOMMENDED next step: Fable reviews every question-slide card (about 7,520) against the style guide plus the 5
+   new patterns from sample 4; Opus applies the fixes.
+2. Rerun all checks, then a new spot check (Fable sample 5, new seed) with zero fails as the bar.
+3. Ask Ana the go-live question (one decision card, before/after mockups).
+4. Browser tests need a headless browser; ask Tim before setting one up.
+Also later (Tim, 14 Dec 09:20): re-audit some cards and work out why the Opus extra-high pass did not catch the 5
+sample-4 fails (3 of them were cards it left unchanged: 1885, 4944, 5256; 2 it changed for other reasons: 6932,
+3852). Do this when Tim says; it can shape the step 1 prompt.
+Other open items: NOTE.md counts, PR 86 body, tell the L6 thread.
+Mockup of the sample-4 fixes: /mnt/project-files/card-text-mockups/sample4-before-after.png.

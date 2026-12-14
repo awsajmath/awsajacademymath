@@ -1,16 +1,28 @@
 # Prompt for Claude Code: finish the K-3 card text pass (D0 step 3)
 
-## UPDATE 14 Dec (second account): read STATUS.md first
-Steps 1 to 4 below are DONE: main merged (incl. PR 96 and 98), all 38 extra-high batches run and merged
-(`sweep/final/edits_*.json`, `sweep/scripts/merge_final.py`, `verify_final.py`), checks match main. Fable sample 4
-(`sweep/review_sample4/`, built by `sweep/scripts/mk_sample4.py`) had 5 fails of 60, all on question slides; fixed in
-`sweep/final/edits_s4.json`. The bar is still not met. The next step is Tim's choice between 3 options in STATUS.md
-(recommended: Fable reviews every question-slide card, Opus applies fixes, then sample 5). This session had no page
-renderer, so agents read each slide's HTML (`sweep/final/FINAL_PROMPT_HTML.md`); chunks need a `slide_html` field
-(see STATUS.md). To rebuild /tmp/s3 and /tmp/w: copy `sweep/scripts/*` to /tmp/w, gunzip the items.json.gz files into
-/tmp/s3/final, /tmp/s3/leak and /tmp/s3/multi, copy the edits files beside them, and symlink the repo to
-/home/user/awsajacademymath (rebuild.sh uses that path). Restore card_text_k3.json from the commit before the final
-merge only if you re-run merge_final.py from scratch. Step 5 onward is still open.
+## START HERE (14 Dec, paused for usage; read STATUS.md "Paused 14 Dec, 09:20" first)
+Done: all 38 card text batches merged into the lessons; checks match main (0 would change, escape scan 0 fails,
+guide check 37 = main); PR 96 on main and merged in. Fable sample 4: 5 fails of 60, all on question slides (answer
+given away by a number in a step or by building the answer; one tool left out a side). All 5 fixed and pushed.
+Bar is zero fails, so the job is not finished. Steps 1 to 4 and 6 under "What is left" below are done.
+
+Do next, in order (Opus builds, Fable reviews; start at medium, step up to high or extra high, never max):
+1. Fable reviews every question-slide card (about 7,520; `sweep/final/items.json.gz`) against handoff/STYLE_GUIDE.md
+   plus the 5 sample-4 patterns (see STATUS.md and `sweep/review_sample4/`): no number in a step that names the
+   answer or a missing part, no step or tool setup that builds the answer outright (also for True/False items), no
+   "count in 100s" that hands over the total, a tool shows every side or part the problem needs. Fable writes fixes
+   as edits_*.json ({"fid", "set", "kinds", "why"}); Opus applies them with `sweep/scripts/merge_final.py`, then
+   `rebuild.sh`.
+2. Rerun all checks (card_text_k3.py check, verify_final.py, outside.py, escape_scan_test, check_guide3,
+   publish.py --check), then Fable sample 5 (new seed, build like `mk_sample4.py`) with zero fails as the bar.
+3. Ask Ana the go-live question: one decision card with before/after mockups saved under /mnt/project-files.
+4. Browser tests need a headless browser: ask Tim before setting one up.
+Later, only when Tim says: re-audit some cards and find why the Opus extra-high pass missed the 5 sample-4 fails
+(fids 1885, 4944, 5256 unchanged by it; 6932, 3852 changed for other reasons).
+Setup: this session had no page renderer, so agents read each slide's HTML (`sweep/final/FINAL_PROMPT_HTML.md`);
+chunks need a `slide_html` field. To rebuild /tmp/s3 and /tmp/w: copy `sweep/scripts/*` to /tmp/w, gunzip the
+items.json.gz files into /tmp/s3/final, /tmp/s3/leak and /tmp/s3/multi, copy the edits files beside them, and symlink
+the repo to /home/user/awsajacademymath (rebuild.sh uses that path).
 
 Repo awsajmath/awsajacademymath. Branch **claude/project-thread-tfhk8y**. Draft **PR 86** to main. Keep PR 86 a
 draft, and post no comment to Tim until Ana says yes.
