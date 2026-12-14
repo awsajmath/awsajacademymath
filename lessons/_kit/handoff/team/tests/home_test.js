@@ -283,7 +283,7 @@ async function teachParts(b) {
   // lesson rows in a lesson list: the old look, Sheet, Slides, Print, Group, plus HW (Tim, 4 Dec)
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maLessonList [data-hw-lesson]'); await p.waitForTimeout(800);
   const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb')).map(r => [...r.querySelectorAll('.ll-lb > *')].map(e => e.textContent.trim()).join('|')));
-  ok(L.length > 5 && L.every(x => /^(Sheet\|)?Slides\|Print\|Group\|HW( · coming)?$/.test(x)), 'lesson rows: Sheet | Slides | Print | Group | HW ' + L[0]);
+  ok(L.length > 5 && L.every(x => /^Taught\|(Sheet\|)?Slides\|Print\|Group\|HW( · coming)?$/.test(x)), 'lesson rows: Taught | Sheet | Slides | Print | Group | HW (Taught: the class Progress store, progress_store.js) ' + L[0]);
   const hw = await p.evaluate(() => { const a = document.querySelector('#maLessonList a[data-hw-lesson]'); return a ? a.getAttribute('href') : ''; });
   ok(/^lessons\/paper\/\?src=lessons%2Fpapers%2F.+homework-core\.json$/.test(hw) && real(hw), 'HW opens the homework paper in the player ' + hw);
   ok(await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-hw-lesson]')].every(e => e.tagName === 'A' || /coming/.test(e.textContent))), 'a lesson without homework: HW coming');
