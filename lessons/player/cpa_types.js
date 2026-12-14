@@ -214,6 +214,7 @@
   }
   const FACT = /(\d{1,3})\s*([×÷])\s*(\d{1,2})(?!\d)\s*=?/g;
   T.push({ id: 'times-table-array', match(t, ctx) {
+    if (/\d\s*\/\s*\d/.test(t)) return null;   // a fraction (3/8 × 4) is not a times table fact
     const facts = [...t.matchAll(FACT)].map(m => ({ a: +m[1], op: m[2], b: +m[3], i: m.index, end: m.index + m[0].length }));
     if (!facts.length) return null;
     const find = /Find\s+(\d{1,3})\s*([×÷])\s*(\d{1,2})/.exec(t);
@@ -466,9 +467,9 @@
     ctx = ctx || {};
     t = t.replace(/([a-z])([b-h]\) ?[a-z])/g, '$1; $2');   // "a) triangleb) square": split the options
     if (/°|degree|perimeter|\barea\b|\bcm\b|\bmm\b|\bm\b|symmetr|reflect|half|halves|quarter|fraction|equal parts|turn|rotat|clockwise|pattern|\b(cube|cuboid|cylinder|cone|sphere|pyramid|prism|face|faces|edge|edges)\b|\d\s*[+−×÷-]\s*\d|=|coordinate|translat|angle [a-z]\b|acute|obtuse|reflex|estimate/i.test(t)) return null;
-    const lid = String((window.LESSON || {}).id || '');
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-').replace(/^(pk|k|g\d)-/, '');   // ids look like G2_Fractions_on_a_number_line
     if (/angle|perimeter|area|symmetr|fraction|half|quarter|turn|coordinat/i.test(lid) && !/shape|polygon|triangle|quadrilateral|parallel|perpendicular|right-angle/i.test(lid)) return null;
-    if (/3d|3-d|position|movement|direction|compose|decompos|combine|copy|pattern|partition|quarter|half|fraction|pictogram|graph|chart|perimeter|scale|similar|area|angles-in|reflection|symmetr|pie|square-num|cube-num|hundredth|pounds|dollar|quadrant|translat|ordinal|ratio|take-away|taken-away/i.test(lid)) return null;
+    if (!/^Shapes?/.test(t) && /\b3-?d\b|position|movement|direction|compose|decompos|combine|copy|pattern|partition|quarter|half|fraction|pictogram|graph|chart|perimeter|scale|similar|area|angles-in|reflection|symmetr|pie|square-num|cube-num|hundredth|pounds|dollar|quadrant|translat|ordinal|ratio|take-away|taken-away/i.test(lid)) return null;
     if (/\bparts?\b|shaded|\bfills?\b|no gaps|\b(color|colour) \d+|\b\d+ (circles|squares|triangles|rectangles)\b|\(\d+, ?\d+\)|number of squares|squares? (long|wide|tall|high)|what comes next|\bcount the (triangles|squares|rectangles|circles|shapes)\b|\bin the (hexagon|square|rectangle|shape|circle)|hundred square|square numbers?|small squares?|quadrant|\bsplit\b|\bQR\b|\$|¢|\bchange\b|\bbuys?\b|\bcosts?\b|\bcircles? \d+\b|squares (from|to|between)|\bratio\b|empty circles?|circle how many/i.test(t)) return null;
     const K = /^(K|PK)$/i.test(String(ctx.grade || (window.LESSON || {}).grade || ''));
     const notN = /\b(draw|make)\b/i.test(t) ? /\bit is not an? (\w+)/i.exec(t) : null;   // "Draw a shape with 4 sides. It is not a square."
@@ -534,17 +535,172 @@
     return { type: 'shapes-2d', make, see };
   } });
 
+  /* ---------------------------------------------------------------- fraction-of-shape: equal parts, halves to tenths of a shape (name, shade, split, check equal, make 1 whole)
+     Make it: a paper shape folded into equal parts, then shaded. See it: the shape split into equal parts, numbered, the shaded parts ticked.
+     The parts and the shaded parts come from the card's own picture when it is one simple shape, else from the words. */
+  const FW = { half: 2, halves: 2, third: 3, thirds: 3, fourth: 4, fourths: 4, quarter: 4, quarters: 4, fifth: 5, fifths: 5, sixth: 6, sixths: 6, seventh: 7, sevenths: 7,
+    eighth: 8, eighths: 8, ninth: 9, ninths: 9, tenth: 10, tenths: 10, twelfth: 12, twelfths: 12 };
+  const NW = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, a: 1 };
+  const FNAME = d => ({ 2: 'halves', 3: 'thirds', 4: 'fourths', 5: 'fifths', 6: 'sixths', 7: 'sevenths', 8: 'eighths', 9: 'ninths', 10: 'tenths', 12: 'twelfths' })[d] || `${d}ths`;
+  const SHADE = '#7FB3E0', GREEN = '#2E7D32';
+  function cardParts(el) {   // {shape, d, n, equal, cols, rows} from the card's picture when it is one simple shape
+    if (!el || !el.querySelectorAll) return null;
+    let root = el;   // a You Do list row keeps its picture in the matching pop-up template
+    if (el.matches && el.matches('.ylist > li')) { const sec = el.closest('section'), lis = [...el.parentElement.children].filter(x => x.tagName.toLowerCase() === 'li'), tp = sec ? [...sec.querySelectorAll('template.ypop')][lis.indexOf(el)] : null; if (tp && tp.content) root = tp.content; }
+    const svgs = [...root.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer')));
+    if (svgs.length !== 1 || svgs[0].querySelector('svg, text, image')) return null;
+    const g = svgs[0], A = (x, k) => x.getAttribute(k), on = x => { const f = (A(x, 'fill') || '').toLowerCase(); return f && !/^(none|white|#fff|#ffffff|transparent)$/.test(f); };
+    const stroked = x => A(x, 'stroke') && !/^(white|#fff|#ffffff|none)$/i.test(A(x, 'stroke')) && A(x, 'stroke-width') !== '0';
+    const circ = [...g.querySelectorAll('circle')], lines = [...g.querySelectorAll('line')];
+    const pieces = [...g.querySelectorAll('rect, polygon, path')].filter(x => !x.hasAttribute('data-whole') && (stroked(x) || (x.tagName.toLowerCase() === 'path' && circ.length === 1)) && !(x.tagName.toLowerCase() === 'rect' && /^none$/i.test(A(x, 'fill') || '')));
+    if (circ.length === 1) {   // a circle cut by lines from its center, or pie slices
+      const cx = A(circ[0], 'cx'), cy = A(circ[0], 'cy'), spokes = lines.filter(l => A(l, 'x1') === cx && A(l, 'y1') === cy).length;
+      const sl = pieces.filter(x => x.tagName.toLowerCase() === 'path'), d = spokes >= 2 ? spokes : sl.length;
+      if (d < 2 || pieces.some(x => x.tagName.toLowerCase() !== 'path')) return null;
+      return { shape: 'circle', d, n: sl.filter(on).length, equal: true }; }
+    if (circ.length || lines.length || pieces.length < 2 || pieces.length > 12) return null;
+    const tags = new Set(pieces.map(x => x.tagName.toLowerCase())), n = pieces.filter(on).length, d = pieces.length;
+    if (tags.size === 1 && tags.has('rect')) {
+      const num = (x, k) => +A(x, k), xs = new Set(pieces.map(x => num(x, 'x'))), ys = new Set(pieces.map(x => num(x, 'y')));
+      const ar = pieces.map(x => num(x, 'width') * num(x, 'height')), equal = Math.max(...ar) - Math.min(...ar) < 1;
+      if (xs.size * ys.size !== d && !(ys.size === 1 || xs.size === 1)) return null;
+      const cols = ys.size === 1 ? d : xs.size === 1 ? 1 : xs.size, rows = d / cols;
+      const W = Math.max(...pieces.map(x => num(x, 'x') + num(x, 'width'))) - Math.min(...xs), H = Math.max(...pieces.map(x => num(x, 'y') + num(x, 'height'))) - Math.min(...ys);
+      return { shape: rows > 1 || Math.abs(W - H) < 2 ? (Math.abs(W - H) < 2 ? 'square' : 'rectangle') : W > 2.2 * H ? 'bar' : 'rectangle', d, n, equal, cols, rows }; }
+    if (tags.size === 1 && tags.has('polygon') && pieces.every(x => (A(x, 'points') || '').trim().split(/\s+/).length === 3) && (d === 2 || d === 4)) return { shape: 'triangle', d, n, equal: true };
+    return null;
+  }
+  function fracPic(shape, d, n, o) {   // o: nums (number every part), ticks (tick the shaded parts), fold (dashed fold lines, no part lines), unshade, extra (more parts shaded lighter)
+    o = o || {}; const W = 300, H = shape === 'bar' ? 130 : 230; let s = '';
+    const fillK = k => k < n && !o.unshade ? SHADE : k < n + (o.extra || 0) ? '#CFE3F5' : '#fff';
+    const rr = d >= 7 ? 10 : 14, ring = o.nums || o.rings;   // rings: empty circles for the student to number; nums: numbered
+    const mark = (k, x, y) => (ring ? `<circle cx="${x}" cy="${y}" r="${rr}" fill="#fff" stroke="${GOLD}" stroke-width="2.5"/>` : '') + (o.nums ? txt(x, y + 1, k + 1, { size: d >= 7 ? 13 : 17, fill: '#6E4300' }) : '') +
+      (o.ticks && k < n ? `<path d="M${x - 10} ${y + (ring ? rr + 15 : 0)}l7 8l14 -16" fill="none" stroke="#1B5E20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>` : '');
+    const edge = o.fold ? `stroke="${INK}" stroke-width="3" stroke-dasharray="9 6"` : `stroke="${INK}" stroke-width="3"`;
+    if (shape === 'circle') { const cx = 150, cy = 115, r = 95;
+      for (let k = 0; k < d; k++) { const a0 = -Math.PI / 2 + k * 2 * Math.PI / d, a1 = a0 + 2 * Math.PI / d, big = d === 1 ? 1 : 0;
+        s += d === 1 ? `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fillK(k)}"/>` : `<path d="M${cx} ${cy}L${cx + r * Math.cos(a0)} ${cy + r * Math.sin(a0)}A${r} ${r} 0 ${big} 1 ${cx + r * Math.cos(a1)} ${cy + r * Math.sin(a1)}Z" fill="${fillK(k)}"/>`; }
+      if (d > 1) for (let k = 0; k < d; k++) { const a = -Math.PI / 2 + k * 2 * Math.PI / d; s += `<line x1="${cx}" y1="${cy}" x2="${cx + r * Math.cos(a)}" y2="${cy + r * Math.sin(a)}" ${edge}/>`; }
+      s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+      for (let k = 0; k < d; k++) { const a = -Math.PI / 2 + (k + .5) * 2 * Math.PI / d; s += mark(k, cx + r * .58 * Math.cos(a), cy + r * .58 * Math.sin(a)); }
+      return svg(W, H, s); }
+    if (shape === 'triangle' && d === 4) { const P = [[150, 18], [270, 212], [30, 212]], M = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], ab = M(P[0], P[1]), bc = M(P[1], P[2]), ca = M(P[2], P[0]);
+      const tri = [[P[0], ab, ca], [ab, P[1], bc], [ca, bc, P[2]], [ab, bc, ca]], pt = q => q.map(z => z.join(' ')).join(' ');
+      tri.forEach((q, k) => { s += `<polygon points="${pt(q)}" fill="${fillK(k)}"/>`; });
+      s += `<polygon points="${pt([ab, bc, ca])}" fill="none" ${edge}/><polygon points="${pt(P)}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+      tri.forEach((q, k) => mark && (s += mark(k, (q[0][0] + q[1][0] + q[2][0]) / 3, (q[0][1] + q[1][1] + q[2][1]) / 3 + 6)));
+      return svg(W, H, s); }
+    if (shape === 'triangle' && d === 2) { s += `<path d="M150 18L270 212H150Z" fill="${fillK(1)}"/><path d="M150 18L30 212H150Z" fill="${fillK(0)}"/><path d="M150 18L270 212H30Z" fill="none" stroke="${INK}" stroke-width="3.5"/><line x1="150" y1="18" x2="150" y2="212" ${edge}/>` + mark(0, 112, 150) + mark(1, 188, 150);
+      return svg(W, H, s); }
+    let x0 = 20, y0 = 15, w = 260, h = shape === 'bar' ? (d > 8 ? 70 : 100) : shape === 'square' ? 200 : 150; if (shape === 'square') x0 = 50, w = 200; if (shape === 'rectangle') y0 = 40;
+    const grid = o.cols && o.rows > 1 ? [o.cols, o.rows] : shape === 'square' && d === 4 ? [2, 2] : [d, 1], cw = w / grid[0], ch = h / grid[1];
+    for (let k = 0; k < d; k++) { const i = k % grid[0], j = Math.floor(k / grid[0]); s += `<rect x="${x0 + i * cw}" y="${y0 + j * ch}" width="${cw}" height="${ch}" fill="${fillK(k)}"/>`; }
+    for (let i = 1; i < grid[0]; i++) s += `<line x1="${x0 + i * cw}" y1="${y0}" x2="${x0 + i * cw}" y2="${y0 + h}" ${edge}/>`;
+    for (let j = 1; j < grid[1]; j++) s += `<line x1="${x0}" y1="${y0 + j * ch}" x2="${x0 + w}" y2="${y0 + j * ch}" ${edge}/>`;
+    s += `<rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+    for (let k = 0; k < d; k++) { const i = k % grid[0], j = Math.floor(k / grid[0]); s += mark(k, x0 + (i + .5) * cw, y0 + (j + .5) * ch - (o.ticks && ring ? 14 : 0)); }
+    return svg(W, shape === 'rectangle' ? 230 : H, s);
+  }
+  function eqPic() {   // equal parts match when one is laid on the other; unequal parts do not
+    let s = `<rect x="15" y="40" width="60" height="110" fill="${SHADE}" stroke="${INK}" stroke-width="3"/><rect x="75" y="40" width="60" height="110" fill="#fff" stroke="${INK}" stroke-width="3"/>` +
+      `<path d="M50 175l8 9l16 -18" fill="none" stroke="${GREEN}" stroke-width="5" stroke-linecap="round"/>` + txt(75, 24, 'same size', { size: 17 });
+    s += `<rect x="165" y="40" width="35" height="110" fill="${SHADE}" stroke="${INK}" stroke-width="3"/><rect x="200" y="40" width="85" height="110" fill="#fff" stroke="${INK}" stroke-width="3"/>` +
+      `<path d="M215 168l18 18M233 168l-18 18" stroke="${RED}" stroke-width="5" stroke-linecap="round"/>` + txt(225, 24, 'not the same size', { size: 17 });
+    return svg(300, 200, s);
+  }
+  T.push({ id: 'fraction-of-shape', match(t, ctx) {
+    ctx = ctx || {};
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-').replace(/^(pk|k|g\d)-/, ''), review = /^Fractions/.test(t);   // a "Fractions" warm-up in another unit is still a shape fraction
+    if (/quantit|of-a-set|set-of|amount|number-line|decimal|percent|place-value|tenths|hundredths|thousandths|measure|scale|capacit|mass|length|ratio|pie-chart|count-in-fractions|area-of|improper|mixed|symmetr|money|multiply|divide|parts-and-whole|equivalen|simplif/i.test(lid)) return null;
+    if (!review && /time|clock|past|o-clock|turn|angle|minutes/i.test(lid)) return null;
+    if (/[+−×÷<>%=]|\d\s*-\s*\d|\bof \d+\b(?! (equal )?parts)|\d+ (cubes|counters|apples|sweets|stars|balls|children|cars|pens|beads|dots|sticks|grapes|strawberries|cookies|people)|plates?|share|groups?|o'clock|past|minutes?|hours?|clock|turn|number line|decimal|\d\.\d|percent|hundred square|hundredths?|equivalent|simplif|same amount|greater|smaller|larger|less than|more than|compare|order|symmetr|other half|mirror|whole is \d|parts? (is|are) \d|\bcm\b|\bmm\b|inch|squares? in each|count the squares|\badd(s|ed|ing)?\b|\bsum\b|subtract|take away|non-unit|unit fraction|count (on|back|in)|missing fraction|\bintervals?\b|is equal to|lit(er|re)s?\b|\bjugs?\b|\bml\b|\bkg\b|\bweigh|split (each|every)|each (half|third|fourth|part) into|circle all the ones|\bpoint\b|\bscale\b|who .* more|is left|\beats?\b|\bate\b|how much more|\bcovers?\b|draw the whole|mistake|can only|is not a fraction|\$/i.test(t.replace(/= ?1 whole/gi, ''))) return null;
+    const FK = Object.keys(FW).join('|'), frWord = new RegExp(`\\b(${FK})\\b`, 'i');
+    if (!/shad|colou?r|equal parts|\bparts?\b|\d+\/\d+|frac|split|\bcut\b|\bfold/i.test(t) && !frWord.test(t)) return null;
+    if (!/shad|colou?r|shape|circle|square|rectangle|triangle|\bbar\b|strip|pizza|cake|sandwich|paper|parts?\b|split|\bcut\b|\bfold|whole/i.test(t)) return null;
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), young = /^(PK|K|G1)$/.test(G), big = /^(G3|G4|G5)$/.test(G);
+    // the fraction in the words; never from a list of answer choices
+    const opts = /\b[a-d]\)|(^|[\s.a-z])[A-D]\.\s|\bor\b[^.?]*\b(half|halves|third|thirds|fourth|fourths)\b|halves, thirds/.test(t);
+    const fr = [...t.matchAll(/(\d+)\/(\d+)/g)].map(m => [+m[1], +m[2]]);
+    const fw = opts ? [] : [...t.matchAll(new RegExp(`\\b(one|two|three|four|five|six|seven|eight|nine|ten|a|\\d+)\\s+(${FK})\\b`, 'gi'))].map(m => [NW[m[1].toLowerCase()] || +m[1], FW[m[2].toLowerCase()]]);
+    const nOf = /\b(\d+|one|two|three|four|five|six|seven|eight|nine) of (?:the )?(\d+) (?:equal )?parts\b/i.exec(t);
+    const intoN = /\binto (\d+|two|three|four|five|six|eight|ten) (?:equal )?parts\b/i.exec(t) || (!opts && /\binto (halves|thirds|fourths|quarters|fifths|sixths|eighths|tenths)\b/i.exec(t));
+    const eqN = /\b(\d+) equal parts\b/i.exec(t), shN = /\b(\d+) (?:parts? )?(?:are|is) shaded\b/i.exec(t), half = !opts && /\b(in half|half of|one half|a half)\b/i.test(t);
+    const nv = x => +x || NW[String(x).toLowerCase()] || FW[String(x).toLowerCase()] || 0;
+    let tf = fr.length === 1 && !opts ? fr[0] : fw.length === 1 ? fw[0] : nOf ? [nv(nOf[1]), +nOf[2]] : intoN ? [0, nv(intoN[1])] : eqN ? [shN ? +shN[1] : 0, +eqN[1]] : half && !fw.length ? [1, 2] : null;
+    if (!tf && !opts && /\bhalf\b/i.test(t) && !/halves|thirds|fourths|quarters/i.test(t)) tf = [1, 2];
+    const cp = cardParts(ctx.el);
+    const asf = ctx.el && ctx.el.querySelectorAll ? [...ctx.el.querySelectorAll('.answer .sfrac')] : [], af = asf.length === 1 ? [+asf[0].querySelector('.fn').textContent, +asf[0].querySelector('.fd').textContent] : null;
+    const t0 = t.replace(/^\W*(\d\.\s*)?/, ''), yn = /\b(yes|no|true|false)\W*$|circle (yes|true)|\bequal\W+(not equal|unequal)/i.test(t);
+    const kind = /^(shade|colou?r|split|draw|fold|cut)/i.test(t0) ? (/^(shade|colou?r)/i.test(t0) ? (/shade more|make (1|one) whole/i.test(t) ? 'whole' : 'shade') : 'split')
+      : /how many (equal )?parts|how many (halves|thirds|fourths|quarters)|halves, thirds/i.test(t) && !yn ? 'parts'
+      : /shade more|make (1|one) whole|all the parts are shaded|= ?1 whole/i.test(t) ? 'whole'
+      : yn || /are (the |they |all the )?(\d+ |two |three |four )?parts equal|equal or (not|unequal)|\bunequal\b|not equal|parts? (that are|are) equal|\bequal parts\?|split into (halves|thirds|fourths)\?|\bis (it )?(one|a|an|\d+) (half|third|fourth|quarter|fifth|sixth|eighth|tenth)|\b(show|shows) (one|a|three|two|\d+)|cut in half\?|\bsays\b|\bright\?|which (shape|circle|square|rectangle|bar)s?|circle (all )?the (shape|bar|square|circle|rectangle|cake|pizza)s?/i.test(t) ? 'check'
+      : /shaded|how much|what fraction|which fraction|write the fraction|what is it called|out of/i.test(t) ? 'name' : '';
+    if (!kind) return null;
+    if (kind === 'split' && /not equal|unequal/i.test(t)) return null;   // drawing parts that are NOT equal: no folding model
+    let d = 0, n = 0;
+    if (kind === 'shade' || kind === 'split' || kind === 'whole') { if (tf) [n, d] = tf; if (cp && (!d || cp.d === d)) { d = cp.d; if (kind === 'whole') n = cp.n; } if (kind === 'whole' && !n && tf) n = tf[0]; if (/all the parts are shaded/i.test(t)) n = d; }
+    else if (cp) { d = cp.d; n = cp.n; } else if (af) [n, d] = af; else if (kind !== 'check' && !opts && tf) [n, d] = tf;
+    if (!d && (kind === 'name' || kind === 'parts')) { const pw = /\b(?:shaded|the) (halves|thirds|fourths|quarters|fifths|sixths|eighths|tenths)\b/i.exec(t); if (pw) d = FW[pw[1].toLowerCase()]; }
+    if (kind !== 'check' && (d < 2 || d > 12)) return null;
+    if ((kind === 'name' || kind === 'parts') && !cp && !af) return null;   // the card's picture is the only source for what is shaded
+    if (n > d) return null;
+    // the shape: the card's words first ("Circle" as a verb does not count), then its picture
+    const tw = t.replace(/(^|[.!?:★]\s*)circle\b/gi, '$1').replace(/\bcircle (yes|no|true|false|it|the|all|a|one|which|your|equal|not)\b/gi, '');
+    const said = (/\bcircles?\b|pizza|cake|\bpie\b/i.test(tw) && 'circle') || (/\bsquare\b/i.test(tw) && 'square') || (/\brectangle\b|sandwich|chocolate/i.test(tw) && 'rectangle') || (/\btriangle\b/i.test(tw) && 'triangle') || (/\bbar\b|\bstrip\b/i.test(tw) && 'bar') || '';
+    const sw = said || (cp && cp.shape) || '';
+    const shp = !sw ? '' : sw === 'triangle' && d !== 2 && d !== 4 ? 'bar' : sw, go = cp && cp.rows > 1 && cp.d === d && (!said || said === cp.shape) ? { cols: cp.cols, rows: cp.rows } : {};
+    const word = shp ? { circle: 'circle', square: 'square', rectangle: 'rectangle', triangle: 'triangle', bar: 'strip' }[shp] : '';
+    const paper = word ? `a paper ${word}` : 'a paper copy of the shape', canFold = shp && shp !== 'circle' ? [2, 4, 8].includes(d) : [2, 4, 8].includes(d) && shp === 'circle';
+    const pic = o => shp ? () => fracPic(shp, d, n, Object.assign({}, go, o)) : undefined;
+    const verb = /colou?r/i.test(t) && !/shad/i.test(t) ? 'Color' : 'Shade', vl = verb.toLowerCase();
+    const one = { 2: 'half', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 8: 'eighth', 10: 'tenth' };
+    const make = [], see = [];
+    const foldTo = dd => canFold || !word ? `Fold ${paper} ${dd === 2 ? 'in half' : `into ${dd} equal parts`}. Match the edges.` : `Use ${paper} marked in ${dd} equal parts.`;
+    if (kind === 'check') {
+      make.push({ text: 'Cut out the parts from a paper copy. Put one part on top of another. Do they match?', pic: () => eqPic() });
+      const fr2 = /half|halves|third|fourth|quarter|fifth|sixth|eighth|tenth|\d\/\d/i.test(t);
+      if (/\barea\b/i.test(t)) see.push({ text: 'Count the small squares in each part. Equal parts have the same number of squares.' });
+      else if (!/\b(not|un)equal\b|equal or/i.test(t) && tf && tf[1] >= 2 && tf[1] <= 12 && tf[0] >= 1 && tf[0] <= tf[1] && (tf[0] > 1 || one[tf[1]])) { const [tn, td] = tf, nm = tn === 1 ? `1 ${one[td]}` : `${tn} ${FNAME(td)}`, sh = shp && !(shp === 'triangle' && td !== 2 && td !== 4) ? shp : 'bar';
+        see.push({ text: `${nm} looks like this: ${td} equal parts, ${tn} shaded. Does the shape on the card match?`, pic: () => fracPic(sh, td, tn, { nums: true, ticks: true }) }); }
+      else see.push({ text: `Number the parts. Are they all the same size?${fr2 ? ' A fraction needs equal parts.' : ''}` });
+    } else if (kind === 'split') {
+      make.push({ text: foldTo(d), pic: shp ? () => fracPic(shp, d, 0, Object.assign({ fold: true }, go)) : undefined });
+      see.push({ text: `Draw a line on ${d === 2 ? 'the fold' : 'each fold'}. Check: ${d} equal parts.`, pic: shp ? () => fracPic(shp, d, 0, Object.assign({ nums: true }, go)) : undefined });
+      if (n && /shad|colou?r/i.test(t)) see.push({ text: `${verb} ${n} of the ${d} parts.`, pic: pic({}) });
+    } else if (kind === 'shade') {
+      if (!n) return null;
+      make.push({ text: `${canFold || !word ? `Fold ${paper} into ${d} equal parts.` : `Use ${paper} marked in ${d} equal parts.`} ${verb} ${n}.`, pic: pic({ fold: canFold }) });
+      see.push({ text: `${d} equal parts are ${FNAME(d)}. ${verb} ${n} of them${n > 1 ? `, counting 1 to ${n}` : ''}.`, pic: pic({ nums: true, ticks: true }) });
+    } else if (kind === 'whole') {
+      make.push({ text: `${canFold || !word ? `Fold ${paper} into equal parts.` : `Use ${paper} marked in equal parts.`} ${verb} every part.`, pic: shp ? () => fracPic(shp, d, d, Object.assign({ fold: canFold }, go)) : undefined });
+      if (n && n < d) see.push({ text: `Count the parts that are not ${vl === 'color' ? 'colored' : 'shaded'}. ${verb} them to make 1 whole.`, pic: shp ? () => fracPic(shp, d, n, Object.assign({ rings: true, extra: d - n }, go)) : undefined });
+      else see.push({ text: `All the parts ${vl === 'color' ? 'colored' : 'shaded'} is 1 whole.`, pic: shp ? () => fracPic(shp, d, d, Object.assign({ rings: true }, go)) : undefined });
+    } else {   // name the fraction, or count the parts: the numbers are the answer, so no step or picture says them
+      const notSh = /not shaded|unshaded|not colou?red/i.test(t);
+      make.push({ text: `${canFold ? `Fold ${paper} into equal parts, like the card.` : `Use fraction pieces to build the shape on the card.`}${kind === 'name' ? ` ${verb} the same parts.` : ''}`, pic: pic({ fold: canFold, rings: false }) });
+      see.push({ text: 'Count the equal parts. Write a number in each ring as you count.', pic: pic({ rings: true }) });
+      if (kind === 'name') { const chk = notSh ? 'Put a check on each part that is NOT shaded. Count the checks.' : 'Put a check on each shaded part. Count the checks.';
+        if (young) see.push({ text: chk });
+        else if (big) { see.push({ text: chk }); see.push({ text: `Top number (numerator): the ${notSh ? 'parts not shaded' : 'shaded parts'}. Bottom number (denominator): all the equal parts.` }); }
+        else see.push({ text: `${chk} ${notSh ? 'Parts not shaded' : 'Shaded parts'} go on top, all the equal parts below.` }); }
+    }
+    if (ctx.mode === 'quick') return { type: 'fraction-of-shape', make: [], see: see.slice(-1) };
+    return { type: 'fraction-of-shape', make, see };
+  } });
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text
   function words(el) {
     const c = el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .cpa-chips, .answer, .kd, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove());
+    c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (n && d) f.textContent = ` ${n.textContent.trim()}/${d.textContent.trim()} `; });   // 3/8, not 38
     c.querySelectorAll('div, p, br, li, .jbox').forEach(x => x.after(' '));
     return c.textContent.replace(/\s+/g, ' ').trim();
   }
   const nb = t => t.replace(/(\d) (?=[a-z])/g, '$1\u00a0').replace(/([ \u00a0])(to|from|the|back) (?=\d)/g, '$1$2\u00a0').replace(/(\d)\s(?=\d+\.$)/, '$1\u00a0');
   function forProblem(el, ctx) {
     const t = words(el);
-    for (const tp of T) { try { const r = tp.match(t, ctx || {}); if (r) { r.make.concat(r.see).forEach(x => { x.text = nb(x.text); }); return r; } } catch (e) { console.warn('cpa type', tp.id, e); } }
+    ctx = Object.assign({}, ctx || {}, { el });
+    for (const tp of T) { try { const r = tp.match(t, ctx); if (r) { r.make.concat(r.see).forEach(x => { x.text = nb(x.text); }); return r; } } catch (e) { console.warn('cpa type', tp.id, e); } }
     return null;
   }
   window.AwsajCPATypes = { forProblem, words, ids: T.map(x => x.id) };
