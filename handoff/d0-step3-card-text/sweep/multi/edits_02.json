@@ -1,0 +1,1309 @@
+[
+ {
+  "mid": 192,
+  "slide": 14,
+  "set": {
+   "visual": [
+    "Point to the long red hand on the clock.",
+    "Count the big marks in 5s from the top to the red hand.",
+    "Point to the short blue hand.",
+    "Say the hour it has just gone past."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This clock has no numbers, so the student counts the marks in 5s instead."
+ },
+ {
+  "mid": 192,
+  "slide": 16,
+  "set": {
+   "visual": [
+    "Point to the long red hand on the clock.",
+    "Count the big marks in 5s from the top to the red hand.",
+    "Point to the short blue hand.",
+    "Say the hour it has just gone past."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This clock has no numbers, so the student counts the marks in 5s instead."
+ },
+ {
+  "mid": 193,
+  "slide": 17,
+  "set": {
+   "visual": [
+    "Point to the long red hand on the clock.",
+    "Count the big marks in 5s from the top to the red hand.",
+    "Point to the short blue hand.",
+    "Say the hour it has just gone past."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The exit clock has no numbers, so the student counts the marks in 5s instead."
+ },
+ {
+  "mid": 197,
+  "slide": 11,
+  "set": {
+   "visual": [
+    "Point to each 10 in the bar.",
+    "Count in 10s as you touch each one.",
+    "Say the number for the whole bar."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide shows a bar model, not a number line with jumps."
+ },
+ {
+  "mid": 201,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 10 cubes.",
+    "Break each tower into 2 towers of 5.",
+    "Count the towers of 5."
+   ],
+   "visual": [
+    "Draw 3 rows of 10 dots.",
+    "Split each row into 2 groups of 5.",
+    "Count the groups of 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "This slide has no dots and asks how many 5s make 30, so the steps start from 3 tens."
+ },
+ {
+  "mid": 202,
+  "slide": 14,
+  "set": {
+   "concrete": [
+    "Make 4 towers of 5 cubes, one for each jump.",
+    "Count the towers in 5s."
+   ],
+   "visual": [
+    "Point to each +5 jump on the slide line.",
+    "Count the jumps.",
+    "Count in 5s as you touch each jump."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 4 jumps of 5, so the student points to them."
+ },
+ {
+  "mid": 202,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Make 4 towers of 5 cubes, one for each jump.",
+    "Count the towers in 5s."
+   ],
+   "visual": [
+    "Point to each +5 jump on the slide line.",
+    "Count the jumps.",
+    "Count in 5s as you touch each jump."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 4 jumps of 5, so the student points to them."
+ },
+ {
+  "mid": 203,
+  "slide": 13,
+  "set": {
+   "visual": [
+    "Point to each row of 5 stars.",
+    "Count in 5s as you touch each row."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide shows 2 rows of stars, not circles of blue dots."
+ },
+ {
+  "mid": 203,
+  "slide": 17,
+  "set": {
+   "visual": [
+    "Point to each row of 5 stars.",
+    "Count in 5s as you touch each row."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide shows 2 rows of stars, not circles of blue dots."
+ },
+ {
+  "mid": 206,
+  "slide": 20,
+  "set": {
+   "concrete": [
+    "Make 6 towers of 5 cubes.",
+    "Put one tower under each box on the track.",
+    "Count the towers in 5s."
+   ],
+   "visual": [
+    "Point to each box on the track.",
+    "Count in 5s as you touch each box.",
+    "Say the number for each empty box."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide shows a number track, not 5 dh coins."
+ },
+ {
+  "mid": 207,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Make a row of 7 cubes. Each cube stands for 5.",
+    "Make a row of 8 cubes under it.",
+    "Find the longer row."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "7 and 8 towers of 5 is 75 cubes, far too many loose pieces."
+ },
+ {
+  "mid": 207,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Make a row of 7 cubes. Each cube stands for 5.",
+    "Make a row of 8 cubes under it.",
+    "Find the longer row."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "7 and 8 towers of 5 is 75 cubes, far too many loose pieces."
+ },
+ {
+  "mid": 208,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Put out 9 cubes. Each cube stands for 5.",
+    "Touch each cube and count in 5s.",
+    "Put out 1 cube for each 5 as you count to 40.",
+    "Count those cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "9 towers of 5 is 45 cubes, too many loose pieces."
+ },
+ {
+  "mid": 208,
+  "slide": 25,
+  "set": {
+   "concrete": [
+    "Put out 9 cubes. Each cube stands for 5.",
+    "Touch each cube and count in 5s.",
+    "Put out 1 cube for each 5 as you count to 40.",
+    "Count those cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "9 towers of 5 is 45 cubes, too many loose pieces."
+ },
+ {
+  "mid": 209,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Build 64 with 6 rods and 4 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 2 rods and 8 cubes.",
+    "Count the tens and ones left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 209,
+  "slide": 23,
+  "set": {
+   "concrete": [
+    "Build 64 with 6 rods and 4 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 2 rods and 8 cubes.",
+    "Count the tens and ones left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 210,
+  "slide": 4,
+  "set": {
+   "concrete": [
+    "Put 2 rods under Tens on a Tens and Ones mat.",
+    "Put 6 cubes under Ones.",
+    "Count the rods in 10s.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 210,
+  "slide": 5,
+  "set": {
+   "concrete": [
+    "Put 2 rods under Tens on a Tens and Ones mat.",
+    "Put 6 cubes under Ones.",
+    "Count the rods in 10s.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 210,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Put 2 rods under Tens on a Tens and Ones mat.",
+    "Put 6 cubes under Ones.",
+    "Count the rods in 10s.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to the 2 rods in the Tens column.",
+    "Count the rods in 10s.",
+    "Point to the 6 cubes in the Ones column.",
+    "Count on the cubes."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "This slide already shows the rods and cubes, so the student points instead of sketching."
+ },
+ {
+  "mid": 211,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Put 3 rods under Tens on a Tens and Ones mat.",
+    "Put 2 cubes under Ones.",
+    "Count the rods in 10s.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 211,
+  "slide": 28,
+  "set": {
+   "concrete": [
+    "Put 3 rods under Tens on a Tens and Ones mat.",
+    "Put 2 cubes under Ones.",
+    "Count the rods in 10s.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 220,
+  "slide": 4,
+  "set": {
+   "concrete": [
+    "Build the slide picture with rods and cubes.",
+    "Count the rods.",
+    "Count the cubes.",
+    "Say how many tens and how many ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 220,
+  "slide": 5,
+  "set": {
+   "concrete": [
+    "Build the slide picture with rods and cubes.",
+    "Count the rods.",
+    "Count the cubes.",
+    "Say how many tens and how many ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 220,
+  "slide": 7,
+  "set": {
+   "concrete": [
+    "Build the slide picture with rods and cubes.",
+    "Count the rods.",
+    "Count the cubes.",
+    "Say how many tens and how many ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 221,
+  "slide": 10,
+  "set": {
+   "concrete": [
+    "Build the slide picture with rods and cubes.",
+    "Count the rods in 10s.",
+    "Count the cubes.",
+    "Say how many tens and how many ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 221,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Build the slide picture with rods and cubes.",
+    "Count the rods in 10s.",
+    "Count the cubes.",
+    "Say how many tens and how many ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 222,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Build 44 with 4 rods and 4 cubes.",
+    "Count the rods in 10s.",
+    "Count the cubes.",
+    "Say the tens part and the ones part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 222,
+  "slide": 26,
+  "set": {
+   "concrete": [
+    "Build 44 with 4 rods and 4 cubes.",
+    "Count the rods in 10s.",
+    "Count the cubes.",
+    "Say the tens part and the ones part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 224,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Put a ten rod on each full row of 10.",
+    "Put a cube on each cube in the short row.",
+    "Count the rods in 10s.",
+    "Count on the single cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Making sticks of 10 used 48 loose cubes, too many pieces."
+ },
+ {
+  "mid": 224,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Put a ten rod on each full row of 10.",
+    "Put a cube on each cube in the short row.",
+    "Count the rods in 10s.",
+    "Count on the single cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Making sticks of 10 used 48 loose cubes, too many pieces."
+ },
+ {
+  "mid": 226,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Build 271 with flats, rods and cubes.",
+    "Add 5 rods.",
+    "Exchange 10 rods for 1 flat.",
+    "Look at which digits changed."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 226,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Build 271 with flats, rods and cubes.",
+    "Add 5 rods.",
+    "Exchange 10 rods for 1 flat.",
+    "Look at which digits changed."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 229,
+  "slide": 26,
+  "set": {
+   "concrete": [
+    "Build 234: 2 flats, 3 rods, 4 cubes.",
+    "Add 5 rods one at a time, counting on in 10s.",
+    "Add 7 cubes one at a time.",
+    "Read the number you made."
+   ],
+   "visual": [
+    "Point to 234 on the line.",
+    "Follow the +50 jump. Count on in 10s.",
+    "Follow the +7 jump. Count on in 1s.",
+    "Write the number in each box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "On the question slide the steps gave away 284, the answer for the first box."
+ },
+ {
+  "mid": 231,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Build 742: 7 flats, 4 rods, 2 cubes.",
+    "Add 3 rods and read the new number.",
+    "Take the 3 rods off again.",
+    "Take away 2 rods and read the new number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 6 lines; 4 is the most."
+ },
+ {
+  "mid": 231,
+  "slide": 23,
+  "set": {
+   "concrete": [
+    "Build 742: 7 flats, 4 rods, 2 cubes.",
+    "Add 3 rods and read the new number.",
+    "Take the 3 rods off again.",
+    "Take away 2 rods and read the new number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 6 lines; 4 is the most."
+ },
+ {
+  "mid": 232,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Build 645 with place value counters.",
+    "Count the one counters you take away to make 641.",
+    "Build 143 with place value counters.",
+    "Count the one counters you add to make 148."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 6 lines; 4 is the most."
+ },
+ {
+  "mid": 232,
+  "slide": 25,
+  "set": {
+   "concrete": [
+    "Build 645 with place value counters.",
+    "Count the one counters you take away to make 641.",
+    "Build 143 with place value counters.",
+    "Count the one counters you add to make 148."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 6 lines; 4 is the most."
+ },
+ {
+  "mid": 234,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Build the start number with rods and cubes.",
+    "Take away 1 rod for each big jump.",
+    "Take away 1 cube for each small jump.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 234,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Build the start number with rods and cubes.",
+    "Take away 1 rod for each big jump.",
+    "Take away 1 cube for each small jump.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 236,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Lay a 20 mm strip and a 10 cm strip end to end on a ruler.",
+    "Read the total in cm.",
+    "Lay 1 m 80 cm and 20 cm of string end to end.",
+    "Measure the total length."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 236,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Lay a 20 mm strip and a 10 cm strip end to end on a ruler.",
+    "Read the total in cm.",
+    "Lay 1 m 80 cm and 20 cm of string end to end.",
+    "Measure the total length."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 238,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Put 6 counters in a ten frame.",
+    "Count the counters you add to make 7.",
+    "Put out 8 rods.",
+    "Count the rods you add to make 12."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 238,
+  "slide": 26,
+  "set": {
+   "concrete": [
+    "Put 6 counters in a ten frame.",
+    "Count the counters you add to make 7.",
+    "Put out 8 rods.",
+    "Count the rods you add to make 12."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 241,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Count the cubes you add to 2 cubes to make 5.",
+    "Count 5 rods and 3 rods together.",
+    "Count the flats you add to 3 flats to make 9."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 8 lines; 4 is the most."
+ },
+ {
+  "mid": 241,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Count the cubes you add to 2 cubes to make 5.",
+    "Count 5 rods and 3 rods together.",
+    "Count the flats you add to 3 flats to make 9."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 8 lines; 4 is the most."
+ },
+ {
+  "mid": 244,
+  "slide": 13,
+  "set": {
+   "visual": [
+    "Point to the angle and its orange arc.",
+    "Draw a square corner at the point of the angle.",
+    "Smaller than the square corner is acute. Bigger is obtuse."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "On the question slide the last step named only acute, which hints at the answer."
+ },
+ {
+  "mid": 244,
+  "slide": 16,
+  "set": {
+   "visual": [
+    "Point to the angle and its orange arc.",
+    "Draw a square corner at the point of the angle.",
+    "Smaller than the square corner is acute. Bigger is obtuse."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "On the question slide the last step named only acute, which hints at the answer."
+ },
+ {
+  "mid": 245,
+  "slide": 19,
+  "set": {
+   "visual": [
+    "Point to the angle and its orange arc.",
+    "Draw a square corner at the point of the angle.",
+    "Smaller than the square corner is acute. Bigger is obtuse."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "On the question slide the last step named only obtuse, which hints at the answer."
+ },
+ {
+  "mid": 249,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Count Noor's play coins, biggest first.",
+    "Add 1 dh coins up to the next ten.",
+    "Add 10 dh coins up to 100.",
+    "Count the coins you added."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 249,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Count Noor's play coins, biggest first.",
+    "Add 1 dh coins up to the next ten.",
+    "Add 10 dh coins up to 100.",
+    "Count the coins you added."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 251,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Lay out 6 play 50 dh coins in a row.",
+    "Touch each coin and count on in 50s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete step had only 1 line; 2 is the least."
+ },
+ {
+  "mid": 251,
+  "slide": 27,
+  "set": {
+   "concrete": [
+    "Lay out 6 play 50 dh coins in a row.",
+    "Touch each coin and count on in 50s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete step had only 1 line; 2 is the least."
+ },
+ {
+  "mid": 252,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Build 900 with 9 flats.",
+    "Exchange 1 flat for 10 rods each time you need rods.",
+    "Take away 5 rods for each jump back.",
+    "Say each number as you take away."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "One exchange gives only 2 jumps back; the student needs to exchange again to reach 600."
+ },
+ {
+  "mid": 252,
+  "slide": 26,
+  "set": {
+   "concrete": [
+    "Build 900 with 9 flats.",
+    "Exchange 1 flat for 10 rods each time you need rods.",
+    "Take away 5 rods for each jump back.",
+    "Say each number as you take away."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "One exchange gives only 2 jumps back; the student needs to exchange again to reach 600."
+ },
+ {
+  "mid": 253,
+  "slide": 25,
+  "set": {
+   "concrete": [
+    "Put a counter on 200 on your desk number line, 200 to 700.",
+    "Move the counter in jumps of 50 to each arrow.",
+    "Say the number at each arrow."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "No floor number line on a You Do slide."
+ },
+ {
+  "mid": 257,
+  "slide": 10,
+  "set": {
+   "visual": [
+    "Point to the 4 rows in the Tens and Ones chart on the slide.",
+    "Draw 1 ten stick at a time in each row.",
+    "Draw 1 ones dot at a time in each row.",
+    "Read 1 row."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the Tens and Ones chart with 4 rows."
+ },
+ {
+  "mid": 259,
+  "slide": 20,
+  "set": {
+   "visual": [
+    "Point to each circled group of 3 red dots.",
+    "Count the groups."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Here the dots are red too, so pointing to red circles was not clear."
+ },
+ {
+  "mid": 260,
+  "slide": 10,
+  "set": {
+   "visual": [
+    "Point to the 18 blue dots on the slide.",
+    "Circle groups of 3 dots.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 18 dots, so the student circles them, not draws them."
+ },
+ {
+  "mid": 262,
+  "slide": 12,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 30 in jumps of 3.",
+    "Count the jumps to 15, 27 and 30."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The first visual line was not a sentence."
+ },
+ {
+  "mid": 262,
+  "slide": 19,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 30 in jumps of 3.",
+    "Count the jumps to 15, 27 and 30."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The first visual line was not a sentence."
+ },
+ {
+  "mid": 263,
+  "slide": 11,
+  "set": {
+   "visual": [
+    "Point to the jump of 4 from 20 back to 16.",
+    "Draw more jumps of 4 back to 0.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 0 to 20 line in 4s with the first jump."
+ },
+ {
+  "mid": 266,
+  "slide": 9,
+  "set": {
+   "visual": [
+    "Point to the 6 red dots in the first ten frame.",
+    "Point to the 6 yellow dots after them.",
+    "Count all the dots."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 6 red and 6 yellow dots, so the student points to them."
+ },
+ {
+  "mid": 267,
+  "slide": 8,
+  "set": {
+   "concrete": [
+    "Put 8 counters in a ten frame.",
+    "Share them into 2 cups, 1 at a time.",
+    "Count the counters in 1 cup."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ],
+   "visual": [
+    "Point to the 8 red dots in the ten frame.",
+    "Point to the 2 rows of dots under the arrow.",
+    "Count the dots in 1 row."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "This slide halves 8, so the steps start from 8, and the slide already shows the 2 rows."
+ },
+ {
+  "mid": 268,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Build a cube tower for each row: 6, 7, 5 and 2.",
+    "Count all the cubes.",
+    "Stand the yellow tower by the red tower.",
+    "Count the extra yellow cubes."
+   ],
+   "visual": [
+    "Count the circles in each row.",
+    "Write the number at the end of each row.",
+    "Add the 4 numbers.",
+    "Circle the extra circles in the yellow row."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "The concrete steps had 5 lines, and every circle on the graph is yellow."
+ },
+ {
+  "mid": 268,
+  "slide": 20,
+  "set": {
+   "concrete": [
+    "Build a cube tower for each row: 6, 7, 5 and 2.",
+    "Count all the cubes.",
+    "Stand the yellow tower by the red tower.",
+    "Count the extra yellow cubes."
+   ],
+   "visual": [
+    "Count the circles in each row.",
+    "Write the number at the end of each row.",
+    "Add the 4 numbers.",
+    "Circle the extra circles in the yellow row."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "The concrete steps had 5 lines, and every circle on the graph is yellow."
+ },
+ {
+  "mid": 269,
+  "slide": 10,
+  "set": {
+   "visual": [
+    "Point to the water line at 350 mL on the slide jug.",
+    "Count up in 100s from 350 to 950.",
+    "Add 50 more to reach 1 L.",
+    "Add up what you counted."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the jug scale with the water at 350 mL."
+ },
+ {
+  "mid": 272,
+  "slide": 7,
+  "set": {
+   "concrete": [
+    "Color 1 half of a paper strip folded in 2.",
+    "Lay a same-length strip folded in 4 under it.",
+    "Color the fourths strip up to the same length.",
+    "Count the fourths you colored."
+   ],
+   "visual": [
+    "Point to the shaded half on the top bar.",
+    "Point to the 2 shaded fourths on the bottom bar.",
+    "Trace a line down where the half ends.",
+    "Check that both shaded parts end at the line."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Both bars are already shaded on this slide, and the concrete steps had 6 lines."
+ },
+ {
+  "mid": 272,
+  "slide": 10,
+  "set": {
+   "concrete": [
+    "Color 1 half of a paper strip folded in 2.",
+    "Lay a same-length strip folded in 4 under it.",
+    "Color the fourths strip up to the same length.",
+    "Count the fourths you colored."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 6 lines; 4 is the most."
+ },
+ {
+  "mid": 272,
+  "slide": 14,
+  "set": {
+   "concrete": [
+    "Color 1 half of a paper strip folded in 2.",
+    "Lay a same-length strip folded in 4 under it.",
+    "Color the fourths strip up to the same length.",
+    "Count the fourths you colored."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 6 lines; 4 is the most."
+ },
+ {
+  "mid": 272,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Color 1 half of a paper strip folded in 2.",
+    "Lay a same-length strip folded in 4 under it.",
+    "Color the fourths strip up to the same length.",
+    "Count the fourths you colored."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 6 lines; 4 is the most."
+ },
+ {
+  "mid": 273,
+  "slide": 15,
+  "set": {
+   "concrete": [
+    "Color 1 third of a paper strip folded in 3.",
+    "Lay a same-length strip folded in 6 under it.",
+    "Color the sixths strip up to the same length.",
+    "Count the sixths you colored."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 273,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Color 1 third of a paper strip folded in 3.",
+    "Lay a same-length strip folded in 6 under it.",
+    "Color the sixths strip up to the same length.",
+    "Count the sixths you colored."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 273,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Color 1 third of a paper strip folded in 3.",
+    "Lay a same-length strip folded in 6 under it.",
+    "Color the sixths strip up to the same length.",
+    "Count the sixths you colored."
+   ],
+   "visual": [
+    "Point to the shaded third on the top bar.",
+    "Point to the 2 shaded sixths on the bottom bar.",
+    "Lay a ruler down from the end of the shaded third.",
+    "Check if both shaded parts end at the ruler."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Both bars are already shaded on this slide, and the concrete steps had 5 lines."
+ },
+ {
+  "mid": 274,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Lay a strip folded in 3 above a same-length strip folded in 6.",
+    "Line up the 0 ends.",
+    "Find the fold under 1 third.",
+    "Count the sixths to it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 274,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Lay a strip folded in 3 above a same-length strip folded in 6.",
+    "Line up the 0 ends.",
+    "Find the fold under 1 third.",
+    "Count the sixths to it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 275,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Lay 5 rods in a row. Each rod is 1 cm, or 10 mm.",
+    "Count the rods in 10s.",
+    "Add 3 single cubes.",
+    "Count on 3."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 275,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Lay 5 rods in a row. Each rod is 1 cm, or 10 mm.",
+    "Count the rods in 10s.",
+    "Add 3 single cubes.",
+    "Count on 3."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines; 4 is the most."
+ },
+ {
+  "mid": 277,
+  "slide": 23,
+  "set": {
+   "visual": [
+    "Draw a bar for 1,000 g.",
+    "Split it into 4 equal parts.",
+    "Write the grams for each part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide has no 1,000 g bar, so the student draws one."
+ },
+ {
+  "mid": 279,
+  "slide": 21,
+  "set": {
+   "visual": [
+    "Point to the 1,000 g bar.",
+    "Point to the 400 g part.",
+    "Count on in 100s from 400 to 1,000."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 1,000 g bar with 400 shaded."
+ }
+]

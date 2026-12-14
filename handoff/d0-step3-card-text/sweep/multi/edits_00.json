@@ -1,0 +1,863 @@
+[
+ {
+  "mid": 14,
+  "slide": 4,
+  "set": {
+   "concrete": [
+    "Put out 4 plates, 1 for each group on the slide.",
+    "Put a counter on a plate for each dot in its group.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to the 4 groups of blue dots.",
+    "Touch each dot in 1 group and count.",
+    "Check that each group has the same number."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "The card used either/or steps; this slide shows 4 groups of blue dots, so point to them."
+ },
+ {
+  "mid": 14,
+  "slide": 5,
+  "set": {
+   "concrete": [
+    "Put out 4 plates, 1 for each group on the slide.",
+    "Put a counter on a plate for each dot in its group.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to the 4 groups of blue dots.",
+    "Touch each dot in 1 group and count.",
+    "Check that each group has the same number."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "The card used either/or steps; this slide shows 4 groups of blue dots, so point to them."
+ },
+ {
+  "mid": 14,
+  "slide": 21,
+  "set": {
+   "concrete": [
+    "Put out 1 plate for each 3 in the addition.",
+    "Put 3 counters on each plate.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Draw a circle for each 3 in the addition.",
+    "Draw 3 dots in each circle.",
+    "Count the circles.",
+    "Count the dots in 1 circle."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "This slide has no picture, only 3 + 3 + 3 + 3 = 12, so the student draws the groups."
+ },
+ {
+  "mid": 15,
+  "slide": 4,
+  "set": {
+   "concrete": [
+    "Put out 3 plates, 1 for each 5 in 5 + 5 + 5.",
+    "Put 5 counters on each plate.",
+    "Count all the counters in 5s."
+   ],
+   "visual": [
+    "Draw a circle for each 5 in 5 + 5 + 5.",
+    "Draw 5 dots in each circle.",
+    "Count the dots in 5s."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "The 5 + 5 + 5 question has no picture, so the student draws 3 groups of 5."
+ },
+ {
+  "mid": 15,
+  "slide": 5,
+  "set": {
+   "concrete": [
+    "Put out 3 plates, 1 for each 5 in 5 + 5 + 5.",
+    "Put 5 counters on each plate.",
+    "Count all the counters in 5s."
+   ],
+   "visual": [
+    "Draw a circle for each 5 in 5 + 5 + 5.",
+    "Draw 5 dots in each circle.",
+    "Count the dots in 5s."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "The 5 + 5 + 5 question has no picture, so the student draws 3 groups of 5."
+ },
+ {
+  "mid": 15,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Put out 3 plates.",
+    "Put 6 counters on each plate.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Draw 3 circles with 6 dots in each.",
+    "Write 6 under each circle.",
+    "Point to the groups of yellow dots in question 2.",
+    "Count the dots in each group."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "The exit slide asks for 3 groups of 6 and shows 3 groups of 5 yellow dots."
+ },
+ {
+  "mid": 25,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Put 3 red counters on a ten frame. They are the dates left.",
+    "Fill the empty squares with yellow counters.",
+    "Count the yellow counters."
+   ],
+   "visual": [
+    "Point to the 3 red counters on the ten frame.",
+    "Point to each empty square. Each is a date Ali ate.",
+    "Count the empty squares."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "This slide is only 10 dates with 3 left; the 4 bond belongs to the exit slide."
+ },
+ {
+  "mid": 26,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Lay out 10 ten rods: 100.",
+    "Move 5 rods to one side: 50.",
+    "Count the other rods in 10s."
+   ],
+   "visual": [
+    "Draw 10 sticks. Each stick is 10.",
+    "Circle 5 sticks: 50.",
+    "Count the sticks that are not circled in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math",
+   "tool"
+  ],
+  "why": "This slide has no hundred square, and the old steps said 50 and 50 on a question slide."
+ },
+ {
+  "mid": 27,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Build 30 + 7: 3 rods and 7 cubes. Count.",
+    "Build 100 with 10 rods.",
+    "Take 3 rods away for 30.",
+    "Count the rods left in 10s."
+   ],
+   "visual": [
+    "Draw 10 sticks for 100.",
+    "Circle 3 sticks for 30.",
+    "Count the sticks that are not circled in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The old steps showed 30 + 70 = 100, the hidden answer, on a question slide."
+ },
+ {
+  "mid": 28,
+  "slide": 23,
+  "set": {
+   "concrete": [
+    "Build each pair with rods: 3 and 7, 6 and 4, 2 and 9.",
+    "Count the rods in each pair.",
+    "Find the pair that does not make 10 rods."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Draw sticks for each pair: 3 and 7, 6 and 4, 2 and 9.",
+    "Count the sticks in each pair.",
+    "Circle the pair that does not make 10 sticks."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The old steps said 11 and circled 20 + 90, the answer, on a question slide."
+ },
+ {
+  "mid": 29,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Make 50 dh with 5 coins of 10 dh.",
+    "Take away 2 coins for the juice.",
+    "Count what is left in 10s."
+   ],
+   "visual": [
+    "Draw 5 coins of 10 dh.",
+    "Cross out 2 coins for the juice.",
+    "Count the coins left in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The old steps said 30 dh, the answer, on a question slide."
+ },
+ {
+  "mid": 31,
+  "slide": 20,
+  "set": {
+   "concrete": [
+    "Put out play coins like the slide: 25, 10, 5, 5 and 1 dh.",
+    "Start with the 25 dh coin.",
+    "Add coins and count on until you make 35 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      25,
+      10,
+      5,
+      5,
+      1
+     ],
+     "price": "35 dh"
+    }
+   ],
+   "visual": [
+    "Point to each coin and say its value.",
+    "Touch the 25 dh coin first.",
+    "Touch more coins and count on. Stop at 35."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "The old steps gave 25 + 10 on the exit slide, whose coins are 25, 10, 5, 5 and 1 dh."
+ },
+ {
+  "mid": 32,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Make cube trains of 9, 4 and 12.",
+    "Line up the ends.",
+    "Put them in order from shortest to longest."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The old step gave the order 4, 9, 12 on a question slide."
+ },
+ {
+  "mid": 33,
+  "slide": 18,
+  "set": {
+   "concrete": [
+    "Hold up a pencil: about 15 cm.",
+    "Lay 2 meter sticks end to end: 2 m.",
+    "Put the pencil next to the meter sticks."
+   ],
+   "visual": [
+    "Draw a bar for the pencil: 15 cm.",
+    "Draw a bar for the tree: 2 m is 200 cm.",
+    "Compare the 2 bars."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The old step said 2 m is much longer, the answer, on a question slide."
+ },
+ {
+  "mid": 59,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Put out a QR 5 bill, a QR 1 bill, a 10 dh coin and a 5 dh coin.",
+    "Sort them into 2 trays: QR bills and dh coins.",
+    "Count the QR tray.",
+    "Count the dh tray."
+   ],
+   "concrete_tool": [
+    {
+     "k": "money",
+     "bills": [
+      5,
+      1
+     ],
+     "coins": [
+      10,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the QR bills. Count the riyals.",
+    "Point to the dh coins. Count the dirhams."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the money, so point to it; the tray holds this slide's pieces."
+ },
+ {
+  "mid": 59,
+  "slide": 14,
+  "set": {
+   "concrete": [
+    "Put out 2 QR 10 bills, a 50 dh coin and a 1 dh coin.",
+    "Sort them into 2 trays: QR bills and dh coins.",
+    "Count the QR tray in 10s.",
+    "Count the dh tray."
+   ],
+   "concrete_tool": [
+    {
+     "k": "money",
+     "bills": [
+      10,
+      10
+     ],
+     "coins": [
+      50,
+      1
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the QR bills. Count the riyals.",
+    "Point to the dh coins. Count the dirhams."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the money, so point to it; the tray holds this slide's pieces."
+ },
+ {
+  "mid": 59,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Put out 2 QR 10 bills, a 50 dh coin and a 1 dh coin.",
+    "Sort them into 2 trays: QR bills and dh coins.",
+    "Count the QR tray in 10s.",
+    "Count the dh tray."
+   ],
+   "concrete_tool": [
+    {
+     "k": "money",
+     "bills": [
+      10,
+      10
+     ],
+     "coins": [
+      50,
+      1
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the QR bills. Count the riyals.",
+    "Point to the dh coins. Count the dirhams."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the money, so point to it; the tray holds this slide's pieces."
+ },
+ {
+  "mid": 59,
+  "slide": 20,
+  "set": {
+   "concrete": [
+    "Put out a QR 5 bill, 2 QR 1 bills and a 25 dh, a 10 dh and a 1 dh coin.",
+    "Sort them into 2 trays: QR bills and dh coins.",
+    "Count the QR tray.",
+    "Count the dh tray."
+   ],
+   "concrete_tool": [
+    {
+     "k": "money",
+     "bills": [
+      5,
+      1,
+      1
+     ],
+     "coins": [
+      25,
+      10,
+      1
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the QR bills. Count the riyals.",
+    "Point to the dh coins. Count the dirhams."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the money, so point to it; the tray holds this slide's pieces."
+ },
+ {
+  "mid": 60,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Count out 1 straw for each yellow ball on the slide.",
+    "Put a band on each 10 straws.",
+    "Count the bundles in 10s.",
+    "Count on the loose straws."
+   ],
+   "visual": [
+    "Circle groups of 10 yellow balls on the slide.",
+    "Count the groups in 10s.",
+    "Count on the balls left."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide shows yellow balls, not stars."
+ },
+ {
+  "mid": 72,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Put a sticky dot on each corner of a real cuboid.",
+    "Count the dots on the top.",
+    "Turn it over.",
+    "Count on the dots on the bottom."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines."
+ },
+ {
+  "mid": 72,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Put a sticky dot on each corner of a real cuboid.",
+    "Count the dots on the top.",
+    "Turn it over.",
+    "Count on the dots on the bottom."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines."
+ },
+ {
+  "mid": 73,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Put a counter on the start square of your printed grid.",
+    "Slide it right, 1 square at a time, to under the star.",
+    "Slide it up, 1 square at a time, to the star.",
+    "Count the squares in each move."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines."
+ },
+ {
+  "mid": 73,
+  "slide": 16,
+  "set": {
+   "concrete": [
+    "Put a counter on the start square of your printed grid.",
+    "Slide it right, 1 square at a time, to under the star.",
+    "Slide it up, 1 square at a time, to the star.",
+    "Count the squares in each move."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines."
+ },
+ {
+  "mid": 77,
+  "slide": 9,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on a clock face. Point it up.",
+    "Turn it clockwise 1 quarter at a time, 2 times.",
+    "Look where it points now.",
+    "Stand up and do the same turn with your body."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines and did not name the half turn."
+ },
+ {
+  "mid": 77,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on a clock face.",
+    "Point it the way the arrow in your book starts.",
+    "Turn it 1 quarter at a time, the way your book shows.",
+    "Look where it points now."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "The concrete steps had 5 lines and named a turn this book slide does not show."
+ },
+ {
+  "mid": 77,
+  "slide": 14,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on a clock face.",
+    "Point it the way the arrow in your book starts.",
+    "Turn it 1 quarter at a time, the way your book shows.",
+    "Look where it points now."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "The concrete steps had 5 lines and named a turn this book slide does not show."
+ },
+ {
+  "mid": 77,
+  "slide": 15,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on a clock face. Point it up.",
+    "Turn it clockwise 1 quarter at a time, 2 times. That is a half turn.",
+    "Find the arrow on the slide that points the same way.",
+    "Point it up again. Turn it 4 quarter turns."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise"
+    }
+   ],
+   "visual": [
+    "Point to arrow A. It points up, like the start.",
+    "Draw a circle with a line from the middle to the top.",
+    "Shade the half of the circle the arrow turns through.",
+    "Draw the line where the arrow stops."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "5 concrete lines, and the half turn tool showed the exit answer."
+ },
+ {
+  "mid": 81,
+  "slide": 21,
+  "set": {
+   "visual": [
+    "Draw a stick for each 10. Count in 10s as you draw.",
+    "Stop at 50.",
+    "Count the sticks."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide has no yellow rods, so the student draws the tens."
+ },
+ {
+  "mid": 84,
+  "slide": 21,
+  "set": {
+   "concrete": [
+    "Make a hexagon on a geoboard with a band.",
+    "Touch and count each side.",
+    "Make a different hexagon on a second geoboard.",
+    "Touch and count its sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual": [
+    "Join dots on the slide to draw a hexagon.",
+    "Make a check mark on each side as you count.",
+    "Join dots to draw a different hexagon. Count its sides."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "math"
+  ],
+  "why": "This slide has dots, not a grid, and the tool showed 2 hexagons, the answer."
+ },
+ {
+  "mid": 90,
+  "slide": 15,
+  "set": {
+   "concrete": [
+    "Put a printed 0 to 100 number line on your desk.",
+    "Put a counter on the 10 on each side of the slide arrow.",
+    "Put a red counter halfway between them.",
+    "Find the counter the arrow is closer to."
+   ],
+   "visual": [
+    "Point to the arrow on the slide.",
+    "Point to the 10 on each side of it.",
+    "Put a finger halfway between them.",
+    "Check which 10 the arrow is closer to."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "The concrete steps had 5 lines and there was no visual step."
+ },
+ {
+  "mid": 90,
+  "slide": 16,
+  "set": {
+   "concrete": [
+    "Put a printed 0 to 100 number line on your desk.",
+    "Put a counter on the 10 on each side of the slide arrow.",
+    "Put a red counter halfway between them.",
+    "Find the counter the arrow is closer to."
+   ],
+   "visual": [
+    "Point to the arrow on the slide.",
+    "Point to the 10 on each side of it.",
+    "Put a finger halfway between them.",
+    "Check which 10 the arrow is closer to."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "The concrete steps had 5 lines and there was no visual step."
+ },
+ {
+  "mid": 90,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Put a printed 0 to 100 number line on your desk.",
+    "Put a counter on the 10 on each side of the slide arrow.",
+    "Put a red counter halfway between them.",
+    "Find the counter the arrow is closer to."
+   ],
+   "visual": [
+    "Point to the arrow on the slide.",
+    "Point to the 10 on each side of it.",
+    "Put a finger halfway between them.",
+    "Check which 10 the arrow is closer to."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "The concrete steps had 5 lines and there was no visual step."
+ },
+ {
+  "mid": 91,
+  "slide": 21,
+  "set": {
+   "concrete": [
+    "Put a printed 0 to 100 number line on your desk.",
+    "Put a counter on the 10 on each side of the slide arrow.",
+    "Put a red counter halfway between them.",
+    "Find the counter the arrow is closer to."
+   ],
+   "visual": [
+    "Point to 0, 50 and 100 on the slide line.",
+    "Count the marks in 10s from 0 to the arrow.",
+    "Point to the mark on each side of the arrow.",
+    "Check which mark the arrow is closer to."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      50,
+      100
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "5 concrete lines, and this line labels only 0, 50 and 100."
+ },
+ {
+  "mid": 91,
+  "slide": 24,
+  "set": {
+   "concrete": [
+    "Put a printed 0 to 100 number line on your desk.",
+    "Put a counter on the 10 on each side of the slide arrow.",
+    "Put a red counter halfway between them.",
+    "Find the counter the arrow is closer to."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 5 lines."
+ },
+ {
+  "mid": 93,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Make a tower of 6 cubes for the girls.",
+    "Make a tower of 9 cubes for the boys.",
+    "Join the towers. Count all the cubes.",
+    "Take the 9 off. Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 6 lines."
+ },
+ {
+  "mid": 93,
+  "slide": 23,
+  "set": {
+   "concrete": [
+    "Make a tower of 6 cubes for the girls.",
+    "Make a tower of 9 cubes for the boys.",
+    "Join the towers. Count all the cubes.",
+    "Take the 9 off. Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete steps had 6 lines."
+ }
+]

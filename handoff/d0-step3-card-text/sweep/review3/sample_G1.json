@@ -1,0 +1,1173 @@
+[
+ {
+  "id": "g1-compose-and-recompose-shapes|22|1",
+  "slug": "g1-compose-and-recompose-shapes",
+  "slide": 22,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 22,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Compose and recompose shapes 2 ★ Count the cubes.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build the same shape with real cubes.",
+    "Take it apart. Put the cubes in a line.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Put a dot on each cube in the picture as you count.",
+    "Count from the bottom cube up."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 5,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build the same shape with real cubes.",
+     "Take it apart. Put the cubes in a line.",
+     "Count the cubes."
+    ],
+    "visual": [
+     "Put a dot on each cube in the picture as you count.",
+     "Count from the bottom cube up."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "n": 5
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "countmat",
+      "n": 5,
+      "kind": "cube",
+      "layout": "line"
+     }
+    ],
+    "teacher": "“Each cube counts once. The new solid is made of 5 cubes.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-compose-and-recompose-shapes_s22.png"
+ },
+ {
+  "id": "g1-make-tally-charts|24|1",
+  "slug": "g1-make-tally-charts",
+  "slide": 24,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 24,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Make tally charts 6 Count the tally marks. Answer: 11",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Lay a tower of 5 cubes on each gate.",
+    "Lay 1 cube on the other mark.",
+    "Count the towers in 5s: 5, 10.",
+    "Count on the single cubes."
+   ],
+   "visual": [
+    "Circle each gate and write 5 by it.",
+    "Count in 5s, then count on the single marks."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      5,
+      5,
+      1
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "n": 11,
+     "hide": true
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay a tower of 5 cubes on each gate.",
+     "Lay 1 cube on the other mark.",
+     "Count the towers in 5s: 5, 10.",
+     "Count on the single cubes."
+    ],
+    "visual": [
+     "Circle each gate and write 5 by it.",
+     "Count in 5s, then count on the single marks."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cubes",
+      "towers": [
+       5,
+       5,
+       1
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "tally",
+      "n": 11,
+      "hide": true
+     }
+    ],
+    "teacher": "“Each gate is 5, so we count in 5s first: 5, 10, then the ones. 11.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-make-tally-charts_s24.png"
+ },
+ {
+  "id": "g1-equal-and-unequal-parts|21|1",
+  "slug": "g1-equal-and-unequal-parts",
+  "slide": 21,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 21,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Equal and unequal parts 2 ★★ Circle the shape with equal parts. A B C",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Cut 3 paper circles into parts like A, B and C.",
+    "Lay the parts of each on top of each other.",
+    "Find the circle where all the parts match."
+   ],
+   "visual": [
+    "Point to circles A, B and C on the slide.",
+    "Color one part of each circle.",
+    "Compare it with the other parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 4,
+     "unequal": true
+    }
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Cut 3 paper circles into parts like A, B and C.",
+     "Lay the parts of each on top of each other.",
+     "Find the circle where all the parts match."
+    ],
+    "visual": [
+     "Point to circles A, B and C on the slide.",
+     "Color one part of each circle.",
+     "Compare it with the other parts."
+    ],
+    "concrete_tool": [
+     {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 4,
+      "unequal": true
+     }
+    ],
+    "visual_tool": null,
+    "teacher": "“Look at the size, not how many parts.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-equal-and-unequal-parts_s21.png"
+ },
+ {
+  "id": "g1-compare-objects|17|1",
+  "slug": "g1-compare-objects",
+  "slide": 17,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 17,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 18,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Compare objects 3 ★ Write or =. A B 15 15 Answer: 15 = 15",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build A: 1 rod and 5 cubes. Build B: 1 rod and 5 cubes.",
+    "Line up the rods side by side. Then line up the cubes.",
+    "Compare the rods, then the cubes."
+   ],
+   "visual": [
+    "Write both numbers in a tens and ones chart.",
+    "Compare the tens, then the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 15,
+     "b": 15,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "marks": [
+      15,
+      15
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build A: 1 rod and 5 cubes. Build B: 1 rod and 5 cubes.",
+     "Line up the rods side by side. Then line up the cubes.",
+     "Compare the rods, then the cubes."
+    ],
+    "visual": [
+     "Write both numbers in a tens and ones chart.",
+     "Compare the tens, then the ones."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 15,
+      "b": 15,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "marks": [
+       15,
+       15
+      ]
+     }
+    ],
+    "teacher": "“15 is equal to 15.” The tens are the same, so we compare the ones."
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-compare-objects_s17.png"
+ },
+ {
+  "id": "g1-subtract-two-2-digit-numbers-not-across-a-10|12|1",
+  "slug": "g1-subtract-two-2-digit-numbers-not-across-a-10",
+  "slide": 12,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 12,
+    "title": "We Do",
+    "question_slide": false
+   },
+   {
+    "n": 23,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "We Do Subtract two 2-digit numbers (not across a 10) 4 Tommy has 47 stickers. Tommy gives Eva 16 stickers. How many does Tommy have now? Tens Ones 47 − 16 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build only 47: 4 rods and 7 cubes.",
+    "Take away 6 cubes.",
+    "Take away 1 rod.",
+    "Read what is left."
+   ],
+   "visual": [
+    "Point to 47 on the mat: 4 rods and 7 cubes.",
+    "Cross out 6 cubes, then 1 rod.",
+    "Count what is not crossed out."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build only 47: 4 rods and 7 cubes.",
+     "Take away 6 cubes.",
+     "Take away 1 rod.",
+     "Read what is left."
+    ],
+    "visual": [
+     "Point to 47 on the mat: 4 rods and 7 cubes.",
+     "Cross out 6 cubes, then 1 rod.",
+     "Count what is not crossed out."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“Tommy gives 16 away, so Tommy has fewer. Take 16 from 47.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-subtract-two-2-digit-numbers-not-across-a-10_s12.png"
+ },
+ {
+  "id": "g1-sort-2d-shapes|18|1",
+  "slug": "g1-sort-2d-shapes",
+  "slide": 18,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 18,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Sort 2D shapes 3 ★★ Order by number of sides. Fewest first. A B C D E fewest: Answer: E (0), D (3), B (4), A (5), C (8)",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Line up the 5 tiles.",
+    "Count the straight sides of each tile.",
+    "Order the tiles from fewest sides to most."
+   ],
+   "visual": [
+    "Write the count under each shape.",
+    "Order the letters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon",
+      "parallelogram",
+      "octagon",
+      "triangle",
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon",
+      "parallelogram",
+      "octagon",
+      "triangle",
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Line up the 5 tiles.",
+     "Count the straight sides of each tile.",
+     "Order the tiles from fewest sides to most."
+    ],
+    "visual": [
+     "Write the count under each shape.",
+     "Order the letters."
+    ],
+    "concrete_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "pentagon",
+       "parallelogram",
+       "octagon",
+       "triangle",
+       "circle"
+      ],
+      "show": [
+       "sides"
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "pentagon",
+       "parallelogram",
+       "octagon",
+       "triangle",
+       "circle"
+      ],
+      "show": [
+       "sides"
+      ]
+     }
+    ],
+    "teacher": "“A circle has no straight sides: 0 is the fewest.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-sort-2d-shapes_s18.png"
+ },
+ {
+  "id": "g1-fact-families-addition-and-subtraction-bonds-within-20|11|1",
+  "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+  "slide": 11,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 11,
+    "title": "We Do",
+    "question_slide": false
+   },
+   {
+    "n": 24,
+    "title": "Extra Practice",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "We Do Fact families - addition and subtraction bonds within 20 3 Write the fact family. 12 7 5 7 + = 12 5 + = 12 12 − 7 = 12 − 5 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 7 red counters on 2 ten frames, then 5 yellow.",
+    "Count all the counters. That is the whole.",
+    "Take the 5 yellow away.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the bar model on the slide: 12 on top, 7 and 5 below.",
+    "Point: part + part = whole.",
+    "Point: whole − part = part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 12,
+     "parts": [
+      7,
+      5
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 7 red counters on 2 ten frames, then 5 yellow.",
+     "Count all the counters. That is the whole.",
+     "Take the 5 yellow away.",
+     "Count what is left."
+    ],
+    "visual": [
+     "Point to the bar model on the slide: 12 on top, 7 and 5 below.",
+     "Point: part + part = whole.",
+     "Point: whole − part = part."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 7,
+      "count2": 5
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 12,
+      "parts": [
+       7,
+       5
+      ]
+     }
+    ],
+    "teacher": "“The parts are 7 and 5. Together they make 12. If we take one part away, the other part is left.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-fact-families-addition-and-subtraction-bonds-within-20_s11.png"
+ },
+ {
+  "id": "g1-bonds-to-100-tens|14|2",
+  "slug": "g1-bonds-to-100-tens",
+  "slide": 14,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 14,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 15,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Bonds to 100 (tens) Turn to page 4. Start at ★. Go as far as you can. 1 ★ Find how many more make 100. 2 ★★ Complete. 3 ★★★ Tiny says: “6 + 40 = 100.” Circle Yes or No. 1 ★ Find how many more make 100. 60 + = 100 2 ★★ Complete. ___ + 10 = 100 100 = 40 + ___ + 20 = 100 3 ★★★ Tiny says: “6 + 40 = 100.” Circle Yes or No. + Yes No ___ + 40 = 100",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Lay out 10 rods. Take away 1 rod. Count the rods left in 10s.",
+    "Lay out 10 rods again. Take away 4 rods. Count the rods left.",
+    "Do the same for 20: take away 2 rods."
+   ],
+   "visual": [
+    "Draw 10 sticks for each one.",
+    "Cross out the sticks you know. Count the rest in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay out 10 rods. Take away 1 rod. Count the rods left in 10s.",
+     "Lay out 10 rods again. Take away 4 rods. Count the rods left.",
+     "Do the same for 20: take away 2 rods."
+    ],
+    "visual": [
+     "Draw 10 sticks for each one.",
+     "Cross out the sticks you know. Count the rest in 10s."
+    ],
+    "concrete_tool": [
+     {
+      "k": "rod",
+      "n": 10
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "bundles",
+      "tens": 10,
+      "ones": 0
+     }
+    ],
+    "teacher": "“100 can be on the left: 100 = 40 + 60.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-bonds-to-100-tens_s14.png"
+ },
+ {
+  "id": "g1-compare-lengths-and-heights|14|3",
+  "slug": "g1-compare-lengths-and-heights",
+  "slide": 14,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 14,
+    "title": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 15,
+    "title": "You Do answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Compare lengths and heights Turn to page 4. Start at ★. Go as far as you can. 1 ★ Circle the word. 2 ★★ Write or =. 3 ★★★ Order the heights. Start with the tallest. 1 ★ Circle the word. A 6 cm B 11 cm A is longer shorter than B. 2 ★★ Write or =. 60 cm A 60 cm B 60 cm 60 cm 3 ★★★ Order the heights. Start with the tallest. 50 m A 70 m B 20 m C ___",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build towers of 5, 7 and 2 cubes. 1 cube is 10 m.",
+    "Stand them on one line.",
+    "Put them in order, tallest first."
+   ],
+   "visual": [
+    "Draw the 3 towers on one base line.",
+    "Number them: tallest 1st."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      7,
+      2
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "unit": "cubes",
+     "items": [
+      {
+       "name": "A",
+       "len": 5,
+       "color": "red"
+      },
+      {
+       "name": "B",
+       "len": 7,
+       "color": "blue"
+      },
+      {
+       "name": "C",
+       "len": 2,
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build towers of 5, 7 and 2 cubes. 1 cube is 10 m.",
+     "Stand them on one line.",
+     "Put them in order, tallest first."
+    ],
+    "visual": [
+     "Draw the 3 towers on one base line.",
+     "Number them: tallest 1st."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       5,
+       7,
+       2
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "unitmeasure",
+      "mode": "height",
+      "unit": "cubes",
+      "items": [
+       {
+        "name": "A",
+        "len": 5,
+        "color": "red"
+       },
+       {
+        "name": "B",
+        "len": 7,
+        "color": "blue"
+       },
+       {
+        "name": "C",
+        "len": 2,
+        "color": "green"
+       }
+      ]
+     }
+    ],
+    "teacher": "“Tallest first: B, A, C.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-compare-lengths-and-heights_s14.png"
+ },
+ {
+  "id": "g1-hours-in-a-day|7|1",
+  "slug": "g1-hours-in-a-day",
+  "slide": 7,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 7,
+    "title": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Hours in a day 1 The hour hand goes round 2 times. Add the hours. 1 2 3 4 5 6 7 8 9 10 11 12 A 1 2 3 4 5 6 7 8 9 10 11 12 B 12 + 12 = hours",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Turn the hour hand of a toy clock round once: 12 hours.",
+    "Turn it round again: 12 more.",
+    "12 + 12 = 24."
+   ],
+   "visual": [
+    "Point to clock A and clock B.",
+    "Write 12 hours under each clock.",
+    "12 + 12 = 24 hours."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "digital": false,
+     "hands": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "digital": true
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Turn the hour hand of a toy clock round once: 12 hours.",
+     "Turn it round again: 12 more.",
+     "12 + 12 = 24."
+    ],
+    "visual": [
+     "Point to clock A and clock B.",
+     "Write 12 hours under each clock.",
+     "12 + 12 = 24 hours."
+    ],
+    "concrete_tool": [
+     {
+      "k": "clock",
+      "time": "12:00",
+      "digital": false,
+      "hands": true
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "clock",
+      "time": "12:00",
+      "digital": true
+     }
+    ],
+    "teacher": "“The hour hand goes round 2 times in 1 day.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-hours-in-a-day_s7.png"
+ },
+ {
+  "id": "g1-flexibly-partition-numbers-to-100|1|3",
+  "slug": "g1-flexibly-partition-numbers-to-100",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Flexibly partition numbers to 100 1 Addition facts 6 + 7 = 2 Doubling Double 8 = 3 Place value Count the tens and ones: 2 tens and 5 ones. 4 Time What time is it? half past 1 2 3 4 5 6 7 8 9 10 11 12",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Take 2 ten rods and 5 cubes.",
+    "Count the rods in 10s, then count on the cubes."
+   ],
+   "visual": [
+    "Point to the 2 rods and 5 cubes.",
+    "Count 10, 20, then the cubes: 21, 22, 23, 24, 25."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 25,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 25,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Take 2 ten rods and 5 cubes.",
+     "Count the rods in 10s, then count on the cubes."
+    ],
+    "visual": [
+     "Point to the 2 rods and 5 cubes.",
+     "Count 10, 20, then the cubes: 21, 22, 23, 24, 25."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 25,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "base10",
+      "a": 25,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     }
+    ],
+    "teacher": "“2 tens and 5 ones is 25.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-flexibly-partition-numbers-to-100_s1.png"
+ },
+ {
+  "id": "g1-doubling-and-halving|10|1",
+  "slug": "g1-doubling-and-halving",
+  "slide": 10,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 10,
+    "title": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "We Do Doubling and halving 2 Find double 5. double 5 + 5 = 5 × 2 =",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 5 red counters on a ten frame.",
+    "Put 5 yellow counters next to them.",
+    "Count all: 10."
+   ],
+   "visual": [
+    "Point to the 5 red counters in the top ten frame.",
+    "Point to the bottom ten frame: 5 red and 5 yellow.",
+    "Count all: 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 5
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 5 red counters on a ten frame.",
+     "Put 5 yellow counters next to them.",
+     "Count all: 10."
+    ],
+    "visual": [
+     "Point to the 5 red counters in the top ten frame.",
+     "Point to the bottom ten frame: 5 red and 5 yellow.",
+     "Count all: 10."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 5,
+      "count2": 5
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 5,
+      "count2": 5
+     }
+    ],
+    "teacher": "“5 + 5 = 10. 5 × 2 = 10. Double 5 is 10.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-doubling-and-halving_s10.png"
+ },
+ {
+  "id": "g1-interpret-pictograms-2-5-and-10|12|1",
+  "slug": "g1-interpret-pictograms-2-5-and-10",
+  "slide": 12,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 12,
+    "title": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "We Do Interpret pictograms (2, 5 and 10) 4 Find how many goals they scored altogether. Key: = 2 goals Name Goals Ben Sam Tom",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 2 cubes on each symbol in every row.",
+    "Make a tower for each row: 4, 8, 10.",
+    "Snap the towers together. Count in 2s: 22."
+   ],
+   "visual": [
+    "Draw a part-whole model.",
+    "Write each row's value in a part.",
+    "The whole is 22."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 2 cubes on each symbol in every row.",
+     "Make a tower for each row: 4, 8, 10.",
+     "Snap the towers together. Count in 2s: 22."
+    ],
+    "visual": [
+     "Draw a part-whole model.",
+     "Write each row's value in a part.",
+     "The whole is 22."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“Add the values, not the symbols: 22 goals.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-interpret-pictograms-2-5-and-10_s12.png"
+ },
+ {
+  "id": "g1-recognise-equal-groups|1|3",
+  "slug": "g1-recognise-equal-groups",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Recognize equal groups 1 Add 7 + 3 = 2 Place value Circle the greater number. 46 64 3 Counting Count in 2s: 2, 4, 6, , 2 4 6 4 Shape Count the sides of the shape.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 5 pairs of cubes.",
+    "Count each pair: 2, 4, 6, 8, 10."
+   ],
+   "visual": [
+    "Draw a number line 0 to 10.",
+    "Draw jumps of 2.",
+    "Write 8 and 10."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 5 pairs of cubes.",
+     "Count each pair: 2, 4, 6, 8, 10."
+    ],
+    "visual": [
+     "Draw a number line 0 to 10.",
+     "Draw jumps of 2.",
+     "Write 8 and 10."
+    ],
+    "concrete_tool": null,
+    "visual_tool": null,
+    "teacher": "“Each jump is 2 more.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-recognise-equal-groups_s1.png"
+ },
+ {
+  "id": "g1-compare-number-sentences|8|1",
+  "slug": "g1-compare-number-sentences",
+  "slide": 8,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 8,
+    "title": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Compare number sentences 2 Compare. Do not work it out. 14 + 7 14 7 14 + 9 14 9 14 + 7 14 + 9",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 2 towers of 14: 1 ten stick and 4 cubes each.",
+    "Add 7 cubes to one tower. Add 9 cubes to the other.",
+    "Both start with 14. The +9 tower is taller: 14 + 7 < 14 + 9."
+   ],
+   "visual": [
+    "Look at the 2 bars on the slide. Both start with 14.",
+    "The 9 part is longer than the 7 part.",
+    "So 14 + 7 < 14 + 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      14,
+      14
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      14,
+      7
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      14,
+      9
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep and answer pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 2 towers of 14: 1 ten stick and 4 cubes each.",
+     "Add 7 cubes to one tower. Add 9 cubes to the other.",
+     "Both start with 14. The +9 tower is taller: 14 + 7 < 14 + 9."
+    ],
+    "visual": [
+     "Look at the 2 bars on the slide. Both start with 14.",
+     "The 9 part is longer than the 7 part.",
+     "So 14 + 7 < 14 + 9."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cubes",
+      "towers": [
+       14,
+       14
+      ]
+     }
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       14,
+       7
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       14,
+       9
+      ]
+     }
+    ],
+    "teacher": "“Same start. Adding more makes more.”"
+   }
+  ],
+  "png": "/tmp/s3/review2/png/g1-compare-number-sentences_s8.png"
+ }
+]

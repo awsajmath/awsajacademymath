@@ -1,0 +1,11 @@
+Chunk 01
+Items checked: 95
+Items with entries: 38
+Entries written: 75
+Count of each kind:
+  math: 5
+  picture: 32
+  steps: 28
+  tool: 33
+  floor: 0
+  wording: 13

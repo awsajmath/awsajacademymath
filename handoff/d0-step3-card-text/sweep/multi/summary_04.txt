@@ -1,0 +1,9 @@
+items checked: 95
+items with edits: 47
+entries written: 83
+math: 2
+picture: 22
+steps: 50
+tool: 24
+floor: 0
+wording: 11

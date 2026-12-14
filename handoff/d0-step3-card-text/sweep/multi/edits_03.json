@@ -1,0 +1,792 @@
+[
+ {
+  "mid": 284,
+  "slide": 14,
+  "set": {
+   "concrete": [
+    "Build 400 with 4 flats.",
+    "Exchange 1 flat for 10 rods.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 1 cube."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4."
+ },
+ {
+  "mid": 284,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Build 400 with 4 flats.",
+    "Exchange 1 flat for 10 rods.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 1 cube."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4."
+ },
+ {
+  "mid": 291,
+  "slide": 19,
+  "set": {
+   "visual": [
+    "Draw 3 hats in a column.",
+    "Draw 2 scarves next to each hat.",
+    "Count the scarves in 2s."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The Exit slide has no hats or scarves to point to, so the student draws them."
+ },
+ {
+  "mid": 297,
+  "slide": 7,
+  "set": {
+   "visual": [
+    "Point to each row of 4 red dots.",
+    "Point to each column of 3 red dots.",
+    "Write a fact for the rows and a fact for the columns."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 3 by 4 array, so point to it instead of drawing it."
+ },
+ {
+  "mid": 298,
+  "slide": 18,
+  "set": {
+   "visual": [
+    "Point to the blue pyramid on the slide.",
+    "Point to each edge as you count, dashed ones too.",
+    "Point to each corner as you count."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The Exit slide shows a solid blue pyramid, not red straws and blue balls."
+ },
+ {
+  "mid": 299,
+  "slide": 18,
+  "set": {
+   "visual": [
+    "Draw 2 rectangles, one behind the other.",
+    "Join each corner to the corner behind it.",
+    "Count the lines as you trace them."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The Exit slide has no prism picture, so the student draws one."
+ },
+ {
+  "mid": 311,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Use a 1,000 mL jug with 100 mL marks.",
+    "Count the marks in 100s up to 300 mL.",
+    "Pour water up to that mark."
+   ],
+   "visual": [
+    "Point to the 500 mL and 1,000 mL marks.",
+    "Find what 1 mark is worth.",
+    "Count the marks in 100s from the bottom to 300 mL.",
+    "Shade the jug up to that mark."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "This jug is empty, so there is no water line to match or count to."
+ },
+ {
+  "mid": 312,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Mark a paper strip in 4 equal parts.",
+    "Tape it up the side of a 1,000 mL jug.",
+    "Write how many mL each mark shows.",
+    "Pour water to the same mark as the slide."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4."
+ },
+ {
+  "mid": 312,
+  "slide": 20,
+  "set": {
+   "concrete": [
+    "Mark a paper strip in 4 equal parts.",
+    "Tape it up the side of a 1,000 mL jug.",
+    "Write how many mL each mark shows.",
+    "Pour water to the same mark as the slide."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4."
+ },
+ {
+  "mid": 322,
+  "slide": 8,
+  "set": {
+   "visual": [
+    "Point to the 2 bars of 60 and the bar of 17.",
+    "Count on: 60, 120.",
+    "Count on 17 more."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The I Do slide already shows the bars, so point to them instead of drawing them."
+ },
+ {
+  "mid": 328,
+  "slide": 22,
+  "set": {
+   "concrete": [
+    "Make 6 towers of 5 cubes.",
+    "Join the towers in pairs to make tens.",
+    "Count the cubes in 10s, then in 5s.",
+    "Hold up 1 tower of 5 on its own."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 30.",
+    "Jump in 5s and mark where you land.",
+    "Circle the marks that are multiples of 10.",
+    "Look at the marks with no circle."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      5
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "step": 5,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "This slide asks if multiples of 10 are multiples of 5 and the reverse, not about 35, 70, 42 and 90."
+ },
+ {
+  "mid": 332,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 25: 2 rods and 5 cubes in each.",
+    "Put all the cubes together.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw 6 sticks for tens and 15 dots for ones.",
+    "Circle 10 dots.",
+    "Draw 1 more stick for them.",
+    "Count the sticks and dots."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete and visual had 5 lines each; cut to 4."
+ },
+ {
+  "mid": 332,
+  "slide": 23,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 25: 2 rods and 5 cubes in each.",
+    "Put all the cubes together.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw 6 sticks for tens and 15 dots for ones.",
+    "Circle 10 dots.",
+    "Draw 1 more stick for them.",
+    "Count the sticks and dots."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete and visual had 5 lines each; cut to 4."
+ },
+ {
+  "mid": 335,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Put 4 straws in each of 8 cups. They are the pencils.",
+    "Count the straws in 4s.",
+    "Take out 29 straws, one for each child.",
+    "Count the straws that are left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Handing a straw to 29 children is not a desk action; take out 29 straws instead."
+ },
+ {
+  "mid": 335,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Put 4 straws in each of 8 cups. They are the pencils.",
+    "Count the straws in 4s.",
+    "Take out 29 straws, one for each child.",
+    "Count the straws that are left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Handing a straw to 29 children is not a desk action; take out 29 straws instead."
+ },
+ {
+  "mid": 336,
+  "slide": 7,
+  "set": {
+   "visual": [
+    "Point to the 4 bags on the slide.",
+    "Cover half of each bag: 4 apples.",
+    "Count the apples you can see in 4s.",
+    "Double that number."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows 4 bags of 8 apples, so point to them instead of drawing an array."
+ },
+ {
+  "mid": 337,
+  "slide": 8,
+  "set": {
+   "concrete": [
+    "Build 5 towers of 4 cubes.",
+    "Count the cubes in 4s.",
+    "Double that number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "40 cubes is too many loose pieces; build the 4s and double."
+ },
+ {
+  "mid": 337,
+  "slide": 20,
+  "set": {
+   "concrete": [
+    "Build 5 towers of 4 cubes.",
+    "Count the cubes in 4s.",
+    "Double that number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "40 cubes is too many loose pieces; build the 4s and double."
+ },
+ {
+  "mid": 339,
+  "slide": 14,
+  "set": {
+   "visual": [
+    "Point to the 2 groups of 8 counters on the slide.",
+    "Cover half of each group: 2 × 4 = 8.",
+    "Double 8."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide shows 2 groups of 8 counters, not 2 rows of 8 dots."
+ },
+ {
+  "mid": 340,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Build 6 towers of 4 cubes.",
+    "Count the cubes in 4s.",
+    "Double that number."
+   ],
+   "visual": [
+    "Point to the 6 groups of 8 counters on the slide.",
+    "Cover half of each group: 6 × 4 = 24.",
+    "Double 24."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "48 cubes is too many pieces, and the slide already shows 6 groups of 8 to point to."
+ },
+ {
+  "mid": 340,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Build 6 towers of 4 cubes.",
+    "Count the cubes in 4s.",
+    "Double that number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "48 cubes is too many loose pieces; build the 4s and double."
+ },
+ {
+  "mid": 341,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Share 12 counters into 4 equal groups: 4 is the denominator.",
+    "Take 3 groups: 3 is the numerator.",
+    "Count the counters you took."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 3 hands-on steps."
+ },
+ {
+  "mid": 341,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Share 12 counters into 4 equal groups: 4 is the denominator.",
+    "Take 3 groups: 3 is the numerator.",
+    "Count the counters you took."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 3 hands-on steps."
+ },
+ {
+  "mid": 343,
+  "slide": 26,
+  "set": {
+   "concrete": [
+    "Lay 5 rods along the line: each rod is 10.",
+    "Find the 2 marks the arrow is between.",
+    "Put a cube at halfway.",
+    "Say if the arrow is before or after the cube."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 30,
+     "step": 1,
+     "labels": [
+      20,
+      25,
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "This line goes from 0 to 50 and the arrow is between 20 and 30, not 60 and 70."
+ },
+ {
+  "mid": 344,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Fold a 0 to 60 paper strip into 6 equal parts.",
+    "Share 6 ten rods onto the 6 parts.",
+    "Count what is on one part.",
+    "Count up from 0 by that much each time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4."
+ },
+ {
+  "mid": 344,
+  "slide": 29,
+  "set": {
+   "concrete": [
+    "Fold a 0 to 60 paper strip into 6 equal parts.",
+    "Share 6 ten rods onto the 6 parts.",
+    "Count what is on one part.",
+    "Count up from 0 by that much each time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4."
+ },
+ {
+  "mid": 353,
+  "slide": 11,
+  "set": {
+   "concrete": [
+    "Cut a paper rectangle into 2 rows and 4 columns like the picture.",
+    "Lay the parts on top of each other.",
+    "Check if they match."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 8,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "This slide shows a rectangle in 2 rows and 4 columns, not a strip in 3 parts."
+ },
+ {
+  "mid": 358,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Build 600 with 6 flats.",
+    "Build 5 with 5 cubes.",
+    "Put them on a place value chart.",
+    "Write 0 for the empty tens column."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4."
+ },
+ {
+  "mid": 358,
+  "slide": 31,
+  "set": {
+   "concrete": [
+    "Build 600 with 6 flats.",
+    "Build 5 with 5 cubes.",
+    "Put them on a place value chart.",
+    "Write 0 for the empty tens column."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4."
+ },
+ {
+  "mid": 361,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Read 10:40: 40 minutes past 10.",
+    "Count in 5s around a toy clock to 40.",
+    "Stop the long hand there.",
+    "Put the short hand to show the hour."
+   ],
+   "visual": [
+    "Count in 5s around the slide clock to 40.",
+    "Draw the long hand there.",
+    "Draw the short hand to show the hour."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use around, not round."
+ },
+ {
+  "mid": 361,
+  "slide": 19,
+  "set": {
+   "concrete": [
+    "Read 10:40: 40 minutes past 10.",
+    "Count in 5s around a toy clock to 40.",
+    "Stop the long hand there.",
+    "Put the short hand to show the hour."
+   ],
+   "visual": [
+    "Count in 5s around the slide clock to 40.",
+    "Draw the long hand there.",
+    "Draw the short hand to show the hour."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use around, not round."
+ },
+ {
+  "mid": 361,
+  "slide": 26,
+  "set": {
+   "concrete": [
+    "Read 10:40: 40 minutes past 10.",
+    "Count in 5s around a toy clock to 40.",
+    "Stop the long hand there.",
+    "Put the short hand to show the hour."
+   ],
+   "visual": [
+    "Count in 5s around the slide clock to 40.",
+    "Draw the long hand there.",
+    "Draw the short hand to show the hour."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use around, not round."
+ },
+ {
+  "mid": 364,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Lay out 2 QR 50 bills and 7 QR 10 bills.",
+    "Swap 1 QR 10 bill for 2 QR 5 bills.",
+    "Share the bills equally between 2 children.",
+    "Count what one child has."
+   ],
+   "concrete_tool": [
+    {
+     "k": "money",
+     "bills": [
+      50,
+      50,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 6 lines; cut to 4 and open the bills."
+ },
+ {
+  "mid": 364,
+  "slide": 23,
+  "set": {
+   "concrete": [
+    "Lay out 2 QR 50 bills and 7 QR 10 bills.",
+    "Swap 1 QR 10 bill for 2 QR 5 bills.",
+    "Share the bills equally between 2 children.",
+    "Count what one child has."
+   ],
+   "concrete_tool": [
+    {
+     "k": "money",
+     "bills": [
+      50,
+      50,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 6 lines; cut to 4 and open the bills."
+ },
+ {
+  "mid": 365,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard with a band.",
+    "Put a counter on each side as you trace it.",
+    "Count the counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Making a triangle gives away the shape name this slide asks for."
+ },
+ {
+  "mid": 365,
+  "slide": 17,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard with a band.",
+    "Put a counter on each side as you trace it.",
+    "Count the counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Making a triangle gives away the shape name this slide asks for."
+ },
+ {
+  "mid": 369,
+  "slide": 12,
+  "set": {
+   "visual": [
+    "Point to each rod in the picture and count in 10s.",
+    "Point to each cube and count on.",
+    "Draw a line for each rod and a dot for each cube."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide shows rods and cubes, not lines and dots."
+ },
+ {
+  "mid": 369,
+  "slide": 26,
+  "set": {
+   "visual": [
+    "Point to each rod in the picture and count in 10s.",
+    "Point to each cube and count on.",
+    "Draw a line for each rod and a dot for each cube."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "This slide shows rods and cubes, not lines and dots."
+ },
+ {
+  "mid": 369,
+  "slide": 13,
+  "set": {
+   "concrete": [
+    "Put a rod on each line in the picture.",
+    "Put a cube on each dot.",
+    "Count the rods in 10s, then count on the cubes."
+   ],
+   "visual": [
+    "Point to each line in the picture and count in 10s.",
+    "Point to each dot and count on.",
+    "Write the number."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "The slide already shows the lines and dots, and building 43 gives away the number it asks for."
+ },
+ {
+  "mid": 369,
+  "slide": 25,
+  "set": {
+   "concrete": [
+    "Put a rod on each line in the picture.",
+    "Put a cube on each dot.",
+    "Count the rods in 10s, then count on the cubes."
+   ],
+   "visual": [
+    "Point to each line in the picture and count in 10s.",
+    "Point to each dot and count on.",
+    "Write the number."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "The slide already shows the lines and dots, and building 43 gives away the number it asks for."
+ },
+ {
+  "mid": 376,
+  "slide": 12,
+  "set": {
+   "concrete": [
+    "Put out 20 counters. They are the children.",
+    "Move 5 counters at a time onto a paper circle.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Put 20 counters is not a full sentence; say Put out."
+ },
+ {
+  "mid": 376,
+  "slide": 20,
+  "set": {
+   "concrete": [
+    "Put out 20 counters. They are the children.",
+    "Move 5 counters at a time onto a paper circle.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Put 20 counters is not a full sentence; say Put out."
+ }
+]

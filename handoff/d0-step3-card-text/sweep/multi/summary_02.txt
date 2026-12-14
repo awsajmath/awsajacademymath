@@ -1,0 +1,16 @@
+Chunk 02 (mids 189-283)
+Items checked: 95 (202 question/teaching slides viewed as png; answer slides follow their question slide)
+Items with at least one new version: 45
+Entries written: 79 (one per mid and slide, answer slides included where their question slide changed)
+Kinds (an entry can carry more than one):
+  steps: 51
+  picture: 24
+  math: 8
+  tool: 2
+  wording: 2
+  floor: 1
+Main findings:
+  picture: the step pointed to something that slide does not show (clock numbers, number line, coins, dot circles, a 1,000 g bar), or drew what the slide already shows (the slide jumps, chart, dots, shaded bars, jug).
+  steps: concrete lists longer than 4 lines (most of the entries), one 1-line list, and too many loose pieces (75, 45 and 48 cubes).
+  math: steps gave away or hinted at the answer on a question slide (229 s26, 244 s13/16, 245 s19); steps that did not reach the slide's answer (201 s12, 252, 267 s8).
+  floor: taped floor line on a You Do slide (253 s25).

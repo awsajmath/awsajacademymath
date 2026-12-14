@@ -1,0 +1,364 @@
+[
+ {
+  "id": "k-ordinal-numbers|22|1",
+  "slug": "k-ordinal-numbers",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-subtraction-counting-back|22|1",
+  "slug": "k-subtraction-counting-back",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-count-in-2s|13|1",
+  "slug": "k-count-in-2s",
+  "slide": 13,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-patterns-with-2d-and-3d-shapes|13|1",
+  "slug": "k-patterns-with-2d-and-3d-shapes",
+  "slide": 13,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "counters tool opens red/yellow, text and slide say blue, yellow",
+   "wording": "'round' is UK; use 'around'"
+  },
+  "problem": "UK word 'round', and the counters tool opens 6 red/yellow counters (the next 2 already laid) while the step says blue, yellow.",
+  "suggested": {
+   "concrete": [
+    "Lay counters in a row: blue, yellow, blue, yellow.",
+    "Put a string around each blue, yellow pair.",
+    "Say it again. Add the next 2 counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "counter",
+       "color": "blue",
+       "n": 2
+      },
+      {
+       "kind": "counter",
+       "color": "yellow",
+       "n": 2
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-sort-2d-shapes|14|1",
+  "slug": "k-sort-2d-shapes",
+  "slide": 14,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "visual names only color, which leans to the hidden answer",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "shapes2d shows the shapes with no colors, so the sort rule cannot be seen",
+   "wording": "ok"
+  },
+  "problem": "Visual step says only the colors (a lean toward the hidden answer) and the shapes2d button shows uncolored shapes, so it does not show the sorted groups.",
+  "suggested": {
+   "visual": [
+    "Point to each group on the slide.",
+    "Say the shape and the color of each one.",
+    "Find what is the same in each group.",
+    "Circle the rule that fits."
+   ],
+   "visual_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "yellow square",
+      "yellow triangle",
+      "yellow circle",
+      "red rectangle",
+      "red triangle",
+      "red square"
+     ],
+     "groups": [
+      "group 1",
+      "group 2"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-describe-turns|16|1",
+  "slug": "k-describe-turns",
+  "slide": 16,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-before-and-after|7|1",
+  "slug": "k-before-and-after",
+  "slide": 7,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "on slide 9 (We Do) the pictures are wake up and school: there is no breakfast picture; slides 7 and 9 have no sentence to read or a word to circle in a sentence",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "live button is numcards 1 to 2, not the picture cards",
+   "wording": "ok"
+  },
+  "problem": "The card is written for slide 17 only: on slide 9 it says to point to a breakfast picture that is not shown (wake up, school), and on slides 7 and 9 there is no sentence with before/after.",
+  "suggested": {
+   "concrete": [
+    "Give 2 picture cards for the 2 pictures on the slide.",
+    "Act out your morning.",
+    "Put the cards in the order you did them, left to right.",
+    "Point to the card you did first. It is before."
+   ],
+   "visual": [
+    "Point to each picture on the slide. Say its name.",
+    "Find which one you do first.",
+    "Read the words on the slide again.",
+    "Circle your answer."
+   ],
+   "note": "or give slide 9 its own card: wake up and school pictures; breakfast acted out with a third card"
+  }
+ },
+ {
+  "id": "k-addition-problems|19|1",
+  "slug": "k-addition-problems",
+  "slide": 19,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "'Count all the pens' cannot be done on the slide: Kay's pens are not drawn",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "no tool given; counters would fit",
+   "wording": "ok"
+  },
+  "problem": "The last visual step counts pens the picture does not show (Kay's box is a question mark); add a draw step, which is allowed on You Do.",
+  "suggested": {
+   "visual": [
+    "Point to Dan's 2 pens.",
+    "Point to Kay's box with the question mark.",
+    "Draw Kay's pens: 2 and 3 more.",
+    "Count all the pens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 2,
+     "rows": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-recognise-a-quarter-of-a-quantity|4|1",
+  "slug": "k-recognise-a-quarter-of-a-quantity",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-fact-families-the-eight-facts|8|1",
+  "slug": "k-fact-families-the-eight-facts",
+  "slide": 8,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-find-and-make-number-bonds-to-20|1|1",
+  "slug": "k-find-and-make-number-bonds-to-20",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-near-doubles|1|1",
+  "slug": "k-near-doubles",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "slide shows 8 on a ten frame (5 and 3), concrete says 2 rows of 4",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "concrete tool is loose counters in 4s, visual tool is the ten frame",
+   "wording": "ok"
+  },
+  "problem": "Concrete layout (2 rows of 4) does not match the slide's ten frame of 5 and 3.",
+  "suggested": {
+   "concrete": [
+    "Put 8 counters on a ten frame.",
+    "Touch and count each."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ],
+   "visual": [
+    "Point to each counter in the ten frame on the slide.",
+    "Count: 1 to 8."
+   ]
+  }
+ },
+ {
+  "id": "k-add-by-counting-on-within-20|9|1",
+  "slug": "k-add-by-counting-on-within-20",
+  "slide": 9,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "k-fewer-more-same|10|1",
+  "slug": "k-fewer-more-same",
+  "slide": 10,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "cube towers stand up; the step says rows (matchline mode towers or objects fits better)",
+   "wording": "'Match each cube with a finger to a partner' is hard to parse"
+  },
+  "problem": "One visual line is unclear for ELL and the concrete button opens upright towers while the step says rows.",
+  "suggested": {
+   "visual": [
+    "Point to Noor's 6 cubes and Rami's 4 cubes on the slide.",
+    "Touch 1 green cube and the blue cube under it.",
+    "Do it for each pair.",
+    "Point to the cubes with no partner."
+   ],
+   "concrete_tool": [
+    {
+     "k": "matchline",
+     "a": 6,
+     "b": 4,
+     "kind_a": "cube",
+     "kind_b": "cube",
+     "mode": "objects"
+    }
+   ]
+  }
+ },
+ {
+  "id": "k-compare-numbers|1|3",
+  "slug": "k-compare-numbers",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

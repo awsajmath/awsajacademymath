@@ -1,0 +1,5 @@
+Chunk 07
+Items checked: 59
+Items with edits: 25
+Entries written: 43
+Kinds: tool 23, picture 11, math 9, steps 9, floor 0, wording 0
