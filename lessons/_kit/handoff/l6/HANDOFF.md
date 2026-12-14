@@ -1,3 +1,5 @@
+> **14 Dec 2026: work paused.** To resume, read `handoff/L6-L5/RESTART_PROMPT.md` first (it lists types done, head commits, method, rules and the next type, add-sub-one-place).
+
 # L6 "Make it, See it, Write it, Know it": handoff (14 Dec 2026)
 
 Branch `claude/project-thread-5j7oc5`, draft PR 87 (open, mergeable, **do not merge without Tim's yes**).
