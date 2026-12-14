@@ -2641,6 +2641,7 @@
       tl = T && T.cfg && cfgText(T.cfg) ? 'Settings: ' + cfgText(T.cfg) : '';      // the label already names the tool
       txt = T && T.q ? 'Opened for: ' + T.q.label + (T.q.text ? ' · ' + T.q.text : '') : '';
     } else if (s === 'slide') lab = w.label;
+    else if (fb.part) { lab = fb.part; txt = 'Ideas, bugs, or anything about this part of the lesson player.'; }
     else { lab = 'The site and the lesson player overall'; txt = 'Ideas, bugs, or anything that is not about one problem or tool.'; }
     $('fbOnLabel').textContent = lab; $('fbOnText').textContent = txt; $('fbOnTool').textContent = tl;
     $('fbOnSent').textContent = s === 'tool' && T ? 'Sent with your note: this tool' + (T.cfg ? ', its settings' : '') + (T.state ? ', what it shows now' : '') +
@@ -2653,7 +2654,7 @@
   // opt: { type: 'problem' | 'tool' | 'slide' | 'general', problem: { key, label, text }, tool: { k, cfg, q, state }, title, planned }
   function openFb(opt) {
     opt = opt && typeof opt === 'object' && !(opt instanceof Event) ? opt : {};
-    fbVerLoad(); fb = { where: where(), planned: !!opt.planned, title: opt.title || '' };
+    fbVerLoad(); fb = { where: where(), planned: !!opt.planned, title: opt.title || '', part: opt.part || '' };   // part: a panel's name (panelfb.js)
     const ot = opt.tool ? { tool: opt.tool, title: opt.title } : openTool();
     fb.tool = ot ? ot.tool : null; if (!opt.tool && ot) fb.title = ot.title;
     fb.prob = opt.problem || (opt.tool && opt.tool.q) || currentProblem();
@@ -2662,8 +2663,9 @@
     document.querySelectorAll('#fbScope button').forEach(b => {
       const s = b.dataset.s; b.hidden = (s === 'problem' && !fb.prob) || (s === 'tool' && !fb.tool);
       if (s === 'slide') b.textContent = sheet ? 'This page' : 'This slide';
+      if (s === 'general') b.textContent = fb.part || 'General';
     });
-    let type = opt.type || (opt.tool ? 'tool' : fb.prob ? 'problem' : 'slide');
+    let type = opt.type || (opt.part ? 'general' : opt.tool ? 'tool' : fb.prob ? 'problem' : 'slide');
     if ((type === 'tool' && !fb.tool) || (type === 'problem' && !fb.prob)) type = 'slide';
     fbScope(type, type === 'tool' && fb.planned ? ['Need a feature'] : []);
     $('fbNameRow').style.display = trkAuth().teacher ? 'none' : '';
@@ -2684,7 +2686,7 @@
     const Tl = s === 'tool' ? fb.tool : null;
     const ctx = [P ? 'Problem: ' + P.label + (P.key ? ' [' + P.key + ']' : '') + (P.text ? ' · ' + P.text : '') : '',
       Tl ? 'Tool: ' + Tl.k + (fb.planned ? ' (planned)' : '') + (Tl.cfg ? ' · ' + JSON.stringify(Tl.cfg) : '') + (Tl.state ? ' · now ' + JSON.stringify(Tl.state) : '') : '',
-      s === 'general' ? 'General feedback (the site / player)' : ''].filter(Boolean).join('\n');
+      s === 'general' ? (fb.part ? 'Part: ' + fb.part : 'General feedback (the site / player)') : ''].filter(Boolean).join('\n');
     const item = Object.assign({ type: s, lesson: L.id || location.pathname, grade: L.grade || null, title: L.title || null,
       kind: tags.join(', ') || 'Other', note: (note || '(no note)') + (ctx ? '\n\n' + ctx : ''),
       name: T ? (T.name || T.email || '') : $('fbName').value.trim(), teacher: T ? (T.name || T.email || null) : null, teacherId: T ? (T.id || null) : null,
@@ -2867,6 +2869,8 @@
   if (PLAYER_DIR && !window.AwsajShort) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'short.js'; document.body.appendChild(sc); }
   // the station timer (stationtimer.js, Tim 5 Dec): the same rotation timer as the Stations page, a chip in the top bar
   if (PLAYER_DIR && !window.AwsajStationTimer) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stationtimer.js'; document.body.appendChild(sc); }
+  // a Feedback button on every panel that has none (panelfb.js, Tim 14 Dec: feedback everywhere)
+  if (PLAYER_DIR && !window.AwsajPanelFb) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'panelfb.js'; document.body.appendChild(sc); }
   // the simple toolbar (simplebar.js, Tim 4 Dec, Simplify item 3): 7 big buttons + More, over either layout's bar
   if (PLAYER_DIR && !window.AwsajBar) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'simplebar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'simplebar.js'; document.body.appendChild(sc); }
