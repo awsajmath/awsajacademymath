@@ -24,3 +24,6 @@ body.mg-on #stage,body.mg-on #sheet,body.mg-on #ydpop{cursor:url("data:image/svg
 #bar #mgColor .lu,#penpal button[data-mg=color] .lu{color:#FF8CC6}
 #bar #mgAns .lu,#penpal button[data-mg=answer] .lu{color:#F0C060}
 #bar button.mgb.on .lu,#penpal button[data-mg].on .lu{color:#fff}
+/* Tim (14 Dec): the wand needed a hard press on the board. While a magic tool is on, the browser does not take a light
+   finger's small drift as a scroll (that cancelled the tap); magic.js scrolls a one-finger drag itself */
+body.mg-on #wrap,body.mg-on #stage,body.mg-on #ydpop,body.mg-on .ps-layer,body.mg-on #rgpop{touch-action:none}
