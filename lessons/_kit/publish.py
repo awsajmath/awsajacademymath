@@ -12,7 +12,7 @@ files, which the site does not publish): after a builder changes those files, ru
 --check fails while lessons/bundles/ is out of date.
 Jekyll also skips every path part that starts with "_" or "." by itself: a RUNTIME folder whose name starts with "_"
 must be added to INCLUDE (e.g. "lessons/_pp" if a pilot folder ever goes live)."""
-import fnmatch, json, os, re, shutil, subprocess, sys
+import fnmatch, json, os, re, shutil, struct, subprocess, sys, zlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -52,7 +52,7 @@ def excluded(path):
     return False
 
 
-# per-lesson data folders served as ONE file per lesson (lessons/bundles/<slug>.json): (folder, how a lesson's files sit in it, bundle folder)
+# per-lesson data folders served as ONE file per lesson (lessons/bundles/<slug>.z, deflated): (folder, how a lesson's files sit in it, bundle folder)
 BUNDLES = [('lessons/papers', 'dir', 'papers'), ('lessons/guide3', 'file', 'guide3'),
            ('lessons/player/res', 'file', 'res'), ('lessons/player/paper_matches', 'file', 'paper_matches')]
 BUNDLE_DIR = 'lessons/bundles'
@@ -77,8 +77,15 @@ def bundle_files():
             else:
                 continue
             if GRADE_RE.match(slug):
-                out.setdefault(slug + '.json', {})[key] = json.load(open(os.path.join(ROOT, f), encoding='utf-8'))
-    return {k: json.dumps(dict(sorted(v.items())), ensure_ascii=False, separators=(',', ':')) + '\n' for k, v in sorted(out.items())}
+                out.setdefault(slug + '.z', {})[key] = json.load(open(os.path.join(ROOT, f), encoding='utf-8'))
+    # stored deflated (Tim, 14 Dec: GitHub Pages' 1 GB limit): "AWZ1", the JSON's byte length (4 bytes, little-endian),
+    # then raw deflate; lessons/player/databundles.js reads it
+    res = {}
+    for k, v in sorted(out.items()):
+        raw = json.dumps(dict(sorted(v.items())), ensure_ascii=False, separators=(',', ':')).encode('utf-8')
+        c = zlib.compressobj(9, zlib.DEFLATED, -15)
+        res[k] = b'AWZ1' + struct.pack('<I', len(raw)) + c.compress(raw) + c.flush()
+    return res
 
 
 def bundle(write=True):
@@ -89,10 +96,10 @@ def bundle(write=True):
         have |= {os.path.relpath(os.path.join(dp, x), os.path.join(ROOT, BUNDLE_DIR)).replace(os.sep, '/') for x in fs}
     for k, txt in want.items():
         p = os.path.join(ROOT, BUNDLE_DIR, k)
-        if not os.path.isfile(p) or open(p, encoding='utf-8').read() != txt:
+        if not os.path.isfile(p) or open(p, 'rb').read() != txt:
             stale.append(k)
             if write:
-                os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(txt)
+                os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'wb').write(txt)
     for k in sorted(have - set(want)):
         stale.append(k)
         if write:
