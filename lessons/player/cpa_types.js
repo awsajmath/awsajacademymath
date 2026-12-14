@@ -457,7 +457,7 @@
     if (/°|degree|perimeter|\barea\b|\bcm\b|\bmm\b|\bm\b|symmetr|reflect|half|halves|quarter|fraction|equal parts|turn|rotat|clockwise|pattern|\b(cube|cuboid|cylinder|cone|sphere|pyramid|prism|face|faces|edge|edges)\b|\d\s*[+−×÷-]\s*\d|=|coordinate|translat|angle [a-z]\b|acute|obtuse|reflex|estimate/i.test(t)) return null;
     const lid = String((window.LESSON || {}).id || '');
     if (/angle|perimeter|area|symmetr|fraction|half|quarter|turn|coordinat/i.test(lid) && !/shape|polygon|triangle|quadrilateral|parallel|perpendicular|right-angle/i.test(lid)) return null;
-    if (/3d|3-d|compose|decompos|combine|copy|pattern|partition|quarter|half|fraction|pictogram|graph|chart|perimeter|scale|similar|area|angles-in|reflection|symmetr|pie/i.test(lid)) return null;
+    if (/3d|3-d|position|movement|direction|compose|decompos|combine|copy|pattern|partition|quarter|half|fraction|pictogram|graph|chart|perimeter|scale|similar|area|angles-in|reflection|symmetr|pie/i.test(lid)) return null;
     if (/\bparts?\b|shaded|\bfills?\b|no gaps|\b(color|colour) \d+|\b\d+ (circles|squares|triangles|rectangles)\b|\(\d+, ?\d+\)|number of squares|squares? (long|wide|tall|high)|what comes next|count the (triangles|squares|rectangles|circles|shapes)|in the (hexagon|square|rectangle|shape)/i.test(t)) return null;
     const K = /^(K|PK)$/i.test(String(ctx.grade || (window.LESSON || {}).grade || ''));
     const names = SH.filter(x => x[2].test(t)).sort((a, b) => t.search(a[2]) - t.search(b[2]));
