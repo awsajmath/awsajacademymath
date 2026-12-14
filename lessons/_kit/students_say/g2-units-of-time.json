@@ -3,7 +3,7 @@
  "scripts": {
   "f9e4e3aeca": "I add *tens* like ones. / 6 + 3 = 9. | 6 tens + 3 tens / = [9] tens. / 60 + 30 = [90].",
   "a9d8a7ee56": "The long hand / counts *minutes* in 5s. | The long hand is on 5: [25]. / It is [25] minutes / past [4].",
-  "6076f24404": "*Half* is / 2 equal parts. | 10 and 10 make 20. / Half of 20 is [10].",
+  "6076f24404": "*Halves* are / 2 equal parts. | 10 and 10 make 20. / Half of 20 is [10].",
   "7a6f054509": "*Multiply* is equal groups. / 6 groups of 5. | 6 × 5 = [30].",
   "7373932f24": "60 seconds / make *1 minute*. | 1 minute = [60] seconds.",
   "b39b0431bb": "1 minute is / *60 seconds*. | 60 + 60 = [120]. / 2 minutes = [120] seconds.",
@@ -14,7 +14,7 @@
   "872df7fb1a": "I change to / the *same unit*. / 1 minute = 60 seconds. | 45, 60, 90 seconds. / The order is [C], [A], [B].",
   "13248a65a8": "Quick or long? / A long time takes *hours*. | A night of sleep / takes [hours].",
   "3942c60a25": "I change to / the *same unit*. / 1 hour = 60 minutes. | 100 is greater than 60. / 100 minutes [>] 1 hour.",
-  "2b35ccbdea": "I change to / the *same unit*. / 1 minute = 60 seconds. | 59 is less than 60. / Tiny is [false].",
+  "2b35ccbdea": "I change to / the *same unit*. / 1 minute = 60 seconds. | 59 is less than 60. / Tiny is [not right].",
   "4feb41ec2f": "I change to / the *same unit*. / 2 minutes = 120 seconds. | 60, 100, 120 seconds. / The order is [C], [B], [A].",
   "aa9b400d51": "Quick or long? / A shower takes *minutes*. | A shower takes / a few [minutes].",
   "873f37e5f3": "1 minute is / *60 seconds*. | 60 + 60 = 120. / 2 minutes [=] 120 seconds.",

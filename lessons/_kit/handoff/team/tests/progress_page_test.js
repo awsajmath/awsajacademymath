@@ -72,9 +72,14 @@ const make = async (p, name, grade, strand) => { await p.locator('[data-pg-add]'
   ok(await p.locator(`.gb-c.done[data-lk="${rk}"]`).count() >= 0, 'glance panel present');
   await rb.click(); S = await store(p); ok(!S.marks[c1][rk], 'tap again = undo');
   // ---- two more classes: tabs + All classes
+  // the picker sets a strand's starting grade too (Tim, 14 Dec), and Change can alter it any time
+  await p.click('[data-nav=progress]'); await p.click('[data-pg-change]'); await p.selectOption(`[data-pg-pick-start="${FDP}"]`, 'G4'); await p.click('[data-pg-save]');
+  S = await store(p); ok(S.start[c1][FDP] === 'G4', 'picker: starting grade saved for the ticked strand');
+  await p.click('[data-pg-change]'); ok(await p.locator(`[data-pg-pick-start="${FDP}"]`).inputValue() === 'G4', 'picker shows the saved start');
+  await p.selectOption(`[data-pg-pick-start="${FDP}"]`, ''); await p.click('[data-pg-save]'); S = await store(p); ok(!S.start[c1][FDP], 'picker: all grades clears it');
   await p.click('[data-nav=progress]'); await make(p, 'Pathway group', '', FDP); await make(p, 'Blue group', 'G2', '');
   S = await store(p); const c2 = S.classes[1].id, c3 = S.classes[2].id;
-  ok((await p.locator('[data-pg-tab]').allInnerTexts()).join('|') === 'All classes|3B|Pathway group|Blue group', 'tabs: All classes + one per class');
+  ok((await p.locator('[data-pg-tab]').allInnerTexts()).join('|') === 'All groups|3B|Pathway group|Blue group', 'tabs: All classes + one per class');
   ok(await p.locator('[data-pg-tab].on').getAttribute('data-pg-tab') === c3, 'a new class opens on its own tab');
   await p.click('[data-pg-tab=all]');
   ok(await p.locator('.pg-band').count() === 3 && await p.locator('[data-pg-classcard]').count() === 3, "All classes: each class's Today rows + a card per class");

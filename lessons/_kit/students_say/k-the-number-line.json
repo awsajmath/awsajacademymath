@@ -8,7 +8,7 @@
   "485b6f9299": "The numbers go up / *1 each time*. | 0, 1, 2, [3].",
   "961eb65afb": "1 more is / the *next number*. | 1 more than 8 / is [9].",
   "b4f12f392b": "1 less is / the *number before*. | 1 less than 3 / is [2].",
-  "c96abfee6f": "Each number / sits on a mark. / Count the *jumps*, not the numbers. | I start at 2. / I count [3] jumps. / I land on 5.",
+  "c96abfee6f": "Each *jump* / goes 1 number. | Number line means / [a line with numbers in order].",
   "d5a0a5c4f4": "The numbers are / *in order* / on the marks. | 0, 1, 2, 3, 4, 5, 6. / I circle [6].",
   "f3f58d5ccf": "1 more is / 1 jump *right*. | 1 more than 6 / is [7].",
   "8a23f2413f": "I count / when I *land*. | 7, 6, 5. / From 8 to 5 / is [3] jumps.",

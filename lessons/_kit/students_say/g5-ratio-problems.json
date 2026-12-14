@@ -14,7 +14,7 @@
   "ab2568f756": "4 cows fill 2 parts. / *1 part* is 2. | Sheep are 7 parts. / 7 × 2 = [14] sheep.",
   "655ad71e4e": "1 : 3 has / 1 + 3 = *4 parts*. | 24 ÷ 4 = [6]. / Red is 1 part: / [6] red.",
   "9ec5022210": "I *multiply both* / by the same number. | 1 × 6 = 6 apples. / So 3 × 6 = [18] oranges.",
-  "16ea505995": "I *multiply both*. / Never add. | 1 × 10 = 10 apples. / 3 × 10 = [30] oranges. / Tiny is [false].",
+  "16ea505995": "I *multiply both*. / Never add. | 1 × 10 = 10 apples. / 3 × 10 = [30] oranges. / It is [false].",
   "63b90993f7": "6 cups fill 2 parts. / *1 part* is 3. | Water is 5 parts. / 5 × 3 = [15] cups.",
   "5cdb53a3a7": "I *multiply both* / by the same number. | 2 × 2 = 4. / 3 × 2 = 6. / I circle [b) 4 : 6].",
   "deeb381b11": "I *multiply both* / by the same number. | 1 × 4 = 4 teachers. / So 5 × 4 = [20] students.",
@@ -26,6 +26,6 @@
   "64dbe220b1": "2 : 5 has / 2 + 5 = *7 parts*. | 35 ÷ 7 = [5]. / Cows: 2 × 5 = [10].",
   "c2a2af9d3b": "Same as 1 : 4 means / the second is / *4 times* the first. | I circle [2 : 8], / [5 : 20] and [10 : 40]. / Not 3 : 7.",
   "64b9bbaf20": "2 : 3 has / 2 + 3 = *5 parts*. | 30 ÷ 5 = [6]. / Blue: 3 × 6 = [18].",
-  "11523f69e4": "To keep a ratio, / I *multiply both*. / Adding changes it. | 2 : 3 = 4 : 6. / Tiny is [false]. / I [multiply] both."
+  "11523f69e4": "Adding *changes* a ratio. | 2 : 3 = 4 : 6. / It is [false]. / I [multiply] both."
  }
 }

@@ -15,7 +15,7 @@
   "52327defa5": "Divide by the *denominator*. / Multiply by the *numerator*. | 12 ÷ 3 = [4]. / 2 × 4 = [8]. / 2 thirds of 12 is [8].",
   "38490ec62a": "Divide by the *denominator*. / Multiply by the *numerator*. | 28 ÷ 4 = [7]. / 3 × 7 = [21]. / 3 fourths of 28 is [21].",
   "ff09b26314": "4 eighths is the same / as *1 half*. | Half of 20 is [10]. / Ron is [not right].",
-  "272a72dc14": "Divide by the *denominator*. / Multiply by the *numerator*. | 3 fifths of 10 is 6: [false]. / 1 sixth of 30 is 5: [true].",
+  "272a72dc14": "*Denominator*: divide. / *Numerator*: multiply. | 3 fifths of 10 is [6]. / Row 1 is [false]. / Row 2 is [true].",
   "35d13c376c": "1 third is 1 of / 3 *equal parts*. | 18 ÷ 3 = [6]. / 1 third of 18 is [6].",
   "eb155fcbef": "Divide by the *denominator*. / Multiply by the *numerator*. | 24 ÷ 4 = [6]. / 3 × 6 = [18]. / 3 fourths of 24 is [18].",
   "e891538949": "Divide by the *denominator*. / Multiply by the *numerator*. | 32 ÷ 8 = [4]. / 3 × 4 = [12]. / [12] students walk.",

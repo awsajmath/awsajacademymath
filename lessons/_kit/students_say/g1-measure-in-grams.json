@@ -15,7 +15,7 @@
   "8947063bf7": "*Level* means / the same mass. / I add the weights. | 50 + 20 = 70. / 70 + 5 = [75]. / The apple is [75] g.",
   "4afe9002e5": "Each mark / is *2 g*. / I start at 30. | 32, 34, [36]. / The mass is [36] g.",
   "7c040a4f48": "More grams / means *heavier*. | A is [40] g. / B is [70] g. / [B] is heavier.",
-  "528aa7f587": "The pointer is / *past 10*. / Each mark is 2 g. | 10, 12, [14]. / The mass is [14] g. / It is [False].",
+  "528aa7f587": "The pointer is / *past 10*. / Each mark is 2 g. | 12, [14] g. / It is [false].",
   "6fc23cef38": "*Add* the weights. | 10 + 10 = [20]. / The ball is [20] g.",
   "aef88cbdd2": "Each mark / is *2 g*. / I start at 40. | 42, 44, [46]. / The mass is [46] g.",
   "6838cdcd03": "The *lightest* / has the least mass. | 58 g, 85 g, 38 g. / [38] g is the least. / [C] is the lightest.",

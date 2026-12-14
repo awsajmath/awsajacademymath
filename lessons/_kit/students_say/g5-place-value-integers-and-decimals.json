@@ -16,7 +16,7 @@
   "a5f29dd496": "*0 hundredths* adds nothing. / 10 hundredths make 1 tenth. | 2.5 = 2.50 is [true]. / 0.12 = 1 tenth, 2 hundredths: / [true].",
   "e802952e01": "The *decimal point* / comes after the ones. | [1] ten, [4] ones, [0] tenths, / [6] hundredths, [2] thousandths. / The number is [14.062].",
   "5cb8e20b89": "The digit's place / gives its *value*. | In 36.205, the 2 is [0.2]. / 8.47 = 8 + [0.4] + [0.07].",
-  "f564afc96c": "*0 hundredths* / adds nothing. | Both have [5] tenths. / 4.5 = 4.50. / Ron is [wrong].",
+  "f564afc96c": "*0 hundredths* / adds nothing. | Both have [5] tenths. / 4.5 = 4.50. / Ron is [not right].",
   "1c73bf3c5b": "The digit's place / gives its *value*. | In 3.041, the 3 is [3]. / In 70.36, it is [0.3]. / In 0.003, it is [0.003].",
   "838f116c59": "1 digit / in each *column*. | 6 tens, 1 one, 0 tenths, / 5 hundredths, 9 thousandths. / The number is [61.059].",
   "4de40f3213": "The *decimal point* / comes after the ones. | 5 tens, 0 ones: 50. / 3 tenths, 8 hundredths. / The number is [50.38].",

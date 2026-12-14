@@ -8,7 +8,7 @@
   "e21b9f9ee1": "4 and the *same again*. | Double 4 is [8].",
   "221c6fceb2": "*1 more* is / the next number. | 1 more than 6 / is [7].",
   "eea6f7292e": "*1 less* is / the number before. | 1 less than 9 / is [8].",
-  "01594769fb": "A *near double* is / a double and 1 more. | Double 3 is 6. / 1 more is [7]. / 3 + 4 = [7].",
+  "01594769fb": "*Near double* is / a double and 1 more. | Double means / [2 same groups] added.",
   "75f5303b78": "3 + 4 is / *double 3* / and 1 more. | 3 + 3 = [6]. / 1 more: 3 + 4 = [7].",
   "b2f2a1fd49": "5 + 6 is / *double 5* / and 1 more. | 5 + 5 = [10]. / 1 more: 5 + 6 = [11].",
   "0dc187d9b3": "2 + 3 is / *double 2* / and 1 more. | 2 + 2 = [4]. / 1 more: 2 + 3 = [5].",
@@ -24,6 +24,6 @@
   "43693bfd69": "7 + 6 is / *double 6* / and 1 more. | 6 + 6 = [12]. / 1 more: 7 + 6 = [13].",
   "11b31f29ee": "9 + 10 is / *double 9* / and 1 more. | 9 + 9 = [18]. / 1 more: 9 + 10 = [19].",
   "ca4b50ac11": "Is 10 / *double 4* / and 1 more? | 4 + 4 = 8. / 1 more is [9], not 10. / It is [false].",
-  "a3c980972e": "*Double 7* is 14. / 1 more is 15. | 7 + 7 = [14]. / 1 more is [15]. / It is [true]."
+  "a3c980972e": "*Double 7* / and 1 more. | 7 + 7 = [14]. / 1 more is [15]. / It is [true]."
  }
 }

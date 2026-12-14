@@ -13,7 +13,7 @@
   "b6aefedac5": "I find what / *each mark* is worth. / Each mark is 5. | 30, 35. / It is [35] °C.",
   "4f17bfab53": "I find *30* on the scale. / I color up to it. | I color to [30] °C.",
   "cd40349a8d": "I find what / *each mark* is worth. / Each mark is 10. | 10, 20, 30, 40, 50, 60, 70. / It is [70] °C.",
-  "84aff70a79": "I find what / *each mark* is worth. / Each mark is 2, not 1. | 30, 32, 34, 36, 38. / It is [38] °C. / Tiny is [false].",
+  "84aff70a79": "I find what / *each mark* is worth. / Each mark is 2, not 1. | 30, 32, 34, 36, 38. / It is [38] °C. / Tiny is [not right].",
   "3c0c3cee10": "A *longer* red line / is *warmer*. | A is 18 °C. / B is 24 °C. / [B] is warmer.",
   "6e66214693": "*Warmer* means / the temperature goes up. / I add. | 12 + 5 = [17]. / It is [17] °C.",
   "dea153ffee": "I find what / *each mark* is worth. / Each mark is 1. | 5, 6, 7, 8, 9. / It is [9] °C.",
@@ -24,7 +24,7 @@
   "5dfb058215": "I find what / *each mark* is worth. / Each mark is 10. | 10, 20, 30, 40, 50, 60. / It is [60] °C.",
   "6c118cc12a": "*45* is the mark / between 40 and 50. / I color up to it. | I color to [45] °C.",
   "e8f5cfa409": "The *coldest* is / the least number. | 9 is less than 25 and 31. / I circle [b], [9] °C.",
-  "9183f12a2f": "I find what / *each mark* is worth. / Each mark is 1. | 18, 19, 20. / It is [19] °C. / Tiny is [true].",
+  "9183f12a2f": "I find what / *each mark* is worth. / Each mark is 1. | 18, 19, 20. / It is [19] °C. / Tiny is [right].",
   "28e28b34d7": "*Colder* means / the temperature goes down. / I subtract. | 17 − 3 = [14]. / It is [14] °C.",
   "a10743759f": "I find what / *each mark* is worth. / 0 to 10 is 5 jumps. | Each mark is worth [2]. / 10, 12, 14. / It is [14] °C.",
   "3c4412e1d0": "*45* is the mark / between 40 and 50. / I color up to it. | I color to [45] °C."

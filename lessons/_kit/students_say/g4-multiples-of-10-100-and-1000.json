@@ -1,10 +1,10 @@
 {
  "slug": "g4-multiples-of-10-100-and-1000",
  "scripts": {
-  "eca2006012": "7 × 8 is / 7 *groups of 8*. / 5 eights is 40. | 40 + 16 = 56. / 7 × 8 = [56].",
-  "ab0d27197e": "10 ones make 1 ten. / I *exchange* when a column / has 10 or more. | 6 + 8 = 14. / 5 + 7 + 1 = 13. / 456 + 378 = [834].",
+  "eca2006012": "7 × 8 is 5 eights / and *2 more eights*. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "ab0d27197e": "I *exchange* twice. | 6 + 8 = [14]. / 5 + 7 + 1 = [13]. / 456 + 378 = [834].",
   "81e9571fd9": "6,482 is past 6,450, / the *halfway* number. | 6,482 rounds / to [6,500].",
-  "5501e7bf6a": "*Area* counts the squares / inside the shape. / 4 rows of 6. | 4 × 6 = 24. / The area is [24] square cm.",
+  "5501e7bf6a": "*Area* counts the squares inside. / 4 rows of 6. | 4 × 6 = [24]. / The area is [24] square cm.",
   "cc0c9a5fbe": "× 10 moves each digit / 1 place *left*. | 24 × 10 = [240].",
   "ae0683d58f": "÷ 10 moves each digit / 1 place *right*. | 480 ÷ 10 = [48].",
   "0740ac2267": "6 × 4 is / 6 *groups of 4*. | 6 × 4 = [24].",

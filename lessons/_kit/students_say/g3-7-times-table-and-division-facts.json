@@ -24,6 +24,6 @@
   "f2d3ef4d48": "*Divide undoes multiply*. / I think of the 7s fact. | 14 ÷ 7 = [2]. / 63 ÷ 7 = [9].",
   "bf683d9b19": "70 is *10 times* 7. / 7 × 4 = 28. | 70 × 4 = [280]. / 280 ÷ 7 = [40].",
   "58cac8cd2e": "I check *each fact*. / The numbers change places, / the answer stays the same. | 7 × 7 = 49: [true]. / 56 ÷ 7 = 7: [false]. / Change places: [true].",
-  "f8af457b65": "*Divide undoes multiply*. / 35 shares into 7 groups. | 7 × [5] = 35. / 35 ÷ 7 = [5]. / Tiny is [wrong]."
+  "f8af457b65": "*Divide undoes multiply*. / 7 × [5] = 35. | 35 ÷ 7 = [5]. / Tiny is [not right]."
  }
 }

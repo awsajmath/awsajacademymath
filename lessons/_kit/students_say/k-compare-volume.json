@@ -14,7 +14,7 @@
   "c55915e67e": "*Half full* is / halfway up. | Glass [B] / is half full.",
   "a9a2b0a5e6": "*Lower* water is less. | Bottle A has / [less] water.",
   "f712da4476": "Same glasses: / *highest* water is the most. | Glass [B] has / the most water.",
-  "361ba3e455": "B is *wider*. / Same height, / so B has more. | Tiny is [false]. / B has [more] water.",
+  "361ba3e455": "Same height, / but B is *wider*. | Tiny is [not right]. / B has [more] water.",
   "9af9662c55": "B has less, / so B's water is *lower*. | I draw B's water / [lower than A's].",
   "ab0c5b953f": "*Higher* water is more. | Glass A has / [more] water.",
   "2109e12cf1": "*Lower* water is less. | Glass A has / [less] water.",
@@ -23,7 +23,7 @@
   "771378ec21": "*Nearly full* / has more water. | Nearly full has [more].",
   "53156b474a": "*Lower* water is less. | Jug B has [less] / water than jug A.",
   "184cc55c0f": "*Least* to most: / lowest water first. | [B], [A], [C].",
-  "86e3a6dbcb": "A is *wider*. / Same height, / so A has more. | Tiny is [false]. / A has [more] water.",
+  "86e3a6dbcb": "Same height, / but A is *wider*. | Tiny is [not right]. / A has [more] water.",
   "cb1cf5fe7e": "A has less, / so A's water is *lower*. | I draw A's water / [lower than B's].",
   "5d795a775e": "*Half full* is / halfway up. | I draw water / [halfway up]."
  }

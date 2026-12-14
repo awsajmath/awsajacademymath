@@ -8,7 +8,7 @@
   "0fbe9fd027": "I split 55 / into *50 and 5*. | 300 + 30 / = [330].",
   "3fc0c7d3ca": "*Each box* holds 6. / 4 groups of 6 / is multiply. | I choose [×]. / 4 × 6 = [24].",
   "8c0a040f1d": "1 m is *100 cm*. | 4 × 100 = [400]. / 4 m = [400] cm.",
-  "69c9e972dc": "I do *one step* at a time. / I use each answer / in the next step. | 6 × 15 = [90]. / 90 − 24 = [66] cups.",
+  "69c9e972dc": "*One step* at a time. | 6 × 15 = [90]. / Then I [subtract]: / 90 − 24 = [66] cups.",
   "4c0c181b17": "I do *one step* at a time. / Then I add / for altogether. | 300 ÷ 25 = [12]. / 600 ÷ 24 = [25]. / 12 + 25 = [37] boxes.",
   "877102929f": "I do *one step* at a time. / Spare means subtract. | 330 + 136 = [466] seats. / 466 − 431 = [35]. / [35] spare seats.",
   "4593650cc0": "I find the *hidden fact*. / I make the units match. | 40 ÷ 5 = [8] cm. / 4 m = [400] cm. / 400 ÷ 8 = [50] tiles.",
@@ -24,6 +24,6 @@
   "bffecffcfa": "I find the *total*, / then compare. | 21 + 6 = QR [27]. / QR 27 is greater than QR 20. / I circle [No].",
   "443594905f": "I add the savings / for *1 week* first. | 3 + 4 = QR [7]. / 7 × 13 = QR [91].",
   "9c081764df": "I add the savings / for *1 week* first. / Then I divide. | 3 + 4 = QR [7]. / 343 ÷ 7 = [49] weeks.",
-  "5e90737538": "Every child needs a bottle, / so the remainder / needs *1 more pack*. | 6s: 45 packs, QR [180]. / 9s: 30 packs, QR [150]. / Packs of [9] are QR [30] cheaper."
+  "5e90737538": "The remainder needs / *1 more pack*. | Packs of [9] cost QR [150]. / That is QR [30] cheaper."
  }
 }

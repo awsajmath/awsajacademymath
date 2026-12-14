@@ -130,7 +130,7 @@ async function lesson(b, base, slug, ap, vp, shot) {
     ok(A.ell && !A.tier && /ELL/.test(A.grp), `${tag}: groups ELL only -> only ELL access in the Guide part`);
     await pg.evaluate(() => window.AwsajGuide3.setGroups([]));
     // a best tool opens from the top row
-    const bsel = '.gbest-top .gbb:not(.planned)';
+    const bsel = '.gbest-top .gbb:not(.planned):not(.gbecho)';
     if (await pg.locator(bsel).count()) { const b0 = await opened(pg); await pg.locator(bsel).first().click(); await pg.waitForTimeout(500);
       ok(await opened(pg) > b0, `${tag}: a best tool opens from the top row`);
       await pg.evaluate(() => document.querySelectorAll('.panel').forEach(p => p.remove())); }

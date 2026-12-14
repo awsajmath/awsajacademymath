@@ -24,7 +24,7 @@
   "c4a7f5fdd5": "180° is a *half turn*. / I face the other way. | Ali faces [west].",
   "dc75465c2f": "12 to 6 is a / *half turn*. | It turns [180]°.",
   "953b8c97a0": "A *full turn* is 360°. / A quarter turn is 90°. | 2 right angles = 180°: [True]. / Full turn = 300°: [False]. / 3 quarter turns = 270°: [True].",
-  "01ac6e21fd": "360° is a *full turn*. / 300° stops short. | 360 − 300 = [60]. / Tiny is [False].",
+  "01ac6e21fd": "360° is a *full turn*. / 300° stops short. | 360 − 300 = [60]. / Tiny is [not right].",
   "1b7876b69a": "North to west, clockwise, / is 3 *quarter turns*. | 3 × 90 = [270]. / Sara turns [270]°."
  }
 }

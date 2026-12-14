@@ -30,8 +30,14 @@
     if (q) { const v = q === '0' || q === 'off' ? 'off' : 'on'; lsSet(LSI, v); lsSet(LSS, v); }
     const old = lsGet(LSK); if (old && !lsGet(LSI)) lsSet(LSI, old); })();          // the one switch before: keeps its I can choice
   let icanOn = (() => { const v = lsGet(LSI); return v ? v === 'on' : !WD; })();
-  let sayOn = (() => { const v = lsGet(LSS); return v ? v === 'on' : !WD; })();     // on by default for every class (Tim, 11 Dec)
-  let on = icanOn || sayOn;
+  // Class echo is a button now (Tim, 14 Dec: "having the banner there the whole time is too much"): the 4th chip in the
+  // Guide's Best tools row shows the strip for THIS problem; moving to another problem hides it again. The old always-on
+  // strip stays as a More switch ("Class echo always on"), off by default; its own key, so the old default does not carry over.
+  const LSA = 'awsajPlayer:echoAlways';
+  let sayOn = (() => { const v = lsGet(LSA); return v ? v === 'on' : false; })();     // always on (More switch)
+  if (/[?&]stems=(1|on)\b/.test(location.search)) sayOn = true;                          // tests that ask for the strip keep it
+  let echoAt = '';                                                                     // the problem the Class echo button opened
+  let on = icanOn || sayOn || !WD;     // the stem layer is ready for the Class echo button (test browsers: only when asked)
   const S = window.AwsajStems = { on: () => on, ican: () => icanOn, say: () => sayOn };
   const L = window.LESSON || {};
   const CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
@@ -93,6 +99,7 @@
   let revealedAt = '';
   const where = () => { try { const m = P.nav.mode(); if (m === 'sheet') { const q = P.nav.sheetQ(); return 'sheet:' + (q ? q.q : ''); } return 'slide:' + cur() + ':' + (P.pick ? P.pick() : ''); } catch (e) { return ''; } };
   const ansShown = () => ansOn() || (revealedAt && revealedAt === where());
+  const echoOn = () => sayOn || (!!echoAt && echoAt === where());     // the strip shows: always on, or opened for this problem
 
   let layer, P;
   const cur = () => { try { return P.nav.cur(); } catch (e) { return 0; } };
@@ -128,7 +135,7 @@
       if (!u) { sec.style.removeProperty('--st-top'); sec.style.removeProperty('--st-bot'); return; }
       const bb = barBottom(sec);
       sec.style.setProperty('--st-top', topFor(bb));     // off: the fill's own top / bottom
-      sec.style.setProperty('--st-bot', botFor(sayOn && sayNow(i)));
+      sec.style.setProperty('--st-bot', botFor((sayOn || (echoAt && echoAt.startsWith('slide:' + i + ':'))) && sayNow(i)));
     });
   }
   // PDF view (Tim, 11 Dec): a large Students say banner for the focused problem (the yellow frame), over the PDF area,
@@ -136,7 +143,7 @@
   let banner;
   function drawBanner(mode) {
     if (!banner) { banner = document.createElement('div'); banner.id = 'stemBanner'; banner.setAttribute('aria-live', 'polite'); banner.hidden = true; document.body.appendChild(banner); }
-    const q = mode === 'sheet' && sayOn ? sheetStem() : '', sh = q ? sayHtml(q, ansShown()) : '';
+    const q = mode === 'sheet' && echoOn() ? sheetStem() : '', sh = q ? sayHtml(q, ansShown()) : '';
     const sheet = document.getElementById('sheet');
     if (!sh || !sheet || !sheet.offsetHeight) { banner.hidden = true; return; }
     const a = sheet.getBoundingClientRect(), g = document.getElementById('guide'), gr = g && g.offsetWidth ? g.getBoundingClientRect() : null;
@@ -153,6 +160,7 @@
   const setHas = (x, v) => { if (x && x.classList.contains('st-has') !== v) x.classList.toggle('st-has', v); };
   function draw() {
     if (!layer) return;
+    chip();
     const sec = secOn(), mode = P && P.nav ? P.nav.mode() : 'slides';
     drawBanner(mode);
     (P.slides || []).forEach(x => x !== sec && setHas(x, false));
@@ -163,13 +171,14 @@
     if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-top') !== topFor(bb)) { sec.style.setProperty('--st-top', topFor(bb)); try { P.show(cur()); } catch (e) { } }
     const side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
     const ic = ican(), st = ellStem(cur(), P.pick ? P.pick() : -1), sh = sayHtml(st, ansShown());
-    if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-bot') !== botFor(!!(sayOn && sh))) {
-      sec.style.setProperty('--st-bot', botFor(!!(sayOn && sh))); try { P.refit(); } catch (e) { } }
+    const sayV = echoOn();
+    if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-bot') !== botFor(!!(sayV && sh))) {
+      sec.style.setProperty('--st-bot', botFor(!!(sayV && sh))); try { P.refit(); } catch (e) { } }
     // the strip carries the answer: the green answer banner stays off this slide, so nothing covers the problem
-    setHas(sec, !!(sayOn && sh));
+    setHas(sec, !!(sayV && sh));
     layer.hidden = false;
     layer.innerHTML = (ic && icanOn ? `<div class="st-ican" style="top:${bb + GEO.gap}px;left:${side}px;right:50px;height:${GEO.ican}px"><b>I can</b><span>${esc(ic)}</span></div>` : '') +
-      (sayOn && sh ? `<div class="st-say${/<br>/.test(sh) ? ' st-two' : ''}" style="bottom:${sayBottom(sec)}px;left:50px;right:50px;height:${GEO.sayH}px"><b>Class echo</b><span class="st-own">${sh}</span></div>` : '');
+      (sayV && sh ? `<div class="st-say${/<br>/.test(sh) ? ' st-two' : ''}" style="bottom:${sayBottom(sec)}px;left:50px;right:50px;height:${GEO.sayH}px"><b>Class echo</b><span class="st-own">${sh}</span></div>` : '');
   }
   // the green answer banner (Show answer) sits at the foot of the slide: the strip then goes just above it
   function sayBottom(sec) {
@@ -190,12 +199,42 @@
   function reveal() { revealedAt = where(); draw(); if (window.AwsajGuide3 && window.AwsajGuide3.sched) window.AwsajGuide3.sched(); }
   function refill() { reserve(); try { P.show(cur()); } catch (e) { } draw(); }
   function set(which, v) {
-    if (which === 'ican') { icanOn = !!v; lsSet(LSI, icanOn ? 'on' : 'off'); } else { sayOn = !!v; lsSet(LSS, sayOn ? 'on' : 'off'); }
-    on = icanOn || sayOn;
+    if (which === 'ican') { icanOn = !!v; lsSet(LSI, icanOn ? 'on' : 'off'); } else { sayOn = !!v; lsSet(LSA, sayOn ? 'on' : 'off'); if (!sayOn) echoAt = ''; }
+    on = icanOn || sayOn || !WD;
     root.classList.toggle('stems', on); refill();
-    if (P && P.nav) P.nav.toast(which === 'ican' ? (icanOn ? '"I can" is on the slides.' : '"I can" is off.') : (sayOn ? '"Class echo" is on the slides.' : '"Class echo" is off.'));
+    if (P && P.nav) P.nav.toast(which === 'ican' ? (icanOn ? '"I can" is on the slides.' : '"I can" is off.') : (sayOn ? 'Class echo is always on.' : 'Class echo: tap it in Best tools.'));
   }
-  Object.assign(S, { set, toggleIcan: () => set('ican', !icanOn), toggleSay: () => set('say', !sayOn), draw, sayOf, sayHtml, ansShown, reveal, sheetStem });
+  // the Class echo button: the 4th chip of the Guide's Best tools row (Tim, 14 Dec: "always the 4th tool"); it comes after
+  // the problem's tools (at most 3), so it is 4th when the row is full. Only on problems that have a script.
+  const ICON = '<svg class="gbe-i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg>';
+  const hasScript = () => { try { return !!curStem(); } catch (e) { return false; } };
+  function chip() {
+    const top = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
+    document.querySelectorAll('.gbecho').forEach(b => { if (!top || !top.contains(b)) b.remove(); });
+    if (!top) return;
+    const row = top.querySelector('.gbrow'); if (!row) return;
+    let b = row.querySelector('.gbecho');
+    if (!hasScript()) { if (b) b.remove(); return; }
+    if (!b) {
+      b = document.createElement('button'); b.type = 'button'; b.className = 'gbb gbecho';
+      b.title = 'Class echo: the teacher says it, the class echoes it. Tap to show or hide it for this problem.';
+      b.innerHTML = '<span class="gbn"></span>' + ICON + '<span class="gbt">Class echo</span>';
+      b.onclick = e => { e.stopPropagation(); toggleEcho(); };
+      const np = row.querySelector('.gbnp'); np ? row.insertBefore(b, np) : row.appendChild(b);
+    }
+    const n = row.querySelectorAll('.gbb:not(.gbecho)').length + 1;
+    const num = b.querySelector('.gbn'); if (num.textContent !== String(n)) num.textContent = n;
+    const v = echoOn();
+    if (b.classList.contains('on') !== v) b.classList.toggle('on', v);
+    if (b.getAttribute('aria-pressed') !== String(v)) b.setAttribute('aria-pressed', String(v));
+  }
+  function toggleEcho() {
+    if (echoOn()) { if (sayOn) { set('say', false); } echoAt = ''; }
+    else echoAt = where();
+    try { P.refit(); } catch (e) { }
+    draw(); if (window.AwsajGuide3 && window.AwsajGuide3.sched) window.AwsajGuide3.sched();
+  }
+  Object.assign(S, { set, chip, toggleEcho, echoOn: () => echoOn(), hasScript, toggleIcan: () => set('ican', !icanOn), toggleSay: () => set('say', !sayOn), draw, sayOf, sayHtml, ansShown, reveal, sheetStem });
 
   let tries = 0;
   (function wait() {
@@ -207,7 +246,7 @@
     document.getElementById('stage').appendChild(layer);
     if (on) refill(); else draw();
     // Next (button, arrow keys, Page Down) first fills in the answers of a script with blanks
-    const wantsReveal = () => { if (!sayOn) return false; const m = P.nav.mode();
+    const wantsReveal = () => { if (!echoOn()) return false; const m = P.nav.mode();
       if (m === 'sheet' ? !(banner && !banner.hidden) : !(document.querySelector('#stemLayer:not([hidden]) .st-say'))) return false; return hidden(); };
     const step0 = P.step;
     if (step0) P.step = d => { if (d > 0 && wantsReveal()) return reveal(); return step0(d); };
@@ -227,7 +266,7 @@
     // More > Stems (simplebar.js)
     const add = () => { if (!window.AwsajBar) return;
       window.AwsajBar.add({ id: 'ican', g: 'Lesson', label: '"I can" line', ic: 'notepad-text', title: '"I can" under the slide title: show or hide', run: () => S.toggleIcan(), active: () => icanOn, avail: () => true });
-      window.AwsajBar.add({ id: 'sayit', g: 'Lesson', label: '"Class echo" strip', ic: 'message-square', title: 'Teacher says it, students echo it: at the bottom of the slide: show or hide', run: () => S.toggleSay(), active: () => sayOn, avail: () => true }); };
+      window.AwsajBar.add({ id: 'sayit', g: 'Lesson', label: 'Class echo always on', ic: 'message-square', title: 'Class echo on every problem without tapping its Best tools button', run: () => S.toggleSay(), active: () => sayOn, avail: () => true }); };
     if (window.AwsajBar) add(); else setTimeout(add, 1500);
   })();
 })();

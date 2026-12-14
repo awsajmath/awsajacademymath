@@ -15,7 +15,7 @@
   "f9d91772d0": "Nearest 100: / *halfway* is 50. / 86 is after 50. | Nearest 10: 90. / Nearest 100: [100].",
   "b76f70805c": "6,143 is between / 6,100 and 6,200. / *Halfway* is 6,150. | 6,143 is before halfway. / It rounds to [6,100].",
   "393b09d75b": "645 up to 654 / round to *650*. / 655 rounds up to 660. | I circle [653], [645] / and [648].",
-  "e623182964": "A multiple of 1,000 / *ends in 000*. / 5,025 is not one. | 4,725 is past 4,500. / It rounds to [5,000]. / Tiny is [false].",
+  "e623182964": "5,025 does not / *end in 000*. | 4,725 is past 4,500. / It rounds to [5,000]. / Tiny is [not right].",
   "2abcd393cf": "I check the digit / *to the right*. / The rest become zeros. | Nearest 10: [547,640]. / Nearest 100: [547,600]. / Nearest 1,000: [548,000].",
   "1f7acc122a": "74 is between 70 and 80. / *Halfway* is 75. | 74 is before halfway. / 74 rounds to [70].",
   "80bf0dcf4a": "1,552 is between / 1,500 and 1,600. / *Halfway* is 1,550. | 1,552 is past halfway. / It rounds to [1,600].",

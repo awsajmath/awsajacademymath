@@ -8,7 +8,7 @@
   "647e73bded": "10 rods make a flat. / *10 tens* make 100. | A flat is worth [100].",
   "f9a33f5572": "I count in *100s*. / 100, 200, 300, 400. | 4 hundreds = [400].",
   "5f5cea95dc": "I read the *value* / on each counter. / Tens, then ones. | 3 tens and 5 ones / is [35].",
-  "8ec4f89758": "The *column* gives the value. / An empty column gets a 0. | 2 hundreds, 5 tens, 8 ones. / The number is [258].",
+  "8ec4f89758": "The *column* gives the value. | 2 hundreds, 5 tens, 8 ones / is [258].",
   "c1aeeacd96": "I count jars of 100, / jars of 10, / then *loose ones*. | 3 hundreds, 6 tens, 4 ones. / There are [364] candies.",
   "65c796fc1c": "A flat is 100, / a rod is 10, / a cube is *1*. | 2 hundreds, 5 tens, 8 ones. / The number is [258].",
   "e2b36172e1": "There are no tens. / *0 is a place holder*. | 2 hundreds, 0 tens, 4 ones. / The number is [204].",
@@ -26,8 +26,8 @@
   "af5ad0459b": "I read the *value* / on each counter. | 4 hundreds, 1 ten, 7 ones. / The number is [417].",
   "7915ae54f5": "There are no ones. / *0 is a place holder*. | 3 hundreds, 1 ten, 0 ones. / The number is [310].",
   "0b6e3edd4f": "I *sort* first. / No tens: *0 is a place holder*. | 5 hundreds, 0 tens, 8 ones. / The number is [508].",
-  "42b3bb764e": "The first 6 is *6 hundreds*. / The last 6 is 6 ones. | I draw [6] hundreds, / [0] tens / and [6] ones.",
-  "38c11a90e2": "The *value* of the counters / is what counts. | 4 hundreds, 0 tens, 6 ones / is 406. / [Amir] is right.",
+  "42b3bb764e": "The tens column / stays *empty*. | I draw [6] hundreds, / [0] tens / and [6] ones.",
+  "38c11a90e2": "The *value* of the counters / is what counts. | 4 hundreds, 0 tens, 6 ones / is [406]. / [Amir] is right.",
   "c7624a1796": "452 is 4 hundreds, / 5 tens, 2 ones. / I *compare* each column. | [2] hundreds, [0] tens / and [1] one are missing."
  }
 }

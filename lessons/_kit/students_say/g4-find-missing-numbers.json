@@ -15,7 +15,7 @@
   "97557ef764": "*Same total*: / 47 down 5, so 74 up 5. | 47 + 74 = 42 + [79].",
   "6390f92107": "*Same total*: / 98 up 2, so 72 down 2. | 98 + 72 = 100 + [70].",
   "8bcc5362dd": "*Same difference*: / both go up 1. | 563 − 99 = [564] − 100.",
-  "742f7394db": "*Same total*: / move the numbers opposite ways. | 46 + 73 = [119], not 121. / Tiny is [wrong]. / It is 46 + [75].",
+  "742f7394db": "*Same total*: / move opposite ways. | 46 + 73 = [119]. / Tiny is [not right]. / It is 46 + [75].",
   "b077089157": "*Same total*: / 36 down 1, so 45 up 1. | 36 + 45 = 35 + [46].",
   "9949cc6e58": "*Same total*: / 105 down 5, so 783 up 5. | 105 + 783 = 100 + [788].",
   "c0aa2f895e": "*Same difference*: / both move the same way. / Here they move opposite ways. | It is [false]. / It is [5,239] − 200.",
