@@ -1,0 +1,100 @@
+{
+ "slug": "g5-solve-ratio-problems-with-a-ratio-table",
+ "title": "Solve ratio problems with a ratio table",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "mult_chart",
+  "counters"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make one group: 6 blue cubes and 5 orange cubes.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "... 15 more"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cubes in 2 colors, a multiplication chart, and printed blank ratio tables (2 rows, 3 columns).",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "15 counters per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "15 counters in groups of 3. Count the groups.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-solve-ratio-problems-with-a-ratio-table/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-solve-ratio-problems-with-a-ratio-table/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "ruletable",
+   "name": "Rule table"
+  },
+  {
+   "id": "equalgroups",
+   "name": "Equal groups"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  }
+ ],
+ "support_line": "Cubes in 2 colors, a multiplication chart, and printed blank ratio tables (2 rows, 3 columns).",
+ "problems_scanned": 28
+}

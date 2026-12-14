@@ -22,6 +22,12 @@
   const def = {
     key: 'position', title: 'Position', icon: '🧸', place: 'tab', kit: 'Shapes', headH: 0, winId: 'p-position',
     winW: (ctx, AW) => Math.min(AW * 0.5, 680),
+    // Tim, 13 Dec: one tool. Position opens Position scene (tk/placescene.js) with the same thing and place
+    redirect(c) {
+      if (!(window.AwsajTK.defs || {}).placescene) return null;
+      const w = String(c.spot || c.at || '').toLowerCase().trim(), k = SPOTS[w] ? w : ORDER.find(x => SPOTS[x].w === w) || 'next', word = SPOTS[k].w;
+      return { k: 'placescene', scene: 'table', items: [[String(c.obj || 'teddy'), word, 'table']], ask: word, hide: !!c.hide };
+    },
     init(cfg) {
       const I = (window.AwsajTools2 || {}).ICON || {}, obj = I[String(cfg.obj || 'teddy').toLowerCase()] ? String(cfg.obj || 'teddy').toLowerCase() : 'teddy';
       const w = String(cfg.spot || cfg.at || '').toLowerCase().trim(), spot = SPOTS[w] ? w : ORDER.find(k => SPOTS[k].w === w) || 'next';

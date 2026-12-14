@@ -1,19 +1,20 @@
 // The interactive at-a-glance strips (Tim, 5 Dec, night; handoff/SPED_ELL_DECISIONS.md "Interactive at-a-glance strips and
 // buttons on the problem"; job M6, handoff/m6-strips/STATUS.md).
+// Since 13 Dec the strips are the B2 progress bars (one bar per unit or grade, Pre and Post its two ends, one block per lesson;
+// their own checks: glance_b2_test.js). This file still checks every tap.
 // Grade level (index.html, MaGradeLessons): 3 domains x 3 pacings (Standard, Priority, Essential). In each:
-//  - every lesson square, unit bar, dashed "other lesson" box and assessment marker is a button, >= 44 px tall, with no title
-//    (no hover tooltip); hovering opens nothing; a tap opens one pop-up (one at a time), Escape and a tap outside close it
-//  - a lesson square: the lesson's title, its week and dates, Teach and Parts, the row's Sheet / Slides / Print / Group / HW
-//    (the same hrefs as the lesson's row in the list), Previous / Next lesson; Parts opens the home Parts dialog
-//  - a unit bar: the unit's lessons (as many as the unit's rows in the list) and its assessments
-//  - the assessments on the strip: Strand and Pre where a unit starts, Post where it ends, CCSS at the end of the domain;
+//  - every lesson block, unit, and assessment end is a button, >= 44 px tall, with no title (no hover tooltip); hovering
+//    opens nothing; a tap opens one pop-up (one at a time), Escape and a tap outside close it
+//  - a lesson block: the lesson's title, its week, Mark as taught and Open lesson (the href of the row's Slides button)
+//  - a unit: the unit's lessons (as many as the unit's rows in the list) and its assessments
+//  - the assessments: Strand at the start, Pre where a unit starts, Post where it ends, CCSS at the end of the domain;
 //    each pop-up has the assessment's open / Slides / Key links, Print, and the Google Form (link, or "coming")
 //  - every link and Print in every pop-up resolves (a local file on disk that the server answers 200; outside links are
-//    well-formed https URLs); marker text contrast >= 4.5
+//    well-formed https URLs); block and end text contrast >= 4.5
 // Intervention pathway (lessons/intervention/pathway.js): 3 strand pages, Critical path and Full chain: every grade rung, its
-// first and last lesson squares, its Pre and Post, and the strand assessment open their pop-ups, with links that resolve;
-// the lesson pop-up holds the ladder's own lesson row; Next steps through the chain; the paperclip opens from the pop-up.
-// In the home app: the same strip on the Intervention pathway; a square's Parts opens the home Parts dialog.
+// first and last lesson blocks, its Pre and Post, and the strand assessment open their pop-ups, with links that resolve;
+// the lesson pop-up has Mark as taught and Open lesson for its lesson, and no "Connection".
+// In the home app: the same panel on the Intervention pathway; with no class set up, Mark as taught says to set one up.
 // Sizes are CSS px (the site zooms the whole page for its text size, A- / A+).
 // Wording in the strips and pop-ups: "assessment" (never "test"), no em dash.
 //   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/strips_test.js PORT
@@ -50,7 +51,7 @@ const POP = sel => { const ps = [...document.querySelectorAll(sel)].filter(e => 
   return { n: ps.length, text: q.innerText, title: (q.querySelector('.pwl-ph b') || {}).textContent || '', kicker: (q.querySelector('.pwl-ph small') || {}).textContent || '',
     links: [...q.querySelectorAll('a[href]')].map(a => a.href), prints: [...q.querySelectorAll('[data-print-pdf]')].map(b => new URL(b.dataset.printPdf, location.href).href),
     forms: q.querySelectorAll('[data-form], [data-form-coming]').length, steps: q.querySelectorAll('.as-step').length,
-    teach: !!q.querySelector('[data-act=teach]'), parts: !!q.querySelector('[data-parts]'), nav: q.querySelectorAll('.gl-nav button').length,
+    mark: !!q.querySelector('button[data-mark]'), open: (q.querySelector('a.gb-open') || { getAttribute: () => '' }).getAttribute('href'), notBuilt: /Not built yet/.test(q.innerText), parts: !!q.querySelector('[data-parts]'), nav: q.querySelectorAll('.gl-nav button').length,
     rowHrefs: [...q.querySelectorAll('[data-glance-row] a.ll-b')].map(a => a.getAttribute('href')), items: q.querySelectorAll('.gl-ls li').length,
     small: [...q.querySelectorAll('a, button')].filter(e => { const r = e.getBoundingClientRect(); return r.width && r.height / (parseFloat(getComputedStyle(document.documentElement).zoom) || 1) < 43.5; }).map(e => e.textContent.trim().slice(0, 20)) }; };
 async function checkLinks(L, P) {
@@ -73,7 +74,8 @@ async function gradeLevel(b) {
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   await p.goto(B + 'index.html'); await p.waitForSelector('#maTop', { timeout: 30000 });
   await p.evaluate(() => { document.documentElement.style.scrollBehavior = 'auto'; });
-  const tapEl = async sel => { await p.evaluate(s => { const e = document.querySelector(s); e.scrollIntoView({ block: 'center' }); }, sel); await p.click(sel); await p.waitForTimeout(120); };
+  // (the panel is taller since B2, so an open pop-up may cover another button: start each tap with none open; keep: leave it open)
+  const tapEl = async (sel, keep) => { if (!keep && await p.$('[data-glance-popup]')) { await p.keyboard.press('Escape'); await p.waitForTimeout(60); } await p.evaluate(s => { const e = document.querySelector(s); e.scrollIntoView({ block: 'center' }); }, sel); await p.click(sel); await p.waitForTimeout(120); };
   const pop = () => p.evaluate(POP, '[data-glance-popup]');
   for (const [g, di] of DOMAINS) {
     await p.click('[data-nav=home]').catch(() => { }); await p.waitForTimeout(150);
@@ -85,8 +87,8 @@ async function gradeLevel(b) {
       await p.click(`#maLessonList [data-pace-btn="${pace}"]`); await p.waitForTimeout(150);
       const L = `${g} D${blk} ${pace}`;
       const S = await p.evaluate(() => { const m = document.querySelector('.ll-map'); if (!m) return null;
-        const bt = [...m.querySelectorAll('.ll-grid button')];
-        return { n: m.querySelectorAll('.ll-tick').length, rows: [...document.querySelectorAll('#maLessonList [data-lesson-row]')].map(r => ({ title: r.querySelector('.t b').textContent, unit: r.dataset.lessonUnit || '', hrefs: [...r.querySelectorAll('a.ll-b')].map(a => a.getAttribute('href')) })),
+        const bt = [...m.querySelectorAll('button')];
+        return { n: m.querySelectorAll('.gb-c[data-glance-lesson]').length, rows: [...document.querySelectorAll('#maLessonList [data-lesson-row]')].map(r => ({ title: r.querySelector('.t b').textContent, unit: r.dataset.lessonUnit || '', hrefs: [...r.querySelectorAll('a.ll-b')].map(a => a.getAttribute('href')) })),
           units: [...m.querySelectorAll('[data-glance-unit]')].map(e => e.dataset.glanceUnit), others: [...m.querySelectorAll('[data-glance-other]')].map(e => e.dataset.glanceOther),
           marks: [...m.querySelectorAll('[data-glance-assess]')].map(e => e.dataset.glanceAssess), cards: [...document.querySelectorAll('#maLessonList [data-unit-card][data-unit-start="1"]')].map(e => e.dataset.unitCard),
           stops: [...document.querySelectorAll('#maLessonList [data-unit-stop]')].map(e => e.dataset.unitStop), ccss: !!document.querySelector('#maLessonList [data-block-stop] a.as-b'),
@@ -100,31 +102,23 @@ async function gradeLevel(b) {
       ok(S.cards.every(u => pre.includes(u)) && pre.length === S.cards.length, `${L}: a Pre marker for each unit that starts here (${pre.join(',')} / ${S.cards.join(',')})`);
       ok(S.stops.every(u => post.includes(u)) && post.length === S.stops.length, `${L}: a Post marker for each unit that ends here (${post.join(',')} / ${S.stops.join(',')})`);
       ok(S.ccss === S.marks.some(x => x.startsWith('ccss:')), `${L}: a CCSS marker when the domain has its CCSS assessment`);
-      const lo = await p.evaluate(CONTRAST, '.ll-map .ll-am, .ll-map .ll-bar');
+      const lo = await p.evaluate(CONTRAST, '.ll-map .gb-as, .ll-map .gb-c');
       ok(!lo.length, `${L}: marker and bar text contrast >= 4.5 (${JSON.stringify(lo.slice(0, 2))})`);
       // hover opens nothing
-      await p.hover('.ll-map .ll-tick'); await p.waitForTimeout(150);
+      await p.hover('.ll-map .gb-c'); await p.waitForTimeout(150);
       ok((await pop()).n === 0, `${L}: hovering a square opens nothing`);
       // a lesson square (the middle one): its pop-up, the same buttons as its row
       const j = Math.floor(S.n / 2), R = S.rows[j];
       await tapEl(`.ll-map [data-glance-lesson="${j}"]`);
       let P = await pop();
       ok(P.n === 1 && P.title === R.title, `${L}: lesson square opens its lesson (${P.title} / ${R.title})`);
-      ok(/W\d\d/.test(P.text) && P.teach && P.parts && P.nav === 2, `${L}: lesson pop-up has its week, Teach, Parts, Previous / Next`);
-      ok(JSON.stringify(P.rowHrefs) === JSON.stringify(R.hrefs), `${L}: lesson pop-up buttons are the row's (${P.rowHrefs.length} / ${R.hrefs.length})`);
+      // B2 (13 Dec): the lesson pop-up is short: its week, Mark as taught, Open lesson (the row's Slides link)
+      ok(/W\d\d/.test(P.text) && (P.mark || P.notBuilt) && !P.nav, `${L}: lesson pop-up has its week and Mark as taught`);
+      ok(P.open ? R.hrefs.includes(P.open) : P.notBuilt && !R.hrefs.length, `${L}: Open lesson is the row's Slides link (${P.open})`);
       ok(!P.small.length, `${L}: pop-up targets >= 44 px (${P.small.slice(0, 3).join(', ')})`);
       await checkLinks(L + ' lesson', P);
-      if (j < S.n - 1) { await p.click('[data-glance-popup] [data-glance-step="1"]'); await p.waitForTimeout(120); P = await pop(); ok(P.n === 1 && P.title === S.rows[j + 1].title, `${L}: Next lesson shows lesson ${j + 2}`); }
       await p.keyboard.press('Escape'); await p.waitForTimeout(80);
       ok((await pop()).n === 0, `${L}: Escape closes the pop-up`);
-      // Parts from the pop-up opens the home Parts dialog (first pacing of each domain)
-      if (pace === 'Standard' && P.parts) {
-        await tapEl(`.ll-map [data-glance-lesson="${j}"]`); await p.click('[data-glance-popup] [data-parts]');
-        const dlg = await p.waitForSelector('#maParts [data-part-row]', { timeout: 8000 }).then(() => true).catch(() => false);
-        ok(dlg, `${L}: Parts in the pop-up opens the Parts dialog`);
-        ok((await pop()).n === 0, `${L}: the pop-up closes when Parts opens`);
-        await p.click('#maParts [data-close]').catch(() => { }); await p.waitForTimeout(150);
-      }
       // an other lesson box
       if (S.others.length) { const o = S.others[0];
         await tapEl(`.ll-map [data-glance-other="${o}"]`); P = await pop();
@@ -138,9 +132,10 @@ async function gradeLevel(b) {
         ok(P.steps >= (S.cards.includes(u) ? 2 : 0) + (S.stops.includes(u) ? 1 : 0), `${L}: unit ${u} pop-up has its assessments (${P.steps})`);
         await checkLinks(L + ' unit ' + u, P);
       }
-      // one at a time: a second tap on another square replaces the pop-up
-      await tapEl(`.ll-map [data-glance-lesson="0"]`); await tapEl(`.ll-map [data-glance-lesson="${S.n - 1}"]`);
-      P = await pop(); ok(P.n === 1 && P.title === S.rows[S.n - 1].title, `${L}: one pop-up at a time`);
+      // one at a time: a second tap on another block replaces the pop-up (the next block: a pop-up may cover blocks further away)
+      const j2 = Math.min(1, S.n - 1);
+      await tapEl(`.ll-map [data-glance-lesson="0"]`); await tapEl(`.ll-map [data-glance-lesson="${j2}"]`, true);
+      P = await pop(); ok(P.n === 1 && P.title === S.rows[j2].title, `${L}: one pop-up at a time`);
       // a tap outside closes it
       await p.mouse.click(5, 300); await p.waitForTimeout(100); ok((await pop()).n === 0, `${L}: a tap outside closes the pop-up`);
       // every assessment marker
@@ -206,22 +201,15 @@ async function intervention(b) {
         for (const n of [...new Set([0, ls.length - 1])].filter(n => n >= 0 && ls.length)) {
           const [id, st] = ls[n];
           await tapEl(`${sel} [data-glance-row="${r}"] [data-glance-n="${n}"]`); P = await pop();
-          ok(P.n === 1 && new RegExp('lesson ' + (n + 1) + ' of ' + ls.length).test(P.kicker), `${L} ${r}: lesson ${n + 1} pop-up (${P.kicker})`);
-          const row = await p.evaluate(([id]) => { const q = document.querySelector('.gl-pop .ll-ls'); return q ? { id: q.dataset.lessonRow, slides: !!q.querySelector('[data-open-lesson]') || !!q.querySelector('.ll-none') } : null; }, [id]);
-          ok(row && row.id === id && row.slides, `${L} ${r}: the lesson pop-up holds its ladder row (${row && row.id} / ${id})`);
+          ok(P.n === 1 && new RegExp('lesson ' + (n + 1) + ' of ' + ls.length, 'i').test(P.kicker), `${L} ${r}: lesson ${n + 1} pop-up (${P.kicker})`);
+          const row = await p.evaluate(([id]) => { const q = document.querySelector('.gl-pop'), a = q && q.querySelector('a[data-open-lesson]'); return q ? { id: a ? a.dataset.lesson : id, slides: !!a || /Not built yet/.test(q.innerText), mark: !!q.querySelector('button[data-mark]') || !a, conn: /connection/i.test(q.innerText) } : null; }, [id]);
+          ok(row && row.id === id && row.slides && row.mark && !row.conn, `${L} ${r}: the lesson pop-up has Mark as taught and Open lesson for its lesson (${row && row.id} / ${id})`);
           await checkLinks(`${L} ${r} lesson ${n + 1}`, P);
-          if (n === 0 && ls.length > 1) { await p.click('.gl-pop .gl-nav button:last-child'); await p.waitForTimeout(100); P = await pop();
-            ok(P.n === 1 && / lesson 2 of /.test(P.kicker), `${L} ${r}: Next lesson steps along the chain`); }
         }
       }
       await p.keyboard.press('Escape'); await p.waitForTimeout(60); ok((await pop()).n === 0, `${L}: Escape closes the pop-up`);
     }
-    // the paperclip from a lesson pop-up (one pop-up at a time: the paperclip replaces it)
     await tapEl('.pwg-full [data-glance-lesson]');
-    const clip = await p.$('.gl-pop [data-clip]');
-    if (clip) { await clip.click(); await p.waitForTimeout(150);
-      const c = await p.evaluate(() => ({ pops: document.querySelectorAll('.pwl-pop').length, clip: !!document.querySelector('.pwl-pop [data-clip-sec]') }));
-      ok(c.pops === 1 && c.clip, `${S}: the paperclip opens from the lesson pop-up, alone (${JSON.stringify(c)})`); }
     await p.mouse.click(5, 400); await p.waitForTimeout(80); ok(!(await p.$('.pwl-pop')), `${S}: a tap outside closes it`);
     ok(!errs.length, `${S}: no page errors (${errs.slice(0, 2).join(' | ').slice(0, 300)})`);
     await ctx.close();
@@ -238,11 +226,11 @@ async function intervention(b) {
   await p.evaluate(() => document.querySelector('#maStrand .pwg-crit [data-glance-lesson]').scrollIntoView({ block: 'center' }));
   await p.click('#maStrand .pwg-crit [data-glance-lesson]'); await p.waitForTimeout(150);
   const P = await p.evaluate(POP, '.gl-pop');
-  ok(P.n === 1 && P.parts, 'home app: a square opens its lesson pop-up with Parts');
+  ok(P.n === 1 && P.mark && !!P.open, 'home app: a block opens its lesson pop-up with Mark as taught and Open lesson');
   const r = await p.evaluate(() => { const q = document.querySelector('.gl-pop'), b = document.querySelector('#maStrand .pwg-crit [data-glance-lesson]').getBoundingClientRect(), t = q.getBoundingClientRect(); return { dy: Math.round(t.top - b.bottom), dx: Math.round(t.left - b.left) }; });
   ok(Math.abs(r.dy - 6) <= 2 || r.dy < 0, `home app: the pop-up sits by its square (zoomed page) ${JSON.stringify(r)}`);
-  await p.click('.gl-pop [data-parts]'); const dlg = await p.waitForSelector('#maParts [data-part-row]', { timeout: 8000 }).then(() => true).catch(() => false);
-  ok(dlg && !(await p.$('.gl-pop')), 'home app: Parts opens the home Parts dialog, the pop-up closes');
+  await p.click('.gl-pop [data-mark]'); await p.waitForTimeout(100);
+  ok(await p.evaluate(() => /Set up a class on the Progress page/.test((document.querySelector('.gl-pop') || {}).innerText || '')), 'home app: with no class set up, Mark as taught says to set up a class (pop-up stays)');
   ok(!errs.length, `home app: no page errors (${errs.join(' | ').slice(0, 300)})`);
   await ctx.close();
 }

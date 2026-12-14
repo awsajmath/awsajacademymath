@@ -164,7 +164,8 @@
         var w = ri(r, t.lo, t.hi), a, b;
         if (op === '+') {
           a = ri(r, 1, w - 1); b = w - a;
-          if (t.lo > 10) { var crosses = a < 10 && w > 10; if (crosses !== !!t.cross) continue; if (!t.cross && a < 10) continue; }
+          // (not across 10: a teen and some more inside the same ten, 14 + 3; landing on 20, 14 + 6, makes the next ten)
+          if (t.lo > 10) { var crosses = a < 10 && w > 10; if (crosses !== !!t.cross) continue; if (!t.cross && (a < 10 || w === 20)) continue; }
           if (b > 9) continue;
         } else {
           a = w; b = ri(r, 1, w - 1);

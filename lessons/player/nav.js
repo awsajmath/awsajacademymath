@@ -228,7 +228,7 @@
   // printable manipulatives and the materials list (manip.js, loaded when the menu first opens)
   let manipP = null; const MP = () => window.AwsajManip;
   const loadManip = () => manipP || (manipP = new Promise(res => { if (MP()) return res(MP()); const sc = document.createElement('script');
-    sc.src = PLAYER_DIR + 'manip.js'; sc.onload = () => { res(MP()); if (printBox.classList.contains('open')) renderPrint(); }; sc.onerror = () => res(null); document.head.appendChild(sc); }));
+    sc.src = PLAYER_DIR + 'manip.js'; sc.onload = () => { const r = (MP() && MP().ready) || Promise.resolve(); r.then(() => { res(MP()); if (printBox.classList.contains('open')) renderPrint(); }); }; sc.onerror = () => res(null); document.head.appendChild(sc); }));
   const mpOn = id => st['mp_' + id] !== false;
   const rowOpen = {};
   function renderPrint() {
@@ -245,7 +245,7 @@
     const sw = (k, t) => `<label class="pm-chip"><input type="checkbox" data-st="${k}" ${stOn(k) ? 'checked' : ''}><span>${t}</span></label>`;
     let h = `<div class="nph"><b>${LU('printer')} Print</b><button class="npx" data-x="1" title="Close (Esc)" aria-label="Close">${LU('x')}</button></div><div class="npb">`;
     // the Short lesson (short.js): when it is on, its set comes first (teaching slides, assistant pages, student sheets)
-    const SH = window.AwsajShort; if (SH && SH.on() && SH.printRows) h += SH.printRows();
+    const SH = window.AwsajShort; if (SH && (SH.on() || (SH.menu && SH.menu())) && SH.printRows) h += SH.printRows();
     h += dd('stu', 'users', 'For students', 'Sheets, practice, cards');
     if (ddOpen.stu) {
       h += row('lesson', 'file-text', 'Student sheet', 'Warm-up, lesson and exit ticket', 'Parts',
@@ -286,7 +286,7 @@
     const b = e.target.closest('button'); if (!b) return;
     /* teacher wording presets */ if (b.dataset.twpre) { twPreset(b.dataset.twpre); return renderPrint(); }
     if (b.dataset.x) return closeAll();
-    if (b.dataset.shortgo) { closeAll(); return window.AwsajShort.print(); }
+    if (b.dataset.shortgo) { closeAll(); return window.AwsajShort.print(b.dataset.shortgo); }
     if (b.dataset.shortset) { closeAll(); return window.AwsajShort.open(); }
     if (b.dataset.build) { closeAll(); return window.AwsajRegen && window.AwsajRegen.xpBuilder(); }
     if (b.dataset.dd) { ddOpen[b.dataset.dd] = !ddOpen[b.dataset.dd]; return renderPrint(); }
@@ -389,7 +389,7 @@
       /* manipulatives and the materials list (manip.js) */
       const M = (sel.cards || sel.mats) ? await loadManip() : null;
       if (M && ((sel.cards && mpOn('__list')) || sel.mats)) { css += '\n' + M.CSS; main += '<div data-st="mp___list">' + M.listPage(L, [hasStudent ? ['Student sheet', '1 per student', 'Print > For students > Student sheet'] : null, L.cards ? ['Answer cards (no writing access)', '1 set per student who needs them', 'Print > Cards and manipulatives'] : null].filter(Boolean)) + '</div>'; }
-      if (M && sel.cards) { if (!css.includes('.mp-pg')) css += '\n' + M.CSS; M.forLesson(L).filter(m => mpOn(m.id)).forEach(m => { main += `<div class="mp-pg" data-st="mp_${m.id}">${M.page(m.id, L)}</div>`; }); }
+      if (M && sel.cards) { if (!css.includes('.mp-pg')) css += '\n' + M.CSS; M.forLesson(L).filter(m => mpOn(m.id)).forEach(m => { (M.pages ? M.pages(m.id, L) : [{ svg: M.page(m.id, L) }]).forEach(pg => { main += `<div class="mp-pg${pg.land ? ' mp-land' : ''}" data-st="mp_${m.id}">${pg.svg}</div>`; }); }); }
       if (sel.cards && canPart('cards')) {
         if (stOn('nowrite') && L.cards) (await pdfPages(L.cards)).forEach(src => { main += `<div class="imgpage st-nowrite"><img src="${src}" alt="No writing answer cards"></div>`; });
         if (stOn('visual') && L.visualHtml) { const V = await loadSheetPages(L.visualHtml); if (!css.includes(V.css)) css += '\n' + V.css;
@@ -857,6 +857,8 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   window.AwsajNav.closeAll = closeAll;
   // Resources (M20, Tim 11 Dec): a button next to Print with this lesson's paperclip items (resbtn.js)
   if (!window.AwsajRes) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'resbtn.js'; document.body.appendChild(sc); }
+  // the class Progress store (progress_store.js, Tim 13 Dec): a Taught button beside Resources; it asks once at the last slide
+  if (!(window.AwsajProgress && window.AwsajProgress.real)) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'progress_store.js'; document.body.appendChild(sc); }
   // the Board (M21, Tim 11 Dec): a blank whiteboard on the pen rail (board.js)
   if (!window.AwsajBoard) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'board.js'; document.body.appendChild(sc); }
   const outside = e => { if (!tocBox.contains(e.target) && !printBox.contains(e.target) && !e.target.closest('#navbar')) closeAll(); };
