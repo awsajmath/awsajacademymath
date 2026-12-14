@@ -21,6 +21,10 @@ EXCLUDE = [
     'lessons/tests/*/paper',
     # weekly quizzes (Tim, 13 Dec): the site serves one PDF per week, student and key; HTML sources and items.json stay in git
     'lessons/tests/quiz-*/*.html', 'lessons/tests/quiz-*/items.json',
+    # size (Tim, 14 Dec: GitHub Pages 1 GB): nothing on the site opens these; they stay in git (Forms and tests read them there)
+    #  - assessment key HTML: Key slides rebuild from the student HTML twin and write the answers in red (lessons/paper/paper.js)
+    #  - lesson answer-card HTML: the player opens cards.pdf (L.cards)
+    'lessons/tests/*/*-key.html', 'lessons/*/cards.html',
     '*.bundle', '*.lock', 'README.md', '_config.yml', '.assetsignore', '.gitignore', '.nojekyll',
 ]
 RAW_BASE = 'https://raw.githubusercontent.com/timjmills/awsajacademymath/main/'   # public repo: cut-outs live here
