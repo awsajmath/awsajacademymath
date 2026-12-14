@@ -192,6 +192,34 @@
           h("p", { className: "gb-fine", role: "status" }, x.t === "l" ? (on ? "Taught for " + c.name + ". It shows on every page that lists this lesson." : "Marks it for " + c.name + " only.") : (on ? "Ticked as given for " + c.name + "." : "Only a tick: no dates and no scores are kept.")))) : null);
   }
 
+  // ---------- the open list's lessons under its bars (Tim, 14 Dec: "show the lessons below just like the pathway"): one
+  // card per unit or grade, one row per lesson with the lesson list's own buttons; a test is a slim line with its tick.
+  // Mark taught marks THIS class (data-awp-own: the store's which-class Taught button stays off these rows).
+  function Lessons(props) {
+    var l = props.l, c = props.c, P = AP(), n = 0;
+    var lb = function (href, icon, label, pri, title) { return h("a", { className: "ll-b" + (pri ? " pri" : ""), href: href, target: "_blank", rel: "noreferrer", title: title }, Ic(icon, 18), label); };
+    return h("div", { className: "pg-lessons", "data-pg-lessons": l.id, style: vars(l.color) }, l.rows.map(function (r) {
+      if (r.off) return null;
+      var ls = r.items.filter(function (i) { return i.t === "l"; }), d = ls.filter(function (i) { return i.key && P.isTaught(c.id, i.key); }).length;
+      return h("section", { key: r.id, className: "pg-lcard", "data-pg-lrow": r.id },
+        h("h4", null, h("b", null, r.name), h("span", null, plural(ls.length, "lesson")), h("em", null, d + " of " + ls.length + " taught")),
+        r.items.map(function (x, k) {
+          if (x.t === "a") { var gv = P.isGiven(c.id, x.key);
+            return h("div", { key: "a" + k, className: "pg-arow" + (gv ? " on" : "") }, h("span", { className: "mono" }, x.label), h("span", null, x.full),
+              h("button", { type: "button", className: "ll-b pg-mark" + (gv ? " on" : ""), "aria-pressed": gv, "data-pg-give": x.key, onClick: function () { P.give(c.id, x.key, !gv); } }, Ic("check", 18), gv ? "Given" : "Mark given")); }
+          n++; var on = !!(x.key && P.isTaught(c.id, x.key)), sub = (x.L.sub || []).join(" · ");
+          return h("div", { key: "l" + k, className: "ll-ls pg-lrow" + (on ? " done" : ""), "data-pg-lesson": x.key },
+            h("span", { className: "pg-num" + (on ? " on" : "") }, n, x.crit ? h("i", { className: "gb-dot" }) : null),
+            h("div", { className: "t" }, h("b", null, x.title), sub ? h("small", null, sub) : null),
+            x.path ? h("div", { className: "ll-lb", "data-awp-own": 1 },
+              h("button", { type: "button", className: "ll-b pg-mark" + (on ? " on" : ""), "aria-pressed": on, "data-pg-mark": x.key, title: on ? "Taught for " + c.name + ". Tap to undo." : "Mark taught for " + c.name, onClick: function () { P.mark(c.id, x.key, !on); } }, Ic("check", 18), "Taught"),
+              x.L.sheet ? lb(x.L.sheet, "sheet", "Sheet", false, "The student sheet") : null,
+              lb(x.path + "#slides" + (x.strand ? "&pw=" + encodeURIComponent(x.strand) : ""), "play", "Slides", true, "The lesson slides, with pens, tools and teacher notes"),
+              window.AwsajHome && AwsajHome.openParts ? h("button", { type: "button", className: "ll-b", "aria-haspopup": "dialog", title: "Parts: warm-up, lesson, exit ticket, homework, practice, assessment", onClick: function () { AwsajHome.openParts(x.L); } }, Ic("sheet", 18), "Parts") : null)
+              : h("span", { className: "ll-none" }, "Not built yet"));
+        }));
+    }));
+  }
   // ---------- the picker: make a class, or change what it works on
   function Picker(props) {
     var P = AP(), D = props.D, c = props.c, pk0 = c ? P.picks(c.id) : { grade: "", pace: "Standard", domains: null, strands: [] };
@@ -257,7 +285,7 @@
             h("select", { value: l.startG || "", "data-pg-start": l.strand, onChange: function (e) { P.setStartGrade(c.id, l.strand, e.target.value || null); } },
               h("option", { value: "" }, "all grades"), l.rows.map(function (r) { return h("option", { key: r.id, value: r.id }, r.name); }))) : null,
           l.href ? h("a", { className: "pg-btn", href: l.href }, "Open the strand page") : null),
-        h(Bars, { l: l, c: c })) : null; }));
+        h(Bars, { l: l, c: c }), h(Lessons, { l: l, c: c })) : null; }));
   }
 
   // ---------- All classes: Today's lessons under each class's name, then one progress card per class
