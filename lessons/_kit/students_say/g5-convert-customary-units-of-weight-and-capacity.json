@@ -1,0 +1,31 @@
+{
+ "slug": "g5-convert-customary-units-of-weight-and-capacity",
+ "scripts": {
+  "3b5936646e": "16 is 10 and 6. | 40 + 24 = [64]. / 16 × 4 = [64].",
+  "4c9c628f0f": "1 *fourth* of 12 is 3. | 3 × 3 = [9]. / 3 fourths of 12 is [9].",
+  "f3fb80b048": "12 tens is / 1 hundred and 2 tens. / I *exchange*. | 2,450 + 1,375 = [3,825].",
+  "e044ce3c96": "48 is 40 and 8. / I *share* each part. | 10 + 2 = [12]. / 48 ÷ 4 = [12].",
+  "fe20a24d8f": "16 *ounces* / make 1 pound. | 1 pound = [16] ounces.",
+  "f8a4ef530d": "4 *quarts* / fill 1 gallon. | 1 gallon = [4] quarts.",
+  "8e4a3996da": "6 × 10 / and 6 × 6. | 60 + 36 = [96]. / 6 × 16 = [96].",
+  "a034a61bc2": "*Big unit* to small unit: / multiply. / Small unit to big unit: divide. | 1 gallon = [4] quarts. / 1 pound = [16] ounces.",
+  "910a62a6ff": "Pounds are bigger. / I *multiply* by 16. | 2 × 16 = [32]. / 2 pounds = [32] ounces.",
+  "210e896e89": "1 gallon = 4 quarts. / I *multiply* by 4. | 3 × 4 = [12]. / 3 gallons = [12] quarts.",
+  "6528a8158a": "2 cups = 1 pint. / Pints are bigger. / I *divide*. | 8 ÷ 2 = [4]. / 8 cups = [4] pints.",
+  "494dc55a60": "Pounds are bigger. / I *multiply* by 16. | 3 × 16 = [48]. / 3 pounds = [48] ounces.",
+  "de28f6247f": "1 quart = 2 pints. / I *multiply* by 2. | 5 × 2 = [10]. / 5 quarts = [10] pints.",
+  "b80dec4e2a": "16 ounces = 1 pound. / I *divide* by 16. | 32 ÷ 16 = [2]. / 32 ounces = [2] pounds.",
+  "348ec8c8bf": "The *gallon bar* / shows the cups. | 1 gallon = [16] cups.",
+  "2ed86a0c1d": "Pounds are bigger. / I *multiply* by 16. | 4 × 16 = [64]. / 4 pounds = [64] ounces.",
+  "86794307ac": "1 pint = 2 cups. / I *multiply* by 2. | 6 × 2 = [12]. / 6 pints = [12] cups.",
+  "9f1decaff4": "4 quarts = 1 gallon. / I *divide* by 4. | 12 ÷ 4 = [3]. / 12 quarts = [3] gallons.",
+  "b8e9423e6d": "1 *ton* = 2,000 pounds. / I multiply. | 3 × 2,000 = [6,000]. / 3 tons = [6,000] pounds.",
+  "5dedfcb3bd": "Pounds are bigger. / I *multiply* by 16. | 5 × 16 = [80]. / 5 pounds = [80] ounces.",
+  "68d0e11009": "2 pints = 1 quart. / I *divide* by 2. | 8 ÷ 2 = [4]. / 8 pints = [4] quarts.",
+  "97b87a02a3": "1 gallon = 4 quarts. / I *multiply* by 4. | 2 × 4 = [8]. / 2 gallons = [8] quarts.",
+  "57bfdf6c11": "16 ounces = 1 pound. / I *divide* by 16. | 16, 32, 48. / 48 ounces = [3] pounds.",
+  "c1179ca5f3": "I compare / the *same unit*. | 3 pints = [6] cups. / 6 > 5, so [>].",
+  "1ca7a5533a": "*Two steps*: / gallons to quarts, / quarts to pints. | 2 × 4 = [8] quarts. / 8 × 2 = [16] pints.",
+  "5f9634ba37": "Change the pounds. / Then *add* the ounces. | 2 × 16 = [32]. / 32 + 4 = [36] ounces."
+ }
+}

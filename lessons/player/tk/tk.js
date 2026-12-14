@@ -503,8 +503,9 @@
       (BB('load', 'download', 'Load this problem', { cls: 'wy-load' + (ctx.loaded ? ' done' : ''), adis: !can, ws: 'Load', hid: dmo,
         title: can ? (ctx.loaded ? 'Load this problem again: its numbers, the answer hidden' : 'Load this problem: its numbers, the answer hidden') : 'This problem has nothing to load in this tool' })) +
       `<button type="button" class="wy-eye" data-t="eye"${ans && !nod ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}" aria-label="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
-      (BB('steps', 'list-ordered', st && st.i && st.i < n ? 'Next step' : 'Show steps', { cls: 'wy-steps', hid: !ans || dmo || nod, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
-      BB('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play', { cls: 'wy-play', hid: dmo || !(st && st.looped && n && !RM()), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps again' })) +
+      // two step buttons (Tim, 12 Dec: "Next Step, Play Steps"): one step a tap, or the steps playing by themselves
+      (BB('steps', 'fwd', 'Next step', { cls: 'wy-steps', hid: !ans || dmo || nod, title: 'Show the next step of how the answer is found', ws: 'Next step' }) +
+      BB('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play steps', { cls: 'wy-play', hid: !ans || dmo || nod || RM(), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps one after another', ws: playing ? 'Pause' : 'Play steps' })) +
       // Clear: the tool's own clear and the drawing; a tool with no clear of its own has one button, Clear = Start again
       (clearCtl(ctx) ? BB('clear', 'eraser', 'Clear', { title: 'Clear: ' + (clearCtl(ctx).label || 'clear').replace(/^Clear:?\s*/i, '').toLowerCase() + ', and the drawing', ws: 'Clear' }) +
         BB('reset', 'reset', 'Start again', { title: ctx.loaded ? 'Start again: back to the problem as loaded' : 'Start again: back to how it opened', ws: 'Again' })
@@ -590,7 +591,7 @@
     }
     if (t === 'load') return loadThis(ctx, true);
     if (t === 'steps') return nextStep(ctx);
-    if (t === 'play') { if (!ctx.stp) return; if (ctx.stp.play) pauseLoop(ctx); else startLoop(ctx, true); return paintBar(ctx); }
+    if (t === 'play') { if (!ctx.stp) { ctx.stp = mkSteps(ctx); } if (ctx.stp.play) pauseLoop(ctx); else startLoop(ctx, true); return paintBar(ctx); }
     if (t === 'eye') {
       // showing or hiding the answer is not a move (tool audit, 29 Nov): Undo stays for the class's own moves
       if (s.all) { leaveSteps(ctx, true); s.all = false; if (s.revBefore) { s.rev = s.revBefore; delete s.revBefore; } if (def.answer) def.answer(ctx, false); return ctx.draw(); }
@@ -767,7 +768,7 @@
     pauseLoop(ctx);
     const n = ctx.stp.list.length, i = ctx.stp.i >= n ? 1 : ctx.stp.i + 1;
     goStep(ctx, i);
-    if (i === n) startLoop(ctx);
+    paintBar(ctx);
   }
   // leave the steps: keep what shows now (keep) or go back to the state under the steps
   function leaveSteps(ctx, back) {
@@ -790,7 +791,7 @@
     st.t = setTimeout(tick, now ? 60 : TKX.loopPause);
     paintBar(ctx);
   }
-  const TKX = { stepMs: 1500, loopPause: 2600 };
+  const TKX = { stepMs: 1500, loopPause: 2600, demoMs: 2600, demoHopMs: 3400 };
 
   /* ---------------- Show me | Try it (M18, Tim 11 Dec; mockup /mnt/project-files/m18-tools/mockups/numberline-*.png).
      A tool with def.demo(ctx, P) opens on the problem in Show me: the problem's equation big over the picture (the numbers
@@ -853,11 +854,26 @@
     if (fwd && step && step.anim && !RM()) ctx._anim = () => { ctx.hop = step.anim(ctx) || null; };
     goStep(ctx, i);
   }
+  // Play steps in Show me (Tim, 12 Dec): the steps go on by themselves, a step with a hop gets time to finish; it stops at
+  // the answer, and any other tap stops it
+  function demoPlay(ctx) {
+    const st = ctx.stp; if (!st) return;
+    ctx.allOn = false; clearTimeout(st.t); st.play = true;
+    if (st.i >= st.list.length) { restore(ctx, JSON.parse(st.base)); st.i = 0; }
+    const tick = () => {
+      if (!LIVE.has(ctx) || !ctx.root.isConnected || ctx.stp !== st || !st.play || ctx.mode !== 'show') return;
+      goDemo(ctx, st.i + 1);
+      if (st.i >= st.list.length) { st.play = false; return paintDemo(ctx); }
+      const nx = st.list[st.i]; st.t = setTimeout(tick, nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs);
+    };
+    if (st.i === 0) tick(); else { paintDemo(ctx); st.t = setTimeout(tick, 400); }
+  }
   function stopAnim(ctx) { ctx._anim = null; if (ctx.hop && ctx.hop.stop) { try { ctx.hop.stop(); } catch (e) { /* */ } } ctx.hop = null; }
   function setMode(ctx, m) {
     if (!ctx.dplan) m = 'try';
     LS.set(K_PREF + 'mode', m);
     stopAnim(ctx);
+    if (ctx.stp) stopLoop(ctx);
     if (m === 'show') { ctx.mode = 'show'; ctx.stp = null; ctx.allOn = false; restore(ctx, JSON.parse(ctx.start)); startDemo(ctx, 1); return; }
     ctx.mode = 'try'; leaveSteps(ctx, true); ctx.s.all = false; ctx.draw();
   }
@@ -890,7 +906,8 @@
       (p.opt ? `<button type="button" class="dm-opt" data-dm="opt" aria-pressed="${!!p.opt.on}">${esc(p.opt.label)}</button>` : '') +
       `<div class="dm-nav"><button type="button" class="dm-back" data-dm="back" aria-label="Back a step"${i <= 1 ? ' disabled' : ''}>${icon('back')}</button>` +
       (last ? `<button type="button" class="dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<span class="dm-dots" aria-label="Step ${i} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
-      `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}</button></div>`;
+      `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button></div>` +
+      (last ? '' : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
   }
   function demoClick(ctx, e) {
     const b = e.target.closest && e.target.closest('button'); if (!b) return;
@@ -899,6 +916,8 @@
     if (t === 'fb') return feedback(ctx, b);
     if (t === 'gear') return gear(ctx);
     if (!st) return;
+    if (t === 'dplay') { if (st.play) { stopLoop(ctx); return paintDemo(ctx); } return demoPlay(ctx); }
+    stopLoop(ctx);
     if (t === 'next') return goDemo(ctx, st.i + 1);
     if (t === 'back') return goDemo(ctx, st.i - 1);
     if (t === 'replay') { ctx.allOn = false; restore(ctx, JSON.parse(st.base)); st.i = 0; return goDemo(ctx, 1); }

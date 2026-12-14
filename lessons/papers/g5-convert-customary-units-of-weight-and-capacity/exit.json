@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Convert customary units of weight and capacity",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Convert_customary_units_of_weight_and_capacity-exit-1",
+   "n": 1,
+   "prompt": "1 pound = 16 ounces. Convert 5 pounds to ounces.",
+   "kind": "text",
+   "answer_line": "5 × 16 = ___\n5 pounds = ___ ounces",
+   "read_aloud": "Say: \"1 pound = 16 ounces. Convert 5 pounds to ounces.\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Convert customary units of weight and capacity",
+    "url": "lessons/g5-convert-customary-units-of-weight-and-capacity/",
+    "problem": "Exit 1"
+   },
+   "answer": "80",
+   "answer_full": "80",
+   "work": "<p class=\"frame\">5 × 16 = <span class=\"box\"></span></p><p class=\"frame\">5 pounds = <span class=\"box\"></span> ounces</p>",
+   "teacher": {
+    "introduce": "We convert 5 pounds to ounces.",
+    "ell": "Remind once: “Big to small?”",
+    "tier2": "Allow the facts card."
+   }
+  },
+  {
+   "id": "G5_Convert_customary_units_of_weight_and_capacity-exit-2",
+   "n": 2,
+   "prompt": "2 pints = 1 quart. Convert 8 pints to quarts.",
+   "kind": "text",
+   "answer_line": "8 ÷ 2 = ___\n8 pints = ___ quarts",
+   "read_aloud": "Say: \"2 pints = 1 quart. Convert 8 pints to quarts.\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Convert customary units of weight and capacity",
+    "url": "lessons/g5-convert-customary-units-of-weight-and-capacity/",
+    "problem": "Exit 2"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "work": "<p class=\"frame\">8 ÷ 2 = <span class=\"box\"></span></p><p class=\"frame\">8 pints = <span class=\"box\"></span> quarts</p>",
+   "teacher": {
+    "introduce": "We convert 8 pints to quarts.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Allow the facts card."
+   }
+  }
+ ]
+}

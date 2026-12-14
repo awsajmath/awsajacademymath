@@ -1,0 +1,27 @@
+{
+ "slug": "g3-draw-scaled-picture-and-bar-graphs",
+ "scripts": {
+  "dee0a74c2b": "5 × 6 is / *6 fives*. | 5, 10, 15, 20, 25, 30. / 5 × 6 = [30].",
+  "cf5012c072": "40 is / 4 *tens*. | 40 ÷ 10 = [4].",
+  "21c88886e8": "1 circle / stands for *2*. | 2, 4, 6. / [6] children.",
+  "1519139213": "14 ones is / 1 ten and 4 ones. / I *exchange*. | 6 + 8 = [14]. / 246 + 138 = [384].",
+  "091c4e861a": "I count / in *5s*. | 5, 10, 15, [20].",
+  "c5ef05a702": "I count / in *2s*. | 2, 4, 6, 8, [10].",
+  "2e482b7148": "1 circle / stands for *10 riyals*. | 10, 20, 30. / [30] riyals.",
+  "42a1cc43f8": "The *key* tells / what 1 picture is worth. / The *scale* counts up the side. | 1 picture stands for [2]. / I count in [2s].",
+  "6c60c51d2b": "1 circle / stands for *2 books*. | 2, 4, 6, 8. / 8 books is [4] circles.",
+  "356e0bb2d0": "The *scale* / counts in 5s. | 5, 10, 15, 20. / The bar stops at [20].",
+  "3a39e90afe": "The *scale* / counts in 5s. | Dates stop at [20]. / Orange stops at [10].",
+  "ecd003eaf0": "1 circle / stands for *5 children*. | 5, 10, 15, 20. / 20 is [4] circles.",
+  "49713e1e03": "The *scale* / counts in 10s. | Red [30], blue [50]. / White [40].",
+  "137c85eebe": "1 circle / stands for *2 stickers*. | 2, 4, 6. / 6 is [3] circles.",
+  "8c8d706d58": "The *scale* / counts in 2s. | 2, 4, 6, 8. / The bar stops at [8].",
+  "995951c42c": "1 circle / stands for *10 riyals*. | 10, 20, 30, 40, 50. / 50 is [5] circles.",
+  "ee75da5e1e": "3 circles make 30. / *Half* a circle is 5. | 30 + 5 = 35. / [3 and a half] circles.",
+  "46cca4c90a": "1 circle / stands for *5 books*. | 5, 10, 15, 20. / 20 is [4] circles.",
+  "254e3acb79": "The *scale* / counts in 5s. | Monday stops at [25]. / Tuesday stops at [35].",
+  "85835e1c8d": "1 circle / stands for *5 shells*. | I count in 5s to 45. / 45 is [9] circles.",
+  "79e0ed1559": "The *key* must count / to every number. | 40, 25, 50 / are in the 5s count. / The key is [5].",
+  "39090272c7": "The *scale* / counts in 10s. | 10, 20, 30. / The bar stops at [30]."
+ }
+}
