@@ -1,0 +1,102 @@
+{
+ "ido-2": {
+  "goal": "We find: how many right angles the rectangle has.",
+  "steps": [
+   "Fold a paper corner to make a square corner.",
+   "Fit it in each vertex (corner) of the rectangle.",
+   "Does it fit exactly? Check all 4 vertices.",
+   "It fits at all 4. Mark each with a small square.",
+   "Count the small squares: 4.",
+   "So the rectangle has 4 right angles."
+  ],
+  "why": "All 4 vertices of the rectangle are square corners, so it has 4 right angles.",
+  "say": [
+   "Every corner of a rectangle",
+   "is a square corner.",
+   "The rectangle has 4 right angles."
+  ],
+  "answer": "The rectangle has 4 right angles."
+ },
+ "pre-1": {
+  "goal": "We find: how many corners a rectangle has.",
+  "steps": [
+   "Touch each corner (vertex) of the rectangle once.",
+   "Count as you touch: 1, 2, 3, 4.",
+   "So a rectangle has 4 corners (vertices)."
+  ],
+  "why": "We touched each corner once and counted 4, so a rectangle has 4 corners.",
+  "say": [
+   "I touch each corner and count.",
+   "A rectangle has 4 corners."
+  ],
+  "answer": "A rectangle has 4 corners."
+ },
+ "wedo-1": {
+  "goal": "We find: how many right angles the shape has.",
+  "steps": [
+   "Fold a paper corner to make a square corner.",
+   "Fit it in the 2 bottom vertices (corners). It fits exactly.",
+   "Fit it in the roof vertices. It does not fit.",
+   "Mark each right angle with a small square.",
+   "Count the small squares: 2.",
+   "So the shape has 2 right angles, the 2 bottom corners."
+  ],
+  "why": "Only the 2 bottom vertices are square corners; the roof vertices are not.",
+  "say": [
+   "The bottom corners are square corners.",
+   "The roof corners are not.",
+   "The shape has 2 right angles."
+  ],
+  "answer": "The shape has 2 right angles (the 2 bottom corners)."
+ },
+ "youdo-3": {
+  "goal": "We find: how many right angles the square has.",
+  "steps": [
+   "Fold a paper corner to make a square corner.",
+   "Fit it in each vertex (corner) of the square.",
+   "It fits exactly at all 4 vertices.",
+   "Mark each right angle with a small square. Count: 4.",
+   "So the square has 4 right angles."
+  ],
+  "why": "All 4 vertices of the square are square corners, so it has 4 right angles.",
+  "say": [
+   "I test each corner.",
+   "A square has 4 right angles."
+  ],
+  "answer": "The square has 4 right angles."
+ },
+ "youdo-4": {
+  "goal": "We find: how many right angles the triangle has.",
+  "steps": [
+   "Fold a paper corner to make a square corner.",
+   "Fit it in each of the 3 vertices (corners).",
+   "It fits exactly at 1 vertex. Mark it with a small square.",
+   "At the other 2 vertices it does not fit.",
+   "So the triangle has 1 right angle."
+  ],
+  "why": "Only 1 of the triangle's 3 vertices is a square corner, so it has 1 right angle.",
+  "say": [
+   "I test each corner.",
+   "This triangle has 1 right angle."
+  ],
+  "answer": "The triangle has 1 right angle."
+ },
+ "youdo-6": {
+  "goal": "We find: a shape to draw with exactly 2 right angles.",
+  "steps": [
+   "Draw a bottom line on a grid line.",
+   "From each end, draw a line straight up on the grid.",
+   "The 2 bottom vertices (corners) are square corners.",
+   "Join the 2 tops to one high point with slanted lines.",
+   "Test each vertex with a paper corner. Only the 2 bottom ones fit.",
+   "So my house shape has exactly 2 right angles."
+  ],
+  "why": "The 2 bottom vertices are square corners and the slanted roof vertices are not, so there are exactly 2.",
+  "say": [
+   "I draw 2 square corners.",
+   "The top lines slant.",
+   "My shape has 2 right angles."
+  ],
+  "answer": "Any shape with exactly 2 right angles is right, for example a house shape."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "pre-2": {
+  "goal": "We find: what fraction is shaded.",
+  "steps": [
+   "Count all the equal parts: 6.",
+   "Write 6 as the denominator (bottom number).",
+   "Count the shaded parts: 4.",
+   "Write 4 as the numerator (top number).",
+   "So 4/6 (4 sixths) is shaded."
+  ],
+  "why": "4 of the 6 equal parts are shaded, so it is 4/6.",
+  "say": [
+   "The numerator counts the shaded parts.",
+   "The denominator counts all parts.",
+   "4 of 6 equal parts.",
+   "It is 4/6."
+  ],
+  "answer": "4/6 (4 sixths) is shaded."
+ }
+}

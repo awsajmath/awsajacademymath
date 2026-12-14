@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We decide: is 1 fourth (quarter) shaded?",
+  "steps": [
+   "Count the equal parts: 4.",
+   "4 equal parts are fourths (quarters).",
+   "Count the shaded parts: 1.",
+   "So yes, one fourth is shaded. Circle yes."
+  ],
+  "why": "1 of the 4 equal parts is shaded, so one fourth is shaded.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "One fourth is shaded.",
+   "I circle yes."
+  ],
+  "answer": "Yes, one fourth (quarter) is shaded."
+ }
+}

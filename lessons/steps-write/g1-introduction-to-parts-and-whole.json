@@ -15,5 +15,22 @@
    "The shape has 5 vertices."
   ],
   "answer": "The shape has 5 vertices."
+ },
+ "youdo-6": {
+  "goal": "We decide: is the sun a part of the house?",
+  "steps": [
+   "The house is the whole.",
+   "A part is inside the whole.",
+   "Is the sun in the house? No, it is in the sky.",
+   "So the sun is not a part of the house. Circle No."
+  ],
+  "why": "The sun is in the sky, not in the house, so it is not a part of the house.",
+  "say": [
+   "The house is the whole.",
+   "A part is in the whole.",
+   "The sun is not in the house.",
+   "It is not a part."
+  ],
+  "answer": "No, the sun is not a part of the house, because it is in the sky, not in the house."
  }
 }

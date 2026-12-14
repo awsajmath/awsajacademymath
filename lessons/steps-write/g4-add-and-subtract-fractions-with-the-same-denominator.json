@@ -1,0 +1,18 @@
+{
+ "pre-0": {
+  "goal": "We find: how many fifths are shaded.",
+  "steps": [
+   "Count all the equal parts: 5. Each part is 1 fifth.",
+   "Count the shaded parts: 1 fifth, 2 fifths, 3 fifths.",
+   "The numerator is 3. The denominator is 5.",
+   "So 3 fifths (3/5) are shaded."
+  ],
+  "why": "3 of the 5 equal parts are shaded, so it is 3 fifths.",
+  "say": [
+   "I count the equal parts.",
+   "1 fifth, 2 fifths, 3 fifths.",
+   "3 fifths are shaded."
+  ],
+  "answer": "3 fifths (3/5) are shaded."
+ }
+}

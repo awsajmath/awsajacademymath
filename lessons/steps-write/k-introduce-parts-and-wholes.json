@@ -29,5 +29,23 @@
    "The triangle is the 2nd shape."
   ],
   "answer": "The triangle is the 2nd shape."
+ },
+ "ido-0": {
+  "goal": "We decide: when the 2 parts change places, is the whole the same?",
+  "steps": [
+   "Count the parts: 2 and 3.",
+   "Count the whole: 5.",
+   "Change places: 3 and 2.",
+   "Count the whole again: 5.",
+   "So circle Yes. The whole is the same: 5."
+  ],
+  "why": "No cube is added or taken away, so 3 and 2 still make 5.",
+  "say": [
+   "2 and 3, or 3 and 2.",
+   "The whole is the same.",
+   "The whole is 5."
+  ],
+  "answer": "Yes, the whole is the same: 5.",
+  "note": "The card says 'Swap the parts'; the steps say 'change places' (we never say swap)."
  }
 }
