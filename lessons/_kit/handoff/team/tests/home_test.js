@@ -1,6 +1,14 @@
 // home_test.js: the home app's My class, Today, This week, assessments and print pack (home/home.js; Simplify 1, 4, 5, 10).
 // Usage: serve the repo root (python3 -m http.server 8977), then: node home_test.js 8977
 const { chromium } = require('playwright');
+// a lesson's one data file (lessons/bundles/<slug>.z: "AWZ1", length, deflated JSON; databundles.js), changed by fn
+const editBundle = async (r, fn) => {
+  const zl = require('zlib'), res = await r.fetch(); if (!res.ok()) return r.fulfill({ response: res });
+  const b = await res.body(), z = b.slice(0, 4).toString() === 'AWZ1';
+  const j = JSON.parse((z ? zl.inflateRawSync(b.slice(8)) : b).toString('utf8')); fn(j);
+  const raw = Buffer.from(JSON.stringify(j), 'utf8'), n = Buffer.alloc(4); n.writeUInt32LE(raw.length);
+  return r.fulfill({ status: 200, contentType: 'application/octet-stream', body: z ? Buffer.concat([Buffer.from('AWZ1'), n, zl.deflateRawSync(raw)]) : raw });
+};
 const PORT = process.argv[2] || '8977', BASE = `http://localhost:${PORT}/`;
 let pass = 0, fail = 0;
 const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };
@@ -92,11 +100,9 @@ const noHomework = pg => pg.route('**/lessons/papers/g3-convert-to-the-24-hour-c
   // with no server running (the pages are served from disk by a route shim), read the file from the repo instead
   let j; try { j = await (await r.fetch()).json(); } catch (e) { j = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '../../../../..', decodeURIComponent(new URL(r.request().url()).pathname)), 'utf8')); }
   j.parts = (j.parts || []).filter(x => x.key !== 'homework'); await r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }); })
-  // the live site reads it from the lesson's one data file (lessons/bundles/<slug>.json, databundles.js, 13 Dec)
-  .then(() => pg.route('**/lessons/bundles/g3-convert-to-the-24-hour-clock.json', async r => {
-    const res = await r.fetch(); if (!res.ok()) return r.fulfill({ response: res });
-    const j = await res.json(); if (j['papers/parts']) j['papers/parts'].parts = (j['papers/parts'].parts || []).filter(x => x.key !== 'homework');
-    await r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }); }));
+  // the live site reads it from the lesson's one data file (lessons/bundles/<slug>.z, databundles.js, 13 Dec)
+  .then(() => pg.route('**/lessons/bundles/g3-convert-to-the-24-hour-clock.z', r => editBundle(r, j => {
+    if (j['papers/parts']) j['papers/parts'].parts = (j['papers/parts'].parts || []).filter(x => x.key !== 'homework'); })));
 async function withClass(b, cls, when) {
   const r = await open(b);
   if (when) await r.p.clock.setFixedTime(new Date(when));
