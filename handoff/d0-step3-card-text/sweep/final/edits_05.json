@@ -1,0 +1,716 @@
+[
+ {
+  "fid": 1000,
+  "set": {
+   "visual": [
+    "Draw a number line from 0.",
+    "Jump the value of each coin."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Jumping each coin from 25 would count the first 25 twice; start at 0."
+ },
+ {
+  "fid": 1002,
+  "set": {
+   "visual": [
+    "Shade 64 squares on a 10 by 10 grid.",
+    "Count the empty squares to 70.",
+    "Count the empty rows of 10 to 100.",
+    "Add the 2 counts."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: a 10 by 10 grid, not a 100 square."
+ },
+ {
+  "fid": 1005,
+  "set": {
+   "concrete": [
+    "Copy the counters in 2 rows of 5.",
+    "Count the first row: 5.",
+    "Count on along the second row."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Put 10 counters stated the answer to How many counters."
+ },
+ {
+  "fid": 1015,
+  "set": {
+   "concrete": [
+    "Build plates of 4, 2 and 3 counters.",
+    "Take all the counters off the plates.",
+    "Deal them back onto the 3 plates, 1 at a time.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to each plate and count: 4, 2, 3.",
+    "Find the plate with the most dots.",
+    "Draw an arrow to move dots to the plate with the fewest.",
+    "Count each plate again."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Moving 1 counter from the plate of 4 to the plate of 2 spelled out the solution."
+ },
+ {
+  "fid": 1045,
+  "set": {
+   "concrete": [
+    "Hold a card triangle and a solid pyramid.",
+    "Lay each one on the table.",
+    "Find the one that lies flat."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The line labeled the flat triangle as 2D, which is the answer, and was not an action."
+ },
+ {
+  "fid": 1047,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Action pattern tool loads clap and stamp, but the slide and steps use up and down arrows."
+ },
+ {
+  "fid": 1049,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Pattern maker shows 2D circle, square, triangle, not the slide's cylinder, sphere, cone."
+ },
+ {
+  "fid": 1050,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Point to shapes 1 to 4: hexagon, circle, hexagon, circle.",
+    "Keep drawing the pattern to the 10th shape.",
+    "Write 5 to 10 under the new shapes."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Pattern maker shows circle, square to 10 items, not hexagon, circle, and lays out the 10th shape."
+ },
+ {
+  "fid": 1051,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Pattern maker ABC shows circle, square, triangle; the slide goes circle, triangle, square."
+ },
+ {
+  "fid": 1052,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Pattern maker shows 2D shapes, not the slide's cone, cuboid, pyramid."
+ },
+ {
+  "fid": 1053,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Pattern maker shows circle, square, not the slide's cube, sphere."
+ },
+ {
+  "fid": 1054,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Pattern maker AAB shows circle, circle, square; the slide shows triangle, triangle, square."
+ },
+ {
+  "fid": 1055,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Pattern maker shows circle, square, not triangles up and down."
+ },
+ {
+  "fid": 1057,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Pattern maker shows circle, square, square, not cylinder, pyramid, pyramid."
+ },
+ {
+  "fid": 1058,
+  "set": {
+   "concrete": [
+    "Hold up 1 hand: 5.",
+    "Hold up another hand: 10.",
+    "Add 1 more hand at a time and keep counting in 5s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1071,
+  "set": {
+   "concrete": [
+    "Find the play coin that matches the slide.",
+    "Read the number on it."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Hold a 25 dh coin named the asked value."
+ },
+ {
+  "fid": 1077,
+  "set": {
+   "visual": [
+    "Draw a bar of 70.",
+    "Split it into coin values a new way."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1082,
+  "set": {
+   "visual": [
+    "Draw 2 bars the same length.",
+    "Split one bar into 5 equal parts.",
+    "Split the other bar into 2 equal parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1090,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      10
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "answer"
+  ],
+  "why": "Steps and slide use 10 cubes, and the visual tool showed the finished 7 cube line."
+ },
+ {
+  "fid": 1096,
+  "set": {
+   "concrete": [
+    "Lay 10 cubes in a row.",
+    "Put a pencil at the end of cube 5.",
+    "Put an eraser at the start of cube 9.",
+    "Pick a cube between them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "An eraser at the end of cube 9 lets cube 9 count, which makes a 9 cube line."
+ },
+ {
+  "fid": 1108,
+  "set": {
+   "concrete": [
+    "Balance a pencil case with big cubes.",
+    "Balance it again with small cubes.",
+    "Count the cubes each time.",
+    "Compare the 2 numbers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on lines 2 and 3."
+ },
+ {
+  "fid": 1114,
+  "set": {
+   "concrete": [
+    "Put a counter on 16 on a desk number line, 0 to 20.",
+    "Count the dial marks from 16 to the pointer.",
+    "Move the counter that many marks.",
+    "Say the number with the unit."
+   ],
+   "visual": [
+    "Point to 16 on the dial.",
+    "Count the marks to the pointer."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "16 and move 1 mark gave the reading of 17."
+ },
+ {
+  "fid": 1132,
+  "set": {
+   "concrete": [
+    "Fill a 1 L jug with water.",
+    "Hold a spoon next to it.",
+    "Hold a big bottle next to it.",
+    "Think of a bath next to it."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Holding a 1 L bottle named the answer, a big bottle."
+ },
+ {
+  "fid": 1138,
+  "set": {
+   "concrete": [
+    "Cut a paper strip as long as bar A.",
+    "Cut a paper strip as long as bar B.",
+    "Line up the left ends.",
+    "Find the one that goes further."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows bars A and B, not strips of 8 and 5 cubes."
+ },
+ {
+  "fid": 1139,
+  "set": {
+   "concrete": [
+    "Lay meter sticks end to end with no gaps, 1 for each stick on the slide.",
+    "Lay a strip of tape as long as the sticks. It is the rug.",
+    "Touch each stick and count in meters."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Lay 3 meter sticks stated the length of the rug."
+ },
+ {
+  "fid": 1143,
+  "set": {
+   "concrete": [
+    "Lay a 3 m tape measure on the floor.",
+    "Lay a paper strip from 0 m to the mark where the whiteboard ends.",
+    "Put one hand on 2 m and one hand on 3 m.",
+    "Find the hand the end is closer to."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "A strip to just past 2 m gave away the nearest meter."
+ },
+ {
+  "fid": 1144,
+  "set": {
+   "concrete": [
+    "Lay 1 meter stick along a wall.",
+    "Mark its end with chalk.",
+    "Move the stick to start at the mark.",
+    "Count 1 meter for each place the stick lies."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Five lines, and counting the moves gives 1 less than the meters."
+ },
+ {
+  "fid": 1155,
+  "set": {
+   "visual": [
+    "Point to the line just below the water.",
+    "Point to the line just above it.",
+    "Work out the number for each line.",
+    "Find the number halfway between them."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Named the unlabeled 70 line and pinned the water between 60 and 70."
+ },
+ {
+  "fid": 1159,
+  "set": {
+   "visual": [
+    "Put a finger on 0 on the beaker.",
+    "Count up the lines in 10s to 40.",
+    "Draw a straight line across there."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1162,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "6:30"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Digital true shows 6:30 straight away."
+ },
+ {
+  "fid": 1165,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "digital": false,
+     "hands": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "digital": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Clock set to 12:30 with digital on shows 30; steps start at 12 o'clock."
+ },
+ {
+  "fid": 1166,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "digital": false,
+     "hands": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "digital": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Clock set to 12:15 with digital on shows 15; steps start at 12 o'clock."
+ },
+ {
+  "fid": 1167,
+  "set": {
+   "concrete": [
+    "Move the minute hand all the way around.",
+    "Count in 5s at each number."
+   ],
+   "visual": [
+    "Draw a clock.",
+    "Write the 5s around the edge."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: around, not round."
+ },
+ {
+  "fid": 1172,
+  "set": {
+   "concrete": [
+    "Move the minute hand all the way around.",
+    "Count in 5s as it moves.",
+    "Move it halfway around.",
+    "Count in 5s again."
+   ],
+   "visual": [
+    "Point to 12 on the slide clock.",
+    "Trace halfway around to 6.",
+    "Count the 5s you pass."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US words: around and halfway."
+ },
+ {
+  "fid": 1173,
+  "set": {
+   "concrete": [
+    "Move the minute hand all the way around.",
+    "Count in 5s as it moves.",
+    "Move it a quarter of the way around.",
+    "Count in 5s again."
+   ],
+   "visual": [
+    "Draw a clock with the 5s.",
+    "Shade a quarter of it.",
+    "Count the 5s in the shaded part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "digital": false,
+     "hands": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "digital": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps",
+   "wording"
+  ],
+  "why": "Clock at 12:15 with digital on shows 15; two actions on a line; round."
+ },
+ {
+  "fid": 1175,
+  "set": {
+   "visual": [
+    "Point to 7, the whole, and 3, the part.",
+    "Draw 3 dots.",
+    "Draw more dots up to 7.",
+    "Count the new dots."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1176,
+  "set": {
+   "concrete": [
+    "Put 14 counters on two ten frames.",
+    "Take 4 from the second frame: 10 left.",
+    "Take 3 more.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a number line 0 to 15.",
+    "Jump back 4 from 14 to 10.",
+    "Jump back 3 more.",
+    "Read the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line in each list."
+ },
+ {
+  "fid": 1184,
+  "set": {
+   "concrete": [
+    "Build 53 with 5 rods and 3 cubes.",
+    "Take away 9: 44 left.",
+    "Build 50 with 4 rods and 10 cubes.",
+    "Count the cubes you take away to leave 44."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 6 lines."
+ },
+ {
+  "fid": 1185,
+  "set": {
+   "concrete": [
+    "Build 56 with 5 rods and 6 cubes.",
+    "Take away 9: 47 left.",
+    "Build 50 with 4 rods and 10 cubes.",
+    "Count the cubes you take away to leave 47."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 6 lines."
+ },
+ {
+  "fid": 1186,
+  "set": {
+   "concrete": [
+    "Build QR 28 and QR 43 with QR 10 and QR 1 bills: QR 71.",
+    "Build QR 41 with bills.",
+    "Add bills to QR 41 until it is QR 71.",
+    "Count how much money you added."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counting the bills gives 3, not the 30 riyals added."
+ },
+ {
+  "fid": 1188,
+  "set": {
+   "concrete": [
+    "Build 31 and 26 with rods and cubes.",
+    "Push the ones together.",
+    "Push the tens together.",
+    "Count the tens, then the ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 5 lines."
+ },
+ {
+  "fid": 1190,
+  "set": {
+   "concrete": [
+    "Put a counter on 37 on your desk number line, 35 to 45.",
+    "Jump forward 2.",
+    "Put the counter on 44.",
+    "Jump back 3."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 6 lines."
+ },
+ {
+  "fid": 1193,
+  "set": {
+   "concrete": [
+    "Build 45 twice with rods and cubes.",
+    "Add 16 to one 45: 1 rod and 6 cubes.",
+    "Take away 16 from the other 45.",
+    "Count each set."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 6 lines."
+ },
+ {
+  "fid": 1194,
+  "set": {
+   "concrete": [
+    "Build 36 twice with rods and cubes.",
+    "Add 21 to one 36: 2 rods and 1 cube.",
+    "Take away 21 from the other 36: 2 rods and 1 cube.",
+    "Count each set."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 6 lines."
+ },
+ {
+  "fid": 1195,
+  "set": {
+   "concrete": [
+    "Build 26 and 35 with rods and cubes.",
+    "Push the ones together: 11 ones.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 5 lines."
+ },
+ {
+  "fid": 1197,
+  "set": {
+   "concrete": [
+    "Build Sara's 35: 3 rods and 5 cubes.",
+    "Take away 16 for Noor.",
+    "Count what is left.",
+    "Add 28 for Huda."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list was 5 lines."
+ }
+]

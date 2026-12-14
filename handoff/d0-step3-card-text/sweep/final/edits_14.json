@@ -1,0 +1,934 @@
+[
+ {
+  "fid": 2807,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 14,
+     "start": 0,
+     "end": 1,
+     "object": "ribbon"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The ruler loaded a ribbon from 0 to 12, which is the line the student must draw."
+ },
+ {
+  "fid": 2812,
+  "set": {
+   "concrete": [
+    "Put out 4 rods for 40.",
+    "Add a rod for 50.",
+    "Add a rod for 60.",
+    "Count on 10 with 1 more rod."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines had brackets and two actions on one line."
+ },
+ {
+  "fid": 2814,
+  "set": {
+   "concrete": [
+    "Put the ruler 0 on the dot.",
+    "Count 6 cm: that is 60 mm.",
+    "Make a mark 8 small marks past 6 cm.",
+    "Join the dot and the mark."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 8,
+     "start": 0,
+     "end": 1,
+     "mm": true,
+     "object": "ribbon"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The ruler loaded the finished 68 mm line, and one line had two actions."
+ },
+ {
+  "fid": 2822,
+  "set": {
+   "visual": [
+    "Point to arrow A.",
+    "Count the small marks from 0 to A.",
+    "Point to arrow B.",
+    "Count on from 10 mm to B."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      0,
+      10,
+      20
+     ],
+     "marks": [
+      {
+       "at": 8,
+       "show": "?"
+      },
+      {
+       "at": 13,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The number line labeled every mm next to the arrows, unlike the slide, and two lines had two actions."
+ },
+ {
+  "fid": 2823,
+  "set": {
+   "concrete": [
+    "Put the ruler 0 on the dot.",
+    "Count 3 cm: that is 30 mm.",
+    "Make a mark 9 small marks past 3 cm.",
+    "Join the dot and the mark."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 6,
+     "start": 0,
+     "end": 1,
+     "mm": true,
+     "object": "ribbon"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The ruler loaded the finished 39 mm line, and one line had two actions."
+ },
+ {
+  "fid": 2837,
+  "set": {
+   "concrete": [
+    "Cut 3 paper strips to match A, B and C on the slide.",
+    "Lay each strip on your ruler with one end on 0.",
+    "Put a finger on the mark closest to each end.",
+    "Find the longest strip."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 2841,
+  "set": {
+   "concrete": [
+    "Put weights on a kitchen scale until the pointer is where the slide shows.",
+    "Find 0 g at the top of the dial.",
+    "Count in 100s to the pointer."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "A line read 1,000 g, which the dial on the slide does not show."
+ },
+ {
+  "fid": 2843,
+  "set": {
+   "concrete": [
+    "Lay a printed line from 0 to 100 with 10 gaps.",
+    "Share 5 ten rods into the 5 gaps from 0 to 50.",
+    "Keep laying 1 rod in each gap up to the arrow.",
+    "Count the rods in 10s."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "It called the dial a line like the slide."
+ },
+ {
+  "fid": 2845,
+  "set": {
+   "concrete": [
+    "Balance 100 g and 50 g with 10 g weights.",
+    "Count the 10 g weights in 10s.",
+    "Share them into 3 equal piles.",
+    "Count 1 pile in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 2847,
+  "set": {
+   "concrete": [
+    "Build 164 with 1 flat, 6 rods and 4 cubes.",
+    "Exchange the flat and 1 rod to get 15 rods and 14 cubes.",
+    "Take away 9 rods and 6 cubes.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 6 lines."
+ },
+ {
+  "fid": 2854,
+  "set": {
+   "visual": [
+    "Count the jumps from 1 kg to 2 kg on the slide.",
+    "Find what one jump is worth.",
+    "Count on from 1 kg to the arrow.",
+    "Write the mass in kg and g."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was over 4 lines."
+ },
+ {
+  "fid": 2863,
+  "set": {
+   "visual": [
+    "Point to the biggest number on each dial on the slide.",
+    "Read the number at each pointer.",
+    "Write the two masses.",
+    "Compare them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 2869,
+  "set": {
+   "visual": [
+    "Draw a rectangle with sides 8, 5, 8 and 5 cm.",
+    "Add 8 + 8.",
+    "Add 5 + 5.",
+    "Add the two totals."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 2872,
+  "set": {
+   "visual": [
+    "Draw a square.",
+    "Write ? on each side.",
+    "Try a number for ? that makes 16."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 2874,
+  "set": {
+   "visual": [
+    "Pair the 7s and the 3s.",
+    "Add 7 + 7.",
+    "Add 3 + 3.",
+    "Add the two answers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 2875,
+  "set": {
+   "concrete": [
+    "Line up 0 with one end of the eraser.",
+    "Measure the length.",
+    "Measure the width.",
+    "Add length + width + length + width."
+   ],
+   "visual": [
+    "Draw the eraser.",
+    "Write the length and width on all 4 sides.",
+    "Add the 4 sides."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 2880,
+  "set": {
+   "visual": [
+    "Draw a bar for 1 m.",
+    "Draw a bar for 1 mm under it.",
+    "Circle the longer bar."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Calling the 1 m bar long and the 1 mm bar tiny told which is longer."
+ },
+ {
+  "fid": 2887,
+  "set": {
+   "concrete": [
+    "Lay 3 meter sticks end to end: 3 m.",
+    "Mark 98 cm on another meter stick.",
+    "Mark 2 cm on a ruler.",
+    "Put the 3 lengths in order from the shortest."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 2889,
+  "set": {
+   "visual": [
+    "Point to the door on the slide.",
+    "Write the class door height in m.",
+    "Write the same height in mm.",
+    "Compare the two numbers."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The slide door has no height to write, and one line had two actions."
+ },
+ {
+  "fid": 2890,
+  "set": {
+   "concrete": [
+    "Lay out 5 rods of 10 cubes.",
+    "Count in 10s: 10, 20, 30, 40, 50.",
+    "Add one more rod.",
+    "Say the next number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 2893,
+  "set": {
+   "concrete": [
+    "Point to the 1 minute in every time.",
+    "Build 3, 30 and 40 seconds with rods and cubes.",
+    "Line them up side by side.",
+    "Order the names from the shortest time."
+   ],
+   "visual": [
+    "Point to the 1 minute in every time.",
+    "Draw bars for the seconds: 3, 30, 40.",
+    "Order the names from the shortest bar."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines in each list were statements, not actions."
+ },
+ {
+  "fid": 2906,
+  "set": {
+   "concrete": [
+    "Lay a rod on the desk.",
+    "Line up cubes along it until they match.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Draw a ten rod.",
+    "Mark each small cube on it.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Lay 10 cubes and split into 10 squares stated the asked number of ones."
+ },
+ {
+  "fid": 2911,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The bundles tool loaded 23 tens, the asked missing number."
+ },
+ {
+  "fid": 2916,
+  "set": {
+   "concrete": [
+    "Put out 42 bundles of 10 sticks.",
+    "Put 10 bundles together to make 100.",
+    "Keep making 100s until fewer than 10 bundles are left.",
+    "Count the hundreds, then the tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 42,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Steps said 4 hundreds and 2 tens, and the place value chart loaded 420, giving the answer digit by digit."
+ },
+ {
+  "fid": 2923,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Make its ones digit with cubes.",
+    "Put the cubes in pairs.",
+    "Sort the card: no cube left is even, 1 left is odd."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was two statements, not an action."
+ },
+ {
+  "fid": 2926,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build its ones digit with cubes.",
+    "Put the cubes in pairs.",
+    "Circle the number if no cube is left over."
+   ],
+   "visual": [
+    "Underline the ones digit of each number.",
+    "Draw dots in pairs for each ones digit.",
+    "Circle the number if no dot is left over."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line of each list was a statement, not an action."
+ },
+ {
+  "fid": 2927,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual steps draw dots but the tool opened cube towers."
+ },
+ {
+  "fid": 2929,
+  "set": {
+   "visual": [
+    "Point to each plate of 2 green counters.",
+    "Draw a row of 2 dots for each plate.",
+    "Count the dots in 2s."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Draw 6 rows stated the asked number of groups."
+ },
+ {
+  "fid": 2931,
+  "set": {
+   "concrete": [
+    "Make 5 pairs of cubes for 2 × 5.",
+    "Add pairs until you have 6 pairs.",
+    "Count the cubes you added.",
+    "Do 2 × 15 the same way, starting from 10 pairs."
+   ],
+   "visual": [
+    "Draw 5 groups of 2.",
+    "Draw more groups until there are 6.",
+    "Draw 10 groups of 2.",
+    "Draw more groups until there are 15."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "1 more pair and 5 more pairs gave the missing numbers in each fact."
+ },
+ {
+  "fid": 2934,
+  "set": {
+   "concrete": [
+    "Make 4 towers of 5 cubes: 20.",
+    "Add 1 tower for 25.",
+    "Add 1 more tower.",
+    "Say the total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 2935,
+  "set": {
+   "concrete": [
+    "Make 6 towers of 10 cubes: 60.",
+    "Add 1 tower for 70.",
+    "Add 1 more tower.",
+    "Say the total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 2936,
+  "set": {
+   "concrete": [
+    "Build 45 with rods and cubes.",
+    "Point to the loose cubes.",
+    "Say which digit tells the ones."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Build 45 with 5 cubes stated the asked ones digit."
+ },
+ {
+  "fid": 2937,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 in 5s.",
+    "Jump 10 four times.",
+    "Jump 5 four times.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 80,
+     "step": 5,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The number line was set to end at 60, the asked total."
+ },
+ {
+  "fid": 2941,
+  "set": {
+   "concrete": [
+    "Build each number with rods and cubes.",
+    "Look at the loose cubes.",
+    "Circle the number if there are 0 or 5 loose cubes."
+   ],
+   "visual": [
+    "Shade the 5s columns on a 100 square.",
+    "Find each number.",
+    "Circle the numbers in a shaded column."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The hundred chart shaded every multiple of 5 at once, and the last lines were statements."
+ },
+ {
+  "fid": 2944,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The hundred chart shaded the multiples of 5 at once, so 90 showed as the answer."
+ },
+ {
+  "fid": 2945,
+  "set": {
+   "concrete": [
+    "Make 6 towers of 5 cubes.",
+    "Join the towers in pairs to make tens.",
+    "Count the cubes in 5s.",
+    "Hold up 1 tower of 5 on its own."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 30.",
+    "Mark every 5 from 0.",
+    "Circle the marks that are multiples of 10.",
+    "Look at the marks with no circle."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The tool loaded 2 towers for 6 in the steps, and two lines had two actions."
+ },
+ {
+  "fid": 2947,
+  "set": {
+   "concrete": [
+    "Make QR 65 with QR 10 bills and 1 QR 5 bill.",
+    "Put the QR 5 bill in its own pile.",
+    "Move some QR 10 bills to the QR 5 pile.",
+    "Count each pile."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Moving exactly 1 QR 10 bill built one answer pair for the student."
+ },
+ {
+  "fid": 2948,
+  "set": {
+   "concrete": [
+    "Build each number with rods and cubes.",
+    "Look at the loose cubes.",
+    "Circle the number if there are 0 or 5 loose cubes."
+   ],
+   "visual": [
+    "Shade the 5s columns on a 100 square.",
+    "Find each number.",
+    "Circle the numbers in a shaded column."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The hundred chart shaded every multiple of 5 at once, and the last lines were statements."
+ },
+ {
+  "fid": 2949,
+  "set": {
+   "concrete": [
+    "Copy the counters on the slide onto a plate.",
+    "Move each one off as you count."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Put 6 counters on a plate stated the asked count."
+ },
+ {
+  "fid": 2957,
+  "set": {
+   "concrete": [
+    "Give a pile of counters and 4 plates.",
+    "Put 3 on each plate.",
+    "Count all the counters."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Give 12 counters stated the asked total."
+ },
+ {
+  "fid": 2960,
+  "set": {
+   "concrete": [
+    "Build the array: 2 rows of 4 counters.",
+    "Push the counters apart into groups of 2.",
+    "Count the counters in 2s."
+   ],
+   "visual": [
+    "Circle 2 counters at a time on the slide.",
+    "Keep circling until every counter is in a group.",
+    "Count in 2s."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Circle each column of 2 was the hidden answer itself."
+ },
+ {
+  "fid": 2961,
+  "set": {
+   "concrete": [
+    "Build 5 rows of 3 counters.",
+    "Add counters until each row has 4.",
+    "Count the new counters."
+   ],
+   "visual": [
+    "Point to the 5 rows of 3 dots.",
+    "Draw more dots in a new color until each row has 4.",
+    "Count the new color."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 3
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Add 1 to each row was the hidden answer, and the array tool loaded the finished 5 by 4 split."
+ },
+ {
+  "fid": 2964,
+  "set": {
+   "concrete": [
+    "Build 24 with rods and cubes.",
+    "Put the rods on one side, the cubes on the other.",
+    "Count each side."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Build 24 with 2 rods and 4 cubes gave the two missing parts digit by digit."
+ },
+ {
+  "fid": 2982,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 88.",
+    "Jump 22 at a time until you land on 88.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Listing every landing number 22, 44, 66, 88 spelled out the 4 jumps asked for."
+ },
+ {
+  "fid": 2990,
+  "set": {
+   "concrete": [
+    "Put 3 counters on each of 3 plates.",
+    "Count in 3s to 9.",
+    "Add 1 more plate of 3.",
+    "Count on 3 more."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 3
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Setting out exactly 4 plates of 3 built the asked number 12 for the student."
+ },
+ {
+  "fid": 2991,
+  "set": {
+   "concrete": [
+    "Copy each circle on the slide onto a plate.",
+    "Count the plates."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Put 3 counters on each of 4 plates stated the asked number of groups."
+ },
+ {
+  "fid": 2992,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 12,
+     "step": 3,
+     "labels": [
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The number line had jumps landing on 9, the answer, and ended there."
+ },
+ {
+  "fid": 2995,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 12,
+     "step": 3,
+     "labels": [
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The number line had jumps landing on 6, the answer, and ended there."
+ },
+ {
+  "fid": 2996,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 3,
+     "labels": [
+      0,
+      3,
+      6,
+      12,
+      21
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The number line had jumps landing on the missing numbers."
+ },
+ {
+  "fid": 2999,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 15,
+     "step": 3,
+     "labels": [
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The number line had jumps landing on 12, the answer, and ended there."
+ }
+]

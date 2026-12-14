@@ -1,0 +1,1702 @@
+[
+ {
+  "cat": "q",
+  "id": "k-describe-position-above-and-below|18|1",
+  "slug": "k-describe-position-above-and-below",
+  "slide": 18,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 18,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 12,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Extra Practice Describe position - above and below 1 Draw a circle below the square.",
+  "hidden_answer": "Answer: a circle under the square",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put a square tile on the desk.",
+    "Put a circle tile lower than it.",
+    "Then draw it."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw an arrow down from the square.",
+    "Draw the circle at the end of the arrow."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 1,
+     "rows": 2,
+     "mode": "arrows",
+     "items": [
+      [
+       0,
+       0,
+       "square"
+      ]
+     ],
+     "char": "none"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put a square tile on the desk.",
+     "Put a circle tile lower than it.",
+     "Then draw it."
+    ],
+    "concrete_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square",
+       "circle"
+      ]
+     }
+    ],
+    "visual": [
+     "Draw an arrow down from the square.",
+     "Draw the circle at the end of the arrow."
+    ],
+    "visual_tool": [
+     {
+      "k": "gridmap",
+      "cols": 1,
+      "rows": 2,
+      "mode": "arrows",
+      "items": [
+       [
+        0,
+        0,
+        "square"
+       ]
+      ],
+      "char": "none"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-describe-position-above-and-below_s18.png"
+ },
+ {
+  "cat": "m",
+  "id": "k-systematic-number-bonds-within-10|15|2",
+  "slug": "k-systematic-number-bonds-within-10",
+  "slide": 15,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 15,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Exit ticket Systematic number bonds within 10 1 Complete the last 2 bonds to 5. 2 + 3 = 5 + = + = 2 Tiny wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Tiny found them all? Circle yes or no. Yes No Then tick: ☐ I can do this. ☐ I need more practice.",
+  "hidden_answer": "Answer: 1 + 4 = 5 and 0 + 5 = 5 | No. Missing 4 + 0 and 0 + 4",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Line up 4 two-color counters, all red.",
+    "Turn over 1 counter at a time until all are yellow.",
+    "Say the bond each time.",
+    "Find each bond in Tiny's list."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 4,
+     "rows": 4
+    }
+   ],
+   "visual": [
+    "Draw 4 counters, all red.",
+    "Draw a new row with 1 more yellow.",
+    "Keep going until all are yellow.",
+    "Circle the rows that are not in Tiny's list."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Line up 5 counters: 2 red, 3 yellow.",
+     "Turn 1 red counter over.",
+     "Say the bond.",
+     "Turn the last red counter over.",
+     "Say the bond."
+    ],
+    "concrete_tool": [
+     {
+      "k": "counters",
+      "n": 5,
+      "rows": 5
+     }
+    ],
+    "visual": [
+     "Point to the row 2 red, 3 yellow on the slide.",
+     "Point to the next row. Count the red and the yellow.",
+     "Point to the last row. Count the red and the yellow."
+    ],
+    "visual_tool": [
+     {
+      "k": "datatable",
+      "cols": [
+       "red",
+       "yellow"
+      ],
+      "rows": [
+       "turn 0",
+       "turn 1",
+       "turn 2",
+       "turn 3",
+       "turn 4",
+       "turn 5"
+      ],
+      "data": [
+       [
+        5,
+        0
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        "?",
+        "?"
+       ],
+       [
+        "?",
+        "?"
+       ]
+      ],
+      "answers": [
+       1,
+       4,
+       0,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Line up 4 two-color counters, all red.",
+     "Turn over 1 counter at a time until all are yellow.",
+     "Say the bond each time.",
+     "Find each bond in Tiny's list."
+    ],
+    "concrete_tool": [
+     {
+      "k": "counters",
+      "n": 4,
+      "rows": 4
+     }
+    ],
+    "visual": [
+     "Draw 4 counters, all red.",
+     "Draw a new row with 1 more yellow.",
+     "Keep going until all are yellow.",
+     "Circle the rows that are not in Tiny's list."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-systematic-number-bonds-within-10_s15.png"
+ },
+ {
+  "cat": "q",
+  "id": "k-compare-numbers-to-20|18|1",
+  "slug": "k-compare-numbers-to-20",
+  "slide": 18,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 18,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Exit ticket Compare numbers to 20 1 Write . 15 13 2 Circle the words that fit. 12 is greater than less than 15. Then tick: ☐ I can do this. ☐ I need more practice.",
+  "hidden_answer": "13 Answer: 15 > 13 | 12 is less than 15.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 15 and 13 on ten frames.",
+    "Compare the full tens first, then the ones.",
+    "Find the greater number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 15,
+     "frames": 2
+    },
+    {
+     "k": "tenframe",
+     "count": 13,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Circle 15 and 13.",
+    "Find the one further along."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "marks": [
+      15,
+      13
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 15 and 13 on ten frames.",
+     "Compare the full tens first, then the ones.",
+     "Find the greater number."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 15,
+      "frames": 2
+     },
+     {
+      "k": "tenframe",
+      "count": 13,
+      "frames": 2
+     }
+    ],
+    "visual": [
+     "Draw a number line from 0 to 20.",
+     "Circle 15 and 13.",
+     "Find the one further along."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "marks": [
+       15,
+       13
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build 12 and 15 on ten frames.",
+     "Compare the full tens first, then the ones.",
+     "Find the greater number."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 12,
+      "frames": 2
+     },
+     {
+      "k": "tenframe",
+      "count": 15,
+      "frames": 2
+     }
+    ],
+    "visual": [
+     "Draw a number line from 0 to 20.",
+     "Circle 12 and 15.",
+     "Find the one further along."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "marks": [
+       12,
+       15
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-compare-numbers-to-20_s18.png"
+ },
+ {
+  "cat": "m",
+  "id": "k-unitising|17|1",
+  "slug": "k-unitising",
+  "slide": 17,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 17,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 14,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 15,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Extra Practice Unitising 1 Tiny says: “The total is 4.” Circle True or False. True False The total is .",
+  "hidden_answer": "8 Answer: False. The total value is 8.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 4 cube towers of 2, one for each counter.",
+    "Touch each tower and count in 2s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      2,
+      2,
+      2,
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Write 2 under each counter.",
+    "Count in 2s along a number line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "step": 2,
+     "labels": "all"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 4 cube towers of 2, one for each counter.",
+     "Touch each tower and count in 2s."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cubes",
+      "towers": [
+       2,
+       2,
+       2,
+       2
+      ]
+     }
+    ],
+    "visual": [
+     "Write 2 under each counter.",
+     "Count in 2s along a number line."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "step": 2,
+      "labels": "all"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-unitising_s17.png"
+ },
+ {
+  "cat": "q",
+  "id": "k-describe-position-left-and-right|20|1",
+  "slug": "k-describe-position-left-and-right",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Describe position - left and right 3 ★★ Move the triangle 3 squares to the left. Draw it. ← left right →",
+  "hidden_answer": "Answer: a triangle in the 3rd square",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put a counter on the triangle's square on a 6-square paper track.",
+    "Jump it 3 squares to the left ←: 1, 2, 3.",
+    "Put the triangle tile where it stops."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "hide": [
+      3
+     ],
+     "marker": 6
+    }
+   ],
+   "visual": [
+    "Put a finger on the triangle on the slide.",
+    "Move your finger 3 jumps ←: 1, 2, 3.",
+    "Draw the triangle in the last square."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 6,
+     "rows": 1,
+     "mode": "arrows",
+     "char": "triangle",
+     "start": [
+      5,
+      0
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put a counter on the triangle's square on a 6-square paper track.",
+     "Jump it 3 squares to the left ←: 1, 2, 3.",
+     "Put the triangle tile where it stops."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numbertrack",
+      "from": 1,
+      "to": 6,
+      "hide": [
+       3
+      ],
+      "marker": 6
+     }
+    ],
+    "visual": [
+     "Put a finger on the triangle on the slide.",
+     "Move your finger 3 jumps ←: 1, 2, 3.",
+     "Draw the triangle in the last square."
+    ],
+    "visual_tool": [
+     {
+      "k": "gridmap",
+      "cols": 6,
+      "rows": 1,
+      "mode": "arrows",
+      "char": "triangle",
+      "start": [
+       5,
+       0
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-describe-position-left-and-right_s20.png"
+ },
+ {
+  "cat": "q",
+  "id": "k-recognise-equal-groups|16|1",
+  "slug": "k-recognise-equal-groups",
+  "slide": 16,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 16,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 18,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Recognize equal groups 4 ★★ Complete. equal groups of",
+  "hidden_answer": "5 4 Answer: 5 equal groups of 4",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Copy each plate on the slide with counters on a paper plate.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 4,
+     "total": 20,
+     "item": "counters"
+    }
+   ],
+   "visual": [
+    "Point to the plates on the slide.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 4,
+     "total": 20,
+     "item": "counters"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Copy each plate on the slide with counters on a paper plate.",
+     "Count the plates.",
+     "Count the counters on 1 plate."
+    ],
+    "concrete_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 5,
+      "each": 4,
+      "total": 20,
+      "item": "counters"
+     }
+    ],
+    "visual": [
+     "Point to the plates on the slide.",
+     "Count the plates.",
+     "Count the counters on 1 plate."
+    ],
+    "visual_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 5,
+      "each": 4,
+      "total": 20,
+      "item": "counters"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-recognise-equal-groups_s16.png"
+ },
+ {
+  "cat": "q",
+  "id": "k-1-more-1-less|18|1",
+  "slug": "k-1-more-1-less",
+  "slide": 18,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 18,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Exit ticket 1 more, 1 less 1 What is 1 less than 40? Use the track. 36 37 38 39 40 41 42 1 less: Then tick: ☐ I can do this. ☐ I need more practice. Answer: 39",
+  "hidden_answer": "39",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 40: 4 ten sticks.",
+    "Swap 1 ten stick for 10 cubes.",
+    "Take 1 cube away.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the circled 40 on the track.",
+    "Move a finger 1 box to the left.",
+    "Read the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 36,
+     "to": 42,
+     "marker": 40
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 40: 4 ten sticks.",
+     "Swap 1 ten stick for 10 cubes.",
+     "Take 1 cube away.",
+     "Count what is left."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 40,
+      "op": "show",
+      "cols": [
+       "T",
+       "O"
+      ]
+     }
+    ],
+    "visual": [
+     "Point to the circled 40 on the track.",
+     "Move a finger 1 box to the left.",
+     "Read the number you land on."
+    ],
+    "visual_tool": [
+     {
+      "k": "numbertrack",
+      "from": 36,
+      "to": 42,
+      "marker": 40
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-1-more-1-less_s18.png"
+ },
+ {
+  "cat": "q",
+  "id": "k-compare-groups-by-matching|20|1",
+  "slug": "k-compare-groups-by-matching",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Compare groups by matching 4 ★★ Draw lines. Can each child have a cookie? Yes No",
+  "hidden_answer": "Answer: Yes",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put out 5 cubes for the children and 5 counters for the cookies.",
+    "Push 1 counter next to each cube for the children.",
+    "Look for any left over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "matchline",
+     "a": 5,
+     "b": 5,
+     "kind_a": "cube",
+     "kind_b": "counter",
+     "mode": "objects"
+    }
+   ],
+   "visual": [
+    "Put a finger on the first child.",
+    "Draw a line to 1 cookie.",
+    "Do the same for each child.",
+    "Look for any left over."
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 5,
+     "b": 5,
+     "kind_a": "counter",
+     "kind_b": "cookie",
+     "spread": "tricky",
+     "mode": "objects"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put out 5 cubes for the children and 5 counters for the cookies.",
+     "Push 1 counter next to each cube for the children.",
+     "Look for any left over."
+    ],
+    "concrete_tool": [
+     {
+      "k": "matchline",
+      "a": 5,
+      "b": 5,
+      "kind_a": "cube",
+      "kind_b": "counter",
+      "mode": "objects"
+     }
+    ],
+    "visual": [
+     "Put a finger on the first child.",
+     "Draw a line to 1 cookie.",
+     "Do the same for each child.",
+     "Look for any left over."
+    ],
+    "visual_tool": [
+     {
+      "k": "matchline",
+      "a": 5,
+      "b": 5,
+      "kind_a": "counter",
+      "kind_b": "cookie",
+      "spread": "tricky",
+      "mode": "objects"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-compare-groups-by-matching_s20.png"
+ },
+ {
+  "cat": "t",
+  "id": "k-compare-numbers-with-the-same-number-of-tens|8|1",
+  "slug": "k-compare-numbers-with-the-same-number-of-tens",
+  "slide": 8,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 8,
+    "title": "I Do",
+    "section": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Compare numbers with the same number of tens 2 Count. Write or =. 68 66",
+  "hidden_answer": "66 Answer: 68 > 66",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 68 and 66: 6 bundles of 10 straws and 8 loose straws, then 6 bundles of 10 straws and 6 loose straws.",
+    "Line up the tens. They match: put a card over them.",
+    "Line up the loose straws 1 to 1: 8 and 6.",
+    "Say it, then write it: 68 > 66."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 8
+    },
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 6
+    }
+   ],
+   "visual": [
+    "Point to the 6 bundles in each row on the slide.",
+    "Point to the loose straws: 8 and 6. Match them with a finger.",
+    "The open side of the sign faces the number with more ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "compare",
+     "a": 68,
+     "b": 66
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 68 and 66: 6 bundles of 10 straws and 8 loose straws, then 6 bundles of 10 straws and 6 loose straws.",
+     "Line up the tens. They match: put a card over them.",
+     "Line up the loose straws 1 to 1: 8 and 6.",
+     "Say it, then write it: 68 > 66."
+    ],
+    "concrete_tool": [
+     {
+      "k": "bundles",
+      "tens": 6,
+      "ones": 8
+     },
+     {
+      "k": "bundles",
+      "tens": 6,
+      "ones": 6
+     }
+    ],
+    "visual": [
+     "Point to the 6 bundles in each row on the slide.",
+     "Point to the loose straws: 8 and 6. Match them with a finger.",
+     "The open side of the sign faces the number with more ones."
+    ],
+    "visual_tool": [
+     {
+      "k": "compare",
+      "a": 68,
+      "b": 66
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-compare-numbers-with-the-same-number-of-tens_s8.png"
+ },
+ {
+  "cat": "t",
+  "id": "k-compare-mass|7|1",
+  "slug": "k-compare-mass",
+  "slide": 7,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 7,
+    "title": "I Do",
+    "section": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Compare mass 1 The apple is than the orange. Circle the word. 5 cubes A 7 cubes B heavier lighter",
+  "hidden_answer": "Answer: lighter",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build a tower of 5 cubes for the apple and 7 cubes for the orange.",
+    "Stand the towers side by side.",
+    "The taller tower has more cubes: the orange is heavier."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      7
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 5 cubes and 7 cubes on the slide.",
+    "Match the cubes across, 1 to 1.",
+    "The apple has fewer: it is lighter."
+   ],
+   "visual_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      7
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build a tower of 5 cubes for the apple and 7 cubes for the orange.",
+     "Stand the towers side by side.",
+     "The taller tower has more cubes: the orange is heavier."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       5,
+       7
+      ]
+     }
+    ],
+    "visual": [
+     "Point to the 5 cubes and 7 cubes on the slide.",
+     "Match the cubes across, 1 to 1.",
+     "The apple has fewer: it is lighter."
+    ],
+    "visual_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       5,
+       7
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-compare-mass_s7.png"
+ },
+ {
+  "cat": "m",
+  "id": "k-20-30-40-and-50|12|1",
+  "slug": "k-20-30-40-and-50",
+  "slide": 12,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 12,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   },
+   {
+    "n": 27,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "We Do 20, 30, 40 and 50 4 Mona gets 10 points for each bean bag in the hoop. Mona has 50 points. Draw her bean bags in the hoop. How many bean bags? 10, 20, 30, 40, 50. bean bags",
+  "hidden_answer": "5 Answer: 5 bean bags",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line, 0 to 50.",
+    "Move it in jumps of 10 to 50.",
+    "Count the jumps."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "labels": "all"
+    }
+   ],
+   "visual": [
+    "Draw 1 bag in the hoop and write 10, then 20 ...",
+    "Stop at 50.",
+    "Count the bags."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 10,
+     "total": 50,
+     "answer": 5,
+     "item": "bean bags"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put a counter on 0 on your desk number line, 0 to 50.",
+     "Move it in jumps of 10 to 50.",
+     "Count the jumps."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "step": 10,
+      "labels": "all"
+     }
+    ],
+    "visual": [
+     "Draw 1 bag in the hoop and write 10, then 20 ...",
+     "Stop at 50.",
+     "Count the bags."
+    ],
+    "visual_tool": [
+     {
+      "k": "equalgroups",
+      "groups": "?",
+      "each": 10,
+      "total": 50,
+      "answer": 5,
+      "item": "bean bags"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-20-30-40-and-50_s12.png"
+ },
+ {
+  "cat": "t",
+  "id": "k-groups-of-tens-and-ones|1|3",
+  "slug": "k-groups-of-tens-and-ones",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Groups of tens and ones 1 Counting Count the balls. 2 Shape Circle the circle. 3 Compare Circle the bigger number: 7, 4. 4 Part-whole 3 + 2 =",
+  "hidden_answer": "6 5",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build a tower of 7 cubes and a tower of 4.",
+    "Stand them side by side.",
+    "The taller tower is 7: bigger."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a track 0 to 10.",
+    "Circle 4 and 7.",
+    "7 comes later. 7 is bigger."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 0,
+     "to": 10,
+     "marker": 4
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 6 real balls or counters in a line.",
+     "Move each one as you count: 1 to 6."
+    ],
+    "concrete_tool": [
+     {
+      "k": "countmat",
+      "n": 6,
+      "kind": "ball",
+      "layout": "line"
+     }
+    ],
+    "visual": [
+     "Point to the 6 balls on the slide.",
+     "Touch each ball as you count."
+    ],
+    "visual_tool": [
+     {
+      "k": "countmat",
+      "n": 6,
+      "kind": "ball",
+      "layout": "line"
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Hold a square, a triangle and a circle block.",
+     "Roll each one. Only the circle rolls."
+    ],
+    "concrete_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square",
+       "triangle",
+       "circle"
+      ],
+      "hideNames": true
+     }
+    ],
+    "visual": [
+     "Point to the circle on the slide.",
+     "Run a finger around it.",
+     "It has no corners."
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square",
+       "triangle",
+       "circle"
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build a tower of 7 cubes and a tower of 4.",
+     "Stand them side by side.",
+     "The taller tower is 7: bigger."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       7,
+       4
+      ]
+     }
+    ],
+    "visual": [
+     "Draw a track 0 to 10.",
+     "Circle 4 and 7.",
+     "7 comes later. 7 is bigger."
+    ],
+    "visual_tool": [
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 10,
+      "marker": 4
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Put 3 counters and 2 counters on a part-whole mat.",
+     "Push them into the whole.",
+     "Count all: 5."
+    ],
+    "concrete_tool": [
+     {
+      "k": "partmat",
+      "whole": 5,
+      "parts": [
+       3,
+       2
+      ],
+      "start": "whole"
+     }
+    ],
+    "visual": [
+     "Draw 3 dots and 2 dots.",
+     "Count all: 5."
+    ],
+    "visual_tool": [
+     {
+      "k": "dotcards",
+      "n": 5,
+      "layout": "line",
+      "parts": [
+       3,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-groups-of-tens-and-ones_s1.png"
+ },
+ {
+  "cat": "t",
+  "id": "k-tens-to-100|1|3",
+  "slug": "k-tens-to-100",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Tens to 100 1 Number Count the counters. 2 Shape Circle the triangle. 3 Compare Circle the bigger number. 36 63 4 Count in 10s Count in 10s: 10, 20, , 40 10 20 40",
+  "hidden_answer": "8 30",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 36: 3 bundles and 6 loose. Build 63: 6 bundles and 3 loose.",
+    "Compare the bundles: 6 is more."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 3,
+     "ones": 6
+    },
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 3
+    }
+   ],
+   "visual": [
+    "Find 36 and 63 on a hundred square.",
+    "63 is further down: bigger."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "shade": [
+      36,
+      63
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 8 counters on a ten frame.",
+     "5 on top, 3 below: 8."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 8
+     }
+    ],
+    "visual": [
+     "Point to the 8 counters on the slide.",
+     "Check off each counter as you count."
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 8
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Hold a square, a triangle and a circle tile.",
+     "Put a counter on each side. Find the one with 3."
+    ],
+    "concrete_tool": [
+     {
+      "k": "patternblocks",
+      "pieces": [
+       "square",
+       "triangle"
+      ]
+     }
+    ],
+    "visual": [
+     "Point to the 3 shapes on the slide.",
+     "Count the sides of each.",
+     "Circle the one with 3."
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square",
+       "triangle",
+       "circle"
+      ],
+      "show": [
+       "sides"
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build 36: 3 bundles and 6 loose. Build 63: 6 bundles and 3 loose.",
+     "Compare the bundles: 6 is more."
+    ],
+    "concrete_tool": [
+     {
+      "k": "bundles",
+      "tens": 3,
+      "ones": 6
+     },
+     {
+      "k": "bundles",
+      "tens": 6,
+      "ones": 3
+     }
+    ],
+    "visual": [
+     "Find 36 and 63 on a hundred square.",
+     "63 is further down: bigger."
+    ],
+    "visual_tool": [
+     {
+      "k": "hundred",
+      "end": 100,
+      "shade": [
+       36,
+       63
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Lay out bundles of 10 one at a time.",
+     "Count: 10, 20, 30, 40."
+    ],
+    "concrete_tool": [
+     {
+      "k": "bundles",
+      "tens": 3,
+      "ones": 0
+     }
+    ],
+    "visual": [
+     "Point to the boxes on the slide: 10, 20, empty box, 40.",
+     "Count in tens on a number line: 10, 20, 30, 40.",
+     "The empty box is 30."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        10,
+        "+10"
+       ],
+       [
+        10,
+        20,
+        "+10"
+       ],
+       [
+        20,
+        30,
+        "+10"
+       ]
+      ],
+      "marks": [
+       {
+        "at": 30,
+        "show": "?",
+        "answer": 30
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-tens-to-100_s1.png"
+ },
+ {
+  "cat": "m",
+  "id": "k-understand-14-15-and-16|17|1",
+  "slug": "k-understand-14-15-and-16",
+  "slide": 17,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 17,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Exit ticket Understand 14, 15 and 16 1 Write the number. Then tick: ☐ I can do this. ☐ I need more practice. Answer: 14",
+  "hidden_answer": "14",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Fill a ten frame with 10 red counters: 1 full ten.",
+    "Put 4 yellow counters on a second frame.",
+    "Say 10 and count on the yellow counters.",
+    "Write the ten first, then the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 4,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Point to the full red ten frame on the slide: 1 ten.",
+    "Point to the 4 yellow counters: 4 ones.",
+    "Write 1 for the ten, then the ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2,
+     "count2": 4
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Fill a ten frame with 10 red counters: 1 full ten.",
+     "Put 4 yellow counters on a second frame.",
+     "Say 10 and count on the yellow counters.",
+     "Write the ten first, then the ones."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 4,
+      "frames": 2
+     }
+    ],
+    "visual": [
+     "Point to the full red ten frame on the slide: 1 ten.",
+     "Point to the 4 yellow counters: 4 ones.",
+     "Write 1 for the ten, then the ones."
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "frames": 2,
+      "count2": 4
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-understand-14-15-and-16_s17.png"
+ },
+ {
+  "cat": "t",
+  "id": "k-sort-into-categories-count-each-group-and-find-the-total|1|2",
+  "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Sort into categories, count each group and find the total 1 Add 3 + 2 = 2 Compare Circle the bigger number. 12 18 3 Counting Count backwards: 15, 14, 13, 15 14 13 4 Place value 1 full ten frame and 6 more. How many?",
+  "hidden_answer": "5 12 16",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 12: 1 full ten frame and 2.",
+    "Build 18: 1 full ten frame and 8.",
+    "Compare the ones: 8 is more."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 12,
+     "frames": 2
+    },
+    {
+     "k": "tenframe",
+     "count": 18,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Point to 12 and 18 on the slide.",
+    "Find 12 and 18 on a number track.",
+    "18 comes later. Circle 18."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 3 red and 2 blue cubes.",
+     "Push them together. Count: 5."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       3,
+       2
+      ]
+     }
+    ],
+    "visual": [
+     "Draw 3 dots and 2 dots.",
+     "Count all: 5."
+    ],
+    "visual_tool": [
+     {
+      "k": "dotcards",
+      "n": 5,
+      "layout": "frame",
+      "parts": [
+       3,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build 12: 1 full ten frame and 2.",
+     "Build 18: 1 full ten frame and 8.",
+     "Compare the ones: 8 is more."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 12,
+      "frames": 2
+     },
+     {
+      "k": "tenframe",
+      "count": 18,
+      "frames": 2
+     }
+    ],
+    "visual": [
+     "Point to 12 and 18 on the slide.",
+     "Find 12 and 18 on a number track.",
+     "18 comes later. Circle 18."
+    ],
+    "visual_tool": [
+     {
+      "k": "numbertrack",
+      "from": 10,
+      "to": 20
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build a tower of 15 cubes.",
+     "Take 1 off each time: 14, 13, 12."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "n": 15
+     }
+    ],
+    "visual": [
+     "Point to 15, 14, 13 and the empty box on the slide.",
+     "Jump back 1 box: 12."
+    ],
+    "visual_tool": [
+     {
+      "k": "numbertrack",
+      "from": 15,
+      "to": 12,
+      "hide": [
+       12
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Fill a ten frame with counters: 10.",
+     "Put 6 on a second frame. Count on: 11 to 16."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "frames": 2,
+      "count": 10,
+      "count2": 6
+     }
+    ],
+    "visual": [
+     "Point to the full ten frame and 6 more on the slide.",
+     "Count on from 10: 16."
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 6,
+      "frames": 2
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/k-sort-into-categories-count-each-group-and-find-the-total_s1.png"
+ }
+]

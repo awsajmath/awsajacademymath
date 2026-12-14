@@ -1,0 +1,1343 @@
+[
+ {
+  "fid": 1601,
+  "set": {
+   "concrete": [
+    "Copy the time on a toy clock.",
+    "Count in 5s from 12 to the minute hand.",
+    "Look at the hour hand.",
+    "Say the time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines that held two actions."
+ },
+ {
+  "fid": 1602,
+  "set": {
+   "concrete": [
+    "Copy the time on a toy clock.",
+    "Count in 5s from 12 to the minute hand.",
+    "Look at the hour hand.",
+    "Say the time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines that held two actions."
+ },
+ {
+  "fid": 1603,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 6 o'clock.",
+    "Turn the minute hand back from 12, counting in 5s to 25.",
+    "Look where the hour hand is now."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Joined a line that held two actions."
+ },
+ {
+  "fid": 1604,
+  "set": {
+   "concrete": [
+    "Copy the time on a toy clock.",
+    "Count back in 5s from 12 to the minute hand.",
+    "Look at the hour hand.",
+    "Say the time 2 ways."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line that held two actions."
+ },
+ {
+  "fid": 1605,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 8 o'clock.",
+    "Turn the minute hand back from 12, counting in 5s to 10.",
+    "Look where the hour hand is now."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Joined a line that held two actions."
+ },
+ {
+  "fid": 1608,
+  "set": {
+   "visual": [
+    "Draw a clock with a long hand and a short hand.",
+    "Color the long hand red."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line that held two actions; long hand red as on the slide clocks."
+ },
+ {
+  "fid": 1613,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 8 o'clock.",
+    "Turn the long hand forward, counting in 5s to 5.",
+    "Look where the short hand is now.",
+    "Draw the hands the same way on the slide clock."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Joined a line that held two actions."
+ },
+ {
+  "fid": 1615,
+  "set": {
+   "concrete": [
+    "Set 12 o'clock on a toy clock.",
+    "Turn the long hand to 3, counting in 5s.",
+    "Look how much of the face the long hand has passed."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Joined a line that held two actions."
+ },
+ {
+  "fid": 1616,
+  "set": {
+   "concrete": [
+    "Set 5 o'clock on a toy clock.",
+    "Turn the long hand to 6, counting in 5s.",
+    "Look how much of the face the long hand has passed."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Joined a line that held two actions."
+ },
+ {
+  "fid": 1617,
+  "set": {
+   "concrete": [
+    "Set 9 o'clock on a toy clock.",
+    "Turn the long hand to 3, counting in 5s to 15.",
+    "Look how much of the face the long hand has passed."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Joined a line that held two actions."
+ },
+ {
+  "fid": 1619,
+  "set": {
+   "concrete": [
+    "Set a clock to 7 o’clock.",
+    "Turn the long hand back a quarter of the way around.",
+    "Look at the number the long hand points to."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: around, not round."
+ },
+ {
+  "fid": 1621,
+  "set": {
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Draw a number line 0 to 60 in 5s.",
+    "From 60, jump back 5 for each number from 12 to the long hand."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Joined a line that held two actions."
+ },
+ {
+  "fid": 1624,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 60 in 5s.",
+    "From 60, jump back 5 at a time until you count 10."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Joined a line that held two actions."
+ },
+ {
+  "fid": 1625,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 60 in 5s.",
+    "From 60, jump back 5 at a time until you count 15."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Joined a line that held two actions."
+ },
+ {
+  "fid": 1629,
+  "set": {
+   "concrete": [
+    "Build a tower of 18 cubes for A.",
+    "Build a tower of 24 cubes for B.",
+    "Stand them side by side.",
+    "Find the taller tower. It is warmer."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      18,
+      24
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tool was a number line for paper strips; now cube towers to match, last line an action."
+ },
+ {
+  "fid": 1631,
+  "set": {
+   "concrete": [
+    "Lay a paper strip number line 0 to 20 beside the thermometer.",
+    "Count the jumps between 2 numbers: each mark is 1.",
+    "Run a finger along in 1s to the end of the red line."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The thermometer lies flat, so the finger runs along, not up."
+ },
+ {
+  "fid": 1632,
+  "set": {
+   "concrete": [
+    "Lay a paper strip number line 0 to 50 beside the thermometer.",
+    "Count the jumps between 2 numbers: each mark is 10.",
+    "Run a finger along in 10s to the end of the red line."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The thermometer lies flat, so the finger runs along, not up."
+ },
+ {
+  "fid": 1633,
+  "set": {
+   "concrete": [
+    "Lay a paper strip number line 0 to 20 beside the thermometer.",
+    "Count the jumps from 0 to 10 to find what each mark is worth.",
+    "Run a finger along, mark by mark, to the end of the red line."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The thermometer lies flat, so the finger runs along, not up."
+ },
+ {
+  "fid": 1634,
+  "set": {
+   "concrete": [
+    "Put a counter on 14 on your desk number line.",
+    "Count the jumps as you move it to 20.",
+    "Count the jumps as you move it from 20 to 32.",
+    "Add the 2 jumps."
+   ],
+   "visual": [
+    "Draw a number line 14 to 32.",
+    "Jump +6 to 20.",
+    "Jump +12 to 32.",
+    "Add the 2 jumps."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Split lines that held two actions."
+ },
+ {
+  "fid": 1635,
+  "set": {
+   "concrete": [
+    "Lay a paper strip number line 0 to 20 beside the thermometer.",
+    "Count the jumps from 0 to 10 to find each mark.",
+    "Run a finger along, mark by mark, to the arrow."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 2,
+     "labels": [
+      0,
+      10,
+      20
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Finger runs along the flat thermometer; number line labels 0, 10, 20 as on the slide."
+ },
+ {
+  "fid": 1639,
+  "set": {
+   "concrete": [
+    "Lay a paper strip number line 0 to 20 beside the thermometer.",
+    "Count the jumps between 2 numbers: each mark is 1.",
+    "Run a finger along in 1s to the end of the red line."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The thermometer lies flat, so the finger runs along, not up."
+ },
+ {
+  "fid": 1640,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "marks": [
+      17
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual steps draw a number line but the tool opened a thermometer."
+ },
+ {
+  "fid": 1648,
+  "set": {
+   "concrete": [
+    "Shade the 10s on a hundred chart: 10, 20, 30 and so on.",
+    "Find each slide number on the chart.",
+    "Circle the numbers that are shaded."
+   ],
+   "visual": [
+    "Point to each number on the slide.",
+    "Look at the ones digit of each.",
+    "Circle each number that ends in 0."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "US hundred chart; last visual line is now an action, not a statement."
+ },
+ {
+  "fid": 1650,
+  "set": {
+   "concrete": [
+    "Make Kim's age: 6 cubes.",
+    "Put out 6 ten rods for 10 times as old.",
+    "Count the rods in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 2 was not an action."
+ },
+ {
+  "fid": 1652,
+  "set": {
+   "visual": [
+    "Draw 10 empty circles.",
+    "Count the dots inside."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Drawing 0 groups cannot be done; draw 10 empty groups instead."
+ },
+ {
+  "fid": 1654,
+  "set": {
+   "concrete": [
+    "Put out pairs of cubes to make 6.",
+    "Count the pairs in 2s.",
+    "Put out 1 more pair.",
+    "Say the new number."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "4 pairs built 8 and named 4, answers on this slide; now pairs to make 6 and 1 more."
+ },
+ {
+  "fid": 1655,
+  "set": {
+   "concrete": [
+    "Copy the slide's groups of 2 with counters.",
+    "Count the groups."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "8 counters gave the answer to question 5 on the same slide."
+ },
+ {
+  "fid": 1661,
+  "set": {
+   "concrete": [
+    "Put out 8 cubes for Omar's stickers.",
+    "Put out 8 cubes and 8 more cubes for Sara's stickers.",
+    "Count Sara's cubes."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Put 8 cubes was not a full action; joined the statements to the actions."
+ },
+ {
+  "fid": 1667,
+  "set": {
+   "visual": [
+    "Shade the 2s on a hundred chart: 2, 4, 6 and so on.",
+    "Find 7, 12, 15, 16 and 20.",
+    "Look at which ones are shaded."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US hundred chart; say which numbers to shade."
+ },
+ {
+  "fid": 1673,
+  "set": {
+   "concrete": [
+    "Find each number on a hundred chart.",
+    "Put a counter on every 5th square: the 5s.",
+    "Circle the slide numbers that have a counter."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US hundred chart."
+ },
+ {
+  "fid": 1678,
+  "set": {
+   "concrete": [
+    "Find each number on a hundred chart.",
+    "Put a counter on every 10th square: the 10s.",
+    "Circle the slide numbers that have a counter."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US hundred chart."
+ },
+ {
+  "fid": 1679,
+  "set": {
+   "concrete": [
+    "Snap 2 towers of 5 cubes into 1 tower.",
+    "Count the towers of 10.",
+    "Break 5 towers of 10 cubes into towers of 5.",
+    "Count the towers of 5."
+   ],
+   "visual": [
+    "Draw a bar of 10 split into 2 fives.",
+    "Draw 5 bars of 10.",
+    "Split each bar into 2 fives.",
+    "Count the fives in the 5 bars."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both lists were over 4 lines."
+ },
+ {
+  "fid": 1680,
+  "set": {
+   "concrete": [
+    "Find 25, 40 and 45 on a hundred chart.",
+    "Put a counter on every 10th square: the 10s.",
+    "Circle the number that has a counter."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US hundred chart."
+ },
+ {
+  "fid": 1681,
+  "set": {
+   "concrete": [
+    "Count 7 ten rods in 10s.",
+    "Make 10 towers of 5 and 5 towers of 10.",
+    "Count each set of towers.",
+    "Look for 35 on a hundred chart with the 10s shaded."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete list was over 4 lines; US hundred chart."
+ },
+ {
+  "fid": 1690,
+  "set": {
+   "concrete": [
+    "Make 11 towers of 5 cubes.",
+    "Count all the towers in 5s.",
+    "Find how many towers make 35.",
+    "Find how many towers make 10."
+   ],
+   "visual": [
+    "Draw a number line in 5s to 60.",
+    "Jump 11 times in 5s.",
+    "Count the jumps from 0 to 35.",
+    "Count the jumps from 0 to 10."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines; visual counted jumps for 11 x 5."
+ },
+ {
+  "fid": 1709,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Mark the cost.",
+    "Jump forward to 20.",
+    "Count the jump."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Jump forward, not on."
+ },
+ {
+  "fid": 1713,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "unequal: true also loads an equal rectangle the slide does not show; no tool fits."
+ },
+ {
+  "fid": 1714,
+  "set": {
+   "concrete": [
+    "Fold a paper kite down the middle.",
+    "Check that the sides match.",
+    "Shade 1 part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The 2 sides gave the number of parts; the fraction bar label shows 1/2, so use a partition."
+ },
+ {
+  "fid": 1715,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The counters tool shows Counters 4 under the picture, the number of parts asked for."
+ },
+ {
+  "fid": 1716,
+  "set": {
+   "concrete": [
+    "Cut out the parts of each paper shape.",
+    "Lay the parts on top of each other.",
+    "Check which shapes have parts that match."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last line was a rule, not an action."
+ },
+ {
+  "fid": 1717,
+  "set": {
+   "visual": [
+    "Draw 1 line down the middle of the square.",
+    "Draw 1 line across the middle.",
+    "Shade 1 part.",
+    "Write the fraction."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was over 4 lines."
+ },
+ {
+  "fid": 1718,
+  "set": {
+   "concrete": [
+    "Cut a paper circle into 3 equal parts.",
+    "Shade 1 part.",
+    "Count all the parts.",
+    "Count the shaded parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 3,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The fraction bar labels itself 1/3, the answer; line 3 was two fragments, not an action."
+ },
+ {
+  "fid": 1719,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 5,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Cube tower shows its count 5 and the fraction bar labels itself 1/5."
+ },
+ {
+  "fid": 1720,
+  "set": {
+   "concrete": [
+    "Make fraction cards with paper strips: 1/2, 2/3, 3/4, 1/4, 1/3.",
+    "Count the shaded parts on each.",
+    "Circle the cards with 1 shaded part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last line was a rule, not an action."
+ },
+ {
+  "fid": 1723,
+  "set": {
+   "concrete": [
+    "Make each card with a paper strip.",
+    "Count the shaded parts.",
+    "Circle the cards with 1 shaded part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last line was a rule, not an action."
+ },
+ {
+  "fid": 1726,
+  "set": {
+   "visual": [
+    "Count down the 10s column of a hundred chart."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US hundred chart."
+ },
+ {
+  "fid": 1729,
+  "set": {
+   "concrete": [
+    "Put a Tens and Ones mat on the desk.",
+    "Copy the slide's rods under Tens.",
+    "Copy the slide's cubes under Ones.",
+    "Put a digit card under each column."
+   ],
+   "visual": [
+    "Point to the rods in the Tens column.",
+    "Point to the cubes in the Ones column.",
+    "Write the digit for each column under it."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Naming 7 rods gave the digit the answer asks for."
+ },
+ {
+  "fid": 1732,
+  "set": {
+   "concrete": [
+    "Copy the slide's rods under Tens on a Tens and Ones mat.",
+    "Copy the slide's cubes under Ones.",
+    "Count the rods in 10s.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to the rods in the Tens column.",
+    "Count the rods in 10s.",
+    "Point to the cubes in the Ones column.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Naming 2 rods and 6 cubes gave the answer 26 digit by digit."
+ },
+ {
+  "fid": 1736,
+  "set": {
+   "concrete": [
+    "Put 8 rods under Tens on a Tens and Ones mat.",
+    "Put 1 cube under Ones.",
+    "Put a digit card under each column.",
+    "Find that number in the choices."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "List was over 4 lines and had brackets."
+ },
+ {
+  "fid": 1737,
+  "set": {
+   "concrete": [
+    "Build 64 and 40 with rods and cubes.",
+    "Build 3 tens and 5 ones.",
+    "Put digit cards under each one.",
+    "Check each sentence."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "6 rods for 64 and no cubes for 40 answered the first 2 sentences; list was over 4 lines."
+ },
+ {
+  "fid": 1739,
+  "set": {
+   "concrete": [
+    "Put 6 rods under Tens on a Tens and Ones mat.",
+    "Put 3 cubes under Ones.",
+    "Put a digit card under each column.",
+    "Compare with Tiny's number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "List was over 4 lines."
+ },
+ {
+  "fid": 1750,
+  "set": {
+   "concrete": [
+    "Copy the slide eggs with counters.",
+    "Loop each row.",
+    "Count the rows and the counters in each row.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to the eggs on the slide.",
+    "Trace across each row with your finger.",
+    "Count the rows and the eggs in each row."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "2 rows, 3 in each filled the blanks There are __ rows of __."
+ },
+ {
+  "fid": 1751,
+  "set": {
+   "concrete": [
+    "Build the slide array with counters.",
+    "Loop each row.",
+    "Count the rows and the counters in each row."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Building 4 rows of 3 pointed straight to choice a."
+ },
+ {
+  "fid": 1753,
+  "set": {
+   "concrete": [
+    "Build the slide array with counters.",
+    "Loop each row.",
+    "Lay a pencil down each column.",
+    "Count the counters in each row and each column."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "4 rows, 5 in each gave the answer's reason; now the student finds rows and columns."
+ },
+ {
+  "fid": 1754,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 2 counters.",
+    "Turn the mat a quarter turn.",
+    "Build 2 rows of 5 and 3 rows of 3.",
+    "Count the counters in each array."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 7 lines."
+ },
+ {
+  "fid": 1758,
+  "set": {
+   "concrete": [
+    "Make the half rectangle on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Look in a small mirror standing on the ruler.",
+    "Stretch a second band to match: each peg the same number of squares from the line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions."
+ },
+ {
+  "fid": 1761,
+  "set": {
+   "concrete": [
+    "Make the half triangle on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Look in a small mirror standing on the ruler.",
+    "Stretch a second band to match: each peg the same number of squares from the line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions."
+ },
+ {
+  "fid": 1762,
+  "set": {
+   "concrete": [
+    "Make the half arrow on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Look in a small mirror standing on the ruler.",
+    "Stretch a second band to match: each peg the same number of squares from the line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions."
+ },
+ {
+  "fid": 1763,
+  "set": {
+   "concrete": [
+    "Make the half house shape on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Look in a small mirror standing on the ruler.",
+    "Stretch a second band to match: each peg the same number of squares from the line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions."
+ },
+ {
+  "fid": 1764,
+  "set": {
+   "concrete": [
+    "Make the half trapezoid on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Look in a small mirror standing on the ruler.",
+    "Stretch a second band to match: each peg the same number of squares from the line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions."
+ },
+ {
+  "fid": 1765,
+  "set": {
+   "concrete": [
+    "Make the half I shape on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Look in a small mirror standing on the ruler.",
+    "Stretch a second band to match: each peg the same number of squares from the line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions."
+ },
+ {
+  "fid": 1766,
+  "set": {
+   "concrete": [
+    "Put a dot 2 squares from a line on grid paper.",
+    "Stand a mirror on the line.",
+    "Count the squares from the line to the mirror dot."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US grid paper, not squared paper."
+ },
+ {
+  "fid": 1770,
+  "set": {
+   "concrete": [
+    "Build 44 with rods and cubes.",
+    "Count the rods in 10s.",
+    "Count the cubes.",
+    "Say the tens part and the ones part."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "4 rods and 4 cubes gave the expanded form; the student finds the tens and ones."
+ },
+ {
+  "fid": 1771,
+  "set": {
+   "concrete": [
+    "Build 4 + 80 with rods and cubes.",
+    "Count the rods in 10s.",
+    "Count on the cubes.",
+    "Compare your number with 48."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "8 rods and 4 cubes gave the answer 84 digit by digit."
+ },
+ {
+  "fid": 1772,
+  "set": {
+   "concrete": [
+    "Build 36 with rods and cubes.",
+    "Slide the rods to one side.",
+    "Count the rods in 10s.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "List was over 4 lines; 3 rods and 6 cubes gave the expanded form."
+ },
+ {
+  "fid": 1773,
+  "set": {
+   "concrete": [
+    "Build 42 with rods and cubes.",
+    "Slide the rods to one side.",
+    "Count the rods in 10s.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "List was over 4 lines; 4 rods and 2 cubes gave the expanded form."
+ },
+ {
+  "fid": 1774,
+  "set": {
+   "concrete": [
+    "Build 29 with rods and cubes.",
+    "Slide the rods to one side.",
+    "Count the rods in 10s.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "List was over 4 lines; 2 rods and 9 cubes gave the expanded form."
+ },
+ {
+  "fid": 1775,
+  "set": {
+   "concrete": [
+    "Build 68 with rods and cubes.",
+    "Count the rods in 10s.",
+    "Count the cubes.",
+    "Write the value of the rods and the value of the cubes."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "List had 6 lines; 6 rods and 8 cubes gave the expanded form."
+ },
+ {
+  "fid": 1776,
+  "set": {
+   "concrete": [
+    "Build 7 + 60 with rods and cubes.",
+    "Count the rods in 10s.",
+    "Count on the cubes.",
+    "Compare your number with 76."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "6 rods and 7 cubes gave 67 digit by digit; split a line with two actions."
+ },
+ {
+  "fid": 1777,
+  "set": {
+   "concrete": [
+    "Build 60 + 7 with rods and cubes.",
+    "Count the rods in 10s: 10 to 60.",
+    "Count on the cubes from 60."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "6 rods and 7 cubes gave the answer 67 digit by digit."
+ },
+ {
+  "fid": 1778,
+  "set": {
+   "concrete": [
+    "Build 52 with rods and cubes.",
+    "Count the rods in 10s.",
+    "Count the cubes.",
+    "Write the value of the rods and the value of the cubes."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "List had 6 lines; 5 rods and 2 cubes gave the expanded form."
+ },
+ {
+  "fid": 1779,
+  "set": {
+   "visual": [
+    "Draw 47 as sticks and dots.",
+    "Draw a part-whole model: 47 at the top.",
+    "Write the value of the tens and the ones in the parts."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual line named rods and cubes the slide does not show."
+ },
+ {
+  "fid": 1780,
+  "set": {
+   "concrete": [
+    "Build 58 with rods and cubes.",
+    "Build each choice: 50 + 8, 5 + 8, 8 + 50, 80 + 5.",
+    "Compare each one with 58.",
+    "Circle the ones that match."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "5 rods and 8 cubes pointed to 50 + 8."
+ },
+ {
+  "fid": 1782,
+  "set": {
+   "concrete": [
+    "Build 93 with rods and cubes.",
+    "Count the rods in 10s.",
+    "Count the cubes.",
+    "Find the choice that matches the rods and cubes."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "List had 6 lines; 9 rods and 3 cubes pointed to 90 + 3."
+ },
+ {
+  "fid": 1788,
+  "set": {
+   "concrete": [
+    "Build 70 with 7 rods and no cubes.",
+    "Find the word card for 7 tens.",
+    "Put it on the rods."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last line was a statement, not an action."
+ },
+ {
+  "fid": 1792,
+  "set": {
+   "concrete": [
+    "Find sixty and four in the word bank.",
+    "Build sixty with rods and four with cubes.",
+    "Put a digit card under the rods and one under the cubes."
+   ],
+   "visual": [
+    "Draw sticks for sixty.",
+    "Draw dots for four.",
+    "Count the sticks in 10s.",
+    "Count on the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "6 rods and 4 cubes, and bundles of 6 and 4, gave the numeral 64 digit by digit."
+ },
+ {
+  "fid": 1793,
+  "set": {
+   "concrete": [
+    "Make cube sticks of 10 like the full rows.",
+    "Put single cubes like the short row.",
+    "Count the sticks in 10s.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "3 sticks and 6 cubes gave the answer 36 digit by digit."
+ },
+ {
+  "fid": 1794,
+  "set": {
+   "concrete": [
+    "Build 87 with 8 rods and 7 cubes.",
+    "Put the word card for 8 tens on the rods.",
+    "Put the word card for 7 ones on the cubes.",
+    "Slide the 2 cards together with a hyphen."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines 2 and 3 each held two actions."
+ },
+ {
+  "fid": 1795,
+  "set": {
+   "concrete": [
+    "Find forty and two in the word bank.",
+    "Build forty with rods and two with cubes.",
+    "Put a digit card under the rods and one under the cubes.",
+    "Find the same numeral in the choices."
+   ],
+   "visual": [
+    "Draw sticks for forty.",
+    "Draw dots for two.",
+    "Count the sticks in 10s.",
+    "Count on the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "4 rods and 2 cubes, and bundles of 4 and 2, gave 42; removed brackets."
+ },
+ {
+  "fid": 1796,
+  "set": {
+   "visual": [
+    "Draw 4 sticks and 2 sticks.",
+    "Write the word bank word for 40 under the 4 sticks.",
+    "Write the word bank word for 20 under the 2 sticks.",
+    "Check each slide word against your words."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was over 4 lines."
+ },
+ {
+  "fid": 1797,
+  "set": {
+   "concrete": [
+    "Build 57 with 5 rods and 7 cubes.",
+    "Put the word card for 5 tens on the rods.",
+    "Put the word card for 7 ones on the cubes.",
+    "Compare the 2 cards with Tiny's word."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 1798,
+  "set": {
+   "concrete": [
+    "Find ninety and one in the word bank.",
+    "Build ninety with rods and one with a cube.",
+    "Put a digit card under the rods and one under the cube."
+   ],
+   "visual": [
+    "Draw sticks for ninety.",
+    "Draw a dot for one.",
+    "Count the sticks in 10s.",
+    "Count on the dot."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "9 rods and 1 cube, and bundles of 9 and 1, gave the numeral 91 digit by digit."
+ },
+ {
+  "fid": 1799,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Steps lay out 10 rods but the base 10 mat showed 100 as a flat."
+ }
+]

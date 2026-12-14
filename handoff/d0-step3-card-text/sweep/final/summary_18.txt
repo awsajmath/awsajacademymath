@@ -1,0 +1,10 @@
+Chunk 18 (fids 3600 to 3799)
+Items checked: 200
+Items changed: 66
+Kinds (a card can have more than one):
+  answer: 11
+  tool: 9
+  math: 0
+  picture: 3
+  steps: 53
+  wording: 11

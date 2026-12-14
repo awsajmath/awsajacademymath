@@ -1,79 +1,76 @@
 # Prompt for Claude Code: finish the K-3 card text pass (D0 step 3)
 
-Repo awsajmath/awsajacademymath. Branch **claude/project-thread-tfhk8y**. Draft **PR 86** to main, assigned to
-timjmills (GitHub would not take a review request: the PR came from his account). Keep PR 86 a draft, and post no
-comment to Tim until Ana says yes.
+Repo awsajmath/awsajacademymath. Branch **claude/project-thread-tfhk8y**. Draft **PR 86** to main. Keep PR 86 a
+draft, and post no comment to Tim until Ana says yes.
 
-Read first: this file, `handoff/d0-step3-card-text/NOTE.md` (what changed, for L6),
-`handoff/d0-step3-card-text/BRIEF.md` (Ana's original brief, with every rule below), `handoff/PLAN.md`.
+Read first: this file, `NOTE.md` (what changed, for L6; its counts are out of date, see below), `BRIEF.md` (Ana's
+original brief), `handoff/PLAN.md`. Everything below lives in `handoff/d0-step3-card-text/sweep/`.
 
-## Where things stand (13 Dec)
+## Where things stand (14 Dec, work paused by Ana)
 
-Done and pushed on the branch:
-- 411 K-3 lessons, 3,352 card edits in `lessons/_kit/card_text_k3.json`, applied by `lessons/_kit/card_text_k3.py`.
-  The page diff against main is only inside the teacher cards, plus one hand fix on `g1-o-clock-and-half-past`
-  (box 6 to 2, def in `lessons/_kit/defs/g1_oclock_and_half_past.py`). Never restore that page from main.
-- A bug fix in card_text_k3.py: tool rows with `data-meta` (planned tools) were missed, which gave 190 cards two tool
-  rows for one part. There are now 0.
-- Checks: check_guide3.py has the same 37 failures as main; escape_scan_test.py 4,239 pages, 0 failed;
-  publish.py --check OK; tools_catalog audit OK. simplify_guide fails on main too (its line moved to slide 12).
-  Browser tests did not run here (no Chrome); the earlier session ran menus, lessonlist, papers_land, home and
-  guide_tabs with 0 failures.
-- NOTE.md for L6 and six before/after pictures (`handoff/d0-step3-card-text/ba-*.png`, shown in the PR body).
+Done, committed and pushed (last code commit 41446d069; a later commit only adds handoff files):
+1. Full sweep, batches 00 to 85 (Opus, medium), merged into `lessons/_kit/card_text_k3.json`: 10,461 of 12,507
+   unique K-3 cards changed (tool 5,614, wording 3,903, picture 3,780, math 3,649, steps 2,826, K picture 384,
+   floor 104). Edits: `sweep/edits/`. Merge script: `sweep/scripts/merge_sweep.py`, then `fixcoll.py` (cards with the
+   same main text on several slides get slide-specific entries at the front of the slug's list) and `wordfix.py`.
+2. Fable 5.2 sample 1 (seed 20261214, 60 cards; `sweep/review2/`): 18 fails, 17 of them answers given away on
+   question slides.
+3. Answer pass (Opus, high, 37 batches; `sweep/leak/`): 7,491 question-slide cards checked, 4,764 fixed (math 3,552,
+   tool 1,434, steps 978, wording 552, picture 23). Merge: `sweep/scripts/merge_leak.py`.
+4. Fable sample 2 (`sweep/review3/`, 9 question + 6 teaching cards per grade): 3 fails.
+5. Reused-card pass (Opus, high, 8 batches; `sweep/multi/`): 722 cards that show on 2 or more slides got a version per
+   slide where needed: 454 slide versions in 266 card groups. Merge: `sweep/scripts/merge_multi.py`.
+6. Checks after step 5: card_text_k3.py check 0 would change; outside.py: only g1-o-clock-and-half-past changes
+   outside cards (the hand fix); escape_scan_test 4,268 pages 0 failed; check_guide3 37 failures (= main);
+   publish.py --check OK. verify3.py: 462 positions, 4 mismatches (cards with no Visual part, known).
+7. Fable sample 3 (seed 20261216, 15 per grade: 6 question-slide, 5 teaching, 4 reused; `sweep/review_sample3/`):
+   K 7 pass/6 minor/2 fail, G1 10/5/0, G2 10/4/1, G3 6/7/2. All 5 fails are on question slides (teaching 0 of 20):
+   3 answers given away by the shape of the steps (tally 5+5+3, "4 ones ... write 1 for the ten", "It is the missing
+   part"), 1 tool that opens a clock for a "time line" step, 1 gridmap setup upside down (rows count from the bottom).
+   The reviewer's fixes for these 5 are in the result files ("suggested").
 
-Not done: Ana decided not to ask Tim about go-live yet. The second Fable sample had 10 fails out of 40, so she wants
-EVERY K-3 card checked and fixed, then a fresh sample with no fails.
+In progress, NOT merged (saved in `sweep/final/`):
+8. Extra-high pass (Opus, xhigh, prompt `sweep/final/FINAL_PROMPT.md`) over all 7,520 question-slide cards in 38
+   batches of 200 (`sweep/final/items.json.gz`; chunk NN = items with fid 200*NN to 200*NN+199, built by
+   `sweep/scripts/mk_final.py`). Done: batches 00 to 14, 18, 19 (17 of 38; edits_NN.json, about 1,300 cards
+   changed). Not done: 15, 16, 17, 20 to 37 (stopped by a usage limit, then Ana paused work).
+   Edit format: {"fid", "set": {...}, "kinds": answer/tool/math/picture/steps/wording, "why"}.
 
-## The full sweep (the job now)
+## What is left
 
-All 12,507 unique K-3 cards (as they read at commit 686c84508) are in `sweep/cards.json.gz`: id, slug, grade, slides,
-q, section, slide_text, slide_has_picture, intro, point, concrete, visual, concrete_tool, visual_tool, teacher,
-and rough machine flags from `sweep/scripts/detect.py`.
+1. `git fetch origin && git checkout claude/project-thread-tfhk8y && git merge origin/main` (page conflicts: take
+   main's page, then rebuild, see step 4).
+2. Scripts in `sweep/scripts/` use /tmp/s3 and /tmp/w paths and expect the repo at /home/claude/awsajacademymath (a
+   symlink worked). Put the saved files back there (gunzip items.json.gz) or change the paths. Slide pictures:
+   `render_all.py` / `slide_png.py` (weasyprint + pdftoppm) write `/tmp/s3/allpng/<slug>_s<n>.png`.
+3. Rebuild the chunks from items.json (200 per chunk) and run the 21 missing batches with FINAL_PROMPT.md, Opus,
+   effort extra high (never max). About 10 agents at a time stayed under the usage limit for about 1 hour.
+4. Merge all 38 final edit files: write merge_final.py by copying merge_multi.py (items keyed by fid; each edit
+   applies to ALL of that item's positions, like merge_leak.py). Also apply the 5 sample-3 fixes. Then
+   `bash sweep/scripts/rebuild.sh` (restores every card_text slug from origin/main, re-applies the o'clock hand fix,
+   runs apply and check), verify, outside.py, escape_scan_test, check_guide3, publish.py --check.
+5. Browser tests (`sweep/scripts/runtests.sh REPO PORT OUTDIR`, list in handoff/NEXT_SESSION.md). Before the answer
+   pass these passed: menus, lessonlist, guide_tabs, probsteps 1 to 3, fullscreen_link, regen_buttons,
+   sequence_timeline, bigview, textsize, partdots, fb2_feedback. These failed and still need a run on a main checkout
+   to compare: paper_player and station_timer (Node crash), papers_land (12, g5 papers), home (1 of 166),
+   simplify_guide (known on main), intervention_look, slide_fit3 (pk-compare-length), draw_tools (pen rail).
+   Not run: tools_replace, no_tool_tips.
+6. Fable 5.2 sample 4 (new seed, medium, 15 per grade with at least 6 question-slide cards; build with
+   `sweep/scripts/mk_sample3.py`, prompt `sweep/review_sample3/REVIEW_PROMPT.md`). Bar: no fails. Extra high is the
+   last redo level; if it still fails, ask Ana.
+7. Commit, merge main, push. Update NOTE.md counts and the PR 86 body (keep the attribution lines; keep draft).
+   Tell the L6 thread (PR 87 reads only the Concrete/Visual h5 headings and one li per step in cpa.js: keep them).
+8. Report to Ana (counts per kind found and fixed for each pass, sample results 18, 3, 5, then sample 4), then ask
+   ONE decision card: mark PR 86 ready and comment to Tim about go-live. Project rule: every question for Ana or Tim
+   comes with before/after mockups side by side saved under /mnt/project-files.
 
-Failure kinds (from both Fable samples, `sweep/review/`), and the machine flag counts over all cards:
-| Kind | What it means | Machine flags (rough) |
-|---|---|---|
-| math | numbers or answer wrong, or a You Do answer given away on a question slide | - |
-| picture | a Point/Look/Find line names what the slide does not show; redraws or re-circles what is already there | K visual "Draw" on a slide with a picture: 198 |
-| steps | concrete not a real hands-on action, over 30 loose pieces, 4-digit with loose blocks, odd folds, impossible real-object steps | no action 21, over 30 pieces 13, 4-digit loose 29, folds 25 |
-| floor | floor walk on a card that is not the lesson's first number-line card, or on You Do / Check / Exit | You Do 13 |
-| k_picture | K visual must point to the slide picture | (in picture) |
-| tool | tool button opens a different material, or wrong numbers (worked totals, answers, other problem) | material 5,582, numbers 2,650 (very noisy) |
-| wording | Ring (US: Circle), notes (bills), tick, sweets, brackets with asides, dashes | Ring 1,007, notes 257, brackets 1,167, tick 26 |
-
-How far it got: 86 review batches (lessons kept whole, at most 160 cards, slug order). Batches **00 to 10** (G1, slugs
-up to g1-make-a-pound, 1,624 cards) were checked by Opus at medium effort: **1,287 cards changed** (tool 702,
-picture 602, math 398, wording 374, steps 295, floor 28). Their edits are in `sweep/edits/edits_NN.json` as
-`{"id", "set": {concrete?, visual?, concrete_tool?, visual_tool?}, "kinds", "why"}`. They are NOT merged into
-card_text_k3.json yet and not reviewed by Fable. Batches **11 to 85** (rest of G1, all G2, G3, K) are not done.
-
-Steps:
-1. `git fetch origin && git checkout claude/project-thread-tfhk8y && git merge origin/main` (resolve page conflicts by
-   taking main's page and re-running `card_text_k3.py apply`; keep the g1-o-clock hand fix).
-2. Rebuild the batches: `python3 sweep/scripts/make_chunks.py sweep/cards.json.gz <work>/chunks <work>/png`.
-   Render every slide picture: `sweep/scripts/render_all.py` (weasyprint + pdftoppm; change its /tmp/s3 paths). It
-   writes `<slug>_s<slide>.png`; slide number = the n-th `<section data-sec=...>` from 0. Renders have no JavaScript,
-   so agents should read the slide's `<section>` in index.html when a picture is cut off.
-3. Run batches 11 to 85 with agent teams, Opus at medium effort, prompt `sweep/SWEEP_PROMPT.md` (change its paths;
-   it uses `sweep/TOOL_KEYS.md`, the built tools and setup keys). About 12 to 15 agents at a time.
-4. Merge all edits (00 to 85) into `lessons/_kit/card_text_k3.json`: for each edit, take the card's MAIN lists (scan
-   origin/main with `sweep/scripts/scan.py`; positions (slug, slide, q) line up with the branch). If an entry's `old`
-   equals those main lists, update its `new` with the edit's `set`; otherwise append
-   `{slide, part: "", old: {concrete, visual} from main, new: set, fix: "sweep: <kinds>", fix2: why}`.
-   Reject edits with tool keys not in `tools_catalog.EXISTING`, empty lists, em/en dashes, "Ring", "hop", "lots of"
-   (see `sweep/scripts/merge_edits.py`). A `*_tool: null` removes the tool row.
-5. Rebuild the changed pages from main and apply: copy origin/main's `lessons/<slug>/index.html` for each changed slug
-   (not g1-o-clock-and-half-past: re-apply its hand fix after), then `python3 lessons/_kit/card_text_k3.py apply` and
-   `check` (must say 0 card copies would change). `sweep/scripts/outside.py` checks the diff is only inside cards.
-6. Tests: `handoff/NEXT_SESSION.md` test list (`sweep/scripts/runtests.sh REPO PORT OUTDIR`, needs Chrome),
-   check_guide3.py (37 failures = main), escape_scan_test.py, `cd lessons/_kit && python3 tools_catalog.py`,
-   publish.py --check. Compare any failure with main before calling it new.
-7. Fresh Fable 5.2 review (medium) of a seeded random sample of about 60 cards by grade and flag, against the slide
-   picture, with `sweep/review/REVIEW_PROMPT.md`. Ana's bar: **no fails**. If a group fails, redo that group at high,
-   then extra high (never max), and sample again.
-8. Commit with `Co-Authored-By` as usual, merge main, push to the branch, update NOTE.md counts and the PR body.
-9. Report to Ana: counts per failure kind found and fixed, and the final sample result. Then ask Ana (one question)
-   whether to mark PR 86 ready and comment to Tim about going live. Merging needs Tim's yes.
+Known leftovers to report: 5 cards in g1-estimate-numbers-on-a-number-line have no Visual part; same-slide clashes in
+g1-write-numbers-to-100-in-expanded-form slides 4 and 5 and g2-record-the-measurement-data-in-a-table slide 18;
+Teacher words can still give answers away (card_text_k3.py does not touch them); "hundred square" is used on 221
+slides (US: hundred chart), left as is so cards match slides; k-understand-10 slide 24: `scatter(10, r=16, w=200,
+h=120, seed=7)` in `lessons/_kit/defs/_yb38.py` can place only 9 counters, a lesson def bug in
+`lessons/_kit/defs/k_understand_10.py` (smaller r or bigger box), not card text; other scatter calls may drop
+counters too. L5 thread notes: /mnt/project-files/large/L5/write-it/CARD-NOTES.txt (59 card issues, not used yet).
 
 ## Also open
 - `k-understand-10` slide 24: set B shows 9 blue counters but the answer says "A and B". Fix it if it is card or

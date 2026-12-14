@@ -1,0 +1,10 @@
+Chunk 02 final check
+Items checked: 200
+Items changed: 87
+Kinds (a card can have more than one):
+  answer: 49
+  tool: 20
+  math: 1
+  picture: 1
+  steps: 34
+  wording: 7

@@ -1,0 +1,1543 @@
+[
+ {
+  "fid": 1204,
+  "set": {
+   "concrete": [
+    "Put out a plate for each box on the slide.",
+    "Put a counter on the plate for each shoe in the box.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines; cut to 4."
+ },
+ {
+  "fid": 1205,
+  "set": {
+   "concrete": [
+    "Take 10 counters.",
+    "Make equal groups.",
+    "Write the × sentence.",
+    "Make equal groups a different way."
+   ],
+   "visual": [
+    "Draw 10 dots in equal rows.",
+    "Count the rows.",
+    "Count the dots in a row."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "A 2 by 5 array and groups of 2 then 5 built the answer; concrete was 5 lines."
+ },
+ {
+  "fid": 1206,
+  "set": {
+   "concrete": [
+    "Take 12 counters.",
+    "Share them into equal groups.",
+    "Count the groups.",
+    "Count the counters in 1 group."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Listing groups of 2, 3, 4 and 6 gave the factors, with several actions on one line."
+ },
+ {
+  "fid": 1210,
+  "set": {
+   "concrete": [
+    "Take 15 counters.",
+    "Make equal groups.",
+    "Count the groups.",
+    "Count the counters in 1 group."
+   ],
+   "visual": [
+    "Draw 15 dots in equal rows.",
+    "Count the rows.",
+    "Count the dots in a row."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Groups of 5 and rows of 5 built the answer 3 x 5."
+ },
+ {
+  "fid": 1213,
+  "set": {
+   "concrete": [
+    "Take a printed copy of the bar.",
+    "Cut the 2 parts apart.",
+    "Lay one part on the other.",
+    "Compare the sizes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1214,
+  "set": {
+   "concrete": [
+    "Take printed copies of A, B and C.",
+    "Put a counter on each blue part.",
+    "Find the ones with more than 1 counter."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Fraction strips have no blue parts and every shape has more than 1 part."
+ },
+ {
+  "fid": 1215,
+  "set": {
+   "concrete": [
+    "Fold a paper square into 4 equal parts.",
+    "Point to the top number of the fraction.",
+    "Color that many parts."
+   ],
+   "visual": [
+    "Count the parts on the picture.",
+    "Point to the top number of the fraction.",
+    "Shade that many parts, one at a time."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Coloring 3 of the 4 parts built the hidden answer."
+ },
+ {
+  "fid": 1216,
+  "set": {
+   "concrete": [
+    "Take a printed strip cut like the slide bar.",
+    "Color the parts that are blue on the slide.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1218,
+  "set": {
+   "concrete": [
+    "Take a printed circle with 3 equal parts.",
+    "Color all 3 parts.",
+    "Write the fraction for the colored parts."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "A circle cannot be folded into 3 equal parts, and the colon lines stated the whole, part of the hidden answer."
+ },
+ {
+  "fid": 1219,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip.",
+    "Color 4 parts, counting 1 to 4.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1220,
+  "set": {
+   "concrete": [
+    "Take a printed circle with 3 equal parts.",
+    "Color the parts that are blue on the slide.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1221,
+  "set": {
+   "concrete": [
+    "Make a cube tower like the slide.",
+    "Use blue cubes for the blue parts.",
+    "Count all the cubes.",
+    "Count the blue cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1222,
+  "set": {
+   "concrete": [
+    "Put out a counter for each apple.",
+    "Put counters in a hoop to match the circled apples.",
+    "Count all the counters.",
+    "Count the ones in the hoop."
+   ],
+   "visual": [
+    "Point to each circled apple.",
+    "Count all the apples.",
+    "Count the circled apples."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Saying 4 apples gave the bottom number; two actions on one line."
+ },
+ {
+  "fid": 1223,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip.",
+    "Point to the top number of the fraction.",
+    "Color that many parts."
+   ],
+   "visual": [
+    "Count the parts on the picture.",
+    "Point to the top number of the fraction.",
+    "Shade that many parts, one at a time."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Coloring 2 of the 5 parts built the hidden answer."
+ },
+ {
+  "fid": 1224,
+  "set": {
+   "concrete": [
+    "Take printed copies of A, B and C.",
+    "Cut the parts of B apart.",
+    "Lay the B parts on each other.",
+    "Count the blue parts in A and in C."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1226,
+  "set": {
+   "concrete": [
+    "Lay number cards 5 to 10 in a row.",
+    "Turn over each card the slide leaves blank.",
+    "Count along from 5.",
+    "Say each hidden card."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Turn over 7 and 9 named the hidden answers."
+ },
+ {
+  "fid": 1229,
+  "set": {
+   "concrete": [
+    "Take 1 ten rod.",
+    "Take a cube for each red cube on the slide.",
+    "Say 10, then count on the cubes."
+   ],
+   "visual": [
+    "Point to the yellow rod: 10.",
+    "Point to each red cube.",
+    "Say 10, then count on the red cubes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Taking 7 cubes and pointing to the 7 red cubes gave the answer 7."
+ },
+ {
+  "fid": 1230,
+  "set": {
+   "concrete": [
+    "Use a real rekenrek.",
+    "Copy the beads on the slide.",
+    "Say 10 for the full top row.",
+    "Count on the bottom row."
+   ],
+   "visual": [
+    "Point to the full top row: 10.",
+    "Point to the beads on the left of the bottom row.",
+    "Say 10, then count on the bottom row."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "10 beads and 9 beads spelled out nineteen."
+ },
+ {
+  "fid": 1231,
+  "set": {
+   "concrete": [
+    "Make 1 bundle of 10 straws.",
+    "Put 7 straws next to it.",
+    "Say 10, then count on the single straws.",
+    "Say the number name."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1233,
+  "set": {
+   "concrete": [
+    "Fill a ten frame.",
+    "Copy the counters in the second frame.",
+    "Say 10, then count on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 13,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 13,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Putting the ones on the frame gave the answer digit by digit; count2 loads yellow counters, the slide shows red."
+ },
+ {
+  "fid": 1234,
+  "set": {
+   "concrete": [
+    "Fill a ten frame.",
+    "Copy the counters in the second frame.",
+    "Say 10, then count on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 16,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 16,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Putting the ones on the frame gave the answer digit by digit; count2 loads yellow counters, the slide shows red."
+ },
+ {
+  "fid": 1235,
+  "set": {
+   "concrete": [
+    "Fill a ten frame.",
+    "Copy the counters in the second frame.",
+    "Say 10, then count on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 19,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 19,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Putting the ones on the frame gave the answer digit by digit; count2 loads yellow counters, the slide shows red."
+ },
+ {
+  "fid": 1236,
+  "set": {
+   "concrete": [
+    "Fill a ten frame.",
+    "Copy the counters in the second frame.",
+    "Say 10, then count on."
+   ],
+   "visual": [
+    "Point to the full ten frame: 10.",
+    "Point to the counters in the second frame.",
+    "Say 10, then count on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 11,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 11,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Put 1 counter and the red counter gave the missing 1; count2 loads a yellow counter, the slide shows red."
+ },
+ {
+  "fid": 1237,
+  "set": {
+   "concrete": [
+    "Lay out a number card for each box on the track.",
+    "Put the cards for the empty boxes face down.",
+    "Say the numbers in order along the cards.",
+    "Turn each face-down card over to check."
+   ],
+   "visual": [
+    "Point to 10, 11 and 14 on the track.",
+    "Point to each empty box.",
+    "Count forward or back by 1 to fill each box."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "math"
+  ],
+  "why": "Cards 9 to 15 and turn over 9, 12, 13 and 15 named the answers; the first box needs counting back."
+ },
+ {
+  "fid": 1239,
+  "set": {
+   "concrete": [
+    "Take 1 rod.",
+    "Take a cube for each red cube on the slide.",
+    "Lay the rod: say 10.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to the yellow rod: 10.",
+    "Point to each red cube.",
+    "Say 10, then count on the red cubes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Taking 5 cubes and pointing to the 5 red cubes gave the answer 5."
+ },
+ {
+  "fid": 1244,
+  "set": {
+   "concrete": [
+    "Use bills: one QR 10 and one QR 5.",
+    "Count: 10, 15 riyals.",
+    "Add 3 bills of QR 1.",
+    "Count on."
+   ],
+   "visual": [
+    "Draw a number line 10 to 20.",
+    "Jump 5 from 10 to 15.",
+    "Jump 3 more.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1246,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "8:00"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "8:00"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The steps copy the slide clock at 8 o'clock; the tools loaded 3:00 and a digital time."
+ },
+ {
+  "fid": 1247,
+  "set": {
+   "concrete": [
+    "Hold a paper plate clock.",
+    "Put a finger on 12 at the top.",
+    "Count around to the bottom."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "hands": false
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:00",
+     "hands": false
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The box 7 clock has no hands but the tool showed 12:30 with the long hand on the answer 6; round to around."
+ },
+ {
+  "fid": 1250,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 9 o’clock.",
+    "Turn the long hand half way around.",
+    "Watch where the short hand moves.",
+    "Say “half past 9”, then write 9:30."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "round to around."
+ },
+ {
+  "fid": 1252,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 6 o’clock.",
+    "Turn the long hand half way around.",
+    "Watch where the short hand moves.",
+    "Say “half past 6”, then write 6:30."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "round to around."
+ },
+ {
+  "fid": 1254,
+  "set": {
+   "concrete": [
+    "Set a student clock to match each slide clock.",
+    "Point to each long hand.",
+    "Keep the clocks with the long hand on 6."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Setting 3:30 named clock A as half past; a line held a statement and two sentences."
+ },
+ {
+  "fid": 1263,
+  "set": {
+   "concrete": [
+    "Build each number with rods and cubes.",
+    "Pair up the loose cubes.",
+    "Find the numbers with no cube left over."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was a statement, not an action."
+ },
+ {
+  "fid": 1264,
+  "set": {
+   "concrete": [
+    "Point to the ones digit: 6.",
+    "Pair up 6 cubes.",
+    "Look for a cube with no partner."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The tens digit is already hidden on the slide, so there is nothing to cover."
+ },
+ {
+  "fid": 1277,
+  "set": {
+   "concrete": [
+    "Build A with 22 cubes and C with 14 cubes.",
+    "Share 22 more cubes into 2 equal towers.",
+    "Keep one tower as B.",
+    "Order the towers, tallest first."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines; cut to 4."
+ },
+ {
+  "fid": 1290,
+  "set": {
+   "concrete": [
+    "Count each group.",
+    "Build them with rods and cubes.",
+    "Find the group with the fewest rods.",
+    "If the rods match, compare the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a statement, not an action."
+ },
+ {
+  "fid": 1292,
+  "set": {
+   "concrete": [
+    "Build 58, 85 and 8 with rods and cubes.",
+    "Count the rods in each.",
+    "Find the number with the fewest rods."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a statement, not an action."
+ },
+ {
+  "fid": 1293,
+  "set": {
+   "concrete": [
+    "Count each group.",
+    "Build them with rods and cubes.",
+    "Find the group with the fewest rods.",
+    "If the rods match, compare the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a statement, not an action."
+ },
+ {
+  "fid": 1297,
+  "set": {
+   "visual": [
+    "Mark each count on a number line.",
+    "Find the mark farthest left.",
+    "Find the mark farthest right."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two statements, not an action."
+ },
+ {
+  "fid": 1306,
+  "set": {
+   "concrete": [
+    "Build 32: 3 rods and 2 cubes.",
+    "Make Tiny's parts with 3 cubes and 2 cubes.",
+    "Count Tiny's cubes.",
+    "Count the rods in tens."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Saying 3 cubes and 2 cubes is only 5 told students Tiny is wrong."
+ },
+ {
+  "fid": 1307,
+  "set": {
+   "visual": [
+    "Draw 8 sticks and 7 dots.",
+    "Count the sticks in tens.",
+    "Check each card against the sticks and dots."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Check 8 + 7: only 15 ruled out a choice and was a statement, not an action."
+ },
+ {
+  "fid": 1308,
+  "set": {
+   "concrete": [
+    "Build 34 with rods and cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Ten rods and one cubes is wrong wording."
+ },
+ {
+  "fid": 1309,
+  "set": {
+   "concrete": [
+    "Build 41 with rods and cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "answer"
+  ],
+  "why": "Ten rods and one cubes is wrong wording; the cube gave away 1 one."
+ },
+ {
+  "fid": 1310,
+  "set": {
+   "concrete": [
+    "Build 72 with rods and cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Ten rods and one cubes is wrong wording."
+ },
+ {
+  "fid": 1311,
+  "set": {
+   "concrete": [
+    "Build 74 with rods and cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Ten rods and one cubes is wrong wording."
+ },
+ {
+  "fid": 1320,
+  "set": {
+   "visual": [
+    "Point to the long hand on the slide clock: it is on 6.",
+    "Trace half way around from 12 to 6.",
+    "Point to the number the short hand has passed."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "round to around."
+ },
+ {
+  "fid": 1322,
+  "set": {
+   "visual": [
+    "Point to 12 on the clock in box 7.",
+    "Trace a quarter of the way around to the right.",
+    "Circle the number on the right side."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "round to around."
+ },
+ {
+  "fid": 1325,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 8 o’clock.",
+    "Turn the long hand forward until 1 quarter is left to 12.",
+    "Watch where the short hand moves.",
+    "Say “quarter to 9”."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Turn the long hand forward, not on."
+ },
+ {
+  "fid": 1327,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 12 o’clock.",
+    "Turn the long hand forward a quarter of the way around.",
+    "Watch where the short hand moves.",
+    "Say “quarter past 12”."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "round to around, and turn the hand forward."
+ },
+ {
+  "fid": 1330,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Read the number the long hand points to.",
+    "Read the number the short hand is near.",
+    "Compare with what Jo says."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Trace from the long hand around to 12.",
+    "Point to the short hand."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Two actions on one line; round to around."
+ },
+ {
+  "fid": 1332,
+  "set": {
+   "concrete": [
+    "Hold a cube, a ball and a can.",
+    "Roll each one.",
+    "Find the one that rolls every way."
+   ],
+   "visual": [
+    "Point to shapes A, B and C.",
+    "Look for flat faces on each shape.",
+    "Find the one with no flat faces."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The ball rolls every way named the answer, and the visual named every shape, two statements on one line."
+ },
+ {
+  "fid": 1335,
+  "set": {
+   "concrete": [
+    "Make card and solid shapes like A to D.",
+    "Pick up each one.",
+    "Find the one you can hold like a box."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "3 card squares and a cube named the odd one out; the visual tool put the cube alone in a 3D tool."
+ },
+ {
+  "fid": 1338,
+  "set": {
+   "concrete": [
+    "Put out card shapes and solid shapes.",
+    "Try to pick each one up and hold it like a ball.",
+    "Sort them into a flat pile and a solid pile."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The tools loaded the 3D shapes and the 2D shapes apart, which is the sort; a line was statements."
+ },
+ {
+  "fid": 1339,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The 3D tool loaded only the cylinder, the answer, and the 2D tool only the other two."
+ },
+ {
+  "fid": 1341,
+  "set": {
+   "concrete": [
+    "Put out card shapes and solid shapes.",
+    "Try to pick each one up and hold it like a ball.",
+    "Sort them into a flat pile and a solid pile."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The tools loaded the 3D shapes and the 2D shapes apart, which is the sort; a line was statements."
+ },
+ {
+  "fid": 1342,
+  "set": {
+   "concrete": [
+    "Give card shapes A to D.",
+    "Lay a straw on each side.",
+    "Count the straws.",
+    "Keep the shapes with 3 straws."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "triangle",
+       "rotate": 180
+      },
+      {
+       "name": "triangle",
+       "regular": false
+      },
+      "kite",
+      "right triangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "triangle",
+       "rotate": 180
+      },
+      {
+       "name": "triangle",
+       "regular": false
+      },
+      "kite",
+      "right triangle"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "C is a 4-sided arrow, not a square, and the visual tool loaded only the 3 triangles; the last line was a statement."
+ },
+ {
+  "fid": 1345,
+  "set": {
+   "concrete": [
+    "Cut out a paper circle like the picture.",
+    "Cut it on the line.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Cut a circle in 2 equal parts gave the answer 2."
+ },
+ {
+  "fid": 1347,
+  "set": {
+   "visual": [
+    "Point to the blue part and the white part.",
+    "Compare the size of the 2 parts."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The last line was a statement that gave the reason; unequal: true also loads an equal rectangle the slide does not show."
+ },
+ {
+  "fid": 1349,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The steps fold a paper kite but the tool opens a paper strip."
+ },
+ {
+  "fid": 1351,
+  "set": {
+   "concrete": [
+    "Fold a paper square in half.",
+    "Open it.",
+    "Color 1 part.",
+    "Count the equal parts and the colored part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1352,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half.",
+    "Open it.",
+    "Color one half."
+   ],
+   "visual": [
+    "Point to the line on the circle.",
+    "Point to the 2 equal parts.",
+    "Shade one half."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Color 1 part told students what one half is, which is the hidden answer."
+ },
+ {
+  "fid": 1353,
+  "set": {
+   "concrete": [
+    "Fold a paper strip like the picture.",
+    "Color the parts that are blue on the slide.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Count the equal parts.",
+    "Count the blue parts.",
+    "Write the fraction."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The 2 equal parts and the 1 blue part read out the fraction; two actions on one line."
+ },
+ {
+  "fid": 1354,
+  "set": {
+   "concrete": [
+    "Cut out a paper circle like the picture.",
+    "Copy the lines from the slide.",
+    "Cut on the lines.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Draw the 3 lines gave the count of parts; two actions on one line."
+ },
+ {
+  "fid": 1355,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle so the ends meet.",
+    "Open it.",
+    "Draw on the fold."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "fid": 1357,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "unequal: true also loads an equal bar the slide does not show."
+ },
+ {
+  "fid": 1360,
+  "set": {
+   "concrete": [
+    "Fold a paper circle like the picture.",
+    "Color the parts that are blue on the slide.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Point to each part of the circle.",
+    "Count the equal parts.",
+    "Count the blue parts."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The 4 parts and the 1 blue part read out one fourth; two actions on one line."
+ },
+ {
+  "fid": 1362,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half, then in half again.",
+    "Open it.",
+    "Count the parts.",
+    "Color 1 fourth."
+   ],
+   "visual": [
+    "Draw a circle.",
+    "Draw 2 lines across it to make 4 equal parts.",
+    "Color 1 fourth."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Color 1 part told students what 1 fourth is, the hidden answer; two actions on one line."
+ },
+ {
+  "fid": 1365,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again.",
+    "Open it.",
+    "Count the parts.",
+    "Color 1 fourth."
+   ],
+   "visual": [
+    "Count the equal parts of the bar.",
+    "Shade 1 fourth.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Count the 4 parts gave the number to write; color 1 part gave the colored part."
+ },
+ {
+  "fid": 1367,
+  "set": {
+   "concrete": [
+    "Fold a paper square like the picture.",
+    "Color the parts that are blue on the slide.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Point to each part of the square.",
+    "Count the equal parts.",
+    "Count the blue parts."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The 4 parts and the 1 blue part read out one fourth; two actions on one line."
+ },
+ {
+  "fid": 1368,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4.",
+    "Color the parts that are blue on the slide.",
+    "Count the colored parts and all the parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Color every part told students all parts are shaded, the whole."
+ },
+ {
+  "fid": 1369,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again.",
+    "Open it.",
+    "Count the parts.",
+    "Color 1 fourth."
+   ],
+   "visual": [
+    "Draw lines on the rectangle to make 4 equal parts.",
+    "Check that the 4 parts are the same size.",
+    "Color 1 fourth."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Color 1 part told students what 1 fourth is, part of the hidden answer."
+ },
+ {
+  "fid": 1370,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "unequal: true also loads an equal bar beside Tiny's bar."
+ },
+ {
+  "fid": 1371,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "unequal: true also loads an equal bar the slide does not show."
+ },
+ {
+  "fid": 1374,
+  "set": {
+   "concrete": [
+    "Fold a paper strip like the picture.",
+    "Put 1 counter on each part.",
+    "Count the counters."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Fold into 3 stated the hidden number of equal parts."
+ },
+ {
+  "fid": 1375,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle like the picture.",
+    "Open it.",
+    "Check the parts are the same size.",
+    "Color the part that is blue on the slide."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Fold into 3 equal parts and color 1 part built the 1 third answer."
+ },
+ {
+  "fid": 1376,
+  "set": {
+   "concrete": [
+    "Take a printed circle in 3 equal parts.",
+    "Cut out the 3 parts.",
+    "Lay them on top of each other.",
+    "Color 1 third."
+   ],
+   "visual": [
+    "Draw a circle.",
+    "Draw 3 lines from the middle to make 3 equal parts.",
+    "Color 1 third."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Color 1 part: 1 third gave the answer and a line stated a fact after a colon."
+ },
+ {
+  "fid": 1380,
+  "set": {
+   "concrete": [
+    "Fold a paper circle like the picture.",
+    "Count the parts.",
+    "Color 1 part."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Fold in half named the hidden answer one half."
+ },
+ {
+  "fid": 1381,
+  "set": {
+   "concrete": [
+    "Fold a paper circle like the picture.",
+    "Open it.",
+    "Count the parts.",
+    "Check the parts are the same size."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Fold in half and in half again spelled out fourths."
+ },
+ {
+  "fid": 1382,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle into 3 equal parts, like a letter.",
+    "Open it.",
+    "Check the 3 parts are the same size.",
+    "Color 1 third."
+   ],
+   "visual": [
+    "Draw 2 lines on the rectangle to make 3 equal parts.",
+    "Check that the 3 parts are the same size.",
+    "Color 1 third."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Color 1 part gave the hidden answer of 1 part colored."
+ },
+ {
+  "fid": 1383,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in 2 equal parts.",
+    "Fold a strip the same length in 3 equal parts.",
+    "Cut out 1 part of each strip.",
+    "Lay the 2 parts on top of each other."
+   ],
+   "visual": [
+    "Point to the blue part of bar A.",
+    "Point to the blue part of bar B.",
+    "Compare the 2 blue parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions or a stated fact."
+ },
+ {
+  "fid": 1386,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Draw jumps of 3 from 0 to 9.",
+    "Say 3, 6, 9 as you point to each jump."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The number line ended at 15 and the last step wrote the hidden numbers 12 and 15."
+ },
+ {
+  "fid": 1389,
+  "set": {
+   "concrete": [
+    "Put paper plates on the table like the picture.",
+    "Put cubes on each plate like the picture.",
+    "Count the cubes on 1 plate.",
+    "Count the plates."
+   ],
+   "visual": [
+    "Point to each plate.",
+    "Count the red counters on 1 plate.",
+    "Count the plates."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Put 2 plates and 5 cubes on each stated the hidden numbers for the boxes."
+ },
+ {
+  "fid": 1390,
+  "set": {
+   "visual": [
+    "Point to each plate.",
+    "Count the counters on each plate.",
+    "Count the plates."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The last step said the hidden groups and the number in each."
+ },
+ {
+  "fid": 1391,
+  "set": {
+   "concrete": [
+    "Copy the picture with cubes on paper plates.",
+    "Count the cubes on one plate.",
+    "Count the plates.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Point to each plate.",
+    "Count the counters on each plate.",
+    "Count the plates.",
+    "Count all the counters."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Counting in 5s gave the hidden group size; the list was over 4 lines."
+ },
+ {
+  "fid": 1393,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 2 cubes.",
+    "Count all the cubes.",
+    "Move the cubes into 2 groups of 4.",
+    "Count all the cubes again."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The list was over 4 lines."
+ },
+ {
+  "fid": 1394,
+  "set": {
+   "concrete": [
+    "Put 3 paper plates on the table.",
+    "Put 2 cubes on each plate.",
+    "Count the cubes on one plate.",
+    "Count all the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The list was over 4 lines."
+ },
+ {
+  "fid": 1395,
+  "set": {
+   "concrete": [
+    "Put out paper plates like the picture.",
+    "Put cubes on the plates like the picture.",
+    "Make the empty plate match the others."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Put out 5 plates and 2 cubes on each stated the hidden numbers for the sentence."
+ },
+ {
+  "fid": 1396,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates on the table.",
+    "Put 4 cubes on each plate, one plate at a time.",
+    "Count the cubes on one plate.",
+    "Count the plates."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The list was over 4 lines."
+ },
+ {
+  "fid": 1398,
+  "set": {
+   "visual": [
+    "Point to the joined group.",
+    "Count the cubes.",
+    "Point to the spread out group.",
+    "Count the counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The list was over 4 lines."
+ }
+]

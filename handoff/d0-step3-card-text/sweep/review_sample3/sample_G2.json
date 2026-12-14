@@ -1,0 +1,1494 @@
+[
+ {
+  "cat": "m",
+  "id": "g2-draw-pictograms|20|1",
+  "slug": "g2-draw-pictograms",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 12,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Extra Practice Draw pictograms 1 Use the picture graph. 1. Find how many children voted. 2. Find how many more chose yellow than red. Key: = 1 vote Color Votes blue yellow green red 1. children 2. more",
+  "hidden_answer": "20 5 Answer: 1. 6 + 7 + 5 + 2 = 20 children. 2. 7 − 2 = 5 more",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build a cube tower for each row: 6, 7, 5 and 2.",
+    "Count all the cubes.",
+    "Stand the yellow tower by the red tower.",
+    "Count the extra yellow cubes."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Count the circles in each row.",
+    "Write the number at the end of each row.",
+    "Add the 4 numbers.",
+    "Circle the extra circles in the yellow row."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "blue",
+      "yellow",
+      "green",
+      "red"
+     ],
+     "vals": [
+      6,
+      7,
+      5,
+      2
+     ],
+     "key": 1,
+     "icon": "circle",
+     "unit": "vote"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build a cube tower for each row: 6, 7, 5 and 2.",
+     "Count all the cubes.",
+     "Stand the yellow tower by the red tower.",
+     "Count the extra yellow cubes."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Count the circles in each row.",
+     "Write the number at the end of each row.",
+     "Add the 4 numbers.",
+     "Circle the extra circles in the yellow row."
+    ],
+    "visual_tool": [
+     {
+      "k": "pictogram",
+      "cats": [
+       "blue",
+       "yellow",
+       "green",
+       "red"
+      ],
+      "vals": [
+       6,
+       7,
+       5,
+       2
+      ],
+      "key": 1,
+      "icon": "circle",
+      "unit": "vote"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-draw-pictograms_s20.png"
+ },
+ {
+  "cat": "q",
+  "id": "g2-make-decisions|23|1",
+  "slug": "g2-make-decisions",
+  "slide": 23,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 23,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 12,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Extra Practice Make decisions 5 62 + 29. Use a quick way: + 30, then − 1. 62 +30 −1 62 + 29 =",
+  "hidden_answer": "91 Answer: 62 → 92 → 91. 62 + 29 = 91",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 62 with 6 rods and 2 cubes.",
+    "Add 3 rods.",
+    "Take 1 cube away.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 62,
+     "b": 30,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to 62 and the 2 arrows on the slide.",
+    "Draw a number line from 62.",
+    "Jump +30.",
+    "Jump back 1."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 57,
+     "to": 97,
+     "open": true,
+     "jumps": [
+      [
+       62,
+       92,
+       "+30"
+      ]
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 62 with 6 rods and 2 cubes.",
+     "Add 3 rods.",
+     "Take 1 cube away.",
+     "Count what is left."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 62,
+      "b": 30,
+      "op": "+"
+     }
+    ],
+    "visual": [
+     "Point to 62 and the 2 arrows on the slide.",
+     "Draw a number line from 62.",
+     "Jump +30.",
+     "Jump back 1."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 57,
+      "to": 97,
+      "open": true,
+      "jumps": [
+       [
+        62,
+        92,
+        "+30"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-make-decisions_s23.png"
+ },
+ {
+  "cat": "q",
+  "id": "g2-collect-and-represent-data|19|1",
+  "slug": "g2-collect-and-represent-data",
+  "slide": 19,
+  "section": "Exit",
+  "all_slides": [
+   {
+    "n": 19,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Exit ticket Collect and represent data 1 Show 13 with tally marks. Tally Total 13 2 In a picture graph, 1 circle = 1 child. How many circles show 5 children? circles Then tick: ☐ I can do this. ☐ I need more practice.",
+  "hidden_answer": "5 Answer: 2 groups of 5 and 3 more | 5",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Count out 13 craft sticks.",
+    "Make a group of 5: 4 up and 1 across.",
+    "Make groups of 5 until you cannot.",
+    "Lay the sticks left up."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tally",
+     "n": 0
+    }
+   ],
+   "visual": [
+    "Draw a group of 5 marks.",
+    "Draw another group of 5 marks.",
+    "Draw the marks left to make 13."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "n": 0
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Count out 13 craft sticks.",
+     "Make a group of 5: 4 up and 1 across.",
+     "Make groups of 5 until you cannot.",
+     "Lay the sticks left up."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tally",
+      "n": 0
+     }
+    ],
+    "visual": [
+     "Draw a group of 5 marks.",
+     "Draw another group of 5 marks.",
+     "Draw the marks left to make 13."
+    ],
+    "visual_tool": [
+     {
+      "k": "tally",
+      "n": 0
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Put out 1 cube for each child: 5 children.",
+     "Count the cubes."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cubes",
+      "n": 5
+     }
+    ],
+    "visual": [
+     "Draw 1 circle for each child.",
+     "Count your circles."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-collect-and-represent-data_s19.png"
+ },
+ {
+  "cat": "m",
+  "id": "g2-complements-to-100|13|1",
+  "slug": "g2-complements-to-100",
+  "slide": 13,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   },
+   {
+    "n": 24,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "We Do Complements to 100 4 Noor has these coins. Noor needs 100 dirhams. How much more does Noor need? 25 dh 25 dh 10 dh 1 dh 1 dh Noor has dirhams. dirhams more",
+  "hidden_answer": "62 62 Answer: 62 dirhams · 62 + 38 = 100 · 38 dirhams more",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Count Noor's play coins, biggest first.",
+    "Add 1 dh coins up to the next ten.",
+    "Add 10 dh coins up to 100.",
+    "Count the coins you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      25,
+      25,
+      10,
+      1,
+      1
+     ],
+     "grade": "G2"
+    }
+   ],
+   "visual": [
+    "Draw an open line from Noor's total to 100.",
+    "Jump to the next ten.",
+    "Jump to 100.",
+    "Add the 2 jumps."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Count Noor's play coins, biggest first.",
+     "Add 1 dh coins up to the next ten.",
+     "Add 10 dh coins up to 100.",
+     "Count the coins you added."
+    ],
+    "concrete_tool": [
+     {
+      "k": "coins",
+      "coins": [
+       25,
+       25,
+       10,
+       1,
+       1
+      ],
+      "grade": "G2"
+     }
+    ],
+    "visual": [
+     "Draw an open line from Noor's total to 100.",
+     "Jump to the next ten.",
+     "Jump to 100.",
+     "Add the 2 jumps."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-complements-to-100_s13.png"
+ },
+ {
+  "cat": "m",
+  "id": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones|11|1",
+  "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+  "slide": 11,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 11,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   },
+   {
+    "n": 19,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "We Do Add and subtract within 100 on a number line (jumps of tens and ones) 3 Write the number sentence for these jumps. 30 40 50 60 −10 −10 −1 −1 − = Answer: 57 − 22 = 35",
+  "hidden_answer": "57 22 35",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build the start number with rods and cubes.",
+    "Take away 1 rod for each big jump.",
+    "Take away 1 cube for each small jump.",
+    "Count what is left."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to where the jumps start.",
+    "Count the big jumps back.",
+    "Count the small jumps back.",
+    "Write the number sentence."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 60,
+     "labels": [
+      30,
+      40,
+      50,
+      60
+     ],
+     "jumps": [
+      [
+       57,
+       47,
+       "−10"
+      ],
+      [
+       47,
+       37,
+       "−10"
+      ],
+      [
+       37,
+       36,
+       "−1"
+      ],
+      [
+       36,
+       35,
+       "−1"
+      ]
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build the start number with rods and cubes.",
+     "Take away 1 rod for each big jump.",
+     "Take away 1 cube for each small jump.",
+     "Count what is left."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to where the jumps start.",
+     "Count the big jumps back.",
+     "Count the small jumps back.",
+     "Write the number sentence."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 30,
+      "to": 60,
+      "labels": [
+       30,
+       40,
+       50,
+       60
+      ],
+      "jumps": [
+       [
+        57,
+        47,
+        "−10"
+       ],
+       [
+        47,
+        37,
+        "−10"
+       ],
+       [
+        37,
+        36,
+        "−1"
+       ],
+       [
+        36,
+        35,
+        "−1"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones_s11.png"
+ },
+ {
+  "cat": "m",
+  "id": "g2-sharing-and-grouping|20|1",
+  "slug": "g2-sharing-and-grouping",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 12,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Extra Practice Sharing and grouping 2 20 children make teams of 5. How many teams? Is it sharing or grouping? 20 ÷ 5 = sharing grouping",
+  "hidden_answer": "4 Answer: 4 teams. Grouping.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put out 20 counters. They are the children.",
+    "Move 5 counters at a time onto a paper circle.",
+    "Count the circles."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Jump 5 at a time from 0 to 20.",
+    "Count the jumps."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put out 20 counters. They are the children.",
+     "Move 5 counters at a time onto a paper circle.",
+     "Count the circles."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a number line from 0 to 20.",
+     "Jump 5 at a time from 0 to 20.",
+     "Count the jumps."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-sharing-and-grouping_s20.png"
+ },
+ {
+  "cat": "q",
+  "id": "g2-tell-the-time-to-5-minutes|18|1",
+  "slug": "g2-tell-the-time-to-5-minutes",
+  "slide": 18,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 18,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 20,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Tell the time to 5 minutes 6 ★★ Draw the hands. Show 20 minutes to 4. 1 2 3 4 5 6 7 8 9 10 11 12",
+  "hidden_answer": "Answer: Long hand on 8. Short hand nearly at 4.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Set a geared clock to 4:00.",
+    "Turn the minute hand back from 12, counting in 5s to 20.",
+    "Look where the short hand is now."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "4:00",
+     "digital": false,
+     "hands": true
+    }
+   ],
+   "visual": [
+    "Count back in 5s from 12 to 20.",
+    "Draw the long hand to that number.",
+    "Draw the short hand. Think where it is 20 minutes before 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "4:00",
+     "digital": false,
+     "hands": true
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Set a geared clock to 4:00.",
+     "Turn the minute hand back from 12, counting in 5s to 20.",
+     "Look where the short hand is now."
+    ],
+    "concrete_tool": [
+     {
+      "k": "clock",
+      "time": "4:00",
+      "digital": false,
+      "hands": true
+     }
+    ],
+    "visual": [
+     "Count back in 5s from 12 to 20.",
+     "Draw the long hand to that number.",
+     "Draw the short hand. Think where it is 20 minutes before 4."
+    ],
+    "visual_tool": [
+     {
+      "k": "clock",
+      "time": "4:00",
+      "digital": false,
+      "hands": true
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-tell-the-time-to-5-minutes_s18.png"
+ },
+ {
+  "cat": "q",
+  "id": "g2-subtract-two-numbers-across-a-100|20|1",
+  "slug": "g2-subtract-two-numbers-across-a-100",
+  "slide": 20,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 20,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Subtract two numbers (across a 100) 2 ★ Find the difference. 836 − 396 = Answer: 440",
+  "hidden_answer": "440",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 836: 8 flats, 3 rods and 6 cubes.",
+    "Swap 1 flat for 10 rods.",
+    "Take away 3 flats, 9 rods and 6 cubes.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 836,
+     "b": 396,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw 836 as squares, sticks and dots.",
+    "Break 1 square into 10 sticks.",
+    "Cross out 3 squares, 9 sticks and 6 dots.",
+    "Count what is left."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 836,
+     "b": 396,
+     "op": "-"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 836: 8 flats, 3 rods and 6 cubes.",
+     "Swap 1 flat for 10 rods.",
+     "Take away 3 flats, 9 rods and 6 cubes.",
+     "Count what is left."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 836,
+      "b": 396,
+      "op": "-"
+     }
+    ],
+    "visual": [
+     "Draw 836 as squares, sticks and dots.",
+     "Break 1 square into 10 sticks.",
+     "Cross out 3 squares, 9 sticks and 6 dots.",
+     "Count what is left."
+    ],
+    "visual_tool": [
+     {
+      "k": "base10",
+      "a": 836,
+      "b": 396,
+      "op": "-"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-subtract-two-numbers-across-a-100_s20.png"
+ },
+ {
+  "cat": "q",
+  "id": "g2-subtract-fractions|4|2",
+  "slug": "g2-subtract-fractions",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "section": "Check",
+    "question_slide": true
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "section": "Check",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Check: what do I already know? Subtract fractions 5 3 7 + 2 7 = 3 7 + 2 7 = 7 6 What is the difference between 9 and 3? 7 4 of 6 equal parts are shaded. What fraction is shaded?",
+  "hidden_answer": "6",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make a tower of 9 cubes and a tower of 3 cubes.",
+    "Stand them side by side.",
+    "Count the extra cubes on the tall tower."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a number line.",
+    "Count on from 3 to 9.",
+    "Count the jumps."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Take a printed sevenths strip.",
+     "Color 3 parts.",
+     "Color 2 more parts.",
+     "Count the colored parts."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a 7-part bar. Shade 3 red and 2 blue."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Make a tower of 9 cubes and a tower of 3 cubes.",
+     "Stand them side by side.",
+     "Count the extra cubes on the tall tower."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a number line.",
+     "Count on from 3 to 9.",
+     "Count the jumps."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Fold a paper strip into 6 equal parts.",
+     "Color 4 parts.",
+     "Count all the parts: 6.",
+     "Count the colored parts: 4."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the bar with 6 equal parts.",
+     "Count the 4 yellow parts.",
+     "Write the colored parts over all the parts."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-subtract-fractions_s4.png"
+ },
+ {
+  "cat": "q",
+  "id": "g2-units-of-time|25|1",
+  "slug": "g2-units-of-time",
+  "slide": 25,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 25,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Units of time 7 Order the times. Start with the shortest. Write the letters. A 2 minutes B 90 seconds C 100 seconds ___, ,",
+  "hidden_answer": "Answer: B, C, A",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make 3 cards: 2 minutes, 90 seconds, 100 seconds.",
+    "Write the seconds under each card.",
+    "Line the cards up from shortest to longest."
+   ],
+   "concrete_tool": [
+    {
+     "k": "convert",
+     "pair": "min-s",
+     "rows": [
+      1,
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Mark each time in seconds on a number line.",
+    "Read the letters from left to right."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 80,
+     "to": 120,
+     "step": 10,
+     "labels": "all"
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 3 cards: 2 minutes, 90 seconds, 100 seconds.",
+     "Write the seconds under each card.",
+     "Line the cards up from shortest to longest."
+    ],
+    "concrete_tool": [
+     {
+      "k": "convert",
+      "pair": "min-s",
+      "rows": [
+       1,
+       2
+      ]
+     }
+    ],
+    "visual": [
+     "Mark each time in seconds on a number line.",
+     "Read the letters from left to right."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 80,
+      "to": 120,
+      "step": 10,
+      "labels": "all"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-units-of-time_s25.png"
+ },
+ {
+  "cat": "t",
+  "id": "g2-equivalent-masses-kilograms-and-grams|1|2",
+  "slug": "g2-equivalent-masses-kilograms-and-grams",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Equivalent masses (kilograms and grams) 1 Multiply 2 × 8 = 2 Time What time does the clock show? It is the morning. 1 2 3 4 5 6 7 8 9 10 11 12 3 Add hundreds 300 + 400 = 4 Mass What mass does the scale show? g 0 100 200 300 400 500 600 700 800 900",
+  "hidden_answer": "16 11:05 700 600",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Set a clock to 11:00.",
+    "Move the long hand to the 1.",
+    "Count 5 minutes past 11."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the short hand near the 11.",
+    "Point to the long hand on the 1.",
+    "Write 5 by the 1."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 2 towers of 8 cubes.",
+     "Count all the cubes: 16."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw 2 rows of 8 dots."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Set a clock to 11:00.",
+     "Move the long hand to the 1.",
+     "Count 5 minutes past 11."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the short hand near the 11.",
+     "Point to the long hand on the 1.",
+     "Write 5 by the 1."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Put out 3 flats and 4 flats.",
+     "Count the flats in 100s: 700."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw 3 squares and 4 squares."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Put a 500 g weight and a 100 g weight on a kitchen scale.",
+     "Read where the pointer points: 600 g."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the pointer on the dial.",
+     "Count in 100s from 0 to the pointer."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-equivalent-masses-kilograms-and-grams_s1.png"
+ },
+ {
+  "cat": "t",
+  "id": "g2-subtract-lengths|1|3",
+  "slug": "g2-subtract-lengths",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Subtract lengths 1 Subtract 16 − 8 = 2 Length 300 cm = m 3 Subtract 10s 83 − 30 = 4 Add lengths 45 cm + 30 cm = cm",
+  "hidden_answer": "8 3 53 75",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 83 with rods and cubes.",
+    "Take away 3 rods.",
+    "Count what is left: 53."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 83,
+     "b": 30,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Find 83 on a hundred square.",
+    "Jump up 3 rows: 53."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "shade": [
+      83,
+      73,
+      63,
+      53
+     ],
+     "window": [
+      41,
+      90
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make 16 with counters in 2 ten frames.",
+     "Take away 8 counters.",
+     "Count what is left: 8."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 16,
+      "frames": 2
+     }
+    ],
+    "visual": [
+     "Draw 16 dots. Cross out 8."
+    ],
+    "visual_tool": [
+     {
+      "k": "counters",
+      "n": 16,
+      "color": "red",
+      "rows": 8
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Lay 3 meter sticks end to end.",
+     "Count in 100s: 100, 200, 300 cm."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a line marked 0, 1, 2, 3 m.",
+     "Write 0, 100, 200, 300 cm under the marks."
+    ],
+    "visual_tool": [
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 3,
+       "step": 1,
+       "label": "m"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 300,
+       "step": 100,
+       "label": "cm"
+      },
+      "pairs": [
+       [
+        1,
+        100
+       ],
+       [
+        2,
+        200
+       ],
+       [
+        3,
+        300
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build 83 with rods and cubes.",
+     "Take away 3 rods.",
+     "Count what is left: 53."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 83,
+      "b": 30,
+      "op": "-"
+     }
+    ],
+    "visual": [
+     "Find 83 on a hundred square.",
+     "Jump up 3 rows: 53."
+    ],
+    "visual_tool": [
+     {
+      "k": "hundred",
+      "end": 100,
+      "shade": [
+       83,
+       73,
+       63,
+       53
+      ],
+      "window": [
+       41,
+       90
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Lay a 45 cm strip and a 30 cm strip end to end.",
+     "Measure the whole: 75 cm."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw 2 bars end to end.",
+     "Write ? over the whole."
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       45,
+       30
+      ],
+      "unit": "cm"
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-subtract-lengths_s1.png"
+ },
+ {
+  "cat": "t",
+  "id": "g2-calculate-perimeter|8|1",
+  "slug": "g2-calculate-perimeter",
+  "slide": 8,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 8,
+    "title": "I Do",
+    "section": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Calculate perimeter 2 Each side is 30 mm. Find the perimeter in cm. 30 mm 30 mm = cm 3 + 3 + 3 + 3 = cm Answer: 3 cm. 12 cm.",
+  "hidden_answer": "3 12",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Look at 30 mm on a ruler: 3 cm.",
+    "Make a square with 4 straws of 3 cm.",
+    "Lay them in a line and measure: 12 cm."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Write 3 cm on all 4 sides.",
+    "Count on: 3, 6, 9, 12."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Look at 30 mm on a ruler: 3 cm.",
+     "Make a square with 4 straws of 3 cm.",
+     "Lay them in a line and measure: 12 cm."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Write 3 cm on all 4 sides.",
+     "Count on: 3, 6, 9, 12."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-calculate-perimeter_s8.png"
+ },
+ {
+  "cat": "t",
+  "id": "g2-measure-mass-in-kilograms-and-grams|9|1",
+  "slug": "g2-measure-mass-in-kilograms-and-grams",
+  "slide": 9,
+  "section": "I Do",
+  "all_slides": [
+   {
+    "n": 9,
+    "title": "I Do",
+    "section": "I Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "I Do Measure mass in kilograms and grams 3 Write the mass. kg 0 1 2 3 kg g Answer: 2 kg 100 g",
+  "hidden_answer": "2 100",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 2 bags of 1 kg on a kitchen scale.",
+    "Add one 100 g weight.",
+    "Read: 2 kg and 100 g."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a line from 2 kg to 3 kg in 10 equal jumps of 100 g.",
+    "Count on 1 jump from 2 kg: 2 kg 100 g."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 2 bags of 1 kg on a kitchen scale.",
+     "Add one 100 g weight.",
+     "Read: 2 kg and 100 g."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a line from 2 kg to 3 kg in 10 equal jumps of 100 g.",
+     "Count on 1 jump from 2 kg: 2 kg 100 g."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-measure-mass-in-kilograms-and-grams_s9.png"
+ },
+ {
+  "cat": "t",
+  "id": "g2-represent-numbers-to-1000|1|2",
+  "slug": "g2-represent-numbers-to-1000",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Represent numbers to 1,000 1 Add 40 + 30 = 2 Shapes Circle the triangle. 3 Money Count the money: 50 dh, 10 dh, 10 dh, 5 dh. dirhams 50 dh 10 dh 10 dh 5 dh 4 Length The pencil is 14 cm. The crayon is 9 cm. How much longer is the pencil? 14 9 ?",
+  "hidden_answer": "70 75 5",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Lay 3 straws on the desk.",
+    "Join the ends to make a triangle.",
+    "Count the sides: 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the circle, the square and the triangle on the slide.",
+    "Touch each side of the triangle: 3 sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "square",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay 4 rods.",
+     "Lay 3 more rods.",
+     "Count in 10s: 40, 50, 60, 70."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 40,
+      "b": 30,
+      "op": "+"
+     }
+    ],
+    "visual": [
+     "Jump 3 tens from 40 on a number line: 50, 60, 70."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 100,
+      "step": 10,
+      "labels": "all",
+      "jumps": [
+       [
+        40,
+        70,
+        "+30"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Lay 3 straws on the desk.",
+     "Join the ends to make a triangle.",
+     "Count the sides: 3."
+    ],
+    "concrete_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "triangle"
+      ],
+      "show": [
+       "sides"
+      ]
+     }
+    ],
+    "visual": [
+     "Point to the circle, the square and the triangle on the slide.",
+     "Touch each side of the triangle: 3 sides."
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "circle",
+       "square",
+       "triangle"
+      ],
+      "show": [
+       "sides"
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Lay out 50, 10, 10 and 5 dh.",
+     "Count on: 50, 60, 70, 75."
+    ],
+    "concrete_tool": [
+     {
+      "k": "coins",
+      "coins": [
+       50,
+       10,
+       10,
+       5
+      ]
+     }
+    ],
+    "visual": [
+     "Point to the 50 dh, 10 dh, 10 dh and 5 dh coins on the slide.",
+     "Draw a number line from 50 to 80.",
+     "Jump 10, 10, then 5: 60, 70, 75."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 50,
+      "to": 80,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        50,
+        60,
+        "+10"
+       ],
+       [
+        60,
+        70,
+        "+10"
+       ],
+       [
+        70,
+        75,
+        "+5"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Line up a 14 cm and a 9 cm strip.",
+     "Measure the part that sticks out: 5 cm."
+    ],
+    "concrete_tool": [
+     {
+      "k": "unitmeasure",
+      "mode": "length",
+      "items": [
+       {
+        "name": "pencil",
+        "len": 14,
+        "color": "red"
+       },
+       {
+        "name": "crayon",
+        "len": 9,
+        "color": "blue"
+       }
+      ],
+      "aligned": true
+     }
+    ],
+    "visual": [
+     "Point to the 14 bar and the 9 bar on the slide.",
+     "Point to the gap marked ?.",
+     "Count on from 9 to 14: 5."
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "crayon",
+        "value": 9
+       },
+       {
+        "label": "pencil",
+        "value": 14
+       }
+      ],
+      "diff": "?",
+      "unit": "cm",
+      "answer": 5
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g2-represent-numbers-to-1000_s1.png"
+ }
+]

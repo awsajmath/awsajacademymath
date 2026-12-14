@@ -1,0 +1,9 @@
+Items checked: 200 (fids 800-999)
+Items changed: 84
+Kinds:
+steps: 49
+answer: 30
+tool: 23
+wording: 4
+picture: 1
+math: 1

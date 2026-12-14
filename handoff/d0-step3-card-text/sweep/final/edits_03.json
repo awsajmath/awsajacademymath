@@ -1,0 +1,1022 @@
+[
+ {
+  "fid": 600,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The position tool shows a cup at a table, not the pencil and lollipop the steps use."
+ },
+ {
+  "fid": 601,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "3:00"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "digital: true showed 3:00 straight away, which is the answer."
+ },
+ {
+  "fid": 602,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide circles are cut in half, not into fourths."
+ },
+ {
+  "fid": 603,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on a clock face.",
+    "Point it the way the arrow in your book starts.",
+    "Turn it 1 quarter at a time until it matches the After picture.",
+    "Count the quarters it turned."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The tool was loaded with the half turn, the answer; the book item shows no turn direction to follow."
+ },
+ {
+  "fid": 623,
+  "set": {
+   "concrete": [
+    "Put out 10 cups. They are the boxes.",
+    "Take cube sticks of 10 until you have 40 cubes.",
+    "Break the sticks. Put 1 cube in each cup, again and again.",
+    "Count the cubes in 1 cup."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Taking 4 sticks of 10 stated the answer 4."
+ },
+ {
+  "fid": 627,
+  "set": {
+   "concrete": [
+    "Make 100 with rods.",
+    "Count the rods.",
+    "Share 20 counters onto 2 plates.",
+    "Count 1 plate."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 640,
+  "set": {
+   "concrete": [
+    "Put 10 counters for Jo's grapes.",
+    "Put 6 counters next to them for Mo's grapes.",
+    "Put all the counters in pairs.",
+    "Count the pairs."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 649,
+  "set": {
+   "visual": [
+    "Draw a bar of 25 in 5 equal parts.",
+    "Share 25 dots into the parts.",
+    "Cross out 2 dots in one part.",
+    "Count the dots left in that part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Crossing out 2 from a written number could not be done as written."
+ },
+ {
+  "fid": 654,
+  "set": {
+   "concrete": [
+    "Build 20 with cube sticks of 5.",
+    "Count the sticks.",
+    "Check the fact.",
+    "Do the same for 15, 50 and 40."
+   ],
+   "visual": [
+    "Draw jumps of 5 on a number line for each fact.",
+    "Count the jumps.",
+    "Circle the true facts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "The concrete list had 5 lines; the visual counted jumps the slide does not show."
+ },
+ {
+  "fid": 659,
+  "set": {
+   "visual": [
+    "Point to the 4 blue cubes on the slide.",
+    "Draw the same number of cubes in the empty box.",
+    "Count all the cubes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Draw 4 more cubes was the hidden answer word for word."
+ },
+ {
+  "fid": 666,
+  "set": {
+   "concrete": [
+    "Make 3 cubes and 3 more cubes.",
+    "Count all the cubes.",
+    "Make 3 rods and 3 more rods.",
+    "Count all the rods in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 667,
+  "set": {
+   "concrete": [
+    "Share 14 counters onto 2 plates.",
+    "Count 1 plate.",
+    "Put 5 counters on each of 2 plates.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Draw 14 dots in 2 equal groups.",
+    "Count 1 group.",
+    "Draw 2 circles with 5 dots in each.",
+    "Count all the dots."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both lists had 5 lines."
+ },
+ {
+  "fid": 670,
+  "set": {
+   "concrete": [
+    "Hold a hexagon pattern block.",
+    "Put a finger on one side.",
+    "Count each side around to the start."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: around, not round."
+ },
+ {
+  "fid": 673,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 10,
+     "rows": 6
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The geoboard came with the 3 by 3 square of the answer made; the visual steps draw on the slide grid."
+ },
+ {
+  "fid": 674,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The geoboard came with the 2 by 2 and 4 by 4 squares of the answer made."
+ },
+ {
+  "fid": 675,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 20,
+     "rows": 6
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tools showed the finished octagon; the visual steps draw on the 20 by 6 slide grid."
+ },
+ {
+  "fid": 676,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 10,
+     "rows": 6
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tools showed the finished pentagon; the visual steps draw on the slide grid."
+ },
+ {
+  "fid": 677,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 7,
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 10,
+     "rows": 6
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tools showed the finished 6 by 2 rectangle; the slide grid is 10 by 6."
+ },
+ {
+  "fid": 678,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "dots"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The geoboard came with the tall, thin triangle made; the visual steps draw on the slide dots."
+ },
+ {
+  "fid": 679,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "dots"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual steps join dots on the slide; the tool showed a finished hexagon."
+ },
+ {
+  "fid": 686,
+  "set": {
+   "visual": [
+    "Draw 1 circle in the red row for each child, the same size.",
+    "Start at the left.",
+    "Check the key on the slide: 1 circle = 1 child."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows no counters in the red row."
+ },
+ {
+  "fid": 687,
+  "set": {
+   "visual": [
+    "Read the number in each row.",
+    "Draw that many circles in the Pictogram column, the same size.",
+    "Start each row at the left.",
+    "Check the key on the slide: 1 circle = 1 child."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows no counters in the Pictogram column."
+ },
+ {
+  "fid": 689,
+  "set": {
+   "visual": [
+    "Draw 1 circle in the Pictogram column for each tally mark, the same size.",
+    "Start each row at the left.",
+    "Check the key on the slide: 1 circle = 1 item."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows no counters in the Pictogram column."
+ },
+ {
+  "fid": 690,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "rice",
+      "fish",
+      "salad"
+     ],
+     "vals": [
+      6,
+      3,
+      4
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "triangle",
+     "hideKey": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Tiny's pictogram has no key; a tool showing one gave the answer."
+ },
+ {
+  "fid": 692,
+  "set": {
+   "visual": [
+    "Read the number in each row.",
+    "Draw that many circles in the Pictogram column, the same size.",
+    "Start each row at the left.",
+    "Check the key on the slide: 1 circle = 1 vote."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows no counters in the Pictogram column."
+ },
+ {
+  "fid": 695,
+  "set": {
+   "concrete": [
+    "Put 1 cube on each star.",
+    "Join all the cubes in one tower.",
+    "Count the tower."
+   ],
+   "visual": [
+    "Count the stars in each row.",
+    "Write the 3 numbers with + between them.",
+    "Count on to find the total."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "sunflower",
+      "daisy",
+      "tulip"
+     ],
+     "vals": [
+      4,
+      3,
+      5
+     ],
+     "key": 1,
+     "unit": "flowers",
+     "icon": "star"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The steps and bar model wrote 4, 3 and 5, the asked number sentence."
+ },
+ {
+  "fid": 707,
+  "set": {
+   "concrete": [
+    "Count out 40 cubes. 1 cube is 1 vote.",
+    "Picture 1 circle for each cube.",
+    "Try a key where 1 circle stands for more votes."
+   ],
+   "visual": [
+    "Picture 40 circles, 1 for each vote.",
+    "Try a key with a bigger number.",
+    "Count the circles you need with that key."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "4 sticks of 10 built the better key and its 4 circles; the slide has no row."
+ },
+ {
+  "fid": 708,
+  "set": {
+   "visual": [
+    "Draw 1 circle for each full 10 in 35.",
+    "Look at what is left over.",
+    "Circle the way on the slide that matches."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Counting 10, 20, 30 spelled out the 3 circles of the answer."
+ },
+ {
+  "fid": 709,
+  "set": {
+   "concrete": [
+    "Put 3 paper plates out.",
+    "Put counters on each plate like the slide.",
+    "Count each plate.",
+    "Compare the numbers."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "3 counters on each plate stated the answer: the groups are equal."
+ },
+ {
+  "fid": 710,
+  "set": {
+   "concrete": [
+    "Put counters on 2 plates like the slide.",
+    "Touch and count 1 plate."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "4 counters on each plate stated the answer 4."
+ },
+ {
+  "fid": 711,
+  "set": {
+   "concrete": [
+    "Build towers like the 3 on the slide.",
+    "Stand them side by side.",
+    "Find the 2 that are the same height."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "green",
+       "len": 3,
+       "color": "green"
+      },
+      {
+       "name": "yellow",
+       "len": 5,
+       "color": "yellow"
+      },
+      {
+       "name": "blue",
+       "len": 3,
+       "color": "blue"
+      }
+     ],
+     "unit": "cubes",
+     "units": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Towers of 3, 5 and 3 told which 2 are equal; the slide has no A, B, C labels."
+ },
+ {
+  "fid": 716,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "folds": [
+      "half"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The partition tool showed the square already cut in 2 equal parts, the answer."
+ },
+ {
+  "fid": 717,
+  "set": {
+   "concrete": [
+    "Cut a paper strip into 3 parts like the slide.",
+    "Lay the pieces side by side.",
+    "Compare the lengths."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Sizes 1, 3 and 2 told that the parts are unequal."
+ },
+ {
+  "fid": 720,
+  "set": {
+   "concrete": [
+    "Cut a paper strip into 3 parts like the bread.",
+    "Line the pieces up.",
+    "Compare the lengths."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Sizes 3, 1 and 2 told that the parts are unequal."
+ },
+ {
+  "fid": 721,
+  "set": {
+   "concrete": [
+    "Put counters on a plate in 2 rows, like the slide.",
+    "Put counters in a line on another plate, like the slide.",
+    "Count each plate."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "4 counters on each plate is the hidden answer."
+ },
+ {
+  "fid": 725,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 30,
+     "step": 5,
+     "labels": "ends",
+     "marks": [
+      25,
+      {
+       "at": 28,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Ticks in 1s let 28 be read off, which decides who is right."
+ },
+ {
+  "fid": 727,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 35,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "All labels put 35, the answer, under the ? mark."
+ },
+ {
+  "fid": 728,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all",
+     "marks": [
+      20,
+      30,
+      {
+       "at": 25,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 30,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 25,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "A mark labeled 25, the answer, sat on the arrow."
+ },
+ {
+  "fid": 730,
+  "set": {
+   "visual": [
+    "Point to the arrow on the slide.",
+    "Point to the 10 on each side of it.",
+    "Put a finger halfway between them.",
+    "See which 10 the arrow is closer to."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list was empty."
+ },
+ {
+  "fid": 731,
+  "set": {
+   "concrete": [
+    "Put a printed 0 to 100 number line on your desk.",
+    "Find the two 10s that 65 is between.",
+    "Put a counter on each.",
+    "Put a red counter where 65 goes."
+   ],
+   "visual": [
+    "Find the two 10s that 65 is between on the slide line.",
+    "Draw an arrow for 65 between them."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Halfway between the two 10s is the hidden answer."
+ },
+ {
+  "fid": 732,
+  "set": {
+   "concrete": [
+    "Put a printed 0 to 100 number line on your desk.",
+    "Put a counter on each of the two 10s that 15 is between.",
+    "Put a red counter where 15 goes.",
+    "Do the same for 55 and 95."
+   ],
+   "visual": [
+    "Find the two 10s each number is between.",
+    "Draw an arrow for each number between them."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Halfway is the hidden answer for all 3 numbers; the concrete list had 5 lines."
+ },
+ {
+  "fid": 733,
+  "set": {
+   "concrete": [
+    "Put a red counter on 35 on a printed 30 to 40 number line.",
+    "Put a counter on 38.",
+    "See which end it is closer to.",
+    "Do the same for 62 on a 60 to 70 line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 5,
+     "labels": "all",
+     "marks": [
+      35
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete list had 5 lines; the visual tool labeled 61 to 69 and placed 62, which the slide does not show."
+ },
+ {
+  "fid": 736,
+  "set": {
+   "concrete": [
+    "Put a printed 0 to 100 number line on your desk.",
+    "Cover the same part as the paint with a sticky note.",
+    "Read the 10 on each side of the note.",
+    "Name 2 numbers that fit under the note."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line in 10s has only one number under the note to read."
+ },
+ {
+  "fid": 739,
+  "set": {
+   "concrete": [
+    "Write 31 for thirty-one.",
+    "Put a printed 0 to 100 number line on your desk.",
+    "Put a counter on each of the two 10s that 23 is between.",
+    "Do the same for 31 and 98."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      50,
+      100
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete list had 5 lines; the slide line labels only 0, 50 and 100."
+ },
+ {
+  "fid": 746,
+  "set": {
+   "concrete": [
+    "Try to take 17 counters away from 2 counters.",
+    "Put 17 counters in rows of 10.",
+    "Take counters away until 15 are left.",
+    "Count the counters you took."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 748,
+  "set": {
+   "concrete": [
+    "Put 9 red counters on 2 ten frames, then 8 yellow.",
+    "Count all the counters.",
+    "Take the 8 yellow away.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 749,
+  "set": {
+   "concrete": [
+    "Put 5 red counters on 2 ten frames, then 6 yellow.",
+    "Count all the counters.",
+    "Take the 6 yellow away.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 757,
+  "set": {
+   "concrete": [
+    "Put counters in 2 rows, like the 2 plates on the slide.",
+    "Match them 1 to 1.",
+    "Look for any left over."
+   ],
+   "visual": [
+    "Point to the counters on one plate.",
+    "Point to the counters on the other plate.",
+    "Match them 1 to 1.",
+    "Look for any with no partner."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "3 and 4 counters is the hidden answer reason: not equal."
+ },
+ {
+  "fid": 761,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": "?",
+     "total": 16,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The array label showed 2 × 8, and 8 is the answer."
+ },
+ {
+  "fid": 767,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 9,
+     "layout": "line"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide shows the 9 dots in a line, not scattered."
+ },
+ {
+  "fid": 774,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": "?",
+     "total": 12
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The array label showed 4 × 3, and 3 is the answer."
+ },
+ {
+  "fid": 795,
+  "set": {
+   "concrete": [
+    "Lay a QR 1 bill on the table.",
+    "Swap it for 10 dh coins.",
+    "Count the coins in 10s."
+   ],
+   "visual": [
+    "Draw a bar: QR 1 on top.",
+    "Split it into equal parts of 10 dh.",
+    "Count the parts in 10s."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "10 coins of 10 dh spelled out QR 1 = 100 dh."
+ }
+]

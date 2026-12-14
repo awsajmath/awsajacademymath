@@ -1,0 +1,382 @@
+[
+ {
+  "id": "g2-draw-pictograms|20|1",
+  "slug": "g2-draw-pictograms",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-make-decisions|23|1",
+  "slug": "g2-make-decisions",
+  "slide": 23,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-collect-and-represent-data|19|1",
+  "slug": "g2-collect-and-represent-data",
+  "slide": 19,
+  "verdict": "fail",
+  "checks": {
+   "math": "visual tells the hidden answer structure (2 groups of 5, then the rest) on an Exit question slide",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'until you cannot' and 'Lay the sticks left up' are unclear"
+  },
+  "problem": "On the Exit ticket the visual steps dictate two groups of 5 and then the rest, which is the hidden answer (2 groups of 5 and 3 more); two concrete lines are also unclear English.",
+  "suggested": {
+   "concrete": [
+    "Count out 13 craft sticks.",
+    "Make a group of 5: 4 sticks up and 1 stick across.",
+    "Keep making groups of 5.",
+    "Stand the sticks that are left side by side."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tally",
+     "n": 0
+    }
+   ],
+   "visual": [
+    "Draw 4 marks up and 1 mark across. That is 5.",
+    "Keep drawing groups of 5.",
+    "Draw single marks for the rest.",
+    "Stop when you have 13 marks."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "n": 0
+    }
+   ]
+  }
+ },
+ {
+  "id": "g2-complements-to-100|13|1",
+  "slug": "g2-complements-to-100",
+  "slide": 13,
+  "verdict": "minor",
+  "checks": {
+   "math": "'Count the coins you added' gives the number of coins (11), not the money (38 dh)",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "first step does not say to put the coins out"
+  },
+  "problem": "The last concrete step counts coins, not their value, so read literally it does not lead to 38 dirhams.",
+  "suggested": {
+   "concrete": [
+    "Put out play coins: 25, 25, 10, 1 and 1 dh.",
+    "Count the money, biggest coin first.",
+    "Add 1 dh coins up to the next ten.",
+    "Add 10 dh coins up to 100.",
+    "Count the money you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      25,
+      25,
+      10,
+      1,
+      1
+     ],
+     "grade": "G2"
+    }
+   ],
+   "visual": [
+    "Draw an open line from Noor's total to 100.",
+    "Jump to the next ten.",
+    "Jump to 100.",
+    "Add the 2 jumps."
+   ],
+   "visual_tool": null
+  }
+ },
+ {
+  "id": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones|11|1",
+  "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-sharing-and-grouping|20|1",
+  "slug": "g2-sharing-and-grouping",
+  "slide": 20,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Move 5 counters at a time onto a paper circle' reads as one circle for all counters"
+  },
+  "problem": "The concrete step sounds like all counters go onto one circle, so 'Count the circles' does not follow.",
+  "suggested": {
+   "concrete": [
+    "Put out 20 counters. They are the children.",
+    "Put 5 counters on a paper circle. That is 1 team.",
+    "Fill new circles with 5 counters until no counters are left.",
+    "Count the circles."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Jump 5 at a time from 0 to 20.",
+    "Count the jumps."
+   ],
+   "visual_tool": null
+  }
+ },
+ {
+  "id": "g2-tell-the-time-to-5-minutes|18|1",
+  "slug": "g2-tell-the-time-to-5-minutes",
+  "slide": 18,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok (optional: 'Start at 12. Count back in 5s: 5, 10, 15, 20.' is clearer than 'from 12 to 20')"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-subtract-two-numbers-across-a-100|20|1",
+  "slug": "g2-subtract-two-numbers-across-a-100",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-subtract-fractions|4|2",
+  "slug": "g2-subtract-fractions",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-units-of-time|25|1",
+  "slug": "g2-units-of-time",
+  "slide": 25,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-equivalent-masses-kilograms-and-grams|1|2",
+  "slug": "g2-equivalent-masses-kilograms-and-grams",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-subtract-lengths|1|3",
+  "slug": "g2-subtract-lengths",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'hundred square' is UK; US word is 'hundred chart'"
+  },
+  "problem": "Visual uses the UK term 'hundred square' instead of 'hundred chart'.",
+  "suggested": {
+   "concrete": [
+    "Build 83 with rods and cubes.",
+    "Take away 3 rods.",
+    "Count what is left: 53."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 83,
+     "b": 30,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Find 83 on a hundred chart.",
+    "Jump up 3 rows: 73, 63, 53."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "shade": [
+      83,
+      73,
+      63,
+      53
+     ],
+     "window": [
+      41,
+      90
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "g2-calculate-perimeter|8|1",
+  "slug": "g2-calculate-perimeter",
+  "slide": 8,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok (optional: 'Cut 4 straws, each 3 cm long. Make a square.')"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g2-measure-mass-in-kilograms-and-grams|9|1",
+  "slug": "g2-measure-mass-in-kilograms-and-grams",
+  "slide": 9,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "visual never uses the dial on the slide; it asks for a new drawn line instead",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "no tool, a dial scale set to the slide's reading would match",
+   "wording": "first visual sentence is long, with two ideas"
+  },
+  "problem": "The visual ignores the dial scale the slide shows (10 small marks per kg, pointer 1 mark past 2) and uses one long sentence.",
+  "suggested": {
+   "concrete": [
+    "Put 2 bags of 1 kg on a kitchen scale.",
+    "Add one 100 g weight.",
+    "Read: 2 kg and 100 g."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the pointer on the dial.",
+    "It is past 2 kg.",
+    "Each small mark is 100 g.",
+    "Count the small marks past 2: 1 mark. That is 2 kg 100 g."
+   ],
+   "visual_tool": [
+    {
+     "k": "scale",
+     "mode": "dial",
+     "value": 2100,
+     "max": 4000,
+     "step": 1000,
+     "minor": 100,
+     "unit": "g"
+    }
+   ]
+  }
+ },
+ {
+  "id": "g2-represent-numbers-to-1000|1|2",
+  "slug": "g2-represent-numbers-to-1000",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

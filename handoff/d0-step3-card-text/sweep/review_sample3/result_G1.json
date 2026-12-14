@@ -1,0 +1,299 @@
+[
+ {
+  "id": "g1-two-step-problems-us-dollars-cents|23|1",
+  "slug": "g1-two-step-problems-us-dollars-cents",
+  "slide": 23,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "visual 'Cross out 28.' is vague and has no last step"
+  },
+  "problem": "The visual ends at 'Cross out 28.' without saying what to cross out or to count what is left.",
+  "suggested": {
+   "visual": [
+    "Draw 64 as 6 sticks and 4 dots.",
+    "Break 1 stick into 10 dots.",
+    "Cross out 2 sticks and 8 dots.",
+    "Count the sticks and dots left."
+   ]
+  }
+ },
+ {
+  "id": "g1-add-two-2-digit-numbers-across-a-10|4|1",
+  "slug": "g1-add-two-2-digit-numbers-across-a-10",
+  "slide": 4,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Jump the rest of the 6.' is hard to follow"
+  },
+  "problem": "The last visual step 'Jump the rest of the 6' is unclear for ELL students.",
+  "suggested": {
+   "visual": [
+    "Draw a number line 0 to 12.",
+    "Start at 5. Jump 5 to 10.",
+    "Jump 1 more. Say where you land."
+   ]
+  }
+ },
+ {
+  "id": "g1-count-money-pence-us-dollars-cents|13|1",
+  "slug": "g1-count-money-pence-us-dollars-cents",
+  "slide": 13,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "visual ignores the 5 coins on the slide",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Draw 5 jumps of 10.' does not say where"
+  },
+  "problem": "The visual is one bare line with no number line named and no link to the coin picture.",
+  "suggested": {
+   "visual": [
+    "Point to each coin on the slide.",
+    "Draw a number line. Draw 1 jump of 10 for each coin.",
+    "Say where you land."
+   ]
+  }
+ },
+ {
+  "id": "g1-describe-movement-and-turns|15|1",
+  "slug": "g1-describe-movement-and-turns",
+  "slide": 15,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-the-10-times-table|11|1",
+  "slug": "g1-the-10-times-table",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-draw-2d-shapes|21|1",
+  "slug": "g1-draw-2d-shapes",
+  "slide": 21,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "a second geoboard is not needed",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual tool shapes2d shows a ready-made regular hexagon; the text says to join dots",
+   "wording": "ok"
+  },
+  "problem": "The visual tool opens a named regular hexagon instead of dot paper or a board to draw on, and the concrete asks for two geoboards.",
+  "suggested": {
+   "concrete": [
+    "Make a hexagon on a geoboard with a band.",
+    "Touch and count each side.",
+    "Move the band to make a different hexagon.",
+    "Touch and count its sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "g1-measure-in-metres|4|2",
+  "slug": "g1-measure-in-metres",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-count-money-notes-and-coins-us-dollars-cents|21|1",
+  "slug": "g1-count-money-notes-and-coins-us-dollars-cents",
+  "slide": 21,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "visual is one bare line with no number line named"
+  },
+  "problem": "The visual 'Draw the 4 coins as jumps of 25 to 100.' does not name a number line or link 100 dh to the QR 1 mat.",
+  "suggested": {
+   "visual": [
+    "Draw a number line 0 to 100.",
+    "Draw 1 jump of 25 for each coin.",
+    "Read where you land."
+   ]
+  }
+ },
+ {
+  "id": "g1-measure-in-millilitres|4|3",
+  "slug": "g1-measure-in-millilitres",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-multiplication-sentences|16|1",
+  "slug": "g1-multiplication-sentences",
+  "slide": 16,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-10-more-10-less|1|3",
+  "slug": "g1-10-more-10-less",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-write-numbers-to-100-in-words|14|1",
+  "slug": "g1-write-numbers-to-100-in-words",
+  "slide": 14,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-draw-pictograms-2-5-and-10|1|1",
+  "slug": "g1-draw-pictograms-2-5-and-10",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-calculate-with-money|1|3",
+  "slug": "g1-calculate-with-money",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": "g1-recognise-the-equivalence-of-a-half-and-two-quarters|1|3",
+  "slug": "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+  "slide": 1,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

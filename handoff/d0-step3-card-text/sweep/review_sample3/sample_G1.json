@@ -1,0 +1,1475 @@
+[
+ {
+  "cat": "m",
+  "id": "g1-two-step-problems-us-dollars-cents|23|1",
+  "slug": "g1-two-step-problems-us-dollars-cents",
+  "slide": 23,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 23,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 12,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Extra Practice Two-step problems (riyals and dirhams) 6 Jo has QR 64. Jo spends QR 28. Subtract in columns. How much is left? H T O 6 4 2 8 −",
+  "hidden_answer": "Answer: QR 36",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 64 with 6 rods and 4 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 2 rods and 8 cubes.",
+    "Count the tens and ones left."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw 64 as sticks and dots.",
+    "Break 1 stick into 10 dots.",
+    "Cross out 28."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 64 with 6 rods and 4 cubes.",
+     "Exchange 1 rod for 10 cubes.",
+     "Take away 2 rods and 8 cubes.",
+     "Count the tens and ones left."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw 64 as sticks and dots.",
+     "Break 1 stick into 10 dots.",
+     "Cross out 28."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-two-step-problems-us-dollars-cents_s23.png"
+ },
+ {
+  "cat": "q",
+  "id": "g1-add-two-2-digit-numbers-across-a-10|4|1",
+  "slug": "g1-add-two-2-digit-numbers-across-a-10",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "section": "Check",
+    "question_slide": true
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "section": "Check",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Check: what do I already know? Add two 2-digit numbers (across a 10) 5 5 + 6 = 6 14 = ten ones 7 35 + 21 =",
+  "hidden_answer": "11 1 4 56",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 5 and 6 counters on two ten frames.",
+    "Move 5 to fill the first frame.",
+    "Count the full frame and the counter left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 6
+    }
+   ],
+   "visual": [
+    "Draw a number line 0 to 12.",
+    "Start at 5. Jump to 10.",
+    "Jump the rest of the 6. Say where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 12,
+     "marks": [
+      5
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 5 and 6 counters on two ten frames.",
+     "Move 5 to fill the first frame.",
+     "Count the full frame and the counter left."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 5,
+      "count2": 6
+     }
+    ],
+    "visual": [
+     "Draw a number line 0 to 12.",
+     "Start at 5. Jump to 10.",
+     "Jump the rest of the 6. Say where you land."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 12,
+      "marks": [
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Count 14 cubes.",
+     "Snap 10 into a tower.",
+     "Count the towers of 10. Count the cubes left."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cubes",
+      "n": 14
+     }
+    ],
+    "visual": [
+     "Point to the 14 red dots.",
+     "Circle 10 dots.",
+     "Count the dots left."
+    ],
+    "visual_tool": [
+     {
+      "k": "counters",
+      "n": 14,
+      "color": "red",
+      "rows": 5
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Build 35 and 21 with rods and cubes on a tens and ones mat.",
+     "Push the ones together. Count them.",
+     "Count the rods in 10s, then the cubes."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 35,
+      "b": 21,
+      "op": "+",
+      "cols": [
+       "T",
+       "O"
+      ],
+      "answer": 56
+     }
+    ],
+    "visual": [
+     "Sketch 35 and 21 as sticks and dots.",
+     "There are not 10 ones to circle.",
+     "Count the tens and the ones."
+    ],
+    "visual_tool": [
+     {
+      "k": "bundles",
+      "tens": 3,
+      "ones": 5
+     },
+     {
+      "k": "bundles",
+      "tens": 2,
+      "ones": 1
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-add-two-2-digit-numbers-across-a-10_s4.png"
+ },
+ {
+  "cat": "q",
+  "id": "g1-count-money-pence-us-dollars-cents|13|1",
+  "slug": "g1-count-money-pence-us-dollars-cents",
+  "slide": 13,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 13,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 20,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Count money - dirhams 1 ★ How much money? 10 dh 10 dh 10 dh 10 dh 10 dh dh Answer: 50 dh",
+  "hidden_answer": "50",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put out 5 coins of 10 dh.",
+    "Count them in 10s."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw 5 jumps of 10."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put out 5 coins of 10 dh.",
+     "Count them in 10s."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw 5 jumps of 10."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-count-money-pence-us-dollars-cents_s13.png"
+ },
+ {
+  "cat": "q",
+  "id": "g1-describe-movement-and-turns|15|1",
+  "slug": "g1-describe-movement-and-turns",
+  "slide": 15,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 15,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 16,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "You Do Describe movement and turns 3 ★★★ Trace the route. Write the route to the house. Move squares. left right turn. Move squares.",
+  "hidden_answer": "2 2 Answer: 2 squares forwards, turn left, 2 squares forwards",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put an arrow token on the start square of your printed grid. Point it right.",
+    "Slide it forwards along the route to the turn.",
+    "Turn it the way the route turns.",
+    "Slide it forwards to the house."
+   ],
+   "concrete_tool": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 3,
+     "start": [
+      0,
+      0
+     ],
+     "face": "right",
+     "mode": "turns",
+     "char": "arrow",
+     "goal": [
+      2,
+      2
+     ],
+     "items": [
+      [
+       2,
+       2,
+       "house"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Trace the orange route with a finger.",
+    "Count the squares before the turn.",
+    "Say the turn.",
+    "Count the squares after the turn."
+   ],
+   "visual_tool": [
+    {
+     "k": "gridmap",
+     "cols": 4,
+     "rows": 3,
+     "start": [
+      0,
+      0
+     ],
+     "face": "right",
+     "mode": "turns",
+     "char": "arrow",
+     "goal": [
+      2,
+      2
+     ],
+     "items": [
+      [
+       2,
+       2,
+       "house"
+      ]
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put an arrow token on the start square of your printed grid. Point it right.",
+     "Slide it forwards along the route to the turn.",
+     "Turn it the way the route turns.",
+     "Slide it forwards to the house."
+    ],
+    "concrete_tool": [
+     {
+      "k": "gridmap",
+      "cols": 4,
+      "rows": 3,
+      "start": [
+       0,
+       0
+      ],
+      "face": "right",
+      "mode": "turns",
+      "char": "arrow",
+      "goal": [
+       2,
+       2
+      ],
+      "items": [
+       [
+        2,
+        2,
+        "house"
+       ]
+      ]
+     }
+    ],
+    "visual": [
+     "Trace the orange route with a finger.",
+     "Count the squares before the turn.",
+     "Say the turn.",
+     "Count the squares after the turn."
+    ],
+    "visual_tool": [
+     {
+      "k": "gridmap",
+      "cols": 4,
+      "rows": 3,
+      "start": [
+       0,
+       0
+      ],
+      "face": "right",
+      "mode": "turns",
+      "char": "arrow",
+      "goal": [
+       2,
+       2
+      ],
+      "items": [
+       [
+        2,
+        2,
+        "house"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-describe-movement-and-turns_s15.png"
+ },
+ {
+  "cat": "m",
+  "id": "g1-the-10-times-table|11|1",
+  "slug": "g1-the-10-times-table",
+  "slide": 11,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 11,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "We Do The 10 times-table 2 Complete the bar model. 10 10 10 10 10 10 10 7 × 10 =",
+  "hidden_answer": "70 Answer: 70 (the whole is 70)",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put out 7 ten rods.",
+    "Count in 10s: 10, 20, 30, 40, 50, 60, 70.",
+    "7 groups of 10 is 70."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to each 10 in the bar.",
+    "Count in 10s as you touch each one.",
+    "Say the number for the whole bar."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put out 7 ten rods.",
+     "Count in 10s: 10, 20, 30, 40, 50, 60, 70.",
+     "7 groups of 10 is 70."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to each 10 in the bar.",
+     "Count in 10s as you touch each one.",
+     "Say the number for the whole bar."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-the-10-times-table_s11.png"
+ },
+ {
+  "cat": "m",
+  "id": "g1-draw-2d-shapes|21|1",
+  "slug": "g1-draw-2d-shapes",
+  "slide": 21,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 21,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "Extra Practice Draw 2D shapes 4 ★★ Draw 2 different hexagons. Each hexagon has sides.",
+  "hidden_answer": "6 Answer: any two different 6-sided shapes. Each has 6 sides and 6 vertices.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make a hexagon on a geoboard with a band.",
+    "Touch and count each side.",
+    "Make a different hexagon on a second geoboard.",
+    "Touch and count its sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual": [
+    "Join dots on the slide to draw a hexagon.",
+    "Make a check mark on each side as you count.",
+    "Join dots to draw a different hexagon. Count its sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Make a hexagon on a geoboard with a band.",
+     "Touch and count each side.",
+     "Make a different hexagon on a second geoboard.",
+     "Touch and count its sides."
+    ],
+    "concrete_tool": [
+     {
+      "k": "geoboard",
+      "size": 5,
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     }
+    ],
+    "visual": [
+     "Join dots on the slide to draw a hexagon.",
+     "Make a check mark on each side as you count.",
+     "Join dots to draw a different hexagon. Count its sides."
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "hexagon"
+      ],
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-draw-2d-shapes_s21.png"
+ },
+ {
+  "cat": "q",
+  "id": "g1-measure-in-metres|4|2",
+  "slug": "g1-measure-in-metres",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "section": "Check",
+    "question_slide": true
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "section": "Check",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Check: what do I already know? Measure in meters 5 Find the length of the crayon: cm 0 1 2 3 4 5 6 7 8 9 10 6 Complete: On a ruler, we start measuring at . 7 Circle the longer one: A or B. A B",
+  "hidden_answer": "7 0",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Hold a ruler and a meter stick.",
+    "Put a finger on the very first mark of each.",
+    "Read the number there."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a ruler with numbers on the marks.",
+    "Circle the number at the start."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Lay a cm ruler on the table.",
+     "Lay a paper strip from 0 as long as the crayon on the slide.",
+     "Read the number at the end."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to 0 at the start of the crayon.",
+     "Count the 1 cm gaps to the tip."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Hold a ruler and a meter stick.",
+     "Put a finger on the very first mark of each.",
+     "Read the number there."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a ruler with numbers on the marks.",
+     "Circle the number at the start."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Cut 2 paper strips: 8 and 5 cubes long.",
+     "Line up the left ends.",
+     "Find the one that goes further."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the red line where A and B start.",
+     "Point to the end of the pink bar A.",
+     "Point to the end of the blue bar B.",
+     "Circle the bar that goes further."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-measure-in-metres_s4.png"
+ },
+ {
+  "cat": "q",
+  "id": "g1-count-money-notes-and-coins-us-dollars-cents|21|1",
+  "slug": "g1-count-money-notes-and-coins-us-dollars-cents",
+  "slide": 21,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 21,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 12,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Extra Practice Count money - notes and coins (riyals and dirhams) 1 Tiny says: “QR 10 and 4 coins of 25 dh is QR 14.” True or false? Explain. QR 10 10 riyals 25 dh 25 dh 25 dh 25 dh True False The total is QR . I know because .",
+  "hidden_answer": "11 Answer: False. 4 coins of 25 dh make 100 dh, that is QR 1. QR 11.",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put QR 10 on the table.",
+    "Put the 4 coins of 25 dh on a QR 1 mat.",
+    "Check if the mat is full.",
+    "Count on from QR 10."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw the 4 coins as jumps of 25 to 100."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put QR 10 on the table.",
+     "Put the 4 coins of 25 dh on a QR 1 mat.",
+     "Check if the mat is full.",
+     "Count on from QR 10."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw the 4 coins as jumps of 25 to 100."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-count-money-notes-and-coins-us-dollars-cents_s21.png"
+ },
+ {
+  "cat": "q",
+  "id": "g1-measure-in-millilitres|4|3",
+  "slug": "g1-measure-in-millilitres",
+  "slide": 4,
+  "section": "Check",
+  "all_slides": [
+   {
+    "n": 4,
+    "title": "Check: what do I already know?",
+    "section": "Check",
+    "question_slide": true
+   },
+   {
+    "n": 5,
+    "title": "Check answers",
+    "section": "Check",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Check: what do I already know? Measure in milliliters 5 Which glass is full? Circle. A B 6 Count in 10s: 10, 20, 30, 10 20 30 7 40 + 5 =",
+  "hidden_answer": "40 45",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Lay 4 ten rods and 5 cubes.",
+    "Count the rods in 10s.",
+    "Count on the cubes."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Start at 40 on a number line.",
+    "Jump 5 ones.",
+    "Read where you land."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Fill a real cup to the top.",
+     "Try to pour more: it spills. Full."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a line at the top of each glass.",
+     "Find the glass that reaches the top line."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Lay ten rods one at a time.",
+     "Count in 10s: 10, 20, 30.",
+     "Lay 1 more rod and keep counting."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Jump in 10s on a number line: 10, 20, 30.",
+     "Make 1 more jump.",
+     "Read where you land."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Lay 4 ten rods and 5 cubes.",
+     "Count the rods in 10s.",
+     "Count on the cubes."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Start at 40 on a number line.",
+     "Jump 5 ones.",
+     "Read where you land."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-measure-in-millilitres_s4.png"
+ },
+ {
+  "cat": "m",
+  "id": "g1-multiplication-sentences|16|1",
+  "slug": "g1-multiplication-sentences",
+  "slide": 16,
+  "section": "You Do",
+  "all_slides": [
+   {
+    "n": 16,
+    "title": "You Do answers",
+    "section": "You Do",
+    "question_slide": false
+   },
+   {
+    "n": 12,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   },
+   {
+    "n": 13,
+    "title": "You Do",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 17,
+    "title": "Exit ticket",
+    "section": "Exit",
+    "question_slide": true
+   },
+   {
+    "n": 18,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   },
+   {
+    "n": 19,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "You Do answers Multiplication sentences 1 ★ Write the multiplication. × = 4 × 3 = 12 2 ★★ Count the shoes. Write the multiplication. × = 5 × 2 = 10 3 ★★★ The answer is 10. Write 2 multiplications. × = 10 × = 10 2 × 5, 5 × 2, 1 × 10 or 10 × 1",
+  "hidden_answer": "4 3 12 5 2 10",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put out a plate for each plate on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the counters on 1 plate.",
+    "Skip count, 1 plate at a time."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Count the plates on the slide.",
+    "Count the counters on 1 plate.",
+    "Jump on a number line, 1 jump for each plate."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put out a plate for each plate on the slide.",
+     "Put counters on each plate to match the slide.",
+     "Count the counters on 1 plate.",
+     "Skip count, 1 plate at a time."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Count the plates on the slide.",
+     "Count the counters on 1 plate.",
+     "Jump on a number line, 1 jump for each plate."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Put out a plate for each box on the slide.",
+     "Put counters on each plate to match the box. They are the shoes.",
+     "Count the plates.",
+     "Count the counters on 1 plate.",
+     "Skip count, one plate at a time.",
+     "Write the × sentence."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Count the boxes of shoes.",
+     "Count the shoes in 1 box.",
+     "Jump on a number line, 1 jump for each box."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Take 10 counters.",
+     "Make groups of 2.",
+     "Count the groups.",
+     "Make groups of 5.",
+     "Count the groups."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw 10 dots in a 2 by 5 array.",
+     "Circle the rows.",
+     "Circle the columns."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-multiplication-sentences_s16.png"
+ },
+ {
+  "cat": "t",
+  "id": "g1-10-more-10-less|1|3",
+  "slug": "g1-10-more-10-less",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up 10 more, 10 less 1 Subtract 12 − 5 = 2 Count Count in 3s: 3, 6, 9, 3 6 9 3 Length Circle the longer pencil. A B A B 4 Add 8 + 7 =",
+  "hidden_answer": "7 12 15",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Make a cube stick of 6 cubes. It is pencil A.",
+    "Make a cube stick of 9 cubes. It is pencil B.",
+    "Line up the starts on the desk edge.",
+    "Point to the longer stick: B."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      6,
+      9
+     ]
+    }
+   ],
+   "visual": [
+    "Point to pencil A and pencil B on the slide.",
+    "Put a finger on the start of each. They start at the same place.",
+    "Point to the pencil that goes further: B."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "items": [
+      {
+       "name": "A",
+       "len": 6,
+       "color": "yellow"
+      },
+      {
+       "name": "B",
+       "len": 9,
+       "color": "yellow"
+      }
+     ],
+     "unit": "cubes",
+     "units": true
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 12 counters on two ten frames.",
+     "Take 2 off the small frame.",
+     "Take 3 off the full frame. Count: 7."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 2
+     }
+    ],
+    "visual": [
+     "Draw a number line 0 to 12.",
+     "Jump back 2 to 10, then 3 to 7."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 12,
+      "jumps": [
+       [
+        12,
+        10,
+        "−2"
+       ],
+       [
+        10,
+        7,
+        "−3"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Make 4 towers of 3 cubes.",
+     "Count the towers: 3, 6, 9, 12."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cubes",
+      "towers": [
+       3,
+       3,
+       3,
+       3
+      ]
+     }
+    ],
+    "visual": [
+     "Draw a number track 0 to 12.",
+     "Jump 3 boxes each time from 0."
+    ],
+    "visual_tool": [
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 12,
+      "hide": [
+       12
+      ],
+      "marker": 9
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Make a cube stick of 6 cubes. It is pencil A.",
+     "Make a cube stick of 9 cubes. It is pencil B.",
+     "Line up the starts on the desk edge.",
+     "Point to the longer stick: B."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       9
+      ]
+     }
+    ],
+    "visual": [
+     "Point to pencil A and pencil B on the slide.",
+     "Put a finger on the start of each. They start at the same place.",
+     "Point to the pencil that goes further: B."
+    ],
+    "visual_tool": [
+     {
+      "k": "unitmeasure",
+      "mode": "length",
+      "items": [
+       {
+        "name": "A",
+        "len": 6,
+        "color": "yellow"
+       },
+       {
+        "name": "B",
+        "len": 9,
+        "color": "yellow"
+       }
+      ],
+      "unit": "cubes",
+      "units": true
+     }
+    ]
+   },
+   {
+    "concrete": [
+     "Put 8 red counters and 7 yellow on two ten frames.",
+     "Move 2 yellow to fill the first frame.",
+     "Count: 10 and 5 is 15."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 8,
+      "count2": 7
+     }
+    ],
+    "visual": [
+     "Draw a number line 0 to 20.",
+     "Jump from 8 to 10, then 5 more to 15."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "jumps": [
+       [
+        8,
+        10,
+        "+2"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-10-more-10-less_s1.png"
+ },
+ {
+  "cat": "t",
+  "id": "g1-write-numbers-to-100-in-words|14|1",
+  "slug": "g1-write-numbers-to-100-in-words",
+  "slide": 14,
+  "section": "We Do",
+  "all_slides": [
+   {
+    "n": 14,
+    "title": "We Do",
+    "section": "We Do",
+    "question_slide": false
+   },
+   {
+    "n": 19,
+    "title": "Extra Practice",
+    "section": "You Do",
+    "question_slide": true
+   }
+  ],
+  "slide_text": "We Do Write numbers to 100 in words 5 Tiny says: “The number after twenty-nine is twenty-ten.” Circle True or False. Write the number. True False",
+  "hidden_answer": "Answer: False. thirty",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 29: 2 bundles of 10 sticks and 9 sticks.",
+    "Add 1 more stick.",
+    "Bundle the 10 loose sticks.",
+    "Count the bundles."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 2,
+     "ones": 9
+    }
+   ],
+   "visual": [
+    "Find 29 on a hundred chart.",
+    "Point to the next square.",
+    "Read the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      21,
+      40
+     ],
+     "shade": [
+      29
+     ]
+    }
+   ]
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Build 29: 2 bundles of 10 sticks and 9 sticks.",
+     "Add 1 more stick.",
+     "Bundle the 10 loose sticks.",
+     "Count the bundles."
+    ],
+    "concrete_tool": [
+     {
+      "k": "bundles",
+      "tens": 2,
+      "ones": 9
+     }
+    ],
+    "visual": [
+     "Find 29 on a hundred chart.",
+     "Point to the next square.",
+     "Read the number."
+    ],
+    "visual_tool": [
+     {
+      "k": "hundred",
+      "window": [
+       21,
+       40
+      ],
+      "shade": [
+       29
+      ]
+     }
+    ]
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-write-numbers-to-100-in-words_s14.png"
+ },
+ {
+  "cat": "t",
+  "id": "g1-draw-pictograms-2-5-and-10|1|1",
+  "slug": "g1-draw-pictograms-2-5-and-10",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Draw pictograms (2, 5 and 10) 1 Addition 6 + 7 = 2 Mass Which is lighter? Circle. 3 Time 1 hour after 2 o’clock is o’clock. 4 Place value 4 tens and 3 ones =",
+  "hidden_answer": "13 43",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put 7 counters in a ten frame.",
+    "Add 6: 3 fill the frame, 3 go in the next.",
+    "1 ten and 3: 13."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a number line 7 to 13.",
+    "Jump 3 to 10, then 3 to 13."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 7 counters in a ten frame.",
+     "Add 6: 3 fill the frame, 3 go in the next.",
+     "1 ten and 3: 13."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a number line 7 to 13.",
+     "Jump 3 to 10, then 3 to 13."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Put a heavy and a light object on a balance.",
+     "The light side goes up."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the balance on the slide.",
+     "Point to the side that is up: the cup.",
+     "Circle the cup."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Set a geared clock to 2 o'clock.",
+     "Turn the long hand round once.",
+     "Read the short hand: 3."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a time line: 2 o'clock, then 3 o'clock, 1 jump."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Take 4 ten rods and 3 cubes.",
+     "Count the rods: 10, 20, 30, 40.",
+     "Count on the cubes: 41, 42, 43."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw 4 long lines and 3 dots.",
+     "Count 10, 20, 30, 40, 41, 42, 43."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-draw-pictograms-2-5-and-10_s1.png"
+ },
+ {
+  "cat": "t",
+  "id": "g1-calculate-with-money|1|3",
+  "slug": "g1-calculate-with-money",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Calculate with money 1 Addition 8 + 5 = 2 Counting Count in 2s: 4, 6, 8, 3 Place value 4 tens and 3 ones = 4 Number line What number is the arrow on? 0 10 20 30 40 50 60 70 80 90 100",
+  "hidden_answer": "13 10 43 60",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Build 4 rods and 3 cubes.",
+    "Count in 10s, then on: 43."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw 4 sticks of 10 and 3 dots.",
+    "Count 10, 20, 30, 40. Then 41, 42, 43."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 8 and 5 counters on two ten frames.",
+     "Move 2 to fill the first frame.",
+     "10 and 3 is 13."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a number line 0 to 20. Put your finger on 8.",
+     "Jump 2 to 10. Jump 3 more: 13."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Put out cubes in pairs.",
+     "Count each pair: 2, 4, 6, 8, 10."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a number line.",
+     "Jump 2 each time: 4, 6, 8, 10."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Build 4 rods and 3 cubes.",
+     "Count in 10s, then on: 43."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw 4 sticks of 10 and 3 dots.",
+     "Count 10, 20, 30, 40. Then 41, 42, 43."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Put a counter on 0 on your desk number line, 0 to 100.",
+     "Look at the arrow on the slide.",
+     "Move the counter in jumps of 10 to the same place: 60."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw 6 sticks of 10.",
+     "Count in 10s: 10, 20 ... 60."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-calculate-with-money_s1.png"
+ },
+ {
+  "cat": "t",
+  "id": "g1-recognise-the-equivalence-of-a-half-and-two-quarters|1|3",
+  "slug": "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+  "slide": 1,
+  "section": "Warm-up",
+  "all_slides": [
+   {
+    "n": 1,
+    "title": "Warm-up",
+    "section": "Warm-up",
+    "question_slide": false
+   },
+   {
+    "n": 2,
+    "title": "Warm-up answers",
+    "section": "Warm-up",
+    "question_slide": false
+   }
+  ],
+  "slide_text": "Warm-up Recognize the equivalence of a half and two fourths 1 Add 8 + 7 = 2 Place value Count the tens and ones. Write the number. 3 Money Count the money: 10 dh, 10 dh, 5 dh, 1 dh. dirhams 10 dh 10 dh 5 dh 1 dh 4 Subtract 15 − 8 =",
+  "hidden_answer": "15 37 26 7",
+  "old": "(see new; this sample judges the card as it reads now)",
+  "new": {
+   "concrete": [
+    "Put out play coins: 10, 10, 5, 1.",
+    "Count on: 10, 20, 25, 26."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to each coin on the slide.",
+    "Start with 10. Count on: 10, 20, 25, 26."
+   ],
+   "visual_tool": null
+  },
+  "fix": "K-3 card sweep, answer pass and reused-card pass",
+  "live_cards": [
+   {
+    "concrete": [
+     "Put 8 and 7 counters on two ten frames.",
+     "Move 2 to fill the first frame.",
+     "10 and 5 is 15."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a number line 0 to 20.",
+     "Start at 8. Jump 2 to 10.",
+     "Jump 5 more to 15."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Build 3 rods and 7 cubes.",
+     "Count in 10s, then on: 37."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to each rod. Count 10, 20, 30.",
+     "Point to each cube. Count on 31 to 37."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Put out play coins: 10, 10, 5, 1.",
+     "Count on: 10, 20, 25, 26."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to each coin on the slide.",
+     "Start with 10. Count on: 10, 20, 25, 26."
+    ],
+    "visual_tool": null
+   },
+   {
+    "concrete": [
+     "Put 15 counters on two ten frames: 10 and 5.",
+     "Take away the 5 on the second frame.",
+     "Take away 3 more from the full frame.",
+     "Count what is left: 7."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a number line 0 to 20.",
+     "Start at 15. Jump back 5 to 10.",
+     "Jump back 3 more to 7."
+    ],
+    "visual_tool": null
+   }
+  ],
+  "png": "/tmp/s3/review3/png/g1-recognise-the-equivalence-of-a-half-and-two-quarters_s1.png"
+ }
+]

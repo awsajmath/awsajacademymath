@@ -1,0 +1,1123 @@
+[
+ {
+  "fid": 3604,
+  "set": {
+   "concrete": [
+    "Turn the minute hand on a clock once all the way around.",
+    "Count in 5s at each number."
+   ],
+   "visual": [
+    "Draw a clock face.",
+    "Write 5 at the 1.",
+    "Write the 5s around it."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Uses around and splits a line with two actions."
+ },
+ {
+  "fid": 3607,
+  "set": {
+   "visual": [
+    "Count in 5s around the clock to 40.",
+    "Draw the long hand to that number.",
+    "Draw the short hand where it goes after 40 minutes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last visual line had two actions."
+ },
+ {
+  "fid": 3608,
+  "set": {
+   "visual": [
+    "Point to the long hand.",
+    "Count in 5s from 12 to the long hand.",
+    "Find the hour the short hand has just passed."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last visual line had two actions."
+ },
+ {
+  "fid": 3609,
+  "set": {
+   "visual": [
+    "Point to the long hand.",
+    "Count in 5s from 12 to the long hand.",
+    "Find the hour the short hand has just passed."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Last visual line had two actions and named numbers the slide clock does not show."
+ },
+ {
+  "fid": 3610,
+  "set": {
+   "visual": [
+    "Count in 5s around the clock to 35.",
+    "Draw the long hand to that number.",
+    "Draw the short hand where it goes after 35 minutes."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Uses around and fixes a line with two actions."
+ },
+ {
+  "fid": 3611,
+  "set": {
+   "visual": [
+    "Point to the long hand.",
+    "Count in 5s from the long hand up to 12.",
+    "Find the hour the short hand is going to."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Last visual line had two actions and named a number the slide clock does not show."
+ },
+ {
+  "fid": 3612,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Count in 5s from 12 to the minute hand.",
+    "Point to the number the hour hand has just passed.",
+    "Compare the time with what Tiny says."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last concrete line had two actions."
+ },
+ {
+  "fid": 3613,
+  "set": {
+   "visual": [
+    "Count back in 5s from 12 to 20.",
+    "Draw the long hand to that number.",
+    "Draw the short hand where it is 20 minutes before 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last visual line had two actions."
+ },
+ {
+  "fid": 3615,
+  "set": {
+   "concrete": [
+    "Set a clock to 9:10.",
+    "Turn the minute hand forward 6 numbers: 5, 10, 15, 20, 25, 30.",
+    "Read the new time."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Clock hands turn forward, not on."
+ },
+ {
+  "fid": 3616,
+  "set": {
+   "concrete": [
+    "Set a clock to match the slide clock.",
+    "Say the number the minute hand is on.",
+    "Say the number the hour hand is near."
+   ],
+   "visual": [
+    "Point to the long hand on the 9.",
+    "Trace from the 9 around to the 12 with a finger.",
+    "Say what part of the clock you traced.",
+    "Say the number the short hand is going to."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines had two actions each and round is now around."
+ },
+ {
+  "fid": 3617,
+  "set": {
+   "concrete": [
+    "Lay 4 rods and 1 cube: 41.",
+    "Add cubes to make the next ten.",
+    "Add rods to reach 60.",
+    "Count the rods and cubes you added."
+   ],
+   "visual": [
+    "Draw a number line from 41 to 60.",
+    "Jump to the next ten.",
+    "Jump to 60.",
+    "Add the two jumps."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Concrete had 5 lines and both lists spelled out the 9 and 10 that make the answer 19."
+ },
+ {
+  "fid": 3618,
+  "set": {
+   "concrete": [
+    "Put 20 cubes in a line.",
+    "Add 1 cube at a time: 21, 22.",
+    "Add 1 more cube.",
+    "Count them all."
+   ],
+   "visual": [
+    "Draw a number line from 20 to 25.",
+    "Jump 1 at a time from 20: 21, 22.",
+    "Jump 1 more.",
+    "Write the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last lines had two actions each."
+ },
+ {
+  "fid": 3619,
+  "set": {
+   "visual": [
+    "Count in 5s around the clock to 40.",
+    "Draw the long hand to that number.",
+    "Draw the short hand where it goes after 40 minutes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last visual line had two actions."
+ },
+ {
+  "fid": 3620,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Count in 5s from the 12 to the last number before the minute hand.",
+    "Count on in 1s to the minute hand.",
+    "Point to the number the hour hand has just passed."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete had 5 lines and used round."
+ },
+ {
+  "fid": 3622,
+  "set": {
+   "visual": [
+    "Draw a bar of 60.",
+    "Mark a part of 35.",
+    "Find the other part.",
+    "Compare it with 25."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last visual line had two actions."
+ },
+ {
+  "fid": 3626,
+  "set": {
+   "visual": [
+    "Draw a bar of 60.",
+    "Split it into 31 and ?.",
+    "Find the ? part.",
+    "Find the hour the short hand is going to."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual had a sum line instead of an action and skipped the hour the question asks for."
+ },
+ {
+  "fid": 3632,
+  "set": {
+   "concrete": [
+    "Take a printed array of 6 rows of 4.",
+    "Put a second copy beside it.",
+    "Count the rows.",
+    "Count the dots in each row."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last concrete line had two actions."
+ },
+ {
+  "fid": 3635,
+  "set": {
+   "concrete": [
+    "Take a printed array of 2 rows of 6.",
+    "Put a second copy under it: 6 × 4.",
+    "Take a printed array of 2 rows of 9.",
+    "Copy it until you have 8 rows: 9 × 8."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last concrete line had two actions."
+ },
+ {
+  "fid": 3637,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 64.",
+    "Jump in 8s from 0.",
+    "Count the jumps to 40.",
+    "Count the jumps to 64."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last visual line had two actions."
+ },
+ {
+  "fid": 3638,
+  "set": {
+   "concrete": [
+    "Take a printed array of 3 rows of 8.",
+    "Take a printed array of 7 rows of 4.",
+    "Take a printed array of 10 rows of 8.",
+    "Check each fact against its array."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last concrete line had two actions."
+ },
+ {
+  "fid": 3640,
+  "set": {
+   "concrete": [
+    "Put a counter on 12 on a desk number line.",
+    "Jump the counter in 3s: 15, 18.",
+    "Jump 3 more.",
+    "Read the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last concrete line had two actions."
+ },
+ {
+  "fid": 3644,
+  "set": {
+   "visual": [
+    "Point to the box after 6.",
+    "Count on 3 to fill each box up to 15.",
+    "Count on in 3s from 15.",
+    "Fill in the last boxes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each visual line had two or three actions."
+ },
+ {
+  "fid": 3645,
+  "set": {
+   "concrete": [
+    "Build an array: 3 rows of 5 counters.",
+    "Count all the counters.",
+    "Split it into groups of 3.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Point to the array: 3 rows of 5.",
+    "Circle each column of 3.",
+    "Count the groups.",
+    "Write a × fact and a ÷ fact."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 3646,
+  "set": {
+   "visual": [
+    "Draw 7 groups of 3 dots.",
+    "Draw 3 groups of 9 dots.",
+    "Count each set.",
+    "Compare the two counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last visual line had two actions."
+ },
+ {
+  "fid": 3649,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 24 in 3s.",
+    "Count 5 jumps.",
+    "Read the number you land on.",
+    "Count the jumps to 24."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two actions."
+ },
+ {
+  "fid": 3652,
+  "set": {
+   "concrete": [
+    "Take a printed array of 3 rows of 14.",
+    "Cover the last 2 columns: 12 × 3 = 36.",
+    "Count the dots in the last 2 columns.",
+    "Add 36 and that number."
+   ],
+   "visual": [
+    "Point to the 12 blue columns: 36.",
+    "Count the dots in the 2 yellow columns.",
+    "Add 36 and that number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 3653,
+  "set": {
+   "concrete": [
+    "Count in 3s to 27 on your fingers.",
+    "Put 18 counters into groups of 3.",
+    "Count in 3s to 30 on your fingers.",
+    "Count the fingers or groups each time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each concrete line had two actions."
+ },
+ {
+  "fid": 3660,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 5 counters.",
+    "Turn it to make 5 rows of 4.",
+    "Build 3 groups of 4 counters.",
+    "Compare each set with the other side."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 5,
+     "showTotal": true
+    },
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 4,
+     "total": "?"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 5
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 6 lines and the visual tool loaded groups the visual steps never use."
+ },
+ {
+  "fid": 3662,
+  "set": {
+   "concrete": [
+    "Take a printed array of 10 rows of 4.",
+    "Cover all but 2 rows.",
+    "Uncover rows to show 5, then 10.",
+    "Count in 4s each time."
+   ],
+   "visual": [
+    "Read down the 4 column of a multiplication chart.",
+    "Stop at rows 2, 5 and 10."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete lines had two actions each and the visual started with a label."
+ },
+ {
+  "fid": 3676,
+  "set": {
+   "concrete": [
+    "Count a printed array of 9 rows of 8.",
+    "Count the rows in a printed array of 64 dots in rows of 8.",
+    "Take a printed 6 by 8 array.",
+    "Turn it: 8 by 6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ },
+ {
+  "fid": 3683,
+  "set": {
+   "concrete": [
+    "Make 5 cube sticks of 8. They are the big boats.",
+    "Make 8 cube sticks of 4. They are the small boats.",
+    "Count each set.",
+    "Add the two counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last concrete line had two actions."
+ },
+ {
+  "fid": 3684,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 5 cubes: 15.",
+    "Add 1 tower at a time: 20, 25.",
+    "Add 1 more tower.",
+    "Count in 5s again."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "fid": 3686,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half.",
+    "Fold it in half again.",
+    "Open it.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "First concrete line had two folds in one line."
+ },
+ {
+  "fid": 3688,
+  "set": {
+   "concrete": [
+    "Stand up and face the N wall card.",
+    "Turn counterclockwise 1 quarter at a time.",
+    "Stop after 3 quarters.",
+    "Point to the wall you face."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line had two actions."
+ },
+ {
+  "fid": 3690,
+  "set": {
+   "visual": [
+    "Draw a compass.",
+    "Put a dot on N.",
+    "Draw a quarter turn clockwise as an arrow around the circle.",
+    "Read the letter where the arrow ends."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses around, not round."
+ },
+ {
+  "fid": 3694,
+  "set": {
+   "concrete": [
+    "Stand up and face the N wall card.",
+    "Turn clockwise 1 quarter at a time.",
+    "Stop after 3 quarters.",
+    "Point to the wall you face."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line had two actions."
+ },
+ {
+  "fid": 3696,
+  "set": {
+   "concrete": [
+    "Make 4 quarter turns from the N wall card.",
+    "Say where you face now.",
+    "Make 2 quarter turns from N.",
+    "Name each turn."
+   ],
+   "visual": [
+    "Draw a circle with 4 quarter arrows around it.",
+    "Draw a circle with 2 quarter arrows around it.",
+    "Name each turn."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete had 6 lines and the visual used round."
+ },
+ {
+  "fid": 3697,
+  "set": {
+   "visual": [
+    "Shade the Apple row in one color.",
+    "Shade the Children column in another color.",
+    "Read the box shaded twice."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "First visual line had two actions."
+ },
+ {
+  "fid": 3700,
+  "set": {
+   "visual": [
+    "Shade the Blue row in one color.",
+    "Shade the Girls column in another color.",
+    "Read the box shaded twice."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "First visual line had two actions."
+ },
+ {
+  "fid": 3702,
+  "set": {
+   "concrete": [
+    "Count out 9 cubes: the Cats total.",
+    "Take away 4 for the boys.",
+    "Count the rest.",
+    "Do the same with 7 cubes for the Dogs row."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ },
+ {
+  "fid": 3705,
+  "set": {
+   "visual": [
+    "Shade the Banana row in one color.",
+    "Shade the Class 2 column in another color.",
+    "Read the box shaded twice."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "First visual line had two actions."
+ },
+ {
+  "fid": 3708,
+  "set": {
+   "concrete": [
+    "Join 8 cubes and 7 cubes into a Swim tower.",
+    "Count the Swim tower.",
+    "Join 3 cubes and 6 cubes into a Run tower beside it.",
+    "Count the extra cubes on the Swim tower."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "fid": 3714,
+  "set": {
+   "concrete": [
+    "Fold a paper circle to match the circle on the slide.",
+    "Open it.",
+    "Put a counter on every part.",
+    "Count the counters."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Folding in half and in half again spelled out fourths, the answer."
+ },
+ {
+  "fid": 3718,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half.",
+    "Fold it in half again.",
+    "Open it.",
+    "Count the equal parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "First concrete line had two folds in one line."
+ },
+ {
+  "fid": 3737,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "shade": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "answer"
+  ],
+  "why": "The paper strip and fraction bar print 1/4 on the bar, which shows the count of 4 parts the question asks for."
+ },
+ {
+  "fid": 3738,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "shade": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "answer"
+  ],
+  "why": "The paper strip and fraction bar print 1/2 on the parts, which names the half the question asks for."
+ },
+ {
+  "fid": 3739,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "shade": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "answer"
+  ],
+  "why": "The concrete tools printed 2/2 and 1/2 labels, which give the answer 2 halves."
+ },
+ {
+  "fid": 3741,
+  "set": {
+   "concrete": [
+    "Color 3 parts of a strip folded into 4 equal parts.",
+    "Count the white parts.",
+    "Color 1 part of a strip folded into 2 equal parts.",
+    "Count the white parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionbar",
+     "den": 4,
+     "shaded": 3
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "answer"
+  ],
+  "why": "Concrete had 6 lines and the paper strip labels the white part 1/4, the answer."
+ },
+ {
+  "fid": 3744,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "answer"
+  ],
+  "why": "The paper strip labels the white part 1/2, the answer."
+ },
+ {
+  "fid": 3745,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 3,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "answer"
+  ],
+  "why": "The tools opened with 3 thirds already shaded on a line to 1, which shows one of the answers."
+ },
+ {
+  "fid": 3746,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4
+    },
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4
+    },
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "answer"
+  ],
+  "why": "The tools printed 4/4 and 1/4 labels, which give the answer 4 fourths."
+ },
+ {
+  "fid": 3748,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4,
+     "shade": 4
+    },
+    {
+     "k": "fractionbar",
+     "den": 4,
+     "shaded": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "answer"
+  ],
+  "why": "The paper strip number line ends at 1 under 4 fourths, which fills the answer box."
+ },
+ {
+  "fid": 3750,
+  "set": {
+   "visual": [
+    "Point to the 3 plates.",
+    "Draw 1 dot on each plate in turn until you have 12.",
+    "Count the dots on one plate."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide plates are empty, so there were no dots to count."
+ },
+ {
+  "fid": 3751,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half.",
+    "Fold it in half again.",
+    "Open it.",
+    "Count the equal parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last concrete line had two actions."
+ },
+ {
+  "fid": 3760,
+  "set": {
+   "concrete": [
+    "Share 24 counters onto 3 plates.",
+    "Share another 24 counters onto 4 plates.",
+    "Put 1 plate from each share together.",
+    "Count all the counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 6 lines."
+ },
+ {
+  "fid": 3762,
+  "set": {
+   "visual": [
+    "Draw a clock face with 12 numbers.",
+    "Count in 5s once around the clock for the seconds."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses around, not round."
+ },
+ {
+  "fid": 3764,
+  "set": {
+   "concrete": [
+    "Turn the minute hand of a geared clock all the way around.",
+    "Watch the hour hand move to the next number: 1 hour.",
+    "Watch the second hand on the wall clock go around once: 1 minute."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Uses around and turns statements into actions."
+ },
+ {
+  "fid": 3766,
+  "set": {
+   "concrete": [
+    "Count 5 seconds out loud.",
+    "Turn the minute hand of a clock from 7:00 forward to 7:05.",
+    "Turn the hands forward to 12:00.",
+    "Choose the time that fits a shower."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete had 5 lines and turned the hands on, not forward."
+ },
+ {
+  "fid": 3767,
+  "set": {
+   "concrete": [
+    "Make 2 minutes as 60 and 60 seconds: 6 rods and 6 rods.",
+    "Make 120 seconds: 12 rods.",
+    "Line them up side by side.",
+    "Compare the lengths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines."
+ },
+ {
+  "fid": 3771,
+  "set": {
+   "concrete": [
+    "Act out eating a grape.",
+    "Count the seconds it takes.",
+    "Act out cooking dinner by stirring a pot.",
+    "Talk about which one takes longer."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete lines had two actions each."
+ },
+ {
+  "fid": 3780,
+  "set": {
+   "visual": [
+    "Draw a day line from 12 midnight to 12 midnight.",
+    "Color the a.m. half yellow.",
+    "Color the p.m. half blue.",
+    "Draw a dot for lunch on the line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Second visual line had two actions."
+ },
+ {
+  "fid": 3781,
+  "set": {
+   "visual": [
+    "Draw a day line from 12 midnight to 12 midnight.",
+    "Color the a.m. half yellow.",
+    "Color the p.m. half blue.",
+    "Draw a dot for bed time on the line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Second visual line had two actions."
+ },
+ {
+  "fid": 3782,
+  "set": {
+   "visual": [
+    "Draw a day line from 12 midnight to 12 midnight.",
+    "Color the a.m. half yellow.",
+    "Color the p.m. half blue.",
+    "Draw a dot for school starts on the line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Second visual line had two actions."
+ },
+ {
+  "fid": 3783,
+  "set": {
+   "visual": [
+    "Draw a day line from 12 midnight to 12 midnight.",
+    "Color the a.m. half yellow.",
+    "Color the p.m. half blue.",
+    "Draw a dot for breakfast on the line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Second visual line had two actions."
+ },
+ {
+  "fid": 3795,
+  "set": {
+   "concrete": [
+    "Build Tiny's picture with counters.",
+    "Count the counters in each row.",
+    "Build 5 rows of 5 counters next to it.",
+    "Compare the two pictures."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Adding 1 counter to make the rows equal told the student the mistake the question asks for."
+ },
+ {
+  "fid": 3799,
+  "set": {
+   "concrete": [
+    "Count out 8 counters.",
+    "Add 10 more counters.",
+    "Try to put them in 2 equal rows.",
+    "Try other numbers of equal rows."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete lines had two actions each."
+ }
+]
