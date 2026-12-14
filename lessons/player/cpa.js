@@ -50,9 +50,11 @@
   function readCard(el) {
     const sup = el.querySelector('details.gsupport');
     const head = (el.querySelector('.gqh') || {}).textContent || '';
-    if (!sup) return { head, make: [], see: [], mat: [], tools: { make: [], see: [] } };
+    // the guide's own lines (Introduce, Teaching point, How to do it): the problem types read the numbers there (cpa_types.js)
+    const tp = [...el.querySelectorAll('h4')].filter(h => /^(Introduce|Teaching point|How to do it)/.test(h.textContent)).map(h => { const n = h.nextElementSibling; return n ? txt(n.innerHTML) : ''; }).join(' ');
+    if (!sup) return { head, tp, make: [], see: [], mat: [], tools: { make: [], see: [] } };
     const tm = tool(sup, 'concrete'), ts = tool(sup, 'visual');
-    return { head, make: lines(sup, /concrete|hands-on/i), see: lines(sup, /^\s*visual/i), mat: tm.map(t => t.k).filter(Boolean), tools: { make: tm, see: ts } };
+    return { head, tp, make: lines(sup, /concrete|hands-on/i), see: lines(sup, /^\s*visual/i), mat: tm.map(t => t.k).filter(Boolean), tools: { make: tm, see: ts } };
   }
 
   /* ---------------------------------------------------------------- which mode a slide is in */
@@ -76,7 +78,7 @@
     const m = mode(i); if (!m) return null;
     const b = boxes(i)[box || 0]; if (!b || !(b.make.length || b.see.length)) return null;
     const see = GRADE === 'K' ? b.see.map(kSee) : b.see.slice();
-    return { mode: m, head: b.head, make: m === 'quick' ? [] : b.make.slice(), see, mat: b.mat.slice(), tools: b.tools };
+    return { mode: m, head: b.head, tp: b.tp || '', make: m === 'quick' ? [] : b.make.slice(), see, mat: b.mat.slice(), tools: b.tools, grade: GRADE };
   }
   function forProblem(el) {          // the slide and box of a problem element on a slide
     const sec = el && el.closest && el.closest('section'); if (!sec) return null;
@@ -128,7 +130,7 @@
   function pre(el) {
     const c = forProblem(el); if (!c || c.mode === 'pill') return null;
     // a problem type's own Make it and See it steps and pictures (cpa_types.js), else the card's lines
-    const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade }) : null;
+    const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade, card: { tp: c.tp, make: c.make, see: c.see } }) : null;
     const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic })),
       see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic }));
     if (c.mode === 'quick') return { lines: see, fold: [], mode: c.mode, type: ty && ty.type };
