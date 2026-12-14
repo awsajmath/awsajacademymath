@@ -51,7 +51,7 @@ typographic arrows inside link text ("OPEN ↗", "↓ HANDBOOK"); the old (beta-
 | Bar: Tidy | drawn arrows in a corner | `shrink` |
 | Bar: All tools, tool fallback | drawn case | `toolbox` |
 | Bar: Feedback, menus: Feedback | drawn bubble | `message-square` |
-| Deck tabs: Guide / Support / Contents | drawn book / puzzle / list | `notebook-text` / `puzzle` / `list` |
+| Deck tabs: Guide / Support / Contents | drawn book / helping hand / list | `notebook-text` / `hand-helping` / `list` |
 | Deck tab: bigger / back into its tab | ⤢ / ⤡ | `maximize-2` / `minimize-2` |
 | Deck tab: close | ✕ | `x` |
 | Deck tab: tucked, tap to send it out | ↗ | `arrow-up-right` |
