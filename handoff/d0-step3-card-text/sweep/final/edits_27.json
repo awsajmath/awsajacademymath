@@ -1,0 +1,1300 @@
+[
+ {
+  "fid": 5402,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: X X I V.",
+    "Turn each card over to show its value: X = 10, X = 10, I = 1, V = 5.",
+    "Subtract a smaller card that comes before a bigger card.",
+    "Add the rest."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A step was a question; make it one action."
+ },
+ {
+  "fid": 5406,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: X C V I I.",
+    "Turn each card over to show its value: X = 10, C = 100, V = 5, I = 1, I = 1.",
+    "Subtract a smaller card that comes before a bigger card.",
+    "Add the values."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A step was a question; make it one action."
+ },
+ {
+  "fid": 5408,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: L X I.",
+    "Put in one more X card for + 10.",
+    "Find the value of L X X V.",
+    "Build 1 less with letter cards."
+   ],
+   "visual": [
+    "Write the value under each letter of L X I.",
+    "Add 10.",
+    "Write the value under each letter of L X X V.",
+    "Take away 1."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions each; split them into one action per line."
+ },
+ {
+  "fid": 5411,
+  "set": {
+   "concrete": [
+    "Build 73 with ten rods and ones cubes.",
+    "Count the loose cubes."
+   ],
+   "visual": [
+    "Draw a T O chart.",
+    "Write 73 in it.",
+    "Circle the O column."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps named 3 ones cubes and wrote the 3, which is the ones digit asked for."
+ },
+ {
+  "fid": 5446,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 1,000.",
+    "Write the hundreds.",
+    "Circle the last 2 digits of each."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The slide has no number line; name the line to draw."
+ },
+ {
+  "fid": 5449,
+  "set": {
+   "visual": [
+    "Draw a number line.",
+    "Mark 500, 550 and 600.",
+    "Mark 523.",
+    "Look at the tens digit: 2."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The slide has no number line; draw a new one."
+ },
+ {
+  "fid": 5454,
+  "set": {
+   "concrete": [
+    "Put a counter on 44 on a desk number line, 0 to 100.",
+    "Slide it to the nearer hundred.",
+    "Put a counter on 250 on a desk number line, 200 to 300.",
+    "Slide it to the hundred that halfway rounds up to."
+   ],
+   "visual": [
+    "Mark 44 on a number line from 0 to 100.",
+    "Mark 250 on a number line from 200 to 300.",
+    "Look at the halfway mark on each line."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Lines held two actions, the visual list had 5 lines, and 250 has no nearer hundred."
+ },
+ {
+  "fid": 5456,
+  "set": {
+   "concrete": [
+    "Use a desk number line for each number, from one hundred to the next.",
+    "Put a counter on each number.",
+    "Slide each counter to the nearer hundred.",
+    "Remember: halfway rounds up."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "450 is exactly halfway, so it has no nearer hundred; add the halfway rule."
+ },
+ {
+  "fid": 5459,
+  "set": {
+   "visual": [
+    "Draw a number line.",
+    "Mark 0, 50 and 100.",
+    "Mark 40.",
+    "Look at the tens digit: 4."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The slide has no number line; draw a new one."
+ },
+ {
+  "fid": 5463,
+  "set": {
+   "visual": [
+    "Point to 2,700 on the number line on the slide.",
+    "Point to the halfway mark, 2,500.",
+    "Look at the hundreds digit: 7."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Saying 7 and 5 or more rounds up told the student it rounds up to 3,000."
+ },
+ {
+  "fid": 5464,
+  "set": {
+   "visual": [
+    "Write the thousands before and after each number.",
+    "Look at the hundreds digit: 5 or more rounds up."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The 2 thousands on each side was unclear."
+ },
+ {
+  "fid": 5465,
+  "set": {
+   "visual": [
+    "Draw a number line from 3,000 to 4,000.",
+    "Mark the halfway 3,500.",
+    "Shade the numbers that round to 4,000.",
+    "Circle the digits that make a number in the shading."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The slide has no number line; draw a new one."
+ },
+ {
+  "fid": 5470,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 8,000 to 10,000.",
+    "Put counters on the halfway marks, 8,500 and 9,500.",
+    "Put a counter on each number that fits on the line.",
+    "Find the counters between the 2 halfway marks."
+   ],
+   "visual": [
+    "Draw a number line from 8,000 to 10,000.",
+    "Shade the part between 8,500 and 9,500.",
+    "Mark each number that fits on the line.",
+    "Circle the numbers in the shading."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "938 cannot go on an 8,000 to 10,000 line, and the visual list had 5 lines."
+ },
+ {
+  "fid": 5472,
+  "set": {
+   "visual": [
+    "Draw a number line from 2,000 to 4,000.",
+    "Shade the numbers that round to 3,000.",
+    "Mark each number.",
+    "Circle the numbers in the shading."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 5473,
+  "set": {
+   "visual": [
+    "Draw a number line from 30 to 40.",
+    "Mark the halfway 35.",
+    "Mark 32.",
+    "Circle the closer ten."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The last line said 32 is before halfway instead of an action, and the slide has no line."
+ },
+ {
+  "fid": 5475,
+  "set": {
+   "concrete": [
+    "Build 6.7 with one counters and tenth counters.",
+    "Count the tenth counters."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps named 7 tenth counters, the tenths digit asked for."
+ },
+ {
+  "fid": 5476,
+  "set": {
+   "visual": [
+    "Draw a number line from 21 to 22.",
+    "Mark 21.5.",
+    "Mark 21.8.",
+    "Circle the closer whole number."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "Saying 8 and 5 or more rounds up told the student to pick 22; the slide has no line."
+ },
+ {
+  "fid": 5477,
+  "set": {
+   "visual": [
+    "Point to 2.4 on the number line on the slide.",
+    "Point to the halfway mark, 2.5.",
+    "Look at the tenths digit: 4."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Saying 4 and less than 5 rounds down told the student the answer."
+ },
+ {
+  "fid": 5480,
+  "set": {
+   "concrete": [
+    "Put a counter on 4.2 on a desk number line, 4 to 5.",
+    "Slide it to the nearer whole number.",
+    "Put a counter on 13.7 on a desk number line, 13 to 14.",
+    "Slide it to the nearer whole number."
+   ],
+   "visual": [
+    "Mark 4.2 on a number line from 4 to 5.",
+    "Mark 13.7 on a number line from 13 to 14.",
+    "Look at the halfway mark on each line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions and the visual list had 5 lines."
+ },
+ {
+  "fid": 5481,
+  "set": {
+   "visual": [
+    "Draw a number line.",
+    "Mark 3, 3.5 and 4.",
+    "Look at the tenths digit."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The slide has no number line; draw a new one."
+ },
+ {
+  "fid": 5482,
+  "set": {
+   "visual": [
+    "Point to 15.8 on the number line on the slide.",
+    "Point to the halfway mark, 15.5.",
+    "Look at the tenths digit: 8."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The halfway mark on the slide is not blue."
+ },
+ {
+  "fid": 5483,
+  "set": {
+   "concrete": [
+    "Put a counter on 1.8 on a desk number line, 1 to 2.",
+    "Slide it to the nearer whole number.",
+    "Put a counter on 4.2 on a desk number line, 4 to 5.",
+    "Slide it to the nearer whole number."
+   ],
+   "visual": [
+    "Mark 1.8 on a number line from 1 to 2.",
+    "Mark 4.2 on a number line from 4 to 5.",
+    "Look at the halfway mark on each line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions and the visual list had 5 lines."
+ },
+ {
+  "fid": 5484,
+  "set": {
+   "concrete": [
+    "Put a counter on 0.9 on a desk number line, 0 to 1.",
+    "Slide it to the nearer whole number.",
+    "Put a counter on 99.8 on a desk number line, 99 to 100.",
+    "Slide it to the nearer whole number."
+   ],
+   "visual": [
+    "Mark 0.9 on a number line from 0 to 1.",
+    "Mark 99.8 on a number line from 99 to 100.",
+    "Look at the halfway mark on each line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions and the visual list had 5 lines."
+ },
+ {
+  "fid": 5487,
+  "set": {
+   "concrete": [
+    "Make 600 with 6 hundred flats.",
+    "Take away 2 flats.",
+    "Exchange 1 flat for 10 tens.",
+    "Take away 5 tens."
+   ],
+   "visual": [
+    "Draw a number line from 300 to 600.",
+    "Jump back 200 from 600.",
+    "Jump back 50.",
+    "Write the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists had 5 lines."
+ },
+ {
+  "fid": 5491,
+  "set": {
+   "concrete": [
+    "Make 304 with base 10 blocks.",
+    "Exchange 1 flat for 10 tens.",
+    "Exchange 1 ten for 10 ones.",
+    "Take away 178."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5492,
+  "set": {
+   "concrete": [
+    "Build 128 and 135 with base 10 blocks.",
+    "Put them together: 263 pens sold.",
+    "Build 450.",
+    "Take away 263."
+   ],
+   "visual": [
+    "Point to the bar on the slide. 450 is the whole.",
+    "Point to the parts 128 and 135, the pens sold.",
+    "Add the sold pens.",
+    "Subtract the sum from 450."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions and the visual list had 5 lines."
+ },
+ {
+  "fid": 5494,
+  "set": {
+   "concrete": [
+    "Build 760 with base 10 blocks.",
+    "Exchange 1 flat for 10 rods.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 385."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two exchanges; split it."
+ },
+ {
+  "fid": 5496,
+  "set": {
+   "concrete": [
+    "Make Huda's train with 56 cubes: 1 cube for 10 stickers.",
+    "Make Noor's train with 34 cubes.",
+    "Line up the trains.",
+    "Count the extra cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions or two sentences each."
+ },
+ {
+  "fid": 5497,
+  "set": {
+   "concrete": [
+    "Build 837 on a place value mat.",
+    "Exchange 1 rod for 10 cubes.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 6 flats, 5 rods and 9 cubes."
+   ],
+   "visual": [
+    "Draw a place value chart with 837.",
+    "Exchange 1 ten for 10 ones.",
+    "Exchange 1 hundred for 10 tens.",
+    "Take away 659, ones first."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 7 lines and a visual line held two actions."
+ },
+ {
+  "fid": 5499,
+  "set": {
+   "concrete": [
+    "Build 700 with 7 flats.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 3 flats and 5 rods.",
+    "Compare what is left with 455."
+   ],
+   "visual": [
+    "Point to the bar on the slide. 703 is the whole.",
+    "Round 348 to the nearest 10.",
+    "Draw a number line from 300 to 500.",
+    "Mark 455 and your estimate."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines and a visual line held two actions."
+ },
+ {
+  "fid": 5503,
+  "set": {
+   "visual": [
+    "Draw a bar of 1,000 dh.",
+    "Mark one part 675 dh.",
+    "Write ? on the part left for the change."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The drawn bar had no ? to point to."
+ },
+ {
+  "fid": 5505,
+  "set": {
+   "concrete": [
+    "Make each amount with play bills and coins.",
+    "Push them together.",
+    "Count the riyals.",
+    "Count the dirhams."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5507,
+  "set": {
+   "concrete": [
+    "Make QR 3 and 60 dh 3 times with play money.",
+    "Swap each 100 dh for QR 1.",
+    "Take away QR 5.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 5508,
+  "set": {
+   "concrete": [
+    "Make QR 3 and 70 dh with play money.",
+    "Add 30 dh to reach QR 4.",
+    "Add bills and coins to reach QR 8 and 45 dh.",
+    "Count all the money you added."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5509,
+  "set": {
+   "concrete": [
+    "Make each amount with play bills and coins.",
+    "Push them together.",
+    "Exchange 100 dh for QR 1.",
+    "Count the total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions each."
+ },
+ {
+  "fid": 5511,
+  "set": {
+   "concrete": [
+    "Make QR 1 and 25 dh 4 times with play money.",
+    "Count the riyals.",
+    "Exchange 100 dh for QR 1.",
+    "Count the total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions each."
+ },
+ {
+  "fid": 5512,
+  "set": {
+   "concrete": [
+    "Make QR 6 and 50 dh with play money.",
+    "Share it into 2 equal piles.",
+    "Count one pile.",
+    "Compare it with QR 3 and 50 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "coins": [
+      50
+     ],
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Draw a bar of 650 dh split into 2 equal parts.",
+    "Find 650 ÷ 2.",
+    "Compare one part with QR 3 and 50 dh."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Lines held two actions, and the tool opened counters, not play money."
+ },
+ {
+  "fid": 5513,
+  "set": {
+   "concrete": [
+    "Make 2 × QR 4 and 80 dh with play money.",
+    "Make QR 6 and 50 dh + QR 3 and 75 dh.",
+    "Make 3 × QR 3 and 20 dh.",
+    "Compare each pile with a QR 10 bill."
+   ],
+   "visual": [
+    "Draw a number line from 900 to 1,100 dh.",
+    "Mark 1,000.",
+    "Mark each total in dirhams on the line.",
+    "Circle the totals before 1,000."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 8 lines and a visual line held two actions."
+ },
+ {
+  "fid": 5518,
+  "set": {
+   "concrete": [
+    "Put a counter on 4 and 2 sixths on your desk number line.",
+    "Move it back 2 sixths.",
+    "Move it back 3 more sixths.",
+    "Read the number under the counter."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Count the first 2 jumps back.",
+    "Count 3 more jumps back: 5 sixths in all."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Saying the jumps reach 4 gave the first answer box."
+ },
+ {
+  "fid": 5522,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Draw a number line in ninths.",
+    "Jump back 2 ninths from 2 and 2 ninths.",
+    "Jump back the rest of the 7 ninths."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Jump back 2, then 5 more gave the 5 ninths for the empty circle."
+ },
+ {
+  "fid": 5523,
+  "set": {
+   "concrete": [
+    "Make 4 and 5 sixths 2 times with sixths strips.",
+    "Take away 3 whole strips from the first.",
+    "Take away 3 sixths from the second.",
+    "Count what is left in each."
+   ],
+   "visual": [
+    "Draw 4 and 5 sixths as bars 2 times.",
+    "Cross out 3 wholes in the first drawing.",
+    "Cross out 3 sixths in the second drawing."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "The concrete list had 6 lines and the slide shows no bars to draw twice."
+ },
+ {
+  "fid": 5527,
+  "set": {
+   "concrete": [
+    "Put a counter on 3 and 8 sixteenths on your desk number line.",
+    "Count the jumps back to 3.",
+    "Count the jumps back from 3 to 2 and 15 sixteenths.",
+    "Add the jumps."
+   ],
+   "visual": [
+    "Draw a number line in sixteenths.",
+    "Mark 3 and 8 sixteenths and 2 and 15 sixteenths.",
+    "Count the jumps between them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines and the slide has no number line."
+ },
+ {
+  "fid": 5528,
+  "set": {
+   "visual": [
+    "Draw a number line in fifths.",
+    "Start at 2 and 3 fifths.",
+    "Jump back 3 fifths to 2.",
+    "Jump back 1 more fifth."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two jumps."
+ },
+ {
+  "fid": 5534,
+  "set": {
+   "concrete": [
+    "Cut 1 whole strip into 3 thirds.",
+    "Take away 2 thirds.",
+    "Count the thirds left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line held two actions."
+ },
+ {
+  "fid": 5535,
+  "set": {
+   "concrete": [
+    "Cut 2 whole strips into thirds.",
+    "Take away 2 thirds.",
+    "Count the thirds left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line held two actions."
+ },
+ {
+  "fid": 5538,
+  "set": {
+   "concrete": [
+    "Cut 2 whole strips into eighths.",
+    "Take away 5 eighths.",
+    "Count the eighths left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line held two actions."
+ },
+ {
+  "fid": 5541,
+  "set": {
+   "visual": [
+    "Point to the 4 pies on the slide.",
+    "Draw 8 slices on one pie.",
+    "Cross out 5 slices.",
+    "Count the whole pies and the slices left."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The pies on the slide are not cut into slices."
+ },
+ {
+  "fid": 5542,
+  "set": {
+   "visual": [
+    "Draw a number line from 3 to 4 in eighths.",
+    "Mark 4 and 3 and 3 eighths.",
+    "Count the jumps between them."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The slide has no number line; name the line to draw."
+ },
+ {
+  "fid": 5543,
+  "set": {
+   "visual": [
+    "Draw a number line from 2 to 3 in tenths.",
+    "Mark 3 and 2 and 3 tenths.",
+    "Count the jumps between them."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The slide has no number line; name the line to draw."
+ },
+ {
+  "fid": 5544,
+  "set": {
+   "concrete": [
+    "Make 42 with place value counters on a H | T | O chart.",
+    "Start with the ones.",
+    "Exchange 1 ten for 10 ones.",
+    "Take away 18, one column at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5547,
+  "set": {
+   "concrete": [
+    "Make 725 with place value counters on a H | T | O chart.",
+    "Start with the ones.",
+    "If a column has too few, exchange 1 counter from the column to its left for 10.",
+    "Take away 436, one column at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5548,
+  "set": {
+   "concrete": [
+    "Make 712 with place value counters on a H | T | O chart.",
+    "Start with the ones.",
+    "If a column has too few, exchange 1 counter from the column to its left for 10.",
+    "Take away 398, one column at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5549,
+  "set": {
+   "concrete": [
+    "Make 654 with place value counters on a H | T | O chart.",
+    "Start with the ones.",
+    "If a column has too few, exchange 1 counter from the column to its left for 10.",
+    "Take away 178, one column at a time."
+   ],
+   "visual": [
+    "Point to the counters for 654 in the chart.",
+    "Exchange 1 ten for 10 ones.",
+    "Exchange 1 hundred for 10 tens.",
+    "Cross out 178."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines and the visual list had 7."
+ },
+ {
+  "fid": 5550,
+  "set": {
+   "concrete": [
+    "Make 502 with place value counters on a H | T | O chart.",
+    "Exchange 1 hundred for 10 tens.",
+    "Exchange 1 ten for 10 ones.",
+    "Take away 263, one column at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines and a line held two sentences."
+ },
+ {
+  "fid": 5551,
+  "set": {
+   "concrete": [
+    "Build 900 ml with 9 flats.",
+    "Exchange blocks when you need to.",
+    "Take away 258 two times.",
+    "Count the blocks left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 900,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar: 900 ml.",
+    "Mark 2 parts of 258 ml.",
+    "Write ? on the rest."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete list had 5 lines, the tool loaded 516 which the slide does not show, and the last visual line was not an action."
+ },
+ {
+  "fid": 5552,
+  "set": {
+   "concrete": [
+    "Make 634 with place value counters on a H | T | O chart.",
+    "Start with the ones.",
+    "If a column has too few, exchange 1 counter from the column to its left for 10.",
+    "Take away 275, one column at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5553,
+  "set": {
+   "concrete": [
+    "Make 702 with place value counters on a H | T | O chart.",
+    "Exchange 1 hundred for 10 tens.",
+    "Exchange 1 ten for 10 ones.",
+    "Take away 128, one column at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines and a line held two sentences."
+ },
+ {
+  "fid": 5554,
+  "set": {
+   "concrete": [
+    "Make 910 with place value counters on a H | T | O chart.",
+    "Start with the ones.",
+    "If a column has too few, exchange 1 counter from the column to its left for 10.",
+    "Take away 456, one column at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5555,
+  "set": {
+   "concrete": [
+    "Make 803 with place value counters on a H | T | O chart.",
+    "Exchange 1 hundred for 10 tens.",
+    "Exchange 1 ten for 10 ones.",
+    "Take away 447, one column at a time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines and a line held two sentences."
+ },
+ {
+  "fid": 5556,
+  "set": {
+   "concrete": [
+    "Work out each line with counters or the column method.",
+    "Compare your answer with the answer given."
+   ],
+   "visual": [
+    "Draw the given answer and the bottom number with base 10 sticks and dots.",
+    "Put them together.",
+    "Compare the total with the top number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last lines were rules, not actions."
+ },
+ {
+  "fid": 5563,
+  "set": {
+   "concrete": [
+    "Make only 8,061 with place value counters on a Th H T O chart.",
+    "Take away 3,060: cross out counters in each place, ones first.",
+    "Count the counters left.",
+    "Write a digit for every place."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The last line gave the 0 digits of the answer."
+ },
+ {
+  "fid": 5564,
+  "set": {
+   "concrete": [
+    "Make Huda's 1,353 with place value counters.",
+    "Make a second 1,353 for Ali.",
+    "Take away 2 hundreds and 3 tens from Ali's set.",
+    "Put both sets together."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5571,
+  "set": {
+   "visual": [
+    "Draw 57 as dots on an H T O chart.",
+    "If a column has too few dots, cross out 1 dot in the column to its left.",
+    "Draw 10 dots in the column with too few.",
+    "Cross out the dots you take away."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 5574,
+  "set": {
+   "visual": [
+    "Draw 476 as dots on an H T O chart.",
+    "If a column has too few dots, cross out 1 dot in the column to its left.",
+    "Draw 10 dots in the column with too few.",
+    "Cross out the dots you take away."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 5575,
+  "set": {
+   "visual": [
+    "Draw 629 as dots on an H T O chart.",
+    "If a column has too few dots, cross out 1 dot in the column to its left.",
+    "Draw 10 dots in the column with too few.",
+    "Cross out the dots you take away."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 5576,
+  "set": {
+   "visual": [
+    "Draw 835 as dots on an H T O chart.",
+    "If a column has too few dots, cross out 1 dot in the column to its left.",
+    "Draw 10 dots in the column with too few.",
+    "Cross out the dots you take away."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 5577,
+  "set": {
+   "visual": [
+    "Draw 527 as dots on an H T O chart.",
+    "If a column has too few dots, cross out 1 dot in the column to its left.",
+    "Draw 10 dots in the column with too few.",
+    "Cross out the dots you take away."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 5578,
+  "set": {
+   "concrete": [
+    "Build 852 with place value counters for the eggs.",
+    "Exchange 1 ten for 10 ones.",
+    "Take away 226 for Monday.",
+    "Take away 315 for Tuesday."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines and the first line held two sentences."
+ },
+ {
+  "fid": 5579,
+  "set": {
+   "visual": [
+    "Draw 361 as dots on an H T O chart.",
+    "If a column has too few dots, cross out 1 dot in the column to its left.",
+    "Draw 10 dots in the column with too few.",
+    "Cross out the dots you take away."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 5580,
+  "set": {
+   "visual": [
+    "Draw 467 as dots on an H T O chart.",
+    "If a column has too few dots, cross out 1 dot in the column to its left.",
+    "Draw 10 dots in the column with too few.",
+    "Cross out the dots you take away."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 5581,
+  "set": {
+   "visual": [
+    "Draw 436 as dots on an H T O chart.",
+    "If a column has too few dots, cross out 1 dot in the column to its left.",
+    "Draw 10 dots in the column with too few.",
+    "Cross out the dots you take away."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 5582,
+  "set": {
+   "concrete": [
+    "Build 318 and 544 with base 10 blocks.",
+    "Put them together.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the flats."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5586,
+  "set": {
+   "visual": [
+    "Draw a bar of 9 parts.",
+    "Shade 5.",
+    "Cross out 1.",
+    "Count the shaded parts left."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "The visual list had 6 lines and the circle it called empty holds a box and a 9."
+ },
+ {
+  "fid": 5587,
+  "set": {
+   "visual": [
+    "Draw a bar of 10 parts.",
+    "Shade 7.",
+    "Cross out 4.",
+    "Count the parts left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 5590,
+  "set": {
+   "concrete": [
+    "Color 8 parts of a ninths strip.",
+    "Cross out 3 colored parts.",
+    "Count the parts left.",
+    "Say what size the parts are."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5591,
+  "set": {
+   "concrete": [
+    "Put out 12 counters, one for each twelfth.",
+    "Take away 7 counters for the adults.",
+    "Take away 2 counters for the children with glasses.",
+    "Count the counters left."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The first line held two sentences and no full action."
+ },
+ {
+  "fid": 5592,
+  "set": {
+   "concrete": [
+    "Color 11 parts on 2 sixths strips.",
+    "Cross out 5 colored parts.",
+    "Count the parts left.",
+    "Check how many whole strips they fill."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "The concrete list had 5 lines and the last line pointed to the whole-number answer 1."
+ },
+ {
+  "fid": 5597,
+  "set": {
+   "concrete": [
+    "Color 10 parts of an elevenths strip.",
+    "Cover parts until 7 are left.",
+    "Color 15 parts on 4 fourths strips.",
+    "Cover parts until 2 whole strips are left."
+   ],
+   "visual": [
+    "Shade 10 parts of a bar of 11.",
+    "Cross out parts until 7 are left.",
+    "Shade 15 parts on 4 bars of 4.",
+    "Cross out parts until 2 whole bars are left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 7 lines and the visual list had 6."
+ }
+]

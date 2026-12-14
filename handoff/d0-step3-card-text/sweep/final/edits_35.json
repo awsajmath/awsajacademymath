@@ -1,0 +1,1672 @@
+[
+ {
+  "fid": 7000,
+  "set": {
+   "visual": [
+    "Write the number of parts under each picture.",
+    "Check if the parts are the same size.",
+    "Circle the shape with equal parts."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "The last visual step said fourths have 4 equal parts, which answers question 2; the question step is now an action."
+ },
+ {
+  "fid": 7001,
+  "set": {
+   "concrete": [
+    "Fold a paper square in half.",
+    "Fold it in half again.",
+    "Open it.",
+    "Count the equal parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7003,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half.",
+    "Fold it in half again.",
+    "Cut out the parts.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first step held two folds on one line."
+ },
+ {
+  "fid": 7004,
+  "set": {
+   "visual": [
+    "Point to the 4 small triangles on the slide.",
+    "Point to the middle triangle that points down.",
+    "Compare the sizes of the 4 parts."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One line held a second sentence that was not an action."
+ },
+ {
+  "fid": 7012,
+  "set": {
+   "concrete": [
+    "Make A, B and C with a band on a geoboard.",
+    "Count the sides of each one.",
+    "Find the shapes with 3 sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "square",
+      "scalene triangle",
+      "circle"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "answer"
+  ],
+  "why": "A circle cannot be made on a geoboard, the tool loaded only the two triangles, and C is not a right triangle."
+ },
+ {
+  "fid": 7013,
+  "set": {
+   "concrete": [
+    "Give cut-out shapes like the picture.",
+    "Lay a stick on each side.",
+    "Count the sides.",
+    "Put each one on its color in the key."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One line held two actions, and the sorter only matched shape words to the same words."
+ },
+ {
+  "fid": 7015,
+  "set": {
+   "concrete": [
+    "Make each shape with a band on a geoboard.",
+    "Compare the lengths of its sides.",
+    "Find the shapes with 4 equal sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Trace each shape with a finger.",
+    "Compare the lengths of its sides.",
+    "Circle the squares."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "rectangle",
+       "rotate": 90
+      },
+      {
+       "name": "square",
+       "rotate": 20
+      },
+      "square",
+      {
+       "name": "rectangle",
+       "rotate": 25
+      }
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "picture"
+  ],
+  "why": "Counting sides cannot tell squares from rectangles, one line held two actions, and the tools did not match the 4 shapes on the slide."
+ },
+ {
+  "fid": 7016,
+  "set": {
+   "concrete": [
+    "Give cut-out copies of the 8 shapes.",
+    "Lay a stick on each side.",
+    "Count the sides.",
+    "Sort them into 4 hoops: triangles, squares, rectangles, circles."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The sorter cards named every shape on the slide, and one line held two actions."
+ },
+ {
+  "fid": 7017,
+  "set": {
+   "visual": [
+    "Point to the green shape on the slide.",
+    "Count each side as you trace it.",
+    "Write the number.",
+    "Circle the name."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7018,
+  "set": {
+   "visual": [
+    "Point to the yellow shape on the slide.",
+    "Count each side as you trace it.",
+    "Compare the lengths of the sides."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7019,
+  "set": {
+   "concrete": [
+    "Make each shape with a band on a geoboard.",
+    "Count the sides of each one.",
+    "Find the shapes with 3 sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The geoboard loaded only A and B on top of each other, and the last line was not an action."
+ },
+ {
+  "fid": 7022,
+  "set": {
+   "visual": [
+    "Point to shape A on the slide.",
+    "Point to shape B.",
+    "Count the faces you see on B.",
+    "Circle the one you can hold."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7024,
+  "set": {
+   "concrete": [
+    "Hold a real cube and a small box.",
+    "Trace each face on paper.",
+    "Check if all the faces are squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was a statement, not an action."
+ },
+ {
+  "fid": 7026,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The sorter cards named each shape, which told the student there are 2 cubes."
+ },
+ {
+  "fid": 7028,
+  "set": {
+   "concrete": [
+    "Hold a real cube and a small box.",
+    "Trace each face on paper.",
+    "Check if all the faces are squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was a statement, not an action."
+ },
+ {
+  "fid": 7031,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The sorter cards named each shape, which told the student there are 2 pyramids."
+ },
+ {
+  "fid": 7038,
+  "set": {
+   "concrete": [
+    "Lay out paper coins: 10, 25, 1, 5 dh.",
+    "Read the number on each coin.",
+    "Pick up the coin that says 1."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7042,
+  "set": {
+   "concrete": [
+    "Lay out paper coins: 5, 50, 10 dh.",
+    "Read the number on each coin.",
+    "Pick up the coin that says 50."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7055,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": "?",
+     "total": 6,
+     "item": "counters"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": "?",
+     "total": 6,
+     "item": "counters"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both tools opened 3 plates already holding 2 counters each, which is the finished answer; they now share 6 counters onto 3 plates."
+ },
+ {
+  "fid": 7057,
+  "set": {
+   "concrete": [
+    "Put out a hoop for each red circle on the slide.",
+    "Copy the balls in each circle with counters.",
+    "Count the hoops.",
+    "Count the counters in 1 hoop."
+   ],
+   "visual": [
+    "Point to the red circles on the slide.",
+    "Count the circles.",
+    "Count the balls in 1 circle."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps said 2 hoops and 2 circles, which is the first answer box."
+ },
+ {
+  "fid": 7059,
+  "set": {
+   "concrete": [
+    "Show 1 hand: 5.",
+    "Add a hand each time: 10, 15.",
+    "Add 1 more hand.",
+    "Say the number."
+   ],
+   "visual": [
+    "Point to 5, 10, 15 on the track on the slide.",
+    "Find 5, 10, 15 on a hundred chart.",
+    "Jump 5 more.",
+    "Say the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line of each list held two actions."
+ },
+ {
+  "fid": 7063,
+  "set": {
+   "concrete": [
+    "Read each play bill.",
+    "Find the one that says 50."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7069,
+  "set": {
+   "concrete": [
+    "Put the play bills on the table.",
+    "Find the greatest bill.",
+    "Put it first.",
+    "Put the others in order."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7071,
+  "set": {
+   "concrete": [
+    "Put the play bills on the table.",
+    "Find the smallest bill.",
+    "Put it first.",
+    "Put the others in order."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7081,
+  "set": {
+   "concrete": [
+    "Put 7 cubes out.",
+    "Read the word four.",
+    "Move cubes to one side as you count.",
+    "Stop at four."
+   ],
+   "visual": [
+    "Point to the 7 cubes on the slide.",
+    "Read the word four.",
+    "Circle cubes as you count.",
+    "Stop at four."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line of each list held two actions."
+ },
+ {
+  "fid": 7086,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The cube towers 3, 1 and 2 showed the value of each word, which is the answer."
+ },
+ {
+  "fid": 7089,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide: 3 and 4 below.",
+    "Point to the empty circle on top.",
+    "Point part, part, whole."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line was a statement, not an action."
+ },
+ {
+  "fid": 7091,
+  "set": {
+   "concrete": [
+    "Put 10 red and 8 yellow counters on a part-whole mat.",
+    "Count all the counters.",
+    "Cover the 10 red counters.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines held two actions each."
+ },
+ {
+  "fid": 7093,
+  "set": {
+   "concrete": [
+    "Put 6 red and 4 yellow counters on a part-whole mat.",
+    "Push them together: 6 and 4 make 10.",
+    "Cover the 4 yellow counters.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the 6 red and 4 yellow counters on the slide.",
+    "Add: point part, part, whole: 6 + 4 = 10.",
+    "Cover the 4 yellow counters.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions, and an extra fact took the place of the asked one."
+ },
+ {
+  "fid": 7094,
+  "set": {
+   "concrete": [
+    "Put 10 red and 7 yellow counters on a part-whole mat.",
+    "Push them together: 10 and 7 make 17.",
+    "Cover the 7 yellow counters.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a part-whole model: 17, then 10 and 7.",
+    "Add: point part, part, whole: 10 + 7 = 17.",
+    "Subtract: point whole, part, part for 17 − 7."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "One line held two actions, and the subtraction steps used 17 − 10 instead of the asked 17 − 7."
+ },
+ {
+  "fid": 7095,
+  "set": {
+   "concrete": [
+    "Put 6 red and 2 yellow counters on a part-whole mat.",
+    "Count the whole.",
+    "Cover the 6 red counters.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines held two actions each."
+ },
+ {
+  "fid": 7096,
+  "set": {
+   "concrete": [
+    "Put 10 red and 7 yellow counters on a part-whole mat.",
+    "Count the whole.",
+    "Cover the 7 yellow counters.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines held two actions each."
+ },
+ {
+  "fid": 7097,
+  "set": {
+   "concrete": [
+    "Put out 9 counters.",
+    "Try to take away 13.",
+    "Take 4 away from 13 counters.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the model on the slide: 13, then 9 and 4.",
+    "Point to the whole, 13.",
+    "Check which number comes first in each of Tiny's facts."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The last visual line stated the reason in the hidden answer, and one concrete line held two actions."
+ },
+ {
+  "fid": 7098,
+  "set": {
+   "concrete": [
+    "Build cube towers of 5, 6 and 7 in a row.",
+    "Build the next tower with 1 more cube.",
+    "Count its cubes."
+   ],
+   "visual": [
+    "Point to 5, 6, 7 and the empty box on the slide.",
+    "Jump a finger on 1 box.",
+    "Say the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line of each list held two actions."
+ },
+ {
+  "fid": 7100,
+  "set": {
+   "visual": [
+    "Draw 1 circle for each number you say.",
+    "Stop at 4.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last visual line held two actions."
+ },
+ {
+  "fid": 7101,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 8
+    },
+    {
+     "k": "tenframe",
+     "count": 9
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual tool put the 9 frame first, but A shows 8 and B shows 9."
+ },
+ {
+  "fid": 7103,
+  "set": {
+   "visual": [
+    "Point to each counter on the slide.",
+    "Count as you point."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual step split the answer 7 into 5 on top and 2 below."
+ },
+ {
+  "fid": 7105,
+  "set": {
+   "concrete": [
+    "Put 7 counters on a ten frame.",
+    "Fill the top row first."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The steps said 2 go below and both tools opened a frame already holding the 7 counters to draw."
+ },
+ {
+  "fid": 7110,
+  "set": {
+   "concrete": [
+    "Put a counter on each dot: 5 and 6.",
+    "Fill one ten frame first.",
+    "Put the rest on a new ten frame.",
+    "Count all the counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7112,
+  "set": {
+   "concrete": [
+    "Put out 10 counters for the cookies.",
+    "Put them on a ten frame.",
+    "Look for an empty box."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The first line was not a full sentence and held two sentences."
+ },
+ {
+  "fid": 7113,
+  "set": {
+   "concrete": [
+    "Copy the frame on the slide with counters.",
+    "Count all the counters.",
+    "Compare with Tiny's 7."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The first step split the frame into 5 and 3, which spells out the 8 in the answer."
+ },
+ {
+  "fid": 7114,
+  "set": {
+   "concrete": [
+    "Hold a square, a triangle and a circle tile.",
+    "Count the sides as you run a finger along them.",
+    "Hold up the one with 3 sides."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7116,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      {
+       "name": "square",
+       "rotate": 45
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The visual tool printed the name Square under the turned square, which answers the question."
+ },
+ {
+  "fid": 7118,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "scalene triangle",
+      {
+       "name": "triangle",
+       "rotate": 180
+      },
+      {
+       "name": "triangle",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The second triangle on the slide has no right angle."
+ },
+ {
+  "fid": 7119,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle",
+      "rectangle",
+      "scalene triangle",
+      {
+       "name": "square",
+       "rotate": 20
+      }
+     ],
+     "show": []
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The red triangle on the slide has no right angle, so the tool label was wrong."
+ },
+ {
+  "fid": 7120,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      {
+       "name": "square",
+       "rotate": 45
+      },
+      "square",
+      "scalene triangle",
+      {
+       "name": "square",
+       "rotate": 20
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Triangle D on the slide has no right angle."
+ },
+ {
+  "fid": 7122,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "circle",
+      "circle",
+      "scalene triangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Triangle D on the slide has no right angle."
+ },
+ {
+  "fid": 7123,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "groups": [
+      "3 sides",
+      "4 sides"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "square",
+       "rotate": 20
+      },
+      "triangle",
+      {
+       "name": "rectangle",
+       "rotate": 90
+      },
+      "triangle",
+      "rectangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "picture"
+  ],
+  "why": "The sorter cards and tool labels named each shape, and D points up on the slide, not down; C stands tall."
+ },
+ {
+  "fid": 7124,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "pentagon",
+      "square",
+      "scalene triangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Triangle D on the slide has no right angle."
+ },
+ {
+  "fid": 7125,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      {
+       "name": "triangle",
+       "rotate": 180
+      },
+      "scalene triangle",
+      {
+       "name": "triangle",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The third triangle on the slide has no right angle."
+ },
+ {
+  "fid": 7132,
+  "set": {
+   "concrete": [
+    "Put out real solids that match A, B and C.",
+    "Feel the faces of each one.",
+    "Roll each one.",
+    "Find the one that is not like the others."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder",
+      "cuboid",
+      "cylinder"
+     ],
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "One line held two actions, and the tool showed 2 solids where the slide has 3."
+ },
+ {
+  "fid": 7133,
+  "set": {
+   "concrete": [
+    "Put a can, a box and a ball on a slope.",
+    "Watch which ones roll down.",
+    "Feel the curved surface on each one that rolls."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The last line told a fact instead of giving an action."
+ },
+ {
+  "fid": 7136,
+  "set": {
+   "concrete": [
+    "Put out real solids that match A, B and C.",
+    "Feel the faces of each one.",
+    "Roll each one.",
+    "Find the one that is not like the others."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cone",
+      "cone",
+      "cube"
+     ],
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "One line held two actions, and the tool showed 2 solids where the slide has 3."
+ },
+ {
+  "fid": 7138,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "groups": [
+      "flat",
+      "solid"
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The sorter cards named each shape and the visual tools split the shapes into the flat and solid groups asked for."
+ },
+ {
+  "fid": 7141,
+  "set": {
+   "concrete": [
+    "Put a ball, a number cube and a can on a slope.",
+    "Watch which ones roll down.",
+    "Feel the curved surface on each one that rolls."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The last line told a fact instead of giving an action."
+ },
+ {
+  "fid": 7144,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "ball",
+       "n": 2,
+       "color": "red"
+      },
+      {
+       "kind": "ball",
+       "n": 1,
+       "color": "blue"
+      },
+      {
+       "kind": "ball",
+       "n": 1,
+       "color": "red"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "ball",
+       "n": 2,
+       "color": "red"
+      },
+      {
+       "kind": "ball",
+       "n": 1,
+       "color": "blue"
+      },
+      {
+       "kind": "ball",
+       "n": 1,
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The blue ball is third on the slide, but the tools put it last."
+ },
+ {
+  "fid": 7146,
+  "set": {
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say its name.",
+    "Circle the one that is different."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7147,
+  "set": {
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say its name.",
+    "Circle the one that is different."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere",
+      "cube",
+      "sphere",
+      "sphere"
+     ],
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "One line held two actions, and the tool put the cube third when it is B on the slide."
+ },
+ {
+  "fid": 7150,
+  "set": {
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say its name.",
+    "Circle the one that does not match."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 7151,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table: spheres and cylinders.",
+    "Pick up each real shape.",
+    "Name it.",
+    "Put it in the hoop that matches."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say its name.",
+    "Write each letter in its hoop."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines held two actions each."
+ },
+ {
+  "fid": 7152,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table: cylinders and spheres.",
+    "Pick up each real shape.",
+    "Name it.",
+    "Put it in the hoop that matches."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say its name.",
+    "Write each letter in its hoop."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines held two actions each."
+ },
+ {
+  "fid": 7153,
+  "set": {
+   "visual": [
+    "Point to the shapes in the first circle on the slide.",
+    "Trace the faces of each one.",
+    "Do the same for the second circle.",
+    "Say what is the same in each circle."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 7155,
+  "set": {
+   "concrete": [
+    "Put 2 hoops on the table: rolls and does not roll.",
+    "Pick up each real shape.",
+    "Try to roll it.",
+    "Put it in the hoop that matches."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say its name.",
+    "Write each letter in its hoop."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines held two actions each."
+ },
+ {
+  "fid": 7160,
+  "set": {
+   "concrete": [
+    "Put a red counter on each apple.",
+    "Put a yellow counter on each ball.",
+    "Count each color.",
+    "Count them all."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 7161,
+  "set": {
+   "concrete": [
+    "Put a red cube on each car.",
+    "Put a blue cube on each ball.",
+    "Count each color.",
+    "Count all the cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "car",
+       "n": 3,
+       "color": "red"
+      },
+      {
+       "kind": "ball",
+       "n": 4,
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer",
+   "tool"
+  ],
+  "why": "The concrete list had 5 lines, and the visual dot card showed the 3, 4 and 7 the question asks for."
+ },
+ {
+  "fid": 7163,
+  "set": {
+   "concrete": [
+    "Put a red counter on each car.",
+    "Put a blue counter on each boat.",
+    "Count each color.",
+    "Count all the counters."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "car",
+       "n": 3,
+       "color": "red"
+      },
+      {
+       "kind": "boat",
+       "n": 4,
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer",
+   "tool"
+  ],
+  "why": "The concrete list had 5 lines, and the visual dot card showed the 3, 4 and 7 the question asks for."
+ },
+ {
+  "fid": 7164,
+  "set": {
+   "concrete": [
+    "Put a red counter for each ball.",
+    "Put a brown counter for each bear.",
+    "Count each color.",
+    "Count them all."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 7166,
+  "set": {
+   "concrete": [
+    "Make a line of cubes for the balloons.",
+    "Make a line of cubes for the bananas under it.",
+    "Match them one to one.",
+    "Find the line with cubes left over."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "steps",
+   "answer",
+   "tool"
+  ],
+  "why": "The concrete list had 6 lines, and the tool showed towers of 5 and 7 side by side, which shows the group with more."
+ },
+ {
+  "fid": 7167,
+  "set": {
+   "concrete": [
+    "Put 1 red counter on a ten frame for each cookie.",
+    "Put 1 yellow counter for each star.",
+    "Start a new ten frame when one is full.",
+    "Count all the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 0,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 0,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer",
+   "tool"
+  ],
+  "why": "One line held two actions, and both tools opened two frames already holding the 7 and 5 counters, which shows the total."
+ },
+ {
+  "fid": 7170,
+  "set": {
+   "concrete": [
+    "Put a green cube for each frog.",
+    "Put an orange cube for each cat.",
+    "Count each color.",
+    "Count all the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 7172,
+  "set": {
+   "visual": [
+    "Point to each picture on the slide.",
+    "Say what each one is.",
+    "Point to the 2 that match."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual step named the apple, the star and the apple, which tells which 2 match."
+ },
+ {
+  "fid": 7173,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "cube",
+       "n": 2,
+       "color": "blue"
+      },
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "red"
+      },
+      {
+       "kind": "cube",
+       "n": 1,
+       "color": "blue"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "car",
+       "n": 2,
+       "color": "blue"
+      },
+      {
+       "kind": "car",
+       "n": 1,
+       "color": "red"
+      },
+      {
+       "kind": "car",
+       "n": 1,
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The red car is third on the slide, but the tools put it last."
+ },
+ {
+  "fid": 7179,
+  "set": {
+   "concrete": [
+    "Put 3 red cubes and 4 green cubes, mixed.",
+    "Let red stand for apples and green for pears.",
+    "Make 2 groups."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The second line was two sentences of telling, not an action."
+ },
+ {
+  "fid": 7191,
+  "set": {
+   "concrete": [
+    "Make 17: a full ten frame and 7 counters in a second frame.",
+    "Take 4 counters from the frame with 7.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 7192,
+  "set": {
+   "concrete": [
+    "Make 15: a full ten frame and 5 counters in a second frame.",
+    "Take 2 counters from the frame with 5.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 7193,
+  "set": {
+   "concrete": [
+    "Make 18: a full ten frame and 8 counters in a second frame.",
+    "Take 1 counter from the frame with 8.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 7194,
+  "set": {
+   "concrete": [
+    "Make 16: a full ten frame and 6 counters in a second frame.",
+    "Take 3 counters from the frame with 6.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 7195,
+  "set": {
+   "concrete": [
+    "Make 19: a full ten frame and 9 counters in a second frame.",
+    "Take 5 counters from the frame with 9.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 7196,
+  "set": {
+   "concrete": [
+    "Make 18: a full ten frame and 8 counters in a second frame.",
+    "Take 7 counters from the frame with 8.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 7197,
+  "set": {
+   "concrete": [
+    "Make 17: a full ten frame and 7 counters in a second frame.",
+    "Take 3 counters from the frame with 7.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 7198,
+  "set": {
+   "concrete": [
+    "Make 13: a full ten frame and 3 counters in a second frame.",
+    "Take 3 counters from the frame with 3.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 7199,
+  "set": {
+   "concrete": [
+    "Make 18: a full ten frame and 8 counters in a second frame.",
+    "Take 2 counters from the frame with 8.",
+    "Count the counters left in that frame.",
+    "Count all the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ }
+]

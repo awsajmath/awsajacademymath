@@ -20,7 +20,8 @@ Left: 15, 16, 17, 20 to 37 (21 batches).
 | Batch | State |
 |---|---|
 | 15, 16, 17, 20-26 | done 14 Dec (Opus xhigh, prompt FINAL_PROMPT_HTML.md: slide HTML in place of PNGs, no renderer here). Changed: 15: 67, 16: 76, 17: 107, 20: 99, 21: 67, 22: 79, 23: 87, 24: 62, 25: 82, 26: 38 (764 of 2,000). Kinds: steps 505, answer 220, tool 127, picture 48, wording 48, math 9. Script checks pass. |
-| 27-37 | to do |
+| 27-36 | done 14 Dec, same way. Changed: 27: 78, 28: 84, 29: 65, 30: 71, 31: 104, 32: 68, 33: 69, 34: 116, 35: 82, 36: 105 (842 of 2,000). Kinds: steps 518, answer 240, tool 212, wording 66, picture 34, math 19. Script checks pass (base10 cols and gridmap char are keys the tool code reads). |
+| 37 | to do |
 
 ## Then
 1. merge_final.py (all 38 + 5 sample-3 fixes), rebuild.sh, checks

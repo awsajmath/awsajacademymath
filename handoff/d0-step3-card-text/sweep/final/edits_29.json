@@ -1,0 +1,1215 @@
+[
+ {
+  "fid": 5802,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1
+     ],
+     "coins": [
+      25,
+      25,
+      25,
+      25
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The step lays the coins next to a QR 1 bill but the tool had no bill."
+ },
+ {
+  "fid": 5803,
+  "set": {
+   "visual": [
+    "Draw an O t h chart.",
+    "Make 1 tenth for each 10 hundredths.",
+    "Draw dots for the tenths and the hundredths.",
+    "Write the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps and the chart put 4 tenths and 5 hundredths, which spells out 0.45; leave the regrouping to the student."
+ },
+ {
+  "fid": 5805,
+  "set": {
+   "visual": [
+    "Count the bills.",
+    "Count the coins from the biggest coin.",
+    "Write the riyals before the point.",
+    "Write the dirhams after the point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 5808,
+  "set": {
+   "concrete": [
+    "Lay a QR 5 bill and 3 coins of 25 dh.",
+    "Count the money.",
+    "Add a 50 dh coin.",
+    "Count the money again."
+   ],
+   "visual": [
+    "Draw the QR 5 bill and the 3 coins of 25 dh.",
+    "Count on in 25s from QR 5.",
+    "Draw the 50 dh coin.",
+    "Count on 50 dh more."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists had 5 lines."
+ },
+ {
+  "fid": 5816,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "calendar",
+     "month": "February",
+     "start": "Sunday",
+     "days": 28,
+     "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "calendar",
+     "month": "February",
+     "start": "Sunday",
+     "days": 28,
+     "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "From 1 to 7 reads 6 days between, not the 7 days of a week; highlight the 7 days instead."
+ },
+ {
+  "fid": 5818,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 35,
+     "step": 7,
+     "labels": [
+      0,
+      7,
+      14,
+      21,
+      28
+     ],
+     "marks": [
+      {
+       "at": 35,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       0,
+       7,
+       "+7"
+      ],
+      [
+       7,
+       14,
+       "+7"
+      ],
+      [
+       14,
+       21,
+       "+7"
+      ],
+      [
+       21,
+       28,
+       "+7"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The fifth jump landed on 35, the answer; stop one jump short."
+ },
+ {
+  "fid": 5819,
+  "set": {
+   "concrete": [
+    "Make a fist.",
+    "Say the months on the knuckles and gaps.",
+    "Find March and November on your fist.",
+    "Knuckle months have 31 days and gap months have 30."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 5821,
+  "set": {
+   "concrete": [
+    "Lay out 2 week strips.",
+    "Count the days in 7s.",
+    "Do it again with 4 strips.",
+    "Do it again with 6 strips."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 6 lines."
+ },
+ {
+  "fid": 5822,
+  "set": {
+   "concrete": [
+    "Put a counter on 2020 on a printed number line.",
+    "Jump the counter 4 years at a time.",
+    "Check if it lands on 2032.",
+    "Count the jumps."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 2020,
+     "to": 2032,
+     "step": 1,
+     "labels": "ends"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 2020 to 2032.",
+    "Draw jumps of 4 from 2020.",
+    "Check if a jump lands on 2032.",
+    "Count the jumps."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 2020,
+     "to": 2032,
+     "step": 1,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Jumping 4 at a time to 2032 and ticks every 4 years showed that 2032 is a leap year."
+ },
+ {
+  "fid": 5823,
+  "set": {
+   "concrete": [
+    "Lay out 6 week strips.",
+    "Count the days in 7s.",
+    "Circle groups of 12 on a strip of 60 month squares.",
+    "Count the groups."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5824,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 2016,
+     "to": 2040,
+     "step": 1,
+     "labels": "ends"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 2016,
+     "to": 2040,
+     "step": 1,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Ticks every 4 years from 2016 landed on 2040 and showed the answer Yes."
+ },
+ {
+  "fid": 5827,
+  "set": {
+   "concrete": [
+    "Lay out month cards with their days.",
+    "Add the days of 2 months next to each other.",
+    "Do it again with other pairs.",
+    "Compare each total with 61."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 5829,
+  "set": {
+   "visual": [
+    "Point to 1, 2, 3 on the track.",
+    "Put a finger on 3.",
+    "Move 1 box forward.",
+    "Say the number for the empty box."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use forward, not on, for moving along the track."
+ },
+ {
+  "fid": 5839,
+  "set": {
+   "concrete": [
+    "Build a tower of 6 cubes.",
+    "Lift 1 cube off.",
+    "Count what is left.",
+    "Do it again with a tower of 2 cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 6 lines."
+ },
+ {
+  "fid": 5842,
+  "set": {
+   "concrete": [
+    "Build a tower of 10 cubes.",
+    "Lift 1 cube off.",
+    "Count the cubes.",
+    "Lift 1 off again for each empty box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 5847,
+  "set": {
+   "visual": [
+    "Point to the 7 counters on the slide.",
+    "Draw 1 more counter.",
+    "Count on from 7."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5850,
+  "set": {
+   "visual": [
+    "Point to the 6 counters on the slide.",
+    "Draw 1 more counter.",
+    "Count on from 6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5853,
+  "set": {
+   "visual": [
+    "Point to the 3 counters on the slide.",
+    "Draw 1 more counter.",
+    "Count on from 3."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5870,
+  "set": {
+   "concrete": [
+    "Put a counter on 14 on a desk number track.",
+    "Slide it 1 box right for 1 more.",
+    "Slide it back to 14.",
+    "Slide it 1 box left for 1 less."
+   ],
+   "visual": [
+    "Point to the circled 14 on the track.",
+    "Move a finger 1 box to the right for 1 more.",
+    "Go back to 14.",
+    "Move 1 box to the left for 1 less."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists had 6 lines."
+ },
+ {
+  "fid": 5871,
+  "set": {
+   "concrete": [
+    "Build 45: 4 ten sticks and 5 cubes.",
+    "Take 1 cube away for 1 less.",
+    "Put the cube back.",
+    "Add 1 more cube for 1 more."
+   ],
+   "visual": [
+    "Put a finger on 45 on the number track.",
+    "Move 1 box left for 1 less.",
+    "Go back to 45.",
+    "Move 1 box right for 1 more."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 7 lines, and moving right after moving left landed back on 45."
+ },
+ {
+  "fid": 5872,
+  "set": {
+   "concrete": [
+    "Build 38: 3 ten sticks and 8 cubes.",
+    "Take 1 cube away for 1 less.",
+    "Put the cube back.",
+    "Add 1 more cube for 1 more."
+   ],
+   "visual": [
+    "Point to the 3 yellow rods and the 8 red cubes.",
+    "Cover 1 red cube with a finger.",
+    "Count what is left.",
+    "Count on 1 from 38."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step lists had 6 and 5 lines."
+ },
+ {
+  "fid": 5873,
+  "set": {
+   "concrete": [
+    "Put a counter on 24 on a desk number track.",
+    "Step it 1 box left.",
+    "Put the counter on 27.",
+    "Step it 1 box right."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 6 lines."
+ },
+ {
+  "fid": 5875,
+  "set": {
+   "concrete": [
+    "Build 29, 30 and 31 with ten sticks and cubes.",
+    "Put away the number that does not have 3 tens.",
+    "Add 1 cube to each number left.",
+    "Count the ones in each."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines, and adding 1 to 29 left 10 loose cubes to count as ones."
+ },
+ {
+  "fid": 5876,
+  "set": {
+   "concrete": [
+    "Build 36 with ten sticks and cubes.",
+    "Add 1 cube.",
+    "Build 41 with ten sticks and cubes.",
+    "Take 1 cube away."
+   ],
+   "visual": [
+    "Put a finger on 36 on a number track.",
+    "Step 1 box right.",
+    "Put a finger on 41.",
+    "Step 1 box left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step lists had 6 and 5 lines."
+ },
+ {
+  "fid": 5883,
+  "set": {
+   "concrete": [
+    "Make 17 with cubes: a tower of 10 and 7 more.",
+    "Add 1 cube.",
+    "Make 20 with cubes: 2 towers of 10.",
+    "Take 1 cube away."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 6 lines."
+ },
+ {
+  "fid": 5890,
+  "set": {
+   "concrete": [
+    "Make 13 with cubes: a tower of 10 and 3 more.",
+    "Take 1 cube away.",
+    "Make 12 with cubes: a tower of 10 and 2 more.",
+    "Add 1 cube."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 6 lines."
+ },
+ {
+  "fid": 5891,
+  "set": {
+   "visual": [
+    "Pick a number on the track on the slide.",
+    "Find the number 1 box to its right.",
+    "Find the number 1 box to its left.",
+    "Write the right number first and the left number second."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Step list had 5 lines, and the tool marked 11, which picks a number the student should choose."
+ },
+ {
+  "fid": 5892,
+  "set": {
+   "concrete": [
+    "Build 15: 1 ten rod and 5 cubes.",
+    "Take 1 cube away for 1 less.",
+    "Put the cube back.",
+    "Add 1 more cube for 1 more."
+   ],
+   "visual": [
+    "Point to the 1 yellow ten and the 5 red ones: 15.",
+    "Cover 1 red one.",
+    "Count what is left.",
+    "Count on 1 from 15."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists had 6 lines."
+ },
+ {
+  "fid": 5896,
+  "set": {
+   "visual": [
+    "Draw 1 bag in the hoop for 10 points.",
+    "Keep drawing bags as you count in tens.",
+    "Stop at 50.",
+    "Count the bags."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 10,
+     "total": 50,
+     "answer": 5,
+     "item": "points"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One line had two actions, and the tool called the 50 counters bean bags when they are points."
+ },
+ {
+  "fid": 5898,
+  "set": {
+   "visual": [
+    "Point to the full ten frames on the slide.",
+    "Count in tens as you point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5900,
+  "set": {
+   "visual": [
+    "Point to the full ten frames on the slide.",
+    "Count in tens as you point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5901,
+  "set": {
+   "visual": [
+    "Point to the rods on the slide.",
+    "Count in tens as you point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5902,
+  "set": {
+   "visual": [
+    "Point to the 3 bundles on the slide.",
+    "Count in tens as you point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5903,
+  "set": {
+   "visual": [
+    "Point to the full ten frames on the slide.",
+    "Point to each frame and count the tens."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5912,
+  "set": {
+   "visual": [
+    "Point to the 3 signs on the slide.",
+    "Act out take away: pull 1 hand away.",
+    "Find the sign that means take away."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5921,
+  "set": {
+   "visual": [
+    "Draw 4 dots.",
+    "Cross out 1 dot.",
+    "Count the dots left.",
+    "Compare your number with Tiny's 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5927,
+  "set": {
+   "concrete": [
+    "Put a counter on 5 on your desk number line.",
+    "Say 5 without moving.",
+    "Say each number as you jump 4 times.",
+    "Compare your numbers with what Mo and Ron say."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5941,
+  "set": {
+   "concrete": [
+    "Put counters on 3 plates to match the slide.",
+    "Count the counters on each plate.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to the 3 groups on the slide.",
+    "Count the candies in each group.",
+    "Count all the candies."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Writing a 2 for each group with + between them wrote the asked number sentence 2 + 2 + 2."
+ },
+ {
+  "fid": 5942,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "mode": "fair",
+     "total": 9,
+     "groups": 4,
+     "start": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "item": "candy"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "mode": "fair",
+     "total": 9,
+     "groups": 4,
+     "start": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "item": "candy"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Without fair mode the tool ignores start and puts all 9 candies in a pile, not 2, 3, 2, 2 on the plates as the slide shows."
+ },
+ {
+  "fid": 5943,
+  "set": {
+   "visual": [
+    "Point to the 4 groups on the slide.",
+    "Point to the 2 in each group.",
+    "Count in 2s as you point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5944,
+  "set": {
+   "visual": [
+    "Point to the 2 groups on the slide.",
+    "Point to the 5 in each group.",
+    "Count in 5s as you point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5945,
+  "set": {
+   "visual": [
+    "Point to the groups on the slide.",
+    "Count the groups.",
+    "Count the candies in 1 group."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5946,
+  "set": {
+   "visual": [
+    "Point to the 4 groups of 10 on the slide.",
+    "Count in 10s as you point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5947,
+  "set": {
+   "concrete": [
+    "Put counters on 3 plates to match the slide.",
+    "Count the counters on each plate.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to the 3 groups on the slide.",
+    "Count the stars in each group.",
+    "Count all the stars."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Writing a 5 for each plate with + between them wrote the asked number sentence, and one line had two actions."
+ },
+ {
+  "fid": 5948,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "mode": "fair",
+     "total": 6,
+     "groups": 3,
+     "start": [
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "k": "sharemat",
+     "mode": "fair",
+     "total": 6,
+     "groups": 3,
+     "start": [
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "k": "sharemat",
+     "mode": "fair",
+     "total": 8,
+     "groups": 2,
+     "start": [
+      4,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the plates in A, B and C on the slide.",
+    "Count each plate.",
+    "Write the number under each plate.",
+    "Circle the pictures where all the numbers match."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Without fair mode the tools ignored start and piled every counter off the plates; one visual line had two actions."
+ },
+ {
+  "fid": 5949,
+  "set": {
+   "visual": [
+    "Count the 2 rods in 10s.",
+    "Count the 4 groups of 5 in 5s.",
+    "Compare the 2 totals."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 5951,
+  "set": {
+   "visual": [
+    "Point to the 4 hands on the slide.",
+    "Count in 5s as you point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5954,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Point to the full ten frame and 5 on the slide.",
+    "Count on from 10."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The steps use a second frame, and one line had two actions."
+ },
+ {
+  "fid": 5955,
+  "set": {
+   "concrete": [
+    "Put a ten rod and 2 cubes together for 12.",
+    "Put 7 cubes next to them.",
+    "Count the rod and all the cubes.",
+    "Do it again with the rod next to the 7 cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5957,
+  "set": {
+   "visual": [
+    "Point to the full ten frame on the slide.",
+    "Point to the 3 red and 5 yellow counters: 8.",
+    "Add the ten and write the total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5959,
+  "set": {
+   "visual": [
+    "Point to the parts 11 and 6 on the slide.",
+    "Point to the empty whole at the top.",
+    "Count on 6 from 11.",
+    "Write the number in the whole."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5962,
+  "set": {
+   "concrete": [
+    "Build 13 on two ten frames.",
+    "Add 6 yellow counters.",
+    "3 and 6 make 9.",
+    "Add the ten."
+   ],
+   "visual": [
+    "Draw a full ten frame.",
+    "Draw 3 dots and 6 dots next to it.",
+    "Count the dots.",
+    "Add the ten."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last lines had two actions."
+ },
+ {
+  "fid": 5963,
+  "set": {
+   "visual": [
+    "Draw a ten, 2 dots and 4 dots.",
+    "Count the dots.",
+    "Add the ten.",
+    "Compare your total with 15."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5964,
+  "set": {
+   "visual": [
+    "Draw the model: 19 at the top, 5 in a part.",
+    "Draw a ten and 9 ones.",
+    "Cross out 5 ones.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5966,
+  "set": {
+   "visual": [
+    "Draw the model: 18 at the top, 3 in a part.",
+    "Draw a ten and 8 ones.",
+    "Cross out 3 ones.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5975,
+  "set": {
+   "concrete": [
+    "Use 5 counters.",
+    "Put counters on for +.",
+    "Take counters off for −.",
+    "Count the counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The list had 5 lines."
+ },
+ {
+  "fid": 5977,
+  "set": {
+   "concrete": [
+    "Use 5 counters for each fact.",
+    "Put counters on for +.",
+    "Take counters off for −.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Draw a number line 0 to 5.",
+    "Circle the first number.",
+    "Jump forward for + and back for −.",
+    "Write where you land."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines and a visual line had two actions."
+ },
+ {
+  "fid": 5981,
+  "set": {
+   "visual": [
+    "Point to the track 6, 7, ___ on the slide.",
+    "Jump 1 box forward.",
+    "Write the number you land on."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses US wording forward."
+ },
+ {
+  "fid": 5984,
+  "set": {
+   "visual": [
+    "Point to the 2 frogs, then the 4 more frogs.",
+    "Count on from 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Removed the second action Or draw dots."
+ },
+ {
+  "fid": 5985,
+  "set": {
+   "concrete": [
+    "Put 5 counters for the children on the bus.",
+    "Add 2 more.",
+    "Count on from 5."
+   ],
+   "visual": [
+    "Point to the 5 children, then the 2 more.",
+    "Count on from 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions."
+ },
+ {
+  "fid": 5986,
+  "set": {
+   "visual": [
+    "Point to the 6 red counters on the slide.",
+    "Point to the 1 yellow counter. It is 1 more.",
+    "Count on from 6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5990,
+  "set": {
+   "concrete": [
+    "Put 6 red counters on a ten frame.",
+    "Add 2 yellow counters.",
+    "Count on from 6."
+   ],
+   "visual": [
+    "Point to the 6 red counters on the slide.",
+    "Point to the 2 yellow counters.",
+    "Count on from 6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions."
+ },
+ {
+  "fid": 5992,
+  "set": {
+   "concrete": [
+    "Put 3 counters on a ten frame.",
+    "Add counters one at a time until there are 8.",
+    "Count the new counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 5996,
+  "set": {
+   "concrete": [
+    "Put 7 cubes in the whole circle.",
+    "Move 5 cubes into one part.",
+    "Move the rest of the cubes into the other part.",
+    "Count them."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Cubes left could be read as a direction."
+ },
+ {
+  "fid": 5999,
+  "set": {
+   "visual": [
+    "Point to each group of balls on the slide.",
+    "Count all."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Removed the second action Or draw dots."
+ }
+]

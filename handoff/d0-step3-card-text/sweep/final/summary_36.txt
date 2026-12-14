@@ -1,0 +1,4 @@
+Chunk 36
+Items checked: 200
+Items changed: 105
+Kinds: steps 53, tool 36, answer 29, wording 16, picture 1, math 0

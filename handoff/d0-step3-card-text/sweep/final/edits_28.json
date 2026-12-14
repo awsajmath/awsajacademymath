@@ -1,0 +1,1800 @@
+[
+ {
+  "fid": 5602,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your desk number line, 0 to 1 in tenths.",
+    "Move it 1 jump at a time as you count 0.1, 0.2, 0.3.",
+    "Stop when you say 0.7.",
+    "Do it again for 0.2."
+   ],
+   "visual": [
+    "Point to 0, 0.5 and 1 on the slide line.",
+    "Count the marks from 0 in tenths: 0.1, 0.2, 0.3.",
+    "Draw an arrow when you say 0.7.",
+    "Draw an arrow when you say 0.2."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Counting 7 and 2 jumps put the counters on the hidden 7th and 2nd marks, and a visual line had two actions."
+ },
+ {
+  "fid": 5603,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade the same parts as the slide bar.",
+    "Count the shaded tenths.",
+    "Write the number with a point."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the shaded parts.",
+    "Draw an O t chart.",
+    "Write the digits for the shaded part in the chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The chart tool loaded 0.5, the answer, as counters, and two lines had two actions."
+ },
+ {
+  "fid": 5604,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The chart tool loaded 0.2, the answer, as counters."
+ },
+ {
+  "fid": 5605,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade one part for each counter on the slide.",
+    "Count the shaded tenths.",
+    "Write the number with a point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line had two actions."
+ },
+ {
+  "fid": 5607,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade 7 parts.",
+    "Count the shaded tenths.",
+    "Write the shaded part as a fraction and with a point."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "A concrete line was a statement, and the chart tool loaded 0.7, the answer, as counters."
+ },
+ {
+  "fid": 5609,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Shade 3 parts.",
+    "Count the shaded tenths.",
+    "Find the card that shows 3 tenths with a point."
+   ],
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 3,
+     "grid": 10,
+     "show": "hidden"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The grid showed the decimal 0.3 at once, the chart loaded 0.3 as counters, and a line was a statement."
+ },
+ {
+  "fid": 5610,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "grid": 10,
+     "shaded": 5,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The visual grid showed the decimal 0.5 at once, one of the answers to circle."
+ },
+ {
+  "fid": 5612,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual steps draw an O t chart but the tool opened a decimal grid that read the answer 1."
+ },
+ {
+  "fid": 5618,
+  "set": {
+   "concrete": [
+    "Take the printed tenths strip.",
+    "Count the parts on the strip.",
+    "Read the top number of the fraction.",
+    "Color that many parts."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the parts.",
+    "Read the top number of the fraction.",
+    "Color that many parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Color any 3 parts stated the hidden answer; the student now reads the top number and colors that many."
+ },
+ {
+  "fid": 5619,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 1 with 10 jumps.",
+    "Write the tenths under each mark.",
+    "Find the tenths for each empty box."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw the line named a line the slide does not show."
+ },
+ {
+  "fid": 5620,
+  "set": {
+   "concrete": [
+    "Put out 10 counters for Kim's pencils.",
+    "Take away 4 for Sam.",
+    "Take away 1 for Eva.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two sentences, one a statement."
+ },
+ {
+  "fid": 5625,
+  "set": {
+   "concrete": [
+    "Put a counter on 8 tenths on your desk number line.",
+    "Move it 1 tenth to 9 tenths.",
+    "Move it 1 more tenth.",
+    "Read where it lands."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list was 5 lines."
+ },
+ {
+  "fid": 5626,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 1 with 10 jumps.",
+    "Write 0 and 1 at the ends.",
+    "Label the marks 0.1, 0.2, 0.3 up to 0.8.",
+    "Write the number at the next mark."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The visual drew a line the slide does not show, had a two-sentence line and never reached the next number."
+ },
+ {
+  "fid": 5628,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The chart tool loaded 0.3, the answer, as counters."
+ },
+ {
+  "fid": 5629,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      0,
+      0.1,
+      0.3,
+      0.4,
+      0.6,
+      0.7,
+      0.8,
+      1
+     ],
+     "marks": [
+      {
+       "at": 0.2,
+       "show": "?"
+      },
+      {
+       "at": 0.5,
+       "show": "?"
+      },
+      {
+       "at": 0.9,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      0,
+      0.1,
+      0.3,
+      0.4,
+      0.6,
+      0.7,
+      0.8,
+      1
+     ],
+     "marks": [
+      {
+       "at": 0.2,
+       "show": "?"
+      },
+      {
+       "at": 0.5,
+       "show": "?"
+      },
+      {
+       "at": 0.9,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 0 and 1 at the ends.",
+    "Count the 10 equal jumps of 0.1.",
+    "Write the number in each empty box."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The tools showed only 0 and 1 while the slide labels most marks, and a visual line had two sentences."
+ },
+ {
+  "fid": 5630,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 0.5.",
+    "Count on in tenths from 0.5 to the red arrow.",
+    "Write the number at the arrow."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two sentences and gave the jump count."
+ },
+ {
+  "fid": 5633,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 1,
+     "to": 2,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      1,
+      1.1,
+      1.2,
+      1.6,
+      1.7,
+      1.8,
+      1.9,
+      2
+     ],
+     "marks": [
+      {
+       "at": 1.3,
+       "show": "?"
+      },
+      {
+       "at": 1.4,
+       "show": "?"
+      },
+      {
+       "at": 1.5,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 1,
+     "to": 2,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      1,
+      1.1,
+      1.2,
+      1.6,
+      1.7,
+      1.8,
+      1.9,
+      2
+     ],
+     "marks": [
+      {
+       "at": 1.3,
+       "show": "?"
+      },
+      {
+       "at": 1.4,
+       "show": "?"
+      },
+      {
+       "at": 1.5,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 1 and 2 at the ends.",
+    "Count the 10 equal jumps of 0.1.",
+    "Write the number in each empty box."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The tools showed only 1 and 2 while the slide labels most marks, and a visual line had two sentences."
+ },
+ {
+  "fid": 5634,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 6,
+     "to": 7,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      6,
+      6.1,
+      6.2,
+      6.3,
+      6.5,
+      6.6,
+      6.7,
+      6.9,
+      7
+     ],
+     "marks": [
+      {
+       "at": 6.4,
+       "show": "?"
+      },
+      {
+       "at": 6.8,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 6,
+     "to": 7,
+     "step": 0.1,
+     "decimals": 1,
+     "labels": [
+      6,
+      6.1,
+      6.2,
+      6.3,
+      6.5,
+      6.6,
+      6.7,
+      6.9,
+      7
+     ],
+     "marks": [
+      {
+       "at": 6.4,
+       "show": "?"
+      },
+      {
+       "at": 6.8,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 6 and 7 at the ends.",
+    "Count the 10 equal jumps of 0.1.",
+    "Write the number in each empty box."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The tools showed only 6 and 7 while the slide labels most marks, and a visual line had two sentences."
+ },
+ {
+  "fid": 5635,
+  "set": {
+   "visual": [
+    "Draw a number line from 1 to 4.",
+    "Mark 2 and 3.",
+    "Circle the numbers between them."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Draw the line named a line the slide does not show."
+ },
+ {
+  "fid": 5636,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 1 and 2 at the ends.",
+    "Count the 10 equal jumps of 0.1.",
+    "Count on in tenths from 1 to 1.6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two sentences and the list never reached 1.6."
+ },
+ {
+  "fid": 5637,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to 0 and 1 at the ends.",
+    "Count the 10 equal jumps of 0.1.",
+    "Mark and label A, B and C."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two sentences and the list never reached the points."
+ },
+ {
+  "fid": 5639,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The chart tool loaded 0.7, the answer, as counters."
+ },
+ {
+  "fid": 5640,
+  "set": {
+   "visual": [
+    "Draw a chart with H, T, O and t columns.",
+    "Draw 10 dots in the ones column.",
+    "Circle the 10 dots.",
+    "Find the column they move to."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The visual drew dots in a ones column with no chart drawn first."
+ },
+ {
+  "fid": 5641,
+  "set": {
+   "concrete": [
+    "Build 42 with base 10.",
+    "Point to the pieces for the 4.",
+    "Count them in 10s."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Build 42 with 4 ten rods told students the 4 is 4 tens, the hidden answer."
+ },
+ {
+  "fid": 5643,
+  "set": {
+   "concrete": [
+    "Put counters in an O t chart to match the digits.",
+    "Write the count under each column.",
+    "Put the point after the ones.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Put 3 one counters and 4 tenth counters gave the asked 3 ones and 4 tenths, and a line had two actions."
+ },
+ {
+  "fid": 5644,
+  "set": {
+   "concrete": [
+    "Copy the slide counters into an O t chart.",
+    "Write the count under each column.",
+    "Put the point after the ones.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Put 1 one counter and 4 tenth counters gave the asked 1 one and 4 tenths, and a line had two actions."
+ },
+ {
+  "fid": 5645,
+  "set": {
+   "concrete": [
+    "Put 6 one counters and 3 tenth counters in an O t chart.",
+    "Write the count under each column.",
+    "Put the point after the ones.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw an O t chart.",
+    "Draw 6 dots in the ones and 3 dots in the tenths.",
+    "Write the digits under the dots.",
+    "Circle the number that matches."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A concrete line had two actions, and the visual named a chart the slide does not show and ended on a statement."
+ },
+ {
+  "fid": 5646,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "5.3",
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": "3.5",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "5.3",
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": "3.5",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The steps compare 5.3 and 3.5 but each tool loaded only one of the charts."
+ },
+ {
+  "fid": 5647,
+  "set": {
+   "concrete": [
+    "Copy the slide counters into an O t chart.",
+    "Write the count under each column.",
+    "Put the point after the ones.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Put 3 ones counters and 5 tenths counters said the answer 3.5 digit by digit, and a line had two actions."
+ },
+ {
+  "fid": 5649,
+  "set": {
+   "concrete": [
+    "Put counters in an O t chart to match the digits.",
+    "Write the count under each column.",
+    "Put the point after the ones.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw dots for each digit in its column.",
+    "Count the dots in each column.",
+    "Write the ones digit, then a point, then the tenths digit."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The steps said 5 ones and 2 tenths, the answer digit by digit, and lines had two actions or were statements."
+ },
+ {
+  "fid": 5650,
+  "set": {
+   "concrete": [
+    "Read 3.2 aloud.",
+    "Find the digit in the ones.",
+    "Put that many one counters in an O t chart.",
+    "Do the same for the tenths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list was 5 lines."
+ },
+ {
+  "fid": 5651,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "4.5",
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": "3.6",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "4.5",
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t"
+     ]
+    },
+    {
+     "k": "pvchart",
+     "digits": "3.6",
+     "cols": [
+      "O",
+      "t"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The steps build each of the 3 sentences but the tools loaded only 4.5."
+ },
+ {
+  "fid": 5653,
+  "set": {
+   "visual": [
+    "Draw 2.4 in an O t chart.",
+    "Circle the cards that match the chart."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The visual named a chart the slide does not show."
+ },
+ {
+  "fid": 5657,
+  "set": {
+   "concrete": [
+    "Make 2 groups of 3 counters: 6.",
+    "Make the same again beside it: 2 groups of 6.",
+    "Make it a third time: 2 groups of 9.",
+    "Count the counters each time."
+   ],
+   "visual_tool": [
+    {
+     "k": "countingstick",
+     "step": 3,
+     "hide": true
+    },
+    {
+     "k": "countingstick",
+     "step": 6,
+     "hide": true
+    },
+    {
+     "k": "countingstick",
+     "step": 9,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete list was 5 lines, and the visual steps draw stacked 3s, 6s and 9s tracks but the tool opened a 2 by 3 array."
+ },
+ {
+  "fid": 5658,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 3.",
+    "Add a stick of 3 to each: 7 sticks of 6.",
+    "Make 3 cube sticks of 9.",
+    "Count the cubes in each set."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 7,
+     "each": 6,
+     "total": "?",
+     "answer": 42
+    },
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 9,
+     "total": "?",
+     "answer": 27
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete list was 5 lines, and the tool loaded only 7 groups of 6 while the steps also build 3 sticks of 9."
+ },
+ {
+  "fid": 5659,
+  "set": {
+   "concrete": [
+    "Make 10 cube sticks of 3: 30.",
+    "Add a stick of 3 to each: 10 sticks of 6.",
+    "Add another stick of 3 to each: 10 sticks of 9.",
+    "Count the cubes each time."
+   ],
+   "visual_tool": [
+    {
+     "k": "countingstick",
+     "step": 3,
+     "hide": true
+    },
+    {
+     "k": "countingstick",
+     "step": 6,
+     "hide": true
+    },
+    {
+     "k": "countingstick",
+     "step": 9,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete list was 5 lines, and the visual steps draw stacked 3s, 6s and 9s tracks but the tool opened a 10 by 3 array."
+ },
+ {
+  "fid": 5660,
+  "set": {
+   "concrete": [
+    "Take a printed array of 36 dots in rows of 6.",
+    "Point to each row of 6.",
+    "Count the rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": "?",
+     "cols": 6,
+     "total": 36,
+     "showTotal": true
+    }
+   ],
+   "visual": [
+    "Use a multiplication chart.",
+    "Go down the 6s column to 36.",
+    "Read the row number."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps",
+   "picture"
+  ],
+  "why": "The array header showed 6 x 6 = 36, the answer 6 rows, a line was a statement, and the visual named a chart the slide does not show."
+ },
+ {
+  "fid": 5662,
+  "set": {
+   "concrete": [
+    "Count the dots in a printed array of 6 rows of 6.",
+    "Count the dots in a printed array of 4 rows of 9.",
+    "Make 27 with cube sticks of 3.",
+    "Make 27 with cube sticks of 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 6
+    },
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 9
+    }
+   ],
+   "visual": [
+    "Use a multiplication chart for each line."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "The concrete list was 6 lines, the tool loaded only one of the arrays, and the visual named a chart the slide does not show."
+ },
+ {
+  "fid": 5663,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 6 for the boxes of muffins.",
+    "Count in 6s.",
+    "Break off 12 cubes.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two sentences, one a statement."
+ },
+ {
+  "fid": 5664,
+  "set": {
+   "concrete": [
+    "Make 9 cube sticks of 3: 27.",
+    "Add a stick of 3 to each: 9 sticks of 6.",
+    "Add another stick of 3 to each: 9 sticks of 9.",
+    "Count the cubes each time."
+   ],
+   "visual_tool": [
+    {
+     "k": "countingstick",
+     "step": 3,
+     "hide": true
+    },
+    {
+     "k": "countingstick",
+     "step": 6,
+     "hide": true
+    },
+    {
+     "k": "countingstick",
+     "step": 9,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete list was 5 lines, and the visual steps draw stacked 3s, 6s and 9s tracks but the tool opened a 9 by 3 array."
+ },
+ {
+  "fid": 5665,
+  "set": {
+   "concrete": [
+    "Make groups of 6 from 18 counters.",
+    "Count the groups.",
+    "Take a printed array of 72 dots in rows of 9.",
+    "Count the rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 18,
+     "each": 6,
+     "mode": "group",
+     "answer": 3
+    },
+    {
+     "k": "array",
+     "rows": "?",
+     "cols": 9,
+     "total": 72,
+     "showTotal": true
+    }
+   ],
+   "visual": [
+    "Use a multiplication chart.",
+    "Go down the 6s column to 18.",
+    "Go down the 9s column to 72.",
+    "Read the row number each time."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "The concrete list was 5 lines, the array header showed 8 x 9 = 72 with the answer 8, and the visual named an unclear chart."
+ },
+ {
+  "fid": 5667,
+  "set": {
+   "concrete": [
+    "Lay rods of 10 in a row, one at a time.",
+    "Count in 10s as you lay each one.",
+    "Stop at 100.",
+    "Count the rods."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "Lay ten rods read as lay 10 rods, the answer; it now lays rods of 10 one at a time."
+ },
+ {
+  "fid": 5670,
+  "set": {
+   "visual": [
+    "Point to the frames on the slide.",
+    "Count the hundreds in one frame.",
+    "Count all the hundreds in 10s.",
+    "Count the frames."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line was a statement, not an action."
+ },
+ {
+  "fid": 5676,
+  "set": {
+   "concrete": [
+    "Put out 7 thousands counters for 7,000.",
+    "Swap each one for 10 hundreds counters.",
+    "Count the hundreds counters in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line was a statement, not an action."
+ },
+ {
+  "fid": 5677,
+  "set": {
+   "concrete": [
+    "Put out a counter for each jar.",
+    "Touch each counter and count in 1,000s.",
+    "Write the number and the word."
+   ],
+   "visual": [
+    "Point to the 1,000 on each jar.",
+    "Touch each jar and count in 1,000s.",
+    "Write the number and the word."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two sentences or were statements."
+ },
+ {
+  "fid": 5679,
+  "set": {
+   "visual": [
+    "Point to the frames on the slide.",
+    "Count the hundreds in one frame.",
+    "Count the frames."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line was a statement, not an action."
+ },
+ {
+  "fid": 5680,
+  "set": {
+   "concrete": [
+    "Put out 9 counters for Dexter's stickers.",
+    "Count them in 1,000s.",
+    "Take away 4 counters for Amir.",
+    "Count the rest in 1,000s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list was 5 lines with a statement and a two-sentence line."
+ },
+ {
+  "fid": 5681,
+  "set": {
+   "concrete": [
+    "Put 6 thousands counters on your mat.",
+    "Count 10 hundreds for each one, in 10s.",
+    "Do the same with 8 thousands counters.",
+    "For 50 hundreds, trade each 10 hundreds for 1 thousands counter."
+   ],
+   "visual": [
+    "Draw 6 boxes of 10 hundreds, one for each thousand.",
+    "Count the hundreds in 10s.",
+    "Draw boxes for 8,000 the same way.",
+    "Count again."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list was 5 lines and a concrete line had two sentences."
+ },
+ {
+  "fid": 5682,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a grid mat.",
+    "Slide it across until it is under A.",
+    "Count the squares across.",
+    "Count the squares up as you slide it to A."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list was 5 lines."
+ },
+ {
+  "fid": 5688,
+  "set": {
+   "concrete": [
+    "Put a counter on (2, 1).",
+    "Move it 3 right, then 3 up.",
+    "Check where it lands.",
+    "Try each of the other moves the same way."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list was 6 lines."
+ },
+ {
+  "fid": 5690,
+  "set": {
+   "concrete": [
+    "Put a counter on A at (1, 1) on a grid mat.",
+    "Put a second counter on B at (4, 3).",
+    "Count the squares across from A to under B.",
+    "Count the squares up to B."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two sentences each."
+ },
+ {
+  "fid": 5693,
+  "set": {
+   "concrete": [
+    "Cut out a 2 by 2 square from grid paper.",
+    "Lay it on the blue square.",
+    "Slide it 3 right and 1 down without turning it.",
+    "Trace around it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two sentences, and the cut square was never laid on the blue square before the slide."
+ },
+ {
+  "fid": 5694,
+  "set": {
+   "concrete": [
+    "Put counters on A at (6, 5) and B at (2, 1) on a grid mat.",
+    "Count the jumps as you slide A left to above B.",
+    "Count the jumps as you slide it down to B."
+   ],
+   "visual": [
+    "Point to A and B on the slide grid.",
+    "Count the squares as you trace left from A to above B.",
+    "Count the squares as you trace down to B."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both lists were 5 lines."
+ },
+ {
+  "fid": 5696,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 6,
+     "shapes": [
+      [
+       [
+        0,
+        3
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The geoboard triangle pointed down; the slide triangle points up with its base at the bottom."
+ },
+ {
+  "fid": 5697,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "angle",
+     "deg": 90,
+     "hideDeg": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "angle",
+     "deg": 90,
+     "hideDeg": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The angle tools showed 90 degrees, which says the angle is a right angle."
+ },
+ {
+  "fid": 5699,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The shapes tool showed the names, which picked out the triangles, and it had no shape with a curved side like B."
+ },
+ {
+  "fid": 5700,
+  "set": {
+   "visual": [
+    "Point to each small mark on the sides.",
+    "Count the marks.",
+    "Check which sides have the same mark."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last visual line was a statement, not an action."
+ },
+ {
+  "fid": 5701,
+  "set": {
+   "visual": [
+    "Trace the shape on the slide with a finger.",
+    "Put a check mark on each straight side.",
+    "Count the check marks.",
+    "Count the sides."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The last visual line stated the hidden reason that triangle sides are straight."
+ },
+ {
+  "fid": 5706,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The shapes tool drew C as a right triangle with unequal sides, but slide C has 2 equal sides; no tool draws the 4 slide triangles."
+ },
+ {
+  "fid": 5708,
+  "set": {
+   "concrete": [
+    "Make a triangle with a band on the geoboard.",
+    "Measure 2 of its sides with a paper strip.",
+    "Move a corner peg until those 2 sides match."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The geoboard steps built one isosceles triangle, the asked drawing; the student now adjusts a triangle until 2 sides match."
+ },
+ {
+  "fid": 5713,
+  "set": {
+   "concrete": [
+    "Put 8 counters in each of 4 cups for the crayons.",
+    "Count all.",
+    "Take 7 away.",
+    "Compare what is left with 39."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two sentences, one a statement."
+ },
+ {
+  "fid": 5714,
+  "set": {
+   "concrete": [
+    "Put 4 counters in each of 5 cups for the oranges.",
+    "Count all.",
+    "Take 6 away.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two sentences, one a statement."
+ },
+ {
+  "fid": 5715,
+  "set": {
+   "concrete": [
+    "Make 4 cube sticks of 10 for QR 40.",
+    "Break 8 cubes off a stick for each toy: 3 times.",
+    "Count the cubes left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two sentences, one a statement."
+ },
+ {
+  "fid": 5717,
+  "set": {
+   "concrete": [
+    "Put 7 counters on each of 3 plates for the dates.",
+    "Count all the dates.",
+    "Take 4 away.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two sentences, one a statement."
+ },
+ {
+  "fid": 5718,
+  "set": {
+   "concrete": [
+    "Make 3 cube sticks of 10 for QR 30.",
+    "Break 7 cubes off a stick for each pen: 2 times.",
+    "Count the cubes left."
+   ],
+   "visual": [
+    "Draw a bar of 30.",
+    "Draw 2 parts of 7 in it.",
+    "Find the part that is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first concrete line had two sentences and the last visual line was a statement."
+ },
+ {
+  "fid": 5719,
+  "set": {
+   "concrete": [
+    "Put out 16 red cubes for the boys.",
+    "Add 12 green cubes for the girls.",
+    "Put them in teams of 4.",
+    "Count the teams."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Two lines had two sentences each, and the steps used counters while the tool loads red and green cubes."
+ },
+ {
+  "fid": 5720,
+  "set": {
+   "concrete": [
+    "Share 27 counters onto 3 plates for the books.",
+    "Count one plate.",
+    "Put 2 more counters on each plate.",
+    "Count one plate."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two sentences, one a statement."
+ },
+ {
+  "fid": 5724,
+  "set": {
+   "concrete": [
+    "Put an arrow card on a paper fastener.",
+    "Point it up, like the gray arrow.",
+    "Turn it the same way as the blue arc, 1 quarter at a time.",
+    "Stop at the end of the blue arc."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Turn it clockwise named the direction the Exit question asks for."
+ },
+ {
+  "fid": 5727,
+  "set": {
+   "concrete": [
+    "Stand and face the north sign.",
+    "Say the sign you face after each turn.",
+    "Turn a quarter turn clockwise.",
+    "Turn a half turn."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5756,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 8 equal parts.",
+    "Color 3 parts like the slide.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5767,
+  "set": {
+   "concrete": [
+    "Fold a strip into 6 equal parts.",
+    "Shade the first part.",
+    "Cover parts 2, 3 and 4 with a sticky note for the paint.",
+    "Try shading parts under the note."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A line held two sentences, one a statement, and did not say which parts the paint covers."
+ },
+ {
+  "fid": 5774,
+  "set": {
+   "concrete": [
+    "Take 18 counters.",
+    "Make equal rows.",
+    "Write the rows × the number in each row."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line was a statement, not an action."
+ },
+ {
+  "fid": 5777,
+  "set": {
+   "concrete": [
+    "Take a printed 7 by 9 array.",
+    "Lay 2 pencils to split it into parts of 7 × 3.",
+    "Count the parts.",
+    "Count on in 21s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5778,
+  "set": {
+   "concrete": [
+    "Snap 2 rows of 5 cubes into one cube stick.",
+    "Count the cubes in the stick.",
+    "Make 8 cube sticks like it.",
+    "Skip count the sticks."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5779,
+  "set": {
+   "concrete": [
+    "Write 6, 2 and 3 on 3 cards.",
+    "Multiply 2 of the cards.",
+    "Multiply that by the last card.",
+    "Do it again with a different pair."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines held two actions each."
+ },
+ {
+  "fid": 5781,
+  "set": {
+   "visual": [
+    "Draw 21 dots in 3 equal rows.",
+    "Draw 4 groups of 6."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The first visual line was unclear."
+ },
+ {
+  "fid": 5783,
+  "set": {
+   "visual": [
+    "Draw 18 dots in 3 equal rows.",
+    "Draw 5 groups of 9."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first visual line held two actions."
+ },
+ {
+  "fid": 5785,
+  "set": {
+   "concrete": [
+    "Show 1 box of 15 crayons with 1 rod and 5 cubes.",
+    "Make boxes in pairs until there are 8 boxes.",
+    "Count the pairs.",
+    "Count the rods and cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 5787,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The shapes tool printed each shape's name, so matching the slide square showed the answer."
+ },
+ {
+  "fid": 5791,
+  "set": {
+   "concrete": [
+    "Cover each shape with square tiles.",
+    "Count the tiles on each shape.",
+    "Compare the 2 counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line was a statement, not an action."
+ },
+ {
+  "fid": 5792,
+  "set": {
+   "concrete": [
+    "Cover the shape with square tiles, with no gaps or overlaps.",
+    "Move each tile off as you count it.",
+    "Count the tiles."
+   ],
+   "visual": [
+    "Point to the blue shape on the grid.",
+    "Touch each blue square as you count.",
+    "Write the last number you say."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two sentences and the last visual line was a statement."
+ },
+ {
+  "fid": 5794,
+  "set": {
+   "concrete": [
+    "Cover the shape with square tiles, with no gaps or overlaps.",
+    "Move each tile off as you count it.",
+    "Count the tiles."
+   ],
+   "visual": [
+    "Point to the shaded shape on the grid.",
+    "Touch each shaded square as you count.",
+    "Write the last number you say."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two sentences and the last visual line was a statement."
+ },
+ {
+  "fid": 5796,
+  "set": {
+   "concrete": [
+    "Cover the shape with square tiles, with no gaps or overlaps.",
+    "Move each tile off as you count it.",
+    "Write the number of tiles."
+   ],
+   "visual": [
+    "Point to the blue shape on the grid.",
+    "Touch each blue square as you count.",
+    "Write the last number you say."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two sentences and the last lines were statements."
+ },
+ {
+  "fid": 5797,
+  "set": {
+   "concrete": [
+    "Cover each shape with square tiles.",
+    "Count the tiles on A.",
+    "Count the tiles on B.",
+    "Compare the 2 counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line was a statement, not an action."
+ }
+]

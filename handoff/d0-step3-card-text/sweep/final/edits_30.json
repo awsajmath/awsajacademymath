@@ -1,0 +1,1523 @@
+[
+ {
+  "fid": 6001,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The ten frame loaded 1 and 8 showed the total 9 in its counter box and split them over 2 frames."
+ },
+ {
+  "fid": 6002,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The ten frame loaded 3 and 7 showed the total 10 in its counter box and split them over 2 frames."
+ },
+ {
+  "fid": 6003,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The ten frame loaded 5 and 3 showed the total 8 in its counter box and split them over 2 frames."
+ },
+ {
+  "fid": 6005,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 1
+    }
+   ],
+   "visual": [
+    "Point to the parts 1 and 4 on the slide.",
+    "Say 4.",
+    "Count on 1."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "The ten frame loaded 1 and 4 showed the total 5; a visual line was a statement, not an action."
+ },
+ {
+  "fid": 6006,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 2
+    }
+   ],
+   "visual": [
+    "Point to the 2 red counters on the slide.",
+    "Point to the 7 yellow counters.",
+    "Count all.",
+    "Compare with 8."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The ten frame loaded 2 and 7 showed the total 9 in its counter box; the last visual line held two actions."
+ },
+ {
+  "fid": 6011,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The ten frame loaded 5 and 4 showed the total 9 in its counter box and did not match the 2 red, 3 yellow and 4 blue on the slide."
+ },
+ {
+  "fid": 6013,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The ten frame loaded 6 and 4 showed the total 10 in its counter box."
+ },
+ {
+  "fid": 6014,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The ten frame loaded 6 and 1 showed the total 7 in its counter box."
+ },
+ {
+  "fid": 6015,
+  "set": {
+   "visual": [
+    "Point to Sam's 3 stickers on the slide.",
+    "Draw 3 dots, then 4 more dots.",
+    "Count on from 3."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions, one given as an option."
+ },
+ {
+  "fid": 6016,
+  "set": {
+   "visual": [
+    "Point to Ann's pets on the slide.",
+    "Count them.",
+    "Count Ben's pets.",
+    "Count all the pets."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 4
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "Visual list had 5 lines; the ten frame loaded 4 and 4 showed the total 8."
+ },
+ {
+  "fid": 6017,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 5
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The ten frame loaded 5 and 3 showed the total 8 in its counter box."
+ },
+ {
+  "fid": 6018,
+  "set": {
+   "visual": [
+    "Point to Dan's 2 pens.",
+    "Draw 2 dots and 3 more dots in Kay's box.",
+    "Count all the pens and dots."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows no pens for Kay, only a box with a question mark, so the pens could not be counted."
+ },
+ {
+  "fid": 6020,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 3,
+     "frames": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 3,
+     "frames": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Without frames 1 the 3 yellow counters went into a second frame, so the empty boxes did not match the slide."
+ },
+ {
+  "fid": 6021,
+  "set": {
+   "concrete": [
+    "Put 6 counters for the children on the bus.",
+    "Add 2 more counters.",
+    "Say 6 and count on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6
+    }
+   ],
+   "visual": [
+    "Point to the 6 children on the bus.",
+    "Point to the 2 more children.",
+    "Say 6 and count on."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The counting mat cannot add counters; a line held two actions."
+ },
+ {
+  "fid": 6022,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 2,
+     "count2": 6,
+     "frames": 1
+    },
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 1,
+     "frames": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Without frames 1 each set of counters was split over 2 frames, unlike the rows on the slide."
+ },
+ {
+  "fid": 6026,
+  "set": {
+   "concrete": [
+    "Hold up a sun card for morning, a half sun for afternoon and a moon card for evening.",
+    "Act out going to bed.",
+    "Point to the card that matches."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Hold it next to the card could not be done: nothing was in the hand after acting out."
+ },
+ {
+  "fid": 6032,
+  "set": {
+   "concrete": [
+    "Hold up a sun card for morning, a half sun for afternoon and a moon card for evening.",
+    "Act out eating breakfast.",
+    "Point to the card that matches."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Hold it next to the card could not be done: nothing was in the hand after acting out."
+ },
+ {
+  "fid": 6039,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "square"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool counted the sides of each shape on load, so it matched 3 sticks to the triangle for the student."
+ },
+ {
+  "fid": 6040,
+  "set": {
+   "visual": [
+    "Point to the triangle on the slide.",
+    "Touch each side.",
+    "Count the sides."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions, one given as an option."
+ },
+ {
+  "fid": 6042,
+  "set": {
+   "concrete": [
+    "Make a rectangle on a geoboard, 5 pegs across and 4 pegs down.",
+    "Count the sides."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The slide rectangle and the tool span 5 dots across and 4 down, not 4 and 3."
+ },
+ {
+  "fid": 6043,
+  "set": {
+   "visual": [
+    "Point to the shape on the slide.",
+    "Touch each stick.",
+    "Count the sides."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions, one given as an option."
+ },
+ {
+  "fid": 6044,
+  "set": {
+   "concrete": [
+    "Pick 3 pegs on a geoboard that are not in a line.",
+    "Stretch a band around all 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The geoboard opened with a triangle already made, the answer; counters do not go on pegs."
+ },
+ {
+  "fid": 6051,
+  "set": {
+   "visual": [
+    "Draw 8 dots in a row.",
+    "Draw 3 dots below them, 1 under each dot.",
+    "Find the row with dots left over.",
+    "Write the sign between 8 and 3."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list had 5 lines."
+ },
+ {
+  "fid": 6056,
+  "set": {
+   "visual": [
+    "Shade 48, 84, 89 and 90 on a hundred chart.",
+    "Point to 48 and 84.",
+    "Point to 89 and 90.",
+    "Find the number that comes later in each pair."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "90 and 89 sit in the same row of a hundred chart, so the row does not show the tens; hundred square is not the US word."
+ },
+ {
+  "fid": 6057,
+  "set": {
+   "concrete": [
+    "Build 99 with 9 rods and 9 cubes.",
+    "Add 1 cube to make 100.",
+    "Build 43 and 34 with rods and cubes.",
+    "Compare the rods: 4 and 3."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 5 lines."
+ },
+ {
+  "fid": 6059,
+  "set": {
+   "visual": [
+    "Shade 45 on a hundred chart.",
+    "Find 54, 39, 47 and 40.",
+    "Circle the numbers that come after 45."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "A line held a statement and an action; hundred square is not the US word."
+ },
+ {
+  "fid": 6061,
+  "set": {
+   "concrete": [
+    "Shade 48 and 61 on a hundred chart.",
+    "Put a counter on any number between them.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Hundred square is not the US word for the number chart."
+ },
+ {
+  "fid": 6074,
+  "set": {
+   "concrete": [
+    "Put 1 counter in a row for each cup under A.",
+    "Put one counter under each one for B.",
+    "Count B's counters."
+   ],
+   "visual": [
+    "Point to A's cups on the slide.",
+    "Draw lines down to B.",
+    "Draw one cup at the end of each line."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both lists said A has 4 cups, the number of cups the student must draw for B."
+ },
+ {
+  "fid": 6098,
+  "set": {
+   "concrete": [
+    "Hold a leaf and a teddy.",
+    "Feel which one is heavy and which one is light.",
+    "Show big hands for large and small hands for small."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps named only light and small, two of the answer words."
+ },
+ {
+  "fid": 6103,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "items": [
+      {
+       "name": "ribbon",
+       "len": 5,
+       "color": "red"
+      },
+      {
+       "name": "my ribbon",
+       "len": 1,
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool opened with a longer ribbon already made, an answer; it now starts short for the student to stretch."
+ },
+ {
+  "fid": 6110,
+  "set": {
+   "concrete": [
+    "Build a tower of 8 cubes for the book and 1 cube for the crayon.",
+    "Stand the towers side by side.",
+    "Find the shorter tower."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The question asks for the lighter one, but the step pointed to the taller tower, the heavier one."
+ },
+ {
+  "fid": 6111,
+  "set": {
+   "visual": [
+    "Touch each cube: 5 in the tall tower.",
+    "Count on the 2 cubes beside it."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The 2 cubes beside the tower are the same size as the others, not small."
+ },
+ {
+  "fid": 6117,
+  "set": {
+   "concrete": [
+    "Hold a crayon in one hand and a book in the other.",
+    "Feel which one pulls your hand down more.",
+    "Put them side by side.",
+    "Look at which one takes up more room."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Concrete list had 5 lines and named only light and small, the answer words."
+ },
+ {
+  "fid": 6119,
+  "set": {
+   "concrete": [
+    "Copy the tower on the slide with cubes.",
+    "Take each cube off as you count."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Build a tower of 6 cubes gave the count the question asks for."
+ },
+ {
+  "fid": 6120,
+  "set": {
+   "concrete": [
+    "Build towers of 3 and 7 cubes.",
+    "Stand them side by side.",
+    "Match the cubes.",
+    "Look for cubes left over."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6126,
+  "set": {
+   "visual": [
+    "Draw dots for each pair.",
+    "Match the dots.",
+    "Look for dots left over."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6133,
+  "set": {
+   "concrete": [
+    "Build a tower of 2 cubes.",
+    "Build a shorter tower and count its cubes.",
+    "Build a tower of 9 cubes.",
+    "Build a tower the same height and count its cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines."
+ },
+ {
+  "fid": 6135,
+  "set": {
+   "concrete": [
+    "Copy the counters on the slide onto 2 ten frames.",
+    "Say 10 and count on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 0,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Fill 1 frame and put 6 counters gave the answer digit by digit, and the tools showed 16 in their counter box with 6 yellow counters the slide does not have."
+ },
+ {
+  "fid": 6151,
+  "set": {
+   "concrete": [
+    "Copy the rods and cubes on the slide.",
+    "Count the rods in 10s.",
+    "Count on the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 68,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the tens and ones on the slide.",
+    "Count the tens in tens.",
+    "Count on the ones in ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 68,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps named the 6 tens and 8 ones the child must write, and the tool's add step worked out 68."
+ },
+ {
+  "fid": 6154,
+  "set": {
+   "concrete": [
+    "Build 32 and 35: 3 ten rods and 2 cubes, then 3 ten rods and 5 cubes.",
+    "Cover the tens with a card. They match.",
+    "Line up the cubes 1 to 1: 2 and 5.",
+    "Write the sign."
+   ],
+   "visual": [
+    "Point to the 3 tens in each number on the slide.",
+    "Point to the ones: 2 and 5.",
+    "Match them with a finger.",
+    "Write the sign with its open side to the number with more ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions and the last visual line was a statement, not an action."
+ },
+ {
+  "fid": 6155,
+  "set": {
+   "concrete": [
+    "Build 46 and 43: 4 bundles of 10 straws and 6 loose straws, then 4 bundles of 10 straws and 3 loose straws.",
+    "Cover the tens with a card. They match.",
+    "Line up the loose straws 1 to 1: 6 and 3.",
+    "Write the sign."
+   ],
+   "visual": [
+    "Point to the 4 bundles in each row on the slide.",
+    "Point to the loose straws: 6 and 3.",
+    "Match them with a finger.",
+    "Write the sign with its open side to the number with more ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions and the last visual line was a statement, not an action."
+ },
+ {
+  "fid": 6156,
+  "set": {
+   "concrete": [
+    "Build 27 and 24: 2 ten rods and 7 cubes, then 2 ten rods and 4 cubes.",
+    "Cover the tens with a card. They match.",
+    "Line up the cubes 1 to 1: 7 and 4.",
+    "Circle the number with more ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6157,
+  "set": {
+   "concrete": [
+    "Build 54 and 58 with ten rods and cubes.",
+    "Line up the cubes 1 to 1: 4 and 8.",
+    "Build 71 and 71 the same way.",
+    "Write each sign."
+   ],
+   "visual": [
+    "Draw 5 long lines for each number. They are the tens.",
+    "Draw the ones as dots: 4 and 8.",
+    "Match the dots with lines.",
+    "Write the sign with its open side to the number with more ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 5 lines and the last visual line was a statement, not an action."
+ },
+ {
+  "fid": 6158,
+  "set": {
+   "visual": [
+    "Draw 7 long lines for each number. They are the tens.",
+    "Draw the ones as dots: 2 and 5.",
+    "Match the dots with lines.",
+    "Write the sign with its open side to the number with more ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last visual line was a statement, not an action."
+ },
+ {
+  "fid": 6159,
+  "set": {
+   "concrete": [
+    "Build 38 and 39: 3 ten rods and 8 cubes, then 3 ten rods and 9 cubes.",
+    "Cover the tens with a card. They match.",
+    "Line up the cubes 1 to 1: 8 and 9.",
+    "Circle True or False."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6160,
+  "set": {
+   "concrete": [
+    "Build 85 and 87: 8 ten rods and 5 cubes, then 8 ten rods and 7 cubes.",
+    "Cover the tens with a card. They match.",
+    "Line up the cubes 1 to 1: 5 and 7.",
+    "Build 99 and 91 the same way."
+   ],
+   "visual": [
+    "Draw 8 long lines for each number. They are the tens.",
+    "Draw the ones as dots: 5 and 7.",
+    "Match the dots with lines.",
+    "Write the sign with its open side to the number with more ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions and the last visual line was a statement, not an action."
+ },
+ {
+  "fid": 6161,
+  "set": {
+   "visual": [
+    "Look at the hundred chart row 61 to 70.",
+    "Put a finger on 63.",
+    "Circle the numbers on the slide that come after 63."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held a statement and an action."
+ },
+ {
+  "fid": 6162,
+  "set": {
+   "concrete": [
+    "Build 54 with 5 ten rods and 4 cubes.",
+    "Build 58 the same way.",
+    "Add 1 cube at a time to 54.",
+    "Stop before it matches 58."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "Concrete list had 5 lines and saying the new number gave an answer."
+ },
+ {
+  "fid": 6165,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "cup"
+     ],
+     "levels": [
+      0.15
+     ],
+     "mode": "pour"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Scoops mode starts empty and holds only 2 scoops, so it cannot show a little water in the cup."
+ },
+ {
+  "fid": 6167,
+  "set": {
+   "concrete": [
+    "Fill cup A like glass A on the slide.",
+    "Put an empty same cup B beside it.",
+    "Hold a finger on cup B at A's water top."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.76,
+      0
+     ],
+     "mode": "pour"
+    }
+   ],
+   "visual": [
+    "Point to A's water top on the slide.",
+    "Draw a dotted line from it across to B."
+   ],
+   "visual_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.76,
+      0
+     ],
+     "mode": "pour"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The steps and tools put B's water in for the child, and the tools showed a jug and a cup or different sizes, not 2 same glasses."
+ },
+ {
+  "fid": 6168,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.9,
+      0.2
+     ],
+     "mode": "pour"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.9,
+      0.2
+     ],
+     "mode": "pour"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide has 2 same glasses, but the tools showed a jug and a cup or containers of different sizes."
+ },
+ {
+  "fid": 6169,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.1,
+      0.6
+     ],
+     "mode": "pour"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.1,
+      0.6
+     ],
+     "mode": "pour"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide has 2 same glasses, but the tools showed a jug and a cup or containers of different sizes."
+ },
+ {
+  "fid": 6170,
+  "set": {
+   "concrete": [
+    "Fold a paper strip as tall as a clear cup in half.",
+    "Hold it by the cup.",
+    "Fill the cup up to the fold.",
+    "Find the glass on the slide that looks the same."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      1,
+      0.5,
+      0.1
+     ],
+     "mode": "pour"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete list had 5 lines, and the tool showed a cup, a jug and a bucket, not 3 same glasses."
+ },
+ {
+  "fid": 6171,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide has 4 same glasses, but both tools show at most 3 containers."
+ },
+ {
+  "fid": 6172,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.88,
+      0.12
+     ],
+     "mode": "pour"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.88,
+      0.12
+     ],
+     "mode": "pour"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide has 2 same glasses, but the tools showed a jug and a cup or containers of different sizes."
+ },
+ {
+  "fid": 6173,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "jug"
+     ],
+     "levels": [
+      0.66,
+      0.3
+     ],
+     "mode": "pour"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "jug",
+      "jug"
+     ],
+     "levels": [
+      0.66,
+      0.3
+     ],
+     "mode": "pour"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide has 2 same jugs, but the tools showed a jug and a cup or containers of different sizes."
+ },
+ {
+  "fid": 6174,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.6,
+      0.2,
+      0.9
+     ],
+     "mode": "pour"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0.6,
+      0.2,
+      0.9
+     ],
+     "mode": "pour"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide has 3 same glasses, but the tools showed different containers, so higher water did not mean more water."
+ },
+ {
+  "fid": 6175,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "wide",
+      "small"
+     ],
+     "levels": [
+      0.6,
+      0.6
+     ],
+     "mode": "pour"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "wide",
+      "small"
+     ],
+     "levels": [
+      0.6,
+      0.6
+     ],
+     "mode": "pour"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide has a wide glass and a thin glass, but the tools showed a jug and a cup or a big and a small container."
+ },
+ {
+  "fid": 6176,
+  "set": {
+   "concrete": [
+    "Fill cup B like glass B on the slide.",
+    "Put an empty same cup A beside it.",
+    "Hold a finger on cup A at B's water top."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0,
+      0.66
+     ],
+     "mode": "pour"
+    }
+   ],
+   "visual": [
+    "Point to B's water top on the slide.",
+    "Draw a dotted line from it across to A."
+   ],
+   "visual_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass",
+      "glass"
+     ],
+     "levels": [
+      0,
+      0.66
+     ],
+     "mode": "pour"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The steps and tools put A's water in for the child, and the tools did not show 2 same glasses."
+ },
+ {
+  "fid": 6177,
+  "set": {
+   "concrete": [
+    "Cut a paper strip as tall as a clear cup.",
+    "Fold the strip in half.",
+    "Hold it by the cup.",
+    "Mark the fold on the cup."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass"
+     ],
+     "levels": [
+      0
+     ],
+     "mode": "pour"
+    }
+   ],
+   "visual": [
+    "Put a finger at the top of the glass.",
+    "Put a finger at the bottom of the glass.",
+    "Draw a line across the middle of the glass."
+   ],
+   "visual_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "glass"
+     ],
+     "levels": [
+      0
+     ],
+     "mode": "pour"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The steps and the jug filled the glass half full for the child, and 5 scoops cannot make half."
+ },
+ {
+  "fid": 6178,
+  "set": {
+   "concrete": [
+    "Hold a square, a triangle and a rectangle block.",
+    "Run a finger around each one.",
+    "Count the sides.",
+    "Pick the one with 3 sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "rectangle"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A line held two actions, and the visual tool showed only the triangle, not the 3 shapes on the slide."
+ },
+ {
+  "fid": 6181,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle",
+      "rectangle"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 pink rectangles on the slide.",
+    "Think: slide the top one down to touch the bottom one.",
+    "Circle the shape they make."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The concrete tool showed the square answer instead of 2 rectangles, and pushing one onto the other would stack them."
+ },
+ {
+  "fid": 6185,
+  "set": {
+   "concrete": [
+    "Hold a paper square.",
+    "Find the middle of the top side.",
+    "Find the middle of the bottom side."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Folding and cutting made the answer line for the child, and the visual tool showed a rectangle the slide does not have."
+ },
+ {
+  "fid": 6188,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "square",
+      "square"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 joined squares on the slide.",
+    "Trace around the outside.",
+    "Count the sides.",
+    "Compare with the 3 sides of a triangle."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "square"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The rectangle outline holds 4 squares, not 2, the visual tool showed the rectangle answer, and the last line was not an action."
+ },
+ {
+  "fid": 6189,
+  "set": {
+   "concrete": [
+    "Lay a paper triangle on each piece of the picture.",
+    "Lift them off one at a time.",
+    "Count them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions and the last line was a statement, not an action."
+ },
+ {
+  "fid": 6190,
+  "set": {
+   "concrete": [
+    "Lay a paper square on each piece of the picture.",
+    "Lift them off one at a time.",
+    "Count them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions and the last line was a statement, not an action."
+ },
+ {
+  "fid": 6192,
+  "set": {
+   "concrete": [
+    "Copy the cubes on the slide into a train.",
+    "Touch each cube once and count.",
+    "Say the last number."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The first step said to make 6 cubes, which is the answer."
+ },
+ {
+  "fid": 6195,
+  "set": {
+   "concrete": [
+    "Build a tower of 4.",
+    "Take 1 off: 3.",
+    "Take 1 more off each time.",
+    "Write each new number in a box."
+   ],
+   "visual": [
+    "Point to the 4 towers on the slide.",
+    "Count the green tower: 4.",
+    "Count the yellow tower: 3.",
+    "Count the next 2 towers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both lists had 5 lines and one line held two actions."
+ },
+ {
+  "fid": 6196,
+  "set": {
+   "concrete": [
+    "Copy the 4 towers on the slide.",
+    "Point to each tower.",
+    "Say the number.",
+    "Write the numbers in the boxes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The first step named the towers of 5 and 4, which are the answers."
+ },
+ {
+  "fid": 6197,
+  "set": {
+   "concrete": [
+    "Copy the 5 towers on the slide.",
+    "Point to each tower.",
+    "Say the number.",
+    "Write the numbers in the boxes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The first step named the towers of 3 and 2, which are the answers."
+ },
+ {
+  "fid": 6198,
+  "set": {
+   "visual": [
+    "Point to the 5 in the first box on the slide.",
+    "Count back as you point to each empty box.",
+    "Write each number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ }
+]

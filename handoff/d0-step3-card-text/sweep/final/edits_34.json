@@ -1,0 +1,2080 @@
+[
+ {
+  "fid": 6805,
+  "set": {
+   "visual": [
+    "Point to the 5 in the top circle.",
+    "Point to the 3 red counters in one part.",
+    "Count on from 3 to 5 on your fingers.",
+    "Write the number of fingers in the empty part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual step list had 5 lines; count on with fingers in 4."
+ },
+ {
+  "fid": 6812,
+  "set": {
+   "visual": [
+    "Say the days of the week together.",
+    "Shade 1 box for each day you say.",
+    "Count the shaded boxes."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 10,
+     "rows": 1
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The grid loaded exactly 7 boxes, the hidden answer; give 10 boxes to shade."
+ },
+ {
+  "fid": 6816,
+  "set": {
+   "visual": [
+    "Say the months of the year.",
+    "Shade 1 box for each month you say.",
+    "Count the shaded boxes.",
+    "Compare it with Tiny's 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 10,
+     "rows": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "The grid loaded exactly 12 boxes, the hidden count; visual steps named month cards it does not have."
+ },
+ {
+  "fid": 6817,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The year calendar shows January as the first month straight away; steps use no calendar."
+ },
+ {
+  "fid": 6818,
+  "set": {
+   "visual": [
+    "Say the months of the year.",
+    "Shade 1 box for each month you say.",
+    "Count the shaded boxes."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 10,
+     "rows": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "The grid loaded exactly 12 boxes, the hidden answer; visual steps named month cards it does not have."
+ },
+ {
+  "fid": 6819,
+  "set": {
+   "concrete": [
+    "Two children hold the February and March cards.",
+    "They stand in order.",
+    "Chant: February, March.",
+    "Find the next month in the pile of cards."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "With all 12 cards laid in a line April is already next to March; the year calendar does not match the card steps."
+ },
+ {
+  "fid": 6820,
+  "set": {
+   "concrete": [
+    "Two children hold the May and July cards.",
+    "They stand with a gap between them.",
+    "Chant the months from May.",
+    "Find the card for the gap in the pile."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "With all 12 cards laid in a line there is no gap to fill; the year calendar does not match the card steps."
+ },
+ {
+  "fid": 6821,
+  "set": {
+   "concrete": [
+    "Two children hold the April and May cards.",
+    "They stand in order.",
+    "Chant: April, May.",
+    "Find the next month in the pile of cards."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "With all 12 cards laid in a line June is already next to May; the year calendar does not match the card steps."
+ },
+ {
+  "fid": 6822,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "seqcards",
+     "set": "months",
+     "marker": "October",
+     "ask": "before",
+     "hide": [
+      "September"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual tool laid out September, October, November in order, showing the answer; hide September as the concrete tool does."
+ },
+ {
+  "fid": 6826,
+  "set": {
+   "concrete": [
+    "Two children hold the October and December cards.",
+    "They stand with a gap between them.",
+    "Chant the months from October.",
+    "Find the card for the gap in the pile."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "With all 12 cards laid in a line there is no gap to fill; the year calendar does not match the card steps."
+ },
+ {
+  "fid": 6827,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "frames": 1
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both ten frame tools show the total 8, the hidden answer, and put the 4 yellow in a second frame; load the top row only."
+ },
+ {
+  "fid": 6830,
+  "set": {
+   "visual_tool": null,
+   "visual": [
+    "Point to the yellow counter in the blue dashed circle: the extra 1.",
+    "Count the other counters: double 6.",
+    "Count on 1 more.",
+    "Circle True or False."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual step list had 5 lines; the counters tool puts 7 on top and 6 below, the slide shows 6 red over 7 yellow."
+ },
+ {
+  "fid": 6833,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "answer"
+  ],
+  "why": "The fingers tool shows 5 on one hand, not the slide's 3 and 2, and builds the answer 5."
+ },
+ {
+  "fid": 6834,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The counters tool puts 9 on top and 8 below in one color; the slide shows 8 red over 9 yellow."
+ },
+ {
+  "fid": 6835,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The counters tool puts 8 on top and 7 below in one color; the slide shows 7 red over 8 yellow."
+ },
+ {
+  "fid": 6836,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The counters tool loads 9, the hidden answer, and shows it under the counters."
+ },
+ {
+  "fid": 6838,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The counters tool loads 13, the hidden answer, and shows it under the counters."
+ },
+ {
+  "fid": 6839,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The counters tool puts 10 on top and 9 below in one color; the slide shows 9 red over 10 yellow."
+ },
+ {
+  "fid": 6840,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 4 cubes: double 4.",
+    "Add 1 cube to one tower.",
+    "Count all the cubes.",
+    "Compare it with 10."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete step list had 5 lines; the counters tool puts 5 on top and 4 below, the slide shows 4 red over 5 yellow."
+ },
+ {
+  "fid": 6841,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 7 cubes: double 7.",
+    "Add 1 cube to one tower.",
+    "Count all the cubes.",
+    "Compare it with 15."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete step list had 5 lines; the counters tool puts 8 on top and 7 below, the slide shows 7 red over 8 yellow."
+ },
+ {
+  "fid": 6842,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 0,
+     "frames": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 10,
+     "layout": "frame"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The ten frame tools show the total 10, the hidden answer; start an empty frame and use a dot card that hides the count."
+ },
+ {
+  "fid": 6843,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "frames": 1
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both ten frame tools show the total 5, the hidden answer, under the frame; the visual one also split the counters over 2 frames."
+ },
+ {
+  "fid": 6844,
+  "set": {
+   "concrete": [
+    "Put 8 counters on the whole circle of a part-whole mat.",
+    "Move 6 counters to one part.",
+    "Move the rest to the other part.",
+    "Count the other part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6846,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The story mat shows children leaving a park, not 10 squares with 5 counters on them."
+ },
+ {
+  "fid": 6847,
+  "set": {
+   "visual": [
+    "Count the red counters in the ten frame.",
+    "Count the yellow counters.",
+    "Count on to 10.",
+    "Write the 2 parts in the boxes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 0,
+     "frames": 1
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "Visual step list had 5 lines; the ten frame tools show the counts 9 and 1, the hidden bond; start an empty frame to fill."
+ },
+ {
+  "fid": 6850,
+  "set": {
+   "visual": [
+    "Count the yellow counters in the ten frame.",
+    "Look for red counters.",
+    "Count them.",
+    "Write the bond."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "Visual step list had 5 lines; the ten frame tools show the counts 0 and 10, the hidden bond, and split them over 2 frames."
+ },
+ {
+  "fid": 6852,
+  "set": {
+   "visual": [
+    "Point to the 6 red cubes on the slide.",
+    "Point to the 10 yellow cubes under them.",
+    "Count the yellow cubes past the red cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "items": [
+      {
+       "name": "cubes",
+       "len": 6,
+       "color": "red"
+      },
+      {
+       "name": "ten rod",
+       "len": 10,
+       "color": "yellow"
+      }
+     ],
+     "unit": "cubes",
+     "units": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A line held two actions; the tool put a blue 10 on top, the slide shows 6 red over 10 yellow."
+ },
+ {
+  "fid": 6854,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 4,
+     "frames": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Without frames 1 the tool puts the 4 yellow in a second ten frame; the slide shows all 9 in one frame."
+ },
+ {
+  "fid": 6856,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with red and yellow counters.",
+    "Say the bond.",
+    "Flip 1 counter to the other color.",
+    "Say the new bond."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6859,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 0,
+     "frames": 1
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The ten frame tools show the total 10, the hidden answer, and split the counters over 2 frames; start an empty frame to fill."
+ },
+ {
+  "fid": 6860,
+  "set": {
+   "concrete": [
+    "Build 2 towers for each sentence: 1 and 4, 3 and 3, 4 and 1, 4 and 2.",
+    "Count all the cubes in each pair.",
+    "Keep the pairs that make 5."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The tool builds 2 towers per sentence, so no tower has 5 cubes to keep; count each pair."
+ },
+ {
+  "fid": 6861,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Point to each dot on the slide.",
+    "Count each group of dots: the parts.",
+    "Count all the dots: the whole.",
+    "Write the numbers in a part-whole model."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The part-whole mat showed the parts 4 and 3, the hidden answer; a line started with Or."
+ },
+ {
+  "fid": 6862,
+  "set": {
+   "concrete": [
+    "Build a tower like the one on the slide.",
+    "Snap it where the color changes.",
+    "Count each part.",
+    "Count all the cubes for the whole."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Count the red cubes on the slide.",
+    "Count the yellow cubes.",
+    "Count all the cubes for the whole.",
+    "Write the numbers in a part-whole model."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The cube tool labels the towers 4 and 2, the hidden parts; the lists had 5 and 6 lines."
+ },
+ {
+  "fid": 6863,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 6,
+     "rows": 6
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "answer"
+  ],
+  "why": "The part-whole mat loaded the bond 3 and 3, one answer, and does not match coloring circles; open 6 counters to flip."
+ },
+ {
+  "fid": 6865,
+  "set": {
+   "concrete": [
+    "Build 2 towers for each sentence: 0 and 6, 3 and 4, 5 and 1, 2 and 2.",
+    "Count all the cubes in each pair.",
+    "Keep the pairs that make 6."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The tool builds 2 towers per sentence, so most pairs have no tower of 6 to keep; count each pair."
+ },
+ {
+  "fid": 6866,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 0,
+     "frames": 1
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Each ten frame showed its total, which picks out the bonds to 9, and split the colors over 2 frames; build each on one empty frame."
+ },
+ {
+  "fid": 6868,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 5,
+     "rows": 6
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The counters tool loaded 6, the hidden total, and shows it; load the 5 red so the student adds 1."
+ },
+ {
+  "fid": 6870,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The ten frame tools loaded 19, the hidden answer, and show it; load the full frame only."
+ },
+ {
+  "fid": 6872,
+  "set": {
+   "concrete": [
+    "Build each number with ten frames: a full frame is 1 ten.",
+    "Compare the full frames first, then the loose counters.",
+    "Put them in order, smallest first."
+   ],
+   "visual": [
+    "Circle 3, 15 and 10 on a 0 to 20 line.",
+    "Read the circled numbers left to right.",
+    "Read them right to left.",
+    "Find the number in the middle both times."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Standing the builds by no ten, fewer ones, more ones already orders them; a visual line held two actions."
+ },
+ {
+  "fid": 6873,
+  "set": {
+   "concrete": [
+    "Build each number with ten frames: a full frame is 1 ten.",
+    "Compare the full frames first, then the loose counters.",
+    "Put them in order, smallest first."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Standing the builds by no ten, fewer ones, more ones already puts them in the answer order."
+ },
+ {
+  "fid": 6874,
+  "set": {
+   "concrete": [
+    "Build each number with ten frames: a full frame is 1 ten.",
+    "Compare the full frames first, then the loose counters.",
+    "Put them in order, smallest first."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "math"
+  ],
+  "why": "The fewer ones, more ones rule puts 20 before 13 and already orders the builds; compare full frames first."
+ },
+ {
+  "fid": 6875,
+  "set": {
+   "concrete": [
+    "Build each number with ten frames: a full frame is 1 ten.",
+    "Compare the full frames first, then the loose counters.",
+    "Put them in order, smallest first."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Standing the builds by no ten, fewer ones, more ones already puts them in the answer order."
+ },
+ {
+  "fid": 6877,
+  "set": {
+   "concrete": [
+    "Build each number with ten frames: a full frame is 1 ten.",
+    "Compare the full frames first, then the loose counters.",
+    "Find the build with the most."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Standing the builds by no ten, fewer ones, more ones already lines them up to the greatest."
+ },
+ {
+  "fid": 6878,
+  "set": {
+   "concrete": [
+    "Build each row with cube sticks of 5 and loose cubes.",
+    "Count each row in 5s, then count on.",
+    "Put the rows in order, greatest first."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counting 5, 10, 15 fits only row B; rows A and C stop at 5 and 10."
+ },
+ {
+  "fid": 6879,
+  "set": {
+   "concrete": [
+    "Build each number with ten frames: a full frame is 1 ten.",
+    "Compare the full frames first, then the loose counters.",
+    "Put them in order, greatest first."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Standing the builds by no ten, fewer ones, more ones already puts them in order."
+ },
+ {
+  "fid": 6882,
+  "set": {
+   "concrete": [
+    "Build each number with ten frames: a full frame is 1 ten.",
+    "Compare the full frames first, then the loose counters.",
+    "Put them in order, greatest first.",
+    "Compare with Tiny's order."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Standing the builds by no ten, fewer ones, more ones already puts them in order."
+ },
+ {
+  "fid": 6883,
+  "set": {
+   "concrete": [
+    "Build each number with ten frames: a full frame is 1 ten.",
+    "Compare the full frames first, then the loose counters.",
+    "Put them in order, greatest first."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "math"
+  ],
+  "why": "The fewer ones, more ones rule puts 20 before 19 and already orders the builds; compare full frames first."
+ },
+ {
+  "fid": 6885,
+  "set": {
+   "visual": [
+    "Count the cubes in the green tower.",
+    "Count the cubes in the yellow tower.",
+    "Circle the shorter tower."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual step list had 5 lines."
+ },
+ {
+  "fid": 6886,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The counters tool loaded 7, the hidden answer, and shows it under the counters."
+ },
+ {
+  "fid": 6891,
+  "set": {
+   "concrete": [
+    "Build a cube tower for each number: 5, 2, 8.",
+    "Stand the towers side by side, bottoms lined up.",
+    "Put them in order from shortest to tallest.",
+    "Read the numbers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines each held two actions."
+ },
+ {
+  "fid": 6892,
+  "set": {
+   "concrete": [
+    "Build a cube tower for each number: 2, 7, 4.",
+    "Stand the towers side by side, bottoms lined up.",
+    "Put them in order from shortest to tallest.",
+    "Read the numbers."
+   ],
+   "visual": [
+    "Point to each cube train on the slide: 2, 7, 4.",
+    "Point to the trains from shortest to longest.",
+    "Write the numbers in that order."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6894,
+  "set": {
+   "concrete": [
+    "Build a cube tower for each number: 1, 9, 4.",
+    "Stand the towers side by side, bottoms lined up.",
+    "Put them in order from shortest to tallest.",
+    "Read the numbers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines each held two actions."
+ },
+ {
+  "fid": 6895,
+  "set": {
+   "concrete": [
+    "Build a cube tower for each number: 0, 6, 5.",
+    "Stand the towers side by side, bottoms lined up.",
+    "Put them in order from tallest to shortest.",
+    "Read the numbers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines each held two actions."
+ },
+ {
+  "fid": 6901,
+  "set": {
+   "visual": [
+    "Point to the flag on the slide.",
+    "Point to the car next to it.",
+    "Circle that car."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6909,
+  "set": {
+   "concrete": [
+    "Line up 5 cubes: red, green, blue, yellow, purple.",
+    "Put a flag at the right end, next to purple.",
+    "Touch each cube from the flag and say: 1st, 2nd, 3rd ...",
+    "Stop at the green cube."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line held two actions and the second was to say the answer."
+ },
+ {
+  "fid": 6911,
+  "set": {
+   "concrete": [
+    "Line up 4 cubes behind a flag: red, blue, yellow, green.",
+    "Point to the 3rd cube.",
+    "Pick up 3 cubes.",
+    "Compare how many cubes you used each time."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The line Look: 1 cube, then 3 cubes gave the reason that is the hidden answer."
+ },
+ {
+  "fid": 6912,
+  "set": {
+   "concrete": [
+    "Line up 5 counters behind a flag. They are the stars.",
+    "Touch each one from the flag and say: 1st, 2nd, 3rd, 4th, 5th.",
+    "Stop at 5th.",
+    "Look past it for more stars."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6913,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The counters tool loaded 6, the hidden answer, and shows it under the counters."
+ },
+ {
+  "fid": 6915,
+  "set": {
+   "concrete": [
+    "Put 4 counters in one part circle of a paper part-whole mat.",
+    "Put 3 counters in the other part circle.",
+    "Slide them all into the whole circle.",
+    "Count them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6916,
+  "set": {
+   "concrete": [
+    "Put 5 counters in one part circle of a paper part-whole mat: the bees.",
+    "Put 1 counter in the other part circle: the ant.",
+    "Slide them all into the whole circle.",
+    "Count them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6917,
+  "set": {
+   "concrete": [
+    "Put 1 counter in one part circle of a paper part-whole mat.",
+    "Put 2 counters in the other part circle.",
+    "Slide them all into the whole circle.",
+    "Count them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6918,
+  "set": {
+   "concrete": [
+    "Put 2 counters in one part circle of a paper part-whole mat.",
+    "Put 6 counters in the other part circle.",
+    "Slide them all into the whole circle.",
+    "Count them."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the model on the slide. The whole is on the side.",
+    "Count the dots in each part.",
+    "Count all the dots.",
+    "Write the numbers in the model."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      8,
+      2,
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Both tools showed the parts 2 and 6, which the slide asks the student to write; lines held two actions."
+ },
+ {
+  "fid": 6919,
+  "set": {
+   "concrete": [
+    "Put 5 counters in one part circle of a paper part-whole mat.",
+    "Put 4 counters in the other part circle.",
+    "Slide them all into the whole circle.",
+    "Count them."
+   ],
+   "visual": [
+    "Point to the model on the slide: the whole is at the bottom.",
+    "Point to 5 and 4 in the top circles.",
+    "Draw 5 dots and 4 dots.",
+    "Count them all."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6920,
+  "set": {
+   "concrete": [
+    "Put 3 counters in one part circle of a paper part-whole mat.",
+    "Put 5 counters in the other part circle.",
+    "Slide them all into the whole.",
+    "Count them."
+   ],
+   "visual": [
+    "Point to the parts on the slide: 3 and 5.",
+    "Point to the empty whole at the top.",
+    "Say 5.",
+    "Count on 3 more on your fingers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6921,
+  "set": {
+   "concrete": [
+    "Put 7 counters in one part and 2 in the other.",
+    "Slide them all into the whole.",
+    "Count the whole.",
+    "Compare it with 5."
+   ],
+   "visual": [
+    "Point to 7, 2 and 5 on the slide.",
+    "Draw 7 dots and 2 dots.",
+    "Count all the dots.",
+    "Compare with 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6922,
+  "set": {
+   "concrete": [
+    "Put 6 counters in the whole.",
+    "Move 2 to one part.",
+    "Move the rest to the other part.",
+    "Count them."
+   ],
+   "visual": [
+    "Point to 6 in the whole and 2 in the part on the slide.",
+    "Draw 6 dots.",
+    "Circle 2 of them.",
+    "Count the dots not circled."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6923,
+  "set": {
+   "concrete": [
+    "Lay 2 bundles of 10 straws and 4 single straws.",
+    "Count the bundles: 10, 20.",
+    "Count on the singles.",
+    "Say the number you stop on."
+   ],
+   "visual": [
+    "Point to the 2 tens on the slide: 10, 20.",
+    "Point to the 4 ones.",
+    "Count on from 20."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 2,
+     "ones": 4
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Lines held two actions; the visual tool opened an empty base ten mat while the steps point to 2 tens and 4 ones."
+ },
+ {
+  "fid": 6924,
+  "set": {
+   "concrete": [
+    "Put 10 counters in the whole of a mat.",
+    "Move 6 to one part.",
+    "Move the rest to the other part.",
+    "Count them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 10,
+     "parts": [
+      6,
+      4
+     ],
+     "start": "whole",
+     "hide": "part"
+    }
+   ],
+   "visual": [
+    "Point to 10 in the whole on the slide.",
+    "Point to 6 in the part.",
+    "Put 6 dots on a ten frame.",
+    "Count the empty squares."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The part-whole mat showed the other part 4, the hidden answer; lines held two actions."
+ },
+ {
+  "fid": 6926,
+  "set": {
+   "concrete": [
+    "Build 50 with 5 rods in the whole of a part-whole mat.",
+    "Slide the rods to one part.",
+    "Count the rods in 10s.",
+    "Count the cubes left for the other part."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the 5 tens on the slide.",
+    "Count them in 10s.",
+    "Look for any ones.",
+    "Write the tens and the ones in the 2 parts."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The part-whole mat showed the parts 50 and 0, the hidden answer; lines held two actions."
+ },
+ {
+  "fid": 6927,
+  "set": {
+   "concrete": [
+    "Build 28 with 2 rods and 8 cubes in the whole of a part-whole mat.",
+    "Slide the rods to one part.",
+    "Slide the cubes to the other part.",
+    "Count each part."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Count the 2 yellow tens in 10s.",
+    "Count the red ones.",
+    "Point to 28 in the whole.",
+    "Write the parts in the empty circles."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The part-whole mat showed the parts 20 and 8, the hidden answer; lines held two actions."
+ },
+ {
+  "fid": 6928,
+  "set": {
+   "concrete": [
+    "Build 35 with rods and cubes in the whole of a part-whole mat.",
+    "Slide the rods to one part.",
+    "Slide the cubes to the other part.",
+    "Count each part."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Lines held two actions; the tool opened an empty base ten mat, not a part-whole mat."
+ },
+ {
+  "fid": 6929,
+  "set": {
+   "concrete": [
+    "Build 41 with 4 rods and 1 cube in the bottom whole of a part-whole mat.",
+    "Slide the rods to one top part.",
+    "Slide the cube to the other top part.",
+    "Count each part."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Count the 4 yellow tens in 10s.",
+    "Point to the 1 red one.",
+    "Write the parts in the top circles."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The part-whole mat showed the parts 40 and 1, the hidden answer; lines held two actions."
+ },
+ {
+  "fid": 6930,
+  "set": {
+   "concrete": [
+    "Build 34 with 3 rods and 4 cubes in the whole of a part-whole mat.",
+    "Slide the rods to one part.",
+    "Slide the cubes to the other part.",
+    "Count each part."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Count the 3 yellow tens in 10s.",
+    "Count the 4 red ones.",
+    "Write the parts in the empty circles."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The part-whole mat showed the parts 30 and 4, the hidden answer; lines held two actions."
+ },
+ {
+  "fid": 6931,
+  "set": {
+   "concrete": [
+    "Lay the rods and cubes you see on the slide.",
+    "Count the rods: the tens.",
+    "Count the cubes: the ones."
+   ],
+   "visual": [
+    "Count the tens on the slide.",
+    "Count the ones on the slide."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6932,
+  "set": {
+   "visual": [
+    "Point to 23 and 20 on the slide.",
+    "Draw 23 as rods and squares.",
+    "Circle the 2 rods.",
+    "Count the squares not circled."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6933,
+  "set": {
+   "concrete": [
+    "Build 36 with rods and cubes in the whole of a part-whole mat.",
+    "Slide the rods to one part.",
+    "Slide the cubes to the other part.",
+    "Count each part."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw the model with 36 in the whole.",
+    "Draw the rods in one part and the small squares in the other.",
+    "Count each part.",
+    "Find the match in a, b or c."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Lines held two actions; the tool opened an empty base ten mat, not a part-whole mat."
+ },
+ {
+  "fid": 6934,
+  "set": {
+   "concrete": [
+    "Build 28 with 2 rods and 8 cubes.",
+    "Count the rods in 10s.",
+    "Count on the cubes.",
+    "Check what each child says."
+   ],
+   "visual": [
+    "Draw 2 rods and 8 small squares.",
+    "Count the rods in 10s.",
+    "Count on the squares.",
+    "Check what each child says."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6935,
+  "set": {
+   "concrete": [
+    "Put 3 rods and 4 cubes on the parts of a mat.",
+    "Push them together into the whole.",
+    "Count the rods: 10, 20, 30.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to 4 and 30 in the parts on the slide.",
+    "Draw 3 rods for 30 and 4 squares for 4.",
+    "Count the rods: 10, 20, 30.",
+    "Count on the squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6936,
+  "set": {
+   "concrete": [
+    "Build 26 with rods and cubes in the whole of a part-whole mat.",
+    "Slide the rods to one part.",
+    "Slide the cubes to the other part.",
+    "Count each part."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to 26 in the whole and the empty box on the slide.",
+    "Draw 1 long rod for each ten in the box.",
+    "Draw 1 small square for each one.",
+    "Write the parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Lines held two actions; the tool opened an empty base ten mat, not a part-whole mat."
+ },
+ {
+  "fid": 6938,
+  "set": {
+   "concrete": [
+    "Hold a real solid like the one on the slide.",
+    "Touch each face.",
+    "Look at the shape of each face.",
+    "Try to roll it."
+   ],
+   "visual": [
+    "Point to the yellow shape on the slide.",
+    "Point to each face.",
+    "Look at the shape of each face.",
+    "Say the name of the shape."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6939,
+  "set": {
+   "concrete": [
+    "Do the actions: hand up, hand down, hand up, hand down.",
+    "Stop.",
+    "Do the next action."
+   ],
+   "visual": [
+    "Draw arrows: up, down, up, down.",
+    "Draw the next arrow."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "A line held two actions; arrow symbols were used; the pattern tool showed shapes, not up and down."
+ },
+ {
+  "fid": 6940,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The pattern tool showed circles and 9 shapes, not the rectangle, square, triangle pattern on the slide."
+ },
+ {
+  "fid": 6941,
+  "set": {
+   "concrete": [
+    "Lay counters in a row: blue, yellow, blue, yellow.",
+    "Put a string around each blue, yellow pair.",
+    "Say the pattern again.",
+    "Add the next 2 counters."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to each circle on the slide.",
+    "Say: blue, yellow, blue, yellow.",
+    "Say what comes next.",
+    "Draw the next 2 circles in the dashed boxes."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Lines held two actions; the counters were one color and the pattern tool showed red and blue cubes, not blue and yellow circles."
+ },
+ {
+  "fid": 6942,
+  "set": {
+   "concrete": [
+    "Lay real shapes in a row: rectangle, square, rectangle.",
+    "Put a hoop or string around each rectangle, square pair.",
+    "Say the pattern again.",
+    "Lay the next shape."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say: rectangle, square, rectangle.",
+    "Say what comes next.",
+    "Draw it in the dashed box."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Lines held two actions; the pattern tool showed circles and squares in a different order from the slide."
+ },
+ {
+  "fid": 6943,
+  "set": {
+   "concrete": [
+    "Lay real shapes in a row: triangle, square, triangle, square, triangle.",
+    "Put a hoop or string around each triangle, square pair.",
+    "Say the pattern again.",
+    "Find the next shape."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say: triangle, square, triangle, square, triangle.",
+    "Say what comes next.",
+    "Circle the shape that comes next."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Lines held two actions; the pattern tool showed circles and squares, not the triangles and squares on the slide."
+ },
+ {
+  "fid": 6944,
+  "set": {
+   "concrete": [
+    "Lay real shapes in a row: triangle, circle, triangle, circle.",
+    "Put a hoop or string around each triangle, circle pair.",
+    "Say the pattern again.",
+    "Find the next 2 shapes."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say: triangle, circle, triangle, circle.",
+    "Say what goes in the 2 empty boxes.",
+    "Circle the choice that fits."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Lines held two actions; the pattern tool showed circles and squares, not the triangles and circles on the slide."
+ },
+ {
+  "fid": 6945,
+  "set": {
+   "concrete": [
+    "Lay shape cards in a row: circle, circle, square, circle, circle, square.",
+    "Put a string around each circle, circle, square.",
+    "Say the pattern again.",
+    "Lay the next 2 cards."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say: circle, circle, square, circle, circle, square.",
+    "Say the pattern again from the start.",
+    "Draw the next 2 shapes in the 2 dashed boxes."
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "AAB",
+     "items": "shapes",
+     "repeats": 2,
+     "blanks": 2
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Lines held two actions; the pattern tool showed 3 repeats, not the 2 on the slide."
+ },
+ {
+  "fid": 6946,
+  "set": {
+   "concrete": [
+    "Lay shapes in a row: cube, cylinder, cube, cylinder, cube.",
+    "Put a string around each cube, cylinder pair.",
+    "Say the pattern again.",
+    "Lay the next shape."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say: cube, cylinder, cube, cylinder, cube.",
+    "Say the pattern again.",
+    "Circle the word for the next shape."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Lines held two actions; the pattern tool showed circles and squares, not cubes and cylinders."
+ },
+ {
+  "fid": 6947,
+  "set": {
+   "visual": [
+    "Draw circle, circle, square.",
+    "Draw it again.",
+    "Count: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "AAB",
+     "items": "shapes",
+     "repeats": 1,
+     "blanks": 3
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The pattern tool showed the full 6 shapes, the hidden answer; a line held two actions."
+ },
+ {
+  "fid": 6948,
+  "set": {
+   "concrete": [
+    "Lay shape cards: triangle, square, triangle, square, square, triangle.",
+    "Put a string around each triangle, square pair.",
+    "Look for a card that does not fit."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say: triangle, square, triangle, square, square, triangle.",
+    "Put a finger on each triangle, square pair.",
+    "Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6949,
+  "set": {
+   "visual": [
+    "Draw your 2 shapes.",
+    "Draw them again 2 more times.",
+    "Circle each pair."
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "AB",
+     "items": "shapes",
+     "repeats": 1,
+     "blanks": 4
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A line held two actions; the pattern tool showed a full sample pattern and 10 places, not the 6 empty boxes."
+ },
+ {
+  "fid": 6950,
+  "set": {
+   "concrete": [
+    "Lay shape cards: square, triangle, square, triangle.",
+    "Put a string around the first 2.",
+    "Check if the next 2 match them."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Say: square, triangle, square, triangle.",
+    "Check if the next 2 match the first 2.",
+    "Circle the words for the part that repeats."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Lines held two actions; the pattern tool showed circles and squares, not squares and triangles."
+ },
+ {
+  "fid": 6951,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The counters tool showed the count 5, the hidden answer, straight away."
+ },
+ {
+  "fid": 6956,
+  "set": {
+   "concrete": [
+    "Put 4 counters in one hoop and 4 in another. They are the cookies.",
+    "Line the 2 groups up, one under the other, 1 to 1.",
+    "Check that none are left over.",
+    "Count all the counters together."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was a statement, not an action, and the steps never found the whole."
+ },
+ {
+  "fid": 6957,
+  "set": {
+   "concrete": [
+    "Build each pair with cubes: A 4 and 4, B 5 and 3, C 6 and 2.",
+    "Line up each pair 1 to 1.",
+    "Look for any left over."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6960,
+  "set": {
+   "visual": [
+    "Count the grapes in each red circle on the slide: 6 and 6.",
+    "Match 1 to 1: point to one in each group at a time.",
+    "Look for any left over.",
+    "Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6961,
+  "set": {
+   "visual": [
+    "Count the oranges on each plate on the slide.",
+    "Match 1 to 1: point to one in each group at a time.",
+    "Look for any left over.",
+    "Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6962,
+  "set": {
+   "concrete": [
+    "Put 10 counters in a row.",
+    "Share them into 2 hoops: 1 for this hoop, 1 for that hoop.",
+    "Count each hoop.",
+    "Check they match."
+   ],
+   "visual": [
+    "Point to the 2 rows of counters on the slide.",
+    "Count the counters in each row.",
+    "Check that the 2 rows match."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The picture steps circled the half, the hidden answer; lines held two actions."
+ },
+ {
+  "fid": 6963,
+  "set": {
+   "visual": [
+    "Count the counters in each red circle on the slide: 5 and 2.",
+    "Match 1 to 1: point to one in each group at a time.",
+    "Look for any left over.",
+    "Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6964,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle once.",
+    "Open it.",
+    "Touch each part.",
+    "Count the parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 1,
+     "shade": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The paper fold tool opened already folded, with its Equal parts count showing 2, the hidden answer; lines held two actions."
+ },
+ {
+  "fid": 6967,
+  "set": {
+   "visual": [
+    "Point to the square on the slide.",
+    "Trace the blue part.",
+    "Trace the white part.",
+    "Check if they are the same size."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6974,
+  "set": {
+   "concrete": [
+    "Cut out paper copies of the 2 circles.",
+    "Cut each one on its line.",
+    "Lay one part on the other.",
+    "Find the one that matches."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6975,
+  "set": {
+   "concrete": [
+    "Cut a paper rectangle into 4 equal strips.",
+    "Put the 2 shaded strips together.",
+    "Lay them on the 2 white strips.",
+    "Check if they match."
+   ],
+   "visual": [
+    "Point to the 4 strips on the slide.",
+    "Point to the 2 shaded strips.",
+    "Point to the 2 white strips.",
+    "Check if they are the same size."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6976,
+  "set": {
+   "visual": [
+    "Point to the 2 parts on the slide.",
+    "Trace the small part.",
+    "Trace the big part.",
+    "Check if they are the same size."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6977,
+  "set": {
+   "concrete": [
+    "Fold a paper square corner to corner.",
+    "Lay one triangle on the other.",
+    "Check if they match."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6979,
+  "set": {
+   "visual": [
+    "Draw 2 circles.",
+    "Share 8 dots between them.",
+    "Circle 1 group.",
+    "Count its dots."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6980,
+  "set": {
+   "concrete": [
+    "Put a loop of string on the table for each red circle on the slide.",
+    "Put 1 counter in each loop. They are the stars.",
+    "Touch each loop.",
+    "Count the loops."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6983,
+  "set": {
+   "concrete": [
+    "Put out 4 paper plates.",
+    "Put 3 counters on each plate. They are the stars.",
+    "Line the plates up.",
+    "Check if they all match."
+   ],
+   "visual": [
+    "Point to the 4 red circles on the slide.",
+    "Count the stars in each circle.",
+    "Check if they all match.",
+    "Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 6984,
+  "set": {
+   "visual": [
+    "Point to the 4 plates on the slide.",
+    "Circle 1 plate.",
+    "Count its cookies."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6986,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The sharing tool built only option A, the hidden answer, not all 3 options in the steps."
+ },
+ {
+  "fid": 6987,
+  "set": {
+   "visual": [
+    "Point to the 4 plates on the slide.",
+    "Circle 1 plate.",
+    "Count its counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6990,
+  "set": {
+   "concrete": [
+    "Share 8 counters onto 4 plates, 1 at a time.",
+    "Count the counters on 1 plate.",
+    "Push 2 plates together.",
+    "Count the counters on them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6992,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half.",
+    "Fold it in half again.",
+    "Open it.",
+    "Count the parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 1,
+     "shade": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4,
+     "shade": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The paper fold and fraction bar tools showed the parts count 4, the hidden answer, straight away; lines held two actions."
+ },
+ {
+  "fid": 6996,
+  "set": {
+   "concrete": [
+    "Give paper copies of A, B.",
+    "Cut each one along its lines.",
+    "Stack the parts of each one.",
+    "Find the one with 4 parts that match."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6998,
+  "set": {
+   "concrete": [
+    "Give paper copies of A, B.",
+    "Cut each one along its lines.",
+    "Stack the parts of each one.",
+    "Find the one with 4 strips that match."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 6999,
+  "set": {
+   "concrete": [
+    "Give paper copies of A, B, C.",
+    "Cut each one along its lines.",
+    "Stack the parts of each one.",
+    "Count the shaded parts in each."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ }
+]

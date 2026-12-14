@@ -1,0 +1,1276 @@
+[
+ {
+  "fid": 6400,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The track left a blank box at square 4, the answer square; show the plain track."
+ },
+ {
+  "fid": 6403,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 3
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The track left a blank box at square 6, the answer square; show the plain track."
+ },
+ {
+  "fid": 6404,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 7,
+     "marker": 6
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The track hid square 2, the answer; show the plain track like the slide."
+ },
+ {
+  "fid": 6407,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 5
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The track left a blank box at square 3, the answer square; show the plain track."
+ },
+ {
+  "fid": 6409,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "square",
+      "circle"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The shape tool showed the names, so it named the square; hide the names."
+ },
+ {
+  "fid": 6415,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 1
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The track left a blank box at square 5, the answer square; show the plain track."
+ },
+ {
+  "fid": 6418,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 6
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The track left a blank box at square 3, the answer square; show the plain track."
+ },
+ {
+  "fid": 6422,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 2
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The track left a blank box at square 4, the answer square; show the plain track."
+ },
+ {
+  "fid": 6423,
+  "set": {
+   "visual": [
+    "Count the parts in A and B.",
+    "Circle the shape with 2 equal parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "2 equal parts is not a half (each part is); end with the action instead."
+ },
+ {
+  "fid": 6424,
+  "set": {
+   "visual": [
+    "Count the parts in A and B.",
+    "Circle the shape with 4 equal parts."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "4 equal parts is quarters was not an action and read wrong; end with the action."
+ },
+ {
+  "fid": 6427,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk, pointing left.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count the quarter turns until it points right.",
+    "Say the turn."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions; count and stop are now one step."
+ },
+ {
+  "fid": 6428,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk, pointing down.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count the quarter turns until it points left.",
+    "Say the turn."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions; count and stop are now one step."
+ },
+ {
+  "fid": 6429,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk, pointing right.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count the quarter turns until it points right.",
+    "Say the turn."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions; count and stop are now one step."
+ },
+ {
+  "fid": 6430,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk, pointing up.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count the quarter turns until it points left.",
+    "Say the turn."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions; count and stop are now one step."
+ },
+ {
+  "fid": 6431,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk, pointing right.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count the quarter turns until it points left.",
+    "Say the turn."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions; count and stop are now one step."
+ },
+ {
+  "fid": 6432,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk, pointing left.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count the quarter turns until it points right.",
+    "Say the turn."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions; count and stop are now one step."
+ },
+ {
+  "fid": 6436,
+  "set": {
+   "concrete": [
+    "Put a paper arrow on the desk, pointing left.",
+    "Turn it clockwise a quarter turn at a time.",
+    "Count the quarter turns until it points up.",
+    "Say the turn."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions; count and stop are now one step."
+ },
+ {
+  "fid": 6447,
+  "set": {
+   "concrete": [
+    "Put 1 counter for Mo's cookie.",
+    "Put the same again: 1 more.",
+    "Put 3 counters in a row below.",
+    "Compare the 2 rows."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6452,
+  "set": {
+   "concrete": [
+    "Make it: cut a paper copy of each square on its line.",
+    "Lay one part on the other."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The Exit slide shows 2 squares, A and B, but the step cut only 1; cut a copy of each."
+ },
+ {
+  "fid": 6453,
+  "set": {
+   "concrete": [
+    "Make it: cut a paper copy of each circle on its line.",
+    "Lay one part on the other."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The slide shows 2 circles, A and B, but the step cut only 1; cut a copy of each."
+ },
+ {
+  "fid": 6462,
+  "set": {
+   "visual": [
+    "Point to the middle of the slide's line: 15.",
+    "Point to the red arrow.",
+    "Check if the arrow is on 15."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Saying 'on 15 or before it' told students where the arrow is; just check it against 15."
+ },
+ {
+  "fid": 6463,
+  "set": {
+   "concrete": [
+    "Slide 20 beads on a rekenrek.",
+    "Slide beads back 1 at a time, to just before 20.",
+    "Count the beads that are left."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Sliding exactly 1 bead back built 19, the answer; let students choose how far back to go."
+ },
+ {
+  "fid": 6470,
+  "set": {
+   "concrete": [
+    "Slide 18 beads on a rekenrek: 10 and 8.",
+    "Count how many more beads make 20.",
+    "Circle the arrow that is that close to 20."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Line 2 was a fragment, not an action; end with the step on the slide."
+ },
+ {
+  "fid": 6484,
+  "set": {
+   "visual": [
+    "Point to the red middle mark: 25.",
+    "Find if 22 and 27 are less or more than 25.",
+    "Draw the arrow for 22.",
+    "Draw the arrow for 27."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines 2 and 3 each held two actions; one action per line now."
+ },
+ {
+  "fid": 6490,
+  "set": {
+   "visual": [
+    "Point to 30 and 40 on the slide's line.",
+    "Point to the middle mark: 35.",
+    "Find if each arrow is near 30, 35 or 40.",
+    "Estimate each number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6491,
+  "set": {
+   "concrete": [
+    "Put a counter on 30 on your desk number line, 30 to 40.",
+    "Put a finger on 35.",
+    "Slide the counter right, but stop before your finger.",
+    "Write the number under the counter."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Sliding exactly 1 step landed on 31, the answer shown; let students choose a number before 35."
+ },
+ {
+  "fid": 6493,
+  "set": {
+   "concrete": [
+    "Put 3 red counters in a row.",
+    "Put 1 yellow counter at the end.",
+    "Count the red counters.",
+    "Count on the yellow one."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 3 held two actions; split into 2 lines."
+ },
+ {
+  "fid": 6494,
+  "set": {
+   "concrete": [
+    "Build a tower of 6 cubes.",
+    "Build a tower of 5 cubes.",
+    "Add 1 cube to the tower of 5.",
+    "Compare the 2 towers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6495,
+  "set": {
+   "visual": [
+    "Point to the 5 red and 5 yellow dots on the slide.",
+    "Count them all.",
+    "Swap the parts: it is 5 and 5 again."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Line 3 ended with a fragment that repeated the hidden answer note; keep the action only."
+ },
+ {
+  "fid": 6496,
+  "set": {
+   "concrete": [
+    "Put 4 red and 2 yellow counters in the 2 parts of a part-whole mat.",
+    "Swap the 2 parts.",
+    "Push them all into the whole.",
+    "Count them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 6,
+     "parts": [
+      4,
+      2
+     ],
+     "start": "parts"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Step list had 5 lines; the mat now opens with the counters in the parts, as the steps start."
+ },
+ {
+  "fid": 6497,
+  "set": {
+   "concrete": [
+    "Put 2 red and 1 yellow counter in the 2 parts of a part-whole mat.",
+    "Swap the 2 parts.",
+    "Push them all into the whole.",
+    "Count them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 3,
+     "parts": [
+      2,
+      1
+     ],
+     "start": "parts"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Line 4 held two actions; the mat now opens with the counters in the parts, as the steps start."
+ },
+ {
+  "fid": 6498,
+  "set": {
+   "concrete": [
+    "Put 2 red and 1 yellow counter in the 2 parts of a part-whole mat.",
+    "Swap the 2 parts.",
+    "Push them all into the whole.",
+    "Count them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 3,
+     "parts": [
+      2,
+      1
+     ],
+     "start": "parts"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Line 4 held two actions; the mat now opens with the counters in the parts, as the steps start."
+ },
+ {
+  "fid": 6499,
+  "set": {
+   "concrete": [
+    "Put 6 red and 1 yellow counter in the 2 parts of a part-whole mat.",
+    "Push them all into the whole.",
+    "Count them.",
+    "Swap the 2 parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 7,
+     "parts": [
+      6,
+      1
+     ],
+     "start": "parts"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Step list had 6 lines; the mat now opens with the counters in the parts, as the steps start."
+ },
+ {
+  "fid": 6500,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      9,
+      6,
+      3
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      9,
+      6,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Both tools loaded 6 and 3 as the parts, which told students 9 is the whole; open an empty model."
+ },
+ {
+  "fid": 6505,
+  "set": {
+   "concrete": [
+    "Put 2 counters and 1 counter in the parts.",
+    "Count them all.",
+    "Swap the parts.",
+    "Count them all again."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6506,
+  "set": {
+   "concrete": [
+    "Put 8 counters in the whole.",
+    "Take away 6.",
+    "Count what is left.",
+    "Do the same for 8 − 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 6 lines."
+ },
+ {
+  "fid": 6507,
+  "set": {
+   "concrete": [
+    "Put 3 counters for the sheep and 5 for the cows.",
+    "Count them all.",
+    "Cover the sheep.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 6 lines."
+ },
+ {
+  "fid": 6508,
+  "set": {
+   "concrete": [
+    "Put 9 counters in the whole.",
+    "Split them into 2 and 7.",
+    "Take the 2 away.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6509,
+  "set": {
+   "concrete": [
+    "Put 9 counters in the whole.",
+    "Cover 6.",
+    "Count what is left.",
+    "Do the same with 3 covered."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 6 lines."
+ },
+ {
+  "fid": 6511,
+  "set": {
+   "concrete": [
+    "Put 7 counters in the whole.",
+    "Take away 2.",
+    "Count what is left.",
+    "Do the same for 7 − 5."
+   ],
+   "visual": [
+    "Point to the model on the slide: 7, 2 and 5.",
+    "Cover the 2 with your finger.",
+    "Look at the other part.",
+    "Do the same with the 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines and visual list had 5."
+ },
+ {
+  "fid": 6512,
+  "set": {
+   "concrete": [
+    "Count out 10 counters for the card 10.",
+    "Take away 4.",
+    "Count what is left.",
+    "Do the same for 10 − 6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 7 lines."
+ },
+ {
+  "fid": 6514,
+  "set": {
+   "concrete": [
+    "Put 3 counters on the table.",
+    "Try to take away 8.",
+    "Now start with 8 counters.",
+    "Take away 3."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6516,
+  "set": {
+   "visual": [
+    "Point to box A.",
+    "Touch each ball as you count.",
+    "Do the same for box B.",
+    "Find the box with 3 balls."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines 1 and 2 each held two actions; one action per line now."
+ },
+ {
+  "fid": 6519,
+  "set": {
+   "concrete": [
+    "Put counters on a ten frame, 1 at a time.",
+    "Fill the top row first.",
+    "Count as you go.",
+    "Stop when you have 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe"
+    }
+   ],
+   "visual": [
+    "Draw counters in the frame, 1 at a time.",
+    "Fill the top row first.",
+    "Stop when you have drawn 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Steps spelled out the answer (5 on top, 1 below) and both tools showed 6 counters; open an empty frame."
+ },
+ {
+  "fid": 6521,
+  "set": {
+   "visual": [
+    "Point to Ali's 6 cubes and Sara's 3 cubes on the slide.",
+    "Match each cube with a finger to a partner.",
+    "Point to any cubes with no partner."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 1 held two actions; dropped the extra one."
+ },
+ {
+  "fid": 6522,
+  "set": {
+   "visual": [
+    "Point to Mona's 4 cubes and Khalid's 7 cubes on the slide.",
+    "Match each cube with a finger to a partner.",
+    "Point to any cubes with no partner."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 1 held two actions; dropped the extra one."
+ },
+ {
+  "fid": 6530,
+  "set": {
+   "concrete": [
+    "Make a row of 5 cubes.",
+    "Match the balls in each box to the 5 cubes.",
+    "Check if any cubes have no ball.",
+    "Circle each box with fewer than 5."
+   ],
+   "visual": [
+    "Count the balls in box A.",
+    "Count the balls in box B.",
+    "Count the balls in box C.",
+    "Circle each box with fewer than 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete ended with a rule, not an action; visual lines held two actions each."
+ },
+ {
+  "fid": 6531,
+  "set": {
+   "visual": [
+    "Point to Ali's 5 cubes and Sara's 5 cubes on the slide.",
+    "Match each cube with a finger to a partner.",
+    "Point to any cubes with no partner."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line 1 held two actions; dropped the extra one."
+ },
+ {
+  "fid": 6538,
+  "set": {
+   "visual": [
+    "Color 1 counter.",
+    "Leave the next counter white.",
+    "Keep going until each counter is done.",
+    "Count the colored counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The slide has 2 rows of 3, so stopping at the end of a row colors only 2."
+ },
+ {
+  "fid": 6550,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool opened with the circle already cut in half, which is the answer."
+ },
+ {
+  "fid": 6551,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "folds": [
+      "half"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool opened with the square already cut in half; flat paper to fold now."
+ },
+ {
+  "fid": 6552,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Symmetry lines show 2 lines and 4 parts; the slide has 1 line and 2 parts."
+ },
+ {
+  "fid": 6556,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "half"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool opened with the rectangle already cut in half; flat paper to fold now."
+ },
+ {
+  "fid": 6557,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "square",
+      "square"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide shows 3 squares, not 1."
+ },
+ {
+  "fid": 6560,
+  "set": {
+   "concrete": [
+    "Put 4 counters on a mat.",
+    "Cover 2 with your hand.",
+    "Count the counters you can see."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "After lifting the hand nothing is hidden; the missing part is the counters you can see."
+ },
+ {
+  "fid": 6561,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 1,
+     "frames": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 1,
+     "frames": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The yellow counter went in a second frame; the steps push all 6 together."
+ },
+ {
+  "fid": 6568,
+  "set": {
+   "concrete": [
+    "Put 9 counters on the whole circle of a part-whole mat.",
+    "Move 3 to one part.",
+    "Move the rest to the other part.",
+    "Count them to check if it is 5."
+   ],
+   "visual": [
+    "Point to the whole 9 and the part 3 on the slide.",
+    "Count on from 3 to 9 on your fingers.",
+    "Count your fingers.",
+    "Check if it is 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists had 5 lines."
+ },
+ {
+  "fid": 6570,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "folds": [
+      "half",
+      "half"
+     ]
+    }
+   ],
+   "visual": [
+    "Count the parts in A.",
+    "Count the parts in B.",
+    "Circle the shape that shows a fourth."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    },
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The tools showed only shape A, the answer; visual had 5 lines."
+ },
+ {
+  "fid": 6576,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      1,
+      3,
+      1,
+      3
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      1,
+      3,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The fair-share tool says Not fair yet straight away, which answers the question."
+ },
+ {
+  "fid": 6580,
+  "set": {
+   "concrete": [
+    "Put out 8 counters for the apples.",
+    "Share them onto 4 plates, 1 at a time.",
+    "Hold up 1 plate.",
+    "Count its counters."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Line 1 was not a full sentence."
+ },
+ {
+  "fid": 6584,
+  "set": {
+   "concrete": [
+    "Fold a paper square in half and in half again.",
+    "Open it.",
+    "Touch each part as you count.",
+    "Fold it back up to check the parts match."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The parts of an uncut square cannot be stacked."
+ },
+ {
+  "fid": 6589,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "folds": [
+      "half",
+      "half"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "square"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tools opened already cut in half; the slide shows an uncut sandwich to split."
+ },
+ {
+  "fid": 6590,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 3,
+     "unequal": true,
+     "shade": 1
+    },
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    },
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 2,
+     "shade": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 3,
+     "unequal": true,
+     "shade": 1
+    },
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    },
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 2,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tools showed only shape B, the answer; now A, B and C."
+ },
+ {
+  "fid": 6591,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "half",
+      "half"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "rectangle"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tools opened already cut in half; the slide shows an uncut bar to split."
+ },
+ {
+  "fid": 6593,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "half",
+      "half"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "rectangle"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tools opened already cut in half; the slide shows an uncut rectangle to split."
+ },
+ {
+  "fid": 6595,
+  "set": {
+   "concrete": [
+    "Fold 1 paper square in half, then in half again.",
+    "Fold another paper square into 4 equal parts a different way.",
+    "Fold each square back up to check the parts match."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "folds": [
+      "half",
+      "half"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "square"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Uncut parts cannot be stacked, and the tools opened already cut while the slide shows 2 uncut squares."
+ },
+ {
+  "fid": 6598,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The 8 went in a second frame, so the empty boxes the steps count were not there."
+ },
+ {
+  "fid": 6599,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The 3 went in a second frame, so the empty boxes the steps count were not there."
+ }
+]

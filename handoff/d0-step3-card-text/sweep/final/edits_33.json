@@ -1,0 +1,1184 @@
+[
+ {
+  "fid": 6602,
+  "set": {
+   "visual": [
+    "Point to the 2 ten frames on the slide: 17 red dots.",
+    "Compare with 18 + 2 = 20: there is 1 fewer red dot.",
+    "Count the empty boxes."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows 17 red dots and 3 empty boxes, not 18 dots and 2 empty boxes."
+ },
+ {
+  "fid": 6613,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded a jug and a mug; the slide and steps show 2 glasses, one full and one empty."
+ },
+ {
+  "fid": 6614,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded a jug and a mug; the slide and steps show 2 glasses, one full and one empty."
+ },
+ {
+  "fid": 6621,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.85,
+      0.12,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded a cup, a jug and a bucket; the slide shows 3 glasses."
+ },
+ {
+  "fid": 6623,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The scoop tool filled the cup in halves, so nearly empty could not be made; open an empty glass to fill."
+ },
+ {
+  "fid": 6624,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded a cup, a jug and a bucket and left out glass D; no tool shows 4 glasses."
+ },
+ {
+  "fid": 6631,
+  "set": {
+   "visual": [
+    "Draw 2 long rods and 4 small squares.",
+    "Count the rods in 10s.",
+    "Count on the squares."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Writing 2 under the rods and 4 under the squares spelled out 24 digit by digit."
+ },
+ {
+  "fid": 6632,
+  "set": {
+   "visual": [
+    "Draw 4 long rods and 3 small squares.",
+    "Count the rods in 10s.",
+    "Count on the squares."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Writing 4 under the rods and 3 under the squares spelled out 43 digit by digit."
+ },
+ {
+  "fid": 6633,
+  "set": {
+   "visual": [
+    "Draw 3 long rods and 9 small squares.",
+    "Count the rods in 10s.",
+    "Count on the squares."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Writing 3 under the rods and 9 under the squares spelled out 39 digit by digit."
+ },
+ {
+  "fid": 6637,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded an apple and a cube; the slide shows a melon and a paper clip, which the balance cannot show."
+ },
+ {
+  "fid": 6639,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded a cube and an apple; the slide shows a book and a pencil, which the balance cannot show."
+ },
+ {
+  "fid": 6641,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded an apple and a cube; the slide shows a book and a paper clip, which the balance cannot show."
+ },
+ {
+  "fid": 6642,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded an apple and a cube; the slide shows a bucket and a spoon, which the balance cannot show."
+ },
+ {
+  "fid": 6644,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded 2 cups and a ball; the slide shows a bucket and a ball, which the balance cannot show."
+ },
+ {
+  "fid": 6646,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools loaded an apple, or a bottle that weighs the same as the ball so the beam stays level; the balance has no bottle."
+ },
+ {
+  "fid": 6647,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded a cube and an apple; the slide shows a bag and a can, which the balance cannot show."
+ },
+ {
+  "fid": 6648,
+  "set": {
+   "concrete": [
+    "Hold a real paper clip in your hand.",
+    "Feel how heavy it is.",
+    "Compare its size with your hand.",
+    "Pick the word cards that fit."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 6 lines."
+ },
+ {
+  "fid": 6649,
+  "set": {
+   "concrete": [
+    "Hold a real melon in your hands.",
+    "Feel how heavy it is.",
+    "Compare its size with your hand.",
+    "Pick the word cards that fit."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 6 lines."
+ },
+ {
+  "fid": 6650,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded an apple and a cube; the slide shows a book and a pencil, which the balance cannot show."
+ },
+ {
+  "fid": 6652,
+  "set": {
+   "concrete": [
+    "Put a counter on 7 on a number track.",
+    "Move it 1 box at a time: 8, 9.",
+    "Move it 1 more box.",
+    "Say the number for that box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The tool hides 10, so the number you land on cannot be read."
+ },
+ {
+  "fid": 6655,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "blink"
+     ],
+     "groups": [
+      "seconds",
+      "minutes",
+      "hours"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "blink"
+     ],
+     "groups": [
+      "seconds",
+      "minutes",
+      "hours"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Sorter loaded 5 activities the slide does not show; keep only blink."
+ },
+ {
+  "fid": 6656,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "school day"
+     ],
+     "groups": [
+      "seconds",
+      "minutes",
+      "hours"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "school day"
+     ],
+     "groups": [
+      "seconds",
+      "minutes",
+      "hours"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Sorter loaded 5 activities the slide does not show; keep only school day."
+ },
+ {
+  "fid": 6657,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "eat lunch"
+     ],
+     "groups": [
+      "seconds",
+      "minutes",
+      "hours"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      "eat lunch"
+     ],
+     "groups": [
+      "seconds",
+      "minutes",
+      "hours"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Sorter loaded 5 activities the slide does not show; keep only eat lunch."
+ },
+ {
+  "fid": 6661,
+  "set": {
+   "concrete": [
+    "Hold a real stopwatch.",
+    "Start it.",
+    "Stop it after a short time.",
+    "Point to the number above the s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6668,
+  "set": {
+   "concrete": [
+    "Put 2 counters in one hoop for the dogs.",
+    "Put 1 counter in another hoop for the cat.",
+    "Count each hoop.",
+    "Count them all."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6669,
+  "set": {
+   "concrete": [
+    "Put a counter on a paper log for each frog on the log.",
+    "Put a counter on a blue paper pond for each frog in the pond.",
+    "Count each group.",
+    "Count them all."
+   ],
+   "visual": [
+    "Point to each frog on the log on the slide.",
+    "Point to each frog in the pond.",
+    "Count each group.",
+    "Count all the frogs."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists had 5 lines."
+ },
+ {
+  "fid": 6672,
+  "set": {
+   "concrete": [
+    "Put a counter in a sky hoop for each bird in the sky.",
+    "Put a counter in a tree hoop for each bird in the tree.",
+    "Count each hoop.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to each bird in the sky on the slide.",
+    "Point to each bird in the tree.",
+    "Count each group.",
+    "Count all the birds."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions and the visual list had 5 lines."
+ },
+ {
+  "fid": 6674,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      6,
+      0
+     ],
+     "answer": 6
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The part-whole tool showed the whole 6, which is the asked answer."
+ },
+ {
+  "fid": 6675,
+  "set": {
+   "concrete": [
+    "Put 7 counters in one hoop for the apples.",
+    "Leave the pear hoop empty.",
+    "Count all the counters."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Count all: 7 stated the whole, which is part of the hidden answer."
+ },
+ {
+  "fid": 6683,
+  "set": {
+   "visual": [
+    "Draw 4 dots in a row and 4 dots below.",
+    "Draw 3 dots in a row and 7 dots below.",
+    "Match the dots 1 to 1 in each pair.",
+    "Write each sign: the open side faces the greater number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6686,
+  "set": {
+   "concrete": [
+    "Show five with your fingers.",
+    "Show 5 with a tower of 5 cubes.",
+    "Build towers of 8 and 2 cubes.",
+    "Compare the heights each time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6692,
+  "set": {
+   "visual": [
+    "Put a finger on 0 on a number track.",
+    "Jump 2 boxes at a time: 2, 4, 6.",
+    "Jump 2 more boxes.",
+    "Say the number for that box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The tool hides 8, so the number you land on cannot be read."
+ },
+ {
+  "fid": 6693,
+  "set": {
+   "visual": [
+    "Open the hundred chart.",
+    "Point to 5, 10, 15.",
+    "Count on 5 more squares.",
+    "Say the number for that square."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The tool hides 20, so the number you land on cannot be read."
+ },
+ {
+  "fid": 6697,
+  "set": {
+   "concrete": [
+    "Copy the slide picture with counters.",
+    "Count the rows.",
+    "Count the counters in 1 row.",
+    "Count all the counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6698,
+  "set": {
+   "visual": [
+    "Point to each row of the left picture.",
+    "Count each row.",
+    "Do the same for the right picture.",
+    "Circle the picture with equal rows."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6699,
+  "set": {
+   "concrete": [
+    "Copy the slide picture with counters.",
+    "Count the rows.",
+    "Count the counters in 1 row.",
+    "Count all the counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6711,
+  "set": {
+   "concrete": [
+    "Build a tower of 3 cubes.",
+    "Build the same tower again: 3.",
+    "Join them.",
+    "Count all the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6712,
+  "set": {
+   "concrete": [
+    "Build a tower of 7 cubes.",
+    "Build the same tower again: 7.",
+    "Join them.",
+    "Count all the cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "One line held two actions, and the tool already drew the 7 the student must draw in the empty frame."
+ },
+ {
+  "fid": 6716,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes.",
+    "Build the same tower again: 5.",
+    "Join them.",
+    "Count all the cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "One line held two actions, and the tool filled one frame with 10 instead of showing 5 and an empty frame."
+ },
+ {
+  "fid": 6717,
+  "set": {
+   "concrete": [
+    "Make 3 pairs of cubes.",
+    "Count the pairs in 2s: 2, 4, 6.",
+    "Add 1 more pair.",
+    "Count on 2 from 6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line made only 2 pairs, but the next line counted 3."
+ },
+ {
+  "fid": 6721,
+  "set": {
+   "concrete": [
+    "Put 3 counters on a plate for each red loop on the slide.",
+    "Count the plates."
+   ],
+   "visual": [
+    "Point to each red loop on the slide.",
+    "Count the loops."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "The apples are the red circles, so counting red circles gives 9; the groups are the red loops."
+ },
+ {
+  "fid": 6723,
+  "set": {
+   "concrete": [
+    "Copy each group on the slide with counters on a plate.",
+    "Line them up in rows.",
+    "Compare the rows."
+   ],
+   "visual": [
+    "Point to the 3 groups on the slide.",
+    "Count each group.",
+    "Compare the 3 numbers."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps gave the counts 3, 2, 3, which is the reason in the hidden answer."
+ },
+ {
+  "fid": 6731,
+  "set": {
+   "concrete": [
+    "Copy each plate on the slide with counters.",
+    "Line up each plate's counters in a row.",
+    "Compare the rows."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Putting 3 counters on each plate built equal groups, which answers the question."
+ },
+ {
+  "fid": 6733,
+  "set": {
+   "visual": [
+    "Cross off 2 cookies.",
+    "Draw 1 dot on each plate.",
+    "Do it again until all 12 are crossed off.",
+    "Count the dots on 1 plate."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6734,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates and 4 counters in a pile. They are the cookies.",
+    "Give 1 to each of the 2 plates: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count 1 of the plates."
+   ],
+   "visual": [
+    "Cross off 2 cookies.",
+    "Draw 1 dot on each plate.",
+    "Do it again until all 4 are crossed off.",
+    "Count the dots on 1 plate."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists had 5 lines."
+ },
+ {
+  "fid": 6735,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates and 6 counters in a pile. They are the stars.",
+    "Give 1 to each of the 2 plates: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count 1 of the plates."
+   ],
+   "visual": [
+    "Cross off 2 stars.",
+    "Draw 1 dot on each plate.",
+    "Do it again until all 6 are crossed off.",
+    "Count the dots on 1 plate."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists had 5 lines."
+ },
+ {
+  "fid": 6736,
+  "set": {
+   "concrete": [
+    "Copy each plate on the slide with counters.",
+    "Line up each plate's counters in a row.",
+    "Compare the rows."
+   ],
+   "visual": [
+    "Point to the 3 plates on the slide.",
+    "Count the balls on each plate.",
+    "Compare the 3 numbers."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps put 2 on each plate and counted 2, 2, 2, which is the hidden answer."
+ },
+ {
+  "fid": 6737,
+  "set": {
+   "visual": [
+    "Cross off 3 counters.",
+    "Draw 1 dot on each plate.",
+    "Do it again until all 12 are crossed off.",
+    "Count the dots on 1 plate."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6739,
+  "set": {
+   "visual": [
+    "Cross off 3 stars.",
+    "Draw 1 dot on each plate.",
+    "Do it again until all 9 are crossed off.",
+    "Count the dots on 1 plate."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6740,
+  "set": {
+   "visual": [
+    "Draw 1 dot on each of the 4 plates.",
+    "Do it again until you have drawn 8 dots.",
+    "Count the dots on 1 plate.",
+    "Circle that number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6741,
+  "set": {
+   "visual": [
+    "Cross off 5 balls.",
+    "Draw 1 dot in each box.",
+    "Do it again until all 20 are crossed off.",
+    "Count the dots in 1 box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6742,
+  "set": {
+   "concrete": [
+    "Copy each plate on the slide with counters.",
+    "Line them up side by side.",
+    "Move 1 counter at a time until the rows match."
+   ],
+   "visual": [
+    "Point to the 2 plates on the slide.",
+    "Count the red counters on each plate.",
+    "Draw 10 dots shared into 2 equal groups."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps gave 6 and 4, which is the reason in the hidden answer."
+ },
+ {
+  "fid": 6743,
+  "set": {
+   "visual": [
+    "Cross off 5 counters.",
+    "Draw 1 dot on each plate.",
+    "Do it again until all 15 are crossed off.",
+    "Count the dots on 1 plate."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6744,
+  "set": {
+   "concrete": [
+    "Fill a clear glass with water like the glass on the slide.",
+    "Put a hand flat on the top of the glass.",
+    "Feel if the water touches your hand."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The line ended with full, which is the asked answer."
+ },
+ {
+  "fid": 6746,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0,
+      0
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools loaded water in both containers; the slide shows an empty bucket and an empty cup."
+ },
+ {
+  "fid": 6749,
+  "set": {
+   "concrete": [
+    "Fill a cup to the top with rice or water.",
+    "Pour cups into the pot until it is full.",
+    "Drop 1 cube in a dish for each cup.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6752,
+  "set": {
+   "concrete": [
+    "Fill a cup to the top with rice or water.",
+    "Pour cups into the tall glass until it is full.",
+    "Drop 1 cube in a dish for each cup.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6753,
+  "set": {
+   "concrete": [
+    "Fill a cup to the top with rice or water.",
+    "Pour cups into the bucket until it is full.",
+    "Drop 1 cube in a dish for each cup.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6762,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "items": [
+      {
+       "name": "green",
+       "len": 7,
+       "color": "green"
+      },
+      {
+       "name": "red",
+       "len": 10,
+       "color": "red"
+      }
+     ],
+     "units": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool takes 4 items at most, and the slide shows only the green and red lines."
+ },
+ {
+  "fid": 6767,
+  "set": {
+   "visual": [
+    "Put a finger on 0 under the start.",
+    "Follow the dashed line from the end down to the ruler.",
+    "Read the number.",
+    "Write it with cm."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6768,
+  "set": {
+   "visual": [
+    "Read the number at the end of green ribbon A.",
+    "Read the number at the end of red ribbon B.",
+    "Compare the 2 numbers.",
+    "Circle the longer ribbon."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6772,
+  "set": {
+   "visual": [
+    "Read the number at the end of green line A.",
+    "Read the number at the end of red line B.",
+    "Compare the 2 numbers.",
+    "Circle the longer line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6782,
+  "set": {
+   "visual": [
+    "Count the cubes under the crayon on the slide.",
+    "Count the cubes under the straw.",
+    "Compare the 2 numbers.",
+    "Circle the longer one."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6783,
+  "set": {
+   "concrete": [
+    "Lay 5 cubes with gaps under a paper strip.",
+    "Push the cubes together.",
+    "Fill the rest of the strip with cubes, no gaps.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 6785,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool drew the 5 cube ribbon the student must draw."
+ },
+ {
+  "fid": 6790,
+  "set": {
+   "visual": [
+    "Count the cubes on scale A.",
+    "Count the cubes on scale B.",
+    "Circle the one with more cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 6794,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "right": []
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The tool already had the 3 cubes in the empty pan, which is the drawing the student must make."
+ },
+ {
+  "fid": 6797,
+  "set": {
+   "visual": [
+    "Count the cubes on scale A.",
+    "Count the cubes on scale B.",
+    "Circle the one with more cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines each held two actions."
+ },
+ {
+  "fid": 6798,
+  "set": {
+   "concrete": [
+    "Put a bag of 4 cubes in one pan.",
+    "Put 4 cubes in the other pan: level.",
+    "Put 1 more cube in the bag.",
+    "Watch the bag side go down."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    },
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Step list had 5 lines with two actions on a line, and the tipped balance had 5 cubes and tipped the other way from scale B."
+ }
+]

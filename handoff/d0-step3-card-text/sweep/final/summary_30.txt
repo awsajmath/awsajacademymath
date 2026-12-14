@@ -1,0 +1,9 @@
+Chunk 30 (fids 6000 to 6199, Kindergarten)
+Items checked: 200
+Items changed: 71
+Kinds: steps 34, answer 27, tool 25, wording 5, picture 2, math 2
+
+Notes:
+- Ten frame setups that loaded the asked total now load only the first part or an empty frame, since the Counters stepper shows the total. "frames": 1 keeps both colors in one frame where the slide does.
+- Compare volume: the cards for same glasses now use pour with matching glasses. The jug compare mode draws containers of different sizes, so higher water did not mean more water. 6171 has 4 glasses and both tools show at most 3, so its tools are null.
+- Slide issues that cards cannot fix: the slide text shows "Answer: N" in k-build-and-draw-shapes s13, k-compare-any-two-numbers s23, k-compare-mass s16, s21 and s25, k-compare-numbers s22, k-compare-numbers-with-the-same-number-of-tens s24, and k-compose-shapes-from-smaller-shapes s14, s15, s16, s18, s22 and s23.
