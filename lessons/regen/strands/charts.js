@@ -40,7 +40,7 @@
     o = o || {};
     return '<text x="' + r1(x) + '" y="' + r1(y) + '" ' + FONT + ' font-size="' + fs + '" font-weight="' + (o.w || '700') + '" fill="' + INK +
       '" text-anchor="' + (o.a || 'middle') + '"' + (o.rot ? ' transform="rotate(-90 ' + r1(x) + ' ' + r1(y) + ')"' : '') + (o.scale ? ' data-scale="1"' : '') +
-      (o.lab ? ' data-label="1"' : '') + '>' + esc(s) + '</text>';
+      (o.lab ? ' data-label="1"' : '') + (o.tool ? ' data-tool="1"' : '') + (o.key ? ' data-keylabel="1"' : '') + '>' + esc(s) + '</text>';
   }
   function svg(w, h, body, label) {
     w = Math.ceil(w); h = Math.ceil(h);
@@ -48,7 +48,7 @@
   }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   function fill(q, names) {
-    return String(q).replace(/\{([abc])(cap|low)?\}/g, function (m, k, c) { var s = names['abc'.indexOf(k)]; return s == null ? m : c === 'cap' ? cap(s) : c === 'low' ? s.charAt(0).toLowerCase() + s.slice(1) : s; });
+    return String(q).replace(/\{([abc])(cap|low)?\}/g, function (m, k, c) { var s = names['abc'.indexOf(k)]; return s == null ? m : c === 'cap' ? cap(s) : c === 'low' && !/^[A-Z]{2}|^[A-Z][a-z]*[A-Z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s; });
   }
   function words(n, one, many) { return n === 1 ? one : many; }
   function list3(xs) { return xs.length <= 2 ? xs.join(' and ') : xs.slice(0, -1).join(', ') + ' and ' + xs[xs.length - 1]; }
@@ -525,17 +525,461 @@
     };
   }
 
+  // ================================================================ double bar charts (G5 Dual bar charts: _yb56.dbar)
+  // params.S.f 'd' (chart_bar): the lesson's double bar graph, copied: 2 series (S.keys, S.cols: blue and orange), the key on
+  // top, the scale (S.step, S.top: 2s to 16, 200s to 1,000), S.minor light lines, the turned axis word, the lesson's sizes
+  // (S.fs, S.ph, S.cw). A lesson chart of 1 series (the Check problem: no S.keys) is drawn the same way.
+  // params: ask one (a series on a label: "How many children had {s} on {a}?") | more | fewer (between the 2 series on a
+  // label, the first named the bigger) | diff ("Find the difference between {s} and {t} in {a}.") | total (both bars of a
+  // label "in all"); q the lesson's words ({a} the label, {s} {t} the series it names, in order), ser the series named
+  // (more, fewer, diff), unit the printed word after the box ({s} when it is the series itself: "[ ] children").
+  // The ladder (Tim, 12 Dec): Easier DROPS TO 1 BAR: a plain bar chart, no key (one: the asked series, its own color, its
+  // name on top; more / diff / total: the asked label's 2 bars side by side, the label on top), every bar on a labeled line,
+  // A/B/C choices whose wrong ones are real mistakes (the line above / below, the next label's bar; added, not
+  // subtracted). Same: both bars and the key, light lines halfway, the asked bar on a light line, number boxes with the
+  // lesson's printed words. Harder: both bars and the key, no light lines, the asked bar halfway between two lines, a
+  // writing line; a wrong answer is the other color's bar. A 1-series lesson chart: Easier and Same on the lines, Harder
+  // between.
+  var CNAME = { '#2f6fd1': 'blue', '#f2a33a': 'orange', '#f2c300': 'yellow', '#3f9b3a': 'green', '#d62828': 'red', '#8e44ad': 'purple', '#f28c28': 'orange' };
+  function colorName(c) {
+    c = String(c || '').toLowerCase();
+    if (CNAME[c]) return CNAME[c];
+    var m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/.exec(c);
+    if (!m) return 'colored';
+    var R = parseInt(m[1], 16) / 255, G = parseInt(m[2], 16) / 255, B = parseInt(m[3], 16) / 255, mx = Math.max(R, G, B), mn = Math.min(R, G, B), d = mx - mn, h = 0;
+    if (d < 0.08) return mx > 0.6 ? 'gray' : 'black';
+    h = mx === R ? ((G - B) / d) % 6 : mx === G ? (B - R) / d + 2 : (R - G) / d + 4;
+    h = (h * 60 + 360) % 360;
+    return h < 15 || h >= 340 ? 'red' : h < 45 ? 'orange' : h < 70 ? 'yellow' : h < 170 ? 'green' : h < 260 ? 'blue' : h < 300 ? 'purple' : 'pink';
+  }
+  var DCOLS = ['#2f6fd1', '#f2a33a'];
+  // ser: 1 or 2 lists of values (one per category); o: keys (the key on top), cols, catCols (1 series: a color per bar),
+  // minor (light lines), title, cw
+  function drawDbar(S, cats, ser, o) {
+    var n = cats.length, fs = S.fs || 24, ph = S.ph || 250, top = S.top, step = S.step, two = ser.length === 2, b = '', v;
+    var cw = o.cw || (S.cw && S.cats && n === S.cats.length ? S.cw : Math.max(96, Math.min(150, Math.floor(560 / n))));
+    var kf = fs - 2, xl = Math.round(kf * 1.15 + 2);   // the turned axis word: its tall letters stay inside the left edge (Andika)
+    // the lesson's left edge (70), wider when the scale's numbers are long ("1,000") so the turned axis word never touches them
+    var x0 = Math.max(70, Math.round((S.ylab ? xl + kf * 0.62 : 4) + 12 + K.fmt(top).length * kf * 0.56)), y0 = 64, Wd = cw * n;
+    var Y = function (x) { return y0 + ph - ph * x / top; };
+    if (o.title) b += T(x0 + Wd / 2, 24, o.title, fs + 2);
+    if (o.keys) {
+      // the lesson's key: 2 squares 170 apart (a long first name moves the second square on, so the two never touch)
+      var g2 = Math.max(170, Math.round(34 + String(o.keys[0]).length * kf * 0.56 + 18)), kx = x0 + Wd / 2 - 150 - (g2 - 170) / 2;
+      o.keys.forEach(function (k, i) {
+        var x = kx + (i ? g2 : 0);
+        b += '<rect x="' + r1(x) + '" y="36" width="26" height="20" fill="' + o.cols[i] + '" stroke="' + INK + '" stroke-width="1.6" data-key="1"/>';
+        b += T(x + 34, 53, k, kf, { a: 'start', key: 1 });
+      });
+    }
+    if (o.minor) for (v = 0; v <= top + 1e-9; v += o.minor) b += '<line x1="' + x0 + '" y1="' + r1(Y(v)) + '" x2="' + (x0 + Wd) + '" y2="' + r1(Y(v)) + '" stroke="#e3e8ef" stroke-width="1.2"/>';
+    for (v = 0; v <= top + 1e-9; v += step) {
+      b += '<line x1="' + x0 + '" y1="' + r1(Y(v)) + '" x2="' + (x0 + Wd) + '" y2="' + r1(Y(v)) + '" stroke="#b9c4d2" stroke-width="1.6"/>';
+      b += T(x0 - 10, Y(v) + kf * 0.36, K.fmt(v), kf, { w: '400', a: 'end', scale: 1 });
+    }
+    cats.forEach(function (c, i) {
+      var cx = x0 + cw * (i + 0.5), bw = cw * 0.3;
+      ser.forEach(function (vals, j) {
+        var x = two ? (j === 0 ? cx - bw - 2 : cx + 2) : cx - bw / 2, val = vals[i];
+        if (val) b += '<rect x="' + r1(x) + '" y="' + r1(Y(val)) + '" width="' + r1(bw) + '" height="' + r1(ph * val / top) + '" fill="' + (o.catCols ? o.catCols[i] : o.cols[j]) + '" stroke="' + INK + '" stroke-width="1.8" data-bar="1"/>';
+      });
+      b += T(cx, y0 + ph + fs + 6, c, kf, { w: '400', lab: 1, tool: o.tool });
+    });
+    b += '<line x1="' + x0 + '" y1="' + (y0 + ph) + '" x2="' + (x0 + Wd) + '" y2="' + (y0 + ph) + '" stroke="' + INK + '" stroke-width="3"/>';
+    b += '<line x1="' + x0 + '" y1="' + (y0 - 6) + '" x2="' + x0 + '" y2="' + (y0 + ph) + '" stroke="' + INK + '" stroke-width="3"/>';
+    if (S.ylab) b += T(xl, y0 + ph / 2, S.ylab, kf, { rot: 1 });
+    var Hd = y0 + ph + fs + 18;
+    // o.work: the lesson's working space under the chart (a light box, its name in small gray letters: not part of the chart)
+    if (o.work) b += '<rect x="8" y="' + (Hd + 8) + '" width="' + (x0 + Wd) + '" height="' + o.work + '" rx="10" fill="none" stroke="#c9d1da" stroke-width="1.6" stroke-dasharray="6 6"/>' +
+      '<text x="22" y="' + (Hd + 30) + '" ' + FONT + ' font-size="16" font-style="italic" fill="#7b8794" text-anchor="start">working space</text>';
+    return svg(x0 + Wd + 16, Hd + (o.work ? o.work + 16 : 0), '<g data-dbar="1">' + b + '</g>', two ? 'double bar chart' : 'bar chart');
+  }
+  function dTwo(S) { return !!(S.keys && S.keys.length === 2); }
+  function dTiers(P) { return dTwo(P.S) ? [{ s: 0, af: 'abc' }, { s: 1, af: 'box' }, { s: 2, af: 'line' }] : [{ s: 0, af: 'abc' }, { s: 0, af: 'box' }, { s: 2, af: 'line' }]; }
+  function dOn(S, x) { return Math.abs(x / S.step - Math.round(x / S.step)) < 1e-9; }
+  function dPick(r, P, t) {
+    var S = P.S, two = dTwo(S), n = S.cats.length, step = S.step, top = S.top, h = step / 2, v;
+    var grid = [], half = [];
+    for (v = step; v <= top + 1e-9; v += step) grid.push(v);
+    for (v = step + h; v < top - 1e-9; v += step) half.push(v);
+    var all = grid.concat(half), inner = grid.filter(function (x) { return x >= 2 * step && x <= top - step; });
+    // a number printed on the page (the key's "Grade 4", the words) is never the answer (the leak check)
+    var seen = ((S.keys || []).join(' ') + ' ' + S.cats.join(' ') + ' ' + (P.q || '') + ' ' + (P.unit || '')).match(/\d[\d,]*/g) || [];
+    seen = seen.map(function (x) { return x.replace(/,/g, ''); });
+    for (var tries = 0; tries < 500; tries++) {
+      // each series' bars differ from one another while the scale has room (a chart of honest, varied data)
+      var V = (two ? [0, 1] : [0]).map(function () { var pool = shuffle(r, (t.s ? all : grid).slice()); return S.cats.map(function (c, i) { return pool.length >= n ? pool[i] : pick(r, pool); }); });
+      var d = ri(r, 0, n - 1), s = P.ask === 'one' ? (two ? ri(r, 0, 1) : 0) : -1, ser = P.ser || [0, 1], ans;
+      var nb = d + 1 < n ? d + 1 : d - 1;
+      if (P.ask === 'one') {
+        var A = pick(r, t.s ? half : inner);
+        V[s][d] = A;
+        if (V[s].some(function (x, i) { return i !== d && x === A; }) && (t.s ? all : grid).length > n) continue;
+        if (V[s][nb] === A || (two && V[1 - s][d] === A)) continue;
+        if (!t.s && Math.abs(V[s][nb] - A) === step) continue;   // the next bar is not the line above / below: 3 different mistakes
+        ans = A;
+      } else {
+        var hp = ri(r, 0, 1), a = pick(r, t.s ? (hp ? half : all) : grid), b2 = pick(r, t.s ? (hp ? all : half) : grid);
+        if (a === b2) continue;
+        if ((P.ask === 'more' && a < b2) || (P.ask === 'fewer' && a > b2)) { var tmp = a; a = b2; b2 = tmp; }
+        V[ser[0]][d] = a; V[ser[1]][d] = b2;
+        ans = P.ask === 'total' ? a + b2 : Math.abs(a - b2);
+        if (two && V[ser[0]][nb] === V[ser[1]][nb]) continue;
+      }
+      if (P.unit && ans === 1) continue;
+      if (seen.indexOf(String(ans)) >= 0) continue;
+      return { V: V, d: d, s: s };
+    }
+    return null;
+  }
+  function dBuild(v, P) {
+    var S = P.S, t = v.t, two = dTwo(S), cats = S.cats, full = S.full || cats, d = v.d, V = v.V, step = S.step, h = step / 2;
+    var keys = S.keys || [], cols = S.cols && S.cols.length >= (two ? 2 : 1) ? S.cols : DCOLS, single = two && t.s === 0;
+    var ser = P.ask === 'one' ? [v.s] : (P.ser || [0, 1]);
+    var nb = d + 1 < cats.length ? d + 1 : d - 1;
+    function fillD(x) {
+      return fill(x, [full[d]]).replace(/\{([st])(cap|low)?\}/g, function (m, k, c) {
+        var w = keys[ser[k === 's' ? 0 : 1]];
+        return w == null ? m : c === 'cap' ? cap(w) : c === 'low' ? w.charAt(0).toLowerCase() + w.slice(1) : w;
+      });
+    }
+    var q = fillD(P.q || ''), unit = fillD(P.unit || ''), pic;
+    if (single && P.ask === 'one') pic = drawDbar(S, cats, [V[v.s]], { cols: [cols[v.s]], title: keys[v.s] });
+    else if (single) pic = drawDbar(S, [keys[ser[0]], keys[ser[1]]], [[V[ser[0]][d], V[ser[1]][d]]], { catCols: [cols[ser[0]], cols[ser[1]]], title: full[d], cw: 150 });
+    else if (two) pic = drawDbar(S, cats, V, { keys: keys, cols: cols, minor: t.s === 1 ? h : 0 });
+    else pic = drawDbar(S, cats, V, { cols: [cols[0]], minor: t.s ? 0 : S.minor });
+    var cn = function (j) { return colorName(cols[j]); };
+    function where(x) {
+      if (dOn(S, x)) return 'on the line for ' + K.fmt(x);
+      return (t.s === 1 ? 'on the light line halfway between ' : 'halfway between ') + K.fmt(x - h) + ' and ' + K.fmt(x + h) + ', so ' + K.fmt(x);
+    }
+    function readD(j) {
+      var x = V[j][d];
+      if (single && P.ask === 'one') return { text: 'Read the bar for ' + full[d] + '.', change: cats[d] + ': ' + where(x), say: 'Go from the end of the bar across to the scale.' };
+      if (single) return { text: 'Read the ' + keys[j] + ' bar.', change: keys[j] + ': ' + where(x), say: 'Go from the end of the bar across to the scale.' };
+      if (!two) return { text: 'Read the bar for ' + full[d] + '.', change: cats[d] + ': ' + where(x), say: dOn(S, x) ? 'Go from the end of the bar across to the scale.' : 'The bar stops halfway between two lines.' };
+      return { text: 'Read the ' + cn(j) + ' bar for ' + full[d] + '.', change: keys[j] + ' (' + cn(j) + '): ' + where(x), say: dOn(S, x) ? 'Go from the end of the bar across to the scale.' : 'The bar stops halfway between two lines.' };
+    }
+    var steps = [], wrong = [], ans;
+    if (two && !single) steps.push({ text: 'Read the key.', change: keys.map(function (k, j) { return k + ' is ' + cn(j); }).join(', '), say: 'The key tells which color is which.' });
+    var above = function (x) { return dOn(S, x) ? x + step : Math.ceil(x / step) * step; }, below = function (x) { return dOn(S, x) ? x - step : Math.floor(x / step) * step; };
+    if (P.ask === 'one') {
+      var s0 = v.s, A = V[s0][d];
+      ans = A;
+      steps.push(readD(s0));
+      if (two && !single) wrong.push([V[1 - s0][d], 'read the ' + cn(1 - s0) + ' bar (' + keys[1 - s0] + '), not the ' + cn(s0) + ' one']);
+      else wrong.push([V[s0][nb], 'read the bar for ' + full[nb]]);
+      wrong.push([above(A), 'read the line above the bar'], [below(A), 'read the line below the bar']);
+      if (two && !single) wrong.push([V[s0][nb], 'read the bar for ' + full[nb]]);
+    } else {
+      var a = V[ser[0]][d], b2 = V[ser[1]][d], o2 = two ? [V[ser[0]][nb], V[ser[1]][nb]] : null;
+      steps.push(readD(ser[0]), readD(ser[1]));
+      if (P.ask === 'total') {
+        ans = a + b2;
+        steps.push({ text: 'Add the two bars.', change: K.fmt(a) + ' + ' + K.fmt(b2) + ' = ' + K.fmt(ans), say: 'In all means add.' });
+        wrong.push([Math.abs(a - b2), 'subtracted, not added'], [Math.max(a, b2), 'read one bar only']);
+        if (!single) wrong.push([o2[0] + o2[1], 'added the bars for ' + full[nb]]);
+      } else {
+        ans = Math.abs(a - b2);
+        steps.push({ text: 'Find the difference: subtract.', change: K.fmt(Math.max(a, b2)) + ' ' + MINUS + ' ' + K.fmt(Math.min(a, b2)) + ' = ' + K.fmt(ans), say: P.ask === 'diff' ? 'The difference: take the smaller from the bigger.' : 'How many more: take the smaller from the bigger.' });
+        wrong.push([a + b2, 'added, not subtracted'], [Math.max(a, b2), 'read one bar only']);
+        if (!single) wrong.push([Math.abs(o2[0] - o2[1]), 'compared the bars for ' + full[nb]]);
+      }
+    }
+    wrong = wrong.concat([[ans + step, 'read one step too many'], [ans - step, 'read one step too few'], [ans + 2 * step, 'read two steps too many']]);
+    wrong = wrong.filter(function (w) { return w[0] > 0 && w[0] !== ans && Math.abs(w[0] - Math.round(w[0])) < 1e-9; });
+    var A_ = K.fmt(ans), words0 = unit ? A_ + ' ' + unit : A_;
+    var core = { picture: pic, meta: { max: Math.max.apply(null, [].concat.apply([], V)), vals: [].concat.apply([], V) } };
+    if (t.af === 'abc') {
+      var sn = {}, its = [[A_, '']];
+      sn[A_] = 1;
+      wrong.forEach(function (w) { var x = K.fmt(w[0]); if (!sn[x] && its.length < 3) { sn[x] = 1; its.push([x, w[1]]); } });
+      if (its.length < 3) throw new Error('charts: dbar needs 3 choices');
+      var ord = shuffle(K.mulberry(Math.round(ans * 7 + d * 13 + V[0][nb])), [0, 1, 2]);
+      core.choices = { items: ord.map(function (i) { return its[i][0]; }), right: ord.indexOf(0), why: ord.map(function (i) { return its[i][1]; }) };
+      core.prompt = q + ' Circle the answer.';
+      steps.push({ text: 'Circle the answer.', change: words0, say: 'The answer is ' + words0 + '.' });
+      core.ans = [A_];
+    } else if (t.af === 'line') {
+      var accept = [words0];
+      if (accept.indexOf(A_) < 0) accept.push(A_);
+      // the number in words too ("nine"), when no word of the page has it inside
+      var page = (q + ' ' + pic.replace(/<[^>]+>/g, ' ')).toLowerCase(), wd = ans <= 20 ? K.words(ans) : '';
+      if (wd && page.indexOf(wd) < 0) accept.push(wd);
+      core.prompt = q + ' Write the answer.';
+      core.line = accept;
+      core.ans = [accept[0]];
+      steps.push({ text: 'Write the answer.', change: accept[0], say: 'The answer is ' + accept[0] + '.' });
+    } else {
+      core.prompt = q;
+      core.frame = '[]' + (unit ? ' ' + unit : '');
+      core.ans = [A_];
+      steps.push({ text: 'Write the answer.', change: words0, say: 'The answer is ' + words0 + '.' });
+    }
+    core.steps = steps.slice(-6);
+    core.mistake = wrong.length ? K.fmt(wrong[0][0]) + ' = ' + wrong[0][1] + '.' : '';
+    return core;
+  }
+
+  // ================================================================ double bar charts, round 3 (L4 round 3: the 6 left)
+  // The lesson's own chart at every level (both series, the key, the lesson's light lines when it has them). params.ask:
+  //   dmost  "Which sport did the most Grade 5 students choose? Circle one." (ser: the series named). Easier: circle 1 of 3
+  //          labels (A/B/C), a clear winner (2 steps or more ahead); the wrong ones are the most of the other series and
+  //          the fewest. Same: the lesson's labels to circle (P.ch circle | list), the runner-up 1 step behind and a taller
+  //          bar of the other series. Harder: write the label on a line, the top 2 bars half a step apart (one ends halfway).
+  //   dgap   "Which sport has a difference of {g} between the grades? Circle one." Easier: circle 1 of 3, every bar on a line,
+  //          the other differences a step or more away from g. Same: the lesson's labels, one difference half a step off.
+  //          Harder: write the label, g ends halfway (odd), two differences half a step off.
+  //   both   "How many more students chose {a} than {b}? Use both grades." (2 steps: add each label's 2 bars, subtract).
+  //          Easier: A/B/C (wrong: one grade only; everything added), every bar on a line. Same: the lesson's working space
+  //          and the final answer in boxes ("[] more students"). Harder: a writing line (the key: 7, seven), 2 asked bars
+  //          halfway.
+  //   mo     "Mo says: “More {s} students chose {a} than {t}.” Explain why Mo is wrong." Same: the lesson's 3 boxes
+  //          ("Grade 4: [] Grade 5: [] Grade [] has more."). Easier: A/B/C pairs of numbers (wrong: the colors swapped,
+  //          another label's bars). Harder: a writing line, "Grade 4 has 4 more", a bar halfway.
+  //   draw   "Draw the {s} bars. {s}: Blue 6, Yellow 9 ..." The series' bars are left out; the student draws them; the key is
+  //          the finished chart (meta.keyPicture) and the teacher checks (meta.check 'teacher'). Easier: every value on a
+  //          line; Same: 2 values halfway (the lesson); Harder: every value halfway.
+  // A label answer on a writing line: the labels under the chart are the tool the student reads (data-tool, as the scale's
+  // data-scale), not a leak of the answer.
+  var MORE_ASK = { dmost: 1, dgap: 1, both: 1, mo: 1, draw: 1 };
+  function mTiers(P) {
+    if (P.ask === 'draw') return [{ s: 0, af: 'draw' }, { s: 1, af: 'draw' }, { s: 2, af: 'draw' }];
+    if (P.ask === 'dmost' || P.ask === 'dgap') return [{ s: 0, af: 'abc' }, { s: 1, af: 'pick' }, { s: 2, af: 'line' }];
+    return [{ s: 0, af: 'abc' }, { s: 1, af: 'box' }, { s: 2, af: 'line' }];
+  }
+  function mVals(S) {
+    var grid = [], half = [], v, h = S.step / 2;
+    for (v = S.step; v <= S.top + 1e-9; v += S.step) grid.push(v);
+    for (v = S.step + h; v < S.top - 1e-9; v += S.step) half.push(v);
+    return { grid: grid, half: half, all: grid.concat(half) };
+  }
+  function mSeen(P) {
+    var S = P.S, s = ((S.keys || []).join(' ') + ' ' + S.cats.join(' ') + ' ' + (P.q || '').replace(/\{g\}/g, ' ') + ' ' + (P.unit || '')).match(/\d[\d,]*/g) || [];
+    return s.map(function (x) { return +x.replace(/,/g, ''); });
+  }
+  // n values from a pool, all different while the pool has room
+  function mDraw(r, pool, n) { var p = shuffle(r, pool.slice()); return Array.from({ length: n }, function (x, i) { return p.length >= n ? p[i] : pick(r, p); }); }
+  function argTop(xs, most) {
+    var best = most ? Math.max.apply(null, xs) : Math.min.apply(null, xs);
+    return xs.filter(function (x) { return x === best; }).length === 1 ? xs.indexOf(best) : -1;
+  }
+  function isHalf(S, x) { return !dOn(S, x); }
+  function mPick(r, P, t) {
+    var S = P.S, n = S.cats.length, step = S.step, h = step / 2, VV = mVals(S), seen = mSeen(P);
+    var pool = t.s ? VV.all : VV.grid;
+    for (var tries = 0; tries < 2000; tries++) {
+      var V = [mDraw(r, pool, n), mDraw(r, pool, n)], d = 0, e = 0;
+      if (P.ask === 'dmost') {
+        var j = P.ser[0], o = 1 - j, R0 = argTop(V[j], true), om = argTop(V[o], true), fw = argTop(V[j], false);
+        if (R0 < 0 || om < 0 || om === R0) continue;
+        var rest = V[j].filter(function (x, i) { return i !== R0; }), gap = V[j][R0] - Math.max.apply(null, rest);
+        if (t.s === 0 ? gap < 2 * step || fw < 0 || fw === om : t.s === 1 ? gap !== step || V[o][om] <= V[j][R0] : gap !== h || V[o][om] <= V[j][R0]) continue;
+        return { t: t, V: V, d: R0 };
+      }
+      if (P.ask === 'dgap') {
+        var G = V[0].map(function (x, i) { return Math.abs(x - V[1][i]); });
+        if (G.some(function (x) { return x === 0; })) continue;
+        d = ri(r, 0, n - 1);
+        var g = G[d], others = G.filter(function (x, i) { return i !== d; }), off = others.map(function (x) { return Math.abs(x - g); });
+        if (off.some(function (x) { return x === 0; }) || g > 3 * step) continue;
+        if (t.s === 0 ? off.some(function (x) { return x < step; }) || g % step : t.s === 1 ? off.filter(function (x) { return x === h; }).length < 1 : !isHalf(S, g) || off.filter(function (x) { return x === h; }).length < 2) continue;
+        return { t: t, V: V, d: d, g: g };
+      }
+      if (P.ask === 'both') {
+        d = ri(r, 0, n - 1); e = ri(r, 0, n - 1);
+        if (d === e) continue;
+        var Ta = V[0][d] + V[1][d], Tb = V[0][e] + V[1][e], ans = Ta - Tb, d0 = V[0][d] - V[0][e], d1 = V[1][d] - V[1][e];
+        if (ans < 2 || seen.indexOf(ans) >= 0) continue;
+        if (t.s === 0 && (d0 <= 0 || d1 <= 0)) continue;
+        if (t.s === 2 && [V[0][d], V[1][d], V[0][e], V[1][e]].filter(function (x) { return isHalf(S, x); }).length < 2) continue;
+        return { t: t, V: V, d: d, e: e };
+      }
+      if (P.ask === 'mo') {
+        d = ri(r, 0, n - 1);
+        var c = ri(r, 0, 1), big = 1 - c, a0 = V[0][d], a1 = V[1][d];
+        if (V[c][d] >= V[big][d] || seen.indexOf(a0) >= 0 || seen.indexOf(a1) >= 0) continue;
+        if (t.s === 0 && V[big][d] - V[c][d] < step) continue;
+        if (t.s === 2 && !isHalf(S, a0) && !isHalf(S, a1)) continue;
+        // Easier's third choice: another label's pair, not the same numbers either way round
+        var other = S.cats.map(function (x, i) { return i; }).filter(function (i) { return i !== d && !((V[0][i] === a0 && V[1][i] === a1) || (V[0][i] === a1 && V[1][i] === a0)); });
+        if (!other.length) continue;
+        return { t: t, V: V, d: d, c: c, e: other[0] };
+      }
+      // draw: the other series as the lesson has it (any value); the drawn series: on the lines, 2 halfway, every one halfway
+      var dj = P.ser[0], nh = t.s === 0 ? 0 : t.s === 1 ? Math.min(2, n) : n;
+      var hv = mDraw(r, VV.half, nh), gv = mDraw(r, VV.grid, n - nh), mix = shuffle(r, hv.concat(gv));
+      V[dj] = mix;
+      V[1 - dj] = mDraw(r, VV.all, n);
+      if (V[dj].some(function (x, i) { return x === V[1 - dj][i]; }) || new Set(V[dj]).size < Math.min(n, VV.all.length)) continue;
+      return { t: t, V: V, d: 0 };
+    }
+    return null;
+  }
+  function mBuild(v, P) {
+    var S = P.S, t = v.t, cats = S.cats, full = S.full || cats, V = v.V, step = S.step, h = step / 2, n = cats.length;
+    var keys = S.keys, cols = S.cols && S.cols.length >= 2 ? S.cols : DCOLS, cn = function (j) { return colorName(cols[j]); };
+    var ser = P.ask === 'mo' ? [v.c, 1 - v.c] : (P.ser || [0, 1]);
+    function fillK(x, names) {
+      return fill(x, names).replace(/\{([st])(cap|low)?\}/g, function (m, k, c) {
+        var w = keys[ser[k === 's' ? 0 : 1]];
+        return w == null ? m : c === 'cap' ? cap(w) : c === 'low' ? w.charAt(0).toLowerCase() + w.slice(1) : w;
+      });
+    }
+    var lineAns = t.af === 'line' && (P.ask === 'dmost' || P.ask === 'dgap');
+    var o = { keys: keys, cols: cols, minor: S.minor || 0, tool: lineAns ? 1 : 0 };
+    var core = { meta: { max: Math.max.apply(null, [].concat.apply([], V)), vals: [].concat.apply([], V) } };
+    var keyStep = { text: 'Read the key.', change: keys.map(function (k, j) { return k + ' is ' + cn(j); }).join(', '), say: 'The key tells which color is which.' };
+    var steps = [keyStep];
+    var F = K.fmt, A_, words0, unit = P.unit || '';
+    function on(x) { return dOn(S, x) ? F(x) : F(x) + ' (halfway between ' + F(x - h) + ' and ' + F(x + h) + ')'; }
+    function names(i) { var a = [full[i], full[i].toLowerCase(), cats[i], cats[i].toLowerCase()], out = []; a.forEach(function (x) { if (out.indexOf(x) < 0) out.push(x); }); return out; }
+    if (P.ask === 'dmost' || P.ask === 'dgap') {
+      var right = v.d, q, items, ri0, why;
+      core.picture = drawDbar(S, cats, V, o);
+      if (P.ask === 'dmost') {
+        var j = P.ser[0], oo = 1 - j, om = argTop(V[oo], true), fw = argTop(V[j], false);
+        var ord = cats.map(function (x, i) { return i; }).sort(function (a, b) { return V[j][b] - V[j][a]; });
+        q = fillK(P.q, []);
+        steps.push({ text: 'Look at the ' + cn(j) + ' bars only.', change: cats.map(function (c, i) { return c + ' ' + F(V[j][i]); }).join(', '), say: keys[j] + ' is ' + cn(j) + '. Cover the ' + cn(oo) + ' bars.' });
+        steps.push({ text: 'Find the tallest ' + cn(j) + ' bar.', change: full[ord[0]] + ' ' + on(V[j][ord[0]]) + ' > ' + full[ord[1]] + ' ' + F(V[j][ord[1]]), say: 'Compare the two tallest ' + cn(j) + ' bars.' });
+        why = function (i) { return i === right ? '' : i === om ? 'the most for ' + keys[oo] + ' (the ' + cn(oo) + ' bars), not ' + keys[j] : i === fw ? 'the fewest ' + keys[j] : full[i] + ' has ' + F(V[j][i]) + ', fewer than ' + full[right]; };
+        core.mistake = full[om] + ' = the tallest bar of all is ' + keys[oo] + ' (' + cn(oo) + '), not ' + keys[j] + '.';
+        items = [right, om, fw];
+      } else {
+        var G = V[0].map(function (x, i) { return Math.abs(x - V[1][i]); }), g = v.g;
+        q = fillK(P.q, []).replace('{g}', F(g));
+        steps.push({ text: 'Find the difference for each ' + (/^which ([a-z]+)/i.exec(q) || [0, 'label'])[1] + '.', change: full.map(function (c, i) { return c + ' ' + F(Math.max(V[0][i], V[1][i])) + ' ' + MINUS + ' ' + F(Math.min(V[0][i], V[1][i])) + ' = ' + F(G[i]); }).join(', '), say: 'Take the smaller bar from the bigger bar.' });
+        steps.push({ text: 'Find the difference of ' + F(g) + '.', change: full[right] + ': ' + F(G[right]), say: 'Check every one.' });
+        var near2 = cats.map(function (x, i) { return i; }).filter(function (i) { return i !== right; }).sort(function (a, b) { return Math.abs(G[a] - g) - Math.abs(G[b] - g) || a - b; });
+        why = function (i) { return i === right ? '' : F(Math.max(V[0][i], V[1][i])) + ' ' + MINUS + ' ' + F(Math.min(V[0][i], V[1][i])) + ' = ' + F(G[i]) + ', not ' + F(g); };
+        core.mistake = full[near2[0]] + ' = ' + why(near2[0]) + '.';
+        items = [right, near2[0], near2[1]];
+      }
+      if (t.af === 'abc') {
+        var sh = shuffle(K.mulberry(V[0][0] * 31 + V[1][1] * 7 + right), [0, 1, 2]);
+        core.choices = { items: sh.map(function (k) { return full[items[k]]; }), right: sh.indexOf(0), why: sh.map(function (k) { return why(items[k]); }) };
+        core.prompt = q.replace(/ Circle one\.$/, '') + ' Circle the answer.';
+        steps.push({ text: 'Circle the answer.', change: full[right], say: full[right] + ' is the answer.' });
+        core.ans = [full[right]];
+      } else if (t.af === 'pick') {
+        // the lesson's own labels to circle (4 at most: the right one, the closest ones, then the next in the chart's order)
+        var keep = cats.map(function (c, i) { return i; });
+        if (keep.length > 4) keep = items.concat(P.ask === 'dmost' ? [ord[1]] : []).concat(keep).filter(function (i, k, a) { return a.indexOf(i) === k; }).slice(0, 4).sort(function (x, y) { return x - y; });
+        core.choices = { style: P.ch === 'list' ? 'list' : 'circle', items: keep.map(function (i) { return cats[i]; }), right: keep.indexOf(right), why: keep.map(function (i) { return why(i); }) };
+        core.prompt = q;
+        steps.push({ text: 'Circle the answer.', change: cats[right], say: full[right] + ' is the answer.' });
+        core.ans = [cats[right]];
+      } else {
+        core.line = names(right);
+        core.prompt = q.replace(/ Circle one\.$/, '') + ' Write it.';
+        steps.push({ text: 'Write the answer.', change: full[right], say: full[right] + ' is the answer.' });
+        core.ans = [full[right]];
+      }
+      core.steps = steps;
+      return core;
+    }
+    if (P.ask === 'both') {
+      var a = v.d, b = v.e, Ta = V[0][a] + V[1][a], Tb = V[0][b] + V[1][b], ans = Ta - Tb, d0 = V[0][a] - V[0][b], d1 = V[1][a] - V[1][b];
+      var qb = fillK(P.q, [full[a], full[b]]);
+      core.picture = drawDbar(S, cats, V, Object.assign({}, o, { work: t.af === 'abc' ? 0 : 110 }));
+      steps.push({ text: 'Add the 2 bars for ' + full[a] + '.', change: full[a] + ': ' + F(V[0][a]) + ' + ' + F(V[1][a]) + ' = ' + F(Ta), say: 'Use both grades: the ' + cn(0) + ' bar and the ' + cn(1) + ' bar.' });
+      steps.push({ text: 'Add the 2 bars for ' + full[b] + '.', change: full[b] + ': ' + F(V[0][b]) + ' + ' + F(V[1][b]) + ' = ' + F(Tb), say: 'Find 2 totals first.' });
+      steps.push({ text: 'Subtract the totals.', change: F(Ta) + ' ' + MINUS + ' ' + F(Tb) + ' = ' + F(ans), say: 'How many more means subtract.' });
+      var one = [d0, d1].filter(function (x) { return x > 0 && x !== ans; }).sort(function (x, y) { return y - x; });
+      var wrong = (one.length ? [[one[0], 'used one grade only']] : []).concat([[Ta + Tb, 'added, not subtracted'], [Ta, 'the total for ' + full[a] + ' only'], [ans + step, 'read one step too many']]);
+      A_ = F(ans); words0 = unit ? A_ + ' ' + unit : A_;
+      core.mistake = F(wrong[0][0]) + ' = ' + wrong[0][1] + '.';
+      if (t.af === 'abc') {
+        var sn = {}, its = [[A_, '']]; sn[A_] = 1;
+        wrong.forEach(function (w) { var x = F(w[0]); if (!sn[x] && its.length < 3 && w[0] > 0) { sn[x] = 1; its.push([x, w[1]]); } });
+        var sh2 = shuffle(K.mulberry(ans * 7 + a * 13 + b), [0, 1, 2]);
+        core.choices = { items: sh2.map(function (k) { return its[k][0]; }), right: sh2.indexOf(0), why: sh2.map(function (k) { return its[k][1]; }) };
+        core.prompt = qb + ' Circle the answer.';
+        steps.push({ text: 'Circle the answer.', change: words0, say: 'The answer is ' + words0 + '.' });
+        core.ans = [A_];
+      } else if (t.af === 'line') {
+        var acc = [words0];
+        if (acc.indexOf(A_) < 0) acc.push(A_);
+        var wd = ans <= 20 ? K.words(ans) : '';
+        if (wd && (qb + ' ' + core.picture.replace(/<[^>]+>/g, ' ')).toLowerCase().indexOf(wd) < 0) acc.push(wd);
+        core.line = acc; core.prompt = qb + ' Write the answer.'; core.ans = [acc[0]];
+        steps.push({ text: 'Write the answer.', change: acc[0], say: 'The answer is ' + acc[0] + '.' });
+      } else {
+        core.prompt = qb; core.frame = '[]' + (unit ? ' ' + unit : ''); core.ans = [A_];
+        steps.push({ text: 'Write the answer.', change: words0, say: 'The answer is ' + words0 + '.' });
+      }
+      core.steps = steps.slice(-6);
+      return core;
+    }
+    if (P.ask === 'mo') {
+      var dd = v.d, cl = v.c, bg = 1 - cl, x0 = V[0][dd], x1 = V[1][dd], kn = keys.map(function (k) { return /^(.*?) ?(\d+)$/.exec(k); });
+      var qm = fillK(P.q, [full[dd]]), who = (/^([A-Z][a-z]+) says/.exec(qm) || [0, 'Mo'])[1], diff = V[bg][dd] - V[cl][dd];
+      core.picture = drawDbar(S, cats, V, o);
+      steps.push({ text: 'Read the ' + cn(0) + ' bar for ' + full[dd] + '.', change: keys[0] + ': ' + on(x0), say: 'Put your ruler on the top of the bar. Read across.' });
+      steps.push({ text: 'Read the ' + cn(1) + ' bar for ' + full[dd] + '.', change: keys[1] + ': ' + on(x1), say: 'Put your ruler on the top of the bar. Read across.' });
+      core.mistake = keys[0] + ': ' + F(x1) + ', ' + keys[1] + ': ' + F(x0) + ' = the colors swapped: ' + keys[0] + ' is ' + cn(0) + '.';
+      if (t.af === 'abc') {
+        var pair = function (p0, p1) { return keys[0] + ': ' + F(p0) + ', ' + keys[1] + ': ' + F(p1); };
+        var ee = v.e, its2 = [[pair(x0, x1), ''], [pair(x1, x0), 'the colors swapped'], [pair(V[0][ee], V[1][ee]), 'read the bars for ' + full[ee]]];
+        var sh3 = shuffle(K.mulberry(x0 * 11 + x1 * 5 + dd), [0, 1, 2]);
+        core.choices = { items: sh3.map(function (k) { return its2[k][0]; }), right: sh3.indexOf(0), why: sh3.map(function (k) { return its2[k][1]; }) };
+        core.prompt = qm.replace(/ Explain why \w+ is wrong\.$/, ' Which numbers show why ' + who + ' is wrong? Circle the answer.');
+        steps.push({ text: 'Circle the answer.', change: its2[0][0], say: keys[bg] + ' has more, so ' + who + ' is wrong.' });
+        core.ans = [its2[0][0]];
+      } else if (t.af === 'line') {
+        var bigK = keys[bg], acc2 = [bigK + ' has ' + F(diff) + ' more', bigK + ' has ' + F(diff) + ' more ' + P.noun, bigK + ', ' + F(diff) + ' more', bigK + ': ' + F(diff) + ' more'];
+        steps.push({ text: 'Subtract: the bigger bar minus the smaller.', change: F(V[bg][dd]) + ' ' + MINUS + ' ' + F(V[cl][dd]) + ' = ' + F(diff), say: keys[bg] + ' has more, so ' + who + ' is wrong.' });
+        core.line = acc2;
+        core.prompt = qm.replace(/ Explain why (\w+) is wrong\.$/, ' Explain why $1 is wrong: which ' + kn[0][1].toLowerCase() + ' has more, and how many more? Write it.');
+        steps.push({ text: 'Write the answer.', change: acc2[0], say: acc2[0] + '.' });
+        core.ans = [acc2[0]];
+      } else {
+        core.prompt = qm;
+        core.frame = keys[0] + ': [] ' + keys[1] + ': [] ' + kn[0][1] + ' [] has more.';
+        core.ans = [F(x0), F(x1), kn[bg][2]];
+        core.join = '; ';
+        core.leak = 'joined';   // the grade's own number ("Grade [4] has more") is one of the 2 printed on the page by design
+        core.meta.answerText = keys[0] + ': ' + F(x0) + ', ' + keys[1] + ': ' + F(x1) + ', ' + keys[bg] + ' has more';
+        steps.push({ text: 'The taller bar has more.', change: keys[0] + ': ' + F(x0) + ', ' + keys[1] + ': ' + F(x1) + ', ' + kn[0][1] + ' ' + kn[bg][2] + ' has more', say: keys[bg] + ' has more, so ' + who + ' is wrong.' });
+      }
+      core.steps = steps;
+      return core;
+    }
+    // draw: the series' bars left out; the key is the finished chart
+    var dj = P.ser[0], blank = V.map(function (row, k) { return k === dj ? row.map(function () { return 0; }) : row; });
+    var list = cats.map(function (c, i) { return c + ' ' + F(V[dj][i]); }).join(', ');
+    core.picture = drawDbar(S, cats, blank, o);
+    core.meta.keyPicture = drawDbar(S, cats, V, o);
+    core.meta.check = 'teacher';
+    core.meta.checkNote = 'Teacher check: the ' + keys[dj] + ' bars match this chart.';
+    core.meta.answerText = list;
+    core.prompt = fillK(P.q, []).replace('{list}', list);
+    core.ans = [];
+    var onL = cats.map(function (c, i) { return i; }).filter(function (i) { return dOn(S, V[dj][i]); }), hfL = cats.map(function (c, i) { return i; }).filter(function (i) { return !dOn(S, V[dj][i]); });
+    steps = [{ text: 'Read the key: ' + keys[dj] + ' is ' + cn(dj) + '.', change: keys[dj] + ' is ' + cn(dj), say: 'Draw the ' + keys[dj] + ' bars in ' + cn(dj) + ', next to the ' + cn(1 - dj) + ' ones.' },
+      { text: 'Read the scale.', change: 'each line is ' + F(step), say: 'Count the lines in ' + F(step) + 's.' }];
+    if (onL.length) steps.push({ text: 'Draw the bars that end on a line.', change: onL.map(function (i) { return cats[i] + ' ' + F(V[dj][i]); }).join(', '), say: 'The top of the bar is on the line for its number.' });
+    if (hfL.length) steps.push({ text: 'Draw the bars that end halfway.', change: hfL.map(function (i) { return cats[i] + ' ' + on(V[dj][i]); }).join(', '), say: 'An odd number ends halfway between two lines.' });
+    steps.push({ text: 'Check each bar.', change: list, say: 'Read each bar back across to the scale.' });
+    core.steps = steps;
+    core.mistake = hfL.length ? 'A bar for ' + F(V[dj][hfL[0]]) + ' drawn to a line: it ends halfway between ' + F(V[dj][hfL[0]] - h) + ' and ' + F(V[dj][hfL[0]] + h) + '.' : 'Each line is ' + F(step) + ': the bar for ' + F(V[dj][0]) + ' stops at the line labeled ' + F(V[dj][0]) + ', not ' + F(V[dj][0]) + ' lines up.';
+    return core;
+  }
+
   function def(type, label, grades) {
     return {
       label: label, grades: grades, formLadder: true, defaults: {},
-      tiers: function (P) { return tiersOf(normP(type, P)).map(function (t) { return Object.assign({ simple: 1 }, t); }); },
+      tiers: function (P) { var Q = normP(type, P); return (Q.S.f === 'd' ? (MORE_ASK[Q.ask] ? mTiers(Q) : dTiers(Q)) : tiersOf(Q)).map(function (t) { return Object.assign({ simple: 1 }, t); }); },
       defaultTier: function () { return 1; },
       pick: function (r, t, P0) {
         var P = normP(type, P0);
+        if (P.S.f === 'd' && MORE_ASK[P.ask]) { var gm = mPick(r, P, t); if (gm) return gm; throw new Error(type + ': no values'); }
+        if (P.S.f === 'd') { for (var j = 0; j < 20; j++) { var gd = dPick(r, P, t); if (gd) return { t: t, V: gd.V, d: gd.d, s: gd.s }; } throw new Error(type + ': no values'); }
         for (var i = 0; i < 20; i++) { var got = pickValues(r, P, t); if (got) return { t: t, vals: got.vals, idx: got.idx }; }
         throw new Error(type + ': no values');
       },
-      build: build(type)
+      build: (function (b0) { return function (v, P0) { var P = normP(type, P0 || {}); return P.S.f === 'd' ? (MORE_ASK[P.ask] ? mBuild(v, P) : dBuild(v, P)) : b0(v, P0); }; })(build(type))
     };
   }
   var D = {
@@ -544,7 +988,7 @@
     chart_tally: def('chart_tally', 'Count tally marks; read a tally chart', ['G1', 'G2', 'G3'])
   };
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
-  var api = { strand: 'charts', strandId: 'statistics-data', types: Object.keys(D), defs: D, util: { scaleOf: scaleOf, fill: fill } };
+  var api = { strand: 'charts', strandId: 'statistics-data', types: Object.keys(D), defs: D, util: { scaleOf: scaleOf, fill: fill, colorName: colorName } };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   if (root) { root.RegenStrands = root.RegenStrands || {}; root.RegenStrands.charts = api; }
 })(typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : this));

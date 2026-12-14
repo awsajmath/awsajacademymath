@@ -468,6 +468,23 @@ def g5_cust_len(g, lv, rng, title=''):
     return conv('g5_cust_len', g, lv, rng, big, small, f, form, k=rng.randint(3, 12))
 
 
+CUST_WC = [('lb', 'oz', 16), ('gal', 'qt', 4), ('qt', 'pt', 2), ('pt', 'c', 2)]
+
+
+def g5_cust_wc(g, lv, rng, title=''):
+    """Convert customary units of weight and capacity (5.MD.A.1): 16 oz = 1 lb, 2 cups = 1 pint, 2 pints = 1 quart,
+    4 quarts = 1 gallon. Big to small: multiply; small to big: divide. Support: 2 or 3 of the big unit, with the bars.
+    Core: also pounds and ounces together (2 lb 4 oz = ? oz), the lesson's Harder step. Tons stay in the lesson."""
+    big, small, f = rng.choice(CUST_WC)
+    if sup(lv):
+        k = rng.randint(2, 3)
+        return conv('g5_cust_wc', g, lv, rng, big, small, f, 'down', k=k, pic=G4.conv_pic(big, small, f, k))
+    form = rng.choice(['down', 'up', 'up', 'mixed'] if big == 'lb' else ['down', 'up'])
+    if form == 'mixed':
+        return conv('g5_cust_wc', g, lv, rng, big, small, f, 'mixed', k=rng.randint(2, 5), r=rng.randint(1, 9))
+    return conv('g5_cust_wc', g, lv, rng, big, small, f, form, k=rng.randint(2, 6) if f == 16 else rng.randint(3, 12))
+
+
 def g5_miles_km(g, lv, rng, title=''):
     if sup(lv):
         k = rng.randint(2, 4)
@@ -518,6 +535,7 @@ SKILLS = {
     'g5_imperial': 'imperial measures: feet and inches, ounces and lb, gallons and pints; 1 inch ≈ 2.5 cm',
     'g5_miles_km': 'miles and kilometers: 5 miles ≈ 8 km; which is longer',
     'g5_cust_len': 'convert inches, feet, yards and miles',
+    'g5_cust_wc': 'convert ounces and pounds, cups, pints, quarts and gallons',
     'g5_rv_time': 'review: convert units of time',
     'g5_rv_money': 'review: money problems in riyals',
 }
@@ -525,7 +543,8 @@ RULES = [('area and perimeter', 'g5_area_perim'), ('parallelogram', 'g5_para'), 
          ('counting squares', 'g5_tri_count'), ('any triangle', 'g5_tri_any'), ('same area', 'g5_same_area'),
          ('counting cubes', 'g5_vol_count'), ('cuboid', 'g5_vol_cuboid'), ('composite', 'g5_vol_comp'),
          ('calculate with metric', 'g5_calc_metric'), ('convert metric', 'g5_conv_metric'), ('metric measures', 'g5_metric'),
-         ('imperial', 'g5_imperial'), ('miles and kilomet', 'g5_miles_km'), ('customary units of length', 'g5_cust_len')]
+         ('imperial', 'g5_imperial'), ('miles and kilomet', 'g5_miles_km'), ('customary units of length', 'g5_cust_len'),
+         ('customary units of weight', 'g5_cust_wc')]
 
 
 def g5_rv_time(g, lv, rng, title=''):

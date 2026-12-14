@@ -328,7 +328,8 @@
     for (; FS > 18; FS--) {
       var we = Math.max(textW(fmt(lo), FS), textW(fmt(hi), FS));
       m = Math.max(44, we / 2 + 8); L = m; R = W - m;
-      if ((R - L) / 2 >= (we + textW(fmt(half), FS)) / 2 + 10) break;
+      // (a clear space between the labels: about two thirds of a digit, so 865,300 865,350 865,400 never run together)
+      if ((R - L) / 2 >= (we + textW(fmt(half), FS)) / 2 + 0.65 * FS) break;
     }
     var X = function (v) { return +(L + (v - lo) / (hi - lo) * (R - L)).toFixed(2); };
     var body = '<line x1="' + (L - 16) + '" y1="' + y + '" x2="' + (R + 16) + '" y2="' + y + '" stroke="#222" stroke-width="3"/>';
@@ -1183,8 +1184,9 @@
   function tokens(s) { return (String(s).match(/\d[\d,.]*\d|\d/g) || []).map(function (x) { return x.replace(/,/g, ''); }); }
   function leaks(p) {
     // the numbers of a measuring scale (a chart's axis, a pictogram key's "= 2") are marked data-scale="1": they are part
-    // of the tool the student reads, not the answer, so they are left out of the check
-    if (/data-scale="1"/.test(p.picture || '')) return leaks(Object.assign({}, p, { picture: p.picture.replace(/<text[^>]*data-scale="1"[^>]*>[^<]*<\/text>/g, '') }));
+    // of the tool the student reads, not the answer, so they are left out of the check; so are a chart's labels when the
+    // answer is one of them (data-tool="1": "Which sport ...? Write it.", strands/charts.js)
+    if (/data-(?:scale|tool)="1"/.test(p.picture || '')) return leaks(Object.assign({}, p, { picture: p.picture.replace(/<text[^>]*data-(?:scale|tool)="1"[^>]*>[^<]*<\/text>/g, '') }));
     var text = studentText(p), tk = tokens(text);
     if (p.choices) return false; // the choices are on the page by design; the checker proves exactly one is right
     // a writing line (p.line): no right way to write the answer may be on the page
@@ -1275,14 +1277,19 @@
     }
     if (!ch.items || ch.items.length < 2 || ch.items.length > 4) throw new Error('choices need 2 to 4 items');
     if (!(ch.right >= 0 && ch.right < ch.items.length)) throw new Error('choices.right is out of range');
-    if (ch.style === 'circle') {
+    if (ch.style === 'circle' || ch.style === 'picture') {
+      // style 'picture' (strands/compare.js): the things drawn in the picture ARE the choices (PK cannot read words); the
+      // child circles one in the picture, the items only name them for the key ("the pink worm (top)", or the letter A)
       // circle in place (DESIGN_RULES 2: when the choices ARE the question): no letters; the answer is the circled item
       var it = ch.items.map(String), right = it[ch.right], why = ch.why || [];
       if (it.some(function (x, i) { return i !== ch.right && !why[i]; })) throw new Error('circle choices: every wrong item names its mistake');
-      p.choices = { style: 'circle', items: it, letters: [], right: ch.right, why: why };
+      p.choices = { style: ch.style, items: it, letters: [], right: ch.right, why: why };
+      // circle a word in a printed sentence (L4 balances): ch.pre / ch.post are the words around the items
+      // ("The melon is" heavier / lighter "than the apple."); the renderers draw them on the same line
+      if (ch.pre != null || ch.post != null) { p.choices.pre = String(ch.pre || ''); p.choices.post = String(ch.post || ''); }
       p.answer = right; p.answerParts = [right]; p.answerDigits = []; p.boxes = [];
       p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + why[i]; }).filter(Boolean).join('; ') + '.' };
-      p.readAloud = [p.readAloud, it.join(', ') + '.'].join(' ');
+      if (ch.style === 'circle') p.readAloud = [p.readAloud, p.choices.pre != null ? [p.choices.pre, it.join(' or '), p.choices.post].join(' ').trim() : it.join(', ') + '.'].join(' ');
       return;
     }
     var L = LETTERS[ch.right];

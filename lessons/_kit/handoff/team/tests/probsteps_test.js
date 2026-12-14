@@ -32,10 +32,10 @@ const VIEW = () => {
   const svg = cur && cur.querySelector('.ps-vis svg');
   const drawn = svg ? svg.querySelectorAll('line, path, rect, circle, ellipse, text').length : 0;
   const html = svg ? svg.outerHTML : '';
-  const sc = box.querySelector('.ps-scroll'), note = box.querySelector('.ps-note.ps-now');
+  const sc = box.querySelector('.ps-scroll'), big = box.querySelector('.ps-big'), note = big && big.offsetParent ? big : box.querySelector('.ps-note.ps-now');   // the new look (Tim, 11 Dec): the step shows big beside the picture
   const sr = sc.getBoundingClientRect(), nr = note ? note.getBoundingClientRect() : null;
-  return { drawn, html, green: /#2E7D32/i.test(box.querySelector('.ps-parts').innerHTML), note: note ? note.textContent : '',
-    inView: !!nr && nr.top >= sr.top - 2 && nr.bottom <= sr.bottom + 2, tall: sc.scrollHeight > sc.clientHeight + 4,
+  return { drawn, html, green: /#0D47A1/i.test(box.querySelector('.ps-parts').innerHTML), note: note ? note.textContent : '',
+    inView: !!nr && nr.top >= sr.top - 2 && nr.bottom <= sr.bottom + 2, tall: sc.scrollHeight > sc.clientHeight + 4, fits: box.classList.contains('ps-new') && sc.scrollHeight <= sc.clientHeight + 4,
     tabs: box.querySelectorAll('.ps-tab').length, tabOn: box.querySelectorAll('.ps-tab.ps-on').length, st: window.AwsajSteps.state() };
 };
 
@@ -62,6 +62,8 @@ const VIEW = () => {
       await p.evaluate(() => { window.__ev = []; });
       const opened = await p.evaluate(q => window.AwsajSteps.open(q), it.q); await wait(250);
       if (!opened) { textOnly.push(it.q + ' (did not open)'); continue; }
+      // steps in words beside the card's own picture (Tim, 11 Dec: split; the quality check's number line rule): no drawing
+      if (await p.evaluate(q => !!window.AwsajSteps.words()[q], it.q)) { await p.evaluate(() => window.AwsajSteps.close()); continue; }
       let v = await p.evaluate(VIEW), M = v.st.total, prev = null, changes = 0;
       modes[v.st.mode] = (modes[v.st.mode] || 0) + 1; sources[v.st.source] = (sources[v.st.source] || 0) + 1;
       for (let k = 1; k <= M; k++) {
@@ -105,7 +107,7 @@ const VIEW = () => {
       ok(v && v.st.mode === 'inplace' && v.st.problem === inq, `${tag}: a big problem plays in place (${inq}: ${v && v.st.mode})`);
       const inside = await p.evaluate(() => { const l = document.querySelector('.ps-layer'); return !!l.closest('#stage section.on'); });
       ok(inside, `${tag}: the in-place steps are on the problem's own slide`);
-      const ctl = await p.evaluate(() => [...document.querySelectorAll('.ps-layer .ps-ctl button')].map(b => { const r = b.getBoundingClientRect(); return Math.min(r.width, r.height); }));
+      const ctl = await p.evaluate(() => [...document.querySelectorAll('.ps-layer .ps-ctl button, .ps-layer .ps-stepnav button')].filter(b => b.offsetParent).map(b => { const r = b.getBoundingClientRect(); return Math.min(r.width, r.height); }));
       ok(ctl.length >= 4 && ctl.every(x => x >= 44), `${tag}: Back, Next, Start over, Close at least 44 px (${ctl.map(x => x.toFixed(0))})`);
       await p.click('.ps-layer .ps-next'); await wait(300);
       v = await p.evaluate(VIEW); ok(v.st.step === 2, `${tag}: a tap on Next shows step 2 (${v.st.step})`);
@@ -143,13 +145,13 @@ const VIEW = () => {
     if (inq) {
       await p.setViewportSize({ width: 1366, height: 470 }); await wait(1200);
       await p.evaluate(q => window.AwsajSteps.open(q, { mode: 'inplace' }), list.reduce((a, x) => x.kind === 'slide' ? x : a, list[0]).q); await wait(900);
-      let v = await p.evaluate(VIEW), seen = [], scrolled = false;
+      let v = await p.evaluate(VIEW), seen = [], scrolled = false, fit = true;
       for (let k = 1; k <= v.st.total; k++) {
-        if (v.tall) scrolled = true;
+        if (v.tall) scrolled = true; if (!v.fits) fit = false;
         seen.push(v.inView);
         if (k < v.st.total) { await p.click('.ps-layer .ps-next'); await wait(900); v = await p.evaluate(VIEW); }
       }
-      ok(scrolled, `${tag}: on a short screen the steps are taller than the room and scroll`);
+      ok(scrolled || fit, `${tag}: on a short screen the steps are taller than the room and scroll (or, one step at a time, fit it)`);
       ok(seen.every(Boolean), `${tag}: the current step's note is in view after each Next (${seen})`);
       await p.evaluate(() => window.AwsajSteps.close());
       await p.setViewportSize({ width: 1366, height: 768 }); await wait(800);
@@ -221,7 +223,7 @@ const VIEW = () => {
     if (!svg) return null; const q = c => [...svg.querySelectorAll(c)];
     return { pic: svg.classList.contains('ps-pic'), cnt: q('.ps-cnt').map(e => e.textContent), rings: q('.ps-ring').map(e => e.getAttribute('stroke')),
       chips: !!box.querySelector('.ps-chips, .ps-eq'), st: window.AwsajSteps.state() }; };
-  const RES = '#2E7D32', NOW = '#C98A00';
+  const RES = '#0D47A1', NOW = '#C98A00';
   for (const [slug, q, check] of [
     ['k-add-equal-groups', 'wedo-3', v => [v[0].cnt.join(',') === '1,2,3,4' && v[0].rings.length === 4, v[1].rings.filter(c => c === NOW).length === 1 && v[1].st.pic.acts[1] === 'ring 1']],
     ['k-1-less', 'warm-1', v => [v[1].rings.filter(c => c === NOW).length === 1, v[2].rings.filter(c => c === RES).length === 1 && v[2].st.pic.acts[2] === 'ring 1']],

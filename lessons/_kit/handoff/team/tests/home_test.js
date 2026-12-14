@@ -283,7 +283,7 @@ async function teachParts(b) {
   // lesson rows in a lesson list: the old look, Sheet, Slides, Print, Group, plus HW (Tim, 4 Dec)
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maLessonList [data-hw-lesson]'); await p.waitForTimeout(800);
   const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb')).map(r => [...r.querySelectorAll('.ll-lb > *')].map(e => e.textContent.trim()).join('|')));
-  ok(L.length > 5 && L.every(x => /^(Sheet\|)?Slides\|Print\|Group\|HW( · coming)?$/.test(x)), 'lesson rows: Sheet | Slides | Print | Group | HW ' + L[0]);
+  ok(L.length > 5 && L.every(x => /^Taught\|(Sheet\|)?Slides\|Print\|Group\|HW( · coming)?$/.test(x)), 'lesson rows: Taught | Sheet | Slides | Print | Group | HW (Taught: the class Progress store, progress_store.js) ' + L[0]);
   const hw = await p.evaluate(() => { const a = document.querySelector('#maLessonList a[data-hw-lesson]'); return a ? a.getAttribute('href') : ''; });
   ok(/^lessons\/paper\/\?src=lessons%2Fpapers%2F.+homework-core\.json$/.test(hw) && real(hw), 'HW opens the homework paper in the player ' + hw);
   ok(await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-hw-lesson]')].every(e => e.tagName === 'A' || /coming/.test(e.textContent))), 'a lesson without homework: HW coming');
@@ -367,13 +367,13 @@ async function groupLine(b) {
   const G = Object.assign({}, CLASS, { iv: { strand: '' }, teach: 'group', ivg: { 'multiplication-division-operations': { lv: 'G2', pre: false } } });
   const read = p => p.evaluate(() => { const g = document.querySelector('#maGroup'); if (!g) return null;
     return { text: g.querySelector('.hm-gline').innerText, lag: +g.dataset.lag, unit: g.dataset.groupUnit, dots: [...g.querySelectorAll('[data-dot]')].map(d => d.dataset.dot + (d.classList.contains('d') ? 'd' : '') + (d.classList.contains('c') ? 'c' : '')), open: !!g.querySelector('[data-group-catchup]') }; });
-  // on track: Sunday 18 October (Week 7), day 4 of the Grade 3 Multiplication and Division B unit (10 days; a Grade 2 level
-  // group: 8 lesson days, then its assessment on the unit's 9th day, Thursday 14 January). L8 pacing lock, 13 Dec: this was
+  // on track: Tuesday 20 October (Week 7; 3s and 4s times-tables added 13 Dec moved this unit 2 days), day 4 of the Grade 3 Multiplication and Division B unit (10 days; a Grade 2 level
+  // group: 8 lesson days, then its assessment on the unit's 9th day, Sunday 17 January). L8 pacing lock, 13 Dec: this was
   // the Place Value unit (Sunday 6 December, day 4 of 6); that unit is now 3 lessons, too short for a level and its assessment
-  let { ctx, p } = await withClass(b, G, '2026-10-18T08:00:00');
+  let { ctx, p } = await withClass(b, G, '2026-10-20T08:00:00');
   await home(p); await p.waitForSelector('#maGroup', { timeout: 20000 }); await p.waitForTimeout(300);
   let R = await read(p);
-  ok(R && /Grade 2 Intervention: day 4 of 10\. Assessment Thu 14 Jan\. Back with the class Sun 17 Jan\./.test(R.text), 'the one line: ' + (R && R.text));
+  ok(R && /Grade 2 Intervention: day 4 of 10\. Assessment Sun 17 Jan\. Back with the class Mon 18 Jan\./.test(R.text), 'the one line: ' + (R && R.text));
   ok(R.unit === 'G3.OA.2' && R.dots.length === 9 && R.dots[8] === 'a' && R.dots.filter(d => /c/.test(d)).length === 1 && /c/.test(R.dots[3]), '9 day dots, today ringed, the assessment day last ' + R.dots.join(' '));
   ok(!/\brung\b|\btest\b|—/i.test(R.text), 'line wording');
   ok(await p.evaluate(() => { const g = document.querySelector('#maGroup').getBoundingClientRect(), t = document.querySelector('#maToday [data-today=grade]').getBoundingClientRect(); return g.bottom <= t.top && g.height < 130; }), 'a slim line above the Today card');
@@ -408,10 +408,10 @@ async function groupLine(b) {
   ok(!(await p.$('#maGroup')), 'Grade level only: no group line');
   await noErr(p, 'group'); await sideways(p, 'group'); await ctx.close();
   // the assessment day
-  ({ ctx, p } = await withClass(b, G, '2027-01-14T08:00:00'));
+  ({ ctx, p } = await withClass(b, G, '2027-01-17T08:00:00'));
   await home(p); await p.waitForSelector('#maGroup', { timeout: 20000 }); await p.waitForTimeout(300);
   R = await read(p);
-  ok(/day 9 of 10/.test(R.text) && /c/.test(R.dots[8]) && /^a/.test(R.dots[8]), 'Thu 14 Jan: day 9, the assessment day ' + R.text);
+  ok(/day 9 of 10/.test(R.text) && /c/.test(R.dots[8]) && /^a/.test(R.dots[8]), 'Sun 17 Jan: day 9, the assessment day ' + R.text);
   if (SHOT) await p.screenshot({ path: SHOT + '/7-group-assessment-day.png' });
   await noErr(p, 'group day 6'); await ctx.close();
 }
@@ -433,7 +433,7 @@ async function stations(b) {
   ok(['L', 'S', 'I'].every(k => /SCRIPT/i.test(S[k].text) && /ROUTINE/i.test(S[k].text) && /“[^”]{5,}”/.test(S[k].text)), 'each station has a script with real words and a routine');
   ok(!/carry the 1|borrow/i.test(S.L.text), 'the script leaves out the words the guide says to avoid');
   ok(S.flow.join('|') === '1. Get it|2. Answer|3. Check', 'independent flow: the same 3 steps (get it, answer, check) ' + S.flow.join(', '));
-  ok(S.mins.join() === '15*,18,20' && S.time === '15:00', 'minutes 15 / 18 / 20, 15 by default ' + S.mins.join());
+  ok(S.mins.join() === '1,3,5,10,15*,18,20,30,45' && S.time === '15:00', 'minutes 1 to 45 (Tim 11 Dec), 15 by default ' + S.mins.join());
   ok(S.rows.length === 3 && S.rows.every(r => r.length === 3) && S.rows.map(r => r[0]).sort().join() === 'Independent practice,Lesson,Small group instruction', '3 groups: each group meets each station once ' + JSON.stringify(S.rows));
   const real = h => { const m = /^lessons\/paper\/\?src=([^&]+)/.exec(h); return m ? fs.existsSync(path.join(ROOT, decodeURIComponent(m[1]))) : fs.existsSync(path.join(ROOT, h.split('#')[0], /\/$/.test(h.split('#')[0]) ? 'index.html' : '')); };
   const links = [].concat(S.L.mats, S.S.mats, S.I.mats).filter(([, h]) => h && h !== 'button');

@@ -1,7 +1,7 @@
 {
  "strand": "measurement",
  "part_of": "measure_rules.json",
- "about": "Picture rules for clock_read and money_count (lessons/regen/strands/clockmoney.js). Built by clockmoney_rules_build.py. Read with measure_rules.json (coverage_strands.load_rules); picture rules are tried first.",
+ "about": "Picture rules for clock_read, clock_match, money_count and circle the time (time_words, time_ampm; time_digital has words rules) (lessons/regen/strands/clockmoney.js). Built by clockmoney_rules_build.py. Read with measure_rules.json (coverage_strands.load_rules); picture rules are tried first.",
  "rules": [
   {
    "type": "clock_read",
@@ -67,6 +67,41 @@
    "note": "It is evening. Write the time on the 24-hour clock."
   },
   {
+   "type": "clock_match",
+   "grades": "G1 G2 G3",
+   "pattern": "^Draw the hands(?:\\. Show (?:the time|\\d{1,2}:\\d\\d)| to show \\d{1,2}:\\d\\d)\\. \\|$",
+   "pic": "^\\d{1,2}:\\d\\d 1 2 3 4 5 6 7 8 9 10 11 12$",
+   "note": "Draw the hands. Show 4:30. (a digital card and a blank clock)"
+  },
+  {
+   "type": "clock_match",
+   "grades": "G1 G2 G3",
+   "pattern": "^Circle all the clocks that show \\d{1,2}:\\d\\d\\. \\| A B C D$",
+   "pic": "^(?:(?:1 2 3 4 5 6 7 8 9 10 11 12|\\d{1,2}:\\d\\d) [A-D] ?){3,4}$",
+   "note": "Circle all the clocks that show 6:35."
+  },
+  {
+   "type": "time_words",
+   "grades": "G2 G3",
+   "pattern": "^Circle the time the digital clock shows\\. \\| a\\) \\d+ minutes? (?:past|to) \\d+ b\\) ",
+   "pic": "^\\d{1,2}:\\d\\d$",
+   "note": "Circle the time the digital clock shows. | a) 15 minutes past 9 b) ..."
+  },
+  {
+   "type": "time_ampm",
+   "grades": "G2 G3",
+   "pattern": "^Circle a\\.m\\. or p\\.m\\. \\| a\\.m\\. p\\.m\\.$",
+   "pic": "^\\d{1,2}:\\d\\d$",
+   "note": "Circle a.m. or p.m. (a card and a sun tile)"
+  },
+  {
+   "type": "time_ampm",
+   "grades": "G2 G3",
+   "pattern": "^[A-Z][a-z]+(?: [a-z]+)* in the (?:morning|afternoon|evening)\\. Write a\\.m\\. or p\\.m\\. \\| \\d{1,2}:\\d\\d$",
+   "pic": "^\\d{1,2}:\\d\\d$",
+   "note": "School starts in the morning. Write a.m. or p.m. | 7:30 []"
+  },
+  {
    "type": "money_count",
    "grades": "G2 G3",
    "pattern": "^(?:\\| )?Count the money\\.(?: Start with the greatest coin\\.)? (?:\\[PIC\\] )?(?:\\| )?dirhams$",
@@ -107,6 +142,18 @@
    "pattern": "^Count the money\\. Write the amount\\. \\| QR$",
    "pic": "^(?:QR (?:1|5|10|20|50|100) )+(?:0\\.(?:01|05|10|25|50) ?)+$",
    "note": "Count the money. Write the amount. | QR [] (coins labelled 0.25)"
+  },
+  {
+   "type": "time_digital",
+   "grades": "G3",
+   "pattern": "^Circle the digital time for (?:\\d+ minutes (?:past|to)|quarter (?:past|to)|half past) \\d{1,2}\\. \\| (?:a\\) )?\\d{1,2}:\\d\\d ",
+   "note": "Circle the digital time for 20 minutes to 3. | a) 3:20 b) 2:40 ..."
+  },
+  {
+   "type": "time_digital",
+   "grades": "G3",
+   "pattern": "^Write the digital time for (?:\\d+ minutes (?:past|to)|quarter (?:past|to)|half past) \\d{1,2} in the (?:morning|afternoon|evening)\\. \\| [ap]\\.m\\.$",
+   "note": "Write the digital time for quarter past 9 in the evening. | [] p.m."
   },
   {
    "type": "money_count",
