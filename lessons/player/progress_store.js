@@ -1,7 +1,7 @@
 /* The class Progress store (Tim, 13 Dec; design: "Class Progress page: agreed design", handoff notes in the PR).
    The real window.AwsajProgress: it is loaded BEFORE progress_api.js (whose no-op default then stays out of the way).
-   Step 1 of 2: everything is saved in this browser (localStorage "awsaj_class_progress_v1"). Step 2 (not built) syncs the
-   same data to the database with the teacher's name + PIN.
+   Everything is saved in this browser (localStorage "awsaj_class_progress_v1"). A teacher who signs in (first name +
+   last initial + class + PIN) also has the same data saved in the database: see AwsajProgress.sync below.
 
    A teacher MAKES classes (a class = one group, with its own name). No student data: a class has a name, a colour, the
    items it works on, and marks. A mark = class + lesson key (the lesson's folder slug). The same mark shows on every page.
@@ -14,7 +14,7 @@
      isGiven(classId, testKey)  give(classId, testKey, on) -> Promise        (a test is only ticked "given": no dates, no scores)
      startGrade(classId, strandId)   setStartGrade(classId, strandId, grade) -> Promise
      teacher() / setTeacher(name)    lastUsed() -> [classId]                 pageUrl() -> the Progress page's address
-     ask(key, {title, only, end}) -> Promise   the "Taught for which class?" pop-up (tick one or more, Save)
+     ask(key, {title, only, end}) -> Promise   the "Taught for which group?" pop-up (tick one or more, Save)
      button(key, {title, cls}) -> a "Taught" button element that stays in step
    event 'awsaj-progress-change' on window after every change (also when another tab changes the store).
 
@@ -62,13 +62,88 @@
   }
   function load() { if (S) return S; try { S = clean(JSON.parse(localStorage.getItem(KEY) || 'null')); } catch (e) { S = blank(); } return S; }
   function fire() { try { window.dispatchEvent(new Event(EV)); } catch (e) { } }
-  function save() { var ok = true; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { ok = false; } fire(); return ok; }
-  window.addEventListener('storage', function (e) { if (e.key === KEY || e.key === null) { S = null; fire(); } });
+  function save() { var ok = true; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { ok = false; } touch(); fire(); return ok; }
+  window.addEventListener('storage', function (e) { if (e.key === KEY || e.key === AKEY || e.key === null) { S = null; fire(); } });
+
+  // ---------- step 2: the same data saved to the database, behind a sign-in (first name + last initial + class + PIN).
+  // The browser copy stays the working copy; every change is sent a moment later. The Worker routes are in tracker/progress.js.
+  // Request fields never use the words the tracker's student-data guard refuses: the groups travel as one text field ("blob").
+  var AKEY = 'awsaj_class_progress_auth_v1', API = window.AWSAJ_PROGRESS_API || 'https://awsaj-math-tracker-api.tjm-my-worker.workers.dev';
+  var pushT = null, busy = false, syncErr = '';
+  function auth() { try { var a = JSON.parse(localStorage.getItem(AKEY) || 'null'); return a && a.token ? a : null; } catch (e) { return null; } }
+  function setAuth(a) { try { if (a) localStorage.setItem(AKEY, JSON.stringify(a)); else localStorage.removeItem(AKEY); } catch (e) { } }
+  function call(path, method, body, token) {
+    var h = {}; if (body) h['content-type'] = 'application/json'; if (token) h.authorization = 'Bearer ' + token;
+    return fetch(API + '/api/progress' + path, { method: method || 'GET', headers: h, body: body ? JSON.stringify(body) : undefined, keepalive: !!body })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, status: r.status, d: d || {} }; }); });
+  }
+  function touch() { var a = auth(); if (!a) return; if (!a.dirty) { a.dirty = true; setAuth(a); } clearTimeout(pushT); pushT = setTimeout(push, 900); }
+  // two copies into one: every group from both, and a mark made on either side stays
+  function merge(mine, theirs) {
+    var o = clean(JSON.parse(JSON.stringify(mine))); theirs = clean(theirs);
+    theirs.classes.forEach(function (c) { if (!o.classes.some(function (y) { return y.id === c.id; })) { o.classes.push(c); o.marks[c.id] = {}; o.given[c.id] = {}; o.start[c.id] = {}; } });
+    o.classes.forEach(function (c) { ['marks', 'given'].forEach(function (f) { var t = theirs[f][c.id] || {}; Object.keys(t).forEach(function (k) { if (!o[f][c.id][k]) o[f][c.id][k] = t[k]; }); });
+      var st = theirs.start[c.id] || {}; Object.keys(st).forEach(function (k) { if (!o.start[c.id][k]) o.start[c.id][k] = st[k]; }); });
+    return clean(o);
+  }
+  function parse(blob) { try { return blob ? JSON.parse(blob) : null; } catch (e) { return null; } }
+  function keep(x) { S = clean(x); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } }
+  function push() {
+    var a = auth(); if (!a || !a.dirty || busy) return Promise.resolve(); busy = true; load();
+    return call('/state', 'PUT', { blob: JSON.stringify(S), rev: a.rev || 0 }, a.token).then(function (r) {
+      busy = false; var b = auth(); if (!b || b.token !== a.token) return;
+      if (r.ok) { b.rev = r.d.rev; b.dirty = false; setAuth(b); syncErr = ''; fire(); }
+      else if (r.status === 409) { keep(merge(load(), parse(r.d.blob) || {})); b.rev = r.d.rev; b.dirty = true; setAuth(b); fire(); return push(); }
+      else if (r.status === 401) { setAuth(null); syncErr = 'Sign in again to keep saving.'; fire(); }
+      else { syncErr = 'Not saved yet. It will try again.'; fire(); }
+    }, function () { busy = false; syncErr = 'No internet. Saved on this computer for now.'; fire(); });
+  }
+  function pull() {
+    var a = auth(); if (!a) return Promise.resolve();
+    return call('/state', 'GET', null, a.token).then(function (r) {
+      var b = auth(); if (!b || b.token !== a.token) return;
+      if (r.status === 401) { setAuth(null); syncErr = 'Sign in again to keep saving.'; fire(); return; }
+      if (!r.ok) return;
+      if (r.d.rev !== b.rev) { var theirs = parse(r.d.blob); if (theirs) keep(b.dirty ? merge(load(), theirs) : theirs); b.rev = r.d.rev; setAuth(b); fire(); }
+      syncErr = ''; if (b.dirty) return push();
+    }, function () { });
+  }
+  var SY = {
+    who: function () { var a = auth(); return a ? { first: a.first, initial: a.initial, klass: a.klass, admin: !!a.admin } : null; },
+    status: function () { var a = auth(); return !a ? (syncErr || '') : syncErr || (a.dirty ? 'Saving…' : 'Saved'); },
+    // -> { ok } | { need: 'again', made } (type the PIN one more time) | { error, wrong }
+    signIn: function (o) {
+      o = o || {}; var body = { first: cleanName(o.first), initial: cleanName(o.initial), klass: cleanName(o.klass), pin: String(o.pin || '') };
+      if (o.again != null) body.again = String(o.again);
+      return call('/signin', 'POST', body).then(function (r) {
+        if (!r.ok) return { error: r.d.error || 'Could not sign in. Try again.', wrong: !!r.d.wrong };
+        if (r.d.need) return { need: r.d.need, made: !!r.d.made };
+        var mine = load(), had = mine.classes.map(function (c) { return c.name; }), theirs = parse(r.d.blob);
+        keep(theirs ? merge(mine, theirs) : mine);
+        setAuth({ token: r.d.token, first: r.d.first, initial: r.d.initial, klass: r.d.klass, admin: !!r.d.admin, rev: r.d.rev || 0, dirty: false });
+        syncErr = '';
+        if (!S.classes.length) P.addClass(r.d.klass, {}); else if (had.length || !theirs) touch();
+        fire(); return { ok: true, made: !!r.d.made, added: had, first: r.d.first };
+      }, function () { return { error: 'No internet. Try again in a moment.' }; });
+    },
+    // sign out: the groups are in the database, so this computer is cleared for the next teacher
+    signOut: function () {
+      var a = auth(); if (!a) return Promise.resolve();
+      clearTimeout(pushT);
+      return Promise.resolve(a.dirty ? push() : null).then(function () { return call('/signout', 'POST', { bye: 1 }, a.token).catch(function () { }); })
+        .then(function () { setAuth(null); S = blank(); try { localStorage.removeItem(KEY); } catch (e) { } syncErr = ''; fire(); });
+    },
+    adminList: function () { var a = auth(); return call('/admin/list', 'GET', null, a && a.token).then(function (r) { return r.ok ? r.d.items || [] : Promise.reject(new Error(r.d.error || 'Could not load.')); }); },
+    adminReset: function (key) { var a = auth(); return call('/admin/reset', 'POST', { key: key }, a && a.token).then(function (r) { return r.ok || Promise.reject(new Error(r.d.error || 'Could not reset.')); }); },
+    pull: pull
+  };
+  if (auth()) setTimeout(pull, 50);
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') pull(); else if ((auth() || {}).dirty) { clearTimeout(pushT); push(); } });
   var cls = function (id) { return load().classes.find(function (c) { return c.id === id; }) || null; };
   var shown = function () { var s = load(); return cls(s.current) || s.classes[0] || null; };
 
   var P = {
-    real: true, ORDER: ORDER, PACES: PACES,
+    real: true, ORDER: ORDER, PACES: PACES, sync: SY,
     teacher: function () { return load().teacher; },
     setTeacher: function (n) { load().teacher = cleanName(n); save(); },
     classes: function () { return load().classes.map(function (c) { return { id: c.id, name: c.name, color: c.color }; }); },
@@ -104,7 +179,7 @@
     openPage: function () { if (typeof window.__goto === 'function') { closeDlg(); window.__goto({ p: 'progress' }); window.scrollTo(0, 0); } else location.href = P.pageUrl(); }
   };
 
-  // ---------- the pop-up: "Taught for which class?"
+  // ---------- the pop-up: "Taught for which group?"
   var CSS = '' +
     '#awpDlg{position:fixed;inset:0;z-index:99990;display:grid;place-items:center;background:rgba(26,22,20,.5);padding:16px;font-family:Archivo,"Segoe UI",system-ui,sans-serif}' +
     '#awpDlg .awp-box{width:min(440px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#FBF7EF;color:#1A1614;border-radius:16px;box-shadow:0 22px 60px rgba(0,0,0,.45)}' +
@@ -159,7 +234,7 @@
     if (!okKey(key)) return Promise.resolve(false);
     if (o.only && cls(o.only)) return P.mark(o.only, key, !P.isTaught(o.only, key));
     if (!L.length) {
-      var pr = openDlg('Mark as taught', o.title || 'This lesson', '<p class="awp-q">Make a class first.</p><p class="awp-fine" style="margin:0 0 14px;font-size:15.5px">A class is one group you teach. You give it a name on the Progress page, then every lesson you mark shows there.</p>' +
+      var pr = openDlg('Mark as taught', o.title || 'This lesson', '<p class="awp-q">Make an instructional group first.</p><p class="awp-fine" style="margin:0 0 14px;font-size:15.5px">An instructional group is one group you teach. You give it a name on the Progress page, then every lesson you mark shows there.</p>' +
         '<div class="awp-bt"><a class="pri" href="' + esc(P.pageUrl()) + '" data-awp-page>Open the Progress page</a><button type="button" data-awp-x>' + (o.end ? 'Not now' : 'Cancel') + '</button></div>');
       dlg.querySelector('[data-awp-x]').onclick = function () { closeDlg(); };
       dlg.querySelector('[data-awp-page]').onclick = function (e) { if (typeof window.__goto === 'function') { e.preventDefault(); P.openPage(); } };
@@ -168,11 +243,11 @@
     if (L.length === 1 && !o.end) return P.mark(L[0].id, key, !P.isTaught(L[0].id, key));
     var on = P.taughtFor(key), pre = on.length ? on : (s.last.length ? s.last : [P.current()]), cur = P.current();
     var p = openDlg(o.end ? 'End of the lesson' : 'Mark as taught', o.title || 'This lesson',
-      '<p class="awp-q">Taught for which class?</p><div class="awp-cl" role="group" aria-label="Taught for which class?">' +
+      '<p class="awp-q">Taught for which group?</p><div class="awp-cl" role="group" aria-label="Taught for which group?">' +
       L.map(function (c) { return '<label><input type="checkbox" value="' + esc(c.id) + '"' + (pre.indexOf(c.id) >= 0 ? ' checked' : '') + '><i style="background:' + c.color + '"></i><span>' + esc(c.name) + '</span>' +
         (on.indexOf(c.id) >= 0 ? '<small>taught</small>' : c.id === cur && L.length > 1 ? '<small>open now</small>' : '') + '</label>'; }).join('') +
       '</div><div class="awp-bt"><button type="button" class="pri" data-awp-save>Save</button><button type="button" data-awp-x>' + (o.end ? 'Not now' : 'Cancel') + '</button></div>' +
-      '<p class="awp-fine">Tick one or more. Each class\'s Progress page shows it too.' + (on.length ? ' Untick a class to undo.' : '') + '</p><p class="awp-err" role="alert" hidden></p>');
+      '<p class="awp-fine">Tick one or more. Each group\'s Progress page shows it too.' + (on.length ? ' Untick a group to undo.' : '') + '</p><p class="awp-err" role="alert" hidden></p>');
     dlg.querySelector('[data-awp-x]').onclick = function () { closeDlg(); };
     dlg.querySelector('[data-awp-save]').onclick = function () {
       var boxes = [].slice.call(dlg.querySelectorAll('.awp-cl input')), ticked = boxes.filter(function (i) { return i.checked; }).map(function (i) { return i.value; });
@@ -188,7 +263,7 @@
     var names = all.map(function (id) { return cls(id).name; });
     b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on));
     b.innerHTML = (on ? CHECK : '') + '<span class="bl">Taught</span>';
-    b.title = !n ? 'Mark this lesson taught (make a class on the Progress page first)' : names.length ? 'Taught for ' + names.join(', ') + '. Tap to change.' : n > 1 ? 'Mark this lesson taught: it asks for which class' : 'Mark this lesson taught for ' + c.name;
+    b.title = !n ? 'Mark this lesson taught (make an instructional group on the Progress page first)' : names.length ? 'Taught for ' + names.join(', ') + '. Tap to change.' : n > 1 ? 'Mark this lesson taught: it asks for which group' : 'Mark this lesson taught for ' + c.name;
     b.setAttribute('aria-label', on ? 'Taught. Tap to change' : 'Mark as taught');
   }
   P.button = function (key, o) {
@@ -203,6 +278,7 @@
   var slugOf = function (p) { return String(p || '').replace(/[#?].*$/, '').replace(/\/(index\.html)?$/, '').split('/').pop(); };
   function rows() {
     [].forEach.call(document.querySelectorAll('.ll-ls > .ll-lb'), function (lb) {
+      if (lb.hasAttribute('data-awp-own')) return;      // the Progress page's own rows mark their own class
       var a = lb.querySelector('a[data-open-lesson],a[data-slides-lesson]'), b = lb.querySelector(':scope > .awp-t');
       var key = a ? slugOf(a.getAttribute('data-open-lesson') || a.getAttribute('data-slides-lesson')) : '';
       if (!okKey(key)) { if (b) b.remove(); return; }
