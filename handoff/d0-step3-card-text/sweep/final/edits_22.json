@@ -1,0 +1,1312 @@
+[
+ {
+  "fid": 4401,
+  "set": {
+   "concrete": [
+    "Make 29 cubes into sticks of 4.",
+    "Count the sticks and the cubes left.",
+    "Do the same with 38 cubes in sticks of 5.",
+    "Check each card."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4407,
+  "set": {
+   "concrete": [
+    "Make 525 with 5 flats and 25 cubes.",
+    "Share the 5 flats into 5 groups.",
+    "Share the 25 cubes into the 5 groups.",
+    "Count 1 group."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4408,
+  "set": {
+   "concrete": [
+    "Make 728 with 7 flats and 28 cubes.",
+    "Share the 7 flats into 7 groups.",
+    "Share the 28 cubes into the 7 groups.",
+    "Count 1 group."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4409,
+  "set": {
+   "concrete": [
+    "Share 365 as 35 rods and 15 cubes into 5 cups.",
+    "Count 1 cup.",
+    "Take 20 away from that cup.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 8 lines with two actions on one line."
+ },
+ {
+  "fid": 4410,
+  "set": {
+   "concrete": [
+    "Make 636 with 6 flats and 36 cubes.",
+    "Share the 6 flats into 6 groups.",
+    "Share the 36 cubes into the 6 groups.",
+    "Count 1 group."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4412,
+  "set": {
+   "concrete": [
+    "Make each number with base 10.",
+    "Share it into the groups the card shows.",
+    "Count 1 group.",
+    "Check each card."
+   ],
+   "visual": [
+    "Draw a part-whole model for each card.",
+    "Split each number into hundreds, tens and ones.",
+    "Divide each part by the number on the card.",
+    "Add the answers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines and the visual put three cards on one line."
+ },
+ {
+  "fid": 4413,
+  "set": {
+   "concrete": [
+    "Make 375 with 3 flats, 6 rods and 15 cubes.",
+    "Share each place into 3 groups.",
+    "Count 1 group."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4417,
+  "set": {
+   "concrete": [
+    "Take 12 counters.",
+    "Put 4 on each plate.",
+    "Count the plates."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 4,
+     "total": 12
+    }
+   ],
+   "visual": [
+    "Draw 12 dots.",
+    "Circle groups of 4.",
+    "Count the circles."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 4,
+     "total": 12
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Counting the 3 rows of the array said the answer; tools and steps now share 12 into groups of 4."
+ },
+ {
+  "fid": 4419,
+  "set": {
+   "visual": [
+    "Draw 11 dots.",
+    "Circle groups of 11.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Circling all 11 dots in 1 circle showed the answer."
+ },
+ {
+  "fid": 4421,
+  "set": {
+   "concrete": [
+    "Make groups of 8 from 8 counters.",
+    "Make groups of 9 from 9 counters.",
+    "Count the groups each time.",
+    "Compare the 2 counts."
+   ],
+   "visual": [
+    "Draw 8 dots.",
+    "Circle groups of 8.",
+    "Do the same with 9 dots and groups of 9.",
+    "Count the circles in each drawing."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both lists were over 4 lines."
+ },
+ {
+  "fid": 4423,
+  "set": {
+   "concrete": [
+    "Put 20 counters on 1 plate.",
+    "Count them.",
+    "Make groups of 9 from 9 counters.",
+    "Count the groups."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4424,
+  "set": {
+   "concrete": [
+    "Put 5 counters on 1 plate.",
+    "Take 1 counter and 5 plates.",
+    "Try to share the 1 counter onto the 5 plates.",
+    "Compare what 1 plate gets each time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines and ended vaguely."
+ },
+ {
+  "fid": 4425,
+  "set": {
+   "concrete": [
+    "Put 18 counters on 1 plate.",
+    "Count all the counters.",
+    "Take 15 counters.",
+    "Find the group size that makes 1 group."
+   ],
+   "visual": [
+    "Draw 1 circle with 18 dots.",
+    "Count all the dots.",
+    "Draw 15 dots in 1 circle.",
+    "Count the dots in the circle."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both lists were over 4 lines."
+ },
+ {
+  "fid": 4441,
+  "set": {
+   "concrete": [
+    "Put out 52 rods.",
+    "Exchange 50 rods for 5 flats.",
+    "Read the number.",
+    "Read the number that 9 rods make."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4442,
+  "set": {
+   "concrete": [
+    "Make 360 with flats and rods.",
+    "Exchange each flat for 10 rods.",
+    "Count the rods.",
+    "Share that many cubes into 3 groups."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4444,
+  "set": {
+   "visual": [
+    "Write 300 in a place value chart.",
+    "Divide by 10: move each digit 1 place right.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The visual named a chart the slide does not show."
+ },
+ {
+  "fid": 4445,
+  "set": {
+   "visual": [
+    "Write 800 in a place value chart.",
+    "Read the digit in the hundreds."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The visual named a chart the slide does not show."
+ },
+ {
+  "fid": 4450,
+  "set": {
+   "visual": [
+    "Write each number in a place value chart.",
+    "Move each digit 2 places right.",
+    "Check each card."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The visual named a chart the slide does not show."
+ },
+ {
+  "fid": 4453,
+  "set": {
+   "visual": [
+    "Write 600 in a place value chart twice.",
+    "Move the digits 1 place right in one chart.",
+    "Move the digits 2 places right in the other."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The visual named a chart the slide does not show and put two moves on one line."
+ },
+ {
+  "fid": 4455,
+  "set": {
+   "concrete": [
+    "Put out 52 hundred counters.",
+    "Exchange 50 hundreds for 5 thousands.",
+    "Read the number.",
+    "Count the hundreds in 1,800 with counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4456,
+  "set": {
+   "concrete": [
+    "Build 4,300 and 800 with place value counters.",
+    "Exchange the thousands for hundreds.",
+    "Count all the hundreds."
+   ],
+   "visual": [
+    "Write both numbers in a place value chart.",
+    "Divide each number by 100.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete list was over 4 lines and the visual named a chart the slide does not show."
+ },
+ {
+  "fid": 4462,
+  "set": {
+   "concrete": [
+    "Find the 4 points on a geoboard.",
+    "Join them with a band in Tiny's order.",
+    "Look at the shape the band makes.",
+    "Join them around the outside."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Geoboard pegs are fixed, so the first step now finds the 4 points."
+ },
+ {
+  "fid": 4467,
+  "set": {
+   "concrete": [
+    "Count the steps across from 0 to under A.",
+    "Count the steps up to A.",
+    "Do the same for B and C."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines held two actions each."
+ },
+ {
+  "fid": 4469,
+  "set": {
+   "concrete": [
+    "Turn a paper square so a corner points down.",
+    "Measure each edge with a strip of paper.",
+    "Check the 4 corners are square."
+   ],
+   "visual": [
+    "Measure each edge with a strip of paper.",
+    "Check each corner with a square corner of paper."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Checking that the 4 sides are equal said the blank word."
+ },
+ {
+  "fid": 4475,
+  "set": {
+   "concrete": [
+    "Slide a counter up from day 1 to 4 cm.",
+    "Mark the point.",
+    "Do the same for each day.",
+    "Join the points with a ruler."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4479,
+  "set": {
+   "concrete": [
+    "Write the numbers up the side, counting in 5s from 0.",
+    "Slide a counter up from hour 0 to 25.",
+    "Plot each hour the same way.",
+    "Join the points with a ruler."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4486,
+  "set": {
+   "visual": [
+    "Count Ali's circles in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The key also shows a circle, so the step now counts only Ali's circles."
+ },
+ {
+  "fid": 4487,
+  "set": {
+   "visual": [
+    "See it: draw 1 circle for each group of 5.",
+    "Count in 5s as you draw.",
+    "Stop at 20."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Counting 5, 10, 15, 20 spelled out the answer."
+ },
+ {
+  "fid": 4488,
+  "set": {
+   "visual": [
+    "See it: draw 1 circle for each group of 2.",
+    "Count in 2s as you draw.",
+    "Stop at 6."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Counting 2, 4, 6 spelled out the answer."
+ },
+ {
+  "fid": 4490,
+  "set": {
+   "visual": [
+    "See it: draw 1 circle for each group of 10.",
+    "Count in 10s as you draw.",
+    "Stop at 50."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Counting 10 to 50 spelled out the answer."
+ },
+ {
+  "fid": 4493,
+  "set": {
+   "visual": [
+    "See it: draw 1 circle for each group of 5.",
+    "Count in 5s as you draw.",
+    "Stop at 45."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Counting 5 to 45 spelled out the answer."
+ },
+ {
+  "fid": 4497,
+  "set": {
+   "concrete": [
+    "Make 16 twice with tens and ones.",
+    "Push all the pieces together.",
+    "Exchange 10 ones for 1 ten.",
+    "Count the tens and ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4501,
+  "set": {
+   "concrete": [
+    "Ron: split a printed 6 by 15 array after 10 columns.",
+    "Count the dots in each part.",
+    "Amir: make 3 groups of 3 ten rods.",
+    "Count the rods in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines and gave the parts 60 + 30."
+ },
+ {
+  "fid": 4505,
+  "set": {
+   "visual": [
+    "Draw 12 × 5 as an array.",
+    "Cut it in half.",
+    "Draw the halves one above the other.",
+    "Work out the new multiplication."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was over 4 lines."
+ },
+ {
+  "fid": 4506,
+  "set": {
+   "concrete": [
+    "Make a stick of 7 cubes.",
+    "Make the same again to double it.",
+    "Keep doubling the sticks for each arrow.",
+    "Count the cubes after each double."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4507,
+  "set": {
+   "concrete": [
+    "Lay out a printed 3 by 21 array.",
+    "Cover the last column.",
+    "Count the dots you can see.",
+    "Count the dots under the cover."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4509,
+  "set": {
+   "concrete": [
+    "Split a printed 5 by 16 array after 10 columns.",
+    "Count each part.",
+    "Lay out a printed 8 by 10 array.",
+    "Count it in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4512,
+  "set": {
+   "concrete": [
+    "Make 700 with 7 hundred counters.",
+    "Exchange to make 6 hundreds, 9 tens and 10 ones.",
+    "Take away 3 hundreds, 4 tens and 8 ones.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Jump from 348 to the next ten on an open number line.",
+    "Jump to the next hundred.",
+    "Jump to 700.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "Both lists were over 4 lines and the visual jumps gave the answer."
+ },
+ {
+  "fid": 4515,
+  "set": {
+   "concrete": [
+    "Put a counter on 897 on your desk number line.",
+    "Count the jumps to 900.",
+    "Count the jumps on to 902.",
+    "Add the two counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines held two actions each."
+ },
+ {
+  "fid": 4519,
+  "set": {
+   "concrete": [
+    "Build 5,000 and 3,724 with place value counters.",
+    "Exchange a thousand in 5,000 down to ones.",
+    "Take 1 one away from each number.",
+    "Read the 2 new numbers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines and said both numbers are 1 less, which is the answer."
+ },
+ {
+  "fid": 4520,
+  "set": {
+   "concrete": [
+    "Put a counter on 1,894 on your desk number line.",
+    "Count the jumps to 1,900.",
+    "Count the jumps on to 1,902.",
+    "Add the two counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines held two actions each."
+ },
+ {
+  "fid": 4526,
+  "set": {
+   "concrete": [
+    "Put a counter on each part of the bar.",
+    "Flip the counters on the shaded parts to red.",
+    "Count all the counters.",
+    "Count the red counters."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the bar in box 6.",
+    "Number each part, starting at 1.",
+    "Put a check mark on each shaded part."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Six counters and the sixths strip label gave the answer, so the tools are removed."
+ },
+ {
+  "fid": 4529,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 2 equal parts.",
+    "Shade 1.",
+    "Fold each part again into 3.",
+    "Count the shaded small parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Counting all the small parts to 6 gave the answer."
+ },
+ {
+  "fid": 4531,
+  "set": {
+   "concrete": [
+    "Take a paper strip folded into thirds.",
+    "Shade 1 third.",
+    "Draw a line to split only the shaded third in 2.",
+    "Check if all the parts are equal."
+   ],
+   "visual": [
+    "Point to the one dashed line in Mariam's bar.",
+    "Draw the bar again.",
+    "Draw a dashed line in every third.",
+    "Count the shaded small parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Folding only one third is not doable and the list was over 4 lines."
+ },
+ {
+  "fid": 4532,
+  "set": {
+   "concrete": [
+    "Take a printed thirds strip.",
+    "Shade 2 parts.",
+    "Draw 2 lines to split each part into 3.",
+    "Count the shaded small parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4533,
+  "set": {
+   "concrete": [
+    "Shade 4 parts of a printed sixths strip.",
+    "Draw a line to split each part into 2.",
+    "Count all the small parts.",
+    "Count the shaded ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4534,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 2 equal parts.",
+    "Shade 1.",
+    "Fold each part again into 4.",
+    "Count the shaded small parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Counting all the small parts to 8 gave the answer."
+ },
+ {
+  "fid": 4535,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Shade 1.",
+    "Fold each part again into 2.",
+    "Count the shaded small parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Counting all the small parts to 8 gave the answer."
+ },
+ {
+  "fid": 4537,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip.",
+    "Shade 2 parts.",
+    "Draw a line to split each part into 2.",
+    "Count the shaded small parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Counting all the small parts to 10 gave the answer."
+ },
+ {
+  "fid": 4538,
+  "set": {
+   "concrete": [
+    "Shade 1 part of a printed thirds strip.",
+    "Lay the printed ninths strip under it.",
+    "Count the ninths under the shaded third.",
+    "Draw a line to split each third in half."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Folding one third in half is not doable and the list was over 4 lines."
+ },
+ {
+  "fid": 4540,
+  "set": {
+   "visual": [
+    "Draw a halves bar and a fourths bar, one under the other.",
+    "Shade 1 half and 2 fourths.",
+    "Compare the shaded lengths."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      2,
+      4
+     ],
+     "shade": {
+      "2": 1,
+      "4": 2
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tool showed only a halves bar; steps and tool now show halves and fourths without saying they match."
+ },
+ {
+  "fid": 4541,
+  "set": {
+   "concrete": [
+    "Write 1 and 2 at the ends of a blank desk number line.",
+    "Lay a printed fourths strip between 1 and 2.",
+    "Draw a tick mark at the end of each fourth.",
+    "Label each tick mark."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4543,
+  "set": {
+   "concrete": [
+    "Fold one paper strip into thirds.",
+    "Fold a strip just as long into fourths.",
+    "Line up the 0 ends.",
+    "Compare 2 thirds with 3 fourths."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "The strip folded the same length said the blank word, and one line held two actions."
+ },
+ {
+  "fid": 4544,
+  "set": {
+   "concrete": [
+    "Fold 2 strips the same length: one into thirds, one into sixths.",
+    "Line up the 0 ends.",
+    "Put a finger on 1 third, then 2 thirds.",
+    "Count the sixths up to each finger."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4545,
+  "set": {
+   "concrete": [
+    "Lay 2 printed sixths strips end to end.",
+    "Line up 2 printed thirds strips end to end under them.",
+    "Put a finger on 1 and 4 sixths, then 1 and 2 sixths.",
+    "Read the thirds under each finger."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4546,
+  "set": {
+   "concrete": [
+    "Lay 2 printed thirds strips end to end.",
+    "Line up 2 printed ninths strips end to end under them.",
+    "Count the ninths up to 4 thirds.",
+    "Read the thirds above 15 ninths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      3,
+      9
+     ],
+     "line": "4/3"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      3,
+      9
+     ],
+     "to": 2,
+     "marks": [
+      "4/3"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "Putting a finger on 5 thirds and the tool line at 5/3 gave an answer."
+ },
+ {
+  "fid": 4548,
+  "set": {
+   "concrete": [
+    "Fold 2 strips the same length: one into fourths, one into eighths.",
+    "Line up the 0 ends.",
+    "Put a finger on 2 fourths, then 3 fourths.",
+    "Count the eighths up to each finger."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4549,
+  "set": {
+   "concrete": [
+    "Take the printed fifths and tenths strips.",
+    "Line up the 0 ends.",
+    "Count the tenths up to 4 fifths.",
+    "Read the fifths above 4 tenths."
+   ],
+   "visual": [
+    "Point to the fifths line on top and the tenths line below.",
+    "Find 4 fifths on the top line.",
+    "Read the tenths fraction straight below it.",
+    "Read the fifths fraction straight above 4 tenths."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      5,
+      10
+     ],
+     "to": 1,
+     "marks": [
+      "4/5",
+      "4/10"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Finding 2 fifths and the 2/5 mark gave an answer."
+ },
+ {
+  "fid": 4550,
+  "set": {
+   "concrete": [
+    "Lay 3 printed halves strips end to end.",
+    "Line up 3 printed fourths strips end to end under them.",
+    "Put a finger on 1 and 1 half, then 2 and 2 fourths.",
+    "Read the fraction on the other strip at each finger."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4553,
+  "set": {
+   "concrete": [
+    "Mark thirds above and sixths below a desk number line from 3 to 6.",
+    "Count the sixths from 4 to 4 and 1 third.",
+    "Count the thirds from 5 to 5 and 4 sixths."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Every 2 sixths is 1 third gave the answer away."
+ },
+ {
+  "fid": 4555,
+  "set": {
+   "concrete": [
+    "Lay down 1 thousands counter for each number shown.",
+    "Count them in 1,000s.",
+    "Add 1 more counter.",
+    "Say the new count."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Taking 4 counters and counting in 1,000s gave the answer."
+ },
+ {
+  "fid": 4557,
+  "set": {
+   "concrete": [
+    "Share 10 hundreds counters into 4 groups.",
+    "Swap the 2 left over for 20 tens.",
+    "Share the tens into the 4 groups.",
+    "Count one group."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line held two actions."
+ },
+ {
+  "fid": 4561,
+  "set": {
+   "concrete": [
+    "Take 1 thousands counter and 2 hundreds counters for Noor.",
+    "Exchange the thousand for 10 hundreds.",
+    "Match 9 hundreds counters for Amir one to one.",
+    "Count the extra counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4571,
+  "set": {
+   "concrete": [
+    "Round 682 and 219 to the nearest hundred on desk number lines.",
+    "Join that many flats.",
+    "Count the flats.",
+    "Join 682 and 219 in base 10 for the exact answer."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4572,
+  "set": {
+   "concrete": [
+    "Round 1,476 and 2,318 to the nearest 100 on desk number lines.",
+    "Build the rounded numbers with place value counters.",
+    "Count the total.",
+    "Use the column method for the exact answer."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4577,
+  "set": {
+   "concrete": [
+    "Round 791 and 312 to the nearest hundred on desk number lines.",
+    "Make the first rounded number with flats.",
+    "Take away the second rounded number.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4579,
+  "set": {
+   "concrete": [
+    "Round row 1 to the nearest hundred and row 2 to the nearest thousand.",
+    "Join the rounded row 1 numbers with hundred flats.",
+    "Take away the rounded row 2 numbers with thousands counters.",
+    "Count each answer."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4581,
+  "set": {
+   "visual": [
+    "Draw a line from 0 to 1,000.",
+    "Split it into 2 equal parts.",
+    "Write the number at the middle."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The visual named a line the slide does not show."
+ },
+ {
+  "fid": 4582,
+  "set": {
+   "visual": [
+    "Draw a line from 0 to 10,000.",
+    "Split it into 2 equal parts.",
+    "Write the number at the middle."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The visual named a line the slide does not show."
+ },
+ {
+  "fid": 4583,
+  "set": {
+   "visual": [
+    "Draw a line from 0 to 100 in 4 equal parts.",
+    "Write the number at the end of the first part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The visual named a line the slide does not show."
+ },
+ {
+  "fid": 4587,
+  "set": {
+   "concrete": [
+    "Take your desk number line, 6,000 to 7,000.",
+    "Mark the steps of 100.",
+    "Put a counter where each arrow points.",
+    "Find the nearest mark to each counter."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4588,
+  "set": {
+   "visual": [
+    "Draw the line 0 to 10,000.",
+    "Draw the arrow where the slide shows it.",
+    "Mark 900 and 9,000.",
+    "Look which one is at the arrow."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was over 4 lines."
+ },
+ {
+  "fid": 4589,
+  "set": {
+   "concrete": [
+    "Fold your desk number line, 0 to 10,000, in half.",
+    "Put a sticky note on the fold.",
+    "Fold each half in half again.",
+    "Put a counter on 7,500."
+   ],
+   "visual": [
+    "Point to 0 and 10,000 on the slide line.",
+    "Point to the red halfway mark.",
+    "Find the middle of the right half.",
+    "Draw the arrow there."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines and one visual line held two actions."
+ },
+ {
+  "fid": 4591,
+  "set": {
+   "visual": [
+    "Point to 5,000, the halfway mark, on the slide line.",
+    "Point to the left half, then the right half.",
+    "Compare each number with 5,000."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last visual line was a rule, not an action."
+ },
+ {
+  "fid": 4592,
+  "set": {
+   "concrete": [
+    "Take your desk number line, 3,000 to 4,000.",
+    "Put a sticky note at the midpoint, 3,500.",
+    "Mark the steps of 100.",
+    "Put counters on 3,450 and 3,900."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4593,
+  "set": {
+   "concrete": [
+    "Take your desk number line, 0 to 10,000.",
+    "Mark the steps of 1,000.",
+    "Put a counter where each arrow points.",
+    "Find the nearest mark to each counter."
+   ],
+   "visual": [
+    "Point to 0, 5,000 and 10,000 on the slide line.",
+    "Split each half into 5 steps of 1,000.",
+    "Find the step nearest each arrow.",
+    "Write your estimate."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete list was over 4 lines and the slide line has no 1,000 marks to find."
+ },
+ {
+  "fid": 4594,
+  "set": {
+   "concrete": [
+    "Put a sticky note at the midpoint of a blank desk number line: 3,000.",
+    "Move a counter from 0 to 3,000.",
+    "Move it the same distance again.",
+    "Read the end."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was over 4 lines."
+ },
+ {
+  "fid": 4596,
+  "set": {
+   "visual": [
+    "Draw a line from 40 to 50.",
+    "Mark halfway, 45.",
+    "Mark 46.",
+    "Circle the nearer ten."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The visual named a line the slide does not show."
+ },
+ {
+  "fid": 4599,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to QR 5 and 50 dh, the halfway mark.",
+    "Point to the red arrow at QR 5 and 20 dh.",
+    "Point to the nearer end."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One visual line held two sentences."
+ }
+]

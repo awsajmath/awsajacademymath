@@ -1,0 +1,907 @@
+[
+ {
+  "fid": 5200,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "cols": 1,
+     "rows": 4,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Steps fold paper squares but the tool opened a long strip; open a square cut into 4 strips with 1 shaded."
+ },
+ {
+  "fid": 5213,
+  "set": {
+   "concrete": [
+    "Pick a row on the chart.",
+    "Build that many towers of 3 cubes.",
+    "Build the same number of towers of 6 cubes.",
+    "Compare the 2 totals."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Steps built the hidden example 3 x 4 and 6 x 4 and counted to 24; let the student pick the row."
+ },
+ {
+  "fid": 5214,
+  "set": {
+   "concrete": [
+    "Build 3 towers of 4 cubes: 12.",
+    "Add 1 more tower of 4.",
+    "Count all the cubes.",
+    "Do it 1 more time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 5219,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 5 cubes.",
+    "Count the cubes.",
+    "Do it again with 4 towers of 5.",
+    "Look at the last digit of each total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 5224,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "step": 1,
+     "labels": [
+      0
+     ],
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       13,
+       "+3"
+      ],
+      [
+       13,
+       23,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The fourth jump landed on 26, the perimeter in the hidden answer; stop one jump short."
+ },
+ {
+  "fid": 5244,
+  "set": {
+   "concrete": [
+    "Cut out paper copies of A, B and C.",
+    "Trace 1 corner of a shape on thin paper.",
+    "Lay it on the other corners of that shape.",
+    "Do it for each shape."
+   ],
+   "visual": [
+    "Look at the corners of each shape.",
+    "Draw the same mark in corners that are the same size.",
+    "Compare the marks in each shape."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "A square corner test fails for both A and B, since the triangle has no square corners; compare each shape's corners with each other."
+ },
+ {
+  "fid": 5245,
+  "set": {
+   "concrete": [
+    "Build 47 and 28 with base 10 rods and cubes.",
+    "Push them together.",
+    "Exchange 10 cubes for 1 rod.",
+    "Double the total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 5255,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 8,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        7,
+        0
+       ],
+       [
+        7,
+        3
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        0,
+        5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The step numbers the sides on the shape but the tool opened a bar model; open the same 6-sided shape on a geoboard."
+ },
+ {
+  "fid": 5276,
+  "set": {
+   "concrete": [
+    "Make 8, 2, 8 and 2 with cubes.",
+    "Put the two 8s together: 16.",
+    "Put the two 2s together: 4.",
+    "Count all the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line held two actions, join and count."
+ },
+ {
+  "fid": 5283,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 25,
+     "start": 0,
+     "end": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "A 10 cm ruler cannot measure the 22 cm line the steps build; use a 25 cm ruler."
+ },
+ {
+  "fid": 5284,
+  "set": {
+   "concrete": [
+    "Build the L with 14 square tiles.",
+    "Put a counter on the top left corner.",
+    "Walk it around the edge.",
+    "Count each 1 cm as you go."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line held two actions, walk and count."
+ },
+ {
+  "fid": 5286,
+  "set": {
+   "concrete": [
+    "Build a 3 by 3 square with 9 tiles.",
+    "Count the edges all the way around.",
+    "Take away or move 1 tile.",
+    "Count the edges again."
+   ],
+   "visual": [
+    "Draw a 3 by 3 square on the grid.",
+    "Count the edges around it.",
+    "Add or rub out 1 square.",
+    "Count the edges around the new shape."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Removing the corner square built the hidden example L shape; let the student try a change."
+ },
+ {
+  "fid": 5295,
+  "set": {
+   "visual": [
+    "Plot the 3 points.",
+    "Join them with a ruler.",
+    "Draw the steps from each point to the next."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line held two actions, plot and join."
+ },
+ {
+  "fid": 5297,
+  "set": {
+   "concrete": [
+    "Put counters on (1, 1) and (1, 5).",
+    "Lay a ruler on them.",
+    "Slide the ruler across to another grid line.",
+    "Read 2 points on it."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Moving the ruler across 2 squares built the hidden example line through (3, 1) and (3, 5)."
+ },
+ {
+  "fid": 5303,
+  "set": {
+   "concrete": [
+    "Put a paper strip on one side of each shape.",
+    "Mark the side's length on the strip.",
+    "Check the other sides with the strip."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line held two actions, lay the strip and mark it."
+ },
+ {
+  "fid": 5305,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tools loaded a triangle and a semicircle, which the slide does not show; no tool draws the slide's shape with a curved side."
+ },
+ {
+  "fid": 5308,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle"
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool added a square that the slide and the steps do not show."
+ },
+ {
+  "fid": 5311,
+  "set": {
+   "concrete": [
+    "Hold a paper copy of the shape.",
+    "Put a counter on each side: 8.",
+    "Lay a paper strip on each side to compare the lengths."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Hold an octagon shape gave the name the student must write."
+ },
+ {
+  "fid": 5315,
+  "set": {
+   "visual": [
+    "Point to the 3 full columns: 10, 20, 30.",
+    "Jump 10 three times on a number line.",
+    "Jump 1 for each extra square.",
+    "Write the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 5317,
+  "set": {
+   "visual": [
+    "Point to the 5 full columns: 50.",
+    "Jump 50 on a number line.",
+    "Jump 1 for each extra square.",
+    "Write the number you land on."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Naming 50 and the 9 extra squares gave 59 digit by digit, and the list had 5 lines."
+ },
+ {
+  "fid": 5320,
+  "set": {
+   "visual": [
+    "Write each card in a riyals and dirhams chart.",
+    "Write QR 3 and 7 dh in the chart too.",
+    "Find the row that matches."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "QR tens",
+      "QR ones",
+      "dh tens",
+      "dh ones"
+     ],
+     "rows": [
+      "a) QR 3 + 70 dh",
+      "b) QR 3 + 7 dh",
+      "c) QR 37",
+      "d) QR 7 + 3 dh"
+     ],
+     "data": [
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ]
+     ],
+     "answers": [
+      0,
+      3,
+      7,
+      0,
+      0,
+      3,
+      0,
+      7,
+      3,
+      7,
+      0,
+      0,
+      0,
+      7,
+      0,
+      3
+     ],
+     "title": "Which is the same as QR 3 and 7 dh?"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The line 7 dh is 7 ones, not 7 tens told the answer, and the chart the student writes was already filled in."
+ },
+ {
+  "fid": 5321,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "QR tens",
+      "QR ones",
+      "dh tens",
+      "dh ones"
+     ],
+     "rows": [
+      "QR 2 + 50 dh",
+      "QR 2 and 5 dh",
+      "QR 1 + QR 1 + 50 dh",
+      "QR 25"
+     ],
+     "data": [
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ]
+     ],
+     "answers": [
+      0,
+      2,
+      5,
+      0,
+      0,
+      2,
+      0,
+      5,
+      0,
+      2,
+      5,
+      0,
+      2,
+      5,
+      0,
+      0
+     ],
+     "title": "Which equal QR 2 and 50 dh?"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The chart was filled in, so the matching rows showed the answer before the student wrote them."
+ },
+ {
+  "fid": 5322,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "riyals",
+      "dirhams"
+     ],
+     "rows": [
+      "Huda",
+      "Ali",
+      "Altogether"
+     ],
+     "data": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "answers": [
+      5,
+      75,
+      1,
+      20,
+      6,
+      95
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The table showed Huda's QR 5 and 75 dh, the values in the slide's answer boxes."
+ },
+ {
+  "fid": 5325,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "QR tens",
+      "QR ones",
+      "dh tens",
+      "dh ones"
+     ],
+     "rows": [
+      "A",
+      "B"
+     ],
+     "data": [
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ]
+     ],
+     "answers": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "title": "QR 1 and 10 dh, QR 1 and 1 dh"
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The filled chart showed 1 ten against 1 one, the hidden explanation, before the student wrote it."
+ },
+ {
+  "fid": 5326,
+  "set": {
+   "concrete": [
+    "Take play coins: 50, 25, 10, 5 and 1 dh.",
+    "Pick 4 coins.",
+    "Count them on.",
+    "Change a coin until you make 110 dh."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line held two actions, count and try again."
+ },
+ {
+  "fid": 5335,
+  "set": {
+   "concrete": [
+    "Build 7 rows of 4 counters.",
+    "Lay a ruler under row 5.",
+    "Count each part.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 5338,
+  "set": {
+   "concrete": [
+    "Lay 6 cube sticks of 6 cubes in 6 rows.",
+    "Lay a ruler under row 5.",
+    "Count each part.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 5342,
+  "set": {
+   "concrete": [
+    "Lay 9 cube sticks of 6 cubes in 9 rows.",
+    "Lay a ruler under row 5.",
+    "Count each part.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Step list had 5 lines."
+ },
+ {
+  "fid": 5343,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 6,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The geoboard pentagon was upside down; it now points up like the slide."
+ },
+ {
+  "fid": 5345,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 6,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The geoboard triangle was upside down; it now points up like the slide."
+ },
+ {
+  "fid": 5349,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 11,
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle",
+      "kite",
+      "rhombus",
+      "trapezoid",
+      {
+       "name": "square",
+       "rotate": 45
+      },
+      {
+       "name": "rectangle",
+       "rotate": 90
+      }
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The geoboard loaded only the 4 answer shapes and shapes2d showed names; now an empty board and the 6 slide shapes unnamed."
+ },
+ {
+  "fid": 5359,
+  "set": {
+   "concrete": [
+    "Take a printed 8 by 7 array: 56 ones.",
+    "Make each dot worth a ten: 56 tens.",
+    "Make each dot worth a hundred: 56 hundreds.",
+    "Write each as a number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines; it now has 4."
+ },
+ {
+  "fid": 5367,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 4 hundred counters.",
+    "Put all the counters in one pile.",
+    "Share them into 6 boxes.",
+    "Count the hundreds in 1 box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions; it now has one."
+ },
+ {
+  "fid": 5368,
+  "set": {
+   "concrete": [
+    "Build 9 × 3 with 1 counters: 27.",
+    "Exchange every counter for a 10 counter: 27 tens.",
+    "Exchange again for 100 counters: 27 hundreds.",
+    "Write each as a number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines; it now has 4."
+ },
+ {
+  "fid": 5386,
+  "set": {
+   "visual": [
+    "Draw an H T O chart.",
+    "Draw counters for 807 in the chart.",
+    "Circle the tens box.",
+    "Count the counters in it."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual step put counters only in H and O, which showed the tens digit."
+ },
+ {
+  "fid": 5397,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: I V.",
+    "Turn each card over to show its value: I = 1, V = 5.",
+    "Subtract a smaller card that comes before a bigger card.",
+    "Add the rest."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line was a question with two actions; it is now one action."
+ },
+ {
+  "fid": 5398,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: I X.",
+    "Turn each card over to show its value: I = 1, X = 10.",
+    "Subtract a smaller card that comes before a bigger card.",
+    "Add the rest."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line was a question with two actions; it is now one action."
+ },
+ {
+  "fid": 5399,
+  "set": {
+   "concrete": [
+    "Build 72 with ten rods and ones.",
+    "Take away 7 rods: 70.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The first step said 2 ones, which is the answer."
+ }
+]

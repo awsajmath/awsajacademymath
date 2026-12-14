@@ -1,0 +1,4 @@
+Chunk 23 (fids 4600 to 4799)
+Items checked: 200
+Items changed: 87
+Kinds: steps 58, answer 28, tool 21, wording 3, picture 2, math 1

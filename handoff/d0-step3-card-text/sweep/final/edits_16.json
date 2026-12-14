@@ -1,0 +1,1433 @@
+[
+ {
+  "fid": 3200,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The chart tools loaded 239, the asked numeral, as counters."
+ },
+ {
+  "fid": 3202,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw sticks for 40.",
+    "Draw dots for 7.",
+    "Draw squares for 900.",
+    "Write a digit for each place in an H T O chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The chart tools loaded 947 as counters, and drawing 9 squares, 4 sticks and 7 dots put the parts in answer order."
+ },
+ {
+  "fid": 3204,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The chart tools loaded 304, the asked numeral, as counters."
+ },
+ {
+  "fid": 3206,
+  "set": {
+   "concrete": [
+    "Set a toy clock: long hand on 3, short hand just past 9.",
+    "Count how far around the long hand has gone."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: around, not round."
+ },
+ {
+  "fid": 3207,
+  "set": {
+   "concrete": [
+    "Turn the long hand once around a clock.",
+    "Count the minutes in 5s."
+   ],
+   "visual": [
+    "Draw a clock.",
+    "Write the minutes in 5s around it."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: around, not round."
+ },
+ {
+  "fid": 3210,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The visual steps draw a digital box but the tool opened an analog clock."
+ },
+ {
+  "fid": 3218,
+  "set": {
+   "concrete": [
+    "Read 4:25: 25 minutes past 4.",
+    "Count in 5s around a toy clock to 25.",
+    "Stop the long hand there.",
+    "Put the short hand to show the hour."
+   ],
+   "visual": [
+    "Count in 5s around the slide clock to 25.",
+    "Draw the long hand there.",
+    "Draw the short hand to show the hour."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: around, not round."
+ },
+ {
+  "fid": 3219,
+  "set": {
+   "concrete": [
+    "Set a toy clock to 5 minutes to 6.",
+    "Point to the short hand.",
+    "Find the hour it has just passed.",
+    "Count the minutes in 5s from 12 to the long hand."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Not yet at 6 and minutes past 5 gave the asked explanation and the hour."
+ },
+ {
+  "fid": 3220,
+  "set": {
+   "visual": [
+    "Draw 5 circles with 4 dots each.",
+    "Draw a row of 5 dots and 4 dots.",
+    "Find the picture that shows 5 × 4."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual drew only the right choice, 5 groups of 4."
+ },
+ {
+  "fid": 3221,
+  "set": {
+   "concrete": [
+    "Build 2 rows of 5 counters.",
+    "Count the rows.",
+    "Count the counters in one row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 5,
+     "showTotal": false
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 5,
+     "showTotal": false
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The array header read 2 × 5, the asked choice, and one line held two actions."
+ },
+ {
+  "fid": 3225,
+  "set": {
+   "concrete": [
+    "Make 4 × 3 and 2 × 6 with cube sticks.",
+    "Make 8 × 3 and 4 × 6 with cube sticks.",
+    "Make 5 × 3 and 3 × 4 with cube sticks.",
+    "Count the cubes in each one."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "Concrete list was 5 lines and moving 12 counters into 2 rows of 6 showed the first answer."
+ },
+ {
+  "fid": 3229,
+  "set": {
+   "concrete": [
+    "Build 6 rows of 5 and 5 rows of 6.",
+    "Build 3 rows of 4 and 3 rows of 5.",
+    "Build 9 rows of 2 and 8 rows of 2.",
+    "Compare each pair."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 3230,
+  "set": {
+   "concrete": [
+    "Share 24 counters onto 2 plates.",
+    "Share 24 counters onto 3 plates.",
+    "Compare one plate from each.",
+    "Do the same for the other 2 pairs."
+   ],
+   "visual": [
+    "Draw 2 bars of the same length for each pair.",
+    "Split each bar into its number of parts.",
+    "Compare the size of one part from each bar."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete lines held two actions each, and a visual line was a rule, not an action."
+ },
+ {
+  "fid": 3231,
+  "set": {
+   "concrete": [
+    "Build 7 rows of 3.",
+    "Build 6 rows of 4.",
+    "Build 9 columns of 2.",
+    "Build a second array for each blank to test a number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 7 lines."
+ },
+ {
+  "fid": 3238,
+  "set": {
+   "concrete": [
+    "Count out 12 counters for the dates.",
+    "Share them into 4 equal groups: 3 in each.",
+    "Take away 1 group for the eaten dates.",
+    "Count the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a statement, not an action."
+ },
+ {
+  "fid": 3240,
+  "set": {
+   "concrete": [
+    "Share 24 counters into 4 equal groups.",
+    "Take away 1 group.",
+    "Share the rest into 3 equal groups.",
+    "Count what is left after Mo takes 1 group."
+   ],
+   "visual": [
+    "Draw a bar of 24 in 4 parts.",
+    "Cross out 1 part.",
+    "Draw a bar for the rest in 3 parts.",
+    "Find what is left after you cross out 1 part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 6 lines and visual list was 5 lines."
+ },
+ {
+  "fid": 3242,
+  "set": {
+   "concrete": [
+    "Lay out 20 cubes in a row for the 20 km walk.",
+    "Split them into 4 equal parts.",
+    "Push away 3 parts for the walked part.",
+    "Count the cubes in the part left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a statement, not an action."
+ },
+ {
+  "fid": 3243,
+  "set": {
+   "concrete": [
+    "Share 8 counters into 4 groups.",
+    "Count 3 groups and 1 group together.",
+    "Share 9 counters into 3 groups.",
+    "Count 1 group and 2 groups together."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 6 lines."
+ },
+ {
+  "fid": 3245,
+  "set": {
+   "concrete": [
+    "Lay out 8 play QR 1 bills for the 8 riyals left.",
+    "Share them into 2 equal groups.",
+    "Make a third group the same size.",
+    "Count all the bills."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 6 lines with statements, not actions."
+ },
+ {
+  "fid": 3246,
+  "set": {
+   "concrete": [
+    "Lay out 3 play QR 10 bills for the 30 riyals left.",
+    "Share them into 3 equal parts.",
+    "Add 1 more part the same size.",
+    "Count all the money."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 6 lines with statements, not actions."
+ },
+ {
+  "fid": 3247,
+  "set": {
+   "visual": [
+    "Draw a bar of 10 in 5 parts.",
+    "Shade 3 parts.",
+    "Shade 1 more part.",
+    "Count the shaded amount."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line held two actions."
+ },
+ {
+  "fid": 3248,
+  "set": {
+   "visual": [
+    "Put a dot on one vertex.",
+    "Check off each side as you go around once.",
+    "Write the number of sides by the shape.",
+    "Write the name of the shape."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line held two actions."
+ },
+ {
+  "fid": 3250,
+  "set": {
+   "concrete": [
+    "Bend a pipe cleaner like shape A.",
+    "Bend a pipe cleaner like shape B.",
+    "Run a finger along each one.",
+    "Look for a gap."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Trace shape A with a finger.",
+    "Trace shape B with a finger.",
+    "Look for a gap in each one.",
+    "Circle the shape that joins up."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "Only shape B, the answer, was built and loaded in the tools, and visual lines held two actions."
+ },
+ {
+  "fid": 3251,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Put a dot on one vertex.",
+    "Check off each side as you go around once.",
+    "Write the number of sides by the shape.",
+    "Write the name of the shape."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The tools showed a plain pentagon, not the house shape on the slide, and a visual line held two actions."
+ },
+ {
+  "fid": 3252,
+  "set": {
+   "visual": [
+    "Put a dot on one vertex.",
+    "Check off each side as you go around once.",
+    "Write the number of sides by the shape.",
+    "Write the name of the shape."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line held two actions."
+ },
+ {
+  "fid": 3259,
+  "set": {
+   "concrete": [
+    "Make a square on a geoboard with a band.",
+    "Move 1 corner to a new peg.",
+    "Count the sides.",
+    "Compare it with the square."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps stated the answer rule: 4 sides that are not all equal."
+ },
+ {
+  "fid": 3261,
+  "set": {
+   "concrete": [
+    "Hold a cube, a square card and a circle card.",
+    "Lay each one on the desk.",
+    "Find the one that is solid."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle"
+     ],
+     "hideNames": true
+    },
+    {
+     "k": "shapes3d",
+     "shape": "cube"
+    }
+   ],
+   "visual": [
+    "Point to A, B and C on the slide.",
+    "Look for hidden edges on each shape.",
+    "Circle the shape that is solid."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The steps said the cube is 3D and pointed only to B, and the tool loaded only the cube."
+ },
+ {
+  "fid": 3262,
+  "set": {
+   "concrete": [
+    "Trace around a cube face on paper.",
+    "Count the sides.",
+    "Check if the sides are equal."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3264,
+  "set": {
+   "visual": [
+    "Point to the cube on the slide.",
+    "Count the faces.",
+    "Count the edges, the dashed ones too.",
+    "Count the vertices."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The visual checked only the edges, the one wrong count."
+ },
+ {
+  "fid": 3266,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "triangular prism"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular prism"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tools laid out the 5 flat faces, the asked face count."
+ },
+ {
+  "fid": 3267,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tool drew the square face, the asked word, for the step the student must draw."
+ },
+ {
+  "fid": 3268,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cuboid"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tool laid out the 6 flat faces, the asked face count."
+ },
+ {
+  "fid": 3269,
+  "set": {
+   "concrete": [
+    "Hold a real cylinder.",
+    "Trace around each flat end on paper.",
+    "Count the circles you traced."
+   ],
+   "visual": [
+    "Point to the cylinder on the slide.",
+    "Color each flat face.",
+    "Count the flat faces."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Coloring the top and bottom circles named the 2 faces, and a line held two actions."
+ },
+ {
+  "fid": 3270,
+  "set": {
+   "concrete": [
+    "Hold a real cone, cylinder and sphere.",
+    "Roll each one on the desk.",
+    "Find the one with 2 circle faces."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3271,
+  "set": {
+   "concrete": [
+    "Hold a box and a pyramid.",
+    "Count the faces of each.",
+    "Count the edges of each.",
+    "Count the vertices of each."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held three actions."
+ },
+ {
+  "fid": 3272,
+  "set": {
+   "concrete": [
+    "Hold a real solid like each shape.",
+    "Try to roll each one.",
+    "Keep the ones that do not roll."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a statement, not an action."
+ },
+ {
+  "fid": 3274,
+  "set": {
+   "concrete": [
+    "Hold a real cone, cylinder and sphere.",
+    "Roll each one on the desk.",
+    "Find the one with 1 circle face and a point."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3278,
+  "set": {
+   "concrete": [
+    "Lay each object on a ruler, one at a time.",
+    "Put one end on 0.",
+    "Read the closest mark.",
+    "Write each length in its row of the table."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 5,
+     "start": 0,
+     "end": 3,
+     "object": "crayon"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A line held two actions, and the ruler loaded a 5 inch pencil the slide does not show."
+ },
+ {
+  "fid": 3280,
+  "set": {
+   "concrete": [
+    "Lay each object on a ruler, one at a time.",
+    "Put one end on 0.",
+    "Read the closest mark.",
+    "Write each length in its row of the table."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 0,
+     "end": 7,
+     "object": "crayon"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A line held two actions, and the ruler loaded a 5 cm pencil the slide does not show."
+ },
+ {
+  "fid": 3282,
+  "set": {
+   "concrete": [
+    "Lay each object on a ruler, one at a time.",
+    "Put one end on 0.",
+    "Read the closest mark.",
+    "Write each length in its row of the table."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3295,
+  "set": {
+   "concrete": [
+    "Put 9 ten rods on each of 4 plates.",
+    "Share 12 ten rods onto 4 plates.",
+    "Make 6 plates of 3 rods and 3 plates of 6 rods.",
+    "Count the rods in tens to check each one."
+   ],
+   "visual": [
+    "Draw 4 circles with 9 sticks in each.",
+    "Draw a bar of 12 tens in 4 equal parts.",
+    "Draw 6 circles of 3 sticks and 3 circles of 6 sticks.",
+    "Count in tens to check each one."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete and visual lists were 6 lines each."
+ },
+ {
+  "fid": 3297,
+  "set": {
+   "concrete": [
+    "Make 120 with ten rods.",
+    "Share them onto 3 plates.",
+    "Count the rods on 1 plate in tens."
+   ],
+   "visual": [
+    "Draw a bar of 120 split into 3 equal parts.",
+    "Find how many tens make 120.",
+    "Share the tens into the 3 parts.",
+    "Count the tens in 1 part."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Saying 120 is 12 tens gave the asked explanation."
+ },
+ {
+  "fid": 3301,
+  "set": {
+   "visual": [
+    "Draw a number line from 40 to 80.",
+    "Mark 40, 50 and 60.",
+    "Jump 10 more from 60.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 80,
+     "step": 10,
+     "labels": [
+      40,
+      50,
+      60
+     ],
+     "jumps": [
+      [
+       40,
+       50,
+       "+10"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The number line ended at 70, the answer, and a line held two actions."
+ },
+ {
+  "fid": 3306,
+  "set": {
+   "concrete": [
+    "Put a rod on each line in the picture.",
+    "Put a cube on each dot.",
+    "Count the rods in 10s.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3316,
+  "set": {
+   "concrete": [
+    "Write 7, 0 and 2 on 3 cards.",
+    "Put 1 card in the tens and 1 card in the ones of a T and O chart.",
+    "Read the number you make.",
+    "Swap cards to find the smallest 2-digit number."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Do not put 0 in the tens was the asked reason, and it was not an action."
+ },
+ {
+  "fid": 3317,
+  "set": {
+   "concrete": [
+    "Lay out 6 ten rods for the 6 boxes.",
+    "Count the rods in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held a statement after the action."
+ },
+ {
+  "fid": 3324,
+  "set": {
+   "concrete": [
+    "Put a 100 counter on a place value chart for each box.",
+    "Put a 10 counter for each bag.",
+    "Leave the ones column empty.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held statements after the actions."
+ },
+ {
+  "fid": 3332,
+  "set": {
+   "concrete": [
+    "Stand up facing the board.",
+    "Make 4 quarter turns.",
+    "Check which way you face."
+   ],
+   "visual": [
+    "Draw a circle in 4 quarters.",
+    "Shade all 4 quarters."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The circle tool loaded all 4 quarters shaded, the full turn, and two lines held two actions."
+ },
+ {
+  "fid": 3333,
+  "set": {
+   "concrete": [
+    "Hold a book.",
+    "Touch each corner.",
+    "Count the corners."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3334,
+  "set": {
+   "concrete": [
+    "Stand up facing the board.",
+    "Make 2 quarter turns.",
+    "Check which way you face."
+   ],
+   "visual": [
+    "Draw a circle in 4 quarters.",
+    "Shade 2 quarters."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The circle tool loaded 2 quarters shaded, the half turn, and two lines held two actions."
+ },
+ {
+  "fid": 3335,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half twice to make a right-angle checker.",
+    "Put its corner on the angle's corner.",
+    "Line up 1 side of the checker with 1 line.",
+    "Check if the other side fits exactly."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3336,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half twice to make a right-angle checker.",
+    "Put its corner on the angle's corner.",
+    "Line up 1 side of the checker with 1 line.",
+    "Check if the other side fits exactly."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3339,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The circle tool came with 1 quarter already shaded, the first answer, while the steps have students shade."
+ },
+ {
+  "fid": 3342,
+  "set": {
+   "concrete": [
+    "Make a quarter turn with your body.",
+    "Make a half turn with your body.",
+    "Turn a right-angle checker.",
+    "Lay it on a square corner again."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The circle tool came with 2 quarters shaded before the shading steps, and a line held two actions."
+ },
+ {
+  "fid": 3343,
+  "set": {
+   "concrete": [
+    "Stand up facing the board.",
+    "Make a quarter turn.",
+    "Then make a half turn.",
+    "Count the quarter turns on your fingers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3349,
+  "set": {
+   "concrete": [
+    "Build VIII with a V and 3 straws.",
+    "Find VIII on a Roman clock face.",
+    "Count the hour marks from I to VIII."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A Roman clock face has no number beside VIII to read."
+ },
+ {
+  "fid": 3350,
+  "set": {
+   "concrete": [
+    "Make V with straws.",
+    "Put 1 straw on one side of V.",
+    "Move it to the other side.",
+    "Try 1 straw on each side of X."
+   ],
+   "visual": [
+    "Draw a number line 1 to 12.",
+    "Write the Roman numeral under each number.",
+    "Find 4, 6 and 11 on the line."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The steps built and named IV, VI and XI, the hidden answers, and one line held two actions."
+ },
+ {
+  "fid": 3351,
+  "set": {
+   "visual": [
+    "Write the Roman numerals from 1 to 5.",
+    "Point to the one for 4.",
+    "Compare it with IIII."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Drawing I before V wrote IV, the hidden answer."
+ },
+ {
+  "fid": 3356,
+  "set": {
+   "concrete": [
+    "Set a Roman clock to 4 o'clock.",
+    "Turn the long hand halfway around.",
+    "Watch the short hand move past IV."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use US wording: around."
+ },
+ {
+  "fid": 3357,
+  "set": {
+   "concrete": [
+    "Build V with straws.",
+    "Put 1 straw on one side of V.",
+    "Move it to the other side.",
+    "Decide which side shows 1 less and which shows 1 more."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The steps built IV and VI in order, the hidden answers."
+ },
+ {
+  "fid": 3360,
+  "set": {
+   "concrete": [
+    "Fold a strip to match the bar on the slide.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Folding into 3 equal parts stated the answer."
+ },
+ {
+  "fid": 3363,
+  "set": {
+   "concrete": [
+    "Cut a paper strip for the red rope.",
+    "Write 8 m on it.",
+    "Cut 5 more strips the same length for the blue rope.",
+    "Count in 8s along the 5 strips."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3366,
+  "set": {
+   "concrete": [
+    "Make a tower of 5 cubes for red.",
+    "Make 2 towers of 5 cubes for blue.",
+    "Push the blue towers together.",
+    "Count the blue cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3367,
+  "set": {
+   "concrete": [
+    "Make a tower of 4 cubes for Sam.",
+    "Make 3 towers of 4 cubes for Lee.",
+    "Push Lee's towers together.",
+    "Count Lee's cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3368,
+  "set": {
+   "concrete": [
+    "Make a tower of 4 cubes for Ron.",
+    "Make 5 towers of 4 cubes for Esther.",
+    "Push Esther's towers together.",
+    "Count Esther's cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3371,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 4 cubes.",
+    "Count all the cubes.",
+    "Make a tower of 4 cubes with 3 more on top.",
+    "Compare the two piles."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3376,
+  "set": {
+   "concrete": [
+    "Put out 20 counters for the children.",
+    "Move 5 counters at a time onto a paper circle.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line held two sentences."
+ },
+ {
+  "fid": 3378,
+  "set": {
+   "visual": [
+    "Circle 6 cubes at a time on the slide.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a statement, not an action."
+ },
+ {
+  "fid": 3380,
+  "set": {
+   "concrete": [
+    "Put out 16 counters for the stickers.",
+    "Pick students to be Dana and the friend.",
+    "Deal 1 counter to each, again and again.",
+    "Count each pile."
+   ],
+   "visual": [
+    "Draw a bar with 16 on top.",
+    "Split it into equal parts, 1 for each person.",
+    "Find the number for each part so the parts make 16."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The steps stated 2 people, a hidden answer box, and lines were statements."
+ },
+ {
+  "fid": 3382,
+  "set": {
+   "concrete": [
+    "Put out 15 counters for the candies.",
+    "Put out 3 paper circles for the bags.",
+    "Deal 1 counter into each circle, again and again.",
+    "Count 1 circle."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two sentences each."
+ },
+ {
+  "fid": 3384,
+  "set": {
+   "concrete": [
+    "Build 40 with cube sticks of 10.",
+    "Count the sticks."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a statement, not an action."
+ },
+ {
+  "fid": 3385,
+  "set": {
+   "concrete": [
+    "Take 12 counters and 4 paper circles.",
+    "Deal 1 counter into each circle until none are left.",
+    "Count 1 circle.",
+    "Compare with 3."
+   ],
+   "visual": [
+    "Draw a bar with 12 on top.",
+    "Split it into 4 equal parts.",
+    "Write 3 in each part.",
+    "Check if the 4 parts make 12."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines held two actions."
+ },
+ {
+  "fid": 3386,
+  "set": {
+   "concrete": [
+    "Share 12 counters onto 2 paper circles.",
+    "Share them onto 3 paper circles.",
+    "Share them onto 4 paper circles.",
+    "Write a division each time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line held two actions."
+ },
+ {
+  "fid": 3387,
+  "set": {
+   "concrete": [
+    "Find the pencil row in the table.",
+    "Read across to the length.",
+    "Measure that many inches on a ruler.",
+    "Cut a paper strip that long."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line held two parts."
+ },
+ {
+  "fid": 3395,
+  "set": {
+   "concrete": [
+    "Put a cube for each X on your desk number line, 4 to 8.",
+    "Stack the cubes on 7 and on 5.",
+    "Line up the 2 stacks.",
+    "Count the extra cubes on 7."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The step list had 5 lines."
+ },
+ {
+  "fid": 3396,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "lineplot",
+     "from": 2,
+     "to": 6,
+     "den": 1,
+     "data": []
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The steps draw stacked Xs, so the button should open an empty line plot."
+ }
+]

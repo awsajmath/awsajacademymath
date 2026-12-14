@@ -1,0 +1,1114 @@
+[
+ {
+  "fid": 4200,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Write 700 dh in riyals.",
+    "Point to 24 dh. It stays as dirhams."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Point and write were two actions on one line."
+ },
+ {
+  "fid": 4201,
+  "set": {
+   "concrete": [
+    "Make QR 4 and 5 dh: 4 play QR 1 bills and one 5 dh coin.",
+    "Count the bills in hundreds. Count on the coin.",
+    "Make 450 dh too.",
+    "Compare the two piles."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Making 450 dh and comparing were two actions on one line."
+ },
+ {
+  "fid": 4202,
+  "set": {
+   "visual": [
+    "Draw a double number line: QR on top, dh below.",
+    "Find QR 1 and QR 12 on it.",
+    "Write each card in dirhams.",
+    "Circle the cards that make 120 dh."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Writing and circling were two actions on one line."
+ },
+ {
+  "fid": 4204,
+  "set": {
+   "concrete": [
+    "Put a counter on 12 on your printed day line.",
+    "Move it forward 3 hours.",
+    "Read where it lands. Keep the minutes 00."
+   ],
+   "visual": [
+    "Draw the day line from 0 to 24.",
+    "Jump 3 hours forward from 12.",
+    "Write where you land."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Move it on is not US wording and jump and write shared a line."
+ },
+ {
+  "fid": 4205,
+  "set": {
+   "visual": [
+    "Draw a number line.",
+    "Jump back 10 from 18.",
+    "Jump back 2 more.",
+    "Write where you land."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Jump and write were two actions on one line."
+ },
+ {
+  "fid": 4206,
+  "set": {
+   "concrete": [
+    "Put a counter on 12 on your printed day line. It is noon.",
+    "Move it forward 8 hours for 8:00 p.m.",
+    "Tell a partner which part of the day it is in."
+   ],
+   "visual": [
+    "Draw the day line from 0 to 24.",
+    "Draw a sun over the morning part.",
+    "Draw a moon over the evening part.",
+    "Mark 8:00 p.m. on the line."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Move it on is not US wording and two drawings shared a line."
+ },
+ {
+  "fid": 4207,
+  "set": {
+   "visual": [
+    "Draw the day line from 0 to 24.",
+    "Mark 15.",
+    "Draw a jump back of 12.",
+    "Write where you land."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Mark, jump and write were three actions on one line."
+ },
+ {
+  "fid": 4208,
+  "set": {
+   "concrete": [
+    "Put a counter on 7 on your printed day line.",
+    "It is before 12: the a.m. half.",
+    "Set a geared clock to the time on the slide."
+   ],
+   "visual": [
+    "Draw the day line from 0 to 24.",
+    "Shade the a.m. half from 0 to 12.",
+    "Mark 7.",
+    "Write the 12-hour time."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Set a geared clock to 7:20 wrote the hidden answer."
+ },
+ {
+  "fid": 4209,
+  "set": {
+   "visual": [
+    "Draw the day line from 0 to 24.",
+    "Mark 23.",
+    "Draw a jump back of 12.",
+    "Write where you land."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Mark, jump and write were three actions on one line."
+ },
+ {
+  "fid": 4210,
+  "set": {
+   "visual": [
+    "Draw the day line.",
+    "Mark 20.",
+    "Draw a jump back of 12.",
+    "Circle the choice that matches."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Draw and mark were two actions on one line."
+ },
+ {
+  "fid": 4211,
+  "set": {
+   "visual": [
+    "Draw the day line.",
+    "Shade the a.m. half from 0 to 12.",
+    "Mark 7.",
+    "Look at which half it is in."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Draw, shade and mark shared lines."
+ },
+ {
+  "fid": 4212,
+  "set": {
+   "concrete": [
+    "Put a counter on 14 on your printed day line.",
+    "Move it back 12 hours.",
+    "Set a geared clock to the new time.",
+    "Copy the hands."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Set and copy were two actions on one line."
+ },
+ {
+  "fid": 4213,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 11:50.",
+    "Turn the hands forward 10 minutes to 12:00.",
+    "Turn them forward 30 more minutes.",
+    "Read the time."
+   ],
+   "visual": [
+    "Draw a time line that starts at 11:50.",
+    "Jump 10 minutes to 12:00.",
+    "Jump 30 more minutes.",
+    "Write the time with a.m. or p.m."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 10,
+     "labels": "none",
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       40,
+       "+30"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "tool"
+  ],
+  "why": "Turn on is not US wording and the 0 to 40 labels did not match a time line starting at 11:50."
+ },
+ {
+  "fid": 4214,
+  "set": {
+   "visual": [
+    "Draw the day line.",
+    "Mark 22.",
+    "Draw a jump back of 12.",
+    "Write where you land."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Mark and jump were two actions on one line."
+ },
+ {
+  "fid": 4215,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your printed day line.",
+    "0 is midnight, the start of the day.",
+    "Set a geared clock to midnight.",
+    "Turn the minute hand forward 20 minutes."
+   ],
+   "visual": [
+    "Draw the day line.",
+    "Mark 0.",
+    "Write the 12-hour time for midnight above it."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Move on is not US wording and set and move shared a line."
+ },
+ {
+  "fid": 4216,
+  "set": {
+   "concrete": [
+    "Put a counter on 9 on your printed day line.",
+    "Try to move it back 12. It goes past 0.",
+    "Put a counter on 21.",
+    "Move it back 12."
+   ],
+   "visual": [
+    "Draw the day line.",
+    "Mark 9 and 21.",
+    "Shade the hours where you must subtract 12."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Put and move, and draw and mark, shared lines."
+ },
+ {
+  "fid": 4217,
+  "set": {
+   "concrete": [
+    "Make 11 fourths with fraction pieces.",
+    "Make 2 wholes and 3 fourths with fraction pieces.",
+    "Make 7 wholes with fraction pieces.",
+    "Find the one that shows wholes and a part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Choice c on the slide is the whole number 7, not 7 sixths."
+ },
+ {
+  "fid": 4219,
+  "set": {
+   "concrete": [
+    "Take a printed fraction strip cut into fifths.",
+    "Count the fifths.",
+    "Put them together to make 1 whole."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "A strip cut into 5 equal parts stated the answer 5."
+ },
+ {
+  "fid": 4232,
+  "set": {
+   "concrete": [
+    "Make towers of 3 cubes.",
+    "Count the cubes in 3s as you add each tower.",
+    "Stop at 12.",
+    "Add one more tower and count on."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Jump in 3s from 0.",
+    "Write where each jump lands."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Draw and jump, and stop and add, shared lines."
+ },
+ {
+  "fid": 4236,
+  "set": {
+   "concrete": [
+    "Copy the slide bars with printed thirds strips.",
+    "Count the full strips and the thirds left.",
+    "Count every third, one by one."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Taking 2 strips and 2 more thirds stated the mixed number the student must write."
+ },
+ {
+  "fid": 4237,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on your printed number line, 0 to 4, in fourths.",
+    "Jump it 1 fourth at a time to 2 and 2 fourths.",
+    "Count the jumps.",
+    "Do the same for 3 and 3 fourths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Jumping and counting shared lines."
+ },
+ {
+  "fid": 4238,
+  "set": {
+   "visual": [
+    "Draw 4 and 5 eighths as bars.",
+    "Cross out 1 part. Write the new number of eighths.",
+    "Draw 4 and 5 eighths again with 1 more whole bar.",
+    "Write the new number of eighths."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Adding a whole bar after crossing out 1 part gives 5 and 4 eighths, not 5 and 5 eighths."
+ },
+ {
+  "fid": 4246,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The concrete steps use day cards but the tool opened a number line."
+ },
+ {
+  "fid": 4247,
+  "set": {
+   "concrete": [
+    "Make 12 with a rod and 2 cubes.",
+    "Add 8 cubes.",
+    "Swap 10 cubes for a rod.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw a number line from 12.",
+    "Jump 8.",
+    "Write where you land."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Swap and count, and jump and write, shared lines."
+ },
+ {
+  "fid": 4249,
+  "set": {
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 4.",
+    "Jump forward 12 hours.",
+    "Write the hour where you land."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Jump on is not US wording and mark and jump shared a line."
+ },
+ {
+  "fid": 4250,
+  "set": {
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 9. It is before 12.",
+    "Keep the hour.",
+    "Write the time with 4 digits."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Keep and write were two actions on one line."
+ },
+ {
+  "fid": 4251,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "It is evening: p.m.",
+    "Add 12 to the hour.",
+    "Write the 24-hour time."
+   ],
+   "visual": [
+    "Read the time on the slide clock.",
+    "Mark the hour on a day line.",
+    "Jump forward 12 hours.",
+    "Write the hour where you land."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "The visual list had 5 lines and Jump on is not US wording."
+ },
+ {
+  "fid": 4252,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 2:35.",
+    "It is p.m.: add 12 to the hour.",
+    "Make the 24-hour time with digit cards.",
+    "Find the same choice."
+   ],
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 2.",
+    "Jump forward 12 hours.",
+    "Write the hour where you land."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Jump on is not US wording and two actions shared lines."
+ },
+ {
+  "fid": 4253,
+  "set": {
+   "concrete": [
+    "Put a counter on 12 on your printed day line: noon.",
+    "Move it forward 15 minutes.",
+    "Set a geared clock to the time on the slide."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "answer"
+  ],
+  "why": "Move it on is not US wording and setting the clock to 12:15 wrote the hidden answer."
+ },
+ {
+  "fid": 4254,
+  "set": {
+   "concrete": [
+    "Put a counter on 23 on your printed day line.",
+    "Move it forward to the end of the day.",
+    "Look at the start and the end of the line."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Move it on is not US wording."
+ },
+ {
+  "fid": 4255,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 7:30.",
+    "Turn the hands forward 6 hours.",
+    "Turn them forward 30 more minutes.",
+    "Write the time on the 24-hour clock."
+   ],
+   "visual": [
+    "Draw a time line that starts at 7:30.",
+    "Jump 6 hours.",
+    "Jump 30 more minutes.",
+    "Write the end time on the 24-hour clock."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Turn it on is not US wording and the visual lines held two actions each."
+ },
+ {
+  "fid": 4257,
+  "set": {
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 5.",
+    "Jump forward 12 hours.",
+    "Write the hour where you land."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Jump on is not US wording and mark and jump shared a line."
+ },
+ {
+  "fid": 4258,
+  "set": {
+   "visual": [
+    "Draw a day line from 0 to 24.",
+    "Mark 6. It is before 12.",
+    "Keep the hour.",
+    "Write the time with 4 digits."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Keep and write were two actions on one line."
+ },
+ {
+  "fid": 4274,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into equal parts like the bar on the slide.",
+    "Shade the parts the slide shades.",
+    "Count all the parts.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4276,
+  "set": {
+   "visual": [
+    "Draw a line from 1 to 3 in fifths.",
+    "Mark 1 and 2 fifths.",
+    "Count on in fifths from there."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Mark and count shared a line, and counting on from 2 missed the box before 2."
+ },
+ {
+  "fid": 4292,
+  "set": {
+   "visual": [
+    "Count the rows on the slide.",
+    "Count the squares in 1 row.",
+    "Write that number at the end of each row.",
+    "Add the rows."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 4293,
+  "set": {
+   "concrete": [
+    "Put a square tile on each whole square.",
+    "Put a half tile cut corner to corner on each half square.",
+    "Push 2 halves together to make 1 square.",
+    "Count all the squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4312,
+  "set": {
+   "concrete": [
+    "Put a counter on X.",
+    "Count the squares as you slide it right to under Y.",
+    "Count the squares as you slide it up to Y.",
+    "Say the 2 counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Sliding and counting shared lines."
+ },
+ {
+  "fid": 4315,
+  "set": {
+   "concrete": [
+    "Put a counter on E.",
+    "Slide it right 1 square at a time until it is under F.",
+    "Slide it up until it is on F.",
+    "Count the squares for each slide."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4316,
+  "set": {
+   "concrete": [
+    "Put a counter on G.",
+    "Slide it left 1 square at a time until it is above H.",
+    "Slide it down until it is on H.",
+    "Count the squares for each slide."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4317,
+  "set": {
+   "concrete": [
+    "Put a counter on X.",
+    "Slide it to Y: across first, then up.",
+    "Slide it back from Y to X.",
+    "Count the squares for each slide."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4319,
+  "set": {
+   "concrete": [
+    "Put a counter on a corner of rectangle A.",
+    "Slide it left until it is above the same corner of rectangle B.",
+    "Slide it down until it is on that corner.",
+    "Count the squares for each slide."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4322,
+  "set": {
+   "concrete": [
+    "Put a counter on X.",
+    "Slide it right until it is under Y.",
+    "Slide it up to Y.",
+    "Count the squares for each slide."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4326,
+  "set": {
+   "concrete": [
+    "Build part A: 3 rows of 4 square tiles.",
+    "Build part B next to it: 3 rows of 2 tiles.",
+    "Count the tiles in A, then in B.",
+    "Add the 2 counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4330,
+  "set": {
+   "concrete": [
+    "Build part A: 4 rows of 5 square tiles.",
+    "Build part B next to it: 4 rows of 3 tiles.",
+    "Count the tiles in A, then in B.",
+    "Add the 2 counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4332,
+  "set": {
+   "concrete": [
+    "Build part A: 2 rows of 5 square tiles.",
+    "Build part B next to it: 2 rows of 4 tiles.",
+    "Count the tiles in A, then in B.",
+    "Add the 2 counts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4341,
+  "set": {
+   "visual": [
+    "Write 7 in the ones of an O t chart.",
+    "Move the 7 one place right.",
+    "Write 8 in the tenths of a new chart.",
+    "Move the 8 one place left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 6 lines."
+ },
+ {
+  "fid": 4344,
+  "set": {
+   "visual": [
+    "Draw a chart with ones and tenths.",
+    "Write 6 in the ones place.",
+    "Draw an arrow 1 place right.",
+    "Write the 6 where the arrow lands."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Write the 6 in the tenths place stated the hidden answer 6 tenths."
+ },
+ {
+  "fid": 4346,
+  "set": {
+   "concrete": [
+    "Put 4 one counters in the ones column.",
+    "Divide by 10: move them 1 place right.",
+    "Read the number and check the card.",
+    "Do the same with 6 and with 1."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4348,
+  "set": {
+   "concrete": [
+    "Put out 4 cubes. They are 4 kg of rice.",
+    "Add 3 more cubes. Count all the kg.",
+    "Put that many one counters in the ones column.",
+    "Divide by 10: move the counters 1 place right."
+   ],
+   "visual_tool": [
+    {
+     "k": "bar",
+     "parts": [
+      4,
+      3
+     ],
+     "whole": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "The bar tool showed the whole, 7 kg, which part 1 asks for."
+ },
+ {
+  "fid": 4353,
+  "set": {
+   "concrete": [
+    "Put 5 tenth counters in the tenths column.",
+    "Multiply by 100: move them 2 places left.",
+    "Read the number.",
+    "Do the same with 0.29."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 4356,
+  "set": {
+   "visual": [
+    "Draw a T O t h chart.",
+    "Write 0.5 in it.",
+    "Draw arrows 2 places left from each digit.",
+    "Write the new number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual line to multiply by 100 had nothing to draw."
+ },
+ {
+  "fid": 4358,
+  "set": {
+   "concrete": [
+    "Build 86 with counters: 8 tens and 6 ones.",
+    "Divide by 10: move the counters 1 place right.",
+    "Divide by 10 again: move them 1 more place right.",
+    "Circle the matching answer."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4359,
+  "set": {
+   "concrete": [
+    "Put 7 one counters in the ones column.",
+    "Divide by 100: move them 2 places right.",
+    "Read the number and check the card.",
+    "Do the same with 45 and with 60."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4366,
+  "set": {
+   "concrete": [
+    "Put 8 ten counters in the tens column.",
+    "Divide by 10: move them 1 place right.",
+    "Read the number.",
+    "Do the same with 8 one counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines."
+ },
+ {
+  "fid": 4368,
+  "set": {
+   "visual": [
+    "Draw a T O t chart for each number.",
+    "Move each digit 1 place right.",
+    "Write the new number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last visual line was a fact with no action."
+ },
+ {
+  "fid": 4372,
+  "set": {
+   "concrete": [
+    "Put 6 one counters and 3 tenth counters.",
+    "Multiply by 10: move them 1 place left.",
+    "Build 29 with 2 tens and 9 ones.",
+    "Divide by 10: move them 1 place right."
+   ],
+   "visual": [
+    "Draw a T O t chart with 6.3.",
+    "Draw arrows 1 place left from each digit.",
+    "Draw a T O t chart with 29.",
+    "Draw arrows 1 place right from each digit."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 6 lines and the visual list had 5."
+ },
+ {
+  "fid": 4382,
+  "set": {
+   "concrete": [
+    "Build 72.",
+    "Deal the 7 tens into 3 rows: 1 ten is left.",
+    "Exchange it for 10 ones: 12 ones.",
+    "Deal the 12 ones into the 3 rows."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4383,
+  "set": {
+   "concrete": [
+    "Build 92: 9 tens and 2 ones.",
+    "Deal the 9 tens into 4 rows: 1 ten is left.",
+    "Exchange it for 10 ones: 12 ones.",
+    "Deal the 12 ones into the 4 rows."
+   ],
+   "visual": [
+    "Draw the tens into the 4 rows, one at a time.",
+    "Exchange the ten left for 10 ones.",
+    "Draw the ones into the rows, one at a time.",
+    "Read one row."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete and visual lists had 5 lines."
+ },
+ {
+  "fid": 4384,
+  "set": {
+   "concrete": [
+    "Deal 9 ten counters into 6 rows.",
+    "Exchange the 3 tens left for 30 ones.",
+    "Deal the ones into the 6 rows.",
+    "Do the same with 64 in 4 rows."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 9 lines."
+ },
+ {
+  "fid": 4386,
+  "set": {
+   "concrete": [
+    "Make 84 beads: 8 ten rods and 4 cubes.",
+    "Share 6 rods onto 6 plates.",
+    "Swap the 2 rods left for 20 cubes: 24 cubes.",
+    "Share the 24 cubes onto the 6 plates."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4388,
+  "set": {
+   "concrete": [
+    "Deal 3 ten counters into 3 rows.",
+    "Put out 24 one counters.",
+    "Deal them into the 3 rows.",
+    "Count one row."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "The concrete list had 5 lines and one line had no verb object."
+ },
+ {
+  "fid": 4389,
+  "set": {
+   "concrete": [
+    "Build 72 with 7 tens and 2 ones.",
+    "Share the tens into 3 rows: 1 ten is left.",
+    "Exchange the 1 ten for 10 ones: 12 ones.",
+    "Share the 12 ones into the 3 rows."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4393,
+  "set": {
+   "concrete": [
+    "Share 6 ten counters into 3 groups.",
+    "Put out 14 one counters.",
+    "Share them into the 3 groups.",
+    "Count 1 group and the counters left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4395,
+  "set": {
+   "concrete": [
+    "Build 47 with 4 tens and 7 ones.",
+    "Share the tens into 3 rows: 1 ten is left.",
+    "Exchange the 1 ten for 10 ones: 17 ones.",
+    "Share the 17 ones into the 3 rows."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4397,
+  "set": {
+   "concrete": [
+    "Build 79 with 7 tens and 9 ones.",
+    "Share the tens into 3 rows: 2 in each, 1 ten left.",
+    "Exchange the 1 ten for 10 ones: 19 ones.",
+    "Share the 19 ones into the 3 rows."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 4301,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Move it to (0, 8): 0 across, 8 up.",
+    "Start at 0 again and move it to (8, 0): 8 across, 0 up.",
+    "Point to the route that ends on the star."
+   ],
+   "visual": [
+    "Draw both routes: (0, 8) and (8, 0).",
+    "Circle the route that ends on the star."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One concrete line had two actions and the last visual line had no action."
+ }
+]

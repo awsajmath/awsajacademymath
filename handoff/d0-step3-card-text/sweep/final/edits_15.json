@@ -1,0 +1,1484 @@
+[
+ {
+  "fid": 3000,
+  "set": {
+   "visual": [
+    "Point to each circle of 3 on the slide.",
+    "Draw 3 jumps of 3 on a number line.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 12,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The number line loaded 3 jumps of 3 that land on the answer 9 at an unlabeled end."
+ },
+ {
+  "fid": 3005,
+  "set": {
+   "concrete": [
+    "Put 4 counters on a plate.",
+    "Add plates of 4 as you count 4, 8, 12.",
+    "Add 1 more plate of 4.",
+    "Count on from 12."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 4,
+     "total": "?",
+     "answer": 12
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "4 plates of 4 built the answer 16; the card now stops at 12 and counts on."
+ },
+ {
+  "fid": 3007,
+  "set": {
+   "concrete": [
+    "Put 4 counters on a plate for each group on the slide.",
+    "Touch each plate as you count the groups."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"Each of 3 plates\" stated the answer 3."
+ },
+ {
+  "fid": 3008,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 1,
+     "labels": [
+      0,
+      10,
+      20,
+      30,
+      40
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The number line loaded 8 jumps of 4 that end past 29, which shows 32 and Yes."
+ },
+ {
+  "fid": 3009,
+  "set": {
+   "visual": [
+    "Draw a jump of 4 on a number line for each box.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The number line loaded jumps landing on the answer 20 at an unlabeled end."
+ },
+ {
+  "fid": 3012,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 5 cubes.",
+    "Push them together and count.",
+    "Make the same again.",
+    "Push them all together and count."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 3014,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 11 cubes.",
+    "Push them together and count.",
+    "Make the same again.",
+    "Push them all together and count."
+   ],
+   "visual": [
+    "Draw 4 rows of 11 dots.",
+    "Count 2 rows for the middle box.",
+    "Count all 4 rows for the last box."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete list was 5 lines, and the first box on the slide already shows 11."
+ },
+ {
+  "fid": 3016,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 6 cubes.",
+    "Push them together and count.",
+    "Make the same again.",
+    "Push them all together and count."
+   ],
+   "visual": [
+    "Draw 4 rows of 6 dots.",
+    "Count 2 rows for the middle box.",
+    "Count all 4 rows for the last box."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete list was 5 lines, and the first box on the slide already shows 6."
+ },
+ {
+  "fid": 3024,
+  "set": {
+   "concrete": [
+    "Build 2 towers of 8 cubes.",
+    "Build 8 × 3 and 3 × 8 as arrays.",
+    "Build 6 towers of 8 cubes.",
+    "Count the cubes in each build."
+   ],
+   "visual": [
+    "Draw an array for each fact.",
+    "Count the dots in each array.",
+    "Compare each count with the fact."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 6 lines, and a visual line had two actions."
+ },
+ {
+  "fid": 3026,
+  "set": {
+   "concrete": [
+    "Lay 7 cube sticks of 8 in rows on a tray.",
+    "Turn the tray a quarter turn.",
+    "Count the rows.",
+    "Count the cubes in each row."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions, and the tray was not named before it was turned."
+ },
+ {
+  "fid": 3032,
+  "set": {
+   "concrete": [
+    "Share 12 counters into 4 equal groups.",
+    "Take 3 groups.",
+    "Count the counters you took.",
+    "Compare your count with Tiny's steps."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The labels \"4 is the denominator\" and \"3 is the numerator\" gave the reason Tiny is wrong."
+ },
+ {
+  "fid": 3033,
+  "set": {
+   "concrete": [
+    "Count out 16 counters.",
+    "Share them into 8 equal groups.",
+    "Take 5 groups.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Share 16 counters into the 8 parts of the bar.",
+    "Write how many are in each part.",
+    "Shade 5 parts.",
+    "Count the counters in the shaded parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"2 in each\" and \"Write 2 in each part\" filled the boxes in the bar parts."
+ },
+ {
+  "fid": 3035,
+  "set": {
+   "visual": [
+    "Draw a bar of 20 in 4 equal parts.",
+    "Write 5 in each part.",
+    "Shade 3 parts.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was 5 lines."
+ },
+ {
+  "fid": 3036,
+  "set": {
+   "concrete": [
+    "Make 2 thirds of 9 with counters.",
+    "Make 3 fourths of 8 with counters.",
+    "Make 2 fifths of 20 and 3 fifths of 10 with counters.",
+    "Count each set."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 3037,
+  "set": {
+   "concrete": [
+    "Count out 16 counters.",
+    "Share them into 4 equal groups.",
+    "Take 3 groups.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Share 16 counters into the 4 parts of the bar.",
+    "Write how many are in each part.",
+    "Shade 3 parts.",
+    "Count the counters in the shaded parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"4 in each\" and \"Write 4 in each part\" filled the boxes in the bar parts."
+ },
+ {
+  "fid": 3038,
+  "set": {
+   "concrete": [
+    "Count out 8 counters.",
+    "Share them into 4 equal groups.",
+    "Take 3 groups.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Share 8 counters into the 4 parts of the bar.",
+    "Write how many are in each part.",
+    "Shade 3 parts.",
+    "Count the counters in the shaded parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"2 in each\" and \"Write 2 in each part\" filled the boxes in the bar parts."
+ },
+ {
+  "fid": 3040,
+  "set": {
+   "visual": [
+    "Draw a bar of 10 in 5 equal parts.",
+    "Write 2 in each part.",
+    "Shade 3 parts.",
+    "Count in 2s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was 5 lines."
+ },
+ {
+  "fid": 3041,
+  "set": {
+   "visual": [
+    "Draw a bar of 24 in 8 equal parts.",
+    "Write 3 in each part.",
+    "Shade 3 parts.",
+    "Count in 3s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was 5 lines."
+ },
+ {
+  "fid": 3042,
+  "set": {
+   "concrete": [
+    "Share 12 counters into 3 equal groups.",
+    "Count the counters in 2 groups.",
+    "Share 12 counters into 4 equal groups.",
+    "Count the counters in 3 groups."
+   ],
+   "visual": [
+    "Draw a bar of 12 in 3 parts and a bar of 12 in 4 parts.",
+    "Shade 2 of the 3 parts.",
+    "Shade 3 of the 4 parts.",
+    "Count the shaded part of each bar."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 8 lines and visual list was 5 lines."
+ },
+ {
+  "fid": 3043,
+  "set": {
+   "visual": [
+    "Draw a bar of 25 in 5 equal parts.",
+    "Write 5 in each part.",
+    "Shade 2 parts.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was 5 lines."
+ },
+ {
+  "fid": 3045,
+  "set": {
+   "concrete": [
+    "Make 100 with rods.",
+    "Share the rods into 10 groups.",
+    "Count what is in one group."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"Make 100 with 10 rods\" stated that 100 holds 10 tens, the answer."
+ },
+ {
+  "fid": 3048,
+  "set": {
+   "concrete": [
+    "Take a printed 0 to 50 strip cut into 10 equal parts.",
+    "Share 50 cubes onto the 10 parts.",
+    "Count what is on one part.",
+    "Count up from 0 by that much each time."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 5,
+     "labels": [
+      0,
+      50
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "?"
+      ],
+      [
+       5,
+       10,
+       "?"
+      ],
+      [
+       10,
+       15,
+       "?"
+      ],
+      [
+       15,
+       20,
+       "?"
+      ],
+      [
+       20,
+       25,
+       "?"
+      ],
+      [
+       25,
+       30,
+       "?"
+      ],
+      [
+       30,
+       35,
+       "?"
+      ],
+      [
+       35,
+       40,
+       "?"
+      ],
+      [
+       40,
+       45,
+       "?"
+      ],
+      [
+       45,
+       50,
+       "?"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 0 and 50 on the slide line.",
+    "Draw a jump over each interval.",
+    "Work out what each jump is worth.",
+    "Write the number in each box."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 5,
+     "labels": [
+      0,
+      50
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "?"
+      ],
+      [
+       5,
+       10,
+       "?"
+      ],
+      [
+       10,
+       15,
+       "?"
+      ],
+      [
+       15,
+       20,
+       "?"
+      ],
+      [
+       20,
+       25,
+       "?"
+      ],
+      [
+       25,
+       30,
+       "?"
+      ],
+      [
+       30,
+       35,
+       "?"
+      ],
+      [
+       35,
+       40,
+       "?"
+      ],
+      [
+       40,
+       45,
+       "?"
+      ],
+      [
+       45,
+       50,
+       "?"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "\"5 each\", \"Write +5 on each jump\" and +5 jump labels gave the asked 5 instead of showing it."
+ },
+ {
+  "fid": 3050,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      10,
+      20,
+      50,
+      60,
+      80,
+      100
+     ],
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       20,
+       "+10"
+      ],
+      [
+       20,
+       30,
+       "+10"
+      ],
+      [
+       30,
+       40,
+       "+10"
+      ],
+      [
+       40,
+       50,
+       "+10"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ],
+      [
+       60,
+       70,
+       "+10"
+      ],
+      [
+       70,
+       80,
+       "+10"
+      ],
+      [
+       80,
+       90,
+       "+10"
+      ],
+      [
+       90,
+       100,
+       "+10"
+      ]
+     ],
+     "marks": [
+      {
+       "at": 30,
+       "show": "?"
+      },
+      {
+       "at": 40,
+       "show": "?"
+      },
+      {
+       "at": 70,
+       "show": "?"
+      },
+      {
+       "at": 90,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The number line showed only 0 and 100, not the numbers the slide shows."
+ },
+ {
+  "fid": 3051,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 30,
+     "step": 1,
+     "labels": [
+      20,
+      22,
+      24,
+      26,
+      27,
+      29,
+      30
+     ],
+     "jumps": [
+      [
+       20,
+       21,
+       "+1"
+      ],
+      [
+       21,
+       22,
+       "+1"
+      ],
+      [
+       22,
+       23,
+       "+1"
+      ],
+      [
+       23,
+       24,
+       "+1"
+      ],
+      [
+       24,
+       25,
+       "+1"
+      ],
+      [
+       25,
+       26,
+       "+1"
+      ],
+      [
+       26,
+       27,
+       "+1"
+      ],
+      [
+       27,
+       28,
+       "+1"
+      ],
+      [
+       28,
+       29,
+       "+1"
+      ],
+      [
+       29,
+       30,
+       "+1"
+      ]
+     ],
+     "marks": [
+      {
+       "at": 21,
+       "show": "?"
+      },
+      {
+       "at": 23,
+       "show": "?"
+      },
+      {
+       "at": 25,
+       "show": "?"
+      },
+      {
+       "at": 28,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The number line showed only 20 and 30, not the numbers the slide shows."
+ },
+ {
+  "fid": 3056,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 5,
+     "labels": [
+      0,
+      25,
+      50
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "?"
+      ],
+      [
+       5,
+       10,
+       "?"
+      ],
+      [
+       10,
+       15,
+       "?"
+      ],
+      [
+       15,
+       20,
+       "?"
+      ],
+      [
+       20,
+       25,
+       "?"
+      ],
+      [
+       25,
+       30,
+       "?"
+      ],
+      [
+       30,
+       35,
+       "?"
+      ],
+      [
+       35,
+       40,
+       "?"
+      ],
+      [
+       40,
+       45,
+       "?"
+      ],
+      [
+       45,
+       50,
+       "?"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The number line hid the 25 label the slide shows."
+ },
+ {
+  "fid": 3060,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 1,
+     "labels": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The tool loaded a 20 to 30 line, which fills the asked \"between 20 and 30\" boxes."
+ },
+ {
+  "fid": 3082,
+  "set": {
+   "concrete": [
+    "Count out 7 cubes.",
+    "Snap them into pairs.",
+    "Count the pairs.",
+    "Count the cubes left over."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines, and its last line stated \"1 left over: odd\"."
+ },
+ {
+  "fid": 3086,
+  "set": {
+   "concrete": [
+    "Count out 15 cubes.",
+    "Snap them into pairs.",
+    "Count the pairs.",
+    "Count the cubes left over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 15
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The last line stated \"1 left over: odd\", and towers of 8 and 7 showed the 7 pairs."
+ },
+ {
+  "fid": 3088,
+  "set": {
+   "visual": [
+    "Shade every 2nd number on a 1 to 20 chart, from 2.",
+    "Find each number from the problem on the chart.",
+    "Circle each one that is shaded."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The last visual line was a statement, not an action."
+ },
+ {
+  "fid": 3089,
+  "set": {
+   "concrete": [
+    "Put out 10 counters for the children.",
+    "Share them into 2 lines, 1 at a time.",
+    "Count one line."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "\"Put 10 counters\" was missing a word."
+ },
+ {
+  "fid": 3095,
+  "set": {
+   "concrete": [
+    "Build 152, 125 and 215 with place value counters, one row each on a place value chart.",
+    "Compare the hundreds counters first.",
+    "If they are the same, compare the tens.",
+    "Take out the smallest row first, then the next."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines; the ones are not needed to order these numbers."
+ },
+ {
+  "fid": 3096,
+  "set": {
+   "concrete": [
+    "Build 412, 718, 429 and 405 with place value counters, one row each on a place value chart.",
+    "Compare the hundreds counters first.",
+    "If they are the same, compare the tens.",
+    "Take out the smallest row first, then the next."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines; the ones are not needed to order these numbers."
+ },
+ {
+  "fid": 3097,
+  "set": {
+   "concrete": [
+    "Build 670, 760 and 607 with place value counters, one row each on a place value chart.",
+    "Compare the hundreds counters first.",
+    "If they are the same, compare the tens.",
+    "Take out the smallest row first, then the next."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines; the ones are not needed to order these numbers."
+ },
+ {
+  "fid": 3098,
+  "set": {
+   "concrete": [
+    "Build 516, 165, 561 and 156 with place value counters, one row each on a place value chart.",
+    "Compare the hundreds counters first.",
+    "If they are the same, compare the tens.",
+    "Take out the smallest row first, then the next."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines; the ones are not needed to order these numbers."
+ },
+ {
+  "fid": 3099,
+  "set": {
+   "concrete": [
+    "Build 384, 438 and 348 with place value counters, one row each on a place value chart.",
+    "Compare the hundreds counters first.",
+    "If they are the same, compare the tens.",
+    "Take out the greatest row first, then the next."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines; the ones are not needed to order these numbers."
+ },
+ {
+  "fid": 3100,
+  "set": {
+   "concrete": [
+    "Build 250, 205 and 520 with place value counters, one row each on a place value chart.",
+    "Compare the hundreds counters first.",
+    "If they are the same, compare the tens.",
+    "Take out the greatest row first, then the next."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines; the ones are not needed to order these numbers."
+ },
+ {
+  "fid": 3102,
+  "set": {
+   "concrete": [
+    "Build 195, 179, 279 and 199 with place value counters, one row each on a place value chart.",
+    "Compare the hundreds counters first.",
+    "If they are the same, compare the tens.",
+    "If those are the same, compare the ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 3103,
+  "set": {
+   "concrete": [
+    "Build 909, 99, 990 and 900 with place value counters, one row each on a place value chart.",
+    "Compare the hundreds counters first.",
+    "If they are the same, compare the tens.",
+    "If those are the same, compare the ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 3104,
+  "set": {
+   "concrete": [
+    "Build 450 with flats, rods and cubes.",
+    "Build each number below it.",
+    "Find each number with more flats, or the same flats and more rods."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The last line was a rule, not an action."
+ },
+ {
+  "fid": 3105,
+  "set": {
+   "visual": [
+    "Trace the 2 lines of each angle with your finger.",
+    "Find the angle that looks like the corner of a page."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The second line was a statement that pointed straight to the marked angle."
+ },
+ {
+  "fid": 3108,
+  "set": {
+   "concrete": [
+    "Lay 2 pencils like each pair of lines on the slide.",
+    "Slide a ruler between the pencils from end to end.",
+    "Check if the gap stays the same."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was a statement, and the steps never used the slide's lines."
+ },
+ {
+  "fid": 3109,
+  "set": {
+   "concrete": [
+    "Lay 2 pencils like each pair of lines on the slide.",
+    "Fit the corner of a paper square where the pencils meet.",
+    "Find the pair where the corner fits exactly."
+   ],
+   "visual": [
+    "Point to each pair of lines.",
+    "Find the pairs that meet.",
+    "Check each corner for a right angle."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "\"It fits\" stated the result, and pair C has no place where the lines meet."
+ },
+ {
+  "fid": 3111,
+  "set": {
+   "concrete": [
+    "Lay a long straw and a short straw like the lines on the slide.",
+    "Slide a ruler between them.",
+    "Check the gap at each end."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"Like train tracks\" told the student the lines are parallel."
+ },
+ {
+  "fid": 3112,
+  "set": {
+   "concrete": [
+    "Slide a ruler between the lines in A.",
+    "Check if the gap stays the same.",
+    "Fit a paper square in the corner of B.",
+    "Check if it fits exactly."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each line had two actions and a letter label."
+ },
+ {
+  "fid": 3114,
+  "set": {
+   "concrete": [
+    "Fit a paper square corner into the corners of each shape.",
+    "Mark each corner where it fits exactly."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The second line was a statement that gave the reason in the answer."
+ },
+ {
+  "fid": 3125,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle in half from top to bottom.",
+    "Fold it in half from side to side, then in half again.",
+    "Open it.",
+    "Count the squares in each row."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Folding 3 times down cannot make 4 equal columns; 2 half folds do."
+ },
+ {
+  "fid": 3132,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 20,
+     "parts": [
+      "?",
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The part-whole mat put the 5 in the left part; the slide shows it in the right part."
+ },
+ {
+  "fid": 3140,
+  "set": {
+   "concrete": [
+    "Build 67 with rods and cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Count the rods.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"6 rods and 7 cubes\" gave the tens and ones asked in part 1 of the same exit ticket."
+ },
+ {
+  "fid": 3141,
+  "set": {
+   "concrete": [
+    "Build 91 with rods and cubes.",
+    "Take away the rods that make 90.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"9 rods and 1 cube\" stated the missing part 1."
+ },
+ {
+  "fid": 3144,
+  "set": {
+   "concrete": [
+    "Build 62 with 6 rods and 2 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Count the cubes.",
+    "Exchange rods until there are 32 cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 3145,
+  "set": {
+   "concrete": [
+    "Build 45 with rods and cubes.",
+    "Count the cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Count the cubes after each exchange."
+   ],
+   "visual": [
+    "Draw 3 part-whole models of 45.",
+    "Write 40, 30 and 20 in one part of each.",
+    "Find each other part."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "\"4 rods and 5 cubes\" gave the first answer 5, the list was 5 lines, and a visual line was a statement."
+ },
+ {
+  "fid": 3149,
+  "set": {
+   "concrete": [
+    "Build 38 on a place value chart with counters.",
+    "Find the column with the 3.",
+    "Say what the counters in that column are worth."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The last line held an explanation after a colon, not one action."
+ },
+ {
+  "fid": 3150,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "flat"
+    },
+    {
+     "k": "rod",
+     "n": 2
+    },
+    {
+     "k": "cube",
+     "n": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tools loaded 1 rod and 1 cube, not the 2 tens and 5 ones in the step list."
+ },
+ {
+  "fid": 3155,
+  "set": {
+   "visual": [
+    "Draw a part-whole model: 673 on top.",
+    "Write 600 and 3 in 2 parts.",
+    "Write the value of the 7 in the last part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The visual model has no rods, so the last line named something not there."
+ },
+ {
+  "fid": 3143,
+  "set": {
+   "concrete": [
+    "Build 58 with rods and cubes.",
+    "Build each choice.",
+    "Compare it with 58."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"5 rods, 8 cubes\" matched the answer 50 + 8 part for part."
+ },
+ {
+  "fid": 3158,
+  "set": {
+   "concrete": [
+    "Build 538 with flats, rods and cubes.",
+    "Build 500 + 3 + 8 with 5 flats and 11 cubes.",
+    "Put them side by side.",
+    "Check if they match."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"5 flats, 3 rods and 8 cubes\" matched the asked 500 + 30 + 8 part for part."
+ },
+ {
+  "fid": 3159,
+  "set": {
+   "concrete": [
+    "Build 700 + 5 with flats, rods and cubes.",
+    "Build 60 + 2 + 400 with flats, rods and cubes.",
+    "Read each number."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "\"7 flats and 5 cubes\" and \"4 flats, 6 rods and 2 cubes\" put the parts in place value order, the asked 705 and 462."
+ },
+ {
+  "fid": 3160,
+  "set": {
+   "concrete": [
+    "Build 390 on a place value chart with counters.",
+    "Find the column with the 3.",
+    "Say what the counters in that column are worth."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The last line held an explanation after a colon, not one action."
+ },
+ {
+  "fid": 3176,
+  "set": {
+   "visual": [
+    "Draw 2 bars to scale: one for each amount.",
+    "Circle the coin with the longer bar."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The last visual line was a statement, not an action."
+ },
+ {
+  "fid": 3178,
+  "set": {
+   "concrete": [
+    "Take a play QR 1 bill and a play 50 dh coin.",
+    "Find how many dirhams make QR 1.",
+    "Build each amount with flats and rods.",
+    "Compare the 2 builds."
+   ],
+   "visual": [
+    "Draw 2 bars to scale: one for each amount in dirhams.",
+    "Circle the money with the longer bar."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete list was 5 lines with a statement, and the bar tool loaded the 100 dirhams the slide asks for."
+ },
+ {
+  "fid": 3181,
+  "set": {
+   "visual": [
+    "Point to the 3 bills on the slide.",
+    "Count them in riyals.",
+    "Count the 3 coins in dirhams.",
+    "Write each total in the table."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was 5 lines."
+ },
+ {
+  "fid": 3182,
+  "set": {
+   "concrete": [
+    "Lay play bills: QR 5, QR 1, QR 1.",
+    "Count the bills in riyals, greatest first."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "riyals"
+     ],
+     "rows": [
+      "Total"
+     ],
+     "data": [
+      [
+       "?"
+      ]
+     ],
+     "answers": [
+      7
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A concrete line was a statement, and the table had a dirhams column the slide does not ask for."
+ },
+ {
+  "fid": 3185,
+  "set": {
+   "concrete": [
+    "Put 6 play 1 dh coins in a row.",
+    "Put 3 play 25 dh coins in a row.",
+    "Build the value of each row with rods and cubes.",
+    "Compare the 2 builds."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 3186,
+  "set": {
+   "visual": [
+    "Draw a bar with 4 equal parts.",
+    "Write 25 in each part.",
+    "Add the parts.",
+    "Compare the whole with 100."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was 5 lines."
+ },
+ {
+  "fid": 3187,
+  "set": {
+   "concrete": [
+    "Build 3 rods and 6 cubes.",
+    "Count the rods in 10s: 10, 20, 30.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The first concrete line stated the answer 36."
+ },
+ {
+  "fid": 3192,
+  "set": {
+   "visual": [
+    "Draw 6 squares for the hundreds.",
+    "Draw 5 dots for the ones.",
+    "Write 0 in the tens place."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "The last visual line mixed a statement with an action."
+ },
+ {
+  "fid": 3193,
+  "set": {
+   "concrete": [
+    "Build 615, 650 and 6,050 with place value counters.",
+    "Find the one that matches six hundred fifty."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The second concrete line spelled out 650 as 6 hundreds, 5 tens and 0 ones."
+ }
+]

@@ -1,0 +1,1702 @@
+[
+ {
+  "fid": 4004,
+  "set": {
+   "concrete": [
+    "Take a printed grid.",
+    "Color 5 rows of 7 squares.",
+    "Count the squares by rows of 7."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 4006,
+  "set": {
+   "concrete": [
+    "Take a printed grid.",
+    "Color 6 rows of 9 squares.",
+    "Count the squares by rows of 9."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 4013,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Write 2 and 3 at the ends.",
+    "Label each fold.",
+    "Put a cube above the label for each leaf."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 4014,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 2 to 3, in halves.",
+    "Read each length.",
+    "Put a cube above it on the line.",
+    "Count the cubes: one for each length."
+   ],
+   "visual": [
+    "Point to the scale under the line.",
+    "Read each length in the list.",
+    "Draw an X above it on the scale.",
+    "Cross the length off the list."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 4015,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 3 to 5, in halves.",
+    "Read each length.",
+    "Put a cube above it on the line.",
+    "Count the cubes: one for each length."
+   ],
+   "visual": [
+    "Point to the scale under the line.",
+    "Read each length in the list.",
+    "Draw an X above it on the scale.",
+    "Cross the length off the list."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 4016,
+  "set": {
+   "concrete": [
+    "Take a desk number line, 1 to 2, in fourths.",
+    "Read each length.",
+    "Put a cube above it on the line.",
+    "Count the cubes: one for each length."
+   ],
+   "visual": [
+    "Point to the scale under the line.",
+    "Read each length in the list.",
+    "Draw an X above it on the scale.",
+    "Cross the length off the list."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 4017,
+  "set": {
+   "visual": [
+    "Draw a line up from 2 on the scale.",
+    "Count only the X marks to the right of it."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 4018,
+  "set": {
+   "concrete": [
+    "Make the line plot with cubes.",
+    "Count all the cubes.",
+    "Find the tallest stack.",
+    "Read its label."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 4020,
+  "set": {
+   "concrete": [
+    "Make 8, 5, 8 and 5 with base 10 cubes.",
+    "Join one 8 and one 5: 13.",
+    "Join the other 8 and 5: 13.",
+    "Count both 13s together."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 4021,
+  "set": {
+   "concrete": [
+    "Walk along the edge of a rug.",
+    "Stop where you started.",
+    "Run a finger along the edge of a book."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Walk around and run a finger around used the hidden answer word around."
+ },
+ {
+  "fid": 4023,
+  "set": {
+   "concrete": [
+    "Lay 4 strips of paper as a rectangle: 6, 4, 6, 4 cm.",
+    "Say each side as you touch it.",
+    "Add the 4 strips."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 4028,
+  "set": {
+   "concrete": [
+    "Cut 4 paper strips: 7, 5, 7 and 5 cm.",
+    "Lay the strips as a rectangle.",
+    "Say each side as you touch it.",
+    "Add the 4 sides."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The third line had two actions."
+ },
+ {
+  "fid": 4029,
+  "set": {
+   "visual": [
+    "Trace the outline with a colored pencil.",
+    "Say the number on each side.",
+    "Check off each side as you add: 4 + 3 + 5 + 4 + 9 + 7."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 4033,
+  "set": {
+   "concrete": [
+    "Count out 135 dh in coins.",
+    "Make a group of 100 dh.",
+    "Swap the group for a bill of the same value.",
+    "Count the bills and the coins left."
+   ],
+   "visual": [
+    "Draw a bar for 135 dh.",
+    "Split off 100 dh.",
+    "Write that part in riyals.",
+    "Find the dh left."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Exchange it for a QR 1 bill and Label it QR 1 gave the first answer blank."
+ },
+ {
+  "fid": 4035,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 55,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The steps count up from 55, but the tool loaded 82 take away 55."
+ },
+ {
+  "fid": 4036,
+  "set": {
+   "concrete": [
+    "Build QR 2 and 30 dh and QR 4 and 50 dh.",
+    "Join the bills.",
+    "Join the coins.",
+    "Count the riyals, then the dirhams."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 4038,
+  "set": {
+   "visual": [
+    "Draw the bills and coins for both amounts.",
+    "Circle coins that make 100 dh.",
+    "Write QR 1 next to the circle.",
+    "Count the bills and coins."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Only coins were drawn, so the bills could not be counted."
+ },
+ {
+  "fid": 4040,
+  "set": {
+   "concrete": [
+    "Build QR 2 and 36 dh and QR 1 and 42 dh.",
+    "Join the bills.",
+    "Join the coins.",
+    "Count the riyals, then the dirhams."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 4044,
+  "set": {
+   "visual": [
+    "Draw the bills and coins for both amounts.",
+    "Circle coins that make 100 dh.",
+    "Write QR 1 next to the circle.",
+    "Compare your total with QR 5 and 10 dh."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Only coins were drawn, so the total could not be found."
+ },
+ {
+  "fid": 4046,
+  "set": {
+   "concrete": [
+    "Make 150 with 1 hundred flat and 5 ten rods.",
+    "Make 50 with 5 ten rods.",
+    "Push them together.",
+    "Count them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 4047,
+  "set": {
+   "concrete": [
+    "Put 5 counters in a line.",
+    "Add 3 counters: 8.",
+    "Get back to 5 counters."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Jump forward 3 from 5 to 8.",
+    "Find the jump that gets back to 5."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "Take the 3 away and Jump back named the answer subtract; jump on is not US wording."
+ },
+ {
+  "fid": 4051,
+  "set": {
+   "visual": [
+    "Draw the bar: 2,411 on top, 1,306 and 1,105 below.",
+    "Add the parts in columns."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows no grid."
+ },
+ {
+  "fid": 4052,
+  "set": {
+   "visual": [
+    "Draw the bar: 943 on top, 627 and ? below.",
+    "Round 943 and 627 to the nearest hundred.",
+    "Find the ? part from the rounded numbers."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The ? part is smaller than 943 gave the explanation and was not an action."
+ },
+ {
+  "fid": 4054,
+  "set": {
+   "concrete": [
+    "Make 2,317 and 1,195 with place value counters.",
+    "Push them together.",
+    "Count them.",
+    "Compare the total with 3,412."
+   ],
+   "visual": [
+    "Draw the bar.",
+    "Add the parts in columns."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A line had two actions and the slide shows no column grid."
+ },
+ {
+  "fid": 4055,
+  "set": {
+   "concrete": [
+    "Make 415 and 152 with base 10.",
+    "Push them together.",
+    "Count them.",
+    "Compare the total with 567."
+   ],
+   "visual": [
+    "Point to the 2 parts of the bar: 152 and 415.",
+    "Add the 2 parts in columns."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A line had two actions and the slide shows no column grid."
+ },
+ {
+  "fid": 4057,
+  "set": {
+   "concrete": [
+    "Take one row at a time.",
+    "Build the 2 parts with place value counters.",
+    "Push them together.",
+    "Compare the total with the whole on the slide."
+   ],
+   "visual": [
+    "Draw a bar for each row.",
+    "Add the parts in columns.",
+    "Compare each digit."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Pushing 2,483 and 617 together does not check a subtraction; the slide shows no column grid."
+ },
+ {
+  "fid": 4058,
+  "set": {
+   "visual": [
+    "Draw a bar: 5,203 on top, 1,189 and ? below.",
+    "Work out the ? part in columns.",
+    "Add the 2 parts to check."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows no column grid."
+ },
+ {
+  "fid": 4059,
+  "set": {
+   "visual": [
+    "Draw a bar: 6,004 on top, 729 and ? below.",
+    "Work out the ? part in columns.",
+    "Add your answer and 729 to check."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows no column grid."
+ },
+ {
+  "fid": 4062,
+  "set": {
+   "concrete": [
+    "Put a QR 1 bill next to 2 coins of 50 dh.",
+    "Count the coins in dirhams."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had a statement and an action."
+ },
+ {
+  "fid": 4065,
+  "set": {
+   "concrete": [
+    "Make box A: a QR 10 bill, 50 dh and 5 dh.",
+    "Make box B: 2 QR 5 bills, 50 dh and 5 dh.",
+    "Swap 2 QR 5 bills for QR 10.",
+    "Compare the 2 boxes."
+   ],
+   "visual": [
+    "Point to box A: QR 10, 50 dh and 5 dh.",
+    "Point to box B: QR 5, QR 5, 50 dh and 5 dh.",
+    "Write the total under each box.",
+    "Compare the totals."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last lines had two actions each."
+ },
+ {
+  "fid": 4066,
+  "set": {
+   "concrete": [
+    "Make each amount with play money.",
+    "Look at the riyals: 4, 46, 6, 45.",
+    "Circle the amount with the most riyals."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "Th",
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 465
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "Th",
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 4650
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "Th",
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 645
+    },
+    {
+     "k": "pvchart",
+     "cols": [
+      "Th",
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 4560
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The last line had two actions, and the visual steps compare places but the tool opened a number line."
+ },
+ {
+  "fid": 4067,
+  "set": {
+   "concrete": [
+    "Make Noor's money: a QR 5 bill and 2 coins of 50 dh.",
+    "Swap the 2 coins of 50 dh for a QR 1 bill.",
+    "Make Omar's money: 3 QR 1 bills and 10 coins of 25 dh.",
+    "Swap each group of 4 coins of 25 dh for QR 1."
+   ],
+   "visual": [
+    "Draw Noor's bills and coins, then Omar's.",
+    "Write each total in dirhams.",
+    "Compare the 2 totals."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A line had two actions and the slide shows no purses."
+ },
+ {
+  "fid": 4079,
+  "set": {
+   "visual": [
+    "Write a or o under each angle.",
+    "Trace one acute angle.",
+    "Lay it on the other acute angle, corners together.",
+    "Write the letters, smallest first."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "B and C are both acute, so a or o alone cannot order them."
+ },
+ {
+  "fid": 4086,
+  "set": {
+   "concrete": [
+    "Make a right angle with one angle maker.",
+    "Make an acute angle with a second angle maker.",
+    "Make an obtuse angle with a third angle maker.",
+    "Lay each one on the right angle."
+   ],
+   "visual": [
+    "Draw a right angle in the middle.",
+    "Draw an acute angle on the left.",
+    "Draw an obtuse angle on the right."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions, and one angle maker cannot hold 2 angles at once."
+ },
+ {
+  "fid": 4087,
+  "set": {
+   "visual": [
+    "Draw 2 bars of 8 equal parts.",
+    "Shade 3 and 5 parts.",
+    "Compare the 2 shaded lengths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was a statement, not an action."
+ },
+ {
+  "fid": 4089,
+  "set": {
+   "concrete": [
+    "Take 3 paper strips cut into fourths.",
+    "Shade the strips to match the picture.",
+    "Count the whole strips.",
+    "Count the fourths left."
+   ],
+   "visual": [
+    "Check off each full bar.",
+    "Count the shaded parts in the last bar."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "A line had two actions, and the last bar has 4 parts with only 1 shaded."
+ },
+ {
+  "fid": 4090,
+  "set": {
+   "concrete": [
+    "Make each row with half strips.",
+    "Count the full strips, then the halves left."
+   ],
+   "visual": [
+    "Check off each full bar.",
+    "Write the mixed number for each row.",
+    "Compare the wholes."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Write wholes and 1 half gave the fraction part of both answers."
+ },
+ {
+  "fid": 4091,
+  "set": {
+   "concrete": [
+    "Make 3 and 2 fourths with strips.",
+    "Make each other number with strips.",
+    "Lay each one under 3 and 2 fourths.",
+    "Circle each number that is longer."
+   ],
+   "visual": [
+    "Draw a number line 2 to 5 in fourths.",
+    "Mark 3 and 2 fourths.",
+    "Mark each other number.",
+    "Circle the numbers to the right of 3 and 2 fourths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions or were statements."
+ },
+ {
+  "fid": 4095,
+  "set": {
+   "concrete": [
+    "Make 1 and 4 fifths and 1 and 2 fifths with strips.",
+    "Line up the whole strips.",
+    "Compare 4 fifths and 2 fifths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line was a statement, not an action."
+ },
+ {
+  "fid": 4096,
+  "set": {
+   "concrete": [
+    "Make towers of 7 and 5 cubes.",
+    "Make towers of 13 and 6 cubes.",
+    "Compare the towers in each pair."
+   ],
+   "visual": [
+    "Circle the wholes: 7 and 5, 13 and 6.",
+    "Compare the circled wholes in each pair."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last lines were statements, not actions."
+ },
+ {
+  "fid": 4099,
+  "set": {
+   "concrete": [
+    "Take your desk number line, 2 to 5, in fifths.",
+    "Put counters on 2 and 3 fifths and 4 and 1 fifth.",
+    "Put a counter anywhere between them.",
+    "Say its number."
+   ],
+   "visual": [
+    "Draw a number line from 2 to 5 in fifths.",
+    "Mark 2 and 3 fifths and 4 and 1 fifth.",
+    "Pick a point between the 2 marks."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions and both ends meant the ends of the line."
+ },
+ {
+  "fid": 4100,
+  "set": {
+   "concrete": [
+    "Take the printed sevenths strip.",
+    "Color 2 parts.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Point to the bar in box 5.",
+    "Count all the parts.",
+    "Count the blue parts.",
+    "Write the fraction."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The counts and blue parts over all parts spelled out the fraction; a line had two actions."
+ },
+ {
+  "fid": 4101,
+  "set": {
+   "visual": [
+    "Point to the bar in box 6.",
+    "Count the white parts.",
+    "Write the fraction for the white parts."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "White parts over all parts spelled out the fraction; a line had two actions."
+ },
+ {
+  "fid": 4103,
+  "set": {
+   "concrete": [
+    "Fold 2 paper strips of the same length into 8 equal parts.",
+    "Shade 5 parts on one, 3 parts on the other.",
+    "Lay them together.",
+    "Find the longer shading."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 4104,
+  "set": {
+   "concrete": [
+    "Fold 2 paper strips of the same length into 6 equal parts.",
+    "Shade 2 parts on one, 5 parts on the other.",
+    "Lay them together.",
+    "Find the longer shading."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 4105,
+  "set": {
+   "concrete": [
+    "Fold 4 paper strips of the same length: 2 in sixths, 2 in eighths.",
+    "Shade 3 sixths on one and 4 sixths on the other.",
+    "Shade 5 eighths on each eighths strip.",
+    "Compare each pair of strips."
+   ],
+   "visual": [
+    "Draw 4 bars of the same length: 2 in 6 parts, 2 in 8 parts.",
+    "Shade 3 parts and 4 parts of the sixths bars.",
+    "Shade 5 parts of each eighths bar.",
+    "Compare the lengths shaded in each pair."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists were 5 lines."
+ },
+ {
+  "fid": 4106,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Take a printed fifths strip of the same length.",
+    "Shade 3 parts on each.",
+    "Lay them together to find the longer shading."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions, and the strips must be the same length."
+ },
+ {
+  "fid": 4108,
+  "set": {
+   "visual": [
+    "Draw 2 bars of the same length in 6 parts.",
+    "Shade 5 parts on one and 2 on the other.",
+    "Draw 2 bars of that length in 7 parts.",
+    "Shade 3 parts on each."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 4109,
+  "set": {
+   "concrete": [
+    "Take the printed sixths and tenths strips.",
+    "Take the printed twelfths and ninths strips.",
+    "Shade 4 parts on each strip.",
+    "Compare the strips in each pair."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each line had two actions."
+ },
+ {
+  "fid": 4112,
+  "set": {
+   "concrete": [
+    "Take the printed fifths and sevenths strips.",
+    "Shade 4 parts on each.",
+    "Lay them together.",
+    "Find the longer shading."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 4113,
+  "set": {
+   "concrete": [
+    "Make a tower of 24 cubes and a tower of 18 cubes.",
+    "Stand them side by side.",
+    "Find the taller tower."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was a statement, not an action."
+ },
+ {
+  "fid": 4118,
+  "set": {
+   "visual": [
+    "Write each row's count at the side.",
+    "Add the row counts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The listed row counts 3, 5, 8, 7, 5, 2 did the counting that is the answer."
+ },
+ {
+  "fid": 4124,
+  "set": {
+   "visual": [
+    "Put a dot on each square of A and B.",
+    "Write the count on each shape.",
+    "Circle True or False for each sentence."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 4126,
+  "set": {
+   "concrete": [
+    "Build 27 and 21 with tens and ones.",
+    "Compare the tens.",
+    "Compare the ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line was a statement, not an action."
+ },
+ {
+  "fid": 4127,
+  "set": {
+   "concrete": [
+    "Build 6.51 with place value counters.",
+    "Find the column the 5 is in.",
+    "Write the value of the 5."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Listing 5 tenths gave the value of the 5, which is the answer."
+ },
+ {
+  "fid": 4129,
+  "set": {
+   "concrete": [
+    "Build 1.47 and 0.76 with place value counters.",
+    "Compare the ones first.",
+    "Write <, > or =."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had brackets and another had two sentences."
+ },
+ {
+  "fid": 4131,
+  "set": {
+   "concrete": [
+    "Build 0.34.",
+    "Try each digit card in 0.3_.",
+    "Keep the cards that make a number bigger than 0.34.",
+    "For 2.4_, keep the cards that make a number less than 2.42."
+   ],
+   "visual": [
+    "Draw a 0.3 to 0.4 number line in hundredths.",
+    "Mark 0.34.",
+    "Find the marks to the right of 0.34."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions and the last line was a statement."
+ },
+ {
+  "fid": 4132,
+  "set": {
+   "visual": [
+    "Write each pair in a place value chart.",
+    "Compare the digits column by column from the left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "0.4 and 0.40 have no different column to circle."
+ },
+ {
+  "fid": 4136,
+  "set": {
+   "concrete": [
+    "Shade 0.5 and 0.72 on 2 hundred squares.",
+    "Compare the full columns.",
+    "Build 3.08 and 3.8 with base 10 blocks, a flat is 1.",
+    "Compare the rods: the tenths."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "A line had words in brackets."
+ },
+ {
+  "fid": 4137,
+  "set": {
+   "visual": [
+    "Draw the line.",
+    "Mark 3.04 and 3.19.",
+    "Write a number for one mark between them."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The first line had two actions."
+ },
+ {
+  "fid": 4139,
+  "set": {
+   "visual": [
+    "Draw an H T O chart.",
+    "Write 509 in the chart.",
+    "Circle the H column."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Writing 5, 0, 9 and circling H put the answer digit in the circle."
+ },
+ {
+  "fid": 4141,
+  "set": {
+   "concrete": [
+    "Build 145 and 129 with counters.",
+    "Compare the hundreds: 1 and 1.",
+    "Compare the tens: 4 and 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line was a statement, not an action."
+ },
+ {
+  "fid": 4142,
+  "set": {
+   "concrete": [
+    "Build 3,195 and 3,591 with place value counters.",
+    "Compare the thousands.",
+    "Compare the hundreds: 1 and 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line was a statement, not an action."
+ },
+ {
+  "fid": 4144,
+  "set": {
+   "concrete": [
+    "Put a digit card 0 to 9 in the hundreds box.",
+    "Compare the number with 4,632.",
+    "Keep the cards that make it true."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had two actions."
+ },
+ {
+  "fid": 4145,
+  "set": {
+   "concrete": [
+    "Build 3,867 and 3,876 with place value counters.",
+    "Compare the thousands and hundreds.",
+    "Compare the tens: 6 and 7."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines were statements, not actions."
+ },
+ {
+  "fid": 4146,
+  "set": {
+   "concrete": [
+    "Build 7,050 and 7,005 with place value counters.",
+    "Compare the thousands and hundreds.",
+    "Compare the tens: 5 and 0."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "The second line was a statement that gave part of the explanation."
+ },
+ {
+  "fid": 4147,
+  "set": {
+   "visual": [
+    "Draw a number line 1,000 to 3,000.",
+    "Mark 1,490 and 2,075.",
+    "Find the number on the left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line was a statement, not an action."
+ },
+ {
+  "fid": 4148,
+  "set": {
+   "concrete": [
+    "Write 6,201 and 6,235 on cards, one under the other.",
+    "Compare the thousands and hundreds.",
+    "Compare the tens: 0 and 3."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line was a statement, not an action."
+ },
+ {
+  "fid": 4149,
+  "set": {
+   "concrete": [
+    "Build 4,512 and 4,521 with place value counters.",
+    "Compare the thousands and hundreds.",
+    "Compare the tens: 1 and 2."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "The second line was a statement that gave part of the explanation."
+ },
+ {
+  "fid": 4150,
+  "set": {
+   "concrete": [
+    "Build 2,500 and 2,060 with place value counters.",
+    "Compare the thousands.",
+    "Compare the hundreds: 5 and 0."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line was a statement, not an action."
+ },
+ {
+  "fid": 4151,
+  "set": {
+   "concrete": [
+    "Put digit cards 1, 4, 5, 7 on a Th H T O chart.",
+    "Swap 2 cards.",
+    "Read the new number.",
+    "Keep the swap if the number got greater."
+   ],
+   "visual": [
+    "Draw 4 boxes: Th H T O.",
+    "Write the 4 digits in any order.",
+    "Swap 2 digits to make a greater number.",
+    "Stop when no swap makes it greater."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Greatest card in the thousands repeated the hidden explanation and spelled out 7,541."
+ },
+ {
+  "fid": 4155,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "bargraph",
+     "cats": [
+      "Apple",
+      "Banana",
+      "Grape",
+      "Orange"
+     ],
+     "vals": [
+      12,
+      20,
+      6,
+      8
+     ],
+     "step": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The slide scale goes up in 4s, but the tool loaded steps of 2."
+ },
+ {
+  "fid": 4158,
+  "set": {
+   "concrete": [
+    "Make 46 with 4 ten rods and 6 cubes.",
+    "Share them into 2 equal groups.",
+    "Count one group.",
+    "Compare it with the banana bar."
+   ],
+   "visual": [
+    "Draw a bar of 46.",
+    "Split it into 2 equal halves.",
+    "Draw the banana bar of 20 under it.",
+    "Compare the banana bar with one half."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The card gave half of 46 as 23 and the comparison, which is the explanation asked for."
+ },
+ {
+  "fid": 4160,
+  "set": {
+   "concrete": [
+    "Make Monday with 7 cubes.",
+    "Make Tuesday with 4 cubes.",
+    "Join them.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 4161,
+  "set": {
+   "visual": [
+    "Draw 2 bars: 8 and 6.",
+    "Shade the gap.",
+    "Count the gap."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line had two actions."
+ },
+ {
+  "fid": 4162,
+  "set": {
+   "concrete": [
+    "Make apple with 12 cubes.",
+    "Make orange with 8 cubes.",
+    "Stand them side by side.",
+    "Find the taller tower."
+   ],
+   "visual": [
+    "Write 12 and 8 on the bars.",
+    "Find the taller bar."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions and the last line was a statement."
+ },
+ {
+  "fid": 4164,
+  "set": {
+   "concrete": [
+    "Make apple with 12 cubes and grape with 6 cubes.",
+    "Join them into 1 tower.",
+    "Stand an orange tower of 8 cubes next to it.",
+    "Count the extra cubes."
+   ],
+   "visual": [
+    "Draw a bar of 12 and 6 together.",
+    "Draw orange, 8, under it.",
+    "Shade the gap.",
+    "Count the gap."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 4167,
+  "set": {
+   "concrete": [
+    "Make a shape with 4 equal straws.",
+    "Make each corner a right angle.",
+    "Make a rectangle with 2 long and 2 short straws.",
+    "Find the shape with 4 equal sides."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Make a square with 4 equal straws named the answer square."
+ },
+ {
+  "fid": 4168,
+  "set": {
+   "visual": [
+    "Draw an arrow from each blue square to the line.",
+    "Draw the same arrow on the right.",
+    "Shade the square at the end of each arrow."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Shade 3 squares gave the count in the hidden answer."
+ },
+ {
+  "fid": 4169,
+  "set": {
+   "visual": [
+    "Draw an arrow down from each blue square to the line.",
+    "Draw the same arrow below.",
+    "Shade the square at the end of each arrow."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Shade 5 squares gave the count in the hidden answer."
+ },
+ {
+  "fid": 4170,
+  "set": {
+   "concrete": [
+    "Copy the pattern on grid paper.",
+    "Fold the paper on the diagonal line.",
+    "Push a pencil through each blue square.",
+    "Shade each square the pencil marks."
+   ],
+   "visual": [
+    "Turn the page so the diagonal line is up and down.",
+    "Count the squares from each blue square to the line.",
+    "Count the same number past the line.",
+    "Shade the square where you stop."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "answer"
+  ],
+  "why": "Counters fall off when the paper is folded; a line had two actions; Shade 4 squares gave the count."
+ },
+ {
+  "fid": 4171,
+  "set": {
+   "visual": [
+    "Draw an arrow from each blue square to the line.",
+    "Draw the same arrow on the right.",
+    "Shade the square at the end of each arrow."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Shade 4 squares gave the count in the hidden answer."
+ },
+ {
+  "fid": 4172,
+  "set": {
+   "concrete": [
+    "Put counters on the 2 vertices off the line.",
+    "Put partners 2 squares right of the line.",
+    "Join the counters with straws."
+   ],
+   "visual": [
+    "Dot 2 squares right of the line, top and bottom.",
+    "Join the dots.",
+    "Count the squares on each side."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Giving the side counts 4, 2, 4, 2 did the work that names the rectangle."
+ },
+ {
+  "fid": 4174,
+  "set": {
+   "concrete": [
+    "Put counters on the 4 vertices.",
+    "Put a partner counter 2 rows below the line under each top counter.",
+    "Count the counters."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "The top vertices are 2 rows above the line, so partners are 4 rows below them, not 2."
+ },
+ {
+  "fid": 4176,
+  "set": {
+   "concrete": [
+    "Put a ruler on grid paper as the mirror line.",
+    "Put a counter 2 squares from it.",
+    "Stand a mirror on the ruler.",
+    "Count the squares from the line to the counter in the mirror."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A desk has no squares to count, and a line had two actions."
+ },
+ {
+  "fid": 4177,
+  "set": {
+   "concrete": [
+    "Put counters 2 squares right of the line, top and bottom.",
+    "Join with 4 straws.",
+    "Measure each side."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Measure the sides: 4, 4, 4, 4 gave the equal sides that name the square."
+ },
+ {
+  "fid": 4178,
+  "set": {
+   "concrete": [
+    "Set a real clock to match the slide clock.",
+    "Read the hour from the short hand.",
+    "Count the long hand in 5s from 12.",
+    "Write the time."
+   ],
+   "visual": [
+    "Point to the short blue hand.",
+    "Say the hour.",
+    "Count the long red hand in 5s from 12.",
+    "Write the time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 4179,
+  "set": {
+   "concrete": [
+    "Set a real clock to 12:00 noon.",
+    "Move the hands forward to lunch time.",
+    "Tell a partner if lunch is before or after noon."
+   ],
+   "visual": [
+    "Draw a day line: midnight, noon, midnight.",
+    "Mark lunch on the line.",
+    "Write a.m. before noon and p.m. after noon."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Move the hands on is not US wording, a line was a question, and the last line was a statement."
+ },
+ {
+  "fid": 4181,
+  "set": {
+   "concrete": [
+    "Set a real clock to match the slide clock.",
+    "Read the hour from the short hand.",
+    "Count the long hand in 5s from 12.",
+    "Write the time."
+   ],
+   "visual": [
+    "Point to the short blue hand.",
+    "Say the hour.",
+    "Count the long red hand in 5s from 12.",
+    "Write the time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 4182,
+  "set": {
+   "concrete": [
+    "Set a real clock to match the slide clock.",
+    "Read the hour from the short hand.",
+    "Count the long hand in 5s from 12.",
+    "Write the time with a.m."
+   ],
+   "visual": [
+    "Point to the short blue hand.",
+    "Say the hour.",
+    "Count the long red hand in 5s from 12.",
+    "Write the time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 4186,
+  "set": {
+   "concrete": [
+    "Set a clock to 2:50.",
+    "Move the long hand to the next o'clock: 10 minutes.",
+    "Move it forward the rest: 15 minutes.",
+    "Read the time."
+   ],
+   "visual": [
+    "Draw a number line that starts at 2:50.",
+    "Jump 10 minutes to 3:00.",
+    "Jump 15 more minutes.",
+    "Write the time you land on."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "tool"
+  ],
+  "why": "Move on is not US wording for clock hands, two lines had two actions, and the number line tool ran from 0 to 25, not from 2:50."
+ },
+ {
+  "fid": 4187,
+  "set": {
+   "concrete": [
+    "Set a real clock to match the slide clock.",
+    "Read the hour from the short hand.",
+    "Count the long hand in 5s from 12.",
+    "Write the time with p.m."
+   ],
+   "visual": [
+    "Point to the short blue hand.",
+    "Say the hour.",
+    "Count the long red hand in 5s from 12.",
+    "Write the time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 4188,
+  "set": {
+   "concrete": [
+    "Set a real clock to match the slide clock.",
+    "Point to the short hand near 12.",
+    "Count the long hand in 5s from 12.",
+    "Write the time with a.m."
+   ],
+   "visual": [
+    "Point to the short blue hand.",
+    "Say the hour.",
+    "Count the long red hand in 5s from 12.",
+    "Write the time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions or were statements."
+ },
+ {
+  "fid": 4191,
+  "set": {
+   "concrete": [
+    "Build 522 with base 10 blocks.",
+    "Take away the 5 flats.",
+    "Count the blocks that are left."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Listing 2 rods and 2 cubes gave the answer 22 digit by digit."
+ },
+ {
+  "fid": 4193,
+  "set": {
+   "concrete": [
+    "Put a play QR 1 bill on your desk.",
+    "Put 2 play 50 dh coins next to it.",
+    "Count the dirhams in the coins."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The second line had a statement and an action."
+ },
+ {
+  "fid": 4194,
+  "set": {
+   "concrete": [
+    "Lay 6 play QR 1 bills.",
+    "Write 100 dh on each bill.",
+    "Count the bills in hundreds."
+   ],
+   "visual": [
+    "Draw an H T O chart.",
+    "Put a hundreds counter in the chart for each riyal.",
+    "Read the number in the chart."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "Write 6 in the hundreds and fill the tens and ones built 600, and the chart tool loaded 600."
+ },
+ {
+  "fid": 4195,
+  "set": {
+   "concrete": [
+    "Make QR 2 and 30 dh with play money.",
+    "Count it all in dirhams.",
+    "Make 905 dh: 18 coins of 50 dh and one 5 dh coin.",
+    "Swap each 2 coins of 50 dh for a QR 1 bill."
+   ],
+   "visual": [
+    "Draw an H T O chart.",
+    "Show QR 2 and 30 dh in the chart.",
+    "Show 905 dh below it.",
+    "Read the hundreds as riyals and the rest as dirhams."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions and the last line was two statements."
+ },
+ {
+  "fid": 4197,
+  "set": {
+   "concrete": [
+    "Lay 3 play QR 1 bills and 65 dh in coins.",
+    "Count the bills in hundreds: 100 dh each.",
+    "Count on the coins.",
+    "Write the total in dirhams."
+   ],
+   "visual": [
+    "Draw a part-whole model with parts QR 3 and 65 dh.",
+    "Write QR 3 as 300 dh.",
+    "Add 300 dh and 65 dh.",
+    "Write the total in the top circle."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 4199,
+  "set": {
+   "concrete": [
+    "Lay a play QR 5 bill and coins of 25, 10 and 5 dh.",
+    "Count the bill as 500 dh.",
+    "Count on the coins from 500.",
+    "Write the total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had a statement or two actions."
+ }
+]

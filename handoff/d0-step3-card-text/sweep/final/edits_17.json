@@ -1,0 +1,2139 @@
+[
+ {
+  "fid": 3400,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 4,
+     "to": 8,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The concrete tool loaded marks at 5, 6 and 7, which plot part of the answer."
+ },
+ {
+  "fid": 3405,
+  "set": {
+   "visual": [
+    "Point to the crayon bar: 8.",
+    "Point to the pencil bar: 15.",
+    "Point to the ? gap.",
+    "Count on from 8 to 15."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The last visual line wrote 15 − 8, the operation the student must choose."
+ },
+ {
+  "fid": 3407,
+  "set": {
+   "concrete": [
+    "Put a counter on 17 on a number line, 0 to 60.",
+    "Jump to 20, then 50, then 54.",
+    "Write the size of each jump.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 3408,
+  "set": {
+   "visual": [
+    "Point to Fatima's bar: 47.",
+    "Point to the 9 after Yusuf's bar.",
+    "Count back 9 from 47."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual wrote 47 − 9 and put the 9 on Fatima's bar; the ruler tool stops at 30 cm, so it cannot show 47 cm."
+ },
+ {
+  "fid": 3409,
+  "set": {
+   "visual": [
+    "Point to the green bar: 29.",
+    "Point to the black bar: 64.",
+    "Point to the ? gap.",
+    "Count on from 29 to 64."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Visual wrote 64 − 29, the operation to choose; the ruler tool stops at 30 cm, so it cannot show 64 cm."
+ },
+ {
+  "fid": 3410,
+  "set": {
+   "visual": [
+    "Point to the blue bar: 20.",
+    "Point to the red bar: 50.",
+    "Point to the ? gap.",
+    "Count on in tens from 20 to 50."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Visual wrote 50 − 20, the operation to choose; the ruler tool stops at 30 cm, so it cannot show 50 cm."
+ },
+ {
+  "fid": 3411,
+  "set": {
+   "visual": [
+    "Point to Ali's bar: 34.",
+    "Point to Noor's bar: 61.",
+    "Point to the ? gap.",
+    "Count on from 34 to 61."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual wrote 61 − 34, the operation the student must choose."
+ },
+ {
+  "fid": 3412,
+  "set": {
+   "visual": [
+    "Point to the blue bar: 56.",
+    "Point to the 17 after it.",
+    "Count on 17 from 56."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual said to add, the operation the student must choose."
+ },
+ {
+  "fid": 3413,
+  "set": {
+   "visual": [
+    "Point to the mat bar: 40.",
+    "Point to the 26 after it.",
+    "Count on 26 from 40."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual said to add, the operation the student must choose."
+ },
+ {
+  "fid": 3415,
+  "set": {
+   "concrete": [
+    "Make 2 piles of counters.",
+    "Show how many there are altogether.",
+    "Say if you added or took away."
+   ],
+   "visual": [
+    "Draw the 2 piles as bars.",
+    "Show altogether on your drawing.",
+    "Say if you added or took away."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Pushing the piles together and drawing ? on top acted out the answer, add."
+ },
+ {
+  "fid": 3421,
+  "set": {
+   "visual": [
+    "Point to the 2 numbers in the story.",
+    "Decide where each number goes in the bar.",
+    "Write the numbers and ? in the bar.",
+    "Use the bar to find ?."
+   ],
+   "visual_tool": [
+    {
+     "k": "barbuilder",
+     "story": "Pia spent 26 dirhams. Now Pia has 48 dirhams. How many dirhams did Pia have at first?",
+     "target": {
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       26,
+       48
+      ],
+      "unit": "dirhams"
+     },
+     "start": "bars"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Visual steps and the bar tool filled in the bar, which is the asked answer."
+ },
+ {
+  "fid": 3422,
+  "set": {
+   "visual": [
+    "Point to the 2 numbers in the story.",
+    "Decide where each number goes in the bar.",
+    "Write the numbers and ? in the bar.",
+    "Use the bar to find ?."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual steps said where 63 and 28 go in the bar, which is the asked answer."
+ },
+ {
+  "fid": 3424,
+  "set": {
+   "visual": [
+    "Point to the 2 numbers in the story.",
+    "Decide where each number goes in the bar.",
+    "Write the numbers and ? in the bar.",
+    "Use the bar to find ?."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Visual steps said where ?, 23 and 14 go in the bar, which is the asked answer."
+ },
+ {
+  "fid": 3426,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The ruler tool stops at 30 cm, so it cannot show the 28 cm to 45 cm part."
+ },
+ {
+  "fid": 3427,
+  "set": {
+   "visual": [
+    "Point to Kay's bar: 44.",
+    "Point to the 19 after Kay's bar.",
+    "Trace Tom's bar under them both.",
+    "Say why you add."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The last visual line said Tom's bar is 44 and 19 together, the reason the student must explain."
+ },
+ {
+  "fid": 3433,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 10:00.",
+    "Count 5s with the long hand until you reach 40.",
+    "Look at where the short hand is."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The clock was not set to the hour before counting the minutes."
+ },
+ {
+  "fid": 3434,
+  "set": {
+   "visual": [
+    "Draw a time line from 7:30 to 8:30.",
+    "Split the hour into 4 equal parts.",
+    "Jump 3 parts from 7:30.",
+    "Write the time you land on."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Jumps of 30 and 15 minutes spelled out the 45 minutes asked for."
+ },
+ {
+  "fid": 3435,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 3:30.",
+    "Turn the long hand forward 90 minutes to 5:00.",
+    "Turn it forward to 6:00.",
+    "Count the minutes from 5:00 to 6:00."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Clock hands turn forward, not on, and one line had two sentences."
+ },
+ {
+  "fid": 3437,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 1:30.",
+    "Turn the long hand once around to 2:30: 60 minutes.",
+    "Turn it forward to 2:45.",
+    "Add the minutes of both turns."
+   ],
+   "visual": [
+    "Draw a time line from 1:30 to 2:45.",
+    "Draw a jump of 60 minutes to 2:30.",
+    "Draw a jump to 2:45.",
+    "Add the minutes of both jumps."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete had 5 lines and visual had 6; clock hands turn forward, not on."
+ },
+ {
+  "fid": 3439,
+  "set": {
+   "concrete": [
+    "Start a timer.",
+    "Note when it reaches 150 seconds.",
+    "Keep going to 3 minutes.",
+    "Read the seconds at 3 minutes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list had 5 lines."
+ },
+ {
+  "fid": 3445,
+  "set": {
+   "visual": [
+    "Point to the eraser bar, 5, and the ruler bar, 12, on the slide.",
+    "Point to the gap with the red ?.",
+    "Count on from 5 to 12."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The last visual line wrote 12 − 5, the operation the student must choose."
+ },
+ {
+  "fid": 3447,
+  "set": {
+   "visual": [
+    "Point to the blue bar, 40, and the green bar, 70, on the slide.",
+    "Point to the gap with the red ?.",
+    "Count on in tens from 40 to 70."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The last visual line wrote 70 − 40, the operation the student must choose."
+ },
+ {
+  "fid": 3448,
+  "set": {
+   "visual": [
+    "Point to the Sara bar, 46, and the Ali bar, 83, on the slide.",
+    "Point to the gap with the red ?.",
+    "Count on from 46 to 83."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The last visual line wrote 83 − 46, the operation the student must choose."
+ },
+ {
+  "fid": 3449,
+  "set": {
+   "visual": [
+    "Point to the table bar, 64, on the slide.",
+    "Point to the bench bar and the gap, 25.",
+    "Count back 25 from 64."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "bench",
+       "value": "?"
+      },
+      {
+       "label": "table",
+       "value": 64
+      }
+     ],
+     "diff": 25,
+     "unit": "inches",
+     "answer": 39
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "bench",
+       "value": "?"
+      },
+      {
+       "label": "table",
+       "value": 64
+      }
+     ],
+     "diff": 25,
+     "unit": "inches",
+     "answer": 39
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Visual wrote 64 − 25, the operation to choose; the tools had the slide's 25 gap as a second ?."
+ },
+ {
+  "fid": 3450,
+  "set": {
+   "visual": [
+    "Point to the red bar, 52, on the slide.",
+    "Point to the gap, 16, after the red bar.",
+    "Count on 16 from 52."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "red",
+       "value": 52
+      },
+      {
+       "label": "blue",
+       "value": "?"
+      }
+     ],
+     "diff": 16,
+     "unit": "cm",
+     "answer": 68
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "red",
+       "value": 52
+      },
+      {
+       "label": "blue",
+       "value": "?"
+      }
+     ],
+     "diff": 16,
+     "unit": "cm",
+     "answer": 68
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Visual wrote 52 + 16, the operation to choose; the tools had the slide's 16 gap as a second ?."
+ },
+ {
+  "fid": 3451,
+  "set": {
+   "visual": [
+    "Point to the black bar, 36, and the white bar, 71, on the slide.",
+    "Point to the gap with the red ?.",
+    "Count on from 36 to 71."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The last visual line wrote 71 − 36, the operation the student must choose."
+ },
+ {
+  "fid": 3452,
+  "set": {
+   "visual": [
+    "Point to the stick bar, 58, on the slide.",
+    "Point to the straw bar and the gap, 24.",
+    "Count back 24 from 58."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "straw",
+       "value": "?"
+      },
+      {
+       "label": "stick",
+       "value": 58
+      }
+     ],
+     "diff": 24,
+     "unit": "cm",
+     "answer": 34
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "straw",
+       "value": "?"
+      },
+      {
+       "label": "stick",
+       "value": 58
+      }
+     ],
+     "diff": 24,
+     "unit": "cm",
+     "answer": 34
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Visual wrote 58 − 24, the operation to choose; the tools had the slide's 24 gap as a second ?."
+ },
+ {
+  "fid": 3453,
+  "set": {
+   "visual": [
+    "Point to the card bar and the poster bar on the slide.",
+    "Write each length in its bar.",
+    "Count on from 38 to 75."
+   ],
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "barbuilder",
+     "story": "The poster is 75 cm. The card is 38 cm. Write the lengths in the bars. Find how much shorter the card is.",
+     "target": {
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "card",
+        "value": 38
+       },
+       {
+        "label": "poster",
+        "value": 75
+       }
+      ],
+      "diff": "?",
+      "unit": "cm"
+     },
+     "start": "bars"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Both tools showed the bars filled in with 38 and 75, and visual wrote 75 − 38."
+ },
+ {
+  "fid": 3454,
+  "set": {
+   "concrete": [
+    "Cut strips of 9 cm, 19 cm and 14 cm.",
+    "Pick the 2 strips the question asks about.",
+    "Line up their left ends.",
+    "Measure the gap."
+   ],
+   "visual": [
+    "Point to the crayon bar and the pencil bar on the slide.",
+    "Write each length in its bar.",
+    "Count on from 9 to 19."
+   ],
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "barbuilder",
+     "story": "The crayon is 9 cm. The pencil is 19 cm. The marker is 14 cm. Find how much shorter the crayon is than the pencil.",
+     "target": {
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "crayon",
+        "value": 9
+       },
+       {
+        "label": "pencil",
+        "value": 19
+       }
+      ],
+      "diff": "?",
+      "unit": "cm"
+     },
+     "start": "bars"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Steps said to put the marker away and wrote 19 − 9; both tools showed the bars filled in."
+ },
+ {
+  "fid": 3455,
+  "set": {
+   "concrete": [
+    "Make 40 with 4 rods.",
+    "Make 25 with 2 rods and 5 cubes.",
+    "Push them together.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Point to the bar on the slide: 40 and 25 below the ?.",
+    "Add the parts.",
+    "Write the whole in the ? box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line and a visual line each had two actions."
+ },
+ {
+  "fid": 3456,
+  "set": {
+   "concrete": [
+    "Put out a group of counters.",
+    "Act out how many are left with the counters.",
+    "Say if you added or took away."
+   ],
+   "visual": [
+    "Draw a bar for the group at the start.",
+    "Show on the bar how many are left.",
+    "Say if you added or took away."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Taking counters away and cutting off part of the bar acted out the answer, subtract."
+ },
+ {
+  "fid": 3458,
+  "set": {
+   "concrete": [
+    "Build 21 for the boys and 14 for the girls.",
+    "Count them all.",
+    "Take away 10 for the children who leave.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Add the parts in the Step 1 bar.",
+    "Write the whole on top of both bars.",
+    "Take away 10 in the Step 2 bar.",
+    "Write what is left in the ? box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Most lines had two actions."
+ },
+ {
+  "fid": 3459,
+  "set": {
+   "concrete": [
+    "Build 30 with 3 rods for the hats.",
+    "Act out getting 20 more.",
+    "Act out selling 15.",
+    "Say if each step made more or fewer hats."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a bar for the 30 hats.",
+    "Show the 20 more on your drawing.",
+    "Show the 15 sold on your drawing.",
+    "Circle the operation for each step."
+   ],
+   "visual_tool": [
+    {
+     "k": "barbuilder",
+     "story": "A shop has 30 hats. It gets 20 more. Then it sells 15. Circle the operations for step 1 and step 2.",
+     "target": {
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       30,
+       20
+      ],
+      "unit": "hats"
+     },
+     "start": "blank"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "Steps and tools named + then −, the operations the student must circle."
+ },
+ {
+  "fid": 3460,
+  "set": {
+   "concrete": [
+    "Build Tom's 18 with 1 rod and 8 cubes.",
+    "Build Kim's: 18, then 9 more cubes.",
+    "Put Tom's and Kim's together.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Point to Tom's bar, 18, and the 9 after it.",
+    "Find the number for Kim's bar.",
+    "Find how many Tom and Kim have altogether."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps",
+   "picture"
+  ],
+  "why": "Visual named both additions in the answer, put the 9 on Tom's bar, and a concrete line had two actions."
+ },
+ {
+  "fid": 3461,
+  "set": {
+   "concrete": [
+    "Make 38 and 27 with rods and cubes for the people.",
+    "Find how many people there are in all.",
+    "Make 90 with 9 rods for the seats.",
+    "Find how many seats are empty."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 38,
+     "b": 27,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a bar of 90 for the seats.",
+    "Mark parts of 38 and 27 for the people.",
+    "Find the part with no people."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps",
+   "tool"
+  ],
+  "why": "Steps and the concrete tool named + then −, the operations the student must circle; lines had two actions."
+ },
+ {
+  "fid": 3462,
+  "set": {
+   "concrete": [
+    "Build 46 with 4 rods and 6 cubes for the books.",
+    "Act out 18 books being taken.",
+    "Act out 25 books being put back.",
+    "Count the books now."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a bar of 46 for the books.",
+    "Show the 18 books taken on your drawing.",
+    "Show the 25 books put back on your drawing.",
+    "Write the number sentence for each step."
+   ],
+   "visual_tool": [
+    {
+     "k": "barbuilder",
+     "story": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
+     "target": {
+      "mode": "partwhole",
+      "whole": 46,
+      "parts": [
+       18,
+       "?"
+      ]
+     },
+     "start": "blank"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Steps and tools named − then +, the operations the student must circle."
+ },
+ {
+  "fid": 3463,
+  "set": {
+   "concrete": [
+    "Build 62 with 6 rods and 2 cubes for the people.",
+    "Take away 25 for the people who get off.",
+    "Add 14 for the people who get on.",
+    "Compare the number of people with 51."
+   ],
+   "visual": [
+    "Draw a bar of 62.",
+    "Cut off 25 for the people who get off.",
+    "Add a part of 14 for the people who get on.",
+    "Compare the new total with 51."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line of each list had two actions."
+ },
+ {
+  "fid": 3464,
+  "set": {
+   "concrete": [
+    "Build 41 with 4 rods and 1 cube for the birds now.",
+    "Undo the 20 that flew away.",
+    "Undo the 16 that came.",
+    "Count the birds at first."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 41,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw an empty number line with 41 on it.",
+    "Undo the 20 that flew away with a jump.",
+    "Undo the 16 that came with a jump.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "open": true,
+     "from": 20,
+     "to": 70,
+     "labels": [
+      41
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Steps and tools named + then −, the operations and reason the student must give."
+ },
+ {
+  "fid": 3465,
+  "set": {
+   "concrete": [
+    "Build Sara's 34 with 3 rods and 4 cubes.",
+    "Build Amy's: 34, then 15 more.",
+    "Act out how many they have altogether.",
+    "Count the beads."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a bar of 34 for Sara.",
+    "Draw a bar for Amy: 34 and 15 more.",
+    "Find Amy's beads.",
+    "Find the beads in both bars."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps",
+   "tool"
+  ],
+  "why": "Steps and the concrete tool named +, the operation the student must circle; a line had two actions."
+ },
+ {
+  "fid": 3469,
+  "set": {
+   "visual": [
+    "Point to 748 and 20 in the columns on the slide.",
+    "Subtract the ones.",
+    "Subtract the tens.",
+    "Write the hundreds digit."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Write the 7 hundreds gave an answer digit, and two lines had two actions."
+ },
+ {
+  "fid": 3470,
+  "set": {
+   "concrete": [
+    "Build 222 three times with place value counters.",
+    "Add 6 ones to the first 222.",
+    "Add 6 tens to the second 222.",
+    "Add 6 hundreds to the third 222."
+   ],
+   "visual": [
+    "Copy the slide's chart 3 times.",
+    "Draw 6 more ones in the first chart.",
+    "Draw 6 more tens in the second chart.",
+    "Draw 6 more hundreds in the third chart."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each line had two or three actions."
+ },
+ {
+  "fid": 3471,
+  "set": {
+   "concrete": [
+    "Add 5 hundreds counters to 238.",
+    "Change 729 to 727 with ones counters.",
+    "Count the ones you took away.",
+    "Take 2 tens counters away from 429."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete lines had two or three actions."
+ },
+ {
+  "fid": 3472,
+  "set": {
+   "concrete": [
+    "Build 482 with place value counters.",
+    "Add 3 hundreds counters.",
+    "Take away 2 tens counters.",
+    "Add 7 ones counters."
+   ],
+   "visual": [
+    "Draw a chain of 4 boxes with 482 in the first box.",
+    "Write + 300, − 20 and + 7 on the arrows.",
+    "Work out each box in turn."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Several lines had two actions."
+ },
+ {
+  "fid": 3473,
+  "set": {
+   "concrete": [
+    "Build 452 with place value counters.",
+    "Add counters until you have 482.",
+    "Point to the column that changed."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Add 3 tens counters named the column that changes, the asked answer."
+ },
+ {
+  "fid": 3474,
+  "set": {
+   "concrete": [
+    "Build 495 with place value counters.",
+    "Take away 5 tens to undo the + 50.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line had two sentences."
+ },
+ {
+  "fid": 3475,
+  "set": {
+   "concrete": [
+    "Build 777 three times with place value counters.",
+    "Take 4 ones from the first 777.",
+    "Take 4 tens from the second 777.",
+    "Take 4 hundreds from the third 777."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete lines had two or three actions."
+ },
+ {
+  "fid": 3477,
+  "set": {
+   "concrete": [
+    "Build the first number of a sum with counters.",
+    "Add counters for the second number.",
+    "Look at which columns changed.",
+    "Do the same for each sum."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Adding 3 tens and 5 tens named the place that changes, and lines had two actions."
+ },
+ {
+  "fid": 3478,
+  "set": {
+   "concrete": [
+    "Build 548 with place value counters.",
+    "Add counters for 30.",
+    "Read the number.",
+    "Compare it to 848."
+   ],
+   "visual": [
+    "Write 548 + 30 in columns.",
+    "Add each column.",
+    "Compare the answer to 848."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Steps said 30 is 3 tens under the tens, the reason the student must explain, and a line had two actions."
+ },
+ {
+  "fid": 3479,
+  "set": {
+   "concrete": [
+    "Build 476 with place value counters.",
+    "Add 2 hundreds counters.",
+    "Add 2 tens counters.",
+    "Add 2 ones counters."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete lines had two actions."
+ },
+ {
+  "fid": 3480,
+  "set": {
+   "concrete": [
+    "Build 320 with 3 flats and 2 rods.",
+    "Take away 1 rod at a time.",
+    "Exchange a flat for 10 rods when you run out of rods.",
+    "Read the number after each rod."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete lines had two or three actions."
+ },
+ {
+  "fid": 3481,
+  "set": {
+   "visual": [
+    "Draw a bar of 100 split into 40 and ?.",
+    "Write the other part in the ? part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two actions."
+ },
+ {
+  "fid": 3483,
+  "set": {
+   "concrete": [
+    "Build 520 with 5 flats and 2 rods.",
+    "Take away 2 rods, one at a time: 510, 500.",
+    "Exchange a flat for 10 rods.",
+    "Take away 1 more rod."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line had two actions."
+ },
+ {
+  "fid": 3484,
+  "set": {
+   "concrete": [
+    "Build 615: 6 flats, 1 rod, 5 cubes.",
+    "Take away the rod.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away rods until you have taken 5 in all."
+   ],
+   "visual": [
+    "Point to 615 on the number line on the slide.",
+    "Jump back 10s while you stay above 600.",
+    "Jump back the rest of the 50 in one jump.",
+    "Write each jump and the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line and a visual line each had two actions."
+ },
+ {
+  "fid": 3485,
+  "set": {
+   "concrete": [
+    "Build 520: 5 flats, 2 rods.",
+    "Count the rods.",
+    "Take away 7 rods, one at a time.",
+    "Exchange a flat for 10 rods when you run out."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 actions on 4 lines."
+ },
+ {
+  "fid": 3486,
+  "set": {
+   "concrete": [
+    "Build 436: 4 flats, 3 rods, 6 cubes.",
+    "Take away all the rods.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away rods until you have taken 7 in all."
+   ],
+   "visual": [
+    "Point to 436 on the number line on the slide.",
+    "Count back 10s while you stay above 400.",
+    "Make the rest of the 70 the second jump.",
+    "Write each jump and the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Lines had two actions, and jumping 10 at a time drew 3 jumps where the slide has 1."
+ },
+ {
+  "fid": 3487,
+  "set": {
+   "concrete": [
+    "Build 728: 7 flats, 2 rods, 8 cubes.",
+    "Take away 2 rods to make 708.",
+    "Swap 1 flat for 10 rods.",
+    "Take away 3 more rods."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line had two actions."
+ },
+ {
+  "fid": 3488,
+  "set": {
+   "concrete": [
+    "Build 340: 3 flats, 4 rods.",
+    "Take away all the rods.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away rods until you have taken 6 in all."
+   ],
+   "visual": [
+    "Point to 340 on the number line on the slide.",
+    "Count back 10s to the hundred.",
+    "Make the rest of the 60 the second jump.",
+    "Write each jump and the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "The last concrete line had two actions, and jumping in 10s drew 4 jumps where the slide has 1."
+ },
+ {
+  "fid": 3489,
+  "set": {
+   "concrete": [
+    "Build 210: 2 flats, 1 rod.",
+    "Take away 1 rod.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 2 more rods."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line had two actions."
+ },
+ {
+  "fid": 3490,
+  "set": {
+   "concrete": [
+    "Build 403: 4 flats, 0 rods, 3 cubes.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 2 rods.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw an empty number line with 403.",
+    "Jump back 10 twice from 403.",
+    "Look where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "open": true,
+     "from": 370,
+     "to": 410,
+     "labels": [
+      403
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "The number line tool jumped from 403 and landed on 383, which shows the answer; concrete lines had two sentences."
+ },
+ {
+  "fid": 3492,
+  "set": {
+   "concrete": [
+    "Build 325 with 3 flats, 2 rods and 5 cubes.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 4 rods for Sunday.",
+    "Take away 5 rods for Monday."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line had two actions."
+ },
+ {
+  "fid": 3493,
+  "set": {
+   "concrete": [
+    "Build 260: 2 flats, 6 rods.",
+    "Take away 6 rods.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 3 more rods."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line had two actions."
+ },
+ {
+  "fid": 3497,
+  "set": {
+   "concrete": [
+    "Build 63 with base 10: 6 rods, 3 cubes.",
+    "Take away the 3 cubes: 60.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 2 more cubes."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to the jump back of 3 from 63 to 60.",
+    "Read the number the jump back of 2 lands on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line had three actions and a visual line had two."
+ },
+ {
+  "fid": 3498,
+  "set": {
+   "concrete": [
+    "Build 526 with base 10: 5 flats, 2 rods, 6 cubes.",
+    "Take away all the cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away cubes until you have taken 9 in all."
+   ],
+   "visual": [
+    "Point to 526 on the number line on the slide.",
+    "Jump back to the ten.",
+    "Jump back the rest of the 9.",
+    "Write each jump and the number you land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions."
+ },
+ {
+  "fid": 3499,
+  "set": {
+   "concrete": [
+    "Make 72 dh: 50 dh, 10 dh, 10 dh, 1 dh, 1 dh.",
+    "Exchange a 10 dh coin for ten 1 dh coins.",
+    "Pay 5 dh for the pen.",
+    "Pay 4 dh for the ruler."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two concrete lines had two actions."
+ },
+ {
+  "fid": 3500,
+  "set": {
+   "concrete": [
+    "Build 452 with base 10: 4 flats, 5 rods, 2 cubes.",
+    "Take away all the cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away cubes until you have taken 6 in all."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line had two actions."
+ },
+ {
+  "fid": 3501,
+  "set": {
+   "concrete": [
+    "Build 24 with base 10: 2 rods, 4 cubes.",
+    "Take away the 4 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 2 more cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line had two actions."
+ },
+ {
+  "fid": 3502,
+  "set": {
+   "concrete": [
+    "Build 371 with base 10: 3 flats, 7 rods, 1 cube.",
+    "Take away all the cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away cubes until you have taken 4 in all."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line had two actions."
+ },
+ {
+  "fid": 3503,
+  "set": {
+   "concrete": [
+    "Build 254 with base 10: 2 flats, 5 rods, 4 cubes.",
+    "Take away the 4 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 more cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 244,
+     "to": 254,
+     "step": 1,
+     "labels": [
+      254
+     ],
+     "jumps": [
+      [
+       254,
+       250,
+       "−4"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The last concrete line had two actions, and the number line tool started at the answer, 247."
+ },
+ {
+  "fid": 3504,
+  "set": {
+   "concrete": [
+    "Build 95 with base 10: 9 rods, 5 cubes.",
+    "Take away the 5 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 more cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 84,
+     "to": 95,
+     "step": 1,
+     "labels": [
+      95
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The last concrete line had two actions, and the number line tool started at the answer, 87."
+ },
+ {
+  "fid": 3505,
+  "set": {
+   "concrete": [
+    "Build 561 with base 10: 5 flats, 6 rods, 1 cube.",
+    "Count the cubes.",
+    "Exchange a rod for 10 cubes if you need more.",
+    "Take away 3 cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line had two actions."
+ },
+ {
+  "fid": 3506,
+  "set": {
+   "concrete": [
+    "Build 561 and 238 with base 10.",
+    "Exchange a rod in 561 for 10 cubes.",
+    "Take away 3 cubes from 561 and 7 from 238.",
+    "Compare what is left with each fact."
+   ],
+   "visual": [
+    "Draw number lines that end at 561 and 238.",
+    "Jump back 3 from 561.",
+    "Jump back 7 from 238.",
+    "Compare where you land with each fact."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 550,
+     "to": 561,
+     "step": 1,
+     "labels": [
+      561
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 220,
+     "to": 238,
+     "step": 1,
+     "labels": [
+      238
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had 6 lines and visual 5; the second number line stopped at 231, so 221 was not on it."
+ },
+ {
+  "fid": 3508,
+  "set": {
+   "concrete": [
+    "Lay out 15 ten rods: 150.",
+    "Take one rod away at a time: 140, 130.",
+    "Take 1 more rod away.",
+    "Count the rods in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line had two actions."
+ },
+ {
+  "fid": 3510,
+  "set": {
+   "concrete": [
+    "Build 426: 4 flats, 2 rods, 6 cubes.",
+    "Take away 2 cubes.",
+    "Swap 1 flat for 10 rods.",
+    "Take away 8 rods."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last concrete line had two actions."
+ },
+ {
+  "fid": 3518,
+  "set": {
+   "concrete": [
+    "Build 376: 3 flats, 7 rods, 6 cubes.",
+    "Add cubes until there are 15 cubes.",
+    "Add 7 rods.",
+    "Swap 10 cubes for 1 rod, then 10 rods for 1 flat."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Two lines had two actions, and the ones cannot show 5 without swapping 10 cubes for a rod."
+ },
+ {
+  "fid": 3520,
+  "set": {
+   "visual": [
+    "Draw a 7-part bar.",
+    "Shade 3 parts red.",
+    "Shade 2 more parts blue.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two actions."
+ },
+ {
+  "fid": 3522,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 6 equal parts.",
+    "Color 4 parts.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the yellow parts.",
+    "Count all the parts.",
+    "Write the yellow parts over all the parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Count all the parts: 6 and count the colored parts: 4 gave the answer, 4/6."
+ },
+ {
+  "fid": 3523,
+  "set": {
+   "visual": [
+    "Point to 7 elevenths in the top circle.",
+    "Draw an 11-part bar with 7 parts shaded.",
+    "Cross out 2 shaded parts.",
+    "Count the shaded parts left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had 5 lines."
+ },
+ {
+  "fid": 3539,
+  "set": {
+   "concrete": [
+    "Put a 6 cm strip on a ruler.",
+    "Cut off 20 mm.",
+    "Cut 30 cm off a 1 m string.",
+    "Measure each piece that is left."
+   ],
+   "visual": [
+    "Draw a 6 cm bar and a 1 m bar.",
+    "Cross out 20 mm on the 6 cm bar.",
+    "Cross out 30 cm on the 1 m bar.",
+    "Compare what is left with each sentence."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "steps",
+   "tool"
+  ],
+  "why": "Steps and the bar tool turned 20 mm into 2 cm and 1 m into 100 cm, the reason the student must give; visual lines had two actions."
+ },
+ {
+  "fid": 3540,
+  "set": {
+   "concrete": [
+    "Put a pencil on a ruler where the slide shows it.",
+    "Slide it back to 0.",
+    "Read where it ends."
+   ],
+   "visual": [
+    "Point to the yellow pencil on the ruler.",
+    "Read the number under each end.",
+    "Count the cm jumps between them."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Steps and the number line tool gave the readings 3 and 7, which the student must write."
+ },
+ {
+  "fid": 3541,
+  "set": {
+   "visual": [
+    "Draw a bar of 200 cm.",
+    "Cross out 65, then 40.",
+    "Find the part that is left."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A visual line had two sentences; the ruler tool stops at 30 cm, not the 2 m in the steps."
+ },
+ {
+  "fid": 3542,
+  "set": {
+   "concrete": [
+    "Put a crayon on a ruler where the slide shows it.",
+    "Slide it back to 0.",
+    "Read where it ends."
+   ],
+   "visual": [
+    "Point to the red crayon on the ruler.",
+    "Read the number under each end.",
+    "Count the cm jumps between them."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 9,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Steps and the number line tool said the crayon starts at 2, the reason the student must explain."
+ },
+ {
+  "fid": 3543,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The ruler tool stops at 30 cm, not the meter sticks and string in the steps."
+ },
+ {
+  "fid": 3548,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The ruler tool stops at 30 cm, not the 1 m string in the steps."
+ },
+ {
+  "fid": 3549,
+  "set": {
+   "visual": [
+    "Draw 2 bars for the length and the width.",
+    "Find the gap between the bars."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line was a statement, not an action."
+ },
+ {
+  "fid": 3551,
+  "set": {
+   "concrete": [
+    "Put a QR 1 bill next to two 50 dh coins.",
+    "Count the dirhams in the coins."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line was a statement, not an action."
+ },
+ {
+  "fid": 3554,
+  "set": {
+   "visual": [
+    "Point to the whole and the part.",
+    "Count on 4 dh to QR 8.",
+    "Count on 86 dh more.",
+    "Add the two jumps."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual list had more than 4 lines."
+ },
+ {
+  "fid": 3561,
+  "set": {
+   "concrete": [
+    "Put QR 4 and 85 dh on the table.",
+    "Find how many dh it is from QR 5.",
+    "Say if you counted on or back."
+   ],
+   "visual": [
+    "Draw a number line from QR 4 and 85 dh to QR 5.",
+    "Find the gap between them.",
+    "Say if you counted on or back."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Steps counted on, which is the strategy the student must choose; the number line tool started at QR 4, not QR 4 and 85 dh."
+ },
+ {
+  "fid": 3565,
+  "set": {
+   "concrete": [
+    "Build 234: 2 flats, 3 rods, 4 cubes.",
+    "Take away 3 cubes.",
+    "Take away 2 rods and 1 flat.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line had two sentences."
+ },
+ {
+  "fid": 3566,
+  "set": {
+   "concrete": [
+    "Build 317: 3 flats, 1 rod, 7 cubes.",
+    "Add 5 cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Add rods until there are 4 rods."
+   ],
+   "visual": [
+    "Draw 317 as squares, sticks and dots.",
+    "Draw 5 more dots.",
+    "Circle 10 dots to make 1 new stick.",
+    "Draw sticks until there are 4 sticks."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 3567,
+  "set": {
+   "concrete": [
+    "Build each top number with flats, rods and cubes.",
+    "Swap 1 rod for 10 cubes.",
+    "Take away the bottom number.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw each top number as squares, sticks and dots.",
+    "Break 1 stick into 10 dots.",
+    "Cross out the bottom number.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two or three actions each."
+ },
+ {
+  "fid": 3569,
+  "set": {
+   "concrete": [
+    "Build 147: 1 flat, 4 rods, 7 cubes.",
+    "Add 4 rods and 5 cubes.",
+    "Swap 10 cubes for 1 rod.",
+    "Add flats until there are 6 flats."
+   ],
+   "visual": [
+    "Draw 147 as squares, sticks and dots.",
+    "Draw 4 more sticks and 5 more dots.",
+    "Circle 10 dots to make 1 new stick.",
+    "Draw squares until there are 6 squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "fid": 3570,
+  "set": {
+   "visual": [
+    "Draw 62 as sticks and dots.",
+    "Break 1 stick into 10 dots.",
+    "Cross out 1 stick and 8 dots.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two actions."
+ },
+ {
+  "fid": 3571,
+  "set": {
+   "visual": [
+    "Draw 482 as squares, sticks and dots.",
+    "Break 1 stick into 10 dots.",
+    "Cross out 1 square, 3 sticks and 6 dots.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two actions."
+ },
+ {
+  "fid": 3572,
+  "set": {
+   "visual": [
+    "Draw 415 as squares, sticks and dots.",
+    "Break 1 stick into 10 dots.",
+    "Cross out 1 square and 9 dots.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two actions."
+ },
+ {
+  "fid": 3573,
+  "set": {
+   "visual": [
+    "Draw 453 as squares, sticks and dots.",
+    "Break 1 stick into 10 dots.",
+    "Cross out 2 squares, 1 stick and 8 dots.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two actions."
+ },
+ {
+  "fid": 3574,
+  "set": {
+   "concrete": [
+    "Build 262 for ribbon A: 2 flats, 6 rods, 2 cubes.",
+    "Swap 1 rod for 10 cubes.",
+    "Take away 1 flat, 2 rods and 9 cubes for ribbon B.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line had two sentences."
+ },
+ {
+  "fid": 3575,
+  "set": {
+   "concrete": [
+    "Build 426 twice with flats, rods and cubes.",
+    "Swap 1 rod for 10 cubes in one 426.",
+    "Take away 118 from it to make 3B.",
+    "Push 3A and 3B together."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last line put back 3A after it was used up to make 3B, and had two actions."
+ },
+ {
+  "fid": 3576,
+  "set": {
+   "concrete": [
+    "Build 325: 3 flats, 2 rods and 5 cubes.",
+    "Check if you can take away 9 cubes.",
+    "Swap 1 rod for 10 cubes if you need to.",
+    "Take away 1 flat, 1 rod and 9 cubes."
+   ],
+   "visual": [
+    "Draw 325 as squares, sticks and dots.",
+    "Check if you can cross out 9 dots.",
+    "Break 1 stick into 10 dots if you need to.",
+    "Cross out 1 square, 1 stick and 9 dots."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both lists had more than 4 lines and a line with two actions."
+ },
+ {
+  "fid": 3578,
+  "set": {
+   "visual": [
+    "Point to 537 at the top.",
+    "Point to 400 and 7 in the parts.",
+    "Write the missing part in the empty circle.",
+    "Check that the 3 parts make 537."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two sentences."
+ },
+ {
+  "fid": 3582,
+  "set": {
+   "concrete": [
+    "Build 263: 2 flats, 6 rods, 3 cubes.",
+    "Add 8 rods and 3 cubes.",
+    "Swap 10 rods for 1 flat.",
+    "Add flats until there are 5 flats."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line had two sentences."
+ },
+ {
+  "fid": 3584,
+  "set": {
+   "visual": [
+    "Point to the 7 hundreds, 4 tens and 5 ones on the chart.",
+    "Break 1 hundred counter into 10 ten counters.",
+    "Cross out 3 hundreds, 7 tens and 2 ones.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two actions."
+ },
+ {
+  "fid": 3587,
+  "set": {
+   "concrete": [
+    "Build 852 with flats, rods and cubes.",
+    "Take away 167 for the morning.",
+    "Take away 245 for the afternoon.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A concrete line had two sentences."
+ },
+ {
+  "fid": 3588,
+  "set": {
+   "concrete": [
+    "Build 621: 6 flats, 2 rods and 1 cube.",
+    "Swap a rod for 10 cubes if you need to take away 5 cubes.",
+    "Swap a flat for 10 rods if you need to take away 4 rods.",
+    "Take away 245."
+   ],
+   "visual": [
+    "Draw 621 as squares, sticks and dots.",
+    "Break a stick into 10 dots if you need to cross out 5 dots.",
+    "Break a square into 10 sticks if you need to cross out 4 sticks.",
+    "Cross out 245."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both lists had more than 4 lines and lines with two actions."
+ },
+ {
+  "fid": 3589,
+  "set": {
+   "visual": [
+    "Point to Hamad's bar: 528.",
+    "Point to the 163 part on Ali's row.",
+    "Point to the ? part.",
+    "Work out 528 − 163."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two actions."
+ },
+ {
+  "fid": 3591,
+  "set": {
+   "visual": [
+    "Draw 769 as place value counters in an H T O chart.",
+    "Count the counters in the T column."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two actions."
+ },
+ {
+  "fid": 3595,
+  "set": {
+   "concrete": [
+    "Build 849: 8 flats, 4 rods and 9 cubes.",
+    "Take away 3 rods and 6 cubes.",
+    "Compare what is left with 813."
+   ],
+   "visual": [
+    "Draw 849 as place value counters in an H T O chart.",
+    "Cross out 3 tens and 6 ones.",
+    "Compare what is left with 813."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The last lines had two actions each."
+ },
+ {
+  "fid": 3596,
+  "set": {
+   "concrete": [
+    "Build 543: 5 flats, 4 rods and 3 cubes.",
+    "Add 3 flats and 2 rods.",
+    "Add cubes until there are 7 cubes.",
+    "Read the tens digit."
+   ],
+   "visual": [
+    "Point to the empty box in the ones column.",
+    "Find what you take from 7 to leave 3.",
+    "Point to the empty box in the tens column.",
+    "Find what leaves 4 when you take away 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two sentences each."
+ }
+]

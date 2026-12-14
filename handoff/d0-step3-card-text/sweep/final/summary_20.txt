@@ -1,0 +1,2 @@
+Chunk 20: items checked 200, items changed 99.
+Kinds: answer 23, tool 5, math 3, picture 7, steps 78, wording 4

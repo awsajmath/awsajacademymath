@@ -1,0 +1,1278 @@
+[
+ {
+  "fid": 4800,
+  "set": {
+   "concrete": [
+    "Hold a paper strip next to the walk bar.",
+    "Mark the top of the bar on the strip.",
+    "Lay the strip on the scale.",
+    "Read the number at the mark."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line that had two actions."
+ },
+ {
+  "fid": 4803,
+  "set": {
+   "concrete": [
+    "Hold a paper strip next to the Team B bar.",
+    "Mark the top of the bar on the strip.",
+    "Lay the strip on the scale.",
+    "Read the number at the mark."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line that had two actions."
+ },
+ {
+  "fid": 4805,
+  "set": {
+   "concrete": [
+    "Build cube towers: 6, 11, 3, 9.",
+    "Find each tower's number on the scale.",
+    "Draw each bar up to its number.",
+    "Check the tallest tower has the tallest bar."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cube heights did not match the chart scale."
+ },
+ {
+  "fid": 4809,
+  "set": {
+   "concrete": [
+    "Hold up 5 fingers: 5.",
+    "Hold up 5 more fingers: 10.",
+    "Ask a partner to hold up 5 more.",
+    "Count on 5 from 10."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions and a third hand of 5 fingers could not be done alone."
+ },
+ {
+  "fid": 4810,
+  "set": {
+   "concrete": [
+    "Put counters in pairs.",
+    "Count the pairs in 2s, starting with 2, 4."
+   ],
+   "visual": [
+    "Draw a scale with 5 lines, 2 apart.",
+    "Write 0, 2 and 4 on the first 3 lines.",
+    "Write 8 on the top line.",
+    "Write the missing number."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "Scale steps wrote the hidden 6."
+ },
+ {
+  "fid": 4821,
+  "set": {
+   "concrete": [
+    "Build 20 and 35 with rods and cubes.",
+    "Count how many more 35 has.",
+    "Take 5 cubes away from the 35.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cut a 6 line list to 4."
+ },
+ {
+  "fid": 4828,
+  "set": {
+   "visual": [
+    "Trace the triangle.",
+    "Stand a small mirror on the triangle in different ways.",
+    "Draw a line each time the mirror half matches."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "A line from each vertex gave the count of 3."
+ },
+ {
+  "fid": 4831,
+  "set": {
+   "visual": [
+    "Trace the rectangle.",
+    "Stand a small mirror on the rectangle in different ways.",
+    "Draw a line each time the halves match."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Named fold lines the slide does not show."
+ },
+ {
+  "fid": 4832,
+  "set": {
+   "concrete": [
+    "Copy the pattern and the line on squared paper.",
+    "Count squares from the line to a shaded square.",
+    "Shade the same count on the other side.",
+    "Do this for every shaded square."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cut a 5 line list to 4."
+ },
+ {
+  "fid": 4840,
+  "set": {
+   "visual": [
+    "Draw a bar of 100.",
+    "Shade 19.",
+    "Write ? on the white part.",
+    "Do it again with 1 shaded."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 100,
+     "parts": [
+      "?",
+      19
+     ]
+    },
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 100,
+     "parts": [
+      "?",
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split two-action lines and matched the tool to the bar steps."
+ },
+ {
+  "fid": 4841,
+  "set": {
+   "concrete": [
+    "Swap the QR 1 bill for 100 dh in coins.",
+    "Swap coins for smaller ones to make 45 dh.",
+    "Take away 45 dh.",
+    "Count the coins left."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Steps used money the tool does not load."
+ },
+ {
+  "fid": 4843,
+  "set": {
+   "concrete": [
+    "Cut 1 m of string: 100 cm.",
+    "Cut off 36 cm.",
+    "Cut off 22 cm.",
+    "Measure what is left with a ruler."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines that had two actions."
+ },
+ {
+  "fid": 4846,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Hundred grids did not match the bar steps."
+ },
+ {
+  "fid": 4853,
+  "set": {
+   "concrete": [
+    "Put 4 counters in a ten frame.",
+    "Count the empty squares.",
+    "Put 1 counter in a new ten frame.",
+    "Count the empty squares."
+   ],
+   "visual": [
+    "Draw 2 bars of 10 parts.",
+    "Shade 4 parts of the first bar.",
+    "Shade 1 part of the second bar.",
+    "Count the white parts in each bar."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cut 5 and 6 line lists to 4."
+ },
+ {
+  "fid": 4857,
+  "set": {
+   "concrete": [
+    "Put 5 counters in a ten frame.",
+    "Count the empty squares.",
+    "Put 9 counters in a new ten frame.",
+    "Count the empty squares."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 5
+    },
+    {
+     "k": "tenframe",
+     "count": 9
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "grid": 10,
+     "shaded": 5,
+     "show": "hidden"
+    },
+    {
+     "k": "decimalgrid",
+     "grid": 10,
+     "shaded": 9,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "answer"
+  ],
+  "why": "Cut a 5 line list, added the second setup and hid the grid reading."
+ },
+ {
+  "fid": 4859,
+  "set": {
+   "visual": [
+    "Shade each pair on a 10-column square in two colors.",
+    "Circle each pair that fills the square."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Plain US wording."
+ },
+ {
+  "fid": 4860,
+  "set": {
+   "visual": [
+    "Point to the circles: 1 whole, 0.2 and 0.2.",
+    "Shade 2 columns of a 10-column square.",
+    "Shade 2 more columns in another color.",
+    "Count the white columns."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line that had two actions."
+ },
+ {
+  "fid": 4865,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 9,
+     "rows": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 9,
+     "rows": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Slide grid is 9 by 3."
+ },
+ {
+  "fid": 4866,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 9,
+     "rows": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 9,
+     "rows": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Slide grid is 9 by 3."
+ },
+ {
+  "fid": 4869,
+  "set": {
+   "visual": [
+    "Point to the 3 blue squares.",
+    "Shade squares next to them, counting on from 3.",
+    "Stop at 8.",
+    "Count the squares you shaded."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Counting list spelled out the answer 5."
+ },
+ {
+  "fid": 4870,
+  "set": {
+   "visual": [
+    "Point to the 4 blue squares.",
+    "Shade squares next to them, counting on from 4.",
+    "Stop at 9.",
+    "Count the squares you shaded."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Counting list spelled out the answer 5."
+ },
+ {
+  "fid": 4872,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 16,
+     "rows": 4
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 16,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Slide grid is 16 by 4."
+ },
+ {
+  "fid": 4873,
+  "set": {
+   "concrete": [
+    "Put tiles on the 5 shaded squares.",
+    "Add the fewest tiles to make a square.",
+    "Count the tiles you added.",
+    "Count all the tiles."
+   ],
+   "visual": [
+    "Point to the 5 orange squares.",
+    "Shade the fewest squares to make a square.",
+    "Count the squares you shaded.",
+    "Count all the shaded squares."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "Steps named the 3 by 3 square and the corner squares."
+ },
+ {
+  "fid": 4874,
+  "set": {
+   "concrete": [
+    "Make the smallest square you can with tiles.",
+    "Make the next bigger square.",
+    "Make the next bigger square again.",
+    "Count the tiles in each square."
+   ],
+   "visual": [
+    "Draw a 1 by 1 square and a 2 by 2 square on the grid.",
+    "Draw the next bigger square.",
+    "Count the squares in each one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 8,
+     "rows": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 3
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Setup built the 3 by 3 answer and the slide grid is 8 by 3."
+ },
+ {
+  "fid": 4884,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "value": 800,
+     "max": 1000,
+     "step": 200,
+     "minor": 2,
+     "unit": "mL"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": [
+      0,
+      200,
+      400,
+      600,
+      800,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 800,
+       "show": "?",
+       "answer": 800
+      }
+     ],
+     "label": "mL"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Slide scale is numbered every 200."
+ },
+ {
+  "fid": 4888,
+  "set": {
+   "concrete": [
+    "Count out 20 counters for the 20 L.",
+    "Share them into 4 cups, one at a time.",
+    "Count the counters in 1 cup."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Plain wording."
+ },
+ {
+  "fid": 4901,
+  "set": {
+   "concrete": [
+    "Write how many meters make 1 km.",
+    "Put a counter on 650 on a printed meter number line.",
+    "Move it in 2 jumps: to 700 and to 1 km.",
+    "Add the 2 jumps."
+   ],
+   "visual": [
+    "Draw a bar for 1 km.",
+    "Write the meters in 1 km above the bar.",
+    "Write 650 in one part.",
+    "Find the other part."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Steps gave the 1,000 the slide asks for."
+ },
+ {
+  "fid": 4902,
+  "set": {
+   "visual": [
+    "Draw a bar for 1 whole.",
+    "Split it in half.",
+    "Split each half in half.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Step stated the 4 equal parts."
+ },
+ {
+  "fid": 4903,
+  "set": {
+   "concrete": [
+    "Put 4 fourth tiles in a row: 1 whole.",
+    "Put a counter on a tile for each blue part.",
+    "Count the tiles with a counter."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Step stated the numerator 3."
+ },
+ {
+  "fid": 4904,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 4,
+     "start": 0,
+     "end": 3,
+     "marks": 2,
+     "object": "pencil"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 4,
+     "den": 2,
+     "labels": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "marks": [
+      {
+       "at": 3,
+       "show": "?",
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Slide ruler runs 0 to 4."
+ },
+ {
+  "fid": 4905,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end.",
+    "Lay a 1 inch strip, folded in half, after that mark.",
+    "Count the halves the pencil covers."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 5,
+     "start": 0,
+     "end": "4 1/2",
+     "marks": 2,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Cut a 5 line list and matched the ruler length to the slide."
+ },
+ {
+  "fid": 4906,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end.",
+    "Lay a 1 inch strip, folded into 4 equal parts, after that mark.",
+    "Count the fourths the pencil covers."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 3,
+     "start": 0,
+     "end": "2 1/2",
+     "marks": 4,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Cut a 5 line list and matched the ruler length to the slide."
+ },
+ {
+  "fid": 4908,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the crayon on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end.",
+    "Lay a 1 inch strip, folded into 4 equal parts, after that mark.",
+    "Count the fourths the crayon covers."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 4,
+     "start": 0,
+     "end": "3 3/4",
+     "marks": 4,
+     "object": "crayon"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Cut a 5 line list and matched the ruler length to the slide."
+ },
+ {
+  "fid": 4909,
+  "set": {
+   "concrete": [
+    "Put a paper strip cut as long as the pencil on an inch ruler, end on 0.",
+    "Find the last inch mark before the other end.",
+    "Lay a 1 inch strip, folded into 4 equal parts, after that mark.",
+    "Count the fourths the pencil covers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cut a 5 line list to 4."
+ },
+ {
+  "fid": 4910,
+  "set": {
+   "concrete": [
+    "Cut a paper strip as long as the crayon.",
+    "Lay its end on 0 of an inch ruler.",
+    "Read the mark at the other end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 5,
+     "start": 1,
+     "end": "3 1/2",
+     "marks": 4,
+     "object": "crayon"
+    }
+   ],
+   "visual": [
+    "Point to where the crayon starts.",
+    "Point to where it ends.",
+    "Draw jumps from the start to the end.",
+    "Add the jumps."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 5,
+     "den": 4,
+     "labels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "marks": [
+      1,
+      {
+       "at": "3 1/2",
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Jumps spelled out 2 1/2 and the slide ruler runs 0 to 5 in fourths."
+ },
+ {
+  "fid": 4912,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 2,
+     "start": 0,
+     "end": "1 3/4",
+     "marks": 4,
+     "object": "crayon"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 2,
+     "start": 0,
+     "end": "1 3/4",
+     "marks": 4,
+     "object": "crayon"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Slide ruler runs 0 to 2."
+ },
+ {
+  "fid": 4914,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "in",
+     "length": 5,
+     "start": 0,
+     "end": "4 1/2",
+     "marks": 4,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Slide ruler runs 0 to 5 in fourths."
+ },
+ {
+  "fid": 4915,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Four towers built the answer 12; the slide runs to 15."
+ },
+ {
+  "fid": 4919,
+  "set": {
+   "visual": [
+    "Draw 5 circles of 3 dots.",
+    "Draw 1 more circle of 3 dots.",
+    "Count in 3s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line that had two actions."
+ },
+ {
+  "fid": 4923,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 21,
+     "to": 36,
+     "step": 3,
+     "labels": [
+      21,
+      24,
+      30,
+      36
+     ],
+     "marks": [
+      {
+       "at": 27,
+       "show": "?"
+      },
+      {
+       "at": 33,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Jumps wrote the hidden 27 and 33."
+ },
+ {
+  "fid": 4924,
+  "set": {
+   "concrete": [
+    "Take each number of counters.",
+    "Make groups of 3.",
+    "Circle each number with none left over."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Made the last line a plain action."
+ },
+ {
+  "fid": 4925,
+  "set": {
+   "concrete": [
+    "Take a printed array of 3 rows of 15.",
+    "Draw a line after 10 columns.",
+    "Count each part in 3s.",
+    "Add the 2 parts."
+   ],
+   "visual": [
+    "Point to the 2 parts, 10 and 5.",
+    "Draw 10 columns of 3 dots.",
+    "Draw 5 more columns of 3 dots after a line.",
+    "Count each part in 3s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 15,
+     "split": 10
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 15,
+     "split": 10
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Split after column 10 needs 15 columns, and lines had two actions."
+ },
+ {
+  "fid": 4926,
+  "set": {
+   "concrete": [
+    "Make 8 towers of 3 cubes.",
+    "Count the cubes in 3s.",
+    "Count a printed 3 by 12 array in 3s.",
+    "Count a printed 3 by 21 array in 3s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 12,
+     "split": 10
+    },
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 21,
+     "split": 20
+    }
+   ],
+   "visual": [
+    "Draw 3 rows of 20 dots.",
+    "Draw 1 more column of 3 dots after a line.",
+    "Count each part in 3s."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 21,
+     "split": 20
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Array splits did not work with 3 columns, and steps did not match the tools."
+ },
+ {
+  "fid": 4931,
+  "set": {
+   "concrete": [
+    "Build 42 with 4 ten counters and 2 one counters.",
+    "Count the ones 8 times in 2s: 16.",
+    "Count the tens 8 times in 4s: 32 tens is 320.",
+    "Compare 320 + 16 with 326."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last line had two actions."
+ },
+ {
+  "fid": 4942,
+  "set": {
+   "concrete": [
+    "Build 3 rows of 46 with place value counters: 4 tens and 6 ones in each row.",
+    "Count the ones: 18.",
+    "Count the tens: 12 tens = 120.",
+    "Compare 120 + 18 with 128."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines that had two actions."
+ },
+ {
+  "fid": 4943,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 34 with base 10 rods and cubes.",
+    "Exchange 10 of the 12 ones for 1 ten.",
+    "Exchange 10 tens for a flat.",
+    "Read the total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines that had two actions."
+ },
+ {
+  "fid": 4946,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 312 with place value counters.",
+    "Count the ones.",
+    "Count the tens.",
+    "Count the hundreds."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cut the list to 4 lines."
+ },
+ {
+  "fid": 4949,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 214 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 16 ones for 1 ten.",
+    "Count the tens.",
+    "Count the hundreds."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cut the list to 4 lines."
+ },
+ {
+  "fid": 4951,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 122 with base 10 flats, rods and cubes.",
+    "Count the ones.",
+    "Count the tens.",
+    "Count the hundreds."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cut a 5 line list to 4."
+ },
+ {
+  "fid": 4953,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 301 with base 10 flats and cubes.",
+    "Look at the tens: there are no rods.",
+    "Count all the flats and cubes.",
+    "Compare your total with 933."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line had two actions."
+ },
+ {
+  "fid": 4954,
+  "set": {
+   "concrete": [
+    "Make 5 rows of 245 with place value counters.",
+    "Exchange 20 of the 25 ones for 2 tens.",
+    "Exchange 20 of the 22 tens for 2 hundreds.",
+    "Exchange 10 hundreds for 1 thousand."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cut a 5 line list to 4."
+ },
+ {
+  "fid": 4955,
+  "set": {
+   "concrete": [
+    "Make 7 rows of 112 with base 10 flats, rods and cubes: 1 row for each grade.",
+    "Exchange 10 of the 14 ones for 1 ten.",
+    "Count the tens.",
+    "Count the hundreds."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cut the list to 4 lines."
+ },
+ {
+  "fid": 4962,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 6 counters.",
+    "Count the rows and the columns.",
+    "Turn the tray: 6 rows of 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line had two actions."
+ },
+ {
+  "fid": 4963,
+  "set": {
+   "concrete": [
+    "Lay 7 paper strips of 6 cm in a line for the blue ribbon.",
+    "Count the blue ribbon in 6s.",
+    "Lay 1 more strip of 6 cm for the red ribbon.",
+    "Count on 6 more."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines that had two actions."
+ },
+ {
+  "fid": 4973,
+  "set": {
+   "visual": [
+    "Draw 8 rows of 7 dots.",
+    "Draw a line after 5 dots in each row.",
+    "Find each part.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line had two actions."
+ },
+ {
+  "fid": 4975,
+  "set": {
+   "visual": [
+    "Draw 7 rows of 7 dots.",
+    "Draw a line after 5 dots in each row.",
+    "Find each part.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Line had two actions."
+ },
+ {
+  "fid": 4976,
+  "set": {
+   "visual": [
+    "Find the 7 column on a times table chart.",
+    "Go down the column to 21.",
+    "Read the row number.",
+    "Do the same for 56."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines that had two actions."
+ },
+ {
+  "fid": 4977,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 7 counters: 5 red and 2 blue in each row.",
+    "Count the red counters.",
+    "Count the blue counters.",
+    "Compare red plus blue with 22."
+   ],
+   "visual": [
+    "Draw 4 rows of 7 dots.",
+    "Draw a line after 5 dots in each row.",
+    "Find each part.",
+    "Compare the sum with 22."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Lines had two actions."
+ },
+ {
+  "fid": 4981,
+  "set": {
+   "visual": [
+    "Draw 9 rows of 7 dots.",
+    "Draw a line after 5 dots in each row.",
+    "Write a fact for each part.",
+    "Find the choice that matches."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines that had two actions."
+ },
+ {
+  "fid": 4988,
+  "set": {
+   "visual": [
+    "Draw rows of 9 dots until you have 90.",
+    "Count the rows."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Step stated the answer 10 rows."
+ },
+ {
+  "fid": 4994,
+  "set": {
+   "concrete": [
+    "Take a printed array: 5 rows of 9 dots.",
+    "Count all the dots.",
+    "Count the rows.",
+    "Count the dots in 1 row."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines that had two actions."
+ },
+ {
+  "fid": 4995,
+  "set": {
+   "concrete": [
+    "Take 7 cube sticks of 10.",
+    "Count the cubes in 10s.",
+    "Break 1 cube off each stick.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines that had two actions."
+ }
+]

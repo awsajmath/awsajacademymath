@@ -1,0 +1,1442 @@
+[
+ {
+  "fid": 5001,
+  "set": {
+   "concrete": [
+    "Put 14 cubes on 1 plate.",
+    "Count the cubes on the plate.",
+    "Put out 12 plates.",
+    "Find how many cubes go on each plate to make 0 in all."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines and empty plates built the missing 0."
+ },
+ {
+  "fid": 5002,
+  "set": {
+   "visual": [
+    "Say each calculation as groups: 39 groups of 1.",
+    "Draw a few of the groups for each one.",
+    "Find the product of each one.",
+    "Circle each one with a product of 0."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Pointing to each card with a 0 picked out the answer cards."
+ },
+ {
+  "fid": 5003,
+  "set": {
+   "concrete": [
+    "Put out 5 plates.",
+    "Find how many cubes on each plate make 0 in all.",
+    "Find how many cubes on each plate make 5 in all."
+   ],
+   "visual": [
+    "Draw 5 circles.",
+    "Find how many dots in each circle make 0 in all.",
+    "Find how many dots in each circle make 5 in all."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Plates with 0 cubes and then 1 cube on each built the answers b = 0 and b = 1."
+ },
+ {
+  "fid": 5004,
+  "set": {
+   "concrete": [
+    "Put out 1 plate with 8 cubes.",
+    "Count the cubes.",
+    "Compare with 9."
+   ],
+   "visual": [
+    "Draw 1 circle with 8 dots.",
+    "Count the dots.",
+    "Compare with 9."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": 8,
+     "total": "?",
+     "answer": 8
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "wording"
+  ],
+  "why": "Visual showed 8 + 1 = 9 on a number line, the hidden reason that Eva added."
+ },
+ {
+  "fid": 5012,
+  "set": {
+   "concrete": [
+    "Take 4 ten rods.",
+    "Count them in 10s.",
+    "Take 6 rods, then 9 rods.",
+    "Count each group in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Each concrete line had two actions."
+ },
+ {
+  "fid": 5021,
+  "set": {
+   "concrete": [
+    "Make Eva's 60 m with 6 rods.",
+    "Make Ben's distance: 1 flat for each of Eva's rods.",
+    "Exchange 1 of Ben's flats for 10 rods.",
+    "Take 6 rods away from Ben's set."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was not an action, and rods cannot be taken from flats without an exchange."
+ },
+ {
+  "fid": 5027,
+  "set": {
+   "visual": [
+    "Draw a number line 3,400 to 3,800.",
+    "Mark 3,450 and 3,750.",
+    "Mark each number × 100 on the line."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Mark each answer was unclear."
+ },
+ {
+  "fid": 5028,
+  "set": {
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write 27 in it.",
+    "Draw arrows 2 columns to the left.",
+    "Write the new number in the chart."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Writing 0 in the tens and ones gave 2 digits of the answer."
+ },
+ {
+  "fid": 5029,
+  "set": {
+   "concrete": [
+    "Build 60 and 600 with place value counters.",
+    "Slide the 60 counters 2 columns left.",
+    "Slide the 600 counters 1 column left.",
+    "Compare the two numbers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 5031,
+  "set": {
+   "concrete": [
+    "Put out 8 hundred flats: 1 for each box.",
+    "Count them in 100s."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "First line had two sentences."
+ },
+ {
+  "fid": 5032,
+  "set": {
+   "concrete": [
+    "Build 36 twice with place value counters.",
+    "Slide the first set 2 columns left: 36 × 100.",
+    "Slide the second set 2 columns left: 100 × 36.",
+    "Compare the two numbers."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 5038,
+  "set": {
+   "visual": [
+    "Point to one 2 by 5 array.",
+    "Count its dots.",
+    "Point to the 2 arrays.",
+    "Count all the dots."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Counting in 10s told students each array is 10, an asked answer."
+ },
+ {
+  "fid": 5040,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 5 cubes for 1 bookcase.",
+    "Swap each 10 cubes for a ten rod.",
+    "Make 3 bookcases with rods.",
+    "Count all the rods in 10s."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last line had two actions."
+ },
+ {
+  "fid": 5043,
+  "set": {
+   "concrete": [
+    "Make 2 rows of 5 cubes.",
+    "Count the cubes.",
+    "Make 7 sets the same.",
+    "Count all the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 5,
+     "showTotal": true
+    }
+   ],
+   "visual": [
+    "Draw a 2 by 5 array.",
+    "Count the dots.",
+    "Draw a bar with 7 equal parts.",
+    "Write the array total in each part."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 5,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Swapping for 1 ten rod and bars of 10 gave the asked 2 × 5 = 10; the tools loaded 10 too."
+ },
+ {
+  "fid": 5044,
+  "set": {
+   "concrete": [
+    "Lay out a printed array of 7 rows of 8 dots.",
+    "Lay a pencil down the middle.",
+    "Count the columns on each side.",
+    "Compare with 7 × 4 × 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last line was a statement, not an action."
+ },
+ {
+  "fid": 5052,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": [
+      0,
+      500,
+      1000
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool labeled every 100, but the slide labels only 0, 500 and 1,000."
+ },
+ {
+  "fid": 5055,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 500,
+     "to": 1000,
+     "step": 100,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 600,
+       "show": "?"
+      },
+      {
+       "at": 900,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool had no 1,000 label and no arrows, unlike the slide."
+ },
+ {
+  "fid": 5060,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 250,
+     "labels": [
+      0,
+      500,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 250,
+       "show": "?",
+       "answer": 250
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool had no B mark, which the slide shows."
+ },
+ {
+  "fid": 5061,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 200,
+     "step": 20,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed 20 gaps; the slide line has 10."
+ },
+ {
+  "fid": 5063,
+  "set": {
+   "concrete": [
+    "Write 0 and 1,000 on the ends of a paper strip.",
+    "Fold it in half: 500.",
+    "Fold it in half again.",
+    "Find the fold each arrow is near."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 500,
+     "labels": [
+      0,
+      500,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 250,
+       "show": "?"
+      },
+      {
+       "at": 900,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 500,
+     "labels": [
+      0,
+      500,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 250,
+       "show": "?"
+      },
+      {
+       "at": 900,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete list was 5 lines; tools added 250 and 750 marks the slide does not show."
+ },
+ {
+  "fid": 5065,
+  "set": {
+   "concrete": [
+    "Label a paper strip 0 and 1,000.",
+    "Fold it in half.",
+    "Write the number at the fold."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a statement, not an action."
+ },
+ {
+  "fid": 5068,
+  "set": {
+   "concrete": [
+    "Count the gaps on your desk number line, 0 to 10,000: 10.",
+    "Share 10,000 into the 10 gaps.",
+    "Jump a counter from 0, 1 gap at a time.",
+    "Stop at each arrow."
+   ],
+   "visual": [
+    "Draw jump arcs over the 10 gaps.",
+    "Write 1,000 on each jump.",
+    "Count on to each arrow."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a sum, not an action, and the last line was unclear."
+ },
+ {
+  "fid": 5069,
+  "set": {
+   "concrete": [
+    "Label a paper strip 3,000 and 4,000.",
+    "Fold it in half.",
+    "Write the number at the fold."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a statement, not an action."
+ },
+ {
+  "fid": 5072,
+  "set": {
+   "concrete": [
+    "Count the gaps on your desk number line, 0 to 5,000: 5.",
+    "Share 5,000 into the 5 gaps.",
+    "Jump a counter from 0, 1 gap at a time.",
+    "Stop at the arrow."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a sum, not an action."
+ },
+ {
+  "fid": 5076,
+  "set": {
+   "concrete": [
+    "Count the gaps on your desk number line, 5,000 to 10,000: 5.",
+    "Share 5,000 into the 5 gaps.",
+    "Jump a counter from 5,000, 1 gap at a time.",
+    "Say each number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a sum, not an action."
+ },
+ {
+  "fid": 5078,
+  "set": {
+   "concrete": [
+    "Count the gaps on your desk number line, 2,000 to 3,000: 5.",
+    "Share 1,000 into the 5 gaps.",
+    "Jump a counter from 2,000, 1 gap at a time.",
+    "Say each number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line was a sum, not an action."
+ },
+ {
+  "fid": 5079,
+  "set": {
+   "concrete": [
+    "Put 2 counters on 2,400 on your desk number line.",
+    "Jump one counter back.",
+    "Jump the other counter forward the same amount.",
+    "Say the 2 numbers they land on."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had two actions."
+ },
+ {
+  "fid": 5083,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half 2 times.",
+    "Open it.",
+    "Count the parts between the folds.",
+    "Write the fraction each part shows."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "fid": 5091,
+  "set": {
+   "visual": [
+    "Count the intervals from 3 to 4: 3.",
+    "Count on in thirds from 3 to 3 and 1 third.",
+    "Count on in thirds from 4 to 4 and 2 thirds.",
+    "Draw an arrow at each of those marks."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was 5 lines."
+ },
+ {
+  "fid": 5092,
+  "set": {
+   "visual": [
+    "Count the intervals from 7 to 8: 4.",
+    "Start at 7.",
+    "Draw 2 jumps.",
+    "Find the letter at that mark."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list was 5 lines."
+ },
+ {
+  "fid": 5093,
+  "set": {
+   "visual": [
+    "Point to the line from 4 to 5.",
+    "Split it in half 3 times to make eighths.",
+    "Mark 7 of 8 parts.",
+    "Do the same between 4 and 5 on the second line."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A line had three actions."
+ },
+ {
+  "fid": 5095,
+  "set": {
+   "concrete": [
+    "Share 12 counters into 3 cups, 1 at a time.",
+    "Count the counters in 1 cup.",
+    "Pick the number sentence that matches the cups."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete ended on the count 4 and never picked the number sentence asked for."
+ },
+ {
+  "fid": 5110,
+  "set": {
+   "visual": [
+    "Write both in an O t h chart.",
+    "Circle the hundredths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual named a chart the slide does not show."
+ },
+ {
+  "fid": 5113,
+  "set": {
+   "concrete": [
+    "Put counters on 3.2, 3.8 and 3.9 on your desk number line, 3 to 4.",
+    "Read the counters from left to right.",
+    "Compare the order of the counters with the order on the slide."
+   ],
+   "visual": [
+    "Draw a number line from 3 to 4 in tenths.",
+    "Mark 3.2, 3.8 and 3.9.",
+    "Compare the order on the line with the order on the slide."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual named a line the slide does not show and two lines were statements."
+ },
+ {
+  "fid": 5115,
+  "set": {
+   "concrete": [
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Put the numbers in order, smallest first.",
+    "Find the list that matches."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 5116,
+  "set": {
+   "visual": [
+    "Draw a number line from 1 to 2.2.",
+    "Mark 1.5 and 2.",
+    "Circle the numbers between them."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual named a line the slide does not show."
+ },
+ {
+  "fid": 5117,
+  "set": {
+   "concrete": [
+    "Build each time with place value counters: tens, ones, tenths, hundredths.",
+    "Sort by the tenths, then the hundredths.",
+    "Put the times in order, smallest first.",
+    "Write the names in that order."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 5120,
+  "set": {
+   "concrete": [
+    "Build each number with place value counters: ones, tenths, hundredths.",
+    "Sort by the ones, then the tenths, then the hundredths.",
+    "Put the numbers in order, greatest first.",
+    "Check the list on the slide."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 5121,
+  "set": {
+   "visual": [
+    "Draw a number line from 1.2 to 1.5 in hundredths.",
+    "Mark 1.25 and 1.4.",
+    "Write a number for one mark between them."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual named a line the slide does not show."
+ },
+ {
+  "fid": 5122,
+  "set": {
+   "concrete": [
+    "Build 2,540 and 2,600 with place value counters.",
+    "Compare the thousands.",
+    "Compare the hundreds."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last line was a statement, not an action."
+ },
+ {
+  "fid": 5123,
+  "set": {
+   "concrete": [
+    "Build 178 and 175 with base 10 blocks.",
+    "Compare the hundreds, then the tens.",
+    "Compare the ones."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last line was a statement, not an action."
+ },
+ {
+  "fid": 5124,
+  "set": {
+   "concrete": [
+    "Build 625, 1,400 and 4,000 with place value counters.",
+    "Count the thousands in each.",
+    "Find the number with the fewest thousands."
+   ],
+   "visual": [
+    "Draw a number line 0 to 5,000.",
+    "Mark the 3 numbers.",
+    "Find the number farthest left."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Concrete stated 0 thousands for the answer and a visual line was a statement."
+ },
+ {
+  "fid": 5127,
+  "set": {
+   "concrete": [
+    "Build A, B and C with place value counters.",
+    "Count the thousand counters in each.",
+    "Put A, B and C in order, smallest first."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete ended on a statement of the counts."
+ },
+ {
+  "fid": 5129,
+  "set": {
+   "visual": [
+    "Write the 3 numbers lined up.",
+    "Circle the hundreds digit of the middle number.",
+    "Find the digits that keep the first number smaller.",
+    "Find the digits that keep the last number greater."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Visual lines were statements that gave the digit limits for the boxes."
+ },
+ {
+  "fid": 5133,
+  "set": {
+   "visual": [
+    "Write the numbers lined up.",
+    "Compare the hundreds.",
+    "Cross out the number with the most hundreds.",
+    "Compare the tens of the rest."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A visual line had two sentences."
+ },
+ {
+  "fid": 5136,
+  "set": {
+   "concrete": [
+    "Put digit cards 2, 0, 6, 9 on a Th H T O chart.",
+    "Try 0 in the thousands.",
+    "Put the smallest digit that is not 0 in the thousands.",
+    "Put the other cards in order, smallest first."
+   ],
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write the smallest digit that is not 0 in the thousands."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "A line gave the hidden reason that 0 cannot go first, and the visual named a chart not on the slide."
+ },
+ {
+  "fid": 5139,
+  "set": {
+   "visual": [
+    "Count all the parts for the denominator.",
+    "Count the shaded parts for the numerator.",
+    "Write the fraction."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Each visual line had two sentences."
+ },
+ {
+  "fid": 5140,
+  "set": {
+   "concrete": [
+    "Lay out fraction strips to match the picture.",
+    "Count the whole strips.",
+    "Count the parts that make 1 whole.",
+    "Count the parts left over."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Sixth strips named the denominator of the answer."
+ },
+ {
+  "fid": 5141,
+  "set": {
+   "concrete": [
+    "Build 3 and 1 half with fraction strips.",
+    "Take away the 3 wholes.",
+    "Build 1 and 7 ninths with fraction strips.",
+    "Take away the 7 ninths."
+   ],
+   "visual": [
+    "Draw 3 full bars and a half bar.",
+    "Cross out the 3 full bars.",
+    "Draw 1 full bar and 7 ninths of a bar.",
+    "Cross out the 7 ninths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both lists were 6 lines."
+ },
+ {
+  "fid": 5142,
+  "set": {
+   "concrete": [
+    "Build 7 and 1 fifth with fraction strips.",
+    "Take away the 1 fifth.",
+    "Build 8 and 2 ninths with fraction strips.",
+    "Take away the 8 wholes."
+   ],
+   "visual": [
+    "Draw 7 full bars and 1 fifth of a bar.",
+    "Cross out the 1 fifth.",
+    "Draw 8 full bars and 2 ninths of a bar.",
+    "Cross out the 8 full bars."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both lists were 6 lines."
+ },
+ {
+  "fid": 5146,
+  "set": {
+   "concrete": [
+    "Build 4 and 3 fourths with fraction strips.",
+    "Take away 3 wholes.",
+    "Build 5 and 1 third with fraction strips.",
+    "Take away 2 wholes."
+   ],
+   "visual": [
+    "Draw each mixed number as full bars and a part bar.",
+    "Cross out the wholes that are given.",
+    "Write the wholes and the fraction that are left."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete list was 6 lines and the visual named bars the slide does not show."
+ },
+ {
+  "fid": 5150,
+  "set": {
+   "visual": [
+    "Draw an O t h chart.",
+    "Write 1, 0.1, 0.01 over the columns.",
+    "Read the name of the column under 0.01."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual named a chart the slide does not show."
+ },
+ {
+  "fid": 5151,
+  "set": {
+   "concrete": [
+    "Shade 6 small squares on a hundred square.",
+    "Count the small squares in the whole square.",
+    "Say what the 6 squares are worth."
+   ],
+   "visual": [
+    "Write 0.06 in an O t h chart.",
+    "Find the column the 6 is in.",
+    "Read the name of that column."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "Each small square is 1 hundredth stated the answer; the visual named a chart not on the slide."
+ },
+ {
+  "fid": 5153,
+  "set": {
+   "concrete": [
+    "Copy the counters into an O t h chart.",
+    "Count the counters in each column.",
+    "Write a digit under each column.",
+    "Compare your number with Tiny's."
+   ],
+   "visual": [
+    "Point to the counters in each column.",
+    "Count them.",
+    "Read: ones, point, tenths, hundredths.",
+    "Compare with Tiny's number."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Steps gave 3 ones, 0 tenths, 4 hundredths and the zero rule, the hidden answer."
+ },
+ {
+  "fid": 5155,
+  "set": {
+   "concrete": [
+    "Copy the counters into an O t h chart.",
+    "Count the counters in each column.",
+    "Write a digit under each column.",
+    "Put the point after the ones."
+   ],
+   "visual": [
+    "Point to the counters in each column.",
+    "Count them.",
+    "Read: ones, point, tenths, hundredths."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Steps said 1 one, 4 tenths, 2 hundredths, the answer digit by digit."
+ },
+ {
+  "fid": 5156,
+  "set": {
+   "concrete": [
+    "Put 2 ones counters and 4 hundredths counters in an O t h chart.",
+    "Count the counters in each column.",
+    "Write a digit under each column.",
+    "Put the point after the ones."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Concrete said 0 tenths, the missing zero asked for."
+ },
+ {
+  "fid": 5159,
+  "set": {
+   "concrete": [
+    "Copy the counters into an O t h chart.",
+    "Count the counters in each column.",
+    "Write a digit under each column.",
+    "Put the point after the ones."
+   ],
+   "visual": [
+    "Point to the counters in each column.",
+    "Count them.",
+    "Read: ones, point, tenths, hundredths."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Steps said 0 ones, 5 tenths, 3 hundredths, the answer digit by digit."
+ },
+ {
+  "fid": 5163,
+  "set": {
+   "concrete": [
+    "Put counters in an O t h chart: 3 ones, 0 tenths, 4 hundredths.",
+    "Write the count under each column.",
+    "Write the point after the ones."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "A line had two sentences."
+ },
+ {
+  "fid": 5168,
+  "set": {
+   "concrete": [
+    "Build 283 with base 10 blocks.",
+    "Put the flats, the rods and the cubes in 3 groups.",
+    "Write the value of each group."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Listing the flats, rods and cubes spelled out the partition asked for."
+ },
+ {
+  "fid": 5169,
+  "set": {
+   "concrete": [
+    "Build 364 with base 10 blocks.",
+    "Put the flats, the rods and the cubes in 3 groups.",
+    "Write the value of each group."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Listing the flats, rods and cubes spelled out the partition asked for."
+ },
+ {
+  "fid": 5170,
+  "set": {
+   "concrete": [
+    "Build 452 with base 10 blocks.",
+    "Put the flats, the rods and the cubes in 3 groups.",
+    "Write the value of each group."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Listing the flats, rods and cubes spelled out the partition asked for."
+ },
+ {
+  "fid": 5171,
+  "set": {
+   "concrete": [
+    "Build 173 with base 10 blocks.",
+    "Put the flats, the rods and the cubes in 3 groups.",
+    "Write the value of each group."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Listing the flats, rods and cubes spelled out the partition asked for."
+ },
+ {
+  "fid": 5173,
+  "set": {
+   "concrete": [
+    "Build 250 and 405 with base 10 blocks.",
+    "Take 200 away from 250.",
+    "Take 400 away from 405.",
+    "Count what is left each time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 6 lines."
+ },
+ {
+  "fid": 5175,
+  "set": {
+   "concrete": [
+    "Copy the counters the slide shows.",
+    "Sort them into 3 piles: 100s, 10s, 1s.",
+    "Count each pile.",
+    "Write the number."
+   ],
+   "visual": [
+    "Point to the counters on the slide.",
+    "Count the 100s, the 10s and the 1s.",
+    "Write the value of each group."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "Concrete said 2 hundreds, 1 ten, 6 ones, the answer digit by digit; the visual named piles."
+ },
+ {
+  "fid": 5176,
+  "set": {
+   "concrete": [
+    "Build 328 with base 10 blocks.",
+    "Take away the parts you see: 20 and 8.",
+    "Count the blocks left.",
+    "Do the same for 249 and 804."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list was 5 lines."
+ },
+ {
+  "fid": 5177,
+  "set": {
+   "concrete": [
+    "Copy the counters the slide shows.",
+    "Put them on a place value chart.",
+    "Count the counters in each column.",
+    "Put a digit card in each column."
+   ],
+   "visual": [
+    "Point to the dots in each column.",
+    "Count the dots in each column.",
+    "Write a digit for each column.",
+    "Write the value of each digit."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Steps gave 5 hundreds, 7 ones and the 0 in the tens, the hidden answer."
+ },
+ {
+  "fid": 5179,
+  "set": {
+   "concrete": [
+    "Put the 3 cards on a place value chart.",
+    "Find a card for the hundreds that makes a number greater than 500.",
+    "Build it with base 10.",
+    "Partition it."
+   ],
+   "visual": [
+    "Write your number in an H T O chart.",
+    "Write each digit's value."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "A line gave the hundreds digits that work; the visual named a chart not on the slide."
+ },
+ {
+  "fid": 5180,
+  "set": {
+   "visual": [
+    "Draw an H T O chart.",
+    "Write each part's digit under its place.",
+    "Write the number with a digit in every place."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Write 0 in an empty place gave answer digits."
+ },
+ {
+  "fid": 5181,
+  "set": {
+   "visual": [
+    "Draw an H T O chart.",
+    "Write 342 in it.",
+    "Write the value under each column."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual named a chart not on the slide, missed 342 and ended on a statement."
+ },
+ {
+  "fid": 5182,
+  "set": {
+   "concrete": [
+    "Build 2,401 with place value counters on a chart mat.",
+    "Find the column with the 2 counters.",
+    "Exchange those counters for 1 card with their value."
+   ],
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write 2,401 in it.",
+    "Write the value under the 2."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "Concrete said 2 thousands, the answer; the visual named a chart not on the slide."
+ },
+ {
+  "fid": 5183,
+  "set": {
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write each digit under its column.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual named a chart the slide does not show."
+ },
+ {
+  "fid": 5184,
+  "set": {
+   "concrete": [
+    "Build 2,156 with place value counters on a chart mat.",
+    "Count the counters in each column.",
+    "Exchange each column's counters for 1 card with its value."
+   ],
+   "visual": [
+    "Point to the blocks in each column on the slide.",
+    "Count the blocks in each column.",
+    "Write the value under each column."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Steps said 1 hundred, 5 tens, 6 ones, the answer."
+ },
+ {
+  "fid": 5185,
+  "set": {
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write 2,348 in it.",
+    "Read the digit in each column."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual named a chart not on the slide and ended on a statement."
+ },
+ {
+  "fid": 5186,
+  "set": {
+   "concrete": [
+    "Build 6,054 with place value counters on a chart mat.",
+    "Count the counters in each column.",
+    "Exchange each column's counters for 1 card with its value."
+   ],
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write 6,054 in it.",
+    "Write the value under each column."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "Concrete said 6 thousands, 0 hundreds, 5 tens, 4 ones, the answer; the visual named a chart not on the slide."
+ },
+ {
+  "fid": 5187,
+  "set": {
+   "concrete": [
+    "Build 8,294 with place value counters on a chart mat.",
+    "Count the counters in each column.",
+    "Exchange each column's counters for 1 card with its value."
+   ],
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write 8,294 in it.",
+    "Write the value under each column."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "Concrete gave each column's count, the answer; the visual named a chart not on the slide."
+ },
+ {
+  "fid": 5188,
+  "set": {
+   "concrete": [
+    "Build 3,421 with place value counters on a chart mat.",
+    "Count the counters in each column.",
+    "Exchange each column's counters for 1 card with its value."
+   ],
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write 3,421 in it.",
+    "Write the value under each column."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "Concrete gave each column's count, the answer; the visual named a chart not on the slide."
+ },
+ {
+  "fid": 5189,
+  "set": {
+   "concrete": [
+    "Build 7,039 with place value counters on a chart mat.",
+    "Count the counters in each column.",
+    "Exchange each column's counters for 1 card with its value."
+   ],
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write 7,039 in it.",
+    "Write the value under each column."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "picture"
+  ],
+  "why": "Concrete gave each column's count and the empty column rule, the answer."
+ },
+ {
+  "fid": 5192,
+  "set": {
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write each part in its column.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual named columns but the slide shows no chart."
+ },
+ {
+  "fid": 5195,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle into 2 equal parts.",
+    "Check that the parts lie exactly on top of each other.",
+    "Open it.",
+    "Color 1 part: 1 half."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Parts cannot be laid on top of each other once the paper is open."
+ },
+ {
+  "fid": 5196,
+  "set": {
+   "concrete": [
+    "Fold a paper circle into 4 equal parts.",
+    "Check that the parts lie exactly on top of each other.",
+    "Open it.",
+    "Color 1 part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Parts cannot be laid on top of each other once the paper is open."
+ },
+ {
+  "fid": 5197,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 6 equal parts.",
+    "Check that the parts lie exactly on top of each other.",
+    "Open it.",
+    "Color 1 part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Parts cannot be laid on top of each other once the paper is open."
+ },
+ {
+  "fid": 5198,
+  "set": {
+   "concrete": [
+    "Fold a paper circle into 8 equal parts.",
+    "Check that the parts lie exactly on top of each other.",
+    "Open it.",
+    "Color 1 part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Parts cannot be laid on top of each other once the paper is open."
+ }
+]

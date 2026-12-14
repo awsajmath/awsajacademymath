@@ -1,0 +1,10 @@
+Chunk 25 (g3 lessons: multiply by 1 and 0 through partition shapes into equal areas)
+Items checked: 200
+Items changed: 82
+Count of each kind (an item can have more than one):
+  answer: 30
+  tool: 7
+  math: 0
+  picture: 19
+  steps: 41
+  wording: 5

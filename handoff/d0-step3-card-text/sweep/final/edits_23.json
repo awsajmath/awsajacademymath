@@ -1,0 +1,1557 @@
+[
+ {
+  "fid": 4601,
+  "set": {
+   "concrete": [
+    "Round each price to the nearest riyal.",
+    "Take play bills for each rounded price.",
+    "Count all the bills.",
+    "Compare the total with QR 12."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [],
+     "grade": 3
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The steps and both tools gave the rounded prices QR 6, 2 and 4, and 6 is the answer box."
+ },
+ {
+  "fid": 4608,
+  "set": {
+   "concrete": [
+    "Lay 2 QR 10 bills: QR 20.",
+    "Exchange 1 QR 10 bill for 10 QR 1 bills.",
+    "Take away QR 9, the bag price rounded to the nearest riyal.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete step list was 5 lines."
+ },
+ {
+  "fid": 4619,
+  "set": {
+   "concrete": [
+    "Share 35 cubes into 5 equal sticks.",
+    "Count the cubes in 1 stick.",
+    "Make 8 groups of 4 counters.",
+    "Count them all."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete step list was 5 lines."
+ },
+ {
+  "fid": 4621,
+  "set": {
+   "concrete": [
+    "Take 6 counters.",
+    "Make every array with none left over.",
+    "Do the same with 7 counters.",
+    "Count the factor pairs for each number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 6,
+     "color": "red"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete step list was 5 lines and the tool loaded 7 counters when the steps start with 6."
+ },
+ {
+  "fid": 4627,
+  "set": {
+   "concrete": [
+    "Build 4,523 two times with place value counters.",
+    "Add a thousand counter to the first one.",
+    "Take a thousand counter from the second one.",
+    "Read each new number."
+   ],
+   "visual": [
+    "Draw 4,523 on a place value chart with dots.",
+    "Draw it again on a second chart.",
+    "Draw 1 more thousand dot on the first chart.",
+    "Cross out 1 thousand dot on the second chart."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list was 6 lines, and one drawn chart cannot show both 1,000 more and 1,000 less."
+ },
+ {
+  "fid": 4628,
+  "set": {
+   "visual": [
+    "Count the hundreds counters on the slide: 9.",
+    "Draw 1 more hundred.",
+    "Circle the 10 hundreds.",
+    "Write the new number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual step list was 5 lines."
+ },
+ {
+  "fid": 4629,
+  "set": {
+   "concrete": [
+    "Build 5,813 and 9,101 with place value counters.",
+    "Take 1 ten counter from 5,813.",
+    "Take 1 hundred counter from 9,101.",
+    "Read each new number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete step list was 6 lines."
+ },
+ {
+  "fid": 4631,
+  "set": {
+   "visual": [
+    "Count the hundreds counters on the slide: 9.",
+    "Draw 1 more hundred.",
+    "Circle the 10 hundreds.",
+    "Write the new number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual step list was 5 lines."
+ },
+ {
+  "fid": 4637,
+  "set": {
+   "concrete": [
+    "Make a rectangle with 2 long and 2 short straws.",
+    "Label the top straw 8 cm.",
+    "Lay the top straw on the bottom.",
+    "Compare the lengths."
+   ],
+   "concrete_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Cutting 2 straws 8 cm long told the bottom side, and the ruler was not in the steps."
+ },
+ {
+  "fid": 4647,
+  "set": {
+   "concrete": [
+    "Lay a 13 cm strip for the whole side.",
+    "Lay a 9 cm strip under it, lined up at one end.",
+    "Measure the gap with a ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 9,
+     "end": 13,
+     "object": "ribbon"
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The line It is the missing part gave the word answer, and the bar model labels the gap as a part."
+ },
+ {
+  "fid": 4652,
+  "set": {
+   "concrete": [
+    "Make a tower of 6 cubes and a tower of 8 cubes.",
+    "Add 5 cubes to each tower.",
+    "Count the cubes in each tower."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      6,
+      8
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete list was 6 lines; the tool now loads the two inputs 6 and 8."
+ },
+ {
+  "fid": 4656,
+  "set": {
+   "concrete": [
+    "Make a tower of 13 cubes and a tower of 20 cubes.",
+    "Take 6 cubes off each tower.",
+    "Count the cubes left in each tower.",
+    "Check: add 6 back to each one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      13,
+      20
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The concrete list was 7 lines; the tool now loads both outputs 13 and 20."
+ },
+ {
+  "fid": 4660,
+  "set": {
+   "concrete": [
+    "Build 1 rod, then 2 rods, then 3 rods.",
+    "Count the cubes each time.",
+    "Build 4 rods.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete step list was 6 lines."
+ },
+ {
+  "fid": 4664,
+  "set": {
+   "visual": [
+    "Point to the empty part circle.",
+    "Draw 3,472 on a place value chart.",
+    "Move 1 ten into the ones: 12 ones.",
+    "Count the tens left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual step list was 5 lines."
+ },
+ {
+  "fid": 4665,
+  "set": {
+   "visual": [
+    "Draw 5,263 on a place value chart.",
+    "Move 1 hundred into the tens.",
+    "Move 1 ten into the ones.",
+    "Count the tens."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual step list was 5 lines and did not say which exchanges to draw."
+ },
+ {
+  "fid": 4666,
+  "set": {
+   "visual": [
+    "Draw 4,136 on a place value chart.",
+    "Cross out 1 thousand.",
+    "Draw 10 more hundreds.",
+    "Count the hundreds."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One visual line had two actions."
+ },
+ {
+  "fid": 4673,
+  "set": {
+   "visual": [
+    "Draw counters for 5,000 + 1,400 + 20 + 9 on a place value chart.",
+    "Cross out 10 hundreds.",
+    "Draw 1 more thousand.",
+    "Read the total."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One visual line had two actions."
+ },
+ {
+  "fid": 4674,
+  "set": {
+   "concrete": [
+    "Build 68 with rods and cubes.",
+    "Take away the 6 rods: 60.",
+    "Count the cubes left."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Build 68 with 6 rods and 8 cubes stated the answer 8."
+ },
+ {
+  "fid": 4675,
+  "set": {
+   "concrete": [
+    "Build 0.73 with tenth and hundredth counters.",
+    "Count the tenth counters."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Building 0.73 with 7 tenth counters stated the answer to how many tenths."
+ },
+ {
+  "fid": 4676,
+  "set": {
+   "visual": [
+    "Shade 7 columns and 3 more squares on a hundred square.",
+    "Count the 7 shaded columns in 10s.",
+    "Count on the 3 more squares.",
+    "Write the number of hundredths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The visual counted shaded columns that the slide does not show."
+ },
+ {
+  "fid": 4677,
+  "set": {
+   "concrete": [
+    "Build 0.85 with 8 tenth counters and 5 hundredth counters.",
+    "Move the counters into 2 groups to match the circles.",
+    "Count each group.",
+    "Write each group as a decimal."
+   ],
+   "visual": [
+    "Shade 85 squares of a hundred square.",
+    "Circle the squares for the first circle on the slide.",
+    "Count the squares in each part.",
+    "Write each part as a decimal."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists were 5 lines."
+ },
+ {
+  "fid": 4679,
+  "set": {
+   "concrete": [
+    "Build 1.53 and 2.78 with place value counters.",
+    "Take away 1.1 and 0.03 from 1.53.",
+    "Take away 1 and 0.08 from 2.78.",
+    "Count what is left each time."
+   ],
+   "visual": [
+    "Draw 1.53 and 2.78 as dots in O t h charts.",
+    "Cross out the dots for 1.1 and 0.03 in 1.53.",
+    "Cross out the dots for 1 and 0.08 in 2.78.",
+    "Count the dots left in each chart."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists were 6 lines."
+ },
+ {
+  "fid": 4682,
+  "set": {
+   "concrete": [
+    "Build 0.85 with place value counters.",
+    "Move the counters into 2 groups to match the circles.",
+    "Count each group.",
+    "Write each group as a decimal."
+   ],
+   "visual": [
+    "Shade 85 squares of a hundred square.",
+    "Circle the squares for the first circle on the slide.",
+    "Count the squares in each part.",
+    "Write each part as a decimal."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists were 5 lines."
+ },
+ {
+  "fid": 4684,
+  "set": {
+   "concrete": [
+    "Build 0.25 and 0.73 with place value counters.",
+    "Take away 1 tenth from 0.25.",
+    "Take away 5 tenths from 0.73.",
+    "Count what is left each time."
+   ],
+   "visual": [
+    "Shade 25 squares on one hundred square and 73 on another.",
+    "Circle 10 of the 25 squares.",
+    "Circle 50 of the 73 squares.",
+    "Count the squares not circled on each."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists were 6 lines."
+ },
+ {
+  "fid": 4685,
+  "set": {
+   "concrete": [
+    "Build 0.86 and 0.95 with place value counters.",
+    "Take away 0.16 from 0.86.",
+    "Take away 0.7 from 0.95.",
+    "Count what is left each time."
+   ],
+   "visual": [
+    "Shade 86 squares on one hundred square and 95 on another.",
+    "Circle 16 of the 86 squares.",
+    "Circle 70 of the 95 squares.",
+    "Count the squares not circled on each."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Both step lists were 6 lines."
+ },
+ {
+  "fid": 4686,
+  "set": {
+   "concrete": [
+    "Build 0.4, 0.01 and 0.07 with place value counters.",
+    "Read the number they make.",
+    "Build 0.57 next to them.",
+    "Compare the tenths."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counting all the counters gives 12, not the value 0.48."
+ },
+ {
+  "fid": 4687,
+  "set": {
+   "concrete": [
+    "Take the printed strip that matches the bar.",
+    "Touch and count each part."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The fifths strip named the answer, 5 parts."
+ },
+ {
+  "fid": 4688,
+  "set": {
+   "concrete": [
+    "Fold a strip to match the bar.",
+    "Color the part that is blue on the slide.",
+    "Count all the parts.",
+    "Count the colored part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "third"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the bar with a blue part.",
+    "Count all the parts.",
+    "Write the fraction: blue parts over all parts."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Folding into 3 and coloring 1 built the answer 1/3, and the creased strip labeled each part 1/3."
+ },
+ {
+  "fid": 4691,
+  "set": {
+   "concrete": [
+    "Lay a paper strip along the line from 0 to 1.",
+    "Mark each tick mark on the strip.",
+    "Jump a counter along each part from 0 to 1.",
+    "Count the jumps."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "half",
+      "third"
+     ],
+     "line": true
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "A strip folded into 6 equal parts stated the answer 6, and the creased strip labeled the sixths."
+ },
+ {
+  "fid": 4692,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "third"
+     ],
+     "line": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The creased strip on the line already showed the 2 marks the student must draw."
+ },
+ {
+  "fid": 4693,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "half",
+      "third"
+     ],
+     "line": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The creased strip on the line labeled 5/6, the point A the student must find."
+ },
+ {
+  "fid": 4694,
+  "set": {
+   "concrete": [
+    "Lay a strip of 7 equal parts along a 0 to 1 line.",
+    "Jump a counter along each part from 0 to 1.",
+    "Count the jumps: 7."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The sevenths strip named the answer, 1 seventh."
+ },
+ {
+  "fid": 4695,
+  "set": {
+   "concrete": [
+    "Fold a strip in half 3 times.",
+    "Lay it on the line.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "The line 8 parts gave the denominator of the answer 1/8."
+ },
+ {
+  "fid": 4696,
+  "set": {
+   "concrete": [
+    "Lay the printed strip that matches the line.",
+    "Color the parts from 0 to the arrow.",
+    "Count the colored parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      5
+     ],
+     "labels": "none"
+    }
+   ],
+   "visual": [
+    "Point to the red arrow on the line.",
+    "Draw the jumps from 0 to the arrow.",
+    "Write the fraction for 1 interval over each jump."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "The fifths strip, its 1/5 labels and Write 1 fifth gave the answer unit."
+ },
+ {
+  "fid": 4698,
+  "set": {
+   "concrete": [
+    "Lay a paper strip along each line.",
+    "Mark the tick marks on each strip.",
+    "Count the parts on each strip.",
+    "Circle the line with a different number of parts."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "A short and a long strip in 4 and a fifths strip spelled out the answer, and the tools loaded fourths and fifths."
+ },
+ {
+  "fid": 4700,
+  "set": {
+   "visual": [
+    "Point to each interval between the marks.",
+    "Count the intervals.",
+    "Point to the orange dot.",
+    "Count the jumps from 0 to the dot."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual step list was 5 lines."
+ },
+ {
+  "fid": 4701,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "half",
+      "half"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The creased strip labeled each part 1/4, the answer."
+ },
+ {
+  "fid": 4702,
+  "set": {
+   "concrete": [
+    "Shade 50 squares of a hundred square, full columns first.",
+    "Count the shaded columns: tenths.",
+    "Write the tenths as a decimal."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Shade 50 squares: 5 columns gave the answer digit 5."
+ },
+ {
+  "fid": 4704,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw lines to split the hundred square on the slide into 4 equal parts.",
+    "Shade 1 part.",
+    "Count the shaded squares.",
+    "Write the count as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The visual list was 5 lines, and the grid showed the decimal 0.25 as soon as it was shaded."
+ },
+ {
+  "fid": 4705,
+  "set": {
+   "concrete": [
+    "Fold a hundred square in half.",
+    "Fold another one into fourths.",
+    "Shade 1 half and 3 fourths.",
+    "Count the shaded squares on each."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete step list was 6 lines."
+ },
+ {
+  "fid": 4706,
+  "set": {
+   "concrete": [
+    "Shade 52 squares on a hundred square, full columns first.",
+    "Count the full columns and the extra squares.",
+    "Shade 0.39 on another hundred square.",
+    "Count all the shaded squares."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete step list was 5 lines."
+ },
+ {
+  "fid": 4707,
+  "set": {
+   "concrete": [
+    "Fold 2 hundred squares into 4 equal parts.",
+    "Shade 25 squares on one and 75 on the other.",
+    "Count the fourths you shaded on each."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete step list was 5 lines."
+ },
+ {
+  "fid": 4708,
+  "set": {
+   "visual": [
+    "Shade 1 half of a hundred square.",
+    "Shade 1 fourth more in a new color.",
+    "Count the squares in the new color.",
+    "Count all the shaded squares."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "The visual list was 5 lines and Shade 25 more squares gave the first answer 25."
+ },
+ {
+  "fid": 4709,
+  "set": {
+   "concrete": [
+    "Fold a printed hundred square in half.",
+    "Count the squares in 1 half.",
+    "Fold another one into fourths.",
+    "Count the squares in 1 fourth and in 3 fourths."
+   ],
+   "visual": [
+    "Shade 1 half, 1 fourth and 3 fourths on 3 grids.",
+    "Count the shaded squares on each grid.",
+    "Write each as a decimal."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list was 5 lines and one visual line had two actions."
+ },
+ {
+  "fid": 4710,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0,
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw lines to split a hundred square into 4 equal parts.",
+    "Shade 1 part.",
+    "Count the shaded squares.",
+    "Write the count as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "The visual list was 5 lines, and the grid showed the decimal 0.25 as soon as it was shaded."
+ },
+ {
+  "fid": 4712,
+  "set": {
+   "concrete": [
+    "Shade 0.4 on a printed hundred square: 40 squares.",
+    "Fold another hundred square into fourths.",
+    "Shade 1 fourth.",
+    "Compare the two shaded parts side by side."
+   ],
+   "visual": [
+    "Shade 1 fourth on one hundred square.",
+    "Shade 0.4 on another.",
+    "Compare the shaded parts.",
+    "Do the same for 3 fourths and 0.75, then 0.5 and 1 half."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The concrete list was 5 lines and one visual line had two actions."
+ },
+ {
+  "fid": 4713,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0,
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The grid showed the decimal 0.25 as soon as 1 fourth was shaded."
+ },
+ {
+  "fid": 4716,
+  "set": {
+   "visual": [
+    "Point to the short hand.",
+    "Read the number it has just passed.",
+    "Point to the long hand.",
+    "Count in 5s to the long hand."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Just past the 3 and on the 2 read the clock for the student."
+ },
+ {
+  "fid": 4717,
+  "set": {
+   "concrete": [
+    "Set 11:49 on a geared clock.",
+    "Turn the hands forward to 12:00: 11 minutes.",
+    "Turn the hands forward the rest of the 52 minutes.",
+    "Copy the hands onto the slide clock."
+   ],
+   "visual": [
+    "Draw a time line from 11:49 to 12:00.",
+    "Write the minutes above that jump.",
+    "Draw a jump for the rest of the 52 minutes.",
+    "Write the time you land on."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "The visual list was 5 lines and drew a time line but opened a clock; turn on is now forward."
+ },
+ {
+  "fid": 4721,
+  "set": {
+   "concrete": [
+    "Set 9:45 on a geared clock.",
+    "Turn the hands forward to 10:00: 15 minutes.",
+    "Turn the hands forward 35 more minutes.",
+    "Read the time."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Turn on is now turn the hands forward."
+ },
+ {
+  "fid": 4723,
+  "set": {
+   "concrete": [
+    "Take 36 ten rods for 360 seconds.",
+    "Make groups of 6 rods: 1 minute each.",
+    "Count the groups.",
+    "Compare with 5 minutes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 4724,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 24: 2 rods and 4 cubes in each.",
+    "Count the rods in 10s.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 4725,
+  "set": {
+   "concrete": [
+    "Run a timer while students pretend to brush their teeth.",
+    "Stop it when they finish.",
+    "Look at the time."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 4732,
+  "set": {
+   "concrete": [
+    "Copy the slide picture on a hundred square.",
+    "Count the full columns: tenths.",
+    "Count the extra squares: hundredths.",
+    "Write the tenths and hundredths as a decimal."
+   ],
+   "visual": [
+    "Count the blue columns: tenths.",
+    "Count the orange squares: hundredths.",
+    "Write the counts in an O t h chart.",
+    "Read the decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool"
+  ],
+  "why": "Card counted the 2 tenths and 4 hundredths and the chart was loaded with 0.24."
+ },
+ {
+  "fid": 4733,
+  "set": {
+   "visual": [
+    "Point to the 9 purple hundredth counters.",
+    "Count the tenth counters on the slide.",
+    "Write the counts in an O t h chart.",
+    "Read the decimal."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Card stated the 0 tenths digit of the answer."
+ },
+ {
+  "fid": 4734,
+  "set": {
+   "concrete": [
+    "Take a hundred square.",
+    "Read the tenths digit of 0.35.",
+    "Shade that many full columns.",
+    "Shade 1 more square for each hundredth."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines."
+ },
+ {
+  "fid": 4737,
+  "set": {
+   "concrete": [
+    "Shade 36 small squares on a hundred square, full columns first.",
+    "Count the full columns: each is 1 tenth.",
+    "Count the extra squares: each is 1 hundredth.",
+    "Write the full columns as a decimal."
+   ],
+   "visual_tool": [
+    {
+     "k": "decimalgrid",
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Last step wrote the given 0.36 instead of the tenths, and the visual steps draw a hundred square, not a chart."
+ },
+ {
+  "fid": 4738,
+  "set": {
+   "concrete": [
+    "Copy the counters onto a place value mat.",
+    "Count the tenths.",
+    "Count the hundredths."
+   ],
+   "visual": [
+    "Count the pink tenth counters.",
+    "Count the purple hundredth counters.",
+    "Write each count in its place."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Card stated the 2 tenths and 5 hundredths digits of the answer."
+ },
+ {
+  "fid": 4739,
+  "set": {
+   "concrete": [
+    "Build 3 hundreds with 3 flats.",
+    "Shade 3 small squares on a hundred square for 0.03.",
+    "Put them side by side.",
+    "Compare the sizes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "fid": 4746,
+  "set": {
+   "concrete": [
+    "Copy the shaded squares onto a hundred square.",
+    "Count the shaded squares.",
+    "The whole square has 100 equal parts.",
+    "Write the fraction: shaded squares over all squares."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Concrete step stated 23, the numerator of the answer."
+ },
+ {
+  "fid": 4748,
+  "set": {
+   "visual": [
+    "Shade 7 columns on a hundred square.",
+    "Count the squares in 10s.",
+    "Shade 80 squares in full columns on another.",
+    "Count the full columns."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual list had 5 lines."
+ },
+ {
+  "fid": 4751,
+  "set": {
+   "visual": [
+    "Draw 2 hundred squares.",
+    "Shade 8 squares on one.",
+    "Shade 65 squares on the other.",
+    "Count the shaded squares out of 100."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One visual line had two actions."
+ },
+ {
+  "fid": 4752,
+  "set": {
+   "visual": [
+    "Count the blue columns.",
+    "Count the yellow squares.",
+    "Write each count in its box."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual lines had two actions each."
+ },
+ {
+  "fid": 4753,
+  "set": {
+   "concrete": [
+    "Shade 4 columns on a printed hundred square.",
+    "Count the shaded squares.",
+    "Compare 1 column with 1 small square.",
+    "Shade 25 squares, full columns first."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines."
+ },
+ {
+  "fid": 4754,
+  "set": {
+   "visual": [
+    "Draw 2 hundred squares.",
+    "Shade 45 squares on one.",
+    "Shade 3 columns on the other.",
+    "Count how many more squares Sara has."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One visual line had two actions."
+ },
+ {
+  "fid": 4755,
+  "set": {
+   "visual": [
+    "Draw 2 hundred squares.",
+    "Shade 3 columns on one.",
+    "Shade 20 squares in full columns on the other.",
+    "Count in 10s: each column is 10 hundredths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One visual line had two actions."
+ },
+ {
+  "fid": 4756,
+  "set": {
+   "visual": [
+    "Draw a hundred square.",
+    "Shade 1 column: 1 tenth.",
+    "Count the small squares in it."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Visual step named grid squares the slide does not show."
+ },
+ {
+  "fid": 4757,
+  "set": {
+   "concrete": [
+    "Put 8 tenth counters in an O t h chart.",
+    "Count each column.",
+    "Write the count under each column.",
+    "Write the point after the ones."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Card stated the 0 ones digit of the answer and one line had two actions."
+ },
+ {
+  "fid": 4758,
+  "set": {
+   "concrete": [
+    "Put 7 hundredth counters in an O t h chart.",
+    "Count each column.",
+    "Write the count under each column.",
+    "Write the point after the ones."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Card stated the 0 ones and 0 tenths digits of the answer and one line had two actions."
+ },
+ {
+  "fid": 4759,
+  "set": {
+   "concrete": [
+    "Copy the counters into an O t h chart.",
+    "Count each column.",
+    "Write the count under each column.",
+    "Write the point after the ones."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Card stated every digit of the answer and one line had two actions."
+ },
+ {
+  "fid": 4760,
+  "set": {
+   "concrete": [
+    "Copy the counters into an O t h chart.",
+    "Count each column.",
+    "Write the count under each column.",
+    "Write the point after the ones."
+   ],
+   "visual": [
+    "Point to the empty Ones column.",
+    "Point to the counters in the Tenths and Hundredths columns.",
+    "Write a digit under each column."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Card stated every digit of the answer and one line had two actions."
+ },
+ {
+  "fid": 4761,
+  "set": {
+   "concrete": [
+    "Copy the counters into an O t h chart.",
+    "Count each column.",
+    "Write the count under each column.",
+    "Write the point after the ones."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Card stated every digit of the answer and one line had two actions."
+ },
+ {
+  "fid": 4763,
+  "set": {
+   "concrete": [
+    "Build 0.47 with place value counters.",
+    "Take away the 7 hundredths.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the whole 0.47 and the part 0.07.",
+    "Draw 0.47 with long strips and small squares.",
+    "Cross out the 7 small squares."
+   ]
+  },
+  "kinds": [
+   "answer"
+  ],
+  "why": "Card stated 4 tenths, the missing part."
+ },
+ {
+  "fid": 4765,
+  "set": {
+   "concrete": [
+    "Count out 26 hundredth counters.",
+    "Make groups of 10.",
+    "Swap each group for 1 tenth counter.",
+    "Count the tenths and the hundredths left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "O",
+      "t",
+      "h"
+     ],
+     "digits": "0"
+    }
+   ]
+  },
+  "kinds": [
+   "answer",
+   "tool",
+   "steps"
+  ],
+  "why": "Chart was loaded with 2 tenths and 6 hundredths, the answer, and one line had two actions."
+ },
+ {
+  "fid": 4766,
+  "set": {
+   "concrete": [
+    "Copy the counters into an O t h chart.",
+    "Count each column.",
+    "Write the count under each column.",
+    "Write the point after the ones."
+   ],
+   "visual": [
+    "Point to the counters in the Ones column.",
+    "Point to the empty Tenths column.",
+    "Point to the counters in the Hundredths column.",
+    "Write a digit under each column."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "steps"
+  ],
+  "why": "Card stated every digit of the answer and one line had two actions."
+ },
+ {
+  "fid": 4784,
+  "set": {
+   "concrete": [
+    "Build 34 with 3 rods and 4 cubes.",
+    "On a desk number line, jump 70 for each rod.",
+    "Jump 28 more for the 4 cubes.",
+    "Compare where you stop with Tiny's 168."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Last line had two actions."
+ },
+ {
+  "fid": 4786,
+  "set": {
+   "concrete": [
+    "Build 32 with 3 rods and 2 cubes, 3 times.",
+    "Count all the rods in 10s.",
+    "Count all the cubes.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines."
+ },
+ {
+  "fid": 4788,
+  "set": {
+   "concrete": [
+    "Put 3 rods and a stick of 5 cubes in each of 6 cups.",
+    "Count all the rods in 10s.",
+    "Count the cube sticks in 5s.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 5 lines."
+ },
+ {
+  "fid": 4789,
+  "set": {
+   "concrete": [
+    "Build 28 with 2 rods and 8 cubes, 3 times.",
+    "Count all the rods in 10s.",
+    "Count all the cubes.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines."
+ },
+ {
+  "fid": 4790,
+  "set": {
+   "concrete": [
+    "Build 46 with 4 rods and 6 cubes, 3 times.",
+    "Count all the rods in 10s.",
+    "Count all the cubes.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines."
+ },
+ {
+  "fid": 4791,
+  "set": {
+   "concrete": [
+    "Build 13 with 1 rod and 3 cubes, 4 times.",
+    "Count all the rods in 10s.",
+    "Count all the cubes.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines."
+ },
+ {
+  "fid": 4792,
+  "set": {
+   "concrete": [
+    "Build 21 with 2 rods and 1 cube, 4 times.",
+    "Count all the rods in 10s.",
+    "Count all the cubes.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines."
+ },
+ {
+  "fid": 4793,
+  "set": {
+   "concrete": [
+    "Build 31 with 3 rods and 1 cube, 7 times.",
+    "Count all the rods in 10s.",
+    "Count all the cubes.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines."
+ },
+ {
+  "fid": 4794,
+  "set": {
+   "concrete": [
+    "Build 36 with 3 rods and 6 cubes, 3 times.",
+    "Count all the rods in 10s.",
+    "Count all the cubes.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines."
+ },
+ {
+  "fid": 4795,
+  "set": {
+   "concrete": [
+    "Build 35 with 3 rods and 5 cubes, 4 times.",
+    "Count all the rods in 10s.",
+    "Count all the cubes.",
+    "Compare your 2 parts with Omar's 12 and 20."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete list had 6 lines."
+ },
+ {
+  "fid": 4796,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 4,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Steps draw a bar of 4 squares but the tool showed a bar in 2 parts."
+ },
+ {
+  "fid": 4798,
+  "set": {
+   "concrete": [
+    "Copy the tally marks with craft sticks.",
+    "Count the groups of 5 in 5s.",
+    "Count on the single sticks in 1s."
+   ],
+   "visual": [
+    "Circle each group of 5.",
+    "Count in 5s, then count on in 1s."
+   ]
+  },
+  "kinds": [
+   "answer",
+   "wording"
+  ],
+  "why": "Card spelled out 2 groups of 5 and 3 more, and used gate for a group of 5."
+ }
+]

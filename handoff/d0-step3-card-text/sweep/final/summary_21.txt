@@ -1,0 +1,15 @@
+Chunk 21 summary
+Items checked: 200
+Items changed: 67
+Kinds:
+- steps: 58
+- wording: 13
+- answer: 6
+- tool: 2
+- picture: 1
+- math: 1
+
+Slide issues seen (not fixable in cards, left as they are):
+- g3-convert-mixed-numbers-to-improper-fractions slide 18: the answer box data says 10, but the answer is 13.
+- g3-distributive-and-additive-area slides 16, 22 and 23: the answer boxes hold single digits (6, 3 / 8, 3 / 9, 5), not the areas.
+- g3-describe-translation-on-a-grid slide 22: the rectangles have no A or B labels.
