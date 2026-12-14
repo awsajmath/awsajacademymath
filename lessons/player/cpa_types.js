@@ -414,43 +414,53 @@
     return Array.from({ length: n }, (_, i) => { const a = -Math.PI / 2 + (i + (n === 4 ? .5 : 0)) * 2 * Math.PI / n; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; });
   }
   const STICK = ['#d62828', '#1565C0', '#2E7D32', '#C98A00', '#6A1B9A', '#00838F', '#AD1457', '#5D4037', '#EF6C00', '#455A64'];
-  function shapePic(name, n, o) {   // o: sides (number each side), verts (dot and number each vertex), sticks (each side its own color), right, par, label, geo (dot grid)
-    o = o || {}; const W = 300, H = o.label ? 270 : 240, cx = 150, cy = 120, r = 84; let s = '';
-    if (o.geo) for (let gx = 30; gx <= 270; gx += 30) for (let gy = 20; gy <= 220; gy += 30) s += `<circle cx="${gx}" cy="${gy}" r="2.6" fill="${MUTE}"/>`;
-    if (!n) { s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#E8F0FB" stroke="${INK}" stroke-width="3"/>`; if (o.label) s += txt(cx, H - 26, o.label, { size: 22 }); return svg(W, H, s); }
-    const p = shapePts(name, n, cx, cy, r);
+  const TICKS = { square: [1, 1, 1, 1], rhombus: [1, 1, 1, 1], rectangle: [1, 2, 1, 2], parallelogram: [1, 2, 1, 2], kite: [1, 2, 2, 1] };
+  function shapePic(name, n, o) {   // o: sides (number each side), verts (dot each vertex; nonum: no numbers), sticks (each side its own color; mono: one color; eq: equal sides one color),
+    // right, par, ticks (equal sides), label, geo (peg board: corners on pegs), trace (finger arrow round a circle)
+    o = o || {}; const W = 300, H = o.label ? 276 : 246, cx = 150, cy = 123, r = 84; let s = '';
+    const pegs = () => { let z = ''; for (let gx = 30; gx <= 270; gx += 30) for (let gy = 33; gy <= 213; gy += 30) z += `<circle cx="${gx}" cy="${gy}" r="4" fill="#6B7685"/>`; return z; };
+    if (!n) { s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#E8F0FB" stroke="${INK}" stroke-width="3"/>`;
+      if (o.trace) s += `<path d="M${cx + r + 14} ${cy}A${r + 14} ${r + 14} 0 1 1 ${cx} ${cy - r - 14}" fill="none" stroke="${SEE}" stroke-width="4"/><path d="M${cx - 12} ${cy - r - 24}L${cx + 2} ${cy - r - 14}L${cx - 12} ${cy - r - 4}" fill="none" stroke="${SEE}" stroke-width="4"/>`;
+      if (o.label) s += txt(cx, H - 22, o.label, { size: 24 }); return svg(W, H, s); }
+    let p = shapePts(name, n, cx, cy, o.geo ? (name === 'square' ? 30 : 66) : r);
+    if (o.geo) p = p.map(([x, y]) => [30 + Math.round((x - 30) / 30) * 30, 33 + Math.round((y - 33) / 30) * 30]);
     s += `<polygon points="${p.map(q => q.join(',')).join(' ')}" fill="#E8F0FB" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>`;
+    if (o.geo) s += pegs() + p.map(a => `<circle cx="${a[0]}" cy="${a[1]}" r="7" fill="${GOLD}" stroke="${INK}" stroke-width="1.5"/>`).join('');
+    const tk = TICKS[name];
     p.forEach((a, i) => { const b = p[(i + 1) % n], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = mx - cx, dy = my - cy, L = Math.hypot(dx, dy) || 1;
-      if (o.sticks) s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${STICK[i % STICK.length]}" stroke-width="9" stroke-linecap="round"/>`;
-      if (o.sides) s += `<circle cx="${mx + dx / L * 24}" cy="${my + dy / L * 24}" r="14" fill="#fff" stroke="${GOLD}" stroke-width="2.5"/>` + txt(mx + dx / L * 24, my + dy / L * 24 + 1, i + 1, { size: 17, fill: '#6E4300' }); });
+      if (o.sticks) s += `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${o.mono ? '#8D6E63' : o.eq && tk ? [RED, BLUE][tk[i] - 1] : STICK[i % STICK.length]}" stroke-width="9" stroke-linecap="round"/>`;
+      if (o.ticks && tk) { const ux = (b[0] - a[0]) / Math.hypot(b[0] - a[0], b[1] - a[1]), uy = (b[1] - a[1]) / Math.hypot(b[0] - a[0], b[1] - a[1]);
+        for (let t = 0; t < tk[i]; t++) { const ox = mx + ux * (t - (tk[i] - 1) / 2) * 9, oy = my + uy * (t - (tk[i] - 1) / 2) * 9; s += `<line x1="${ox - uy * 10}" y1="${oy + ux * 10}" x2="${ox + uy * 10}" y2="${oy - ux * 10}" stroke="${SEE}" stroke-width="3.5"/>`; } }
+      if (o.sides) { const k = o.geo ? 22 : 26; s += `<circle cx="${mx + dx / L * k}" cy="${my + dy / L * k}" r="16" fill="#fff" stroke="${GOLD}" stroke-width="2.5"/>` + txt(mx + dx / L * k, my + dy / L * k + 1, i + 1, { size: 20, fill: '#6E4300' }); } });
     if (o.right) p.forEach((a, i) => { const b = p[(i + 1) % n], z = p[(i + n - 1) % n], u = [b[0] - a[0], b[1] - a[1]], v = [z[0] - a[0], z[1] - a[1]];
-      if (Math.abs(u[0] * v[0] + u[1] * v[1]) > 1) return; const lu = Math.hypot(...u), lv = Math.hypot(...v), k = 15;
+      if (Math.abs(u[0] * v[0] + u[1] * v[1]) > 1) return; const lu = Math.hypot(...u), lv = Math.hypot(...v), k = 20;
       const q1 = [a[0] + u[0] / lu * k, a[1] + u[1] / lu * k], q3 = [a[0] + v[0] / lv * k, a[1] + v[1] / lv * k], q2 = [q1[0] + v[0] / lv * k, q1[1] + v[1] / lv * k];
       s += `<path d="M${q1.join(' ')}L${q2.join(' ')}L${q3.join(' ')}" fill="none" stroke="${RED}" stroke-width="3"/>`; });
     if (o.par) { const seen = []; p.forEach((a, i) => { const b = p[(i + 1) % n], d = Math.atan2(b[1] - a[1], b[0] - a[0]);
       p.forEach((c, j) => { if (j <= i) return; const e = p[(j + 1) % n], f = Math.atan2(e[1] - c[1], e[0] - c[0]);
         if (Math.abs(Math.sin(d - f)) < .02 && seen.length < 2) seen.push([i, j]); }); });
       seen.forEach((pr, k) => pr.forEach(i => { const a = p[i], b = p[(i + 1) % n], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, ang0 = Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI, ang = ((ang0 % 180) + 180) % 180 - (((ang0 % 180) + 180) % 180 > 100 ? 180 : 0);
-        for (let t = 0; t <= k; t++) s += `<path d="M-7 -7L2 0L-7 7" transform="translate(${mx + t * 9 - k * 4.5} ${my}) rotate(${ang})" fill="none" stroke="${SEE}" stroke-width="3"/>`; })); }
+        const ux = Math.cos(ang * Math.PI / 180), uy = Math.sin(ang * Math.PI / 180);
+        for (let t = 0; t <= k; t++) s += `<path d="M-10 -10L3 0L-10 10" transform="translate(${mx + ux * (t - k / 2) * 16} ${my + uy * (t - k / 2) * 16}) rotate(${ang})" fill="none" stroke="${SEE}" stroke-width="3.5"/>`; })); }
     if (o.verts) p.forEach((a, i) => { const dx = a[0] - cx, dy = a[1] - cy, L = Math.hypot(dx, dy) || 1;
-      s += `<circle cx="${a[0]}" cy="${a[1]}" r="9" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>` + txt(a[0] + dx / L * 26, a[1] + dy / L * 26, i + 1, { size: 18, fill: RED }); });
-    if (o.label) s += txt(cx, H - 22, o.label, { size: 22 });
+      s += `<circle cx="${a[0]}" cy="${a[1]}" r="10" fill="${o.nonum ? GOLD : RED}" stroke="${INK}" stroke-width="1.6"/>` + (o.nonum ? '' : txt(a[0] + dx / L * 28, a[1] + dy / L * 28, i + 1, { size: 20, fill: RED })); });
+    if (o.label) s += txt(cx, H - 22, o.label, { size: 24 });
     return svg(W, H, s);
   }
-  function linesPic(kind) {   // two straws: parallel (never meet) or perpendicular (a right angle where they meet)
+  function linesPic(kind, lab) {   // two straws: parallel (never meet) or perpendicular (a right angle where they meet)
     let s = '';
     if (kind === 'par') s += `<line x1="40" y1="70" x2="260" y2="70" stroke="${RED}" stroke-width="10" stroke-linecap="round"/><line x1="40" y1="150" x2="260" y2="150" stroke="${BLUE}" stroke-width="10" stroke-linecap="round"/>` +
-      `<path d="M140 63L152 70L140 77M140 143L152 150L140 157" fill="none" stroke="${SEE}" stroke-width="3"/>` + txt(150, 112, 'always the same gap', { size: 17, w: 500, fill: '#5F6B7A' });
+      [60, 240].map(x => `<path d="M${x} 82V138M${x - 7} 90L${x} 82L${x + 7} 90M${x - 7} 130L${x} 138L${x + 7} 130" fill="none" stroke="${SEE}" stroke-width="3"/>`).join('') + txt(150, 110, lab || 'same gap', { size: 22, w: 700 });
     else s += `<line x1="60" y1="170" x2="260" y2="170" stroke="${RED}" stroke-width="10" stroke-linecap="round"/><line x1="60" y1="170" x2="60" y2="30" stroke="${BLUE}" stroke-width="10" stroke-linecap="round"/>` +
-      `<path d="M60 140H90V170" fill="none" stroke="${GOLD}" stroke-width="4"/>` + txt(170, 110, 'right angle', { size: 18, w: 600, fill: '#6E4300' });
+      `<path d="M60 140H90V170" fill="none" stroke="${GOLD}" stroke-width="4"/>` + txt(170, 110, lab || 'right angle', { size: 20, w: 600, fill: '#6E4300' });
     return svg(300, 210, s);
   }
   function hoopsPic(a, b) {   // two sorting hoops, each with the shapes that go in it
     let s = '';
-    [[a, 80], [b, 230]].forEach(([g, x]) => { s += `<ellipse cx="${x}" cy="120" rx="70" ry="84" fill="none" stroke="${MUTE}" stroke-width="3"/>` + txt(x, 22, g.title, { size: 17, w: 600 });
-      g.items.forEach((it, k) => { const p = shapePts(it[0], it[1], x, 80 + k * 62, 22);
-        s += it[1] ? `<polygon points="${p.map(q => q.join(',')).join(' ')}" fill="#E8F0FB" stroke="${INK}" stroke-width="2"/>` : `<circle cx="${x}" cy="${80 + k * 62}" r="22" fill="#E8F0FB" stroke="${INK}" stroke-width="2"/>`; }); });
-    return svg(310, 220, s);
+    [[a, 82], [b, 252]].forEach(([g, x]) => { s += `<ellipse cx="${x}" cy="128" rx="74" ry="86" fill="none" stroke="${MUTE}" stroke-width="3"/>` + txt(x, 22, g.title, { size: 18, w: 700 });
+      g.items.forEach((it, k) => { const y = g.items.length > 1 ? 92 + k * 72 : 128, p = shapePts(it[0], it[1], x, y, 30);
+        s += it[1] ? `<polygon points="${p.map(q => q.join(',')).join(' ')}" fill="#E8F0FB" stroke="${INK}" stroke-width="2.5"/>` : `<circle cx="${x}" cy="${y}" r="30" fill="#E8F0FB" stroke="${INK}" stroke-width="2.5"/>`; }); });
+    return svg(334, 222, s);
   }
   T.push({ id: 'shapes-2d', match(t, ctx) {
     ctx = ctx || {};
@@ -464,13 +474,14 @@
     const notN = /\b(draw|make)\b/i.test(t) ? /\bit is not an? (\w+)/i.exec(t) : null;   // "Draw a shape with 4 sides. It is not a square."
     const names = SH.filter(x => x[2].test(t) && !(notN && x[2].test(notN[0]))).sort((a, b) => t.search(a[2]) - t.search(b[2]));
     const nS = /\b(\d+) (straight )?sides\b/i.exec(t), bySides = !names.length && nS ? SH.find(x => x[1] === +nS[1] && x[0] !== 'square') : null;
-    if (bySides) names.push(bySides);
+    if (bySides) names.push(notN ? [bySides[0], bySides[1], null, true] : bySides);   // "It is not a square": draw a 4-sided shape, don't name one
     const cardT = [(ctx.card || {}).tp || ''].concat((ctx.card || {}).make || [], (ctx.card || {}).see || []).join(' . ');
     const cn = !names.length ? /\b(?:count the (?:counters|straws|sides|dots|vertices)|stop at the dot|it has|has)\D{0,6}(\d+)\b|\b(\d+) (?:sides|vertices|corners)\b/i.exec(cardT) : null;
     const cnN = cn ? +(cn[1] || cn[2]) : 0, byCard = cnN >= 3 && cnN <= 10 ? SH.find(x => x[1] === cnN && !['square', 'rectangle', 'rhombus', 'parallelogram', 'trapezoid', 'kite'].includes(x[0])) : null;
     const plain = byCard ? [byCard[0], cnN, null, true] : null;   // [name, sides, -, unnamed]: draw it, don't name it
     const choose = names.length >= 2 && !/\bsort\b|\bgroup\b/i.test(t);   // a choice between names: don't give the answer away
-    const ex = choose ? (names.every(x => x[1] === 4) ? SH.find(x => x[0] === 'quadrilateral') : null) : null;
+    const gN = choose && names.every(x => x[1] === 4) ? new RegExp(`\\b(?:it is|it's|this is|so it is|is) an? (${names.map(x => x[0]).join('|')})\\b`, 'i').exec(cardT) : null;   // the guide names the shape on the card
+    const ex = choose ? (names.every(x => x[1] === 4) ? (gN ? [gN[1].toLowerCase(), 4, null, true] : SH.find(x => x[0] === 'quadrilateral')) : null) : null;
     const nC = choose && nS ? SH.find(x => x[1] === +nS[1] && x[0] !== 'square') : null;   // "A shape has 6 sides. Circle: pentagon, hexagon, triangle": draw it, don't name it
     const one = choose ? (nC ? [nC[0], nC[1], null, true] : ex) : names[0] || plain || null, doubt = choose || /\bnot\b|true|false|tiny says|says|agree|explain|\?|is this|right\b/i.test(t);
     const sides = /\bsides?\b/i.test(t), verts = /\bvert(ex|ices)\b|\bcorners?\b/i.test(t), vw = /corner/i.test(t) || K ? 'corner' : 'vertex', vws = vw === 'corner' ? 'corners' : 'vertices';
@@ -478,23 +489,30 @@
     if (!names.length && !(par || perp || (right && /shape|polygon|side/i.test(t)) || (sides || verts) && /shape|polygon/i.test(t))) return null;
     if (!names.length && !/shape|polygon|line|side/i.test(t) && !(par || perp)) return null;
     const make = [], see = [], nm = one && !one[3] ? one[0] : 'shape', n = one ? one[1] : 0, an = /^[aeiou]/.test(nm) ? 'an' : 'a';
-    const P = (o) => () => shapePic(one ? nm : 'pentagon', one ? n : 5, o);
+    const hideN = !nS && ((one && one[3]) || /how many|\bhas (vertices|sides|corners|straight sides)\b|_{2,}/i.test(t));   // the count is the answer: count it, don't say it
+    const shN = one ? one[0] : 'pentagon', P = (o) => () => shapePic(shN, one ? n : 5, o);
+    const g1 = /^(G1)$/i.test(String(ctx.grade || (window.LESSON || {}).grade || '')), vw1 = vw === 'vertex' && g1 ? 'vertex (corner)' : vw;
+    const pl = x => x === 'rhombus' ? 'rhombuses' : x + 's';
     if (par || perp) {
-      if (par) make.push({ text: 'Lay 2 straws side by side. Slide one along: the gap stays the same. They are parallel.', pic: () => linesPic('par') });
-      if (perp) make.push({ text: 'Make an L with 2 straws. Fit a paper right angle corner in it. They are perpendicular.', pic: () => linesPic('perp') });
-      const sh = one && n ? nm : 'rectangle', sn = one && n ? n : 4;
-      see.push({ text: `Look at each pair of sides.${par ? ' Mark parallel sides with arrows.' : ''}${perp ? ' Mark a right angle with a small square.' : ''}`, pic: () => shapePic(sh, sn, { par, right: perp }) });
+      if (par) make.push({ text: 'Lay 2 straws side by side. Does the gap stay the same all along?', pic: () => linesPic('par') });
+      if (perp) make.push({ text: 'Make an L with 2 straws. Does a paper corner fit where they meet?', pic: () => linesPic('perp') });
+      const lines = !names.length && /\blines?\b/i.test(t);
+      if (lines) see.push({ text: par ? 'Look at the gap at each end of the lines. Is it the same?' : 'Look where the lines meet. Is it a right angle?', pic: () => linesPic(par ? 'par' : 'perp', par ? 'same?' : 'right angle?') });
+      else { const sh = one && n ? shN : 'rectangle', sn = one && n ? n : 4;
+        see.push({ text: `Look at each pair of sides.${par ? ' Mark parallel sides with arrows.' : ''}${perp ? ' Mark a right angle with a small square.' : ''}`, pic: () => shapePic(sh, sn, { par, right: perp }) }); }
     } else if (sort && names.length !== 1) {
       const A = names.length >= 2 ? names[0] : SH[1], B = names.length >= 2 ? names[1] : SH[3];
+      const ttl = X => names.length >= 2 ? pl(X[0]) : X[1] ? `${X[1]} sides` : 'no sides';   // the problem's own words on the hoops
       make.push({ text: 'Count the sides of each paper shape with your finger.', pic: () => shapePic(A[0], A[1], { sides: !!A[1] }) },
-        { text: 'Put shapes with the same number of sides together.', pic: () => hoopsPic({ title: A[1] ? `${A[1]} sides` : 'no sides', items: [A.slice(0, 2), A.slice(0, 2)] }, { title: `${B[1]} sides`, items: [B.slice(0, 2), B.slice(0, 2)] }) });
-      see.push({ text: 'Draw 2 hoops. Draw each shape in its hoop.', pic: () => hoopsPic({ title: A[1] ? `${A[1]} sides` : 'no sides', items: [A.slice(0, 2)] }, { title: `${B[1]} sides`, items: [B.slice(0, 2)] }) });
+        { text: 'Put shapes with the same number of sides together.', pic: () => hoopsPic({ title: ttl(A), items: [A.slice(0, 2), A.slice(0, 2)] }, { title: ttl(B), items: [B.slice(0, 2), B.slice(0, 2)] }) });
+      see.push({ text: 'Draw 2 hoops. Draw each shape in its hoop.', pic: () => hoopsPic({ title: ttl(A), items: [A.slice(0, 2)] }, { title: ttl(B), items: [B.slice(0, 2)] }) });
     } else if (choose && ex) {
-      make.push({ text: 'Fit a paper right angle corner in each corner.', pic: () => linesPic('perp') },
-        { text: 'Lay a ruler on the sides. Compare the lengths.', pic: P({ sticks: true }) });
-      see.push({ text: 'Mark right angles with a small square. Mark equal sides with the same tick. Read the marks to name it.', pic: P({}) });
+      make.push({ text: 'Fit a paper corner in each corner. Does it fit?', pic: P({ right: true }) },
+        { text: 'Lay a ruler on each side. Which sides are the same length?', pic: P({ sticks: true, eq: true }) });
+      see.push({ text: 'Mark each right angle with a small square.', pic: P({ right: true }) },
+        { text: 'Mark equal sides with the same tick. Use the marks to name it.', pic: P({ right: true, ticks: true }) });
     } else if (one && !n) {
-      make.push({ text: 'Run your finger around a paper circle. It is one curved line.', pic: P({}) });
+      make.push({ text: 'Run your finger around a paper circle. It is one curved line.', pic: P({ trace: true }) });
       see.push({ text: 'A circle has no straight sides and no corners.', pic: P(doubt ? {} : { label: 'circle' }) });
     } else if (right) {
       make.push({ text: 'Fold a paper corner to make a right angle.', pic: () => linesPic('perp') },
@@ -502,14 +520,14 @@
       see.push({ text: 'Mark each right angle with a small square.', pic: P({ right: true }) });
     } else if (drawFirst || (draw && !verts && !sides)) {
       make.push({ text: `Make ${an} ${nm} on a geoboard with a rubber band.`, pic: P({ geo: true }) });
-      see.push({ text: `Draw it with a ruler, dot to dot.${one ? ` ${an[0].toUpperCase() + an.slice(1)} ${nm} has ${n} straight sides.` : ''}`, pic: P({ geo: true, sides: !!one }) });
+      see.push({ text: `Draw it with a ruler, dot to dot.${one && !one[3] ? ` ${an[0].toUpperCase() + an.slice(1)} ${nm} has ${n} straight sides${nm === 'square' ? ', all the same length' : ''}.` : one && nS ? ` It has ${n} straight sides.` : ''}`, pic: P({ geo: true, sides: !!one }) });
     } else if (verts && !sides) {
-      make.push({ text: `Make ${an} ${nm} with straws. Put a counter on each ${vw}.`, pic: P({ sticks: true, verts: true }) });
-      see.push({ text: `Draw a dot on each ${vw}. Count the dots.${one ? ` ${n} ${vws}.` : ''}`, pic: P({ verts: true }) });
+      make.push({ text: `Make ${an} ${nm} with straws. Put a counter on each ${vw1}.`, pic: P({ sticks: true, mono: true, verts: true, nonum: true }) });
+      see.push({ text: `Draw a dot on each ${vw}. Count the dots.${one && !hideN ? ` ${n} ${vws}.` : ''}`, pic: P({ verts: true }) });
     } else {
-      make.push({ text: `Make ${an} ${nm} with ${one ? n + ' ' : ''}straws, one for each side.`, pic: P({ sticks: true }) });
-      if (verts) make.push({ text: `Put a counter on each ${vw}.`, pic: P({ sticks: true, verts: true }) });
-      see.push({ text: `Number each side as you count it.${one ? ` ${n} sides.` : ''}`, pic: P({ sides: true }) });
+      make.push({ text: `Make ${an} ${nm} with ${one && !hideN ? n + ' ' : ''}straws, one for each side.`, pic: P({ sticks: true }) });
+      if (verts) make.push({ text: `Put a counter on each ${vw1}.`, pic: P({ sticks: true, mono: true, verts: true, nonum: true }) });
+      see.push({ text: `Number each side as you count it.${one && !hideN ? ` ${n} sides.` : ''}`, pic: P({ sides: true }) });
       if (one && !one[3] && !sides && !verts && !doubt) see.push({ text: `${n} straight sides: it is ${an} ${nm}.`, pic: P({ sides: true, label: nm }) });
     }
     if (ctx.mode === 'quick') return { type: 'shapes-2d', make: [], see: see.slice(-1) };
