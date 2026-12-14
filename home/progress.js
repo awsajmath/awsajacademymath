@@ -274,6 +274,14 @@
   }
 
   // ---------- one class's page
+  // the way out of the Progress page: a strand list opens its strand page, a grade-level list opens that grade's pathway
+  function OpenLink(props) {
+    var l = props.l, full = props.full;
+    if (l.kind === "strand" && l.href) return h("a", { className: "pg-btn", href: l.href, "data-pg-open": "strand" }, Ic("right", 16), full ? "Open strand page: " + l.name : "Open strand page");
+    if (l.grade && window.__goto) return h("button", { type: "button", className: "pg-btn", "data-pg-open": "grade", onClick: function () { window.__goto({ g: l.grade }); window.scrollTo(0, 0); } }, Ic("right", 16), full ? "Open grade-level pathway: " + (GNAME[l.grade] || l.grade) : "Open grade-level pathway");
+    return null;
+  }
+
   function ClassPage(props) {
     var c = props.c, D = props.D, P = AP(), lists = listsOf(c, D), today = todayOf(c, lists);
     var openS = React.useState(null), open = lists.some(function (l) { return l.id === openS[0]; }) ? openS[0] : null;
@@ -281,7 +289,8 @@
       h("section", { className: "pg-sec" }, h("h3", { className: "pg-sh" }, h("span", { className: "mono" }, "Today's lessons"), h("small", null, "from both pathways: what " + c.name + " is taught next")),
         h(TodayRows, { c: c, today: today, empty: lists.length ? null : "Nothing ticked yet. Press Change to pick what this group works on." })),
       h("section", { className: "pg-sec" }, h("h3", { className: "pg-sh" }, h("span", { className: "mono" }, "Working on"),
-        h("button", { type: "button", className: "pg-btn", "data-pg-change": 1, onClick: props.onChange }, Ic("gear", 18), "Change")),
+        h("button", { type: "button", className: "pg-btn", "data-pg-change": 1, onClick: props.onChange }, Ic("gear", 18), "Change"),
+        lists.length ? h("div", { className: "pg-links", "data-pg-links": 1 }, lists.filter(function (l, i) { return l.kind === "strand" || lists.findIndex(function (x) { return x.kind !== "strand"; }) === i; }).map(function (l) { return h(OpenLink, { key: l.id, l: l, full: true }); })) : null),
         h("div", { className: "pg-cards" }, lists.map(function (l) { var s = stats(c, l);
           return h("button", { key: l.id, type: "button", className: "pg-card" + (open === l.id ? " on" : ""), "data-pg-card": l.id, "aria-expanded": open === l.id, style: { "--sf": l.color }, onClick: function () { openS[1](open === l.id ? null : l.id); } },
             h("span", { className: "pg-ck2" }, h("i"), h("b", null, l.name)), h("small", null, l.sub),
@@ -293,7 +302,7 @@
           l.kind === "strand" ? h("label", { className: "pg-start", title: "Where this group starts in this strand. Grades below it are folded away, never deleted." }, "Starting at",
             h("select", { value: l.startG || "", "data-pg-start": l.strand, onChange: function (e) { P.setStartGrade(c.id, l.strand, e.target.value || null); } },
               h("option", { value: "" }, "all grades"), l.rows.map(function (r) { return h("option", { key: r.id, value: r.id }, r.name); }))) : null,
-          l.href ? h("a", { className: "pg-btn", href: l.href }, "Open the strand page") : null),
+          h(OpenLink, { l: l })),
         h(Bars, { l: l, c: c }), h(Lessons, { l: l, c: c })) : null; }));
   }
 
