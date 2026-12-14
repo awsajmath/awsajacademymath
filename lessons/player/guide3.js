@@ -15,7 +15,10 @@
      4. More help (always open): every other section of the note in four groups (see "the two parts" below).
      5. The steps on the problem (probsteps.js part 3): the card follows the step on screen, with its own ◀ ▶, dots and
         link toggle (see "the Guide panel follows the steps" below).
-   No support pills and no "Additional supports" tab (hidden in A+; its supports are sections of the two parts).
+   Support tab (Tim, 14 Dec, option A; mockups /mnt/project-files/support-tab/mockups/): in A+ every support (ELL access,
+   Tier 2-3 access, No writing access, Concrete/visual, If stuck, and support wording such as Key words, Teach 3 words
+   only, Skip if overloaded) leaves the Guide and sits in the deck's pinned Support tab (#apSupport), always open, beside
+   Guide; it follows the problem on screen. Without A+ (classic player) they stay sections of the two parts as before.
    player.js calls AwsajGuide3.sched() at the end of renderGuide and in applyGuidePick; the work runs one microtask later,
    after nav.js has shaped the notes into the teacher script (.tws). */
 (function () {
@@ -316,6 +319,10 @@
     ['ell', 'ELL access', 'access'], ['tier2', 'Tier 2-3 access', 'access'], ['np', 'No writing access', 'access'], ['cv', 'Concrete/visual', 'access'],
     ['stu', 'For the class', 'cls'], ['tools', 'Tools', 'cls']];
   const SEC = k => SECS.find(s => s[0] === k);
+  // the supports: in A+ they go to the Support tab (supHost), not the Guide
+  const SUPK = ['ell', 'tier2', 'np', 'cv', 'stuck'];
+  const supHost = () => document.querySelector('#apSupport .doc');
+  const inSup = k => SUPK.includes(k) && !!supHost();
   // the order in the Guide part (Best tools is above the card)
   const UP_ORDER = ['ell', 'tier2', 'np', 'cv', 'point', 'say', 'steps', 'students', 'watch', 'stuck', 'stu', 'tools'];
   // the order in More help, by group
@@ -380,7 +387,9 @@
         else if (kind === 'say') k = /students/i.test(sub) ? 'students' : 'say';
         else if (kind === 'watch') k = 'watch';
         else if (kind === 'acc') k = /tier|sped/i.test(sub) ? 'tier2' : 'ell';
-        else { k = 'stu'; t = label || tag; }           // other notes (Partner talk, Key words, ...): For the class, named
+        else if (/key words|teach \d+ words/i.test(label)) { k = 'ell'; t = label; }      // support wording (Tim, 14 Dec): with ELL
+        else if (/skip if overloaded/i.test(label)) { k = 'tier2'; t = label; }            // and with Tier 2-3
+        else { k = 'stu'; t = label || tag; }           // other notes (Partner talk, Teaching route, ...): For the class, named
         add(k, [g], t, o);
       });
     }
@@ -528,11 +537,47 @@
     const sl = slideMode() && N().cur ? (P.slides || [])[N().cur()] : null;
     return sl && sl.dataset.sec === 'Title' ? null : hostOf(gb);           // the title slide: the lesson snapshot as before
   }
+  /* ---------- the Support tab (A+): Your groups, then each support for the problem on screen, no switches ---------- */
+  const SUP_ORDER = ['ell', 'tier2', 'np', 'cv', 'stuck'];
+  function supHead(label) {
+    const d = document.createElement('div'); d.className = 'g3own g3suph';
+    d.innerHTML = `<span class="g3pn" role="heading" aria-level="3">Support</span><small>Always open</small>` + (label ? `<span class="g3sup-lab">${esc(label)}</span>` : '');
+    return d;
+  }
+  function supBadge(n) {
+    const t = document.querySelector('.ap-tab[data-id="support"]'); if (!t) return;
+    let b = t.querySelector('.tbadge'); if (!b) { b = document.createElement('span'); b.className = 'tbadge'; b.setAttribute('aria-hidden', 'true'); t.appendChild(b); }
+    b.textContent = n || ''; b.hidden = !n; t.classList.toggle('has-sup', !!n);
+    t.setAttribute('aria-label', 'Support' + (n ? `: ${n} for this problem` : ''));
+  }
+  function supEmpty(h) {
+    const SUP = supHost(); if (!SUP) return;
+    SUP.innerHTML = ''; SUP.appendChild(supHead(''));
+    SUP.insertAdjacentHTML('beforeend', `<p class="g3sup-none">${h ? 'This slide has no supports.' : 'Go to a problem (tap it, or use the arrows) to see its supports.'}</p>`);
+    supBadge(0);
+  }
+  function supFill(SUP, C, best, label) {
+    SUP.innerHTML = ''; SUP.appendChild(supHead(label));
+    let n = 0; const gs = groups();
+    if (C.ell.length || C.tier2.length) {
+      const names = gs.map(g => GROUPS.find(G => G[0] === g)[1]);
+      let gh = `<div class="g3grp">Your groups: <b>${esc(names.join(' · '))}</b> <button type="button" class="g3chg" aria-expanded="${groupPick}">(change)</button></div>`;
+      if (groupPick) gh += '<div class="g3gpick" role="group" aria-label="Your groups">' + GROUPS.map(G => `<label class="g3mi"><input type="checkbox" data-grp="${G[0]}"${gs.includes(G[0]) ? ' checked' : ''}><span><b>${G[2]}</b></span></label>`).join('') +
+        '<p class="g3gh">None ticked shows both. Saved on this device.</p><button type="button" class="g3mdone">Done</button>' +
+        '<a class="g3setup" href="../../index.html#setup">Class setup</a></div>';
+      SUP.insertAdjacentHTML('beforeend', gh);
+    }
+    SUP_ORDER.forEach(k => {
+      const s = secEl(k, false); s.classList.add('g3supsec'); const sw = s.querySelector('.g3as'); if (sw) sw.remove();
+      if (fill(k, s.querySelector('.g3secb'), C[k], best)) { SUP.appendChild(s); n++; }
+    });
+    if (!n) SUP.insertAdjacentHTML('beforeend', '<p class="g3sup-none">This problem has no supports yet.</p>');
+    supBadge(n);
+  }
   let lastWhere = '';
   const shapeTries = new WeakMap();
   function render() {
     const gb = $('guideBody'), guide = $('guide'); if (!gb || !guide) return;
-    try { noSupTab(); } catch (e) { }
     const fk = document.activeElement && document.activeElement.closest && document.activeElement.closest('#guide .g3as') ? document.activeElement.dataset.sec : '';
     restore();
     document.querySelectorAll('#guide .g3own').forEach(x => x.remove());
@@ -552,7 +597,7 @@
     if (h) stepsSync(); else { SG.q = null; SG.info = null; SG.k = -1; }
     const L = L0 && stepLines(L0), bar = L ? stepBar() : '';
     // the whole guide, the title slide, a note with nothing to show in the three lines: the guide as before
-    if (!L || !(L.say || L.ask || L.ok || L.no || bar) || !guide.classList.contains('open')) { if (mo) mo.takeRecords(); return; }
+    if (!L || !(L.say || L.ask || L.ok || L.no || bar) || !guide.classList.contains('open')) { supEmpty(h); if (mo) mo.takeRecords(); return; }
     gb.classList.add('g3on'); guide.classList.add('g3act');
     const where = (N().cur ? N().cur() : '') + ':' + (P.pick ? P.pick() : '') + ':' + (N().mode ? N().mode() : '');
     if (where !== lastWhere) { lastWhere = where; gb.scrollTop = 0; }       // a new slide or problem: the lines from the top
@@ -609,7 +654,8 @@
     const up = document.createElement('div'); up.className = 'g3own g3up';
     const has = {};
     const gs = groups();
-    if (C.ell.length || C.tier2.length || (ssShown && gs.includes('ell'))) {   // a Class echo card (an ELL sentence) keeps Your groups on view
+    const SUP = supHost();
+    if (!SUP && (C.ell.length || C.tier2.length || (ssShown && gs.includes('ell')))) {   // a Class echo card (an ELL sentence) keeps Your groups on view
       const names = gs.map(g => GROUPS.find(G => G[0] === g)[1]);
       let gh = `<div class="g3grp">Your groups: <b>${esc(names.join(' · '))}</b> <button type="button" class="g3chg" aria-expanded="${groupPick}">(change)</button></div>`;
       if (groupPick) gh += '<div class="g3gpick" role="group" aria-label="Your groups">' + GROUPS.map(G => `<label class="g3mi"><input type="checkbox" data-grp="${G[0]}"${gs.includes(G[0]) ? ' checked' : ''}><span><b>${G[2]}</b></span></label>`).join('') +
@@ -617,7 +663,7 @@
         '<a class="g3setup" href="../../index.html#setup">Class setup</a></div>';
       up.innerHTML = gh;
     }
-    UP_ORDER.forEach(k => { if (!isUp(k)) return; const s = secEl(k, true);
+    UP_ORDER.forEach(k => { if (!isUp(k) || inSup(k)) return; const s = secEl(k, true);
       if (fill(k, s.querySelector('.g3secb'), C[k], best)) { up.appendChild(s); has[k] = 'up'; } });
     up.insertAdjacentHTML('beforeend', '<p class="g3hint">Turn on Always show in any section below to move it up here.</p>');
     card.after(up);
@@ -629,6 +675,7 @@
       box.innerHTML = `<div class="g3gh2" role="heading" aria-level="4">${esc(gname)}</div>`;
       let n = 0; const above = [];
       MORE_ORDER[g].forEach(k => {
+        if (inSup(k)) return;
         if (has[k] === 'up' || (k === 'best' && bestUp)) { above.push(SEC(k)[1]); return; }
         const s = secEl(k, false), b = s.querySelector('.g3secb');
         const ok = k === 'best' ? (!bestUp && bestCopy(b)) : fill(k, b, C[k], best);
@@ -638,14 +685,16 @@
       if (n || above.length) more.appendChild(box);
     });
     up.after(more);
+    if (SUP) supFill(SUP, C, best, label);
     // the rest of the note (its headings, pills, the emptied boxes) is hidden; Whole guide stays
     [...gb.children].forEach(c => { if (c === card || c.classList.contains('g3own') || c.id === 'gWhole' || c === top || c.matches('.gbest-top')) return; c.classList.add('g3x'); });
     wireBar(card);
     guide.querySelectorAll('.g3as').forEach(b => b.onclick = e => { e.stopPropagation(); const k = b.dataset.sec; setShow(k, b.getAttribute('aria-checked') !== 'true');
       const nb = document.querySelector(`#guide .g3as[data-sec="${k}"]`); if (nb) nb.focus({ preventScroll: true }); });
-    const chg = up.querySelector('.g3chg'); if (chg) chg.onclick = e => { e.stopPropagation(); groupPick = !groupPick; render(); };
-    up.querySelectorAll('[data-grp]').forEach(i => i.onchange = () => { setGroups([...up.querySelectorAll('[data-grp]:checked')].map(x => x.dataset.grp)); render(); });
-    const dn = up.querySelector('.g3gpick .g3mdone'); if (dn) dn.onclick = () => { groupPick = false; render(); };
+    const gw = SUP || up;                          // Your groups: in the Support tab (A+) or the Guide part
+    const chg = gw.querySelector('.g3chg'); if (chg) chg.onclick = e => { e.stopPropagation(); groupPick = !groupPick; render(); };
+    gw.querySelectorAll('[data-grp]').forEach(i => i.onchange = () => { setGroups([...gw.querySelectorAll('[data-grp]:checked')].map(x => x.dataset.grp)); render(); });
+    const dn = gw.querySelector('.g3gpick .g3mdone'); if (dn) dn.onclick = () => { groupPick = false; render(); };
     if (fk) { const nb = document.querySelector(`#guide .g3as[data-sec="${fk}"]`); if (nb) nb.focus({ preventScroll: true }); }
     if (mo) mo.takeRecords();                      // our own moves are not "late parts of the note"
   }
@@ -659,7 +708,7 @@
     if (ap && !document.querySelector('#apSet [data-g3sec]')) {
       const sec = document.createElement('div'); sec.className = 'sec g3set';
       sec.innerHTML = '<h4>Guide: Always show</h4><p class="g3seth">On: the section shows in the Guide part, under SAY, ASK and LOOK FOR. Off: it is in More help. Saved on this device.</p>' +
-        SECS.map(([k, n]) => `<div class="ap-sw-row"><span><b>${esc(n)}</b></span><button type="button" class="ap-tg" role="switch" data-g3sec="${k}"${k === 'np' ? ' data-g3np' : k === 'cv' ? ' data-g3cv' : ''} aria-checked="false" aria-label="Always show ${esc(n)} in the Guide"></button></div>`).join('');
+        SECS.filter(s => !SUPK.includes(s[0])).map(([k, n]) => `<div class="ap-sw-row"><span><b>${esc(n)}</b></span><button type="button" class="ap-tg" role="switch" data-g3sec="${k}"${k === 'np' ? ' data-g3np' : k === 'cv' ? ' data-g3cv' : ''} aria-checked="false" aria-label="Always show ${esc(n)} in the Guide"></button></div>`).join('');
       sec.querySelectorAll('[data-g3sec]').forEach(b => b.onclick = e => { e.stopPropagation(); setShow(b.dataset.g3sec, !showOn(b.dataset.g3sec)); });
       ap.appendChild(sec);
     }
@@ -673,11 +722,6 @@
   }
   new MutationObserver(() => { if ((document.querySelector('#apSet .cols') && !document.querySelector('#apSet [data-g3sec]')) || (document.getElementById('dockMenu') && !document.querySelector('#dockMenu [data-g3sec]'))) injectSettings(); })
     .observe(document.body, { childList: true, subtree: true });
-  // A+: no "Additional supports" tab (Tim, 4 Dec, option C): if it was the open tab, the deck shows the Guide
-  function noSupTab() {
-    const t = document.querySelector('.ap-tab[data-id="support"].on'), A = window.AwsajAplus;
-    if (t && A && A.activate) A.activate('guide');
-  }
   let queued = false;
   function sched() { if (queued) return; queued = true; Promise.resolve().then(() => { queued = false; try { render(); } catch (e) { console.warn('guide3', e); } }); }
   // the guide moved (side, top, bottom) or the window changed: the best tools strip may have moved away from its heading
