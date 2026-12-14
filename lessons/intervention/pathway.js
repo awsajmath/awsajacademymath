@@ -470,7 +470,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       return el;
     });
   }
-  window.AwsajPathway = { mount, ladder, clipHtml, place, closePop, glance: { darker, tint, vars: glanceVars, shownClass, taught, markBox, paint, startOf } };
+  window.AwsajPathway = { mount, ladder, clipHtml, place, closePop, glance: { darker, tint, vars: glanceVars, shownClass, taught, markBox, paint, startOf, given, giveBox } };
 
   // ---- the static pages
   const main = document.getElementById('pw');

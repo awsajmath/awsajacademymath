@@ -30,11 +30,11 @@
   },
   {
    "n": 4,
-   "say": "Today we solve one-step equations with a bar model.",
+   "say": "Look at our path: today we solve a one-step equation with a bar model and check our answer.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "Names last lesson's topic.",
-    "mistake": "Names today's lesson, not last lesson."
+    "right": "We learned to use a function machine to find the output.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

@@ -30,11 +30,11 @@
   },
   {
    "n": 4,
-   "say": "Today we solve ratio problems with a ratio table.",
+   "say": "Look at our path: today we solve a ratio problem with a ratio table.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "Names last lesson's topic.",
-    "mistake": "Names today's lesson, not last lesson."
+    "right": "We learned to tell if a product is greater or less than a factor without multiplying.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

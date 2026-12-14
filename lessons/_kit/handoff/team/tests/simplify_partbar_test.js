@@ -5,6 +5,14 @@
 //   node lessons/_kit/handoff/team/tests/simplify_partbar_test.js PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
+// a lesson's one data file (lessons/bundles/<slug>.z: "AWZ1", length, deflated JSON; databundles.js), changed by fn
+const editBundle = async (r, fn) => {
+  const zl = require('zlib'), res = await r.fetch(); if (!res.ok()) return r.fulfill({ response: res });
+  const b = await res.body(), z = b.slice(0, 4).toString() === 'AWZ1';
+  const j = JSON.parse((z ? zl.inflateRawSync(b.slice(8)) : b).toString('utf8')); fn(j);
+  const raw = Buffer.from(JSON.stringify(j), 'utf8'), n = Buffer.alloc(4); n.writeUInt32LE(raw.length);
+  return r.fulfill({ status: 200, contentType: 'application/octet-stream', body: z ? Buffer.concat([Buffer.from('AWZ1'), n, zl.deflateRawSync(raw)]) : raw });
+};
 const PORT = +(process.argv[2] || 8977);
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
@@ -22,8 +30,7 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     p.on('pageerror', e => errs.push(e.message));
     // the live site reads parts.json from the lesson's one file (databundles.js): without its parts, the read goes on to
     // the per-lesson path and the mock below
-    await p.route('**/lessons/bundles/*.json', async r => { const res = await r.fetch(); if (!res.ok()) return r.fulfill({ response: res });
-      const j = await res.json(); delete j['papers/parts']; r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }); });
+    await p.route('**/lessons/bundles/*.z', r => editBundle(r, j => { delete j['papers/parts']; }));
     await p.route('**/lessons/papers/*/parts.json', r => mf === 'none' ? r.fulfill({ status: 404, body: '' }) : r.fulfill({ contentType: 'application/json', body: JSON.stringify(manifest(slug, mf === 'today')) }));
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple`); await p.waitForTimeout(2800);
     const st = await p.evaluate(() => {

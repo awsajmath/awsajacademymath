@@ -15,6 +15,14 @@
 // Serves the repo root itself when no PORT is given.
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
+// a lesson's one data file (lessons/bundles/<slug>.z: "AWZ1", length, deflated JSON; databundles.js), changed by fn
+const editBundle = async (r, fn) => {
+  const zl = require('zlib'), res = await r.fetch(); if (!res.ok()) return r.fulfill({ response: res });
+  const b = await res.body(), z = b.slice(0, 4).toString() === 'AWZ1';
+  const j = JSON.parse((z ? zl.inflateRawSync(b.slice(8)) : b).toString('utf8')); fn(j);
+  const raw = Buffer.from(JSON.stringify(j), 'utf8'), n = Buffer.alloc(4); n.writeUInt32LE(raw.length);
+  return r.fulfill({ status: 200, contentType: 'application/octet-stream', body: z ? Buffer.concat([Buffer.from('AWZ1'), n, zl.deflateRawSync(raw)]) : raw });
+};
 const http = require('http'), fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../../../../..');
 const argv = process.argv.slice(2);
@@ -67,8 +75,7 @@ async function run(b, base, ap) {
   // pk-compare-mass: a test file with slide 5 only (the made lines are checked on slides 9 and 2); G3: the real lessons/guide3 file
   // the live site reads the Guide lines from the lesson's one file (databundles.js): without its guide3 part, the read
   // goes on to the per-lesson path and the mock below
-  await ctx.route(/\/lessons\/bundles\/pk-compare-mass\.json/, async r => { const res = await r.fetch(); if (!res.ok()) return r.fulfill({ response: res });
-    const j = await res.json(); delete j.guide3; r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }); });
+  await ctx.route(/\/lessons\/bundles\/pk-compare-mass\.z/, r => editBundle(r, j => { delete j.guide3; }));
   await ctx.route(/\/lessons\/guide3\/pk-compare-mass\.json/, r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(HAND) }));
   const pg = await ctx.newPage(); pg.errs = [];
   pg.on('pageerror', e => pg.errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) pg.errs.push(m.text()); });
