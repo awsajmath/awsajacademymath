@@ -6,6 +6,8 @@ digit-box form, so Same is the lesson's form and Easier / Harder step to choices
     clock_read   kind (past | to | half | oclock | hour | digital | ampm | h24), ask, it (False: no "It is"), part, s
     money_count  kind (dh | dhs | riyals | qrdhw | qrdh | dec), ask, words (the money listed in the question), s
     clock_match  look (g1 | plain | dframe | light: the lesson's digital card), h24, draw (its draw words, {t}), s
+    time_words, time_ampm  look (the lesson's digital card), s = 0, af = 'box'
+    time_digital           part (True: the words say "in the evening"; Same prints the a.m. or p.m.), s = 0, af = 'box'
 
     wording(type, text, answer="", pic=()) -> dict of params (pic: the picture's numbers, coverage_strands.pic_numbers)
 """
@@ -145,9 +147,28 @@ def match(text, pic):
     return P
 
 
+def circle_time(t, text, pic):
+    """time_words, time_digital, time_ampm (circle the time, the digital card): the lesson's card look; time_digital: does
+    the lesson say the time of day ("quarter past 9 in the evening")? One size (s 0); af 'box' (Same writes the boxes)."""
+    ask, work = _parts(text)
+    svg = getattr(pic, "svg", "") or ""
+    P = dict(af="box", s=0)
+    for col, look in _LOOKS:
+        if col in svg:
+            P["look"] = look
+            break
+    if t == "time_digital":
+        P.setdefault("look", "light")
+        if re.search(r" in the (?:morning|afternoon|evening)\.$", ask):
+            P["part"] = True
+    return P
+
+
 def wording(t, text, answer="", pic=()):
     if t == "clock_match":
         return match(text, pic)
+    if t in ("time_words", "time_digital", "time_ampm"):
+        return circle_time(t, text, pic)
     if t == "clock_read":
         return clock(text, answer)
     if t == "money_count":

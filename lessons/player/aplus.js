@@ -207,6 +207,7 @@
     const W = {};                  // panel id -> { id, k, el, where: 'tab'|'stage'|'float'|'overlay', tucked, used, upd }
     let view = 'slides', quiet = 0, penOff = 0, released = false, restoring = false;
     const saved = LS.get(KEY, null);
+    let tzNow = 1;                 // the panel's size from Aa (0.7 to 1.5), set by the Aa pop-up below
     if (saved) Object.assign(S, { collapsed: !!saved.collapsed, width: saved.width || null, active: saved.active || 'guide', two: saved.two || null, width2: saved.width2 || null });
     let bootQuiet = 0;
     function save() {
@@ -239,7 +240,8 @@
     // the panel widens to half the screen only while a tool that needs more room is the tab on show (Tim, 4 Dec: base-ten
     // layout C, its buttons in a column beside the picture); the slide shrinks to match
     const needW = () => { const w = isTool(S.active) && W[kOf(S.active)]; return w && w.where === 'tab' && wideOf(w.k) ? Math.round(innerWidth * 0.5) : 0; };
-    const openW = () => Math.round(Math.min(maxW(), Math.max(340, Math.max(S.width || defW(), needW()) * zTab())));
+    // a width the teacher dragged to wins over that (Tim, 12 Dec: drag the panel narrower and the tool gets smaller to fit)
+    const openW = () => Math.round(Math.min(maxW(), Math.max(340, (S.width || Math.max(defW(), needW())) * zTab())));
     // a split beside the problem on a narrow screen would leave the problem too small to read: the deck folds to its rail
     // by itself (not remembered); a tap on a tab or ⟩ opens it again (then it stays open for that tool)
     let autoFold = false, autoKeep = null;
@@ -888,6 +890,8 @@
     // fit each hosted tool to its box: the whole tool shows, the main controls at the top, no scroll if it can be helped
     function fitTool(w) {
       const el = w.el;
+      // the panel's size (Aa, Tim 12 Dec: like zoom, smaller or bigger): a kit tool in a tab takes it as its own size
+      { const tz = Math.max(0.7, Math.min(1.45, tzNow)); if (el._tk && el.isConnected && w.where === 'tab' && el._tk.setZoom && Math.abs((el._tk.z || 1) - tz) > 0.01) el._tk.setZoom(tz); }
       // a band takes the height its kit tool asks for (tool_read): lay out again when the band is off by more than a little
       if (el._tk && el.isConnected && w.where === 'stage' && stageW() === w.id && bandE(edgeOf(w.k))) { const b = curBox(), r = stHost.getBoundingClientRect(); if (b && Math.abs(b.h - r.height) > 3) layout(false); }
       if (!el.isConnected || !el._setZ || (w.where !== 'tab' && w.where !== 'stage')) return;
@@ -1207,11 +1211,14 @@
     // device (awsajPlayer:aplus:textSize). The Guide, Support and Contents tabs grow; a tool in a tab keeps its own size.
     (function () {
       const btn = $('#apTsz'), pop = h('div', 'ap-ui'); pop.id = 'apTszPop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Text size of this panel'); pop.hidden = true;
-      pop.innerHTML = '<div class="row"><span class="a1" aria-hidden="true">A</span><input type="range" min="100" max="160" step="5" aria-label="Text size of this panel, percent"><span class="a2" aria-hidden="true">A</span><b></b></div><small>Text size of this panel</small>';
+      // Tim, 12 Dec: like the browser's zoom, smaller or bigger, and the whole panel (text, buttons, tools) together
+      pop.innerHTML = '<div class="hd">Size of this panel</div><div class="row tz-row"><button type="button" class="tz-b" data-d="-1" aria-label="Smaller">−</button><b></b><button type="button" class="tz-b" data-d="1" aria-label="Bigger">+</button></div>' +
+        '<input type="range" min="70" max="150" step="5" aria-label="Size of this panel, percent"><div class="ticks"><span>70%</span><span>100%</span><span>150%</span></div><small>Text, buttons and tools grow or shrink together.</small>';
       body.appendChild(pop);
       const rng = $('input', pop), out = $('b', pop);
-      const apply = v => { v = Math.max(100, Math.min(160, Math.round(+v / 5) * 5 || 100)); deck.style.setProperty('--ap-tz', (v / 100).toFixed(2)); rng.value = v; out.textContent = v + '%';
-        btn.classList.toggle('on', v !== 100); return v; };
+      const apply = v => { v = Math.max(70, Math.min(150, Math.round(+v / 5) * 5 || 100)); deck.style.setProperty('--ap-tz', (v / 100).toFixed(2)); rng.value = v; out.textContent = v + '%';
+        btn.classList.toggle('on', v !== 100); tzNow = v / 100; Object.values(W).forEach(w => { try { fitTool(w); } catch (e) { /* */ } }); return v; };
+      pop.addEventListener('click', e => { const b = e.target.closest('.tz-b'); if (b) LS.set('textSize', apply(+rng.value + 10 * +b.dataset.d)); });
       apply(LS.get('textSize', 100));
       const place = () => { const r = btn.getBoundingClientRect(); pop.style.top = (r.bottom + 6) + 'px'; pop.style.left = Math.max(8, Math.min(innerWidth - 276, r.right - 268)) + 'px'; };
       const show = on => { pop.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); if (on) place(); };
@@ -1254,7 +1261,7 @@
           (isTool(S.active) && W[kOf(S.active)] && !isOut(W[kOf(S.active)]) ? row('pop', 'float', `Float “${esc(meta(S.active).name)}”`) : '') +
           (Object.keys(W).length ? row('closetools', 'x', 'Close all tools') : '') +
           `<h6>Whole lesson</h6>` + row('print', 'print', 'Print checklist', 'Shift P') + row('whole', 'book', 'Whole guide') +
-          row('group', 'print', 'Group view<small>one group, one page: opens a new tab</small>') +
+          row('short', 'clock', 'Short lesson<small>a review part and a teaching part, 20 minutes each</small>') +
           (pdfUrl ? row('pdf', 'pdf', 'Open the PDF<small>the student sheet PDF, in a new tab</small>') : '') + row('fs', 'fs', 'Full screen', 'F') +
           row('pd', 'slides', (() => { try { return window.top !== window && !!window.top.AwsajPD; } catch (x) { return false; } })() ? 'Show the PD slides<small>this lesson keeps its place</small>' : 'PD mode<small>the PD slides and this lesson; each keeps its place</small>') +
           row('home', 'path', esc(back)) + `</div>` +
@@ -1265,6 +1272,7 @@
       $('#apLesson').classList.toggle('on', !!show);
     }
     A.lessonMenu = lessonMenu;
+    A.renderPos = () => renderPos();          // short.js: the position line says "Short · slide 4 / 9"
     $('#apLesson').onclick = e => { e.stopPropagation(); lessonMenu(!lmenu.classList.contains('on')); };
     // Print and Full screen in the header itself (Tim, 29 Nov: "it should be on all lesson viewer menus"), not only in the Lesson menu
     $('#apHdrPrint').onclick = () => { const N2 = window.AwsajNav || {}; if (N2.openPrint) N2.openPrint(); else window.print(); };
@@ -1286,7 +1294,7 @@
       if (c === 'extra') { P.extraPractice(); setTimeout(renderBits, 60); }
       if (c === 'big') { if (view !== 'slides') setView('slides'); setTimeout(() => $('#pkBig').click(), 150); }
       if (c === 'pd') { let T = null; try { T = window.top !== window && window.top.AwsajPD; } catch (x) { } if (T) T.show('deck'); else location.href = new URL('../../pd-mode.html?show=site&u=' + encodeURIComponent(location.pathname + location.search + location.hash), location.href).href; }
-      if (c === 'group') window.open(new URL('group.html', location.href).href, '_blank', 'noopener');
+      if (c === 'short') { if (window.AwsajShort) window.AwsajShort.open(); }   // the old Group view (group.html) is retired: it opens this too
       if (c === 'pdf') { if (pdfUrl) window.open(pdfUrl, '_blank', 'noopener'); }
       if (c === 'fs') $('#fs').click();
       if (c === 'home') goBack();
@@ -1370,7 +1378,7 @@
     function renderPos() {
       const cp = P.currentProblem(), lab = curLabel();
       let sub = '';
-      if (view === 'slides') sub = `Slide ${N.cur() + 1} of ${P.slides.length}`;
+      if (view === 'slides') sub = window.AwsajShort && window.AwsajShort.on() ? 'Short · slide ' + window.AwsajShort.pos() : `Slide ${N.cur() + 1} of ${P.slides.length}`;
       else { const q = N.sheetQ(); const n = P.sheetPages().length; sub = q ? `Page ${q.p + 1}${n ? ' of ' + n : ''}` : 'Sheet'; }
       $('#apPos').innerHTML = `<span>${esc(lab)}</span><small>${esc(sub)}</small>`;
       $('#apPos').title = cp && cp.text ? cp.text : lab;

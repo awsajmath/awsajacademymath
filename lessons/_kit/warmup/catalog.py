@@ -33,6 +33,11 @@ BANK_NAME = {'cpv': 'Counting and Place Value', 'addsub': 'Addition and Subtract
              'stats': 'Statistics', 'algebra': 'Algebra and Ratio'}
 ALGEBRA = re.compile(r'\bratio|express|equation|formula|order of operations|brackets|braces|given rule|growing shape|'
                      r'number pattern|two sequences|pairs of values|two unknowns|substitution|scale drawing|scale factor|proportion|recipe', re.I)
+# Custom lessons that are not prereq.json steps (so no calendar match by slug): their week on the pacing page (handoff/scripts/
+# pacing.json, by title), so a warm-up reviews only what was taught before. K Equal parts (enrichment, not on a pacing):
+# with the K shape lessons, just before the K half lessons.
+WEEK_EXTRA = {'k-equal-parts': 29, 'g3-one-step-multiplication-and-division-word-problems': 6,
+              'g3-draw-scaled-picture-and-bar-graphs': 26, 'g5-convert-customary-units-of-weight-and-capacity': 19}
 GMAP = {'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5', 'Kindergarten': 'K', 'PK4': 'PK'}
 
 
@@ -132,6 +137,7 @@ def rows():
             else:
                 n = re.search(r'#(\d+)', l.get('wrm') or '')
                 wk = min(36, 2 + int(n.group(1))) if n else 20
+        if not on and s in WEEK_EXTRA: wk = WEEK_EXTRA[s]
         out[s] = dict(slug=s, id=l['id'], grade=g, title=l['title'], ccss=l.get('ccss', ''), strand=strand,
                       bank=_bank(strand, l['title'], l.get('ccss')), week=int(wk), on_calendar=on,
                       enrichment=bool(l.get('enrichment')), wrm=l.get('wrm', ''))
