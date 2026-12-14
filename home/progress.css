@@ -115,3 +115,6 @@
 .pg-arow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:1px dashed var(--ink-3);border-radius:10px;padding:5px 8px 5px 12px;font-size:14.5px;color:var(--ink-2)}
 .pg-arow .mono{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:var(--st);border-radius:5px;padding:3px 7px}
 .pg-arow>span:nth-child(2){flex:1}.pg-arow .ll-b{min-height:40px}
+.pg-ticks label:has(.pg-st){flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.pg-st{flex-basis:100%;min-height:40px;margin:2px 0 0 31px;border:2px solid var(--ink);border-radius:9px;background:var(--paper);font:inherit;font-size:14.5px;font-weight:700;padding:0 8px;cursor:pointer}
+.pg-lab{margin:6px 0 6px;font-size:14.5px;font-weight:700;color:var(--ink-2)}

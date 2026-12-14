@@ -139,7 +139,7 @@
   }
   function TodayRows(props) {
     var c = props.c, T = props.today;
-    if (!T.length) return h("p", { className: "pg-none", "data-pg-today-none": 1 }, props.empty || "Every lesson in this class's lists is marked taught.");
+    if (!T.length) return h("p", { className: "pg-none", "data-pg-today-none": 1 }, props.empty || "Every lesson in this group's lists is marked taught.");
     return h("div", { className: "pg-today", "data-pg-today": c.id }, T.map(function (t) {
       var line = function (kind, x) { return h("div", { className: "pg-tl", key: kind, "data-pg-line": kind },
         h("span", { className: "pg-tag mono " + kind.toLowerCase() }, kind), h("div", { className: "pg-tt" }, h("b", null, x.title), h("small", null, (x.L.sub || []).join(" · "))),
@@ -165,7 +165,7 @@
     var x = pop && pop.x, on = x && (x.t === "l" ? P.isTaught(c.id, x.key) : P.isGiven(c.id, x.key));
     return h("section", { className: "ll-map gb pg-bars", "data-pg-bars": l.id, style: Object.assign({ "--gb-n": Math.min(longest, 24) }, vars(l.color)) },
       l.start.length ? h("div", { className: "gb-srow" }, h("span", { className: "pwg-lab" }, "Start"), l.start.map(test), h("small", null, "it shows where each student starts")) : null,
-      off.length ? h("div", { className: "sg-fold pg-fold", "data-pg-fold": peekS[0] ? "shown" : "hidden" }, h("span", null, h("b", null, off.map(function (r) { return r.name; }).join(", ")), peekS[0] ? " shown faded: below this class's start (" + GNAME[l.startG] + ")" : " hidden (starting at " + GNAME[l.startG] + ")"),
+      off.length ? h("div", { className: "sg-fold pg-fold", "data-pg-fold": peekS[0] ? "shown" : "hidden" }, h("span", null, h("b", null, off.map(function (r) { return r.name; }).join(", ")), peekS[0] ? " shown faded: below this group's start (" + GNAME[l.startG] + ")" : " hidden (starting at " + GNAME[l.startG] + ")"),
         h("button", { type: "button", "aria-expanded": peekS[0], onClick: function () { peekS[1](!peekS[0]); } }, peekS[0] ? "Hide" : "Show")) : null,
       l.rows.map(function (r) {
         if (r.off && !peekS[0]) return null;
@@ -224,6 +224,8 @@
   function Picker(props) {
     var P = AP(), D = props.D, c = props.c, pk0 = c ? P.picks(c.id) : { grade: "", pace: "Standard", domains: null, strands: [] };
     var nameS = React.useState(c ? c.name : ""), gS = React.useState(pk0.grade), paceS = React.useState(pk0.pace), domS = React.useState(pk0.domains), strS = React.useState(pk0.strands), errS = React.useState(""), delS = React.useState(false);
+    // where the class starts in each ticked strand (Tim, 14 Dec): picked right here, changeable any time; "" = all grades
+    var stS = React.useState(function () { var o = {}; if (c) pk0.strands.forEach(function (id) { o[id] = P.startGrade(c.id, id) || ""; }); return o; });
     var ref = React.useRef(null);
     React.useEffect(function () { var k = function (e) { if (e.key === "Escape") { e.stopPropagation(); props.onClose(); } }; window.addEventListener("keydown", k, true); var f = ref.current && ref.current.querySelector("input"); if (f) f.focus();
       return function () { window.removeEventListener("keydown", k, true); }; }, []);
@@ -232,34 +234,41 @@
     var toggleStr = function (id) { strS[1](strS[0].indexOf(id) >= 0 ? strS[0].filter(function (x) { return x !== id; }) : strS[0].concat([id])); };
     var save = function () {
       var name = nameS[0].replace(/\s+/g, " ").trim();
-      if (!name) { errS[1]("Give the class a name first."); return; }
-      if (!gS[0] && !strS[0].length) { errS[1]("Tick at least one thing this class works on."); return; }
+      if (!name) { errS[1]("Give the group a name first."); return; }
+      if (!gS[0] && !strS[0].length) { errS[1]("Tick at least one thing this group works on."); return; }
       if (gS[0] && domS[0] && !domS[0].length && !strS[0].length) { errS[1]("Tick at least one domain or strand."); return; }
       var picks = { grade: gS[0], pace: paceS[0], domains: gS[0] ? domS[0] : null, strands: strS[0] };
-      if (c) { P.renameClass(c.id, name); P.setPicks(c.id, picks); } else if (!P.addClass(name, picks)) { errS[1]("This browser already holds 12 classes. Remove one first."); return; }
+      var cid = c ? c.id : P.addClass(name, picks);
+      if (!cid) { errS[1]("This browser already holds 12 groups. Remove one first."); return; }
+      if (c) { P.renameClass(c.id, name); P.setPicks(c.id, picks); }
+      strS[0].forEach(function (id) { if ((P.startGrade(cid, id) || "") !== (stS[0][id] || "")) P.setStartGrade(cid, id, stS[0][id] || null); });
       props.onClose(true);
     };
     var chip = function (on, label, onClick, key, extra) { return h("button", Object.assign({ key: key, type: "button", className: "pg-chip" + (on ? " on" : ""), "aria-pressed": on, onClick: onClick }, extra || {}), label); };
     return h("div", { className: "pg-dlg", "data-pg-picker": c ? c.id : "new", onPointerDown: function (e) { if (e.target === e.currentTarget) props.onClose(); } },
       h("div", { className: "pg-box", role: "dialog", "aria-modal": true, "aria-labelledby": "pgPickH", ref: ref },
-        h("header", null, h("small", { className: "mono" }, c ? "Change this class" : "Add a class"), h("b", { id: "pgPickH" }, c ? "What does " + c.name + " work on?" : "Make a class")),
+        h("header", null, h("small", { className: "mono" }, c ? "Change this instructional group" : "Add an instructional group"), h("b", { id: "pgPickH" }, c ? "What does " + c.name + " work on?" : "Make an instructional group")),
         h("div", { className: "pg-bd" },
-          h("label", { className: "pg-f" }, h("span", null, "Class name"), h("input", { type: "text", value: nameS[0], maxLength: 40, placeholder: "For example: 3B, or Blue group", "data-pg-name": 1, onChange: function (e) { nameS[1](e.target.value); errS[1](""); } }),
-            h("small", null, "A name for the group. Please do not use a student's name.")),
+          h("label", { className: "pg-f" }, h("span", null, "Instructional group name"), h("input", { type: "text", value: nameS[0], maxLength: 40, placeholder: "For example: Tigers, or Blue group", "data-pg-name": 1, onChange: function (e) { nameS[1](e.target.value); errS[1](""); } }),
+            h("small", null, "Any name you like. Change it any time. Please do not use a student's name.")),
           h("p", { className: "pg-h mono" }, "Grade level pathway"),
           h("div", { className: "pg-chips", role: "group", "aria-label": "Grade" }, chip(!gS[0], "None", function () { gS[1](""); domS[1](null); }, "none"),
             ORDER.map(function (g) { return chip(gS[0] === g, g === "PK" ? "PK4" : g === "K" ? "K" : "Grade " + g.slice(1), function () { gS[1](g); domS[1](null); }, g, { "data-pg-grade": g }); })),
           gS[0] ? h(React.Fragment, null,
-            h("div", { className: "pg-chips", role: "group", "aria-label": "Pacing" }, AP().PACES.map(function (p) { return chip(paceS[0] === p, p + " pacing", function () { paceS[1](p); domS[1](null); }, p); })),
+            h("p", { className: "pg-lab" }, "Which pacing?"), h("div", { className: "pg-chips", role: "group", "aria-label": "Pacing", "data-pg-pace": 1 }, AP().PACES.map(function (p) { return chip(paceS[0] === p, p + " pacing", function () { paceS[1](p); domS[1](null); }, p); })),
+            h("p", { className: "pg-lab" }, "Which domains?"),
             h("div", { className: "pg-ticks", role: "group", "aria-label": "Domains" }, blocks.map(function (b) { return h("label", { key: b.b }, h("input", { type: "checkbox", checked: domOn(b.b), "data-pg-dom": b.b, onChange: function () { toggleDom(b.b); } }),
               h("i", { style: { background: b.color } }), h("span", null, b.name), h("small", null, plural(b.lessons.length, "lesson"))); }))) : null,
           h("p", { className: "pg-h mono" }, "Intervention pathway"),
           h("div", { className: "pg-ticks", role: "group", "aria-label": "Strands" }, (D.pw.strands || []).map(function (s) { return h("label", { key: s.id }, h("input", { type: "checkbox", checked: strS[0].indexOf(s.id) >= 0, "data-pg-strand": s.id, onChange: function () { toggleStr(s.id); } }),
-            h("i", { style: { background: strandCol(s.id) } }), h("span", null, s.name)); })),
+            h("i", { style: { background: strandCol(s.id) } }), h("span", null, s.name),
+            strS[0].indexOf(s.id) >= 0 ? h("select", { className: "pg-st", "aria-label": "Starting grade for " + s.name, "data-pg-pick-start": s.id, value: stS[0][s.id] || "", onClick: function (e) { e.preventDefault ? null : null; },
+              onChange: function (e) { var o = Object.assign({}, stS[0]); o[s.id] = e.target.value; stS[1](o); } },
+              h("option", { value: "" }, "Start: all grades"), s.rungs.filter(function (r) { return r.steps.some(function (x) { return x.kind === "core"; }); }).map(function (r) { return h("option", { key: r.grade, value: r.grade }, "Start: " + (GNAME[r.grade] || r.grade)); })) : null); })),
           errS[0] ? h("p", { className: "pg-err", role: "alert" }, errS[0]) : null,
-          h("div", { className: "pg-bt" }, h("button", { type: "button", className: "pri", "data-pg-save": 1, onClick: save }, c ? "Save" : "Make the class"), h("button", { type: "button", onClick: function () { props.onClose(); } }, "Cancel"),
+          h("div", { className: "pg-bt" }, h("button", { type: "button", className: "pri", "data-pg-save": 1, onClick: save }, c ? "Save" : "Make the group"), h("button", { type: "button", onClick: function () { props.onClose(); } }, "Cancel"),
             c ? h("span", { style: { flex: 1 } }) : null,
-            c && !delS[0] ? h("button", { type: "button", className: "del", "data-pg-del": 1, onClick: function () { delS[1](true); } }, "Remove this class") : null,
+            c && !delS[0] ? h("button", { type: "button", className: "del", "data-pg-del": 1, onClick: function () { delS[1](true); } }, "Remove this group") : null,
             c && delS[0] ? h("button", { type: "button", className: "del sure", "data-pg-del-sure": 1, onClick: function () { P.removeClass(c.id); props.onClose(true); } }, "Yes, remove it and its marks") : null),
           h("p", { className: "pg-fine" }, "Saved in this browser on this device. The page shows only what you tick; change it any time."))));
   }
@@ -270,7 +279,7 @@
     var openS = React.useState(null), open = lists.some(function (l) { return l.id === openS[0]; }) ? openS[0] : null;
     return h("div", { className: "pg-class", "data-pg-class": c.id, style: { "--cc": c.color } },
       h("section", { className: "pg-sec" }, h("h3", { className: "pg-sh" }, h("span", { className: "mono" }, "Today's lessons"), h("small", null, "from both pathways: what " + c.name + " is taught next")),
-        h(TodayRows, { c: c, today: today, empty: lists.length ? null : "Nothing ticked yet. Press Change to pick what this class works on." })),
+        h(TodayRows, { c: c, today: today, empty: lists.length ? null : "Nothing ticked yet. Press Change to pick what this group works on." })),
       h("section", { className: "pg-sec" }, h("h3", { className: "pg-sh" }, h("span", { className: "mono" }, "Working on"),
         h("button", { type: "button", className: "pg-btn", "data-pg-change": 1, onClick: props.onChange }, Ic("gear", 18), "Change")),
         h("div", { className: "pg-cards" }, lists.map(function (l) { var s = stats(c, l);
@@ -281,7 +290,7 @@
             h("span", { className: "pg-more" }, open === l.id ? "Hide the lessons" : "Show the lessons", Ic("down", 16))); }))),
       lists.map(function (l) { return open === l.id ? h("section", { key: l.id, className: "pg-sec pg-list", "data-pg-list": l.id },
         h("h3", { className: "pg-sh" }, h("span", { className: "mono" }, l.name), h("small", null, "one block per lesson, in order. Tap a block to mark it or open the lesson."),
-          l.kind === "strand" ? h("label", { className: "pg-start", title: "Where this class starts in this strand. Grades below it are folded away, never deleted." }, "Starting at",
+          l.kind === "strand" ? h("label", { className: "pg-start", title: "Where this group starts in this strand. Grades below it are folded away, never deleted." }, "Starting at",
             h("select", { value: l.startG || "", "data-pg-start": l.strand, onChange: function (e) { P.setStartGrade(c.id, l.strand, e.target.value || null); } },
               h("option", { value: "" }, "all grades"), l.rows.map(function (r) { return h("option", { key: r.id, value: r.id }, r.name); }))) : null,
           l.href ? h("a", { className: "pg-btn", href: l.href }, "Open the strand page") : null),
@@ -292,9 +301,9 @@
   function AllClasses(props) {
     var D = props.D, L = props.classes;
     return h("div", { className: "pg-all", "data-pg-all": 1 },
-      h("section", { className: "pg-sec" }, h("h3", { className: "pg-sh" }, h("span", { className: "mono" }, "Today's lessons"), h("small", null, "every class, from both pathways")),
-        L.map(function (c) { var lists = listsOf(c, D); return h("div", { key: c.id, className: "pg-band", style: { "--cc": c.color } }, h("h4", null, h("i"), c.name), h(TodayRows, { c: c, today: todayOf(c, lists), empty: lists.length ? null : "Nothing ticked yet for this class." })); })),
-      h("section", { className: "pg-sec" }, h("h3", { className: "pg-sh" }, h("span", { className: "mono" }, "Progress"), h("small", null, "one card per class")),
+      h("section", { className: "pg-sec" }, h("h3", { className: "pg-sh" }, h("span", { className: "mono" }, "Today's lessons"), h("small", null, "every group, from both pathways")),
+        L.map(function (c) { var lists = listsOf(c, D); return h("div", { key: c.id, className: "pg-band", style: { "--cc": c.color } }, h("h4", null, h("i"), c.name), h(TodayRows, { c: c, today: todayOf(c, lists), empty: lists.length ? null : "Nothing ticked yet for this group." })); })),
+      h("section", { className: "pg-sec" }, h("h3", { className: "pg-sh" }, h("span", { className: "mono" }, "Progress"), h("small", null, "one card per group")),
         h("div", { className: "pg-cards wide" }, L.map(function (c) { var lists = listsOf(c, D);
           return h("div", { key: c.id, className: "pg-card cls", "data-pg-classcard": c.id, style: { "--cc": c.color } },
             h("span", { className: "pg-ck2" }, h("i", { style: { background: c.color } }), h("b", null, c.name)),
@@ -312,14 +321,14 @@
       h("span", { style: { flex: 1 } }), h("span", { className: "pg-saved", title: "Step 1: saved in this browser on this device. Saving to the database with your name and PIN comes next." }, Ic("check", 16), "Saved in this browser"));
     var body;
     if (!D) body = h("p", { className: "pg-none" }, "Loading…");
-    else if (!L.length) body = h("div", { className: "pg-empty", "data-pg-empty": 1 }, h("h3", { className: "serif" }, "Make your first class."),
-      h("p", null, "A class is one group you teach. Give it a name, tick what it works on, and this page shows what is taught and what comes next. Marks you make on any lesson show here too."),
-      h("button", { type: "button", className: "pg-btn pri big", "data-pg-add": 1, onClick: function () { pickS[1]("new"); } }, "+ Make a class"));
+    else if (!L.length) body = h("div", { className: "pg-empty", "data-pg-empty": 1 }, h("h3", { className: "serif" }, "Make your first instructional group."),
+      h("p", null, "An instructional group is one group you teach. Give it any name, tick what it works on, and this page shows what is taught and what comes next. Marks you make on any lesson show here too."),
+      h("button", { type: "button", className: "pg-btn pri big", "data-pg-add": 1, onClick: function () { pickS[1]("new"); } }, "+ Make a group"));
     else body = h(React.Fragment, null,
-      h("div", { className: "pg-tabs" + (L.length > 1 ? "" : " one"), role: "tablist", "aria-label": "Classes" },
-        L.length > 1 ? h("button", { type: "button", role: "tab", "aria-selected": tab === "all", className: "pg-tab" + (tab === "all" ? " on" : ""), "data-pg-tab": "all", onClick: function () { tabS[1]("all"); } }, "All classes") : null,
+      h("div", { className: "pg-tabs" + (L.length > 1 ? "" : " one"), role: "tablist", "aria-label": "Instructional groups" },
+        L.length > 1 ? h("button", { type: "button", role: "tab", "aria-selected": tab === "all", className: "pg-tab" + (tab === "all" ? " on" : ""), "data-pg-tab": "all", onClick: function () { tabS[1]("all"); } }, "All groups") : null,
         L.length > 1 ? L.map(function (c) { var on = tab === "class" && cur.id === c.id; return h("button", { key: c.id, type: "button", role: "tab", "aria-selected": on, className: "pg-tab" + (on ? " on" : ""), "data-pg-tab": c.id, style: { "--cc": c.color }, onClick: function () { P.setCurrent(c.id); tabS[1]("class"); } }, h("i"), c.name); }) : null,
-        h("button", { type: "button", className: "pg-tab add", "data-pg-add": 1, onClick: function () { pickS[1]("new"); } }, "+ Add a class")),
+        h("button", { type: "button", className: "pg-tab add", "data-pg-add": 1, onClick: function () { pickS[1]("new"); } }, "+ Add a group")),
       tab === "all" ? h(AllClasses, { D: D, classes: L, onOpen: function (id) { P.setCurrent(id); tabS[1]("class"); window.scrollTo(0, 0); } })
         : h(ClassPage, { key: cur.id, c: cur, D: D, onChange: function () { pickS[1](cur.id); } }));
     return h("div", { className: "pg-page", "data-pg-page": 1 }, head, body,
@@ -328,7 +337,7 @@
   // the top bar's button: Progress, with the open class beside it
   function TopBtn(props) {
     useStore(); var P = AP(), c = P && P.real ? P.classes().find(function (x) { return x.id === P.current(); }) : null, on = props.on;
-    return h("button", { type: "button", onClick: props.onClick, "data-nav": "progress", "aria-current": on ? "page" : undefined, title: "Progress: what each of your classes has been taught, and what comes next",
+    return h("button", { type: "button", onClick: props.onClick, "data-nav": "progress", "aria-current": on ? "page" : undefined, title: "Progress: what each of your instructional groups has been taught, and what comes next",
       className: "pg-top" + (on ? " on" : "") }, Ic("check", 20), "Progress", c ? h("span", { className: "pg-topc", "data-pg-topclass": c.id }, h("i", { style: { background: c.color } }), c.name) : null);
   }
   window.AwsajProgressPage = { Page: Page, TopBtn: TopBtn, listsOf: listsOf, todayOf: todayOf, loadAll: loadAll };

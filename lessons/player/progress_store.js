@@ -14,7 +14,7 @@
      isGiven(classId, testKey)  give(classId, testKey, on) -> Promise        (a test is only ticked "given": no dates, no scores)
      startGrade(classId, strandId)   setStartGrade(classId, strandId, grade) -> Promise
      teacher() / setTeacher(name)    lastUsed() -> [classId]                 pageUrl() -> the Progress page's address
-     ask(key, {title, only, end}) -> Promise   the "Taught for which class?" pop-up (tick one or more, Save)
+     ask(key, {title, only, end}) -> Promise   the "Taught for which group?" pop-up (tick one or more, Save)
      button(key, {title, cls}) -> a "Taught" button element that stays in step
    event 'awsaj-progress-change' on window after every change (also when another tab changes the store).
 
@@ -104,7 +104,7 @@
     openPage: function () { if (typeof window.__goto === 'function') { closeDlg(); window.__goto({ p: 'progress' }); window.scrollTo(0, 0); } else location.href = P.pageUrl(); }
   };
 
-  // ---------- the pop-up: "Taught for which class?"
+  // ---------- the pop-up: "Taught for which group?"
   var CSS = '' +
     '#awpDlg{position:fixed;inset:0;z-index:99990;display:grid;place-items:center;background:rgba(26,22,20,.5);padding:16px;font-family:Archivo,"Segoe UI",system-ui,sans-serif}' +
     '#awpDlg .awp-box{width:min(440px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#FBF7EF;color:#1A1614;border-radius:16px;box-shadow:0 22px 60px rgba(0,0,0,.45)}' +
@@ -159,7 +159,7 @@
     if (!okKey(key)) return Promise.resolve(false);
     if (o.only && cls(o.only)) return P.mark(o.only, key, !P.isTaught(o.only, key));
     if (!L.length) {
-      var pr = openDlg('Mark as taught', o.title || 'This lesson', '<p class="awp-q">Make a class first.</p><p class="awp-fine" style="margin:0 0 14px;font-size:15.5px">A class is one group you teach. You give it a name on the Progress page, then every lesson you mark shows there.</p>' +
+      var pr = openDlg('Mark as taught', o.title || 'This lesson', '<p class="awp-q">Make an instructional group first.</p><p class="awp-fine" style="margin:0 0 14px;font-size:15.5px">An instructional group is one group you teach. You give it a name on the Progress page, then every lesson you mark shows there.</p>' +
         '<div class="awp-bt"><a class="pri" href="' + esc(P.pageUrl()) + '" data-awp-page>Open the Progress page</a><button type="button" data-awp-x>' + (o.end ? 'Not now' : 'Cancel') + '</button></div>');
       dlg.querySelector('[data-awp-x]').onclick = function () { closeDlg(); };
       dlg.querySelector('[data-awp-page]').onclick = function (e) { if (typeof window.__goto === 'function') { e.preventDefault(); P.openPage(); } };
@@ -168,11 +168,11 @@
     if (L.length === 1 && !o.end) return P.mark(L[0].id, key, !P.isTaught(L[0].id, key));
     var on = P.taughtFor(key), pre = on.length ? on : (s.last.length ? s.last : [P.current()]), cur = P.current();
     var p = openDlg(o.end ? 'End of the lesson' : 'Mark as taught', o.title || 'This lesson',
-      '<p class="awp-q">Taught for which class?</p><div class="awp-cl" role="group" aria-label="Taught for which class?">' +
+      '<p class="awp-q">Taught for which group?</p><div class="awp-cl" role="group" aria-label="Taught for which group?">' +
       L.map(function (c) { return '<label><input type="checkbox" value="' + esc(c.id) + '"' + (pre.indexOf(c.id) >= 0 ? ' checked' : '') + '><i style="background:' + c.color + '"></i><span>' + esc(c.name) + '</span>' +
         (on.indexOf(c.id) >= 0 ? '<small>taught</small>' : c.id === cur && L.length > 1 ? '<small>open now</small>' : '') + '</label>'; }).join('') +
       '</div><div class="awp-bt"><button type="button" class="pri" data-awp-save>Save</button><button type="button" data-awp-x>' + (o.end ? 'Not now' : 'Cancel') + '</button></div>' +
-      '<p class="awp-fine">Tick one or more. Each class\'s Progress page shows it too.' + (on.length ? ' Untick a class to undo.' : '') + '</p><p class="awp-err" role="alert" hidden></p>');
+      '<p class="awp-fine">Tick one or more. Each group\'s Progress page shows it too.' + (on.length ? ' Untick a group to undo.' : '') + '</p><p class="awp-err" role="alert" hidden></p>');
     dlg.querySelector('[data-awp-x]').onclick = function () { closeDlg(); };
     dlg.querySelector('[data-awp-save]').onclick = function () {
       var boxes = [].slice.call(dlg.querySelectorAll('.awp-cl input')), ticked = boxes.filter(function (i) { return i.checked; }).map(function (i) { return i.value; });
@@ -188,7 +188,7 @@
     var names = all.map(function (id) { return cls(id).name; });
     b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on));
     b.innerHTML = (on ? CHECK : '') + '<span class="bl">Taught</span>';
-    b.title = !n ? 'Mark this lesson taught (make a class on the Progress page first)' : names.length ? 'Taught for ' + names.join(', ') + '. Tap to change.' : n > 1 ? 'Mark this lesson taught: it asks for which class' : 'Mark this lesson taught for ' + c.name;
+    b.title = !n ? 'Mark this lesson taught (make an instructional group on the Progress page first)' : names.length ? 'Taught for ' + names.join(', ') + '. Tap to change.' : n > 1 ? 'Mark this lesson taught: it asks for which group' : 'Mark this lesson taught for ' + c.name;
     b.setAttribute('aria-label', on ? 'Taught. Tap to change' : 'Mark as taught');
   }
   P.button = function (key, o) {
