@@ -166,6 +166,11 @@
   const dropCoach = () => { if (coachEl) coachEl.remove(); if (ringEl) ringEl.remove(); coachEl = ringEl = coachCtx = null; };
   // a first-time tip stays while the tool is used; a press anywhere else (the title bar, the lesson, a dialog) puts it away for now
   document.addEventListener('pointerdown', e => { if (coachEl && coachCtx && !coachEl.contains(e.target) && !coachCtx.root.contains(e.target)) dropCoach(); }, true);
+  // Magic color over a tool's picture: magic.js (on window, first) colours the part; the tool's own tap (shade a part, add a
+  // counter) must not also run, so the press stops here, before it reaches the picture (Tim 14 Dec item 7)
+  ['pointerdown', 'pointerup'].forEach(t => document.addEventListener(t, e => {
+    if (document.body.classList.contains('mg-color') && e.target.closest && e.target.closest('.wyt .wy-svg')) e.stopPropagation();
+  }, true));
   const SKIP = ['ink'];
   const snap = s => JSON.stringify(s, function (k, v) { return this === s && SKIP.includes(k) ? undefined : v; });
   const hash = o => { const s = JSON.stringify(o || {}); let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
@@ -233,6 +238,8 @@
     ctx.partAt = el => (el && def.part) ? def.part(ctx, el) : null;
     ctx.getColour = id => def.getCol ? def.getCol(ctx, id) : null;
     ctx.setColour = (id, c) => { if (!def.setCol || !id) return false; ctx.save(); def.setCol(ctx, id, c || null); ctx.draw(); return true; };
+    // Magic color inside a closed loop drawn with the pen on the tool (Tim 14 Dec item 7): the loop fills; the same color again clears it
+    ctx.inkFillAt = (x, y, c) => inkFillAt(ctx, x, y, c);
     ctx.summary = () => def.summary ? def.summary(ctx) : JSON.parse(snap(ctx.s));
     ctx.setZoom = z => { const z0 = ctx.z; ctx.z = clamp(+(+z).toFixed(2), 0.7, 1.45); root.style.setProperty('--z', ctx.z); savePref(ctx); ctx.draw();
       if (ctx.win && ctx.win._wyZoom) ctx.win._wyZoom(z0, ctx.z); if (ctx.win && ctx.win._wyFit) ctx.win._wyFit();
@@ -1235,11 +1242,32 @@
     });
   }
   const pathD = d => d.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + p[1]).join('') + (d.length === 1 ? 'l.1 0' : '');
+  // a pen stroke is a closed loop when it ends near where it began (a hand-drawn circle rarely closes exactly)
+  function closedLoop(d) {
+    if (!d || d.length < 8) return false;
+    let len = 0, x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+    d.forEach((p, i) => { if (i) len += Math.hypot(p[0] - d[i - 1][0], p[1] - d[i - 1][1]); x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); });
+    const gap = Math.hypot(d[0][0] - d[d.length - 1][0], d[0][1] - d[d.length - 1][1]);
+    return x1 - x0 > 12 && y1 - y0 > 12 && gap <= Math.max(30, len * 0.15);
+  }
+  function inPoly(d, x, y) { let o = false; for (let i = 0, j = d.length - 1; i < d.length; j = i++) { const [xi, yi] = d[i], [xj, yj] = d[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) o = !o; } return o; }
+  function inkFillAt(ctx, cx, cy, c) {
+    const svg = ctx.svg(), ink = ctx.s.ink || []; if (!svg || !ink.length) return false;
+    const [x, y] = svgPt(svg, { clientX: cx, clientY: cy });
+    // the smallest closed loop around the tap (a loop drawn inside another fills on its own)
+    let best = -1, ba = Infinity;
+    ink.forEach((st, i) => { if (st.t !== 'pen' && st.t !== 'hi' || !closedLoop(st.d) || !inPoly(st.d, x, y)) return;
+      let a = 0; st.d.forEach((p, k) => { const q = st.d[(k + 1) % st.d.length]; a += p[0] * q[1] - q[0] * p[1]; }); a = Math.abs(a); if (a < ba) { ba = a; best = i; } });
+    if (best < 0) return false;
+    ctx.save();
+    const st = ink[best]; if (st.f === c) delete st.f; else st.f = c;
+    paintInk(ctx); persist(ctx); return true;
+  }
   function paintInk(ctx) {
     const svg = ctx.svg(); if (!svg) return;
     const old = svg.querySelector('.wy-ink'); if (old) old.remove();
     const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'wy-ink');
-    g.innerHTML = (ctx.s.ink || []).map((st, i) => `<path data-ink="${i}" class="${st.t}" d="${pathD(st.d)}" style="stroke:${st.c === 'ink' ? 'var(--ink)' : esc(st.c)}"/>`).join('');
+    g.innerHTML = (ctx.s.ink || []).map((st, i) => st.f ? `<path class="wy-inkf" d="${pathD(st.d)}Z" style="fill:${esc(st.f)}"/>` : '').join('') + (ctx.s.ink || []).map((st, i) => `<path data-ink="${i}" class="${st.t}" d="${pathD(st.d)}" style="stroke:${st.c === 'ink' ? 'var(--ink)' : esc(st.c)}"/>`).join('');
     svg.appendChild(g);
   }
   function under(ctx, e) { const p = ctx.v.pen; p.style.pointerEvents = 'none'; const el = document.elementFromPoint(e.clientX, e.clientY); p.style.pointerEvents = ''; return el; }
