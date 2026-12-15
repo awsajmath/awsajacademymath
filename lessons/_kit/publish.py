@@ -28,7 +28,7 @@ EXCLUDE = [
     'lessons/guide3', 'lessons/player/res', 'lessons/player/paper_matches',
     # build scripts, tests, notes and review pages nothing on the site links to (Tim, 13 Dec)
     '*.py', '*_test.js', 'lessons/HANDOFF.md', 'lessons/player/PROBSTEPS.md', 'lessons/tests/FORM_REPHRASED.md',
-    'tracker/DEPLOY.md', 'lessons/draft-check.html', 'lessons/player/xpsheet_preview.html', 'lessons/tests/pilot.html',
+    'tracker/DEPLOY.md', 'tracker/test', 'lessons/draft-check.html', 'lessons/player/xpsheet_preview.html', 'lessons/tests/pilot.html',
     '*.bundle', '*.lock', 'README.md', '_config.yml', '.assetsignore', '.gitignore', '.nojekyll',
 ]
 RAW_BASE = 'https://raw.githubusercontent.com/timjmills/awsajacademymath/main/'   # public repo: cut-outs live here

@@ -20,7 +20,12 @@
 var VERSION = 'awsaj-v1';
 var MAX_ENTRIES = 800;
 var SLOW_MS = 10000;
-var BACKUP = 'https://awsaj-math.tjm-my-worker.workers.dev/';
+// The site is on two hosts (Tim, 15 Dec): GitHub Pages and Cloudflare (awsajmath.cultivatingthedigital.org). The
+// "Open the backup site" button goes to the other one, so a network that blocks one host can still reach the other.
+var GITHUB = 'https://awsajmath.github.io/awsajacademymath/';
+var CLOUDFLARE = 'https://awsajmath.cultivatingthedigital.org/';
+var BACKUP = /github\.io$/.test(self.location.hostname) ? CLOUDFLARE : GITHUB;
+var HERE = new URL('./', self.location.href).pathname;   // this copy's site root: /awsajacademymath/ or /
 
 self.addEventListener('install', function (e) {
   self.skipWaiting();
@@ -65,7 +70,7 @@ function kept(req) {
 
 function droppedPage(url) {
   var back = BACKUP;
-  try { var p = new URL(url); back = BACKUP + p.pathname.replace(/^\/awsajacademymath\//, '').replace(/^\//, '') + p.search; } catch (e) {}
+  try { var p = new URL(url); back = BACKUP + (p.pathname.indexOf(HERE) === 0 ? p.pathname.slice(HERE.length) : p.pathname.replace(/^\//, '')) + p.search; } catch (e) {}
   var html = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
     '<title>Connection dropped · Awsaj Math</title><style>' +
     'body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:#f4f7fb;color:#1f2a44;display:flex;min-height:100vh;align-items:center;justify-content:center}' +
