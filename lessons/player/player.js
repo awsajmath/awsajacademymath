@@ -290,6 +290,21 @@
   };
 })();
 /* databundles:end */
+/* offline:start: keep pages working when the school network drops the connection; see sw.js at the site root */
+(function () {
+  'use strict';
+  try {
+    if (typeof navigator === 'undefined' || !('serviceWorker' in navigator) || !window.isSecureContext) return;
+    if (window.__awsajSW || /[?&]nosw\b/.test(location.search)) return;
+    window.__awsajSW = true;
+    var s = document.currentScript && document.currentScript.src;
+    var m = s && s.match(/^(.*\/)(?:lessons\/player\/player|home\/home|lessons\/paper\/paper)\.js(?:[?#].*)?$/);
+    if (!m) return;
+    var go = function () { navigator.serviceWorker.register(m[1] + 'sw.js', { scope: m[1] }).catch(function () {}); };
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+  } catch (e) {}
+})();
+/* offline:end */
 /* Awsaj lesson player: one shared script for every customized lesson.
    A lesson page holds its slides (<section data-sec="...">) and sets window.LESSON:
      { id, grade, gradeName, title, wrm, ccss, tools: [...], notes: [...per slide],
