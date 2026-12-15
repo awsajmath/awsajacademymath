@@ -1,11 +1,12 @@
-# Keep the Cloudflare backup site (Worker "awsaj-math", https://awsaj-math.tjm-my-worker.workers.dev) the same as main
+# Keep the Cloudflare copy of the site (Worker "awsaj-math": https://awsajmath.cultivatingthedigital.org and
+# https://awsaj-math.tjm-my-worker.workers.dev) the same as main. GitHub Pages publishes main by itself
 # (Tim, 15 Dec 2026). Runs on every push to main, and by hand from the Actions tab ("Run workflow").
 # Needs two repository secrets (Settings > Secrets and variables > Actions):
 #   CLOUDFLARE_API_TOKEN   a Cloudflare API token made from the "Edit Cloudflare Workers" template
 #   CLOUDFLARE_ACCOUNT_ID  the account id shown on the Cloudflare dashboard (Workers & Pages, right side)
 # Only the "awsaj-math" Worker is deployed. Never the tracker Worker "awsaj-math-tracker-api".
 # What is uploaded: the repo minus .assetsignore (made by lessons/_kit/publish.py --write).
-name: Deploy Cloudflare backup
+name: Deploy Cloudflare site
 
 on:
   push:
