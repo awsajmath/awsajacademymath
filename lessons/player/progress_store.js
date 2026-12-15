@@ -21,6 +21,17 @@
    The same file adds the Taught button to lesson rows (.ll-ls rows with a Slides link) and to the lesson player's top bar
    (beside Resources), and asks once at the last slide ("Not now" closes). Loaded by index.html, the Intervention pages
    and nav.js (every lesson). */
+/* Tim 15 Dec: lesson TRACKING IS SWITCHED OFF for now. The code stays (the full version is on branch
+   saved/lesson-tracking-15dec). Off hides: the Taught buttons (.awp-t), the top bar's Progress button (.pg-top) and the
+   Intervention pathway's at-a-glance panels ([data-pw-glance]). The store itself keeps working (assessments use it).
+   To switch tracking back on: set window.AWSAJ_TRACKING = true before this file loads. */
+(function () {
+  if (window.AWSAJ_TRACKING === true) return;
+  var add = function () { if (document.getElementById('awpOff') || !document.head) return; var st = document.createElement('style'); st.id = 'awpOff';
+    st.textContent = '.awp-t,.pg-top,[data-nav="progress"],[data-pw-glance]{display:none!important}'; document.head.appendChild(st); };
+  if (document.head) add(); else document.addEventListener('DOMContentLoaded', add);
+})();
+
 (function () {
   'use strict';
   if (window.AwsajProgress) return;      // a store is already there (a test's own store): leave it
