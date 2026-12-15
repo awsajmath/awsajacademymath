@@ -33,7 +33,7 @@
    "say": "Look at our path: today we multiply up to a 4-digit number by a 2-digit number.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to multiply a 4-digit number by a 1-digit number.",
+    "right": "We learned to multiply a 3-digit number by a 2-digit number.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

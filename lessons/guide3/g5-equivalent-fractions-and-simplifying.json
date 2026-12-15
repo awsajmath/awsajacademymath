@@ -30,10 +30,10 @@
   },
   {
    "n": 4,
-   "say": "Last lesson we learned to read, show and partition numbers to 1,000,000, and today we simplify a fraction.",
+   "say": "Look at our path: today we simplify a fraction.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to read, show and partition numbers to 1,000,000.",
+    "right": "We learned to draw a bar model to decide whether to multiply or divide.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
