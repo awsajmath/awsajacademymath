@@ -172,8 +172,9 @@ async function assessments(b) {
   ok(R.rows.every(r => !/\brung\b/i.test(r.text)), 'no "rung" in visible text (now Grade N Intervention)');
   // Week 12 has the intervention quiz only: the Grade 3 Place Value weekly quizzes are still on the old weeks (W10, W11, W13);
   // when render_weekly_quiz.py rebuilds them for the locked calendar, this is 2 again (grade and rung)
-  ok(qz.length >= 1 && qz.every(r => r.links.map(l => l[0]).join() === 'Print,Slides' && r.links.every(([, h]) => { const m = /^lessons\/paper\/\?src=([^&]+)/.exec(h); return m && fs.existsSync(path.join(ROOT, decodeURIComponent(m[1]))); })), 'weekly quizzes open the paper player on real quiz files');
-  ok(qz.every(r => /&print=sheet\.html$/.test(r.links[0][1]) && !/print=/.test(r.links[1][1])), 'quiz Print is the print view, Slides the player');
+  // (13 Dec, v4: a weekly quiz row has Print and Key, that week's own PDFs from weekly-quizzes.json; the quiz items.json is git only, so no Slides)
+  ok(qz.length >= 1 && qz.every(r => r.links.map(l => l[0]).join() === 'Print,Key' && r.links.every(([, h]) => /\.pdf$/.test(h) && fs.existsSync(path.join(ROOT, h)))), 'weekly quizzes: Print and Key open real quiz PDFs ' + JSON.stringify(qz.map(r => r.links)));
+  ok(qz.every(r => /_key\.pdf$|key/i.test(r.links[1][1]) && !/key/i.test(r.links[0][1].split('/').pop())), 'quiz Print is the paper, Key the answer key');
   ok(R.rows.every(r => !/\btest\b|\u2014/i.test(r.text)), 'assessment wording: no "test", no em dashes');
   // only the included types
   await p.evaluate(() => { const c = AwsajHome.load(); c.assess.quiz = false; AwsajHome.save(c); }); await p.waitForTimeout(300);
@@ -188,7 +189,7 @@ async function assessments(b) {
     kinds: [...new Set([...document.querySelectorAll('#maCalendar [data-assess-row]')].map(e => e.dataset.assessRow.replace(/ ·.*/, '')))] }));
   ok(K.weeks.length >= 36 && K.weeks[0] === 'W01' && K.now && K.now.calWeek === 'W12', `calendar: ${K.weeks.length} weeks, this week marked`);
   ok(K.nowTop < 200, 'calendar opens at this week');
-  ok(['grade:Strand assessment, Form A', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:CCSS domain assessment', 'grade:Weekly quiz', 'intervention:Intervention pre-assessment', 'intervention:Intervention post-assessment', 'intervention:Weekly quiz'].every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
+  ok(['grade:Placement check', 'grade:Unit pre-assessment', 'grade:Unit post-assessment', 'grade:CCSS domain assessment', 'grade:Weekly quiz', 'intervention:Placement check', 'intervention:Step check', 'intervention:Weekly quiz']   /* 13 Dec, v4 names */.every(k => K.kinds.includes(k)), 'calendar: every included type over the year ' + K.kinds.join(', '));
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
   ok(!(await p.$('#maCalendar')), 'Escape closes the calendar');
   await noErr(p, 'assessments'); await ctx.close();
@@ -249,10 +250,10 @@ async function teachParts(b) {
   let { ctx, p } = await withClass(b, CLASS, '2026-11-09T08:00:00');
   await home(p); await p.waitForSelector('#maToday [data-today=grade] .hm-tp [data-parts]', { timeout: 20000 }); await p.waitForTimeout(800);
   const T = await p.evaluate(() => { const c = document.querySelector('#maToday [data-today=grade]'), t = c.querySelector('.hm-tp [data-act=teach]').getBoundingClientRect(), q = c.querySelector('.hm-tp [data-parts]').getBoundingClientRect();
-    return { side: Math.abs(t.top - q.top) < 4 && q.left > t.right, h: q.height, chips: [...c.querySelectorAll('.hm-chipw')].map(w => !!w.querySelector('[data-act=teach]') && !!w.querySelector('[data-parts]')),
+    return { side: Math.abs(t.top - q.top) < 4 && q.left > t.right, h: q.height, chips: [...c.querySelectorAll('.hm-chipw:not(.hm-qchip)')].map(w => !!w.querySelector('[data-act=teach]') && !!w.querySelector('[data-parts]')),
       todayAs: [...c.querySelectorAll('[data-today-assess] [data-assess-row]')].map(e => e.innerText.replace(/\n/g, ' | ')) }; });
   ok(T.side && T.h >= 60, 'Today card: Teach, then Parts beside it, both big');
-  ok(T.chips.length >= 3 && T.chips.every(Boolean), 'This week: every lesson chip has Teach and Parts');
+  ok(T.chips.length >= 3 && T.chips.every(Boolean), 'This week: every lesson chip has Teach and Parts');   // (13 Dec, v4: the weekly quiz chip, .hm-qchip, is not a lesson)
   ok(T.todayAs.length >= 1 && T.todayAs.some(x => /Unit post-assessment/.test(x) && /Print/.test(x) && /Key/.test(x)), "Today card shows the day's assessment with Print and Key " + JSON.stringify(T.todayAs));
   // the pop-up: what each button opens
   await p.evaluate(() => { window.__opened = []; window.open = (u) => { window.__opened.push(String(u || '')); return { close() { }, location: {}, document: { write() { } } }; }; });

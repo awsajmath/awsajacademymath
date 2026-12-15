@@ -1,0 +1,2751 @@
+{
+ "strand": "Addition and Subtraction",
+ "skills": [
+  {
+   "id": "bonds",
+   "name": "Number bonds",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-composition-to-10",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-bonds-to-10-2-parts",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-part-whole-model",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-number-bonds-within-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-number-bonds-to-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-introduce-parts-and-wholes",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-systematic-number-bonds-within-10",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-find-and-make-number-bonds-to-20",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-bonds-to-100-tens",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-bonds-to-10",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-apply-number-bonds-within-10",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-complements-to-100",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "add-facts",
+   "name": "Add within 20",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-combine-2-groups",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-add-more",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-doubles-to-10-make-a-double",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-addition-add-together",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-addition-add-more",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-add-by-counting-on-within-20",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-doubles",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-near-doubles",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-add-or-subtract-1-or-2",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-by-making-10",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-three-1-digit-numbers",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "sub-facts",
+   "name": "Subtract within 20",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-take-away",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-how-many-did-i-take-away",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-subtraction-find-a-part",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-subtraction-take-away-how-many-left",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-subtraction-counting-back",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-subtraction-finding-the-difference",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-subtraction-take-away-cross-out-how-many-left",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-subtraction-on-a-number-line",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-subtract-across-10",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-efficient-subtraction",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "fact-families",
+   "name": "Fact families and inverse",
+   "ladder": [
+    {
+     "grade": "K",
+     "slug": "k-fact-families-the-eight-facts",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-fact-families-addition-facts",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-related-facts",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-inverse-operations",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-make-connections",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-checking-strategies",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-inverse-operations-addition-and-subtraction",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "mental",
+   "name": "Add and subtract mentally",
+   "ladder": [
+    {
+     "grade": "K",
+     "slug": "k-add-ones-using-number-bonds",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-subtract-ones-using-number-bonds",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-related-facts",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-and-subtract-1s",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-10-more-10-less",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-and-subtract-10s",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-and-subtract-1s",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-and-subtract-10s",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-and-subtract-100s",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-spot-the-pattern",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-find-1-10-100-1000-more-or-less",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-mental-strategies",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "bridge",
+   "name": "Cross a ten",
+   "ladder": [
+    {
+     "grade": "K",
+     "slug": "k-number-bonds-to-10",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-by-making-10",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-across-a-10",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-subtract-across-10",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-to-the-next-10",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-subtract-from-a-10",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-1s-across-a-10",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-subtract-1s-across-a-10",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-10s-across-a-100",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-subtract-10s-across-a-100",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "column-add",
+   "name": "Add in columns",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-add-more",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-add-ones-using-number-bonds",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-two-2-digit-numbers-across-a-10",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-two-2-digit-numbers-not-across-a-10",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-two-numbers-across-a-10",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-two-numbers-across-a-100",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-two-numbers-no-exchange",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-2-digit-and-3-digit-numbers",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-up-to-four-two-digit-numbers",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-add-two-4-digit-numbers-one-exchange",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-add-and-subtract-integers",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "column-sub",
+   "name": "Subtract in columns",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-take-away",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-subtract-ones-using-number-bonds",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-subtract-two-2-digit-numbers-not-across-a-10",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-subtract-two-numbers-across-a-10",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-subtract-two-numbers-across-a-100",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-subtract-two-numbers-no-exchange",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-add-and-subtract-integers",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "word-problems",
+   "name": "Solve word problems",
+   "ladder": [
+    {
+     "grade": "K",
+     "slug": "k-addition-problems",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-mixed-addition-and-subtraction",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-make-decisions",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-solve-one-step-word-problems-using-bar-models",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multi-step-addition-and-subtraction-problems",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "equations",
+   "name": "Equal sign, missing numbers",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-how-many-did-i-add",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-write-number-sentences",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-find-a-part",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-missing-number-problems",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-compare-number-sentences",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-missing-number-problems",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-compare-calculations",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-find-missing-numbers",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "estimate",
+   "name": "Estimate and check",
+   "ladder": [
+    {
+     "grade": "K",
+     "slug": "k-estimate-on-a-number-line-to-20",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-estimate-numbers-on-a-number-line",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-estimate-answers",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-estimate-answers",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-round-to-check-answers",
+     "key": false
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "slug": "pk-add-more",
+   "grade": "PK",
+   "skills": [
+    "add-facts"
+   ],
+   "requires": [
+    "pk-combine-2-groups",
+    "pk-1-more"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-how-many-did-i-add",
+   "grade": "PK",
+   "skills": [
+    "equations"
+   ],
+   "requires": [
+    "pk-add-more"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "First missing-addend idea."
+  },
+  {
+   "slug": "pk-take-away",
+   "grade": "PK",
+   "skills": [
+    "sub-facts"
+   ],
+   "requires": [
+    "pk-1-less"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-how-many-did-i-take-away",
+   "grade": "PK",
+   "skills": [
+    "sub-facts"
+   ],
+   "requires": [
+    "pk-take-away",
+    "pk-how-many-did-i-add"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-introduce-parts-and-wholes",
+   "grade": "K",
+   "skills": [
+    "bonds"
+   ],
+   "requires": [
+    "pk-composition-to-10"
+   ],
+   "ladder": [
+    "pk-composition-to-10"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Bridge into the part-whole model."
+  },
+  {
+   "slug": "k-part-whole-model",
+   "grade": "K",
+   "skills": [
+    "bonds"
+   ],
+   "requires": [
+    "k-introduce-parts-and-wholes",
+    "pk-composition-to-10"
+   ],
+   "ladder": [
+    "pk-composition-to-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-write-number-sentences",
+   "grade": "K",
+   "skills": [
+    "equations",
+    "add-facts"
+   ],
+   "requires": [
+    "k-part-whole-model",
+    "pk-combine-2-groups"
+   ],
+   "ladder": [
+    "pk-combine-2-groups"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "First use of + and =."
+  },
+  {
+   "slug": "k-fact-families-addition-facts",
+   "grade": "K",
+   "skills": [
+    "fact-families"
+   ],
+   "requires": [
+    "k-write-number-sentences"
+   ],
+   "ladder": [
+    "pk-composition-to-10"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-number-bonds-within-10",
+   "grade": "K",
+   "skills": [
+    "bonds"
+   ],
+   "requires": [
+    "k-part-whole-model"
+   ],
+   "ladder": [
+    "pk-composition-to-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-systematic-number-bonds-within-10",
+   "grade": "K",
+   "skills": [
+    "bonds"
+   ],
+   "requires": [
+    "k-number-bonds-within-10"
+   ],
+   "ladder": [
+    "pk-composition-to-10"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-number-bonds-to-10",
+   "grade": "K",
+   "skills": [
+    "bonds"
+   ],
+   "requires": [
+    "k-number-bonds-within-10",
+    "k-represent-objects"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-addition-add-together",
+   "grade": "K",
+   "skills": [
+    "add-facts"
+   ],
+   "requires": [
+    "k-write-number-sentences",
+    "k-part-whole-model"
+   ],
+   "ladder": [
+    "pk-combine-2-groups"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-addition-add-more",
+   "grade": "K",
+   "skills": [
+    "add-facts"
+   ],
+   "requires": [
+    "k-addition-add-together",
+    "k-1-more"
+   ],
+   "ladder": [
+    "pk-add-more"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-addition-problems",
+   "grade": "K",
+   "skills": [
+    "word-problems"
+   ],
+   "requires": [
+    "k-addition-add-more",
+    "k-addition-add-together"
+   ],
+   "ladder": [
+    "pk-add-more"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-find-a-part",
+   "grade": "K",
+   "skills": [
+    "equations",
+    "bonds"
+   ],
+   "requires": [
+    "k-number-bonds-within-10",
+    "k-part-whole-model"
+   ],
+   "ladder": [
+    "pk-how-many-did-i-add"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-subtraction-find-a-part",
+   "grade": "K",
+   "skills": [
+    "sub-facts"
+   ],
+   "requires": [
+    "k-find-a-part",
+    "k-write-number-sentences"
+   ],
+   "ladder": [
+    "pk-take-away"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "First use of the − sign."
+  },
+  {
+   "slug": "k-fact-families-the-eight-facts",
+   "grade": "K",
+   "skills": [
+    "fact-families"
+   ],
+   "requires": [
+    "k-subtraction-find-a-part",
+    "k-fact-families-addition-facts"
+   ],
+   "ladder": [
+    "pk-composition-to-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-subtraction-take-away-cross-out-how-many-left",
+   "grade": "K",
+   "skills": [
+    "sub-facts"
+   ],
+   "requires": [
+    "k-subtraction-find-a-part",
+    "pk-take-away"
+   ],
+   "ladder": [
+    "pk-take-away"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Picture step before k-subtraction-take-away-how-many-left."
+  },
+  {
+   "slug": "k-subtraction-take-away-how-many-left",
+   "grade": "K",
+   "skills": [
+    "sub-facts"
+   ],
+   "requires": [
+    "k-subtraction-take-away-cross-out-how-many-left",
+    "k-subtraction-find-a-part"
+   ],
+   "ladder": [
+    "pk-take-away"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-subtraction-on-a-number-line",
+   "grade": "K",
+   "skills": [
+    "sub-facts"
+   ],
+   "requires": [
+    "k-subtraction-take-away-how-many-left",
+    "k-the-number-line",
+    "k-count-backwards-within-10"
+   ],
+   "ladder": [
+    "pk-take-away"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Same method as k-subtraction-counting-back, with numbers to 10. The two are close; I kept the within-20 one as key."
+  },
+  {
+   "slug": "k-add-or-subtract-1-or-2",
+   "grade": "K",
+   "skills": [
+    "add-facts",
+    "sub-facts"
+   ],
+   "requires": [
+    "k-subtraction-on-a-number-line",
+    "k-1-more",
+    "k-1-less"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "pk-1-less"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
+   "grade": "K",
+   "skills": [
+    "add-facts",
+    "sub-facts"
+   ],
+   "requires": [
+    "k-addition-add-more",
+    "k-subtraction-take-away-how-many-left"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "pk-take-away"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Custom CCSS lesson (K.OA.A.5), no WRM step. I placed it at the end of the within-10 unit."
+  },
+  {
+   "slug": "k-add-by-counting-on-within-20",
+   "grade": "K",
+   "skills": [
+    "add-facts"
+   ],
+   "requires": [
+    "k-addition-add-more",
+    "k-count-on-from-any-number",
+    "k-count-within-20"
+   ],
+   "ladder": [
+    "pk-add-more"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-add-ones-using-number-bonds",
+   "grade": "K",
+   "skills": [
+    "mental",
+    "column-add"
+   ],
+   "requires": [
+    "k-number-bonds-within-10",
+    "k-understand-14-15-and-16"
+   ],
+   "ladder": [
+    "pk-add-more"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "First place value addition: the ten stays, add the ones."
+  },
+  {
+   "slug": "k-find-and-make-number-bonds-to-20",
+   "grade": "K",
+   "skills": [
+    "bonds"
+   ],
+   "requires": [
+    "k-number-bonds-to-10",
+    "k-add-ones-using-number-bonds",
+    "k-understand-20"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-doubles",
+   "grade": "K",
+   "skills": [
+    "add-facts"
+   ],
+   "requires": [
+    "k-addition-add-together"
+   ],
+   "ladder": [
+    "pk-doubles-to-10-make-a-double"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-near-doubles",
+   "grade": "K",
+   "skills": [
+    "add-facts"
+   ],
+   "requires": [
+    "k-doubles",
+    "k-1-more"
+   ],
+   "ladder": [
+    "pk-doubles-to-10-make-a-double"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-subtract-ones-using-number-bonds",
+   "grade": "K",
+   "skills": [
+    "mental",
+    "column-sub"
+   ],
+   "requires": [
+    "k-add-ones-using-number-bonds",
+    "k-subtraction-find-a-part"
+   ],
+   "ladder": [
+    "pk-take-away"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-subtraction-counting-back",
+   "grade": "K",
+   "skills": [
+    "sub-facts"
+   ],
+   "requires": [
+    "k-subtraction-on-a-number-line",
+    "k-the-number-line-to-20"
+   ],
+   "ladder": [
+    "pk-take-away"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-subtraction-finding-the-difference",
+   "grade": "K",
+   "skills": [
+    "sub-facts"
+   ],
+   "requires": [
+    "k-compare-groups-by-matching",
+    "k-subtraction-take-away-how-many-left"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-related-facts",
+   "grade": "K",
+   "skills": [
+    "fact-families"
+   ],
+   "requires": [
+    "k-fact-families-the-eight-facts",
+    "k-add-ones-using-number-bonds"
+   ],
+   "ladder": [
+    "pk-composition-to-10"
+   ],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "Near duplicate of k-fact-families-the-eight-facts, with numbers to 20."
+  },
+  {
+   "slug": "k-missing-number-problems",
+   "grade": "K",
+   "skills": [
+    "equations"
+   ],
+   "requires": [
+    "k-find-a-part",
+    "k-fact-families-the-eight-facts"
+   ],
+   "ladder": [
+    "pk-how-many-did-i-add"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-recognise-equal-groups",
+   "grade": "K",
+   "skills": [],
+   "requires": [
+    "pk-explore-grouping",
+    "k-fewer-more-same"
+   ],
+   "ladder": [
+    "pk-explore-grouping"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Belongs to Multiplication and Division (see strand_moves). Skill and tag are for that strand to confirm. g1-recognise-equal-groups repeats it in G1."
+  },
+  {
+   "slug": "g1-bonds-to-10",
+   "grade": "G1",
+   "skills": [
+    "bonds"
+   ],
+   "requires": [
+    "k-number-bonds-to-10"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10"
+   ],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "Near duplicate of k-number-bonds-to-10 (a G1 re-teach). Useful as a warm-up, not a new skill."
+  },
+  {
+   "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+   "grade": "G1",
+   "skills": [
+    "fact-families"
+   ],
+   "requires": [
+    "k-fact-families-the-eight-facts",
+    "k-related-facts"
+   ],
+   "ladder": [
+    "pk-composition-to-10",
+    "k-fact-families-the-eight-facts"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-related-facts",
+   "grade": "G1",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20",
+    "k-tens-to-100"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "k-tens-to-100"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "3 + 5 = 8, so 30 + 50 = 80."
+  },
+  {
+   "slug": "g1-bonds-to-100-tens",
+   "grade": "G1",
+   "skills": [
+    "bonds"
+   ],
+   "requires": [
+    "g1-bonds-to-10",
+    "k-tens-to-100",
+    "g1-related-facts"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-add-and-subtract-1s",
+   "grade": "G1",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "k-add-ones-using-number-bonds",
+    "k-subtract-ones-using-number-bonds",
+    "k-partition-into-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-add-by-making-10",
+   "grade": "G1",
+   "skills": [
+    "add-facts",
+    "bridge"
+   ],
+   "requires": [
+    "g1-bonds-to-10",
+    "k-number-bonds-within-10",
+    "k-understand-11-12-and-13"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-number-bonds-to-10",
+    "k-add-by-counting-on-within-20"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-add-three-1-digit-numbers",
+   "grade": "G1",
+   "skills": [
+    "add-facts"
+   ],
+   "requires": [
+    "g1-add-by-making-10",
+    "g1-bonds-to-10"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-3-parts",
+    "k-addition-add-together"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-add-to-the-next-10",
+   "grade": "G1",
+   "skills": [
+    "bridge"
+   ],
+   "requires": [
+    "g1-bonds-to-10",
+    "k-partition-into-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Half-step before g1-add-across-a-10."
+  },
+  {
+   "slug": "g1-add-across-a-10",
+   "grade": "G1",
+   "skills": [
+    "bridge"
+   ],
+   "requires": [
+    "g1-add-to-the-next-10",
+    "g1-add-by-making-10"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-subtract-across-10",
+   "grade": "G1",
+   "skills": [
+    "sub-facts",
+    "bridge"
+   ],
+   "requires": [
+    "g1-bonds-to-10",
+    "k-subtract-ones-using-number-bonds",
+    "k-number-bonds-within-10"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtraction-counting-back"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-subtract-from-a-10",
+   "grade": "G1",
+   "skills": [
+    "bridge"
+   ],
+   "requires": [
+    "g1-bonds-to-10",
+    "k-tens-to-100"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Half-step before g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10."
+  },
+  {
+   "slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+   "grade": "G1",
+   "skills": [
+    "bridge"
+   ],
+   "requires": [
+    "g1-subtract-across-10",
+    "g1-subtract-from-a-10"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtraction-counting-back"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-10-more-10-less",
+   "grade": "G1",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "k-partition-into-tens-and-ones",
+    "k-tens-to-100"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-1-more-1-less",
+    "k-tens-to-100"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-add-and-subtract-10s",
+   "grade": "G1",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "g1-10-more-10-less",
+    "g1-related-facts"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-tens-to-100"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "PK and K rungs are the nearest fit: add more, then count in tens."
+  },
+  {
+   "slug": "g1-add-two-2-digit-numbers-not-across-a-10",
+   "grade": "G1",
+   "skills": [
+    "column-add"
+   ],
+   "requires": [
+    "g1-add-and-subtract-10s",
+    "g1-add-and-subtract-1s",
+    "k-partition-into-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Stepping stone to the exchange lesson."
+  },
+  {
+   "slug": "g1-add-two-2-digit-numbers-across-a-10",
+   "grade": "G1",
+   "skills": [
+    "column-add"
+   ],
+   "requires": [
+    "g1-add-two-2-digit-numbers-not-across-a-10",
+    "g1-add-across-a-10"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-understand-10",
+    "k-add-ones-using-number-bonds"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-subtract-two-2-digit-numbers-not-across-a-10",
+   "grade": "G1",
+   "skills": [
+    "column-sub"
+   ],
+   "requires": [
+    "g1-add-and-subtract-10s",
+    "g1-add-and-subtract-1s",
+    "k-partition-into-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtract-ones-using-number-bonds"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Stepping stone to the exchange lesson."
+  },
+  {
+   "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+   "grade": "G1",
+   "skills": [
+    "column-sub"
+   ],
+   "requires": [
+    "g1-subtract-two-2-digit-numbers-not-across-a-10",
+    "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-understand-10",
+    "k-subtract-ones-using-number-bonds"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-mixed-addition-and-subtraction",
+   "grade": "G1",
+   "skills": [
+    "word-problems"
+   ],
+   "requires": [
+    "g1-add-two-2-digit-numbers-across-a-10",
+    "g1-subtract-two-2-digit-numbers-across-a-10"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "pk-take-away",
+    "k-add-or-subtract-1-or-2"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-compare-number-sentences",
+   "grade": "G1",
+   "skills": [
+    "equations"
+   ],
+   "requires": [
+    "g1-add-two-2-digit-numbers-not-across-a-10",
+    "k-compare-numbers-to-20",
+    "k-write-number-sentences"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-less-than-greater-than-equal-to",
+    "k-write-number-sentences"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Meaning of = (1.OA.D.7). Key for later equations, less so for calculation."
+  },
+  {
+   "slug": "g1-missing-number-problems",
+   "grade": "G1",
+   "skills": [
+    "equations"
+   ],
+   "requires": [
+    "g1-compare-number-sentences",
+    "k-missing-number-problems"
+   ],
+   "ladder": [
+    "pk-how-many-did-i-add",
+    "k-missing-number-problems"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+   "grade": "G1",
+   "skills": [
+    "word-problems"
+   ],
+   "requires": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20",
+    "k-addition-problems",
+    "k-subtraction-finding-the-difference"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Custom CCSS lesson, no WRM step."
+  },
+  {
+   "slug": "g2-apply-number-bonds-within-10",
+   "grade": "G2",
+   "skills": [
+    "bonds",
+    "mental"
+   ],
+   "requires": [
+    "g1-related-facts",
+    "g2-hundreds"
+   ],
+   "ladder": [
+    "pk-composition-to-10",
+    "k-number-bonds-within-10",
+    "g1-related-facts"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-add-and-subtract-1s",
+   "grade": "G2",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "g1-add-and-subtract-1s",
+    "g2-hundreds-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-and-subtract-1s"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-add-and-subtract-10s",
+   "grade": "G2",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "g1-add-and-subtract-10s",
+    "g2-hundreds-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-tens-to-100",
+    "g1-add-and-subtract-10s"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-add-and-subtract-100s",
+   "grade": "G2",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "g2-apply-number-bonds-within-10",
+    "g2-add-and-subtract-10s",
+    "g2-hundreds"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-tens-to-100",
+    "g1-add-and-subtract-10s"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-spot-the-pattern",
+   "grade": "G2",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "g2-add-and-subtract-100s",
+    "g2-add-and-subtract-10s",
+    "g2-add-and-subtract-1s"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-1-more-1-less",
+    "g1-10-more-10-less"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-add-1s-across-a-10",
+   "grade": "G2",
+   "skills": [
+    "bridge"
+   ],
+   "requires": [
+    "g1-add-across-a-10",
+    "g2-add-and-subtract-1s"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10",
+    "g1-add-across-a-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-add-10s-across-a-100",
+   "grade": "G2",
+   "skills": [
+    "bridge"
+   ],
+   "requires": [
+    "g2-add-and-subtract-10s",
+    "g2-add-1s-across-a-10",
+    "g1-bonds-to-100-tens"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10",
+    "g1-bonds-to-100-tens"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-subtract-1s-across-a-10",
+   "grade": "G2",
+   "skills": [
+    "bridge"
+   ],
+   "requires": [
+    "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+    "g2-add-and-subtract-1s"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtraction-counting-back",
+    "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-subtract-10s-across-a-100",
+   "grade": "G2",
+   "skills": [
+    "bridge"
+   ],
+   "requires": [
+    "g2-subtract-1s-across-a-10",
+    "g2-add-and-subtract-10s",
+    "g1-bonds-to-100-tens"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-tens-to-100",
+    "g1-add-and-subtract-10s"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-make-connections",
+   "grade": "G2",
+   "skills": [
+    "fact-families",
+    "mental"
+   ],
+   "requires": [
+    "g2-apply-number-bonds-within-10",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "ladder": [
+    "pk-composition-to-10",
+    "k-fact-families-the-eight-facts",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20",
+    "g1-related-facts"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-add-two-numbers-no-exchange",
+   "grade": "G2",
+   "skills": [
+    "column-add"
+   ],
+   "requires": [
+    "g1-add-two-2-digit-numbers-not-across-a-10",
+    "g2-partition-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-not-across-a-10"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Stepping stone to the exchange lessons."
+  },
+  {
+   "slug": "g2-subtract-two-numbers-no-exchange",
+   "grade": "G2",
+   "skills": [
+    "column-sub"
+   ],
+   "requires": [
+    "g1-subtract-two-2-digit-numbers-not-across-a-10",
+    "g2-partition-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtract-ones-using-number-bonds",
+    "g1-subtract-two-2-digit-numbers-not-across-a-10"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Stepping stone to the exchange lessons."
+  },
+  {
+   "slug": "g2-add-two-numbers-across-a-10",
+   "grade": "G2",
+   "skills": [
+    "column-add"
+   ],
+   "requires": [
+    "g2-add-two-numbers-no-exchange",
+    "g1-add-two-2-digit-numbers-across-a-10"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-across-a-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-add-two-numbers-across-a-100",
+   "grade": "G2",
+   "skills": [
+    "column-add"
+   ],
+   "requires": [
+    "g2-add-two-numbers-across-a-10",
+    "g2-hundreds"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-across-a-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-subtract-two-numbers-across-a-10",
+   "grade": "G2",
+   "skills": [
+    "column-sub"
+   ],
+   "requires": [
+    "g2-subtract-two-numbers-no-exchange",
+    "g1-subtract-two-2-digit-numbers-across-a-10"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtract-ones-using-number-bonds",
+    "g1-subtract-two-2-digit-numbers-across-a-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-subtract-two-numbers-across-a-100",
+   "grade": "G2",
+   "skills": [
+    "column-sub"
+   ],
+   "requires": [
+    "g2-subtract-two-numbers-across-a-10",
+    "g2-hundreds"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtract-ones-using-number-bonds",
+    "g1-subtract-two-2-digit-numbers-across-a-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-add-2-digit-and-3-digit-numbers",
+   "grade": "G2",
+   "skills": [
+    "column-add"
+   ],
+   "requires": [
+    "g2-add-two-numbers-across-a-100",
+    "g2-hundreds-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-across-a-10"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Lining up digits of different lengths."
+  },
+  {
+   "slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
+   "grade": "G2",
+   "skills": [
+    "column-sub"
+   ],
+   "requires": [
+    "g2-subtract-two-numbers-across-a-100",
+    "g2-hundreds-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtract-ones-using-number-bonds",
+    "g1-subtract-two-2-digit-numbers-across-a-10"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Holds the first exchange across a zero (201 − 37). Could be key for that reason."
+  },
+  {
+   "slug": "g2-complements-to-100",
+   "grade": "G2",
+   "skills": [
+    "bonds"
+   ],
+   "requires": [
+    "g1-bonds-to-100-tens",
+    "g1-add-to-the-next-10"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10",
+    "g1-bonds-to-100-tens"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Also feeds change from 100 dirhams and making a whole with hundredths."
+  },
+  {
+   "slug": "g2-estimate-answers",
+   "grade": "G2",
+   "skills": [
+    "estimate"
+   ],
+   "requires": [
+    "g2-estimate-on-a-number-line-to-1000",
+    "g2-add-and-subtract-100s"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "PK rung is the nearest fit (number order to 20), not estimating."
+  },
+  {
+   "slug": "g2-inverse-operations",
+   "grade": "G2",
+   "skills": [
+    "fact-families",
+    "equations"
+   ],
+   "requires": [
+    "g2-add-two-numbers-across-a-100",
+    "g2-subtract-two-numbers-across-a-100",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "ladder": [
+    "pk-composition-to-10",
+    "k-fact-families-the-eight-facts",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-make-decisions",
+   "grade": "G2",
+   "skills": [
+    "word-problems"
+   ],
+   "requires": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g2-add-two-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "The only word problem lesson in this G2 unit. g2-solve-one-step-word-problems-using-bar-models (Operations and Algebra, week 29) teaches the same routine."
+  },
+  {
+   "slug": "g2-add-up-to-four-two-digit-numbers",
+   "grade": "G2",
+   "skills": [
+    "column-add"
+   ],
+   "requires": [
+    "g2-add-two-numbers-across-a-10",
+    "g1-add-three-1-digit-numbers"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-3-parts",
+    "k-addition-add-together",
+    "g1-add-three-1-digit-numbers"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Custom CCSS lesson (2.NBT.B.6), no WRM step."
+  },
+  {
+   "slug": "g2-equivalent-masses-kilograms-and-grams",
+   "grade": "G2",
+   "skills": [],
+   "requires": [
+    "g2-measure-mass-in-kilograms-and-grams",
+    "g2-add-and-subtract-100s"
+   ],
+   "ladder": [
+    "pk-compare-mass",
+    "k-measure-mass",
+    "g1-measure-in-grams",
+    "g1-measure-in-kilograms"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Belongs to Measurement (see strand_moves). Skill and tag are for that strand to confirm."
+  },
+  {
+   "slug": "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+   "grade": "G2",
+   "skills": [],
+   "requires": [
+    "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+    "g2-add-and-subtract-100s"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-measure-in-millilitres",
+    "g1-measure-in-litres"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Belongs to Measurement (see strand_moves). Skill and tag are for that strand to confirm."
+  },
+  {
+   "slug": "g3-find-1-10-100-1000-more-or-less",
+   "grade": "G3",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "g2-find-1-10-or-100-more-or-less",
+    "g3-represent-numbers-to-10000"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-1-more-1-less",
+    "g1-10-more-10-less",
+    "g2-find-1-10-or-100-more-or-less"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Place value block lesson. Its G2 and G4 twins sit in Counting and Place Value (see strand_moves)."
+  },
+  {
+   "slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+   "grade": "G3",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "g2-add-and-subtract-100s",
+    "g2-add-and-subtract-10s",
+    "g3-partition-numbers-to-10000"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-and-subtract-10s",
+    "g2-add-and-subtract-100s"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+   "grade": "G3",
+   "skills": [
+    "column-add"
+   ],
+   "requires": [
+    "g2-add-two-numbers-no-exchange",
+    "g3-partition-numbers-to-10000"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-not-across-a-10",
+    "g2-add-two-numbers-no-exchange"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "4-digit numbers: above the G3 standard (within 1,000)."
+  },
+  {
+   "slug": "g3-add-two-4-digit-numbers-one-exchange",
+   "grade": "G3",
+   "skills": [
+    "column-add"
+   ],
+   "requires": [
+    "g2-add-two-numbers-across-a-100",
+    "g2-add-two-numbers-across-a-10"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Slug says 4-digit; the lesson teaches 3-digit numbers. It repeats g2-add-two-numbers-across-a-100 closely."
+  },
+  {
+   "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+   "grade": "G3",
+   "skills": [
+    "column-add"
+   ],
+   "requires": [
+    "g3-add-two-4-digit-numbers-one-exchange",
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Slug says 4-digit; the lesson teaches 3-digit numbers."
+  },
+  {
+   "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+   "grade": "G3",
+   "skills": [
+    "column-sub"
+   ],
+   "requires": [
+    "g2-subtract-two-numbers-no-exchange",
+    "g3-partition-numbers-to-10000"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtract-ones-using-number-bonds",
+    "g1-subtract-two-2-digit-numbers-not-across-a-10",
+    "g2-subtract-two-numbers-no-exchange"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "4-digit numbers: above the G3 standard (within 1,000)."
+  },
+  {
+   "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+   "grade": "G3",
+   "skills": [
+    "column-sub"
+   ],
+   "requires": [
+    "g2-subtract-two-numbers-across-a-100",
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtract-ones-using-number-bonds",
+    "g1-subtract-two-2-digit-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-100"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Slug says 4-digit; the lesson teaches 3-digit numbers."
+  },
+  {
+   "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+   "grade": "G3",
+   "skills": [
+    "column-sub"
+   ],
+   "requires": [
+    "g3-subtract-two-4-digit-numbers-one-exchange",
+    "g2-subtract-a-2-digit-number-from-a-3-digit-number"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtract-ones-using-number-bonds",
+    "g1-subtract-two-2-digit-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-100"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Slug says 4-digit; the lesson teaches 3-digit numbers. Includes exchange across a zero."
+  },
+  {
+   "slug": "g3-efficient-subtraction",
+   "grade": "G3",
+   "skills": [
+    "mental",
+    "sub-facts"
+   ],
+   "requires": [
+    "g3-add-and-subtract-1s-10s-100s-and-1000s",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-subtraction-finding-the-difference",
+    "g1-mixed-addition-and-subtraction",
+    "g2-complements-to-100"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Count on to find a difference; adjust. Ladder follows \"find the difference\"."
+  },
+  {
+   "slug": "g3-checking-strategies",
+   "grade": "G3",
+   "skills": [
+    "fact-families",
+    "estimate"
+   ],
+   "requires": [
+    "g2-inverse-operations",
+    "g3-estimate-answers",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "ladder": [
+    "pk-composition-to-10",
+    "k-fact-families-the-eight-facts",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20",
+    "g2-inverse-operations"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+   "grade": "G3",
+   "skills": [
+    "word-problems"
+   ],
+   "requires": [
+    "g3-add-two-4-digit-numbers-more-than-one-exchange",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Custom CCSS lesson, no WRM step."
+  },
+  {
+   "slug": "g4-mental-strategies",
+   "grade": "G4",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "g3-add-and-subtract-1s-10s-100s-and-1000s",
+    "g3-efficient-subtraction",
+    "g4-numbers-to-100000"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-related-facts",
+    "g2-apply-number-bonds-within-10",
+    "g3-add-and-subtract-1s-10s-100s-and-1000s"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Key as the G4 mental rung; G5 mental calculation builds on it."
+  },
+  {
+   "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+   "grade": "G4",
+   "skills": [
+    "column-add"
+   ],
+   "requires": [
+    "g3-add-two-4-digit-numbers-more-than-one-exchange",
+    "g4-numbers-to-100000",
+    "g3-add-up-to-two-4-digit-numbers-no-exchange"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-100",
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
+   "grade": "G4",
+   "skills": [
+    "column-sub"
+   ],
+   "requires": [
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+    "g4-numbers-to-100000",
+    "g3-subtract-two-4-digit-numbers-no-exchange"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtract-ones-using-number-bonds",
+    "g1-subtract-two-2-digit-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-100",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-round-to-check-answers",
+   "grade": "G4",
+   "skills": [
+    "estimate"
+   ],
+   "requires": [
+    "g4-round-within-100000",
+    "g4-add-whole-numbers-with-more-than-four-digits",
+    "g3-estimate-answers"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-answers",
+    "g3-estimate-answers"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "PK rung is the nearest fit (number order to 20), not estimating."
+  },
+  {
+   "slug": "g4-inverse-operations-addition-and-subtraction",
+   "grade": "G4",
+   "skills": [
+    "fact-families",
+    "equations"
+   ],
+   "requires": [
+    "g3-checking-strategies",
+    "g4-subtract-whole-numbers-with-more-than-four-digits",
+    "g4-add-whole-numbers-with-more-than-four-digits"
+   ],
+   "ladder": [
+    "pk-composition-to-10",
+    "k-fact-families-the-eight-facts",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20",
+    "g2-inverse-operations",
+    "g3-checking-strategies"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-multi-step-addition-and-subtraction-problems",
+   "grade": "G4",
+   "skills": [
+    "word-problems"
+   ],
+   "requires": [
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-subtract-whole-numbers-with-more-than-four-digits"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g2-solve-two-step-word-problems-identifying-both-operations",
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-compare-calculations",
+   "grade": "G4",
+   "skills": [
+    "equations"
+   ],
+   "requires": [
+    "g4-compare-and-order-numbers-to-100000",
+    "g4-mental-strategies"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-less-than-greater-than-equal-to",
+    "g1-compare-number-sentences",
+    "g2-make-connections",
+    "g3-efficient-subtraction"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "No CCSS code. G2 and G3 rungs are the nearest fit (reasoning from a known fact)."
+  },
+  {
+   "slug": "g4-find-missing-numbers",
+   "grade": "G4",
+   "skills": [
+    "equations"
+   ],
+   "requires": [
+    "g4-compare-calculations",
+    "g4-inverse-operations-addition-and-subtraction"
+   ],
+   "ladder": [
+    "pk-how-many-did-i-add",
+    "k-missing-number-problems",
+    "g1-missing-number-problems",
+    "g2-inverse-operations",
+    "g3-efficient-subtraction"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "G3 rung is the nearest fit (the difference stays the same)."
+  },
+  {
+   "slug": "g4-find-the-difference",
+   "grade": "G4",
+   "skills": [],
+   "requires": [
+    "g4-count-through-zero-in-1s",
+    "g4-understand-negative-numbers"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-subtraction-finding-the-difference",
+    "g1-mixed-addition-and-subtraction",
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+    "g3-efficient-subtraction"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Negative numbers (6.NS, above G4). No skill of this strand. Belongs to Counting and Place Value with the other negative number lessons (see strand_moves). g5-negative-numbers teaches it again."
+  }
+ ],
+ "gaps": [],
+ "old_map_fixes": [
+  {
+   "slug": "k-write-number-sentences",
+   "old": "chain ends at pk-how-many-did-i-take-away",
+   "new": "requires k-part-whole-model, pk-combine-2-groups; ladder pk-combine-2-groups",
+   "why": "The lesson is about + and =. The PK root is joining 2 groups."
+  },
+  {
+   "slug": "k-number-bonds-to-10",
+   "old": "chain ends at pk-how-many-did-i-take-away",
+   "new": "requires k-number-bonds-within-10, k-represent-objects; ladder pk-bonds-to-10-2-parts",
+   "why": "PK has its own bonds to 10 lesson."
+  },
+  {
+   "slug": "k-add-by-counting-on-within-20",
+   "old": "requires k-add-and-subtract-within-5-written-vertically-column-form",
+   "new": "requires k-addition-add-more, k-count-on-from-any-number, k-count-within-20; ladder pk-add-more",
+   "why": "Counting on needs \"add more\" and counting on from any number, not the vertical layout."
+  },
+  {
+   "slug": "k-add-ones-using-number-bonds",
+   "old": "not in the old map",
+   "new": "requires k-number-bonds-within-10, k-understand-14-15-and-16; ladder pk-add-more",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "k-find-and-make-number-bonds-to-20",
+   "old": "not in the old map",
+   "new": "requires k-number-bonds-to-10, k-add-ones-using-number-bonds, k-understand-20; ladder pk-bonds-to-10-2-parts",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "k-doubles",
+   "old": "requires k-add-by-counting-on-within-20; chain ends at pk-how-many-did-i-take-away",
+   "new": "requires k-addition-add-together; ladder pk-doubles-to-10-make-a-double",
+   "why": "Doubles is not subtraction. PK has four doubles lessons."
+  },
+  {
+   "slug": "k-near-doubles",
+   "old": "not in the old map",
+   "new": "requires k-doubles, k-1-more; ladder pk-doubles-to-10-make-a-double",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "k-subtract-ones-using-number-bonds",
+   "old": "not in the old map",
+   "new": "requires k-add-ones-using-number-bonds, k-subtraction-find-a-part; ladder pk-take-away",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "k-subtraction-finding-the-difference",
+   "old": "requires k-subtraction-counting-back",
+   "new": "requires k-compare-groups-by-matching, k-subtraction-take-away-how-many-left; ladder pk-compare-numbers-to-10",
+   "why": "Difference comes from comparing 2 groups by matching, not from counting back."
+  },
+  {
+   "slug": "k-related-facts",
+   "old": "not in the old map",
+   "new": "requires k-fact-families-the-eight-facts, k-add-ones-using-number-bonds; ladder pk-composition-to-10",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "k-recognise-equal-groups",
+   "old": "not in the old map",
+   "new": "requires pk-explore-grouping, k-fewer-more-same; ladder pk-explore-grouping",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g1-subtract-across-10",
+   "old": "requires g1-solve-one-step-word-problems-within-20-using-bar-models",
+   "new": "requires g1-bonds-to-10, k-subtract-ones-using-number-bonds, k-number-bonds-within-10; ladder pk-take-away > k-subtraction-counting-back",
+   "why": "A word problem lesson is not a prerequisite of a calculation method."
+  },
+  {
+   "slug": "g1-subtract-from-a-10",
+   "old": "not in the old map",
+   "new": "requires g1-bonds-to-10, k-tens-to-100; ladder pk-bonds-to-10-2-parts > k-number-bonds-to-10",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+   "old": "not in the old map",
+   "new": "requires g1-subtract-across-10, g1-subtract-from-a-10; ladder pk-take-away > k-subtraction-counting-back",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g1-10-more-10-less",
+   "old": "requires g1-add-across-a-10; chain k-number-bonds-to-10",
+   "new": "requires k-partition-into-tens-and-ones, k-tens-to-100; ladder pk-1-more > k-1-more-1-less > k-tens-to-100",
+   "why": "10 more needs tens and ones and counting in tens, not bridging."
+  },
+  {
+   "slug": "g1-add-and-subtract-10s",
+   "old": "chain k-number-bonds-to-10 > pk-how-many-did-i-take-away",
+   "new": "requires g1-10-more-10-less, g1-related-facts; ladder pk-add-more > k-tens-to-100",
+   "why": "Adding tens builds on counting in tens."
+  },
+  {
+   "slug": "g1-subtract-two-2-digit-numbers-not-across-a-10",
+   "old": "not in the old map",
+   "new": "requires g1-add-and-subtract-10s, g1-add-and-subtract-1s, k-partition-into-tens-and-ones; ladder pk-take-away > k-subtract-ones-using-number-bonds",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+   "old": "not in the old map",
+   "new": "requires g1-subtract-two-2-digit-numbers-not-across-a-10, g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10; ladder pk-take-away > k-understand-10 > k-subtract-ones-using-number-bonds",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g1-mixed-addition-and-subtraction",
+   "old": "requires k-subtraction-finding-the-difference",
+   "new": "requires g1-add-two-2-digit-numbers-across-a-10, g1-subtract-two-2-digit-numbers-across-a-10; ladder pk-add-more > pk-take-away > k-add-or-subtract-1-or-2",
+   "why": "It needs both G1 two-digit methods."
+  },
+  {
+   "slug": "g1-compare-number-sentences",
+   "old": "requires g1-subtract-across-10",
+   "new": "requires g1-add-two-2-digit-numbers-not-across-a-10, k-compare-numbers-to-20, k-write-number-sentences; ladder pk-compare-numbers-to-10 > k-less-than-greater-than-equal-to > k-write-number-sentences",
+   "why": "It needs comparing numbers and number sentences."
+  },
+  {
+   "slug": "g2-add-10s-across-a-100",
+   "old": "chain g1-add-and-subtract-10s > k-number-bonds-to-10 > pk-how-many-did-i-take-away",
+   "new": "requires g2-add-and-subtract-10s, g2-add-1s-across-a-10, g1-bonds-to-100-tens; ladder pk-bonds-to-10-2-parts > k-number-bonds-to-10 > g1-bonds-to-100-tens",
+   "why": "Chain for an addition lesson ended in subtraction."
+  },
+  {
+   "slug": "g2-add-two-numbers-no-exchange",
+   "old": "requires g2-make-connections and g1-add-two-2-digit-numbers-across-a-10; chain via k-subtraction-finding-the-difference",
+   "new": "requires g1-add-two-2-digit-numbers-not-across-a-10, g2-partition-numbers-to-1000; ladder pk-add-more > k-add-ones-using-number-bonds > g1-add-two-2-digit-numbers-not-across-a-10",
+   "why": "No-exchange addition builds on the G1 no-exchange lesson. The chain ran through subtraction."
+  },
+  {
+   "slug": "g2-subtract-two-numbers-no-exchange",
+   "old": "requires g2-add-two-numbers-no-exchange and g1-mixed-addition-and-subtraction",
+   "new": "requires g1-subtract-two-2-digit-numbers-not-across-a-10, g2-partition-numbers-to-1000; ladder pk-take-away > k-subtract-ones-using-number-bonds > g1-subtract-two-2-digit-numbers-not-across-a-10",
+   "why": "Now the G1 subtraction lesson of the same kind."
+  },
+  {
+   "slug": "g2-subtract-two-numbers-across-a-100",
+   "old": "requires g1-add-two-2-digit-numbers-across-a-10",
+   "new": "requires g2-subtract-two-numbers-across-a-10, g2-hundreds; ladder pk-take-away > k-subtract-ones-using-number-bonds > g1-subtract-two-2-digit-numbers-across-a-10",
+   "why": "An addition lesson was the rung for subtraction with exchange."
+  },
+  {
+   "slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
+   "old": "requires g2-add-2-digit-and-3-digit-numbers and g1-add-two-2-digit-numbers-across-a-10",
+   "new": "requires g2-subtract-two-numbers-across-a-100, g2-hundreds-tens-and-ones; ladder pk-take-away > k-subtract-ones-using-number-bonds > g1-subtract-two-2-digit-numbers-across-a-10",
+   "why": "Addition lessons were the rungs for subtraction."
+  },
+  {
+   "slug": "g2-complements-to-100",
+   "old": "requires g2-subtract-a-2-digit-number-from-a-3-digit-number",
+   "new": "requires g1-bonds-to-100-tens, g1-add-to-the-next-10; ladder pk-bonds-to-10-2-parts > k-number-bonds-to-10 > g1-bonds-to-100-tens",
+   "why": "Complements come from bonds to 100 in tens and adding to the next 10."
+  },
+  {
+   "slug": "g2-estimate-answers",
+   "old": "requires g2-complements-to-100 and g1-mixed-addition-and-subtraction",
+   "new": "requires g2-estimate-on-a-number-line-to-1000, g2-add-and-subtract-100s; ladder pk-continue-patterns-beyond-10-14-20 > k-estimate-on-a-number-line-to-20 > g1-estimate-numbers-on-a-number-line",
+   "why": "Estimating needs \"close to\" on the number line."
+  },
+  {
+   "slug": "g2-equivalent-masses-kilograms-and-grams",
+   "old": "not in the old map",
+   "new": "requires g2-measure-mass-in-kilograms-and-grams, g2-add-and-subtract-100s; ladder pk-compare-mass > k-measure-mass > g1-measure-in-grams > g1-measure-in-kilograms",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+   "old": "not in the old map",
+   "new": "requires g2-measure-capacity-and-volume-in-litres-and-millilitres, g2-add-and-subtract-100s; ladder pk-explore-capacity > k-measure-capacity > g1-measure-in-millilitres > g1-measure-in-litres",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g3-find-1-10-100-1000-more-or-less",
+   "old": "not in the old map",
+   "new": "requires g2-find-1-10-or-100-more-or-less, g3-represent-numbers-to-10000; ladder pk-1-more > k-1-more-1-less > g1-10-more-10-less > g2-find-1-10-or-100-more-or-less",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
+   "old": "not in the old map",
+   "new": "requires g2-add-and-subtract-100s, g2-add-and-subtract-10s, g3-partition-numbers-to-10000; ladder pk-add-more > k-add-ones-using-number-bonds > g1-add-and-subtract-10s > g2-add-and-subtract-100s",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+   "old": "not in the old map",
+   "new": "requires g2-add-two-numbers-no-exchange, g3-partition-numbers-to-10000; ladder pk-add-more > k-add-ones-using-number-bonds > g1-add-two-2-digit-numbers-not-across-a-10 > g2-add-two-numbers-no-exchange",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+   "old": "not in the old map",
+   "new": "requires g2-subtract-two-numbers-no-exchange, g3-partition-numbers-to-10000; ladder pk-take-away > k-subtract-ones-using-number-bonds > g1-subtract-two-2-digit-numbers-not-across-a-10 > g2-subtract-two-numbers-no-exchange",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+   "old": "requires g3-add-two-4-digit-numbers-more-than-one-exchange; chain via g1-add-two-2-digit-numbers-across-a-10",
+   "new": "requires g2-subtract-two-numbers-across-a-100, g2-subtract-two-numbers-across-a-10; ladder pk-take-away > k-subtract-ones-using-number-bonds > g1-subtract-two-2-digit-numbers-across-a-10 > g2-subtract-two-numbers-across-a-100",
+   "why": "Subtraction ladder now runs through subtraction lessons in every grade."
+  },
+  {
+   "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+   "old": "chain g2-subtract-two-numbers-across-a-100 > g1-add-two-2-digit-numbers-across-a-10 > k-number-bonds-to-10",
+   "new": "requires g3-subtract-two-4-digit-numbers-one-exchange, g2-subtract-a-2-digit-number-from-a-3-digit-number; ladder pk-take-away > k-subtract-ones-using-number-bonds > g1-subtract-two-2-digit-numbers-across-a-10 > g2-subtract-two-numbers-across-a-100",
+   "why": "G1 rung was an addition lesson."
+  },
+  {
+   "slug": "g3-efficient-subtraction",
+   "old": "not in the old map",
+   "new": "requires g3-add-and-subtract-1s-10s-100s-and-1000s, g3-subtract-two-4-digit-numbers-more-than-one-exchange; ladder pk-compare-numbers-to-10 > k-subtraction-finding-the-difference > g1-mixed-addition-and-subtraction > g2-complements-to-100",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g3-checking-strategies",
+   "old": "not in the old map",
+   "new": "requires g2-inverse-operations, g3-estimate-answers, g3-subtract-two-4-digit-numbers-more-than-one-exchange; ladder pk-composition-to-10 > k-fact-families-the-eight-facts > g1-fact-families-addition-and-subtraction-bonds-within-20 > g2-inverse-operations",
+   "why": "One of the 246 lessons left out. Now mapped."
+  },
+  {
+   "slug": "g4-mental-strategies",
+   "old": "requires g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+   "new": "requires g3-add-and-subtract-1s-10s-100s-and-1000s, g3-efficient-subtraction, g4-numbers-to-100000; ladder pk-add-more > k-add-ones-using-number-bonds > g1-related-facts > g2-apply-number-bonds-within-10 > g3-add-and-subtract-1s-10s-100s-and-1000s",
+   "why": "Mental methods build on the G3 mental lesson, not on word problems."
+  },
+  {
+   "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+   "old": "requires g4-mental-strategies; chain ends k-number-bonds-to-10 > pk-how-many-did-i-take-away",
+   "new": "requires g3-add-two-4-digit-numbers-more-than-one-exchange, g4-numbers-to-100000, g3-add-up-to-two-4-digit-numbers-no-exchange; ladder pk-add-more > k-add-ones-using-number-bonds > g1-add-two-2-digit-numbers-across-a-10 > g2-add-two-numbers-across-a-100 > g3-add-two-4-digit-numbers-more-than-one-exchange",
+   "why": "Column addition does not need the mental strategies lesson. Chain ended in subtraction."
+  },
+  {
+   "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
+   "old": "requires g4-add-whole-numbers-with-more-than-four-digits; chain via g1-add-two-2-digit-numbers-across-a-10",
+   "new": "requires g3-subtract-two-4-digit-numbers-more-than-one-exchange, g4-numbers-to-100000, g3-subtract-two-4-digit-numbers-no-exchange; ladder pk-take-away > k-subtract-ones-using-number-bonds > g1-subtract-two-2-digit-numbers-across-a-10 > g2-subtract-two-numbers-across-a-100 > g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+   "why": "Same fix as G3: subtraction rungs."
+  },
+  {
+   "slug": "g4-round-to-check-answers",
+   "old": "requires g3 word problems; chain via g2-inverse-operations and k-subtraction-finding-the-difference",
+   "new": "requires g4-round-within-100000, g4-add-whole-numbers-with-more-than-four-digits, g3-estimate-answers; ladder pk-continue-patterns-beyond-10-14-20 > k-estimate-on-a-number-line-to-20 > g1-estimate-numbers-on-a-number-line > g2-estimate-answers > g3-estimate-answers",
+   "why": "Now rounding and estimating lessons."
+  },
+  {
+   "slug": "g4-inverse-operations-addition-and-subtraction",
+   "old": "requires g4-round-to-check-answers and g3 word problems",
+   "new": "requires g3-checking-strategies, g4-subtract-whole-numbers-with-more-than-four-digits, g4-add-whole-numbers-with-more-than-four-digits; ladder pk-composition-to-10 > k-fact-families-the-eight-facts > g1-fact-families-addition-and-subtraction-bonds-within-20 > g2-inverse-operations > g3-checking-strategies",
+   "why": "Now the inverse and fact family lessons of each grade."
+  },
+  {
+   "slug": "g4-find-missing-numbers",
+   "old": "requires g3 word problems; chain via k-subtraction-finding-the-difference",
+   "new": "requires g4-compare-calculations, g4-inverse-operations-addition-and-subtraction; ladder pk-how-many-did-i-add > k-missing-number-problems > g1-missing-number-problems > g2-inverse-operations > g3-efficient-subtraction",
+   "why": "Now the missing number lessons of K and G1."
+  },
+  {
+   "slug": "g4-find-the-difference",
+   "old": "not in the old map",
+   "new": "requires g4-count-through-zero-in-1s, g4-understand-negative-numbers; ladder pk-compare-numbers-to-10 > k-subtraction-finding-the-difference > g1-mixed-addition-and-subtraction > g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones > g3-efficient-subtraction",
+   "why": "One of the 246 lessons left out. Now mapped."
+  }
+ ],
+ "strand_moves": [
+  {
+   "slug": "k-recognise-equal-groups",
+   "from": "Addition and Subtraction",
+   "to": "Multiplication and Division",
+   "why": "It teaches equal groups (WRM Year 1 Summer Block 1, multiplication). g1-recognise-equal-groups and the K equal groups lessons are already in that strand."
+  },
+  {
+   "slug": "g2-equivalent-masses-kilograms-and-grams",
+   "from": "Addition and Subtraction",
+   "to": "Measurement",
+   "why": "It teaches 1 kg = 1,000 g (WRM mass and capacity block). The strand was guessed from the code 2.NBT.B.7."
+  },
+  {
+   "slug": "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+   "from": "Addition and Subtraction",
+   "to": "Measurement",
+   "why": "It teaches 1 liter = 1,000 mL (WRM mass and capacity block). The strand was guessed from the code 2.NBT.B.7."
+  },
+  {
+   "slug": "g4-find-the-difference",
+   "from": "Addition and Subtraction",
+   "to": "Counting and Place Value",
+   "why": "It is a negative numbers lesson (unit G4.NBT.5). The other four negative number lessons are in Counting and Place Value."
+  },
+  {
+   "slug": "g3-find-1-10-100-1000-more-or-less",
+   "from": "Addition and Subtraction",
+   "to": "Counting and Place Value",
+   "why": "Place value block lesson. g2-find-1-10-or-100-more-or-less and g4-10-100-1000-10000-100000-more-or-less are in Counting and Place Value. Lower confidence: g1-10-more-10-less stays here."
+  }
+ ]
+}

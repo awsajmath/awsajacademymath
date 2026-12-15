@@ -1,0 +1,1223 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G2",
+ "slug": "quiz-path-multiplication-division-operations-g2",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g2/w01.pdf",
+     "key": "quiz-path-multiplication-division-operations-g2/w01-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g2/w01.html",
+     "key_html": "quiz-path-multiplication-division-operations-g2/w01-key.html",
+     "pages": 3,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-multiplication-equal-groups",
+       "id": "G2_Multiplication_equal_groups",
+       "title": "Multiplication - equal groups"
+      },
+      {
+       "slug": "g2-use-arrays",
+       "id": "G2_Use_arrays",
+       "title": "Use arrays"
+      },
+      {
+       "slug": "g2-multiples-of-10",
+       "id": "G2_Multiples_of_10",
+       "title": "Multiples of 10"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 3
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Put the 6 coins into 3 equal groups. Draw them.",
+       "form_prompt": "Put the 6 coins into 3 equal groups. Draw them. There are ___ coins in each group.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 coins in each group",
+       "answer_full": "2 coins in each group",
+       "points": 1,
+       "help": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
+       "read_aloud": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
+       "model_boxes": false,
+       "answer_line": "There are ___ coins in each group.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Multiplication_equal_groups",
+        "title": "Multiplication - equal groups",
+        "url": "/lessons/g2-multiplication-equal-groups/",
+        "slug": "g2-multiplication-equal-groups",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "WR"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Circle 4 groups of 2 in the array.",
+       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "Circle each column of 2",
+       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
+       "points": 1,
+       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "model_boxes": false,
+       "answer_line": "2 + 2 + 2 + 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Multiplication_equal_groups",
+        "title": "Multiplication - equal groups",
+        "url": "/lessons/g2-multiplication-equal-groups/",
+        "slug": "g2-multiplication-equal-groups",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "WR"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Circle the cards that match the array.",
+       "form_prompt": "Circle the cards that match the array. Total = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "5 + 5 + 5 + 5, 4 × 5, 5 × 4, 4 + 4 + 4 + 4 + 4",
+       "answer_full": "5 + 5 + 5 + 5, 4 × 5, 5 × 4, 4 + 4 + 4 + 4 + 4. The total is 20",
+       "points": 1,
+       "help": "Circle the cards that match the array.",
+       "read_aloud": "Circle the cards that match the array.",
+       "model_boxes": false,
+       "answer_line": "Total = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Use_arrays",
+        "title": "Use arrays",
+        "url": "/lessons/g2-use-arrays/",
+        "slug": "g2-use-arrays",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "side_by_side"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Can you make 5 equal rows with 12 counters? Circle why.",
+       "form_prompt": "Can you make 5 equal rows with 12 counters? Circle why.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "The rows are not equal.",
+        "The rows are equal."
+       ],
+       "answer": "No: the rows would not be equal",
+       "accept": [
+        "No: the rows would not be equal",
+        "no: the rows would not be equal"
+       ],
+       "paper_answer": "No: the rows would not be equal",
+       "answer_full": "No: the rows would not be equal (5 rows of 2 is 10, 5 rows of 3 is 15)",
+       "points": 1,
+       "help": "Can you make 5 equal rows with 12 counters? Circle why.",
+       "read_aloud": "Can you make 5 equal rows with 12 counters? Circle why.",
+       "model_boxes": false,
+       "answer_line": "Yes No The rows are not equal. The rows are equal.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Use_arrays",
+        "title": "Use arrays",
+        "url": "/lessons/g2-use-arrays/",
+        "slug": "g2-use-arrays",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "How much money?",
+       "form_prompt": "How much money? 6 × 10 = ___ dh",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "60",
+       "accept": [
+        "60"
+       ],
+       "paper_answer": "60 dh",
+       "answer_full": "60 dh",
+       "points": 1,
+       "help": "How much money?",
+       "read_aloud": "How much money?",
+       "model_boxes": false,
+       "answer_line": "6 × 10 = ___ dh",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Multiples_of_10",
+        "title": "Multiples of 10",
+        "url": "/lessons/g2-multiples-of-10/",
+        "slug": "g2-multiples-of-10",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "coins_svg"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Circle the multiples of 10.",
+       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "50, 700, 120, 510",
+       "accept": [
+        "50, 700, 120, 510"
+       ],
+       "paper_answer": "50, 700, 120, 510",
+       "answer_full": "50, 700, 120, 510",
+       "points": 1,
+       "help": "Circle the multiples of 10.",
+       "read_aloud": "Circle the multiples of 10.",
+       "model_boxes": false,
+       "answer_line": "I know ___ is a multiple of 10 because ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Multiples_of_10",
+        "title": "Multiples of 10",
+        "url": "/lessons/g2-multiples-of-10/",
+        "slug": "g2-multiples-of-10",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g2/w02.pdf",
+     "key": "quiz-path-multiplication-division-operations-g2/w02-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g2/w02.html",
+     "key_html": "quiz-path-multiplication-division-operations-g2/w02-key.html",
+     "pages": 3,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-multiples-of-2",
+       "id": "G2_Multiples_of_2",
+       "title": "Multiples of 2"
+      },
+      {
+       "slug": "g2-multiples-of-5-and-10",
+       "id": "G2_Multiples_of_5_and_10",
+       "title": "Multiples of 5 and 10"
+      },
+      {
+       "slug": "g2-multiply-by-3",
+       "id": "G2_Multiply_by_3",
+       "title": "Multiply by 3"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.3",
+        "2.OA.C.4"
+       ],
+       "prompt": "Count back in 2s. Fill in the missing numbers.",
+       "form_prompt": "Count back in 2s. Fill in the missing numbers. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "14; 10; 8; 4",
+       "accept": [
+        "14; 10; 8; 4",
+        "14, 10, 8, 4"
+       ],
+       "paper_answer": "14, 10, 8, 4",
+       "answer_full": "14, 10, 8, 4",
+       "points": 1,
+       "help": "Count back in 2s. Fill in the missing numbers.",
+       "read_aloud": "Count back in 2s. Fill in the missing numbers.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Multiples_of_2",
+        "title": "Multiples of 2",
+        "url": "/lessons/g2-multiples-of-2/",
+        "slug": "g2-multiples-of-2",
+        "week": "Week 2",
+        "problem": "You Do 2",
+        "helper": "track4"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.3",
+        "2.OA.C.4"
+       ],
+       "prompt": "Write the next multiple of 2 after 30, and the one before 30.",
+       "form_prompt": "Write the next multiple of 2 after 30, and the one before 30. Next: (a) ___ Before: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "32; 28",
+       "accept": [
+        "32; 28",
+        "32, 28"
+       ],
+       "paper_answer": "28",
+       "answer_full": "32 · 28",
+       "points": 1,
+       "help": "Write the next multiple of 2 after 30, and the one before 30.",
+       "read_aloud": "Write the next multiple of 2 after 30, and the one before 30.",
+       "model_boxes": false,
+       "answer_line": "Next: ___ Before: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w02.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Multiples_of_2",
+        "title": "Multiples of 2",
+        "url": "/lessons/g2-multiples-of-2/",
+        "slug": "g2-multiples-of-2",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2",
+        "2.OA.C.4"
+       ],
+       "prompt": "Count the money.",
+       "form_prompt": "Count the money. ___ dirhams",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "40",
+       "accept": [
+        "40"
+       ],
+       "paper_answer": "40 dirhams",
+       "answer_full": "40 dirhams",
+       "points": 1,
+       "help": "Count the money. How many dirhams?",
+       "read_aloud": "Count the money. How many dirhams?",
+       "model_boxes": false,
+       "answer_line": "___ dirhams",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Multiples_of_5_and_10",
+        "title": "Multiples of 5 and 10",
+        "url": "/lessons/g2-multiples-of-5-and-10/",
+        "slug": "g2-multiples-of-5-and-10",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": "coins"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2",
+        "2.OA.C.4"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. A multiple of 10 has a (a) ___ in the ones place. A multiple of 5 has a (b) ___ or a (c) ___ in the ones place. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0; 5; 0",
+       "accept": [
+        "0; 5; 0",
+        "0, 5, 0"
+       ],
+       "paper_answer": "0",
+       "answer_full": "0 · 5 or 0",
+       "points": 1,
+       "help": "Complete.",
+       "read_aloud": "Complete.",
+       "model_boxes": false,
+       "answer_line": "A multiple of 10 has a ___ in the ones place. A multiple of 5 has a ___ or a ___ in the ones place.",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Multiples_of_5_and_10",
+        "title": "Multiples of 5 and 10",
+        "url": "/lessons/g2-multiples-of-5-and-10/",
+        "slug": "g2-multiples-of-5-and-10",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "There are 4 equal groups of 3. Write the addition and the multiplication.",
+       "form_prompt": "There are 4 equal groups of 3. Write the addition and the multiplication. 3 + 3 + 3 + 3 = (a) ___ (b) ___ × 3 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 2 · 4; 12",
+       "accept": [
+        "1; 2 · 4; 12",
+        "1, 2 · 4, 12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "3 + 3 + 3 + 3 = 12 · 4 × 3 = 12",
+       "points": 1,
+       "help": "There are 4 equal groups of 3. Write the addition and the multiplication. What is 3 plus 3 plus 3 plus 3? What numbers are missing in the number sentence?",
+       "read_aloud": "There are 4 equal groups of 3. Write the addition and the multiplication. What is 3 plus 3 plus 3 plus 3? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "3 + 3 + 3 + 3 = ___ ___ × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w02.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Multiply_by_3",
+        "title": "Multiply by 3",
+        "url": "/lessons/g2-multiply-by-3/",
+        "slug": "g2-multiply-by-3",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (a) ___ groups of 3 (b) ___ × 3 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; . 2; 6",
+       "accept": [
+        "2; . 2; 6",
+        "2, . 2, 6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "2 groups of 3. 2 × 3 = 6",
+       "points": 1,
+       "help": "Complete. What numbers are missing in the number sentence?",
+       "read_aloud": "Complete. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "___ groups of 3 ___ × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Multiply_by_3",
+        "title": "Multiply by 3",
+        "url": "/lessons/g2-multiply-by-3/",
+        "slug": "g2-multiply-by-3",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g2/w03.pdf",
+     "key": "quiz-path-multiplication-division-operations-g2/w03-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g2/w03.html",
+     "key_html": "quiz-path-multiplication-division-operations-g2/w03-key.html",
+     "pages": 3,
+     "minutes": 10,
+     "merged_weeks": [
+      4
+     ],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-the-3-times-table",
+       "id": "G2_The_3_times_table",
+       "title": "The 3 times table"
+      },
+      {
+       "slug": "g2-multiply-by-4",
+       "id": "G2_Multiply_by_4",
+       "title": "Multiply by 4"
+      },
+      {
+       "slug": "g2-the-4-times-table",
+       "id": "G2_The_4_times_table",
+       "title": "The 4 times-table"
+      },
+      {
+       "slug": "g2-odd-and-even-numbers",
+       "id": "G2_Odd_and_even_numbers",
+       "title": "Odd and even numbers"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W03",
+        "rule": "count",
+        "msg": "7 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g2 W03 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Count in 3s. Fill in the missing numbers.",
+       "form_prompt": "Count in 3s. Fill in the missing numbers. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "9; 12; 18; 21",
+       "accept": [
+        "9; 12; 18; 21",
+        "9, 12, 18, 21"
+       ],
+       "paper_answer": "9, 12, 18, 21",
+       "answer_full": "9, 12, 18, 21",
+       "points": 1,
+       "help": "Count in 3s. Fill in the missing numbers.",
+       "read_aloud": "Count in 3s. Fill in the missing numbers.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w03.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_The_3_times_table",
+        "title": "The 3 times table",
+        "url": "/lessons/g2-the-3-times-table/",
+        "slug": "g2-the-3-times-table",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "track4"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Write one × fact and one ÷ fact.",
+       "form_prompt": "Write one × fact and one ÷ fact. (a) ___ × (b) ___ = (c) ___ (d) ___ ÷ (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 3; 1; 5, 15; 3; 5",
+       "accept": [
+        "5; 3; 1; 5, 15; 3; 5",
+        "5, 3, 1, 5, 15, 3, 5"
+       ],
+       "paper_answer": "5 × 3 = 15",
+       "answer_full": "5 × 3 = 15 (or 3 × 5 = 15), 15 ÷ 3 = 5 (or 15 ÷ 5 = 3)",
+       "points": 1,
+       "help": "Write one × fact and one ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "Write one × fact and one ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_The_3_times_table",
+        "title": "The 3 times table",
+        "url": "/lessons/g2-the-3-times-table/",
+        "slug": "g2-the-3-times-table",
+        "week": "Week 3",
+        "problem": "You Do 4",
+        "helper": "array"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (a) ___ boxes (b) ___ in each box (c) ___ in total Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 4; 20",
+       "accept": [
+        "5; 4; 20",
+        "5, 4, 20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "5 · 4 · 20",
+       "points": 1,
+       "help": "Complete. How many boxes? How many in each box?",
+       "read_aloud": "Complete. How many boxes? How many in each box?",
+       "model_boxes": false,
+       "answer_line": "___ boxes ___ in each box ___ in total",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Multiply_by_4",
+        "title": "Multiply by 4",
+        "url": "/lessons/g2-multiply-by-4/",
+        "slug": "g2-multiply-by-4",
+        "week": "Week 3",
+        "problem": "You Do 1",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "4 towers of 3 cubes. How many cubes?",
+       "form_prompt": "4 towers of 3 cubes. How many cubes? 3 + 3 + 3 + 3 = (a) ___ 4 × 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "12; 12",
+       "accept": [
+        "12; 12",
+        "12, 12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12 · 12",
+       "points": 1,
+       "help": "4 towers of 3 cubes. How many cubes? What is 3 plus 3 plus 3 plus 3? What is 4 times 3?",
+       "read_aloud": "4 towers of 3 cubes. How many cubes? What is 3 plus 3 plus 3 plus 3? What is 4 times 3?",
+       "model_boxes": false,
+       "answer_line": "3 + 3 + 3 + 3 = ___ 4 × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w03.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Multiply_by_4",
+        "title": "Multiply by 4",
+        "url": "/lessons/g2-multiply-by-4/",
+        "slug": "g2-multiply-by-4",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "roomy"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Count in 4s. Fill in the missing numbers.",
+       "form_prompt": "Count in 4s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "12; 20; 28",
+       "accept": [
+        "12; 20; 28",
+        "12, 20, 28"
+       ],
+       "paper_answer": "12, 20, 28",
+       "answer_full": "12, 20, 28",
+       "points": 1,
+       "help": "Count in 4s. Fill in the missing numbers.",
+       "read_aloud": "Count in 4s. Fill in the missing numbers.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w03.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_The_4_times_table",
+        "title": "The 4 times-table",
+        "url": "/lessons/g2-the-4-times-table/",
+        "slug": "g2-the-4-times-table",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "track4"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Use doubling to find 8 × 4.",
+       "form_prompt": "Use doubling to find 8 × 4. 8 × 2 = (a) ___ Double it: 8 × 4 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "16; 32",
+       "accept": [
+        "16; 32",
+        "16, 32"
+       ],
+       "paper_answer": "8 × 2 = 16, so 8 × 4 = 32",
+       "answer_full": "8 × 2 = 16, so 8 × 4 = 32",
+       "points": 1,
+       "help": "Use doubling to find 8 × 4. What is 8 times 2?",
+       "read_aloud": "Use doubling to find 8 × 4. What is 8 times 2?",
+       "model_boxes": false,
+       "answer_line": "8 × 2 = ___ Double it: 8 × 4 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_The_4_times_table",
+        "title": "The 4 times-table",
+        "url": "/lessons/g2-the-4-times-table/",
+        "slug": "g2-the-4-times-table",
+        "week": "Week 3",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w03-7",
+       "n": 7,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.3"
+       ],
+       "prompt": "Circle the even numbers.",
+       "form_prompt": "Circle the even numbers.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "3",
+        "12",
+        "15",
+        "20",
+        "17",
+        "8",
+        "19",
+        "14"
+       ],
+       "answer": "12, 20, 8, 14",
+       "accept": [
+        "12, 20, 8, 14"
+       ],
+       "paper_answer": "12, 20, 8, 14",
+       "answer_full": "12, 20, 8, 14",
+       "points": 1,
+       "help": "Circle the even numbers.",
+       "read_aloud": "Circle the even numbers.",
+       "model_boxes": false,
+       "answer_line": "3 12 15 20 17 8 19 14",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Odd_and_even_numbers",
+        "title": "Odd and even numbers",
+        "url": "/lessons/g2-odd-and-even-numbers/",
+        "slug": "g2-odd-and-even-numbers",
+        "week": "Week 3",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "multiplication-division-operations",
+ "strand_name": "Multiplication and Division",
+ "lessons_per_week": 3,
+ "skipped_optional": [
+  "g2-reasoning-about-multiplication",
+  "g2-doubling-and-halving"
+ ],
+ "left_out": []
+}

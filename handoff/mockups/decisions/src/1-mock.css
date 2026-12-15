@@ -1,0 +1,124 @@
+/* Decision 1 mockup frame and the proposed weekly quiz pieces. Not loaded by the site.
+   The site's own look comes from home/fonts.css, home/lessonlist.css and lessons/tests/assess.css (linked in the HTML). */
+:root{--bg:#FBF7EF;--ink:#1A1614;--ink-2:#3B322A;--ink-3:#6B6158;--paper:#fff;--line:#E5DED1;--line-2:#D6CDBD;--yellow:#F6C96A;
+  --q:#F6C96A;--q-bg:#FFF6DC;--q-ink:#6E4B00;--q-line:#E9C25A;--q-edge:#B98A14}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:#EDE8DE;font-size:16px;line-height:1.35;padding:26px 28px 8px}
+.mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+a{text-decoration:none}
+.mk-top h1{margin:0;font-size:34px;line-height:1.1}
+.mk-top p{margin:4px 0 16px;font-size:19px;color:var(--ink-2)}
+.mk-panel{margin-bottom:22px}
+.mk-h{font-size:26px;font-weight:800;padding:9px 18px;border-radius:14px 14px 0 0;color:#fff;display:flex;align-items:center;gap:12px}
+.mk-h small{font-size:17px;font-weight:500;opacity:.95}
+.mk-hb{background:#5B5148}.mk-ha{background:#0F7C7A}.mk-ho{background:#3F4E63}.mk-hq{background:#1A1614}
+.mk-pick{display:inline-block;background:var(--yellow);color:#1A1614;border-radius:999px;font-size:15px;font-weight:800;padding:2px 12px}
+.mk-site{background:var(--bg);border:2px solid #5B5148;border-top:0;border-radius:0 0 14px 14px;padding:14px 22px 6px}
+.mk-pa .mk-site{border-color:#0F7C7A}.mk-po .mk-site{border-color:#3F4E63}.mk-pq .mk-site{border-color:#1A1614;padding-bottom:20px}
+.mk-new{display:inline-block;background:#1A1614;color:#fff;border-radius:6px;font-size:11.5px;font-weight:800;letter-spacing:.06em;padding:1px 7px;text-transform:uppercase}
+.mk-note{font-size:16.5px;color:var(--ink-2);margin:0 0 14px;padding:8px 14px;background:#fff;border:1px solid var(--line-2);border-radius:10px}
+.mk-note b{color:var(--ink)}
+
+/* WeasyPrint fixes for the site's own CSS (no auto-fit grids, no place-items) */
+.as-num{display:inline-block !important;text-align:center;line-height:26px;font-weight:800}
+.as-strip.mk-2{grid-template-columns:1fr 1fr !important}
+.as-strip.mk-1{grid-template-columns:1fr !important}
+.as-b,.ll-b{cursor:default}
+.ll-ub .k .as-ck{min-height:50px}
+.ll-wk .rail small{line-height:1.3}
+.ll-b svg{flex:none}
+.ll-ue .as-btns{flex-wrap:nowrap;flex:none}
+.ll-ue .as-what{flex:1 1 0;min-width:0}
+
+/* ---- Option A: the weekly quiz card, last item of the week (the STOP card's shape, .ll-ue .as-strip .as-step) */
+.ll-ue.mk-wq .as-strip{border:2px solid var(--q-edge);border-left:0}
+.as-step.mk-quiz{border-left-color:var(--q);background:var(--q-bg)}
+.mk-quiz .as-when{color:var(--q-ink)}
+.mk-quiz .as-num{background:var(--q);color:#1A1614}
+.mk-quiz .as-what small{display:block;font-weight:500;font-size:14px;color:var(--ink-2)}
+.as-b.mk-q{background:var(--q);color:#1A1614 !important;border:2px solid var(--q-edge)}
+.mk-quiz .as-b.as-key,.mk-quiz .as-b.as-sl,.mk-pop .as-b.as-key,.mk-pop .as-b.as-sl{color:var(--q-ink) !important}
+
+/* ---- Option B: the quiz button on the week label (the rail), and its pop-up (the site's .pwl-pop.gl-pop frame) */
+.mk-hasq .rail::after{top:168px}
+.mk-railq{position:relative;z-index:1;display:block;margin:2px auto 0;width:92px;min-height:50px;padding:6px 2px 0;border-radius:10px;border:2px solid var(--q-edge);background:var(--q);color:#1A1614;font-size:14px;font-weight:800;line-height:1.15;text-align:center}
+.mk-railq.open{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink)}
+.mk-anchor{position:relative}
+.mk-pop{position:absolute;left:112px;top:150px;width:420px;background:#fff;color:var(--ink);border:1px solid #E0D8CC;border-top:6px solid var(--q-edge);border-radius:14px;box-shadow:0 14px 36px rgba(0,0,0,.22);font-size:15px;line-height:1.35}
+.mk-pop .pwl-ph{display:flex;gap:8px;align-items:flex-start;padding:10px 12px 8px;border-bottom:1px solid #E0D8CC}
+.mk-pop .pwl-ph div{flex:1}
+.mk-pop .pwl-ph small{display:block;font:700 11px/1.3 "JetBrains Mono","DejaVu Sans Mono",monospace;letter-spacing:.1em;color:#4F473F;text-transform:uppercase}
+.mk-pop .pwl-ph b{display:block;font-size:16px;margin-top:2px}
+.mk-pop .pwl-x{flex:none;display:inline-block;width:50px;height:50px;line-height:46px;text-align:center;border:1px solid #E0D8CC;border-radius:10px;font-size:20px}
+.mk-pop .pwl-pb{padding:4px 12px 12px}
+.mk-pop .gl-when{margin:8px 0 0;font-size:15px;font-weight:700;color:#4F473F}
+.mk-pop .gl-note{margin:6px 0 0;font-size:14px;color:#4F473F}
+.mk-pop .gl-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.mk-pop .as-b{min-height:50px}
+
+/* ---- the quiz when it opens: a printed page (7 mm blue circled question numbers) */
+.mk-open{display:flex;gap:26px;align-items:flex-start;padding-top:6px}
+.mk-sheet{flex:none;width:520px;height:672px;background:#fff;border:1px solid #CFC7B8;box-shadow:0 6px 18px rgba(0,0,0,.18);padding:26px 30px;font-size:15px;color:#111;position:relative}
+.mk-sheet .hd{display:flex;align-items:flex-end;gap:10px;border-bottom:2.5px solid #0F7C7A;padding-bottom:6px}
+.mk-sheet .hd h3{margin:0;font-size:25px;line-height:1.1;flex:1}
+.mk-sheet .hd h3 small{display:block;font-size:12.5px;font-weight:500;color:#444}
+.mk-sheet .nm{font-size:12.5px;color:#333;white-space:nowrap}
+.mk-sheet .nm i{display:inline-block;width:92px;border-bottom:1.3px solid #333;margin:0 6px 0 4px}
+.mk-sheet .nm i.d{width:52px}
+.mk-sheet h4{margin:14px 0 6px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#0F7C7A;border-radius:5px;padding:2px 9px;display:inline-block}
+.mk-sheet h4.rv{background:#0b5755}
+.mk-qrow{display:flex;gap:10px}
+.mk-qbox{flex:1 1 0;border:1.3px solid #333;border-radius:8px;height:150px;padding:8px 10px;position:relative}
+.mk-rvrow .mk-qbox{height:112px}
+.mk-qn{display:inline-block;width:26.5px;height:26.5px;line-height:26.5px;border-radius:50%;background:#2b6cb0;color:#fff;font-weight:800;font-size:15px;text-align:center}
+.mk-qt{font-size:12px;color:#333;margin:5px 0 0}
+.mk-eq{margin-top:12px;text-align:center;font-size:21px;font-weight:600;white-space:nowrap}
+.mk-rvrow .mk-eq{margin-top:4px}
+.fr{display:inline-block;vertical-align:middle;text-align:center;font-size:17px;line-height:1.1;margin:0 2px}
+.fr b{display:block;font-weight:600;padding:0 4px}
+.fr b+b{border-top:2px solid #111}
+.mk-ans{display:inline-block;vertical-align:middle;width:44px;height:40px;border:1.6px solid #333;border-radius:6px;margin-left:4px}
+.mk-score{position:absolute;left:30px;right:30px;bottom:22px;font-size:12.5px;color:#333;display:flex;gap:18px;align-items:center}
+.mk-score i{display:inline-block;width:40px;height:26px;border:1.3px solid #333;vertical-align:middle;margin:0 4px}
+.mk-score span:last-child{margin-left:auto;color:#555}
+.mk-say{flex:1 1 0;min-width:0;font-size:17.5px;line-height:1.45}
+.mk-say h3{margin:0 0 8px;font-size:23px}
+.mk-say ul{margin:0 0 14px;padding-left:22px}
+.mk-say li{margin:5px 0}
+.mk-say .as-btns{margin:6px 0 16px}
+.mk-cmp{width:100%;border-collapse:collapse;font-size:16px;background:#fff;border:1px solid var(--line-2)}
+.mk-cmp th,.mk-cmp td{border:1px solid var(--line-2);padding:7px 10px;text-align:left;vertical-align:top}
+.mk-cmp th{background:#F3EEE3;font-size:14.5px}
+.mk-rec{margin:12px 0 0;font-size:17px;line-height:1.4;background:#E6F4F3;border-left:8px solid #0F7C7A;border-radius:10px;padding:9px 14px}
+/* WeasyPrint: keep the lesson row and the assessment rows on one line, as the browser does at this width */
+.ll-ls{flex-wrap:nowrap}
+.ll-ls .t{flex:1 1 0}
+.as-b{white-space:nowrap}
+.ll-ue .as-when{white-space:nowrap;flex:none}
+.ll-items{width:1084px}
+.ll-ls .t{flex:none;width:420px}
+.ll-lb{flex:none;margin-left:auto}
+.ll-lb .ll-b{padding:0 13px;font-size:16.5px}
+.ll-ue .as-step{flex-wrap:nowrap}
+.ll-ue .as-btns{margin-left:auto}
+.ll-ue .as-b{padding:0 11px}
+.ll-ue .as-what{flex:none;width:400px}
+.mk-wq .as-what{width:380px}
+.mk-sheet{height:560px}
+.mk-sheet .hd{display:block}
+.mk-sheet .nm{display:block;margin-top:6px}
+.mk-qbox{flex:none;width:146px}
+.mk-rvrow .mk-qbox{width:224px}
+.mk-eq{font-size:18px}
+.fr{font-size:15px;margin:0 1px}
+.mk-ans{width:34px;height:34px}
+/* WeasyPrint lays a flex row's content out about 30 px wider than its padding box: pull the right edge in so it matches the browser */
+.ll-ls{padding-right:42px}
+.ll-ue .as-step{padding-right:44px}
+.ll-ls .t{width:400px}
+.ll-ue .as-what{width:370px}
+.mk-wq .as-what{width:360px}
+.mk-eq{font-size:16px}
+.mk-ans{width:28px;height:30px;margin-left:2px}
+.mk-qbox{padding:8px 6px 8px 10px}

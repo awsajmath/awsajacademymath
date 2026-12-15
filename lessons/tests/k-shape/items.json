@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W29",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "K_Recognise_and_name_3D_shapes",
      "title": "Recognize and name 3D shapes",
-     "week": "W27",
+     "week": "W18",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -42,7 +42,7 @@
     {
      "id": "K_Sort_3D_shapes",
      "title": "Sort 3D shapes",
-     "week": "W27",
+     "week": "W18",
      "codes": [
       "K.G.A.2",
       "K.G.B.4"
@@ -52,7 +52,7 @@
     {
      "id": "K_Recognise_and_name_2D_shapes",
      "title": "Recognize and name 2D shapes",
-     "week": "W28",
+     "week": "W18",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -62,7 +62,7 @@
     {
      "id": "K_Sort_2D_shapes",
      "title": "Sort 2D shapes",
-     "week": "W29",
+     "week": "W19",
      "codes": [
       "K.G.A.2",
       "K.G.B.4"
@@ -72,7 +72,7 @@
     {
      "id": "K_Patterns_with_2D_and_3D_shapes",
      "title": "Patterns with 2D and 3D shapes",
-     "week": "W29",
+     "week": "W20",
      "codes": [
       "K.G.A.2"
      ],
@@ -81,7 +81,7 @@
     {
      "id": "K_Build_and_draw_shapes",
      "title": "Build and draw shapes",
-     "week": "W29",
+     "week": "W20",
      "codes": [
       "K.G.B.5"
      ],
@@ -90,7 +90,7 @@
     {
      "id": "K_Compose_shapes",
      "title": "Compose shapes from smaller shapes",
-     "week": "W29",
+     "week": "W20",
      "codes": [
       "K.G.B.6"
      ],
@@ -204,7 +204,7 @@
      "name": "Pre-assessment",
      "paper": "k-shape/standard-pre.pdf",
      "key": "k-shape/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 9,
      "items": [
       {
@@ -234,12 +234,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-1.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W27",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "row3"
        },
@@ -273,12 +273,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-2.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
         "url": "/lessons/k-sort-3d-shapes/",
-        "week": "W27",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "row3"
        },
@@ -312,12 +312,12 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-3.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W28",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -354,12 +354,12 @@
        "answer_line": "A triangle B square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W28",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -396,12 +396,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-5.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
         "url": "/lessons/k-sort-2d-shapes/",
-        "week": "W29",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "sortpic"
        },
@@ -434,12 +434,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-6.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Patterns_with_2D_and_3D_shapes",
         "title": "Patterns with 2D and 3D shapes",
         "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
-        "week": "W29",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "prow"
        },
@@ -472,12 +472,12 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-7.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-7.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W29",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -513,12 +513,12 @@
        "answer_line": "A square B triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-8.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-8.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W29",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -557,19 +557,21 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-9.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-9.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W29",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "join"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 12"
     },
     "post": {
      "name": "Post-assessment",
@@ -605,12 +607,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-1.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W27",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "row3"
        },
@@ -644,12 +646,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-2.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
         "url": "/lessons/k-sort-3d-shapes/",
-        "week": "W27",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "hstack"
        },
@@ -683,12 +685,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-3.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W28",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "row"
        },
@@ -725,12 +727,12 @@
        "answer_line": "triangles squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-4.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
         "url": "/lessons/k-sort-2d-shapes/",
-        "week": "W29",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "hp"
        },
@@ -766,12 +768,12 @@
        "answer_line": "square, square square, triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-5.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-5.png",
        "source_lesson": {
         "id": "K_Patterns_with_2D_and_3D_shapes",
         "title": "Patterns with 2D and 3D shapes",
         "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
-        "week": "W29",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "prow"
        },
@@ -804,12 +806,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-6.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W29",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "dotgrid"
        },
@@ -842,12 +844,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-7.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-7.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W29",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "tiles"
        },
@@ -861,12 +863,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W30",
+   "test_week": "W21",
    "lessons": [
     {
      "id": "K_Recognise_and_name_3D_shapes",
      "title": "Recognize and name 3D shapes",
-     "week": "W27",
+     "week": "W18",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -876,7 +878,7 @@
     {
      "id": "K_Sort_3D_shapes",
      "title": "Sort 3D shapes",
-     "week": "W27",
+     "week": "W19",
      "codes": [
       "K.G.A.2",
       "K.G.B.4"
@@ -886,7 +888,7 @@
     {
      "id": "K_Recognise_and_name_2D_shapes",
      "title": "Recognize and name 2D shapes",
-     "week": "W28",
+     "week": "W19",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -896,7 +898,7 @@
     {
      "id": "K_Sort_2D_shapes",
      "title": "Sort 2D shapes",
-     "week": "W29",
+     "week": "W20",
      "codes": [
       "K.G.A.2",
       "K.G.B.4"
@@ -904,9 +906,18 @@
      "tested": true
     },
     {
+     "id": "K_Patterns_with_2D_and_3D_shapes",
+     "title": "Patterns with 2D and 3D shapes",
+     "week": "W20",
+     "codes": [
+      "K.G.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "K_Build_and_draw_shapes",
      "title": "Build and draw shapes",
-     "week": "W30",
+     "week": "W21",
      "codes": [
       "K.G.B.5"
      ],
@@ -915,7 +926,7 @@
     {
      "id": "K_Compose_shapes",
      "title": "Compose shapes from smaller shapes",
-     "week": "W30",
+     "week": "W21",
      "codes": [
       "K.G.B.6"
      ],
@@ -924,7 +935,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -960,7 +971,7 @@
       "level": "WARN",
       "where": "K.G.1 Priority pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -971,6 +982,12 @@
      {
       "level": "WARN",
       "where": "K.G.1 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.1 Priority pre 9",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
      },
@@ -1002,11 +1019,17 @@
       "level": "WARN",
       "where": "K.G.1 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Build_and_draw_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.1 Priority post 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Compose_shapes as the lesson has it"
      }
@@ -1017,8 +1040,8 @@
      "name": "Pre-assessment",
      "paper": "k-shape/priority-pre.pdf",
      "key": "k-shape/priority-pre-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 5,
+     "minutes": 9,
      "items": [
       {
        "id": "K_G_1-priority-pre-1",
@@ -1047,12 +1070,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-1.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W27",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "row3"
        },
@@ -1086,12 +1109,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-2.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
         "url": "/lessons/k-sort-3d-shapes/",
-        "week": "W27",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "row3"
        },
@@ -1125,12 +1148,12 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-3.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W28",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -1167,12 +1190,12 @@
        "answer_line": "A triangle B square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-4.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W28",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -1209,12 +1232,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-5.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
         "url": "/lessons/k-sort-2d-shapes/",
-        "week": "W29",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "sortpic"
        },
@@ -1224,6 +1247,44 @@
       {
        "id": "K_G_1-priority-pre-6",
        "n": 6,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "Draw the next 2 shapes.",
+       "form_prompt": "Draw the next 2 shapes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "circle, circle",
+       "answer_full": "circle, circle",
+       "points": 1,
+       "help": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "prow"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_1-priority-pre-7",
+       "n": 7,
        "ccss": [
         "K.G.B.5"
        ],
@@ -1247,12 +1308,12 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-6.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-7.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W30",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -1260,8 +1321,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-priority-pre-7",
-       "n": 7,
+       "id": "K_G_1-priority-pre-8",
+       "n": 8,
        "ccss": [
         "K.G.B.5"
        ],
@@ -1288,12 +1349,12 @@
        "answer_line": "A square B triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-7.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-8.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W30",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -1304,8 +1365,8 @@
        }
       },
       {
-       "id": "K_G_1-priority-pre-8",
-       "n": 8,
+       "id": "K_G_1-priority-pre-9",
+       "n": 9,
        "ccss": [
         "K.G.B.6"
        ],
@@ -1332,26 +1393,28 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-8.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-9.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W30",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "join"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 12"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "k-shape/priority-post.pdf",
      "key": "k-shape/priority-post-key.pdf",
      "pages": 3,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "K_G_1-priority-post-1",
@@ -1380,12 +1443,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-1.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W27",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "row3"
        },
@@ -1419,12 +1482,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-2.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
         "url": "/lessons/k-sort-3d-shapes/",
-        "week": "W27",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "hstack"
        },
@@ -1458,12 +1521,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-3.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W28",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "row"
        },
@@ -1500,12 +1563,12 @@
        "answer_line": "triangles squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-4.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
         "url": "/lessons/k-sort-2d-shapes/",
-        "week": "W29",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "hp"
        },
@@ -1515,6 +1578,47 @@
       {
        "id": "K_G_1-priority-post-5",
        "n": 5,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "The repeating pattern is ___, ___. Circle.",
+       "form_prompt": "The repeating pattern is ___, ___. Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "square, square",
+        "square, triangle"
+       ],
+       "answer": "square, triangle",
+       "accept": [
+        "square, triangle"
+       ],
+       "paper_answer": "square, triangle",
+       "answer_full": "square, triangle",
+       "points": 1,
+       "help": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "square, square square, triangle",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "prow"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_1-priority-post-6",
+       "n": 6,
        "ccss": [
         "K.G.B.5"
        ],
@@ -1538,12 +1642,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-5.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W30",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "dotgrid"
        },
@@ -1551,8 +1655,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-priority-post-6",
-       "n": 6,
+       "id": "K_G_1-priority-post-7",
+       "n": 7,
        "ccss": [
         "K.G.B.6"
        ],
@@ -1576,12 +1680,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-6.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-7.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W30",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "tiles"
        },
@@ -1595,12 +1699,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W30",
+   "test_week": "W21",
    "lessons": [
     {
      "id": "K_Recognise_and_name_3D_shapes",
      "title": "Recognize and name 3D shapes",
-     "week": "W27",
+     "week": "W19",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -1610,7 +1714,7 @@
     {
      "id": "K_Recognise_and_name_2D_shapes",
      "title": "Recognize and name 2D shapes",
-     "week": "W28",
+     "week": "W19",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -1618,9 +1722,28 @@
      "tested": true
     },
     {
+     "id": "K_Sort_2D_shapes",
+     "title": "Sort 2D shapes",
+     "week": "W20",
+     "codes": [
+      "K.G.A.2",
+      "K.G.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Patterns_with_2D_and_3D_shapes",
+     "title": "Patterns with 2D and 3D shapes",
+     "week": "W20",
+     "codes": [
+      "K.G.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "K_Build_and_draw_shapes",
      "title": "Build and draw shapes",
-     "week": "W29",
+     "week": "W21",
      "codes": [
       "K.G.B.5"
      ],
@@ -1629,7 +1752,7 @@
     {
      "id": "K_Compose_shapes",
      "title": "Compose shapes from smaller shapes",
-     "week": "W30",
+     "week": "W21",
      "codes": [
       "K.G.B.6"
      ],
@@ -1638,7 +1761,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 14,
     "findings": [
      {
       "level": "WARN",
@@ -1650,7 +1773,7 @@
       "level": "WARN",
       "where": "K.G.1 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Recognise_and_name_3D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Recognise_and_name_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1662,13 +1785,13 @@
       "level": "WARN",
       "where": "K.G.1 Essential pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Recognise_and_name_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Essential pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Recognise_and_name_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1686,67 +1809,43 @@
       "level": "WARN",
       "where": "K.G.1 Essential pre 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Build_and_draw_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.1 Essential pre 9",
-      "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.1 Essential pre 10",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Recognise_and_name_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Recognise_and_name_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Recognise_and_name_3D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Recognise_and_name_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Recognise_and_name_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Recognise_and_name_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Build_and_draw_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Build_and_draw_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.1 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Build_and_draw_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.1 Essential post 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Compose_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.1 Essential post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Compose_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Compose_shapes as the lesson has it"
      }
     ]
    },
@@ -1756,7 +1855,7 @@
      "paper": "k-shape/essential-pre.pdf",
      "key": "k-shape/essential-pre-key.pdf",
      "pages": 4,
-     "minutes": 10,
+     "minutes": 8,
      "items": [
       {
        "id": "K_G_1-essential-pre-1",
@@ -1785,12 +1884,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-1.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W27",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "row3"
        },
@@ -1800,45 +1899,6 @@
       {
        "id": "K_G_1-essential-pre-2",
        "n": 2,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.2 · K.G.A.3",
-       "prompt": "Circle the cubes.",
-       "form_prompt": "Circle the cubes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
-       "points": 1,
-       "help": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-2.png",
-       "source_lesson": {
-        "id": "K_Recognise_and_name_3D_shapes",
-        "title": "Recognize and name 3D shapes",
-        "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "row3"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_1-essential-pre-3",
-       "n": 3,
        "ccss": [
         "K.G.A.2",
         "K.G.A.3"
@@ -1863,12 +1923,12 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-3.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W28",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -1876,8 +1936,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_1-essential-pre-4",
-       "n": 4,
+       "id": "K_G_1-essential-pre-3",
+       "n": 3,
        "ccss": [
         "K.G.A.2",
         "K.G.A.3"
@@ -1905,12 +1965,12 @@
        "answer_line": "A triangle B square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-4.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W28",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -1921,16 +1981,16 @@
        }
       },
       {
-       "id": "K_G_1-essential-pre-5",
-       "n": 5,
+       "id": "K_G_1-essential-pre-4",
+       "n": 4,
        "ccss": [
         "K.G.A.2",
-        "K.G.A.3"
+        "K.G.B.4"
        ],
        "review": false,
-       "ccss_label": "K.G.A.2 · K.G.A.3",
-       "prompt": "Circle the triangles.",
-       "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "K.G.A.2 · K.G.B.4",
+       "prompt": "Sort the shapes. Write the letters.",
+       "form_prompt": "Sort the shapes. Write the letters. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1938,23 +1998,61 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "B and C",
-       "answer_full": "B and C",
+       "paper_answer": "triangles: A, D",
+       "answer_full": "triangles: A, D · squares: B, C, E",
        "points": 1,
-       "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Sort the shapes. Write the letters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Sort the shapes. Write the letters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-5.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-4.png",
        "source_lesson": {
-        "id": "K_Recognise_and_name_2D_shapes",
-        "title": "Recognize and name 2D shapes",
-        "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "row"
+        "id": "K_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/k-sort-2d-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "sortpic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "Draw the next 2 shapes.",
+       "form_prompt": "Draw the next 2 shapes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "circle, circle",
+       "answer_full": "circle, circle",
+       "points": 1,
+       "help": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "prow"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1985,12 +2083,12 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-6.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W29",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -2026,12 +2124,12 @@
        "answer_line": "A square B triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-7.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-7.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W29",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -2044,44 +2142,6 @@
       {
        "id": "K_G_1-essential-pre-8",
        "n": 8,
-       "ccss": [
-        "K.G.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.G.B.5",
-       "prompt": "Draw a rectangle. Use the dots.",
-       "form_prompt": "Draw a rectangle. Use the dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "any rectangle: 2 long sides, 2 short sides",
-       "answer_full": "any rectangle: 2 long sides, 2 short sides",
-       "points": 1,
-       "help": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-8.png",
-       "source_lesson": {
-        "id": "K_Build_and_draw_shapes",
-        "title": "Build and draw shapes",
-        "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W29",
-        "problem": "Exit ticket 2",
-        "helper": "dotgrid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_1-essential-pre-9",
-       "n": 9,
        "ccss": [
         "K.G.B.6"
        ],
@@ -2108,21 +2168,231 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-9.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-8.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W30",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "join"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
+      }
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 11"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "k-shape/essential-post.pdf",
+     "key": "k-shape/essential-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "K_G_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
+       "prompt": "Circle the cubes.",
+       "form_prompt": "Circle the cubes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
+       "points": 1,
+       "help": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "K_Recognise_and_name_3D_shapes",
+        "title": "Recognize and name 3D shapes",
+        "url": "/lessons/k-recognise-and-name-3d-shapes/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "row3"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
-       "id": "K_G_1-essential-pre-10",
-       "n": 10,
+       "id": "K_G_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
+       "prompt": "Circle the triangles.",
+       "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B and C",
+       "answer_full": "B and C",
+       "points": 1,
+       "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.B.4"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.B.4",
+       "prompt": "Circle the label for this group.",
+       "form_prompt": "Circle the label for this group.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "triangles",
+        "squares"
+       ],
+       "answer": "squares",
+       "accept": [
+        "squares"
+       ],
+       "paper_answer": "squares",
+       "answer_full": "squares (some are turned: 4 sides, all the same)",
+       "points": 1,
+       "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "triangles squares",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "K_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/k-sort-2d-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "hp"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "The repeating pattern is ___, ___. Circle.",
+       "form_prompt": "The repeating pattern is ___, ___. Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "square, square",
+        "square, triangle"
+       ],
+       "answer": "square, triangle",
+       "accept": [
+        "square, triangle"
+       ],
+       "paper_answer": "square, triangle",
+       "answer_full": "square, triangle",
+       "points": 1,
+       "help": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "square, square square, triangle",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-4.png",
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "prow"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
+       "prompt": "Draw a rectangle. Use the dots.",
+       "form_prompt": "Draw a rectangle. Use the dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any rectangle: 2 long sides, 2 short sides",
+       "answer_full": "any rectangle: 2 long sides, 2 short sides",
+       "points": 1,
+       "help": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-5.png",
+       "source_lesson": {
+        "id": "K_Build_and_draw_shapes",
+        "title": "Build and draw shapes",
+        "url": "/lessons/k-build-and-draw-shapes/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "dotgrid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_1-essential-post-6",
+       "n": 6,
        "ccss": [
         "K.G.B.6"
        ],
@@ -2146,339 +2416,13 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-10.png",
+       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-6.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W30",
+        "week": "W21",
         "problem": "Exit ticket 2",
-        "helper": "tiles"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ]
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "k-shape/essential-post.pdf",
-     "key": "k-shape/essential-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
-     "items": [
-      {
-       "id": "K_G_1-essential-post-1",
-       "n": 1,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.2 · K.G.A.3",
-       "prompt": "Circle the cone.",
-       "form_prompt": "Circle the cone. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B",
-       "answer_full": "B",
-       "points": 1,
-       "help": "Say: \"Circle the cone.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the cone.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-1.png",
-       "source_lesson": {
-        "id": "K_Recognise_and_name_3D_shapes",
-        "title": "Recognize and name 3D shapes",
-        "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W27",
-        "problem": "You Do 2",
-        "helper": "row3"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_1-essential-post-2",
-       "n": 2,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.2 · K.G.A.3",
-       "prompt": "Color the flat shapes blue. Color the solid shapes red.",
-       "form_prompt": "Color the flat shapes blue. Color the solid shapes red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "blue: A, C, E",
-       "answer_full": "blue: A, C, E (flat) · red: B, D, F (solid)",
-       "points": 1,
-       "help": "Say: \"Color the flat shapes blue. Color the solid shapes red.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color the flat shapes blue. Color the solid shapes red.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-2.png",
-       "source_lesson": {
-        "id": "K_Recognise_and_name_3D_shapes",
-        "title": "Recognize and name 3D shapes",
-        "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W27",
-        "problem": "You Do 4",
-        "helper": "mixrow"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_1-essential-post-3",
-       "n": 3,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.2 · K.G.A.3",
-       "prompt": "Circle the name.",
-       "form_prompt": "Circle the name.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "square",
-        "circle"
-       ],
-       "answer": "circle",
-       "accept": [
-        "circle"
-       ],
-       "paper_answer": "circle",
-       "answer_full": "circle",
-       "points": 1,
-       "help": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "square circle",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-3.png",
-       "source_lesson": {
-        "id": "K_Recognise_and_name_2D_shapes",
-        "title": "Recognize and name 2D shapes",
-        "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W28",
-        "problem": "You Do 1",
-        "helper": "one"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_1-essential-post-4",
-       "n": 4,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.2 · K.G.A.3",
-       "prompt": "Circle the name.",
-       "form_prompt": "Circle the name.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "triangle",
-        "rectangle"
-       ],
-       "answer": "rectangle",
-       "accept": [
-        "rectangle"
-       ],
-       "paper_answer": "rectangle",
-       "answer_full": "rectangle",
-       "points": 1,
-       "help": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "triangle rectangle",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-4.png",
-       "source_lesson": {
-        "id": "K_Recognise_and_name_2D_shapes",
-        "title": "Recognize and name 2D shapes",
-        "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W28",
-        "problem": "You Do 2",
-        "helper": "one"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_1-essential-post-5",
-       "n": 5,
-       "ccss": [
-        "K.G.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.G.B.5",
-       "prompt": "Count the sides.",
-       "form_prompt": "Count the sides. ___ sides",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3",
-       "points": 1,
-       "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "___ sides",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-5.png",
-       "source_lesson": {
-        "id": "K_Build_and_draw_shapes",
-        "title": "Build and draw shapes",
-        "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W29",
-        "problem": "You Do 1",
-        "helper": "sticks"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_1-essential-post-6",
-       "n": 6,
-       "ccss": [
-        "K.G.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.G.B.5",
-       "prompt": "Complete the triangle. Draw the last side.",
-       "form_prompt": "Complete the triangle. Draw the last side. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "a line along the dashed side",
-       "answer_full": "a line along the dashed side",
-       "points": 1,
-       "help": "Say: \"Complete the triangle. Draw the last side.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Complete the triangle. Draw the last side.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-6.png",
-       "source_lesson": {
-        "id": "K_Build_and_draw_shapes",
-        "title": "Build and draw shapes",
-        "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W29",
-        "problem": "You Do 2",
-        "helper": "sticks"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_1-essential-post-7",
-       "n": 7,
-       "ccss": [
-        "K.G.B.6"
-       ],
-       "review": false,
-       "ccss_label": "K.G.B.6",
-       "prompt": "Circle the shape the 2 rectangles make.",
-       "form_prompt": "Circle the shape the 2 rectangles make.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "square",
-        "circle"
-       ],
-       "answer": "square",
-       "accept": [
-        "square"
-       ],
-       "paper_answer": "square",
-       "answer_full": "square (one rectangle on top of the other)",
-       "points": 1,
-       "help": "Say: \"Circle the shape the 2 rectangles make.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the shape the 2 rectangles make.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "square circle",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-7.png",
-       "source_lesson": {
-        "id": "K_Compose_shapes",
-        "title": "Compose shapes from smaller shapes",
-        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W30",
-        "problem": "You Do 1",
-        "helper": "stacked_q"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_1-essential-post-8",
-       "n": 8,
-       "ccss": [
-        "K.G.B.6"
-       ],
-       "review": false,
-       "ccss_label": "K.G.B.6",
-       "prompt": "Count the triangles in the square.",
-       "form_prompt": "Count the triangles in the square.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Count the triangles in the square.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the triangles in the square.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-8.png",
-       "source_lesson": {
-        "id": "K_Compose_shapes",
-        "title": "Compose shapes from smaller shapes",
-        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W30",
-        "problem": "You Do 2",
         "helper": "tiles"
        },
        "how": "as in the lesson, no number to change",
@@ -2488,5 +2432,219 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK"
+  ],
+  "mode": "Small group read-aloud (PK4 to Grade 1): read each Part 1 question aloud to a small group, point to the picture, and record what each child says, points to or writes. Stop a child by the stop rule.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "K_Recognise_and_name_3D_shapes",
+    "key_title": "Recognize and name 3D shapes",
+    "key_slug": "k-recognise-and-name-3d-shapes",
+    "ccss": [
+     "K.G.A.2",
+     "K.G.A.3"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-recognise-and-name-3-d-shapes",
+      "lesson": "PK_Recognise_and_name_3_D_shapes",
+      "title": "Recognize and name 3-D shapes"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "K_Build_and_draw_shapes",
+    "key_title": "Build and draw shapes",
+    "key_slug": "k-build-and-draw-shapes",
+    "ccss": [
+     "K.G.B.5"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-copy-2-d-shape-pictures",
+      "lesson": "PK_Copy_2_D_shape_pictures",
+      "title": "Copy 2-D shape pictures"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "key_lesson": "K_Compose_shapes",
+    "key_title": "Compose shapes from smaller shapes",
+    "key_slug": "k-compose-shapes-from-smaller-shapes",
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-compose-shapes",
+      "lesson": "PK_Compose_shapes",
+      "title": "Compose shapes"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 3,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "K.G.1 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of PK_Recognise_and_name_3_D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "K.G.1 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Copy_2_D_shape_pictures as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "K.G.1 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "K_G_1-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.G.A.2",
+     "K.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "K.G.A.2 · K.G.A.3",
+    "prompt": "Circle the cylinder.",
+    "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "the cylinder",
+    "answer_full": "the cylinder (in the middle)",
+    "points": 1,
+    "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-shape/img/K_G_1-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Recognise_and_name_3_D_shapes",
+     "title": "Recognize and name 3-D shapes",
+     "url": "/lessons/pk-recognise-and-name-3-d-shapes/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "row_fit"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-recognise-and-name-3-d-shapes"
+   },
+   {
+    "id": "K_G_1-part1-PK-2",
+    "n": 2,
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "review": false,
+    "ccss_label": "K.G.B.6",
+    "prompt": "Copy the house. Draw the 2 missing shapes.",
+    "form_prompt": "Copy the house. Draw the 2 missing shapes.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
+    "accept": [
+     "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
+     "a triangle roof on top of the square and a circle window, the child says “I can see a triangle on top of the square.”",
+     "a triangle roof on top of the square and a circle window; the child says “i can see a triangle on top of the square.”"
+    ],
+    "paper_answer": "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
+    "answer_full": "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
+    "points": 1,
+    "help": "Say: \"Copy the house. Draw the 2 missing shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Copy the house. Draw the 2 missing shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-shape/img/K_G_1-part1-PK-2.png",
+    "source_lesson": {
+     "id": "PK_Copy_2_D_shape_pictures",
+     "title": "Copy 2-D shape pictures",
+     "url": "/lessons/pk-copy-2-d-shape-pictures/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "side"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 2,
+    "rung": "pk-copy-2-d-shape-pictures"
+   },
+   {
+    "id": "K_G_1-part1-PK-3",
+    "n": 3,
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "review": false,
+    "ccss_label": "K.G.B.6",
+    "prompt": "Count the pieces. Circle the number.",
+    "form_prompt": "Count the pieces. Circle the number.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "3",
+    "accept": [
+     "3"
+    ],
+    "paper_answer": "3",
+    "answer_full": "3",
+    "points": 1,
+    "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-shape/img/K_G_1-part1-PK-3.png",
+    "source_lesson": {
+     "id": "PK_Compose_shapes",
+     "title": "Compose shapes",
+     "url": "/lessons/pk-compose-shapes/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "stack"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 3,
+    "rung": "pk-compose-shapes"
+   }
+  ]
  }
 }

@@ -1,0 +1,1409 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G1.MD",
+ "name": "Measurement and Data",
+ "grade": "G1",
+ "strand": "Measurement and Data",
+ "slug": "domain-g1-md",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "K_Measure_length_using_objects",
+     "title": "Measure length using objects",
+     "week": "W15",
+     "codes": [
+      "K.MD.A.1",
+      "1.MD.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Measure_in_centimetres",
+     "title": "Measure length with cubes",
+     "week": "W15",
+     "codes": [
+      "1.MD.A.2",
+      "2.MD.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Compare_lengths_and_heights",
+     "title": "Compare lengths and heights",
+     "week": "W15",
+     "codes": [
+      "1.MD.A.1",
+      "2.MD.A.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Order_lengths_and_heights",
+     "title": "Order lengths and heights",
+     "week": "W16",
+     "codes": [
+      "1.MD.A.1",
+      "2.MD.A.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Oclock_and_half_past",
+     "title": "O'clock and half past",
+     "week": "W16",
+     "codes": [
+      "1.MD.B.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Minutes_in_an_hour",
+     "title": "Minutes in an hour",
+     "week": "W16",
+     "codes": [
+      "1.MD.B.3",
+      "4.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Hours_in_a_day",
+     "title": "Hours in a day",
+     "week": "W16",
+     "codes": [
+      "1.MD.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G1_Make_tally_charts",
+     "title": "Make tally charts",
+     "week": "W17",
+     "codes": [
+      "1.MD.C.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Tables",
+     "title": "Tables",
+     "week": "W17",
+     "codes": [
+      "1.MD.C.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Block_diagrams",
+     "title": "Block diagrams",
+     "week": "W17",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Draw_pictograms_1_1",
+     "title": "Draw pictograms (1-1)",
+     "week": "W18",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G1_Interpret_pictograms_1_1",
+     "title": "Interpret pictograms (1-1)",
+     "week": "W18",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 19,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain pre 1",
+      "rule": "alignment",
+      "msg": "K_Measure_length_using_objects is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Measure_length_using_objects as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Order_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Oclock_and_half_past as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain post 1",
+      "rule": "alignment",
+      "msg": "K_Measure_length_using_objects is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Measure_length_using_objects as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Order_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Order_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Minutes in an hour\" (G1_Minutes_in_an_hour, W16) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Hours in a day\" (G1_Hours_in_a_day, W16) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Tables\" (G1_Tables, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Draw pictograms (1-1)\" (G1_Draw_pictograms_1_1, W18) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Interpret pictograms (1-1)\" (G1_Interpret_pictograms_1_1, W18) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g1-md/domain-pre.pdf",
+     "key": "domain-g1-md/domain-pre-key.pdf",
+     "pages": 4,
+     "minutes": 17,
+     "items": [
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.2",
+       "prompt": "Count the cubes. How long is the pencil?",
+       "form_prompt": "Count the cubes. How long is the pencil? It is ___ cubes long.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Count the cubes. How long is the pencil?\" Point to the picture. Read the answer line: \"It is blank cubes long.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. How long is the pencil?\" Point to the picture. Read the answer line: \"It is blank cubes long.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is ___ cubes long.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-1.png",
+       "source_lesson": {
+        "id": "K_Measure_length_using_objects",
+        "title": "Measure length using objects",
+        "url": "/lessons/k-measure-length-using-objects/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "meas",
+        "slug": "k-measure-length-using-objects"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.2",
+       "prompt": "How many cubes long is the marker?",
+       "form_prompt": "How many cubes long is the marker?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 cubes",
+       "accept": [
+        "8 cubes",
+        "8"
+       ],
+       "paper_answer": "8 cubes",
+       "answer_full": "8 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "hm",
+        "slug": "g1-measure-in-centimetres"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
+       "prompt": "Circle the word.",
+       "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "shorter",
+       "answer_full": "shorter",
+       "points": 1,
+       "help": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A is longer shorter than B.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "strips",
+        "slug": "g1-compare-lengths-and-heights"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 60 cm ___ 60 cm",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "=",
+       "accept": [
+        "="
+       ],
+       "paper_answer": "=",
+       "answer_full": "=",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"60 cm blank 60 cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"60 cm blank 60 cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "60 cm ___ 60 cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W15",
+        "problem": "You Do 4",
+        "helper": "heights",
+        "slug": "g1-compare-lengths-and-heights"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Order the lines from longest to shortest. Write the letters.",
+       "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "B; A; C",
+       "accept": [
+        "B; A; C",
+        "B, A, C",
+        "b; a; c"
+       ],
+       "paper_answer": "B, A, C",
+       "answer_full": "B, A, C",
+       "points": 1,
+       "help": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "lines_abc",
+        "slug": "g1-order-lengths-and-heights"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Order the lines from shortest to longest. Write the letters.",
+       "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A; C; B",
+       "accept": [
+        "A; C; B",
+        "A, C, B",
+        "a; c; b"
+       ],
+       "paper_answer": "A, C, B",
+       "answer_full": "A, C, B",
+       "points": 1,
+       "help": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "lines_abc",
+        "slug": "g1-order-lengths-and-heights"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "1.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.B.3",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "half past 7; 7:30",
+       "accept": [
+        "half past 7; 7:30",
+        "half past 7, 7:30"
+       ],
+       "paper_answer": "half past 7; 7:30",
+       "answer_full": "half past 7; 7:30",
+       "points": 1,
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is half past ___ . ___ : ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "clk",
+        "slug": "g1-o-clock-and-half-past"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "7"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.B.3",
+       "prompt": "Draw the hands. Show 6:30.",
+       "form_prompt": "Draw the hands. Show 6:30. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "minute hand to 6; hour hand halfway between 6 and 7",
+       "answer_full": "minute hand to 6; hour hand halfway between 6 and 7",
+       "points": 1,
+       "help": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "clock_digi",
+        "slug": "g1-o-clock-and-half-past"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "tally",
+        "slug": "g1-make-tally-charts"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8",
+        "18": "16"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Shade 2 blocks for red.",
+       "form_prompt": "Shade 2 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 blocks shaded",
+       "answer_full": "2 blocks shaded",
+       "points": 1,
+       "help": "Say: \"Shade 2 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade 2 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G1_Block_diagrams",
+        "title": "Block diagrams",
+        "url": "/lessons/g1-block-diagrams/",
+        "week": "W17",
+        "problem": "You Do 3",
+        "helper": "blocks",
+        "slug": "g1-block-diagrams"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      }
+     ],
+     "week": "W15"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g1-md/domain-post.pdf",
+     "key": "domain-g1-md/domain-post-key.pdf",
+     "pages": 4,
+     "minutes": 17,
+     "items": [
+      {
+       "id": "DOMAIN_G1_MD-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.2",
+       "prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
+       "form_prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The pen does not start level. It is 4 cubes long.",
+       "points": 1,
+       "help": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-1.png",
+       "source_lesson": {
+        "id": "K_Measure_length_using_objects",
+        "title": "Measure length using objects",
+        "url": "/lessons/k-measure-length-using-objects/",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": "meas",
+        "slug": "k-measure-length-using-objects"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.2",
+       "prompt": "How many cubes long is the marker?",
+       "form_prompt": "How many cubes long is the marker?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "7 cubes",
+       "accept": [
+        "7 cubes",
+        "7"
+       ],
+       "paper_answer": "7 cubes",
+       "answer_full": "7 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-2.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "hm",
+        "slug": "g1-measure-in-centimetres"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 14 cm ___ 17 cm",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "<",
+       "answer_full": "<",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"14 cm blank 17 cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"14 cm blank 17 cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "14 cm ___ 17 cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "Constant",
+        "slug": "g1-compare-lengths-and-heights"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 52 m ___ 25 m",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"52 m blank 25 m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"52 m blank 25 m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "52 m ___ 25 m",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W15",
+        "problem": "You Do 5",
+        "helper": "Constant",
+        "slug": "g1-compare-lengths-and-heights"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Circle the tallest tower.",
+       "form_prompt": "Circle the tallest tower.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the tallest tower.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the tallest tower.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-5.png",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W16",
+        "problem": "You Do 2",
+        "helper": "towers",
+        "slug": "g1-order-lengths-and-heights"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Order the bars from longest to shortest. Write the letters.",
+       "form_prompt": "Order the bars from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "C; A; B",
+       "accept": [
+        "C; A; B",
+        "C, A, B",
+        "c; a; b"
+       ],
+       "paper_answer": "C, A, B",
+       "answer_full": "C, A, B",
+       "points": 1,
+       "help": "Say: \"Order the bars from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the bars from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-6.png",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "lines_abc",
+        "slug": "g1-order-lengths-and-heights"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "1.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.B.3",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "half past 9; 9:30",
+       "accept": [
+        "half past 9; 9:30",
+        "half past 9, 9:30"
+       ],
+       "paper_answer": "half past 9; 9:30",
+       "answer_full": "half past 9; 9:30",
+       "points": 1,
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is half past ___ . ___ : ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-7.png",
+       "source_lesson": {
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "clk",
+        "slug": "g1-o-clock-and-half-past"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "9"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.B.3",
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? It is half past ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "1",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is half past ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-8.png",
+       "source_lesson": {
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "clk",
+        "slug": "g1-o-clock-and-half-past"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-9.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "tally",
+        "slug": "g1-make-tally-charts"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "18": "14"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_MD-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Shade 3 blocks for red.",
+       "form_prompt": "Shade 3 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 blocks shaded",
+       "answer_full": "3 blocks shaded",
+       "points": 1,
+       "help": "Say: \"Shade 3 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade 3 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-10.png",
+       "source_lesson": {
+        "id": "G1_Block_diagrams",
+        "title": "Block diagrams",
+        "url": "/lessons/g1-block-diagrams/",
+        "week": "W17",
+        "problem": "You Do 3",
+        "helper": "blocks",
+        "slug": "g1-block-diagrams"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W15-W18"
+        }
+       ]
+      }
+     ],
+     "week": "W18"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "MD",
+ "domain_name": "Measurement and Data",
+ "blocks": [
+  {
+   "id": "4",
+   "weeks": "W15-W18"
+  }
+ ],
+ "pre_week": "W15",
+ "post_week": "W18",
+ "standards_taught": [
+  "1.MD.A.1",
+  "1.MD.A.2",
+  "1.MD.B.3",
+  "1.MD.C.4"
+ ],
+ "standards_covered": [
+  "1.MD.A.1",
+  "1.MD.A.2",
+  "1.MD.B.3",
+  "1.MD.C.4",
+  "1.NBT.B.3"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

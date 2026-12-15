@@ -1,0 +1,766 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G3",
+ "slug": "quiz-path-addition-subtraction-g3",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Addition and subtraction pathway · review day",
+     "paper": "quiz-path-addition-subtraction-g3/w01.pdf",
+     "key": "quiz-path-addition-subtraction-g3/w01-key.pdf",
+     "html": "quiz-path-addition-subtraction-g3/w01.html",
+     "key_html": "quiz-path-addition-subtraction-g3/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-add-two-4-digit-numbers-one-exchange",
+       "id": "G3_Add_two_4digit_numbers_one_exchange",
+       "title": "Add two 3-digit numbers - one exchange"
+      },
+      {
+       "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+       "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+       "title": "Add two 3-digit numbers - more than one exchange"
+      },
+      {
+       "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+       "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+       "title": "Subtract two 3-digit numbers - one exchange"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 5
+     },
+     "items": [
+      {
+       "id": "quiz-path-addition-subtraction-g3-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "True or false? Circle one.",
+       "form_prompt": "True or false? Circle one.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True (ones 15: exchange)",
+       "points": 1,
+       "help": "True or false? Circle one.",
+       "read_aloud": "True or false? Circle one.",
+       "model_boxes": false,
+       "answer_line": "509 + 416 = 925 True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "slug": "g3-add-two-4-digit-numbers-one-exchange",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g3-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "A school has 346 books. It buys 528 more books. How many books does it have now?",
+       "form_prompt": "A school has 346 books. It buys 528 more books. How many books does it have now? 346 + 528 = ___ books",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "874",
+       "accept": [
+        "874"
+       ],
+       "paper_answer": "874 books",
+       "answer_full": "874 books",
+       "points": 1,
+       "help": "A school has 346 books. It buys 528 more books. How many books does it have now?",
+       "read_aloud": "A school has 346 books. It buys 528 more books. How many books does it have now?",
+       "model_boxes": false,
+       "answer_line": "346 + 528 = ___ books",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "slug": "g3-add-two-4-digit-numbers-one-exchange",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g3-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "True or false? Circle one.",
+       "form_prompt": "True or false? Circle one.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True",
+       "points": 1,
+       "help": "True or false? Circle one.",
+       "read_aloud": "True or false? Circle one.",
+       "model_boxes": false,
+       "answer_line": "476 + 259 = 735 True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g3-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Work out.",
+       "form_prompt": "Work out.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "905",
+       "accept": [
+        "905"
+       ],
+       "paper_answer": "905",
+       "answer_full": "905",
+       "points": 1,
+       "help": "Work out.",
+       "read_aloud": "Work out.",
+       "model_boxes": false,
+       "answer_line": "658 + 247 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g3-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Work out.",
+       "form_prompt": "Work out.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "465",
+       "accept": [
+        "465"
+       ],
+       "paper_answer": "465",
+       "answer_full": "465",
+       "points": 1,
+       "help": "Work out.",
+       "read_aloud": "Work out.",
+       "model_boxes": false,
+       "answer_line": "527 − 62 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g3-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Filip says 467 − 148 = 321. Circle the right answer.",
+       "form_prompt": "Filip says 467 − 148 = 321. Circle the right answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "319",
+        "615",
+        "329",
+        "321"
+       ],
+       "answer": "319",
+       "accept": [
+        "319"
+       ],
+       "paper_answer": "319",
+       "answer_full": "319",
+       "points": 1,
+       "help": "Filip says 467 − 148 = 321. Circle the right answer. Is it 319, 615, 329 or 321?",
+       "read_aloud": "Filip says 467 − 148 = 321. Circle the right answer. Is it 319, 615, 329 or 321?",
+       "model_boxes": false,
+       "answer_line": "319 615 329 321",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Addition and subtraction pathway · review day",
+     "paper": "quiz-path-addition-subtraction-g3/w02.pdf",
+     "key": "quiz-path-addition-subtraction-g3/w02-key.pdf",
+     "html": "quiz-path-addition-subtraction-g3/w02.html",
+     "key_html": "quiz-path-addition-subtraction-g3/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+       "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+       "title": "Subtract two 3-digit numbers - more than one exchange"
+      },
+      {
+       "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+       "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+       "title": "Solve addition and subtraction word problems within 1,000 using bar models"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W02 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W02 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g3 W02 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-addition-subtraction-g3-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 634 − 275.",
+       "form_prompt": "Subtract 634 − 275.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "359",
+       "accept": [
+        "359"
+       ],
+       "paper_answer": "359",
+       "answer_full": "359",
+       "points": 1,
+       "help": "Subtract 634 − 275.",
+       "read_aloud": "Subtract 634 − 275.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g3/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g3-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 702 − 128.",
+       "form_prompt": "Subtract 702 − 128.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "574",
+       "accept": [
+        "574"
+       ],
+       "paper_answer": "574",
+       "answer_full": "574",
+       "points": 1,
+       "help": "Subtract 702 − 128.",
+       "read_aloud": "Subtract 702 − 128.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g3/w02.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+        "week": "Week 2",
+        "problem": "Exit ticket 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g3-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 725 − 436.",
+       "form_prompt": "Subtract 725 − 436.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "289",
+       "accept": [
+        "289"
+       ],
+       "paper_answer": "289",
+       "answer_full": "289",
+       "points": 1,
+       "help": "Subtract 725 − 436.",
+       "read_aloud": "Subtract 725 − 436.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g3/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g3-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "prompt": "Huda has 570 stickers. Noor has 360. Find how many more Huda has.",
+       "form_prompt": "Huda has 570 stickers. Noor has 360. Find how many more Huda has. ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "210",
+       "accept": [
+        "210"
+       ],
+       "paper_answer": "210 more",
+       "answer_full": "210 more",
+       "points": 1,
+       "help": "Huda has 570 stickers. Noor has 360. Find how many more Huda has.",
+       "read_aloud": "Huda has 570 stickers. Noor has 360. Find how many more Huda has.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g3/w02.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "CMP"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "340": "360",
+        "560": "570",
+        "220": "210"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g3-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "prompt": "Ali has 286 marbles. Khalid has 137 more than Ali. Find how many Khalid has.",
+       "form_prompt": "Ali has 286 marbles. Khalid has 137 more than Ali. Find how many Khalid has. ___ marbles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "423",
+       "accept": [
+        "423"
+       ],
+       "paper_answer": "423 marbles",
+       "answer_full": "423 marbles",
+       "points": 1,
+       "help": "Ali has 286 marbles. Khalid has 137 more than Ali. Find how many Khalid has. How many marbles?",
+       "read_aloud": "Ali has 286 marbles. Khalid has 137 more than Ali. Find how many Khalid has. How many marbles?",
+       "model_boxes": false,
+       "answer_line": "___ marbles",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g3/w02.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": "CMP"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "147": "137",
+        "386": "286",
+        "533": "423"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g3-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "prompt": "A parking lot has 125 red cars and 262 blue cars. Find how many cars there are.",
+       "form_prompt": "A parking lot has 125 red cars and 262 blue cars. Find how many cars there are. ___ cars",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "387",
+       "accept": [
+        "387"
+       ],
+       "paper_answer": "387 cars",
+       "answer_full": "387 cars",
+       "points": 1,
+       "help": "A parking lot has 125 red cars and 262 blue cars. Find how many cars there are.",
+       "read_aloud": "A parking lot has 125 red cars and 262 blue cars. Find how many cars there are.",
+       "model_boxes": false,
+       "answer_line": "___ cars",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g3/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "135": "125",
+        "242": "262",
+        "377": "387"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "addition-subtraction",
+ "strand_name": "Addition and Subtraction",
+ "lessons_per_week": 3,
+ "skipped_optional": [],
+ "left_out": []
+}

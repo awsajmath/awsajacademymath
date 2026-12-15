@@ -889,7 +889,7 @@ const maSC = sl => (window.AwsajStrandCol || {})[sl] || ["var(--ll-strand)", "#f
 const maEsc = x => String(x == null ? "" : x).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 // the unit's Checklist button (the pop-up is lessons/tests/assess.js; ticks are kept on this device only)
 function maCkBtn(key, items) {
-  items = items.filter(x => x.href || x.note); if (!items.length) return "";
+  items = items.filter(x => x && (x.href || x.note)); if (!items.length) return "";
   let d = []; try { d = JSON.parse(localStorage.getItem("awsajAssess:ck:" + key) || "[]"); } catch (e) { }
   return '<button type="button" class="as-ck" data-ck="' + maEsc(key) + '" data-ck-items="' + maEsc(JSON.stringify(items)) + '" aria-haspopup="dialog" aria-expanded="false">Checklist <b>' + items.filter(x => d.includes(x.label)).length + "/" + items.length + "</b></button>";
 }
@@ -1016,7 +1016,14 @@ function MaGradeLessons({ grade }) {
   const part1 = u.part === 2 ? plan.order.map(c => plan.blocks[c]).find(x => x.u.kind === "domain" && x.u.dom === u.dom && x.u.part !== 2) : null;
   const ex = maBlockExam(pg, u);
   const exIn = !ex && u.kind === "domain" ? plan.order.map(c => plan.blocks[c]).find(x => x.u !== u && x.u.kind === "domain" && x.u.dom === u.dom && maBlockExam(pg, x.u)) || part1 : null;
-  const exHref = ex ? "https://drive.google.com/file/d/" + ex.exam.t[1] + "/view" : "";
+  // the rebuilt CCSS domain assessment (Tim, 13 Dec): pre on day 1 of the domain, post at its end (lessons/tests/domain-exams.json);
+  // the old Google Drive paper only while the domain's own file is not built
+  const DX = A && A.domainExam && asA ? A.domainExam(asA.D || {}, grade.id, u.dom) : null;
+  const exHref = ex ? (DX && DX.post) || "https://drive.google.com/file/d/" + ex.exam.t[1] + "/view" : "";
+  const exFirst = u.kind === "domain" && !part1 && !(u.part === 2);       // the domain's first block: the pre goes on its day 1
+  // the placement check (Tim, 13 Dec): once per strand, at the first unit of the year that uses it (no strand assessment before every unit)
+  const firstOfStrand = (() => { const o = {}; Object.keys(plan.unitInfo).map(id => [id, plan.unitInfo[id].first]).sort((x, y) => (x[1].wk < y[1].wk ? -1 : x[1].wk > y[1].wk ? 1 : plan.order.indexOf(x[1].b) - plan.order.indexOf(y[1].b) || x[1].j - y[1].j))
+    .forEach(([id]) => { const sl = (UN[id] || {}).strand_slug; if (sl && !(sl in o)) o[sl] = id; }); return o; })();
   const nextB = plan.order.map(c => plan.blocks[c]).find(x => x.bi === B.bi + 1 && x.u.kind === "domain");
   const strands = [...new Set(B.main.map(id => (UN[id] || {}).strand_slug).filter(Boolean))];
   const strandName = sl => { const id = B.main.find(x => (UN[x] || {}).strand_slug === sl); return (UN[id] || {}).strand || sl; };
@@ -1061,7 +1068,7 @@ function MaGradeLessons({ grade }) {
   // ---- a unit's start (or "continues") card, its STOP card, and the note when it goes on in a later domain
   const unitRows = id => rows.filter(r => !r.other && r.id === id);
   const ckOf = id => { const sl = (UN[id] || {}).strand_slug, ut = A ? A.unitTests(T, id, pace)[0] : null, L = ut ? ut.links : [], f = A ? A.pick(L) : {}, sfm = A && sl ? A.pick(A.strandTest(T, sl)) : {};
-    return { f, sl, L, html: maCkBtn("unit:" + grade.id + ":" + id + ":" + pace, [{ label: "Strand assessment", when: "Before the unit (Form A or Form B)", href: sfm.A || sfm.B, kind: "strand" },
+    return { f, sl, L, html: maCkBtn("unit:" + grade.id + ":" + id + ":" + pace, [sl && firstOfStrand[sl] === id ? { label: "Placement check", when: "Once per strand (Form A or Form B)", href: sfm.A || sfm.B, kind: "strand" } : null,
       { label: "Unit pre-assessment (" + pace + ")", when: "First day", href: f.pre, kind: "unit" }, { label: "Unit post-assessment (" + pace + ")", when: "Last day", href: f.post, kind: "stop" },
       { label: "CCSS assessment (domain exam)", when: "End of the domain", href: exHref, kind: "ccss" }]) }; };
   const unitCard = id => { const I = plan.unitInfo[id], here = unitRows(id), k = B.main.indexOf(id) + 1, starts = I.first.b === b, c = ckOf(id);
@@ -1074,12 +1081,12 @@ function MaGradeLessons({ grade }) {
       const strandHtml = A && c.sl ? A.strandStep(T, c.sl).html : "";
       body = [h("div", { key: "s", className: "s" }, h("b", null, plural(here.length, "lesson") + (endsHere ? "" : " here")), " · ", wkRange(here)),
         endNote ? h("p", { key: "n", className: "n" }, endNote.trim()) : null,
-        A ? h("div", { key: "a", dangerouslySetInnerHTML: { __html: '<div class="as-strip" data-unit-assess="' + maEsc(id) + '">' + maStep(1, "strand", "Before the unit", "Strand assessment" + (strands.length > 1 && c.sl ? ": " + strandName(c.sl) : ""), strandHtml) +
-          maStep(2, "unit", "First day · " + here[0].wk, "Unit pre-assessment", pre) + "</div>" } }) : null];
+        A ? h("div", { key: "a", dangerouslySetInnerHTML: { __html: '<div class="as-strip" data-unit-assess="' + maEsc(id) + '">' + (c.sl && firstOfStrand[c.sl] === id ? maStep(1, "strand", "Once per strand", "Placement check" + (c.sl ? ": " + strandName(c.sl) : ""), strandHtml) : "") +
+          maStep(c.sl && firstOfStrand[c.sl] === id ? 2 : 1, "unit", (exFirst && DX && rows[0] && rows[0].id === id && !rows[0].other ? "Day 2 · " : "First day · ") + here[0].wk, "Unit pre-assessment", pre) + "</div>" } }) : null];
     } else {
       const fromB = plan.blocks[I.first.b];
       body = [h("div", { key: "s", className: "s" }, h("b", null, "Continues"), " from " + maBlockName(fromB) + " (began in " + I.first.wk + ") · ", h("b", null, plural(here.length, "lesson") + " here"), ", " + wkRange(here)),
-        h("p", { key: "n", className: "n" }, "Strand assessment and unit pre-assessment were given in " + I.first.wk + ", when this unit began." + (endsHere ? " Its post-assessment is on its last day, " + I.end.wk + "." : endNote))];
+        h("p", { key: "n", className: "n" }, "The unit pre-assessment was given in " + I.first.wk + ", when this unit began." + (endsHere ? " Its post-assessment is on its last day, " + I.end.wk + "." : endNote))];
     }
     return h("div", { key: "ub" + id, className: "ll-ub" + uc(id), "data-ucolor": UCOL[id], "data-unit-card": id, "data-unit-start": starts ? "1" : "0" },
       h("div", { className: "k" }, k2, h("span", { style: { marginLeft: "auto" }, dangerouslySetInnerHTML: { __html: c.html } })),
@@ -1090,8 +1097,17 @@ function MaGradeLessons({ grade }) {
   const goesOn = id => { const I = plan.unitInfo[id]; return h("div", { key: "go" + id, className: "ll-note" + uc(id), "data-unit-goes-on": id }, "Unit: " + UNm(id) + " goes on in " + maBlockName(plan.blocks[I.end.b]) + ". Its post-assessment is on its last day there, " + I.end.wk + "."); };
   // ---- the timeline: weeks, each with its lessons and the unit cards in place
   const weeks = [];
+  // the weekly quiz card (Tim, 13 Dec, Option A: handoff/mockups/decisions/1a-weekly-quiz-card.png): the last item of each week,
+  // light yellow, told apart by the words "Weekly quiz" and the Q badge; one PDF per week (lessons/tests/quiz-<grade>-<pacing>/wNN.pdf)
+  const quizCard = wk => { const q = A && A.weeklyQuiz && asA ? A.weeklyQuiz(asA.W || {}, grade.id, pace, parseInt(wk.slice(1), 10)) : null;
+    const btns = q ? A.btn("Week " + parseInt(wk.slice(1), 10) + " quiz", q.paper, "as-q") + A.keys([["Key", q.key]]) + A.printBtn("Print", q.paper) : '<span class="as-none">not built yet</span>';
+    return h("div", { key: "wq" + wk, className: "ll-wq", "data-week-quiz": wk, dangerouslySetInnerHTML: { __html: '<span class="ll-qb" aria-hidden="true">Q</span><div class="ll-wqt"><b class="ll-wqk">End of the week · ' + wk + '</b><b>Weekly quiz (' + maEsc(pace) + ')</b>' +
+      (q ? '<small>' + maEsc((q.questions ? plural(q.questions, "question") + " · " : "") + (q.ccss || []).join(" · ")) + '</small>' : '') + '</div><div class="as-btns">' + btns + '</div>' } }); };
+  const examPre = () => h("div", { key: "dxpre", className: "ll-ub ll-dx", "data-domain-exam": "pre", dangerouslySetInnerHTML: { __html: '<div class="as-strip">' + maStep("D", "stop", "Day 1 of the domain", "CCSS domain assessment (pre): " + ((DX && DX.name) || u.n),
+    DX && DX.pre ? A.btn("Domain pre-assessment", DX.pre, "as-r") + A.keys([["Key", DX.preKey]]) + A.printBtn("Print", DX.pre) : "") + "</div>" } });
   rows.forEach((r, j) => {
-    let W = weeks[weeks.length - 1]; if (!W || W.wk !== r.wk) { W = { wk: r.wk, items: [], n: 0, notes: [] }; weeks.push(W); }
+    let W = weeks[weeks.length - 1]; if (!W || W.wk !== r.wk) { if (W && u.kind !== "enrich") W.items.push(quizCard(W.wk)); W = { wk: r.wk, items: [], n: 0, notes: [] }; weeks.push(W); }
+    if (j === 0 && exFirst && A && asA) W.items.push(examPre());
     const unitHere = !r.other && r.id && u.kind !== "enrich";
     if (unitHere && unitRows(r.id)[0] === r) { W.items.push(unitCard(r.id)); W.notes.push("Unit " + (B.main.indexOf(r.id) + 1) + (plan.unitInfo[r.id].first.b === b ? " begins" : " continues")); }
     const folded = !r.other && r.id && fold[r.id];
@@ -1100,6 +1116,7 @@ function MaGradeLessons({ grade }) {
     if (I && I.end.b === b && I.end.j === j) { if (!fold[r.id]) W.items.push(stopCard(r.id)); if (!r.other) W.notes.push("Unit " + (B.main.indexOf(r.id) + 1) + " ends"); }
     else if (unitHere && I && I.end.b !== b) { const ur = unitRows(r.id); if (ur[ur.length - 1] === r) W.items.push(goesOn(r.id)); }
   });
+  if (weeks.length && u.kind !== "enrich" && A && asA) weeks[weeks.length - 1].items.push(quizCard(weeks[weeks.length - 1].wk));
   // ---- at a glance (Tim, 13 Dec: B2 progress bar; mockups handoff L8 domainglance): one bar per unit, Pre and Post are its
   // two ends, one numbered block per lesson between them (the numbers run through the block), a thin week label over each
   // week's lessons. Taught = solid domain colour (MA_DOM_COL), not taught = outlined; gold dot = power standard (p);
@@ -1174,7 +1191,7 @@ function MaGradeLessons({ grade }) {
         (sf.A || sf.B ? A.formBtn(A.formOf(F, { type: "strand", strand: sn, which: "A" }), "Google Form A") + A.formBtn(A.formOf(F, { type: "strand", strand: sn, which: "B" }), "Google Form B") : "")); }
     if (kind === "pre") return maStep(2, "unit", "First day · " + (here[0] ? here[0].wk : I.first.wk), "Unit pre-assessment (" + pace + ")", A.prePostSteps(c.L, "Unit")[0].html + A.printBtn("Print", c.f.pre) + (c.f.pre ? A.formBtn(A.formOf(F, { type: "unit", unit: id })) : ""));
     if (kind === "post") return maStep(3, "stop", "Last day · STOP · " + I.end.wk, "Unit post-assessment (" + pace + ")", A.prePostSteps(c.L, "Unit")[1].html + A.printBtn("Print", c.f.post) + (c.f.post ? A.formBtn(A.formOf(F, { type: "unit", unit: id })) : ""));
-    if (kind === "ccss") return maStep(4, "stop", "End of the domain", "CCSS assessment" + (ex && ex.exam.n ? ": " + ex.exam.n : ""), exHref ? A.ccssBtn(exHref, "Open (Google Drive, print from there)") : "");
+    if (kind === "ccss") return maStep(4, "stop", "End of the domain", "CCSS assessment" + (ex && ex.exam.n ? ": " + ex.exam.n : ""), exHref ? (DX && DX.post ? A.btn("Domain post-assessment", DX.post, "as-r") + A.keys([["Key", DX.postKey]]) + A.printBtn("Print", DX.post) : A.ccssBtn(exHref, "Open (Google Drive, print from there)")) : "");
     return ""; };
   const ASK = { strand: "Strand assessment", pre: "Unit pre-assessment", post: "Unit post-assessment", ccss: "CCSS assessment" };
   const glancePop = () => {
@@ -1243,7 +1260,7 @@ function MaGradeLessons({ grade }) {
       !shut && !enrich && asA && !ex && (u.part === 2 || exIn) ? h("p", { className: "ll-help", "data-block-note": b }, u.part === 2 ? "This block finishes " + ((DOMAINS[u.dom] || {}).name || "the domain") + ". Its CCSS assessment comes at the end of " + (exIn ? maBlockName(exIn) : "the domain") + "; the unit post-assessment checks these lessons." :
         "No CCSS assessment at the end of this block. " + ((DOMAINS[u.dom] || {}).name || "The domain") + " finishes in " + maBlockName(exIn) + " (" + exIn.u.a + " to " + exIn.u.z + "); its CCSS assessment comes at the end of that block. The unit post-assessments check these lessons.") :
       !shut && !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b, dangerouslySetInnerHTML: { __html: "■ STOP: " + (nextB ? "before " + maBlockName(nextB) + ", give" : "at the end of this domain, give") + " the CCSS assessment for this domain." +
-        (exHref && A ? '<span class="as-btns">' + A.ccssBtn(exHref, "CCSS assessment: " + (ex.exam.n || "")) + "</span>" : "") } }) : null),
+        (exHref && A ? '<span class="as-btns">' + A.ccssBtn(exHref, "CCSS assessment (post): " + ((DX && DX.name) || ex.exam.n || "")) + (DX && DX.postKey ? A.keys([["Key", DX.postKey]]) : "") + "</span>" : "") } }) : null),
     units.filter(([c]) => plan.blocks[c].bi > B.bi).map(([c, x]) => domBar(c, x)),
     // the Intervention stream lives only on the Intervention pathway (Tim, 30 Nov)
     h(MaGroupPlanner, { key: "gp" + grade.id, grade: grade.id }));

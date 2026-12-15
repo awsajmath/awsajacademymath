@@ -155,6 +155,46 @@ def overflow(doc):
     return bad
 
 
+def cell_over(doc):
+    """[(page, overflow px, [data-wp of the cell's pictures])]: a problem cell whose content runs past its bottom edge
+    (a picture grown to fill the room pushed the answer row out of the cell)."""
+    import render_sheet_weasy as RW
+    bad = []
+    for pi, pg in enumerate(doc.pages):
+        for b, el, _ in RW._first_boxes(pg._page_box):
+            if 'cell' not in RW._classes(el): continue
+            d = RW._bottom(b) - (b.position_y + b.margin_height())
+            if d > 2:
+                wps = [x.get('data-wp') for x in el.iter() if isinstance(x.tag, str) and x.get('data-wp') is not None]
+                bad.append((pi + 1, d, wps))
+    return bad
+
+
+def cell_over_q(doc):
+    """[(page, overflow px, data-q of the cell)]: as cell_over, with the cell's question id."""
+    import render_sheet_weasy as RW
+    bad = []
+    for pi, pg in enumerate(doc.pages):
+        for b, el, _ in RW._first_boxes(pg._page_box):
+            if 'cell' not in RW._classes(el): continue
+            d = RW._bottom(b) - (b.position_y + b.margin_height())
+            if d > 2: bad.append((pi + 1, d, el.get('data-q')))
+    return bad
+
+
+def shrink_rows(h, q, f):
+    """the answer rows of question cell q (data-q) printed f times as big: their font sizes and boxes."""
+    i = h.find(f'data-q="{q}"')
+    if i < 0: return h
+    j = h.find('data-q="', i + 8); j = len(h) if j < 0 else j
+    seg = h[i:j]
+    seg = re.sub(r'font-size:calc\(([0-9.]+)mm', lambda m: f'font-size:calc({float(m.group(1)) * f:.2f}mm', seg)
+    seg = re.sub(r'(height|width|--dsq):([0-9.]+)mm', lambda m: f'{m.group(1)}:{float(m.group(2)) * f:.2f}mm', seg)
+    seg = re.sub(r'line-height:calc\(var\(--fl\) \* var\(--k\) \* ([0-9.]+)\)', lambda m: f'line-height:calc(var(--fl) * var(--k) * {float(m.group(1)) * f:.3f})', seg)
+    seg = re.sub(r'<p class="ans frame" style="(?!line-height)', f'<p class="ans frame" style="line-height:calc(var(--fl) * var(--k) * {f:.3f});', seg)
+    return h[:i] + seg + h[j:]
+
+
 def page_divs(h):
     import render_sheet_weasy as RW
     i = h.index('<div id="pages"'); i = h.index('>', i) + 1
@@ -550,13 +590,39 @@ def one(f, fc, hops=None, pdf=False, tops=None):
         page, sp = space(sized, doc0, sizes, share=False)
         doc = render(page, base, fc)
         ov = overflow(doc)
+    if cell_over(doc) and not onplan:     # the room shared over the row ran a cell with a longer prompt out of its box (re-audit 13 Dec,
+        p2, sp2 = space(sized, doc0, sizes, share=False)   # G2 MD exam Q4 line at half size): spacers only, before any picture shrinks
+        d2 = render(p2, base, fc)
+        if not cell_over(d2) and not overflow(d2): page, sp, doc, ov = p2, sp2, d2, []
+    for _ in range(4):                    # a cell whose answer row ran out of it: its pictures shrink by the overflow
+        co = cell_over(doc)
+        if not co or not sizes: break
+        hit = False
+        for _pg, d, wps in co:
+            for k in wps:
+                if k in sizes and sizes[k][1] > 40:
+                    f_ = max(.5, (sizes[k][1] - d - 6) / sizes[k][1])
+                    # min-height 0: a least height from the picture's def (number space, detail) would keep its box as
+                    # tall, so the shrink never cleared the overflow and ran 4 times (QC 15 Dec: key pictures at 1/5 size)
+                    sizes[k] = (sizes[k][0] * f_, sizes[k][1] * f_, sizes[k][2] if len(sizes[k]) > 2 else None, True); hit = True
+        if not hit: break
+        sized = setsizes(strip_sizes(sized), sizes)
+        page, sp = space(sized, doc0, sizes, share=False)
+        doc = render(page, base, fc)
+        ov = overflow(doc)
+    for _ in range(3):                    # still out of its cell (no picture left to shrink): its answer rows a size smaller
+        co = [(pg_, d, q) for pg_, d, q in cell_over_q(doc) if q]
+        if not co: break
+        for _pg, d, q in co: page = shrink_rows(page, q, .85)
+        doc = render(page, base, fc)
+        ov = overflow(doc)
     after = cur_sizes(page)
     out = page if not notes else page[:page.rindex('</body>')] + notes + page[page.rindex('</body>'):]
     if out != h: open(f, 'w', encoding='utf-8', newline='').write(out)
     pp = print_pdf(f, doc, notes, fc) if pdf else None
     smaller = [k for k in after if k in before and after[k][1] < before[k][1] - 0.5 and k not in charts]
     bigger = [k for k in after if k in before and after[k][1] > before[k][1] + 0.5]
-    return dict(file=os.path.relpath(f, TESTS), chips=n, pages=len(doc.pages), overflow=ov, pictures=len(after),
+    return dict(file=os.path.relpath(f, TESTS), chips=n, pages=len(doc.pages), overflow=ov, cell_over=[(p_, round(d / 3.78, 1)) for p_, d, _w in cell_over(doc)], pictures=len(after),
                 bigger=len(bigger), smaller=smaller, short=sorted(short), charts=sorted(charts),
                 chart_h={k: round(after[k][1], 1) for k in charts if k in after},
                 need={k: round(v, 1) for k, v in need.items() if k in charts}, moved=moved, matched=matched, changed=out != h, pdf=pp,

@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Pathway step check (rung) items for the Forms generator: blank items and keys only, no student data. Three parallel forms (pre optional, post Form A, post Form B); 2 items per key skill. Built by lessons/_kit/render_rung_test.py.",
  "unit": "RUNG.operations-algebra.G3",
  "name": "Operations and Algebra",
  "grade": "G3",
@@ -25,13 +25,13 @@
  ],
  "versions": {
   "rung": {
-   "name": "Intervention pathway rung",
+   "name": "Pathway step check",
    "lessons_per_week": 2,
    "lessons": [
     {
      "id": "G3_Patterns_on_the_multiplication_table",
      "title": "Patterns on the multiplication table",
-     "week": "W29",
+     "week": "W00",
      "codes": [
       "3.OA.D.9",
       "3.OA.C.7"
@@ -41,7 +41,7 @@
     {
      "id": "G3_Properties_of_multiplication",
      "title": "Properties of multiplication: commutative, identity and distributive",
-     "week": "W30",
+     "week": "W00",
      "codes": [
       "3.OA.B.5"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G3_Two_step_word_problems_with_the_four_operations",
      "title": "Two-step word problems with the four operations",
-     "week": "W30",
+     "week": "W00",
      "codes": [
       "3.OA.D.8"
      ],
@@ -59,73 +59,91 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 13,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G3 Rung pre 1",
+      "where": "RUNG.operations-algebra.G3 Step pre 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Patterns_on_the_multiplication_table as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G3 Rung pre 2",
+      "where": "RUNG.operations-algebra.G3 Step pre 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Patterns_on_the_multiplication_table as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G3 Rung pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Properties_of_multiplication as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.operations-algebra.G3 Rung pre 5",
+      "where": "RUNG.operations-algebra.G3 Step pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G3 Rung pre 6",
+      "where": "RUNG.operations-algebra.G3 Step pre 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G3 Rung post 1",
+      "where": "RUNG.operations-algebra.G3 Step post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Patterns_on_the_multiplication_table as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G3 Rung post 2",
+      "where": "RUNG.operations-algebra.G3 Step post 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Patterns_on_the_multiplication_table as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G3 Rung post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Properties_of_multiplication as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.operations-algebra.G3 Rung post 5",
+      "where": "RUNG.operations-algebra.G3 Step post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G3 Rung post 6",
+      "where": "RUNG.operations-algebra.G3 Step post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G3 Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Patterns_on_the_multiplication_table as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G3 Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Patterns_on_the_multiplication_table as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G3 Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G3 Step postb 6",
+      "rule": "language",
+      "msg": "prompt has 19 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G3 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Before",
      "paper": "rung-operations-algebra-g3/rung-pre.pdf",
      "key": "rung-operations-algebra-g3/rung-pre-key.pdf",
      "pages": 2,
@@ -158,17 +176,19 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W00",
         "problem": "Exit ticket 1",
         "helper": "mchart"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-patterns-on-the-multiplication-table"
       },
       {
        "id": "RUNG_operations-algebra_G3-rung-pre-2",
@@ -197,17 +217,19 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W00",
         "problem": "You Do 1",
         "helper": "mchart"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-patterns-on-the-multiplication-table"
       },
       {
        "id": "RUNG_operations-algebra_G3-rung-pre-3",
@@ -235,19 +257,21 @@
        "answer_line": "45 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W00",
         "problem": "You Do 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
         "65": "45"
-       }
+       },
+       "skill": 2,
+       "step": "g3-properties-of-multiplication-commutative-identity-and-distributive"
       },
       {
        "id": "RUNG_operations-algebra_G3-rung-pre-4",
@@ -257,35 +281,39 @@
        ],
        "review": false,
        "ccss_label": "3.OA.B.5",
-       "prompt": "Split 7 rows of 4. Find 7 × 4.",
-       "form_prompt": "Split 7 rows of 4. Find 7 × 4. 7 × 4 = (5 × 4) + (2 × 4) = ___",
-       "form": "as on paper",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "28",
+       "answer": "1",
        "accept": [
-        "28"
+        "1"
        ],
-       "paper_answer": "(5 × 4) +",
-       "answer_full": "(5 × 4) + (2 × 4) = 20 + 8 = 28",
+       "paper_answer": "85",
+       "answer_full": "85",
        "points": 1,
-       "help": "Say: \"Split 7 rows of 4. Find 7 × 4.\" Point to the picture. Read the answer line: \"7 × 4 = (5 × 4) + (2 × 4) = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Split 7 rows of 4. Find 7 × 4.\" Point to the picture. Read the answer line: \"7 × 4 = (5 × 4) + (2 × 4) = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"85 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"85 × 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "7 × 4 = (5 × 4) + (2 × 4) = ___",
+       "answer_line": "85 × 1 = ___",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-4.png",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
-        "problem": "Exit ticket 1",
-        "helper": "arr"
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "65": "85"
+       },
+       "skill": 2,
+       "step": "g3-properties-of-multiplication-commutative-identity-and-distributive"
       },
       {
        "id": "RUNG_operations-algebra_G3-rung-pre-5",
@@ -314,17 +342,19 @@
        "answer_line": "5 × 4 = ___ ___ − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-5.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W00",
         "problem": "You Do 1",
         "helper": "bar"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-two-step-word-problems-with-the-four-operations"
       },
       {
        "id": "RUNG_operations-algebra_G3-rung-pre-6",
@@ -353,22 +383,24 @@
        "answer_line": "16 + 12 = ___ ___ ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-pre-6.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W00",
         "problem": "You Do 2",
         "helper": "bar"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-two-step-word-problems-with-the-four-operations"
       }
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "After · Form A",
      "paper": "rung-operations-algebra-g3/rung-post.pdf",
      "key": "rung-operations-algebra-g3/rung-post-key.pdf",
      "pages": 2,
@@ -401,17 +433,19 @@
        "answer_line": "Every product ends in ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W00",
         "problem": "You Do 2",
         "helper": "mchart"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-patterns-on-the-multiplication-table"
       },
       {
        "id": "RUNG_operations-algebra_G3-rung-post-2",
@@ -443,17 +477,19 @@
        "answer_line": "5 × 8 odd even",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-patterns-on-the-multiplication-table"
       },
       {
        "id": "RUNG_operations-algebra_G3-rung-post-3",
@@ -481,19 +517,21 @@
        "answer_line": "75 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W00",
         "problem": "You Do 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
         "65": "75"
-       }
+       },
+       "skill": 2,
+       "step": "g3-properties-of-multiplication-commutative-identity-and-distributive"
       },
       {
        "id": "RUNG_operations-algebra_G3-rung-post-4",
@@ -503,36 +541,39 @@
        ],
        "review": false,
        "ccss_label": "3.OA.B.5",
-       "prompt": "Find both products.",
-       "form_prompt": "Find both products. 2 × 5 = (a) ___ 5 × 2 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 10",
+       "answer": "1",
        "accept": [
-        "10; 10",
-        "10, 10"
+        "1"
        ],
-       "paper_answer": "10",
-       "answer_full": "10 · 10",
+       "paper_answer": "95",
+       "answer_full": "95",
        "points": 1,
-       "help": "Say: \"Find both products.\" Point to the picture. Read the answer line: \"2 × 5 = blank 5 × 2 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find both products.\" Point to the picture. Read the answer line: \"2 × 5 = blank 5 × 2 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"95 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"95 × 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 × 5 = ___ 5 × 2 = ___",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-4.png",
+       "answer_line": "95 × 1 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
-        "problem": "You Do 1",
-        "helper": "side"
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "65": "95"
+       },
+       "skill": 2,
+       "step": "g3-properties-of-multiplication-commutative-identity-and-distributive"
       },
       {
        "id": "RUNG_operations-algebra_G3-rung-post-5",
@@ -560,17 +601,19 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W00",
         "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-two-step-word-problems-with-the-four-operations"
       },
       {
        "id": "RUNG_operations-algebra_G3-rung-post-6",
@@ -585,10 +628,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24.; 24; 16",
+       "answer": "24; 24; 16",
        "accept": [
-        "24.; 24; 16",
-        "24., 24, 16"
+        "24; 24; 16",
+        "24, 24, 16"
        ],
        "paper_answer": "3 × 8 = 24",
        "answer_full": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.",
@@ -599,17 +642,275 @@
        "answer_line": "3 × 8 = ___ 40 − ___ = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g3/paper/RUNG_operations-algebra_G3-rung-post-6.png",
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-post-6.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W00",
         "problem": "You Do 3",
         "helper": "bar"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-two-step-word-problems-with-the-four-operations"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-operations-algebra-g3/rung-postb.pdf",
+     "key": "rung-operations-algebra-g3/rung-postb-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_G3-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "3.OA.D.9",
+        "3.OA.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.D.9 · 3.OA.C.7",
+       "prompt": "Write the missing numbers in the 9 column.",
+       "form_prompt": "Write the missing numbers in the 9 column. The ones go ___ by 1.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45, 54, 63. down",
+       "answer_full": "45, 54, 63. down",
+       "points": 1,
+       "help": "Say: \"Write the missing numbers in the 9 column.\" Point to the picture. Read the answer line: \"The ones go blank by 1.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the missing numbers in the 9 column.\" Point to the picture. Read the answer line: \"The ones go blank by 1.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The ones go ___ by 1.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-postb-1.png",
+       "source_lesson": {
+        "id": "G3_Patterns_on_the_multiplication_table",
+        "title": "Patterns on the multiplication table",
+        "url": "/lessons/g3-patterns-on-the-multiplication-table/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "mchart"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-patterns-on-the-multiplication-table"
+      },
+      {
+       "id": "RUNG_operations-algebra_G3-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "3.OA.D.9",
+        "3.OA.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.D.9 · 3.OA.C.7",
+       "prompt": "Circle every 24 on the chart.",
+       "form_prompt": "Circle every 24 on the chart. I found ___ twenty-fours.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3: 8 × 3, 6 × 4, 4 × 6",
+       "answer_full": "3: 8 × 3, 6 × 4, 4 × 6",
+       "points": 1,
+       "help": "Say: \"Circle every 24 on the chart.\" Point to the picture. Read the answer line: \"I found blank twenty-fours.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle every 24 on the chart.\" Point to the picture. Read the answer line: \"I found blank twenty-fours.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "I found ___ twenty-fours.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-postb-2.png",
+       "source_lesson": {
+        "id": "G3_Patterns_on_the_multiplication_table",
+        "title": "Patterns on the multiplication table",
+        "url": "/lessons/g3-patterns-on-the-multiplication-table/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "mchart"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-patterns-on-the-multiplication-table"
+      },
+      {
+       "id": "RUNG_operations-algebra_G3-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "35",
+       "answer_full": "35",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"35 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"35 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "35 × 1 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G3_Properties_of_multiplication",
+        "title": "Properties of multiplication: commutative, identity and distributive",
+        "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "65": "35"
+       },
+       "skill": 2,
+       "step": "g3-properties-of-multiplication-commutative-identity-and-distributive"
+      },
+      {
+       "id": "RUNG_operations-algebra_G3-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "55",
+       "answer_full": "55",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"55 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"55 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "55 × 1 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G3_Properties_of_multiplication",
+        "title": "Properties of multiplication: commutative, identity and distributive",
+        "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "65": "55"
+       },
+       "skill": 2,
+       "step": "g3-properties-of-multiplication-commutative-identity-and-distributive"
+      },
+      {
+       "id": "RUNG_operations-algebra_G3-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
+       "prompt": "Huda has QR 30. She buys 2 pens. Each pen costs QR 7. Find how much money is left.",
+       "form_prompt": "Huda has QR 30. She buys 2 pens. Each pen costs QR 7. Find how much money is left.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 × 7 = 14",
+       "accept": [
+        "2 × 7 = 14"
+       ],
+       "paper_answer": "2 × 7 = 14",
+       "answer_full": "2 × 7 = 14. 30 − 14 = 16. QR 16.",
+       "points": 1,
+       "help": "Say: \"Huda has QR 30. She buys 2 pens. Each pen costs QR 7. Find how much money is left.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Huda has QR 30. She buys 2 pens. Each pen costs QR 7. Find how much money is left.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Two_step_word_problems_with_the_four_operations",
+        "title": "Two-step word problems with the four operations",
+        "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-two-step-word-problems-with-the-four-operations"
+      },
+      {
+       "id": "RUNG_operations-algebra_G3-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
+       "prompt": "Mona puts 27 books equally on 3 shelves. Then Mona adds 2 books to each shelf. Find the books on each shelf.",
+       "form_prompt": "Mona puts 27 books equally on 3 shelves. Then Mona adds 2 books to each shelf. Find the books on each shelf. 27 ÷ 3 = (a) ___ (b) ___ + 2 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "9; . 9; 11",
+       "accept": [
+        "9; . 9; 11",
+        "9, . 9, 11"
+       ],
+       "paper_answer": "27 ÷ 3 = 9",
+       "answer_full": "27 ÷ 3 = 9. 9 + 2 = 11 books.",
+       "points": 1,
+       "help": "Say: \"Mona puts 27 books equally on 3 shelves. Then Mona adds 2 books to each shelf. Find the books on each shelf.\" Point to the picture. Read the answer line: \"27 ÷ 3 = blank blank + 2 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Mona puts 27 books equally on 3 shelves. Then Mona adds 2 books to each shelf. Find the books on each shelf.\" Point to the picture. Read the answer line: \"27 ÷ 3 = blank blank + 2 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "27 ÷ 3 = ___ ___ + 2 = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g3/img/RUNG_operations-algebra_G3-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G3_Two_step_word_problems_with_the_four_operations",
+        "title": "Two-step word problems with the four operations",
+        "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-two-step-word-problems-with-the-four-operations"
       }
      ]
     }
@@ -619,37 +920,43 @@
  "kind": "rung",
  "strand_slug": "operations-algebra",
  "rung": "G3",
- "critical_steps": [
+ "part": "Operations and Algebra",
+ "exit_bar": {
+  "overall": 0.8,
+  "per_skill": "at least 1 of 2 right"
+ },
+ "key_skills": [
   {
+   "skill": 1,
    "step": "g3-patterns-on-the-multiplication-table",
    "title": "Patterns on the multiplication table",
    "ccss": "3.OA.D.9, 3.OA.C.7",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G3_Patterns_on_the_multiplication_table"
    ]
   },
   {
+   "skill": 2,
    "step": "g3-properties-of-multiplication-commutative-identity-and-distributive",
    "title": "Properties of multiplication: commutative, identity and distributive",
    "ccss": "3.OA.B.5",
-   "critical": false,
-   "connection": true,
+   "role": "key skill",
    "lessons": [
     "G3_Properties_of_multiplication"
    ]
   },
   {
+   "skill": 3,
    "step": "g3-two-step-word-problems-with-the-four-operations",
    "title": "Two-step word problems with the four operations",
    "ccss": "3.OA.D.8",
-   "critical": false,
-   "connection": true,
+   "role": "key skill",
    "lessons": [
     "G3_Two_step_word_problems_with_the_four_operations"
    ]
   }
  ],
- "left_out": []
+ "not_used": [],
+ "dropped": {}
 }

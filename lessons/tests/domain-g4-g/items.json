@@ -1,0 +1,1333 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G4.G",
+ "name": "Geometry",
+ "grade": "G4",
+ "strand": "Geometry",
+ "slug": "domain-g4-g",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G4_Points_lines_line_segments_and_rays",
+     "title": "Points, lines, line segments and rays",
+     "week": "W18",
+     "codes": [
+      "4.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Classify_angles",
+     "title": "Classify angles",
+     "week": "W18",
+     "codes": [
+      "4.G.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Draw_lines_and_angles_accurately",
+     "title": "Draw lines and angles accurately",
+     "week": "W18",
+     "codes": [
+      "4.G.A.1",
+      "4.MD.C.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Parallel_and_perpendicular",
+     "title": "Parallel and perpendicular",
+     "week": "W19",
+     "codes": [
+      "2.G.A.1",
+      "4.G.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Regular_and_irregular_polygons",
+     "title": "Regular and irregular polygons",
+     "week": "W19",
+     "codes": [
+      "4.G.A.2",
+      "5.G.B.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Lines_of_symmetry",
+     "title": "Lines of symmetry",
+     "week": "W19",
+     "codes": [
+      "4.G.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Lengths_and_angles_in_shapes",
+     "title": "Lengths and angles in shapes",
+     "week": "W20",
+     "codes": [
+      "4.G.A.2",
+      "4.MD.C.7"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 18,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain pre 4",
+      "rule": "alignment",
+      "msg": "G2_Parallel_and_perpendicular is a G2 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Parallel_and_perpendicular as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Regular_and_irregular_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Regular_and_irregular_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Lengths_and_angles_in_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain",
+      "rule": "coverage",
+      "msg": "4.MD.C.7: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain post 4",
+      "rule": "alignment",
+      "msg": "G2_Parallel_and_perpendicular is a G2 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Parallel_and_perpendicular as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Regular_and_irregular_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Regular_and_irregular_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain post 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Lengths_and_angles_in_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.G Domain",
+      "rule": "sampled",
+      "msg": "\"Points, lines, line segments and rays\" (G4_Points_lines_line_segments_and_rays, W18) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g4-g/domain-pre.pdf",
+     "key": "domain-g4-g/domain-pre-key.pdf",
+     "pages": 3,
+     "minutes": 20,
+     "items": [
+      {
+       "id": "DOMAIN_G4_G-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1",
+       "prompt": "Circle all the shapes with an obtuse angle.",
+       "form_prompt": "Circle all the shapes with an obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B, D, F and H",
+       "answer_full": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
+       "points": 1,
+       "help": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "W",
+        "slug": "g4-classify-angles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1 · 4.MD.C.6",
+       "prompt": "Draw a 70° angle. The vertex is the red dot.",
+       "form_prompt": "Draw a 70° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "An acute angle of 70°",
+       "answer_full": "An acute angle of 70°",
+       "points": 1,
+       "help": "Say: \"Draw a 70° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a 70° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "SL",
+        "slug": "g4-draw-lines-and-angles-accurately"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "70"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1 · 4.MD.C.6",
+       "prompt": "You draw a 120° angle. Is it acute or obtuse? Circle one.",
+       "form_prompt": "You draw a 120° angle. Is it acute or obtuse? Circle one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "acute",
+        "obtuse"
+       ],
+       "answer": "obtuse",
+       "accept": [
+        "obtuse"
+       ],
+       "paper_answer": "obtuse",
+       "answer_full": "obtuse (120° is bigger than 90°)",
+       "points": 1,
+       "help": "Say: \"You draw a 120° angle. Is it acute or obtuse? Circle one.\" Read the choices: \"acute\", \"obtuse\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"You draw a 120° angle. Is it acute or obtuse? Circle one.\" Read the choices: \"acute\", \"obtuse\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "acute obtuse",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-draw-lines-and-angles-accurately"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "110": "120"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1",
+       "prompt": "Circle the word for each pair of lines.",
+       "form_prompt": "Circle the word for each pair of lines. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A: parallel",
+       "answer_full": "A: parallel. B: perpendicular.",
+       "points": 1,
+       "help": "Say: \"Circle the word for each pair of lines.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word for each pair of lines.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A: parallel perpendicular B: parallel perpendicular",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Parallel_and_perpendicular",
+        "title": "Parallel and perpendicular",
+        "url": "/lessons/g2-parallel-and-perpendicular/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "lettered",
+        "slug": "g2-parallel-and-perpendicular"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2",
+       "prompt": "Circle regular or irregular for this hexagon.",
+       "form_prompt": "Circle regular or irregular for this hexagon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "regular",
+       "answer_full": "regular",
+       "points": 1,
+       "help": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "regpoly",
+        "slug": "g4-regular-and-irregular-polygons"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2",
+       "prompt": "Circle regular or irregular for this rectangle.",
+       "form_prompt": "Circle regular or irregular for this rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "irregular",
+       "answer_full": "irregular",
+       "points": 1,
+       "help": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "tri",
+        "slug": "g4-regular-and-irregular-polygons"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
+       "prompt": "Draw all the lines of symmetry. Write how many.",
+       "form_prompt": "Draw all the lines of symmetry. Write how many. ___ lines",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "1",
+       "points": 1,
+       "help": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ lines",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "sshape",
+        "slug": "g4-lines-of-symmetry"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No",
+       "points": 1,
+       "help": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "sshape",
+        "slug": "g4-lines-of-symmetry"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the missing lengths a and b.",
+       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "32; 7",
+       "accept": [
+        "32; 7",
+        "32, 7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "32; 7",
+       "points": 1,
+       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ cm b = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "rect",
+        "slug": "g4-lengths-and-angles-in-shapes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7",
+        "12": "32"
+       },
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "4.G.A.2",
+        "4.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2 · 4.MD.C.7",
+       "prompt": "Find angle a.",
+       "form_prompt": "Find angle a. a = ___ °",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "62",
+       "accept": [
+        "62"
+       ],
+       "paper_answer": "62",
+       "answer_full": "62",
+       "points": 1,
+       "help": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ °",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "rect_diag",
+        "slug": "g4-lengths-and-angles-in-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      }
+     ],
+     "week": "W18"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g4-g/domain-post.pdf",
+     "key": "domain-g4-g/domain-post-key.pdf",
+     "pages": 3,
+     "minutes": 20,
+     "items": [
+      {
+       "id": "DOMAIN_G4_G-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1",
+       "prompt": "Circle all the acute angles.",
+       "form_prompt": "Circle all the acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
+       "points": 1,
+       "help": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-post-1.png",
+       "source_lesson": {
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "W",
+        "slug": "g4-classify-angles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1 · 4.MD.C.6",
+       "prompt": "Draw a 50° angle. The vertex is the red dot.",
+       "form_prompt": "Draw a 50° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "An acute angle of 50°",
+       "answer_full": "An acute angle of 50°",
+       "points": 1,
+       "help": "Say: \"Draw a 50° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a 50° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-post-2.png",
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "SL",
+        "slug": "g4-draw-lines-and-angles-accurately"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "50"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1 · 4.MD.C.6",
+       "prompt": "You draw a 130° angle. Is it acute or obtuse? Circle one.",
+       "form_prompt": "You draw a 130° angle. Is it acute or obtuse? Circle one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "acute",
+        "obtuse"
+       ],
+       "answer": "obtuse",
+       "accept": [
+        "obtuse"
+       ],
+       "paper_answer": "obtuse",
+       "answer_full": "obtuse (130° is bigger than 90°)",
+       "points": 1,
+       "help": "Say: \"You draw a 130° angle. Is it acute or obtuse? Circle one.\" Read the choices: \"acute\", \"obtuse\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"You draw a 130° angle. Is it acute or obtuse? Circle one.\" Read the choices: \"acute\", \"obtuse\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "acute obtuse",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-post-3.png",
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-draw-lines-and-angles-accurately"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "110": "130"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1",
+       "prompt": "1. Draw 2 parallel lines. 2. Draw 2 perpendicular lines.",
+       "form_prompt": "1. Draw 2 parallel lines. 2. Draw 2 perpendicular lines. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Parallel: same distance apart, never meet",
+       "answer_full": "Parallel: same distance apart, never meet. Perpendicular: meet at a right angle.",
+       "points": 1,
+       "help": "Say: \"1. Draw 2 parallel lines. 2. Draw 2 perpendicular lines.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1. Draw 2 parallel lines. 2. Draw 2 perpendicular lines.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-post-4.png",
+       "source_lesson": {
+        "id": "G2_Parallel_and_perpendicular",
+        "title": "Parallel and perpendicular",
+        "url": "/lessons/g2-parallel-and-perpendicular/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "sqpaper",
+        "slug": "g2-parallel-and-perpendicular"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2",
+       "prompt": "Complete the 2 rules for a regular polygon.",
+       "form_prompt": "Complete the 2 rules for a regular polygon. All the sides are (a) ___ . All the angles are (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "equal; equal",
+       "accept": [
+        "equal; equal",
+        "equal, equal"
+       ],
+       "paper_answer": "equal; equal",
+       "answer_full": "equal; equal",
+       "points": 1,
+       "help": "Say: \"Complete the 2 rules for a regular polygon.\" Read the answer line: \"All the sides are blank . All the angles are blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the 2 rules for a regular polygon.\" Read the answer line: \"All the sides are blank . All the angles are blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "All the sides are ___ . All the angles are ___ .",
+       "scoring": "teacher",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-post-5.png",
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-regular-and-irregular-polygons"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "4.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2",
+       "prompt": "A shape has 5 equal sides. The angles are not all equal. Circle.",
+       "form_prompt": "A shape has 5 equal sides. The angles are not all equal. Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "irregular",
+       "accept": [
+        "irregular"
+       ],
+       "paper_answer": "irregular",
+       "answer_full": "irregular",
+       "points": 1,
+       "help": "Say: \"A shape has 5 equal sides. The angles are not all equal. Circle.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A shape has 5 equal sides. The angles are not all equal. Circle.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-post-6.png",
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-regular-and-irregular-polygons"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
+       "prompt": "Draw the line of symmetry.",
+       "form_prompt": "Draw the line of symmetry. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 vertical line from the top vertex",
+       "answer_full": "1 vertical line from the top vertex.",
+       "points": 1,
+       "help": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-post-7.png",
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "sshape",
+        "slug": "g4-lines-of-symmetry"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
+       "points": 1,
+       "help": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-post-8.png",
+       "source_lesson": {
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "sshape",
+        "slug": "g4-lines-of-symmetry"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the missing lengths a and b.",
+       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "42; 3",
+       "accept": [
+        "42; 3",
+        "42, 3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "42; 3",
+       "points": 1,
+       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ cm b = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-post-9.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "rect",
+        "slug": "g4-lengths-and-angles-in-shapes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "12": "42"
+       },
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_G-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "4.G.A.2",
+        "4.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2 · 4.MD.C.7",
+       "prompt": "Find angle a.",
+       "form_prompt": "Find angle a. a = 90° − 60° = ___ °",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = 90° − 60° = blank °\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = 90° − 60° = blank °\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = 90° − 60° = ___ °",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-g/img/DOMAIN_G4_G-domain-post-10.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "rect_diag",
+        "slug": "g4-lengths-and-angles-in-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W20"
+        }
+       ]
+      }
+     ],
+     "week": "W20"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "G",
+ "domain_name": "Geometry",
+ "blocks": [
+  {
+   "id": "4",
+   "weeks": "W18-W20"
+  }
+ ],
+ "pre_week": "W18",
+ "post_week": "W20",
+ "standards_taught": [
+  "4.G.A.1",
+  "4.G.A.2",
+  "4.G.A.3",
+  "4.MD.C.6",
+  "4.MD.C.7"
+ ],
+ "standards_covered": [
+  "4.G.A.1",
+  "4.G.A.2",
+  "4.G.A.3",
+  "4.MD.A.3",
+  "4.MD.C.6",
+  "4.MD.C.7"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

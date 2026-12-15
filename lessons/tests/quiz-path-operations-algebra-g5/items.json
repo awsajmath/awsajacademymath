@@ -1,0 +1,792 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G5",
+ "slug": "quiz-path-operations-algebra-g5",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Operations and algebra pathway · review day",
+     "paper": "quiz-path-operations-algebra-g5/w01.pdf",
+     "key": "quiz-path-operations-algebra-g5/w01-key.pdf",
+     "html": "quiz-path-operations-algebra-g5/w01.html",
+     "key_html": "quiz-path-operations-algebra-g5/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+       "id": "G5_Evaluate_expressions_with_brackets",
+       "title": "Evaluate expressions with parentheses, brackets and braces"
+      },
+      {
+       "slug": "g5-order-of-operations",
+       "id": "G5_Order_of_operations",
+       "title": "Order of operations"
+      },
+      {
+       "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+       "id": "G5_Write_and_interpret_numerical_expressions",
+       "title": "Write and interpret numerical expressions (words to expressions, expressions to words)"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g5 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g5 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g5 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g5 W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g5 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g5 W01 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-operations-algebra-g5-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Work from the inside out.",
+       "form_prompt": "Work from the inside out.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "( ) = 9; [ ] = 3; Answer 6",
+       "accept": [
+        "( ) = 9; [ ] = 3; Answer 6",
+        "( ) = 9, [ ] = 3, Answer 6",
+        "( ) = 9; [ ] = 3; answer 6"
+       ],
+       "paper_answer": "( ) = 9; [ ] = 3; Answer 6",
+       "answer_full": "( ) = 9; [ ] = 3; Answer 6",
+       "points": 1,
+       "help": "Work from the inside out.",
+       "read_aloud": "Work from the inside out.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G5_Evaluate_expressions_with_brackets",
+        "title": "Evaluate expressions with parentheses, brackets and braces",
+        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+        "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "LAD"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Work from the inside out.",
+       "form_prompt": "Work from the inside out.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "( ) = 6; [ ] = 30; Answer 10",
+       "accept": [
+        "( ) = 6; [ ] = 30; Answer 10",
+        "( ) = 6, [ ] = 30, Answer 10",
+        "( ) = 6; [ ] = 30; answer 10"
+       ],
+       "paper_answer": "( ) = 6; [ ] = 30; Answer 10",
+       "answer_full": "( ) = 6; [ ] = 30; Answer 10",
+       "points": 1,
+       "help": "Work from the inside out.",
+       "read_aloud": "Work from the inside out.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G5_Evaluate_expressions_with_brackets",
+        "title": "Evaluate expressions with parentheses, brackets and braces",
+        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+        "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "LAD"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Work it out: 25 + 9 × 13",
+       "form_prompt": "Work it out: 25 + 9 × 13",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "9 × 13 = 117, 25 + 117 = 142",
+       "accept": [
+        "9 × 13 = 117, 25 + 117 = 142"
+       ],
+       "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
+       "answer_full": "9 × 13 = 117, 25 + 117 = 142",
+       "points": 1,
+       "help": "Work it out: 25 + 9 × 13.",
+       "read_aloud": "Work it out: 25 + 9 × 13.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Order_of_operations",
+        "title": "Order of operations",
+        "url": "/lessons/g5-order-of-operations/",
+        "slug": "g5-order-of-operations",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "Q"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Number the steps. Then work it out.",
+       "form_prompt": "Number the steps. Then work it out.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 × 5 = 15, 4 + 15 = 19",
+       "accept": [
+        "3 × 5 = 15, 4 + 15 = 19"
+       ],
+       "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
+       "answer_full": "3 × 5 = 15, 4 + 15 = 19",
+       "points": 1,
+       "help": "Number the steps. Then work it out.",
+       "read_aloud": "Number the steps. Then work it out.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Order_of_operations",
+        "title": "Order of operations",
+        "url": "/lessons/g5-order-of-operations/",
+        "slug": "g5-order-of-operations",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "Q"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "prompt": "Write an expression: add 5 and 6, then multiply by 4.",
+       "form_prompt": "Write an expression: add 5 and 6, then multiply by 4. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 ×",
+       "answer_full": "4 × (5 + 6)",
+       "points": 1,
+       "help": "Write an expression: add 5 and 6, then multiply by 4.",
+       "read_aloud": "Write an expression: add 5 and 6, then multiply by 4.",
+       "model_boxes": false,
+       "answer_line": "Expression: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "chunks_v"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "5": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "prompt": "Write an expression: subtract 3 from 8, then multiply by 5.",
+       "form_prompt": "Write an expression: subtract 3 from 8, then multiply by 5. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 ×",
+       "answer_full": "5 × (8 − 3)",
+       "points": 1,
+       "help": "Write an expression: subtract 3 from 8, then multiply by 5.",
+       "read_aloud": "Write an expression: subtract 3 from 8, then multiply by 5.",
+       "model_boxes": false,
+       "answer_line": "Expression: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "chunks_v"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "3",
+        "6": "5",
+        "9": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Operations and algebra pathway · review day",
+     "paper": "quiz-path-operations-algebra-g5/w02.pdf",
+     "key": "quiz-path-operations-algebra-g5/w02-key.pdf",
+     "html": "quiz-path-operations-algebra-g5/w02.html",
+     "key_html": "quiz-path-operations-algebra-g5/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g5-1-step-function-machines",
+       "id": "G5_1_step_function_machines",
+       "title": "1-step function machines"
+      },
+      {
+       "slug": "g5-form-ordered-pairs-from-corresponding-terms",
+       "id": "G5_Form_ordered_pairs",
+       "title": "Form ordered pairs from corresponding terms"
+      },
+      {
+       "slug": "g5-generate-two-sequences-using-two-different-rules",
+       "id": "G5_Generate_two_sequences",
+       "title": "Generate two sequences using two different rules"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g5 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g5 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g5 W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-g5 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-operations-algebra-g5-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "prompt": "Find the input. Work backwards.",
+       "form_prompt": "Find the input. Work backwards. The input is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "34",
+       "accept": [
+        "34"
+       ],
+       "paper_answer": "340 ÷ 10 = 34",
+       "answer_full": "340 ÷ 10 = 34",
+       "points": 1,
+       "help": "Find the input. Work backwards. What is the input?",
+       "read_aloud": "Find the input. Work backwards. What is the input?",
+       "model_boxes": false,
+       "answer_line": "The input is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G5_1_step_function_machines",
+        "title": "1-step function machines",
+        "url": "/lessons/g5-1-step-function-machines/",
+        "slug": "g5-1-step-function-machines",
+        "week": "Week 2",
+        "problem": "You Do 5",
+        "helper": "machine"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "350": "340",
+        "35": "34"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "prompt": "Find the input. Rule + 8, output 55.",
+       "form_prompt": "Find the input. Rule + 8, output 55. The input is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "47",
+       "accept": [
+        "47"
+       ],
+       "paper_answer": "47",
+       "answer_full": "47 (55 − 8)",
+       "points": 1,
+       "help": "Find the input. Rule + 8, output 55. What is the input?",
+       "read_aloud": "Find the input. Rule + 8, output 55. What is the input?",
+       "model_boxes": false,
+       "answer_line": "The input is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w02.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G5_1_step_function_machines",
+        "title": "1-step function machines",
+        "url": "/lessons/g5-1-step-function-machines/",
+        "slug": "g5-1-step-function-machines",
+        "week": "Week 2",
+        "problem": "Exit ticket 2",
+        "helper": "machine"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "9": "8",
+        "45": "55",
+        "36": "47"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "prompt": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No.",
+       "form_prompt": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "No",
+        "Yes"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The 3rd column is x = 6, y = 12: (6, 12). Tiny swapped the terms.",
+       "points": 1,
+       "help": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
+       "read_aloud": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
+       "model_boxes": false,
+       "answer_line": "No Yes The pair is ( ___ , ___ )",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Form_ordered_pairs",
+        "title": "Form ordered pairs from corresponding terms",
+        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+        "slug": "g5-form-ordered-pairs-from-corresponding-terms",
+        "week": "Week 2",
+        "problem": "You Do 4",
+        "helper": "big"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals).",
+       "form_prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals). Each y is ___ times x.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
+       "accept": [
+        "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
+        "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20)"
+       ],
+       "paper_answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
+       "answer_full": "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20). Each y is 5 times x.",
+       "points": 1,
+       "help": "Ana saves QR 5 each week. Write the pairs (week, riyals).",
+       "read_aloud": "Ana saves QR 5 each week. Write the pairs (week, riyals).",
+       "model_boxes": false,
+       "answer_line": "Each y is ___ times x.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w02.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Form_ordered_pairs",
+        "title": "Form ordered pairs from corresponding terms",
+        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+        "slug": "g5-form-ordered-pairs-from-corresponding-terms",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": "TP"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "prompt": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
+       "form_prompt": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "No",
+        "Yes"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 9 is 3 times 3, 18 is 3 times 6. Each Add 9 term is 3 times the Add 3 term.",
+       "points": 1,
+       "help": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No. Is it No or Yes?",
+       "read_aloud": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No. Is it No or Yes?",
+       "model_boxes": false,
+       "answer_line": "No Yes Each B term is ___ times the A term.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w02.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G5_Generate_two_sequences",
+        "title": "Generate two sequences using two different rules",
+        "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
+        "slug": "g5-generate-two-sequences-using-two-different-rules",
+        "week": "Week 2",
+        "problem": "You Do 5",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "form_prompt": "Start at 0. The rule is Add 5. Write the next terms. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "15; 20",
+       "accept": [
+        "15; 20",
+        "15, 20"
+       ],
+       "paper_answer": "15, 20",
+       "answer_full": "15, 20",
+       "points": 1,
+       "help": "Start at 0. The rule is Add 5. Write the next terms.",
+       "read_aloud": "Start at 0. The rule is Add 5. Write the next terms.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G5_Generate_two_sequences",
+        "title": "Generate two sequences using two different rules",
+        "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
+        "slug": "g5-generate-two-sequences-using-two-different-rules",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "operations-algebra",
+ "strand_name": "Operations and Algebra",
+ "lessons_per_week": 3,
+ "skipped_optional": [
+  "g5-solve-multi-step-problems",
+  "g5-add-or-multiply",
+  "g5-2-step-function-machines",
+  "g5-consolidation-of-arithmetic",
+  "g5-end-of-year-investigation-projects",
+  "g5-problem-solving-across-strands",
+  "g5-reasoning-tasks"
+ ],
+ "left_out": []
+}

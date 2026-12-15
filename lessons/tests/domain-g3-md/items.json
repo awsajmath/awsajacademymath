@@ -1,0 +1,2496 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G3.MD",
+ "name": "Measurement and Data",
+ "grade": "G3",
+ "strand": "Measurement and Data",
+ "slug": "domain-g3-md",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G3_What_is_area",
+     "title": "What is area?",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Count_squares",
+     "title": "Count squares",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.6",
+      "2.G.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Make_shapes",
+     "title": "Make shapes",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.5",
+      "3.MD.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G3_Compare_areas",
+     "title": "Compare areas",
+     "week": "W20",
+     "codes": [
+      "3.MD.C.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Area_as_multiplication",
+     "title": "Area as multiplication",
+     "week": "W20",
+     "codes": [
+      "3.MD.C.7",
+      "3.MD.C.7.A",
+      "3.MD.C.7.B"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Distributive_and_additive_area",
+     "title": "Distributive and additive area",
+     "week": "W20",
+     "codes": [
+      "3.MD.C.7",
+      "3.MD.C.7.C",
+      "3.MD.C.7.D"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_What_is_perimeter",
+     "title": "What is perimeter?",
+     "week": "W20",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Perimeter_on_a_grid",
+     "title": "Perimeter on a grid",
+     "week": "W21",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Perimeter_of_a_rectangle",
+     "title": "Perimeter of a rectangle",
+     "week": "W21",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Perimeter_of_rectilinear_shapes",
+     "title": "Perimeter of rectilinear shapes",
+     "week": "W21",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
+     "title": "Find missing lengths in rectilinear shapes",
+     "week": "W21",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
+     "title": "Calculate the perimeter of rectilinear shapes",
+     "week": "W21",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Perimeter_of_regular_polygons",
+     "title": "Perimeter of regular polygons",
+     "week": "W22",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G3_Perimeter_of_polygons",
+     "title": "Perimeter of polygons",
+     "week": "W22",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Use_scales",
+     "title": "Use scales",
+     "week": "W22",
+     "codes": [
+      "3.MD.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Measure_mass_in_kilograms_and_grams",
+     "title": "Measure mass in kilograms and grams",
+     "week": "W22",
+     "codes": [
+      "3.MD.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
+     "title": "Measure capacity and volume in liters and milliliters",
+     "week": "W23",
+     "codes": [
+      "3.MD.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+     "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+     "week": "W23",
+     "codes": [
+      "3.MD.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Add_and_subtract_mass",
+     "title": "Add and subtract mass",
+     "week": "W23",
+     "codes": [
+      "3.MD.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Four_operations_with_volume_and_capacity",
+     "title": "Four operations with volume and capacity",
+     "week": "W23",
+     "codes": [
+      "3.MD.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G3_Years_months_weeks_and_days",
+     "title": "Years, months, weeks and days",
+     "week": "W24",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Hours_minutes_and_seconds",
+     "title": "Hours, minutes and seconds",
+     "week": "W25",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Tell_the_time_to_the_minute",
+     "title": "Tell the time to the minute",
+     "week": "W25",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Convert_between_analogue_and_digital_times",
+     "title": "Convert between analogue and digital times",
+     "week": "W25",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Hours_and_minutes_use_start_and_end_times",
+     "title": "Hours and minutes - use start and end times",
+     "week": "W25",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Convert_to_the_24_hour_clock",
+     "title": "Convert to the 24 hour clock",
+     "week": "W26",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Convert_from_the_24_hour_clock",
+     "title": "Convert from the 24 hour clock",
+     "week": "W26",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Solve_problems_with_time",
+     "title": "Solve problems with time",
+     "week": "W26",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Draw_bar_charts",
+     "title": "Draw bar charts",
+     "week": "W26",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Draw_pictograms",
+     "title": "Draw pictograms",
+     "week": "W26",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Interpret_pictograms",
+     "title": "Interpret pictograms",
+     "week": "W27",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G3_Interpret_charts",
+     "title": "Interpret charts",
+     "week": "W27",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Draw_scaled_picture_and_bar_graphs",
+     "title": "Draw scaled picture and bar graphs",
+     "week": "W27",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Comparison_sum_and_difference",
+     "title": "Comparison, sum and difference",
+     "week": "W28",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Measure_to_the_half_and_quarter_inch",
+     "title": "Measure to the half and quarter inch",
+     "week": "W28",
+     "codes": [
+      "3.MD.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Build_a_line_plot_from_inch_measurements",
+     "title": "Build a line plot from inch measurements",
+     "week": "W28",
+     "codes": [
+      "3.MD.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 41,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Compare_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Perimeter_of_rectilinear_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain pre 8",
+      "rule": "alignment",
+      "msg": "G2_Measure_capacity_and_volume_in_litres_and_millilitres is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain pre 10",
+      "rule": "alignment",
+      "msg": "G2_Add_and_subtract_mass is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain pre 11",
+      "rule": "alignment",
+      "msg": "G2_Tell_the_time_to_the_minute is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain pre 14",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain pre 16",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_What_is_area as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Compare_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Perimeter_of_rectilinear_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain post 8",
+      "rule": "alignment",
+      "msg": "G2_Measure_capacity_and_volume_in_litres_and_millilitres is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain post 10",
+      "rule": "alignment",
+      "msg": "G2_Add_and_subtract_mass is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain post 11",
+      "rule": "alignment",
+      "msg": "G2_Tell_the_time_to_the_minute is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain post 14",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain post 16",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Make shapes\" (G3_Make_shapes, W19) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Distributive and additive area\" (G3_Distributive_and_additive_area, W20) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"What is perimeter?\" (G2_What_is_perimeter, W20) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W21) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Perimeter of a rectangle\" (G3_Perimeter_of_a_rectangle, W21) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Find missing lengths in rectilinear shapes\" (G3_Find_missing_lengths_in_rectilinear_shapes, W21) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Perimeter of regular polygons\" (G3_Perimeter_of_regular_polygons, W22) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Perimeter of polygons\" (G3_Perimeter_of_polygons, W22) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Use scales\" (G2_Use_scales, W22) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Measure mass in kilograms and grams\" (G2_Measure_mass_in_kilograms_and_grams, W22) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Four operations with volume and capacity\" (G1_Four_operations_with_volume_and_capacity, W23) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Years, months, weeks and days\" (G3_Years_months_weeks_and_days, W24) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Hours, minutes and seconds\" (G3_Hours_minutes_and_seconds, W25) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Convert between analogue and digital times\" (G3_Convert_between_analogue_and_digital_times, W25) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Hours and minutes - use start and end times\" (G2_Hours_and_minutes_use_start_and_end_times, W25) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Convert from the 24 hour clock\" (G3_Convert_from_the_24_hour_clock, W26) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Solve problems with time\" (G2_Solve_problems_with_time, W26) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Draw bar charts\" (G2_Draw_bar_charts, W26) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Draw pictograms\" (G2_Draw_pictograms, W26) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Interpret pictograms\" (G2_Interpret_pictograms, W27) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Interpret charts\" (G3_Interpret_charts, W27) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g3-md/domain-pre.pdf",
+     "key": "domain-g3-md/domain-pre-key.pdf",
+     "pages": 5,
+     "minutes": 30,
+     "items": [
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
+       "prompt": "Each square is 1 square unit. Find the area.",
+       "form_prompt": "Each square is 1 square unit. Find the area. The area is ___ square units.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8 square units",
+       "answer_full": "8 square units",
+       "points": 1,
+       "help": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The area is ___ square units.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "gmap",
+        "slug": "g3-what-is-area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
+       "prompt": "Circle the shape with the greater area.",
+       "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A (10 squares; B has 9)",
+       "points": 1,
+       "help": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "shapes",
+        "slug": "g3-what-is-area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
+       "prompt": "Find the area of the shape.",
+       "form_prompt": "Find the area of the shape. The area is ___ squares.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11 squares",
+       "answer_full": "11 squares",
+       "points": 1,
+       "help": "Say: \"Find the area of the shape.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of the shape.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The area is ___ squares.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "area",
+        "slug": "g3-count-squares"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
+       "prompt": "Find each area. Then write <, > or =.",
+       "form_prompt": "Find each area. Then write <, > or =. A = (a) ___ B = (b) ___ A (c) ___ B Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "9 and 7",
+       "accept": [
+        "9 and 7"
+       ],
+       "paper_answer": "9 and 7",
+       "answer_full": "9 and 7. A > B.",
+       "points": 1,
+       "help": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find each area. Then write <, > or =.\" Point to the picture. Read the answer line: \"A = blank B = blank A blank B\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A = ___ B = ___ A ___ B",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "shapes",
+        "slug": "g3-compare-areas"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.C.7",
+        "3.MD.C.7.A"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. Area = ___ square units",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "42",
+       "accept": [
+        "42"
+       ],
+       "paper_answer": "42 square units",
+       "answer_full": "42 square units (6 × 7)",
+       "points": 1,
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Area = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "area",
+        "slug": "g3-area-as-multiplication"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "6": "7",
+        "30": "42"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. The perimeter is ___ cm.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24 cm",
+       "answer_full": "24 cm (6 sides)",
+       "points": 1,
+       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The perimeter is ___ cm.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_rectilinear_shapes",
+        "title": "Perimeter of rectilinear shapes",
+        "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "lab",
+        "slug": "g3-perimeter-of-rectilinear-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter.",
+       "form_prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter. Perimeter = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "22",
+       "accept": [
+        "22"
+       ],
+       "paper_answer": "22 cm",
+       "answer_full": "22 cm",
+       "points": 1,
+       "help": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
+        "title": "Calculate the perimeter of rectilinear shapes",
+        "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "Constant",
+        "slug": "g3-calculate-the-perimeter-of-rectilinear-shapes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "8",
+        "24": "22"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Write the volume.",
+       "form_prompt": "Write the volume. ___ mL",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "400",
+       "accept": [
+        "400"
+       ],
+       "paper_answer": "400 mL",
+       "answer_full": "400 mL",
+       "points": 1,
+       "help": "Say: \"Write the volume.\" Point to the picture. Read the answer line: \"blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the volume.\" Point to the picture. Read the answer line: \"blank mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ mL",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
+        "title": "Measure capacity and volume in liters and milliliters",
+        "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "J",
+        "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "400"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "150",
+       "accept": [
+        "150"
+       ],
+       "paper_answer": "150 g",
+       "answer_full": "150 g",
+       "points": 1,
+       "help": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "dial",
+        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "450": "150",
+        "500": "200"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Find the total mass.",
+       "form_prompt": "Find the total mass. 100 g + 800 g = ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "900",
+       "accept": [
+        "900"
+       ],
+       "paper_answer": "900 g",
+       "answer_full": "900 g",
+       "points": 1,
+       "help": "Say: \"Find the total mass.\" Read the answer line: \"100 g + 800 g = blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total mass.\" Read the answer line: \"100 g + 800 g = blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "100 g + 800 g = ___ g",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_mass",
+        "title": "Add and subtract mass",
+        "url": "/lessons/g2-add-and-subtract-mass/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "",
+        "slug": "g2-add-and-subtract-mass"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "300": "100",
+        "500": "800",
+        "800": "900"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-11",
+       "n": 11,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "28; 7",
+       "accept": [
+        "28; 7",
+        "28, 7"
+       ],
+       "paper_answer": "28 minutes past 7",
+       "answer_full": "28 minutes past 7",
+       "points": 1,
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-11.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_the_minute",
+        "title": "Tell the time to the minute",
+        "url": "/lessons/g2-tell-the-time-to-the-minute/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "clock",
+        "slug": "g2-tell-the-time-to-the-minute"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "18": "28"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Write 8:10 a.m. on the 24-hour clock.",
+       "form_prompt": "Write 8:10 a.m. on the 24-hour clock.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "08:10",
+       "accept": [
+        "08:10"
+       ],
+       "paper_answer": "08:10",
+       "answer_full": "08:10",
+       "points": 1,
+       "help": "Say: \"Write 8:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 8:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Convert_to_the_24_hour_clock",
+        "title": "Convert to the 24 hour clock",
+        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "Constant",
+        "slug": "g3-convert-to-the-24-hour-clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "8"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "1 circle stands for 7 books. Draw the circles for 42 books.",
+       "form_prompt": "1 circle stands for 7 books. Draw the circles for 42 books. ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"1 circle stands for 7 books. Draw the circles for 42 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle stands for 7 books. Draw the circles for 42 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-13.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "picgraph",
+        "slug": "g3-draw-scaled-picture-and-bar-graphs"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7",
+        "4": "6",
+        "20": "42"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-14",
+       "n": 14,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "How many more hours of sun on Wednesday than on Friday?",
+       "form_prompt": "How many more hours of sun on Wednesday than on Friday? ___ more hours",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more hours",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-14.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "SUN",
+        "slug": "g3-comparison-sum-and-difference"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-15",
+       "n": 15,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Measure the pencil to the nearest half inch.",
+       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "7 1/2",
+       "accept": [
+        "7 1/2"
+       ],
+       "paper_answer": "7 1/2 inches",
+       "answer_full": "7 1/2 inches",
+       "points": 1,
+       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-15.png",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "R",
+        "slug": "g3-measure-to-the-half-and-quarter-inch"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5.5": "7.5",
+        "5": "7"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-16",
+       "n": 16,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Find how many sticks are 1 3/4 inches long.",
+       "form_prompt": "Find how many sticks are 1 3/4 inches long. ___ sticks",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 sticks",
+       "answer_full": "2 sticks",
+       "points": 1,
+       "help": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ sticks",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-16.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "lplot",
+        "slug": "g3-build-a-line-plot-from-inch-measurements"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      }
+     ],
+     "week": "W19"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g3-md/domain-post.pdf",
+     "key": "domain-g3-md/domain-post-key.pdf",
+     "pages": 4,
+     "minutes": 30,
+     "items": [
+      {
+       "id": "DOMAIN_G3_MD-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
+       "prompt": "Each square is 1 square unit. Find the area.",
+       "form_prompt": "Each square is 1 square unit. Find the area. The area is ___ square units.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9 square units",
+       "answer_full": "9 square units",
+       "points": 1,
+       "help": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The area is ___ square units.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-1.png",
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "gmap",
+        "slug": "g3-what-is-area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
+       "prompt": "Find the area of the rectangle.",
+       "form_prompt": "Find the area of the rectangle. The area is ___ square units.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12 square units",
+       "answer_full": "12 square units",
+       "points": 1,
+       "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank square units.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The area is ___ square units.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-2.png",
+       "source_lesson": {
+        "id": "G3_What_is_area",
+        "title": "What is area?",
+        "url": "/lessons/g3-what-is-area/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "gmap",
+        "slug": "g3-what-is-area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
+       "prompt": "Find the area of the rectangle.",
+       "form_prompt": "Find the area of the rectangle. The area is ___ squares.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12 squares",
+       "answer_full": "12 squares",
+       "points": 1,
+       "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The area is ___ squares.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-3.png",
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "area",
+        "slug": "g3-count-squares"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
+       "prompt": "Circle the shape with the greater area.",
+       "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B (9 squares; A has 8)",
+       "points": 1,
+       "help": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-4.png",
+       "source_lesson": {
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "shapes",
+        "slug": "g3-compare-areas"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.C.7",
+        "3.MD.C.7.A"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. Area = ___ square units",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20 square units",
+       "answer_full": "20 square units (4 × 5)",
+       "points": 1,
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Area = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-5.png",
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "area",
+        "slug": "g3-area-as-multiplication"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "6": "5",
+        "30": "20"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Find the perimeter. 1 square = 1 cm.",
+       "form_prompt": "Find the perimeter. 1 square = 1 cm. The perimeter is ___ cm.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14 cm",
+       "answer_full": "14 cm",
+       "points": 1,
+       "help": "Say: \"Find the perimeter. 1 square = 1 cm.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter. 1 square = 1 cm.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The perimeter is ___ cm.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-6.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_rectilinear_shapes",
+        "title": "Perimeter of rectilinear shapes",
+        "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "gridshape",
+        "slug": "g3-perimeter-of-rectilinear-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter.",
+       "form_prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter. Perimeter = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "32",
+       "accept": [
+        "32"
+       ],
+       "paper_answer": "32 cm",
+       "answer_full": "32 cm",
+       "points": 1,
+       "help": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-7.png",
+       "source_lesson": {
+        "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
+        "title": "Calculate the perimeter of rectilinear shapes",
+        "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "Constant",
+        "slug": "g3-calculate-the-perimeter-of-rectilinear-shapes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7",
+        "7": "9",
+        "24": "32"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Write the volume.",
+       "form_prompt": "Write the volume. ___ mL",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "900",
+       "accept": [
+        "900"
+       ],
+       "paper_answer": "900 mL",
+       "answer_full": "900 mL",
+       "points": 1,
+       "help": "Say: \"Write the volume.\" Point to the picture. Read the answer line: \"blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the volume.\" Point to the picture. Read the answer line: \"blank mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ mL",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-8.png",
+       "source_lesson": {
+        "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
+        "title": "Measure capacity and volume in liters and milliliters",
+        "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "J",
+        "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "900"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "250",
+       "accept": [
+        "250"
+       ],
+       "paper_answer": "250 g",
+       "answer_full": "250 g",
+       "points": 1,
+       "help": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-9.png",
+       "source_lesson": {
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "dial",
+        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "450": "250",
+        "500": "300"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Find the total mass.",
+       "form_prompt": "Find the total mass. 200 g + 700 g = ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "900",
+       "accept": [
+        "900"
+       ],
+       "paper_answer": "900 g",
+       "answer_full": "900 g",
+       "points": 1,
+       "help": "Say: \"Find the total mass.\" Read the answer line: \"200 g + 700 g = blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total mass.\" Read the answer line: \"200 g + 700 g = blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "200 g + 700 g = ___ g",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-10.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_mass",
+        "title": "Add and subtract mass",
+        "url": "/lessons/g2-add-and-subtract-mass/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "",
+        "slug": "g2-add-and-subtract-mass"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "300": "200",
+        "500": "700",
+        "800": "900"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-11",
+       "n": 11,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "28; 5",
+       "accept": [
+        "28; 5",
+        "28, 5"
+       ],
+       "paper_answer": "28 minutes past 5",
+       "answer_full": "28 minutes past 5",
+       "points": 1,
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-11.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_the_minute",
+        "title": "Tell the time to the minute",
+        "url": "/lessons/g2-tell-the-time-to-the-minute/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "clock",
+        "slug": "g2-tell-the-time-to-the-minute"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "18": "28"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-12",
+       "n": 12,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Write 7:10 a.m. on the 24-hour clock.",
+       "form_prompt": "Write 7:10 a.m. on the 24-hour clock.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "07:10",
+       "accept": [
+        "07:10"
+       ],
+       "paper_answer": "07:10",
+       "answer_full": "07:10",
+       "points": 1,
+       "help": "Say: \"Write 7:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 7:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Convert_to_the_24_hour_clock",
+        "title": "Convert to the 24 hour clock",
+        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "Constant",
+        "slug": "g3-convert-to-the-24-hour-clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-13",
+       "n": 13,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "1 circle stands for 4 books. Draw the circles for 12 books.",
+       "form_prompt": "1 circle stands for 4 books. Draw the circles for 12 books. ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"1 circle stands for 4 books. Draw the circles for 12 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle stands for 4 books. Draw the circles for 12 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-13.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "picgraph",
+        "slug": "g3-draw-scaled-picture-and-bar-graphs"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "4": "3",
+        "20": "12"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-14",
+       "n": 14,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "How many hours of sun on Monday and Tuesday in all?",
+       "form_prompt": "How many hours of sun on Monday and Tuesday in all? ___ hours",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ hours",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-14.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "SUN",
+        "slug": "g3-comparison-sum-and-difference"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-15",
+       "n": 15,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Measure the pencil to the nearest half inch.",
+       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "8 1/2",
+       "accept": [
+        "8 1/2"
+       ],
+       "paper_answer": "8 1/2 inches",
+       "answer_full": "8 1/2 inches",
+       "points": 1,
+       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-15.png",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "R",
+        "slug": "g3-measure-to-the-half-and-quarter-inch"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5.5": "8.5",
+        "5": "8"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-16",
+       "n": 16,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Find how many crayons are 3 inches long.",
+       "form_prompt": "Find how many crayons are 3 inches long. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 crayons",
+       "answer_full": "4 crayons",
+       "points": 1,
+       "help": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-16.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "lplot",
+        "slug": "g3-build-a-line-plot-from-inch-measurements"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      }
+     ],
+     "week": "W29"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "MD",
+ "domain_name": "Measurement and Data",
+ "blocks": [
+  {
+   "id": "4",
+   "weeks": "W19-W29"
+  }
+ ],
+ "pre_week": "W19",
+ "post_week": "W29",
+ "standards_taught": [
+  "3.MD.A.1",
+  "3.MD.A.2",
+  "3.MD.B.3",
+  "3.MD.B.4",
+  "3.MD.C.5",
+  "3.MD.C.6",
+  "3.MD.C.7",
+  "3.MD.D.8"
+ ],
+ "standards_covered": [
+  "3.MD.A.1",
+  "3.MD.A.2",
+  "3.MD.B.3",
+  "3.MD.B.4",
+  "3.MD.C.5",
+  "3.MD.C.6",
+  "3.MD.C.7",
+  "3.MD.D.8"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

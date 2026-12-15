@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W25",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "G4_Lines_of_symmetry",
      "title": "Lines of symmetry",
-     "week": "W25",
+     "week": "W20",
      "codes": [
       "4.G.A.3"
      ],
@@ -95,6 +95,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Draw all the lines of symmetry. Write how many.",
        "form_prompt": "Draw all the lines of symmetry. Write how many. ___ lines",
        "form": "as on paper",
@@ -113,12 +115,12 @@
        "answer_line": "___ lines",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-standard-pre-1.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "sshape"
        },
@@ -131,6 +133,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form": "as on paper",
@@ -153,12 +157,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-standard-pre-2.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "sshape"
        },
@@ -171,9 +175,11 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Draw the line of symmetry.",
-       "form_prompt": "Draw the line of symmetry. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "Draw the line of symmetry. How many do you draw? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -189,19 +195,21 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-standard-pre-3.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "sshape"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 6"
     },
     "post": {
      "name": "Post-assessment",
@@ -216,6 +224,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form": "as on paper",
@@ -238,12 +248,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-standard-post-1.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "sshape"
        },
@@ -256,6 +266,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Shade squares to make the shape symmetrical.",
        "form_prompt": "Shade squares to make the shape symmetrical. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -274,12 +286,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-standard-post-2.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "symgrid"
        },
@@ -292,6 +304,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Draw all the lines of symmetry. Write how many.",
        "form_prompt": "Draw all the lines of symmetry. Write how many. ___ lines",
        "form": "as on paper",
@@ -310,12 +324,12 @@
        "answer_line": "___ lines",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-standard-post-3.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 4",
         "helper": "sshape"
        },
@@ -329,12 +343,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W25",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "G4_Lines_of_symmetry",
      "title": "Lines of symmetry",
-     "week": "W25",
+     "week": "W20",
      "codes": [
       "4.G.A.3"
      ],
@@ -397,6 +411,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Draw all the lines of symmetry. Write how many.",
        "form_prompt": "Draw all the lines of symmetry. Write how many. ___ lines",
        "form": "as on paper",
@@ -415,12 +431,12 @@
        "answer_line": "___ lines",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-priority-pre-1.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "sshape"
        },
@@ -433,6 +449,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form": "as on paper",
@@ -455,12 +473,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-priority-pre-2.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "sshape"
        },
@@ -473,9 +491,11 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Draw the line of symmetry.",
-       "form_prompt": "Draw the line of symmetry. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "Draw the line of symmetry. How many do you draw? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -491,19 +511,21 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-priority-pre-3.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "sshape"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 6"
     },
     "post": {
      "name": "Post-assessment",
@@ -518,6 +540,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form": "as on paper",
@@ -540,12 +564,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-priority-post-1.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "sshape"
        },
@@ -558,6 +582,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Shade squares to make the shape symmetrical.",
        "form_prompt": "Shade squares to make the shape symmetrical. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -576,12 +602,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-priority-post-2.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "symgrid"
        },
@@ -594,6 +620,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Draw all the lines of symmetry. Write how many.",
        "form_prompt": "Draw all the lines of symmetry. Write how many. ___ lines",
        "form": "as on paper",
@@ -612,12 +640,12 @@
        "answer_line": "___ lines",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-priority-post-3.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 4",
         "helper": "sshape"
        },
@@ -631,12 +659,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W25",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "G4_Lines_of_symmetry",
      "title": "Lines of symmetry",
-     "week": "W25",
+     "week": "W20",
      "codes": [
       "4.G.A.3"
      ],
@@ -699,6 +727,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Draw all the lines of symmetry. Write how many.",
        "form_prompt": "Draw all the lines of symmetry. Write how many. ___ lines",
        "form": "as on paper",
@@ -717,12 +747,12 @@
        "answer_line": "___ lines",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-essential-pre-1.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "sshape"
        },
@@ -735,6 +765,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form": "as on paper",
@@ -757,12 +789,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-essential-pre-2.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "sshape"
        },
@@ -775,9 +807,11 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Draw the line of symmetry.",
-       "form_prompt": "Draw the line of symmetry. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "Draw the line of symmetry. How many do you draw? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -793,19 +827,21 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-essential-pre-3.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "sshape"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 6"
     },
     "post": {
      "name": "Post-assessment",
@@ -820,6 +856,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
        "form": "as on paper",
@@ -842,12 +880,12 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-essential-post-1.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "sshape"
        },
@@ -860,6 +898,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Shade squares to make the shape symmetrical.",
        "form_prompt": "Shade squares to make the shape symmetrical. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -878,12 +918,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-essential-post-2.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "symgrid"
        },
@@ -896,6 +936,8 @@
        "ccss": [
         "4.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.G.A.3",
        "prompt": "Draw all the lines of symmetry. Write how many.",
        "form_prompt": "Draw all the lines of symmetry. Write how many. ___ lines",
        "form": "as on paper",
@@ -914,12 +956,12 @@
        "answer_line": "___ lines",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-position-and-direction/paper/G4_G_2-essential-post-3.png",
+       "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W25",
+        "week": "W20",
         "problem": "You Do 4",
         "helper": "sshape"
        },
@@ -930,5 +972,202 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G4_Lines_of_symmetry",
+    "key_title": "Lines of symmetry",
+    "key_slug": "g4-lines-of-symmetry",
+    "ccss": [
+     "4.G.A.3"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-lines-of-symmetry-on-shapes",
+      "lesson": "G1_Lines_of_symmetry_on_shapes",
+      "title": "Lines of symmetry on shapes"
+     },
+     "G2": {
+      "slug": "g2-recognise-and-describe-2d-shapes",
+      "lesson": "G2_Recognise_and_describe_2D_shapes",
+      "title": "Recognize and describe 2D shapes"
+     },
+     "G3": {
+      "slug": "g3-quadrilaterals",
+      "lesson": "G3_Quadrilaterals",
+      "title": "Quadrilaterals"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 4,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G4.G.2 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 5 of G1_Lines_of_symmetry_on_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.2 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.2 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G3_Quadrilaterals as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.2 Part 1",
+     "rule": "thin",
+     "msg": "1 key skill(s) with a rung below the unit's grade"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G4_G_2-part1-G1-1",
+    "n": 1,
+    "ccss": [
+     "1.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.1",
+    "prompt": "Complete the shape. Count.",
+    "form_prompt": "Complete the shape. Count. (a) ___ sides and (b) ___ vertices Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "a triangle: 3; 3",
+    "accept": [
+     "a triangle: 3; 3",
+     "a triangle: 3, 3"
+    ],
+    "paper_answer": "a triangle: 3 sides and 3 vertices",
+    "answer_full": "a triangle: 3 sides and 3 vertices",
+    "points": 1,
+    "help": "Say: \"Complete the shape. Count.\" Point to the picture. Read the answer line: \"blank sides and blank vertices\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete the shape. Count.\" Point to the picture. Read the answer line: \"blank sides and blank vertices\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ sides and ___ vertices",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Lines_of_symmetry_on_shapes",
+     "title": "Lines of symmetry on shapes",
+     "url": "/lessons/g1-lines-of-symmetry-on-shapes/",
+     "week": "W00",
+     "problem": "You Do 5",
+     "helper": "half"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-lines-of-symmetry-on-shapes"
+   },
+   {
+    "id": "G4_G_2-part1-G2-1",
+    "n": 2,
+    "ccss": [
+     "2.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "2.G.A.1",
+    "prompt": "Name the shape. How do you know?",
+    "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "hexagon, 6",
+    "accept": [
+     "hexagon, 6"
+    ],
+    "paper_answer": "hexagon, 6",
+    "answer_full": "hexagon, 6",
+    "points": 1,
+    "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "It is a ___ . It has ___ straight sides.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Recognise_and_describe_2D_shapes",
+     "title": "Recognize and describe 2D shapes",
+     "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "pshape"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-recognise-and-describe-2d-shapes"
+   },
+   {
+    "id": "G4_G_2-part1-G3-1",
+    "n": 3,
+    "ccss": [
+     "3.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "3.G.A.1",
+    "prompt": "Circle all the rectangles, rhombuses and squares.",
+    "form_prompt": "Circle all the rectangles, rhombuses and squares. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "A and C",
+    "answer_full": "A and C",
+    "points": 1,
+    "help": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-position-and-direction/img/G4_G_2-part1-G3-1.png",
+    "source_lesson": {
+     "id": "G3_Quadrilaterals",
+     "title": "Quadrilaterals",
+     "url": "/lessons/g3-quadrilaterals/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "qgrid"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 1,
+    "rung": "g3-quadrilaterals"
+   }
+  ]
  }
 }

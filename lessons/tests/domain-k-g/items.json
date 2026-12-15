@@ -1,0 +1,1577 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.K.G",
+ "name": "Geometry",
+ "grade": "K",
+ "strand": "Geometry",
+ "slug": "domain-k-g",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "K_Describe_turns",
+     "title": "Describe turns",
+     "week": "W17",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Describe_position_left_and_right",
+     "title": "Describe position - left and right",
+     "week": "W17",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Describe_position_forwards_and_backwards",
+     "title": "Describe position - forwards and backwards",
+     "week": "W17",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Describe_position_above_and_below",
+     "title": "Describe position - above and below",
+     "week": "W18",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Recognise_and_name_3D_shapes",
+     "title": "Recognize and name 3D shapes",
+     "week": "W18",
+     "codes": [
+      "K.G.A.2",
+      "K.G.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Sort_3D_shapes",
+     "title": "Sort 3D shapes",
+     "week": "W18",
+     "codes": [
+      "K.G.A.2",
+      "K.G.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "K_Recognise_and_name_2D_shapes",
+     "title": "Recognize and name 2D shapes",
+     "week": "W18",
+     "codes": [
+      "K.G.A.2",
+      "K.G.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Count_sides_on_2D_shapes",
+     "title": "Count sides on 2D shapes",
+     "week": "W19",
+     "codes": [
+      "K.G.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Count_vertices_on_2D_shapes",
+     "title": "Count vertices on 2D shapes",
+     "week": "W19",
+     "codes": [
+      "K.G.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Sort_2D_shapes",
+     "title": "Sort 2D shapes",
+     "week": "W19",
+     "codes": [
+      "K.G.A.2",
+      "K.G.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Patterns_with_2D_and_3D_shapes",
+     "title": "Patterns with 2D and 3D shapes",
+     "week": "W20",
+     "codes": [
+      "K.G.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Build_and_draw_shapes",
+     "title": "Build and draw shapes",
+     "week": "W20",
+     "codes": [
+      "K.G.B.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Compose_shapes",
+     "title": "Compose shapes from smaller shapes",
+     "week": "W20",
+     "codes": [
+      "K.G.B.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 28,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Describe_position_above_and_below as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Recognise_and_name_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Recognise_and_name_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Recognise_and_name_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 6",
+      "rule": "alignment",
+      "msg": "G1_Count_vertices_on_2D_shapes is a G1 lesson, not K (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Sort_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 11",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain pre 12",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Describe_position_above_and_below as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Recognise_and_name_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Recognise_and_name_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain post 5",
+      "rule": "alignment",
+      "msg": "G1_Count_vertices_on_2D_shapes is a G1 lesson, not K (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Sort_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain post 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Build_and_draw_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain post 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain",
+      "rule": "sampled",
+      "msg": "\"Describe turns\" (K_Describe_turns, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain",
+      "rule": "sampled",
+      "msg": "\"Describe position - left and right\" (K_Describe_position_left_and_right, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain",
+      "rule": "sampled",
+      "msg": "\"Sort 3D shapes\" (K_Sort_3D_shapes, W18) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.G Domain",
+      "rule": "sampled",
+      "msg": "\"Count sides on 2D shapes\" (G1_Count_sides_on_2D_shapes, W19) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-k-g/domain-pre.pdf",
+     "key": "domain-k-g/domain-pre-key.pdf",
+     "pages": 4,
+     "minutes": 18,
+     "items": [
+      {
+       "id": "DOMAIN_K_G-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "The car moves 3 squares. Circle the word.",
+       "form_prompt": "The car moves 3 squares. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "forwards",
+       "accept": [
+        "forwards"
+       ],
+       "paper_answer": "forwards",
+       "answer_full": "forwards",
+       "points": 1,
+       "help": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "forwards backwards",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-1.png",
+       "source_lesson": {
+        "id": "K_Describe_position_forwards_and_backwards",
+        "title": "Describe position - forwards and backwards",
+        "url": "/lessons/k-describe-position-forwards-and-backwards/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "track",
+        "slug": "k-describe-position-forwards-and-backwards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "The heart is ___ the star. Circle the word.",
+       "form_prompt": "The heart is ___ the star. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "above",
+       "accept": [
+        "above"
+       ],
+       "paper_answer": "above",
+       "answer_full": "above",
+       "points": 1,
+       "help": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-2.png",
+       "source_lesson": {
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "stack_v",
+        "slug": "k-describe-position-above-and-below"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
+       "prompt": "Circle the cylinder.",
+       "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-3.png",
+       "source_lesson": {
+        "id": "K_Recognise_and_name_3D_shapes",
+        "title": "Recognize and name 3D shapes",
+        "url": "/lessons/k-recognise-and-name-3d-shapes/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "row3",
+        "slug": "k-recognise-and-name-3d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
+       "prompt": "Count the sides.",
+       "form_prompt": "Count the sides. ___ sides",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 sides",
+       "answer_full": "4 sides",
+       "points": 1,
+       "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ sides",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-4.png",
+       "source_lesson": {
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "one",
+        "slug": "k-recognise-and-name-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
+       "prompt": "Circle the name.",
+       "form_prompt": "Circle the name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "triangle",
+        "square"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (triangle = miscounted the sides (3), or a turned square looks like a new shape)",
+       "points": 1,
+       "help": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A triangle B square",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-5.png",
+       "source_lesson": {
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "one",
+        "slug": "k-recognise-and-name-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "mistakes": {
+        "triangle": "miscounted the sides (3), or a turned square looks like a new shape"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.G.B.4"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.4",
+       "prompt": "Count the vertices.",
+       "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 6",
+       "accept": [
+        "5; 6",
+        "5, 6"
+       ],
+       "paper_answer": "A pentagon has 5 vertices",
+       "answer_full": "A pentagon has 5 vertices. A hexagon has 6 vertices.",
+       "points": 1,
+       "help": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A pentagon has ___ vertices. A hexagon has ___ vertices.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "replace",
+        "slug": "g1-count-vertices-on-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.B.4"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.B.4",
+       "prompt": "Sort the shapes. Write the letters.",
+       "form_prompt": "Sort the shapes. Write the letters. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "triangles: A, D",
+       "answer_full": "triangles: A, D · squares: B, C, E",
+       "points": 1,
+       "help": "Say: \"Sort the shapes. Write the letters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Sort the shapes. Write the letters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-7.png",
+       "source_lesson": {
+        "id": "K_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/k-sort-2d-shapes/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "sortpic",
+        "slug": "k-sort-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "Draw the next 2 shapes.",
+       "form_prompt": "Draw the next 2 shapes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "circle, circle",
+       "answer_full": "circle, circle",
+       "points": 1,
+       "help": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-8.png",
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "prow",
+        "slug": "k-patterns-with-2d-and-3d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
+       "prompt": "Count the sides.",
+       "form_prompt": "Count the sides. ___ sides",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 sides",
+       "answer_full": "4 sides",
+       "points": 1,
+       "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ sides",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-9.png",
+       "source_lesson": {
+        "id": "K_Build_and_draw_shapes",
+        "title": "Build and draw shapes",
+        "url": "/lessons/k-build-and-draw-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "sticks",
+        "slug": "k-build-and-draw-shapes"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
+       "prompt": "Circle the shape.",
+       "form_prompt": "Circle the shape.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "square",
+        "triangle"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (triangle = miscounted the sides (3))",
+       "points": 1,
+       "help": "Say: \"Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A square B triangle",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-10.png",
+       "source_lesson": {
+        "id": "K_Build_and_draw_shapes",
+        "title": "Build and draw shapes",
+        "url": "/lessons/k-build-and-draw-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "sticks",
+        "slug": "k-build-and-draw-shapes"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "mistakes": {
+        "triangle": "miscounted the sides (3)"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-pre-11",
+       "n": 11,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
+       "prompt": "Draw a rectangle. Use the dots.",
+       "form_prompt": "Draw a rectangle. Use the dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any rectangle: 2 long sides, 2 short sides",
+       "answer_full": "any rectangle: 2 long sides, 2 short sides",
+       "points": 1,
+       "help": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-11.png",
+       "source_lesson": {
+        "id": "K_Build_and_draw_shapes",
+        "title": "Build and draw shapes",
+        "url": "/lessons/k-build-and-draw-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "dotgrid",
+        "slug": "k-build-and-draw-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Circle the shape the 2 triangles make.",
+       "form_prompt": "Circle the shape the 2 triangles make.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "circle",
+        "rectangle"
+       ],
+       "answer": "rectangle",
+       "accept": [
+        "rectangle"
+       ],
+       "paper_answer": "rectangle",
+       "answer_full": "rectangle",
+       "points": 1,
+       "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "circle rectangle",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-pre-12.png",
+       "source_lesson": {
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "join",
+        "slug": "k-compose-shapes-from-smaller-shapes"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      }
+     ],
+     "week": "W17"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-k-g/domain-post.pdf",
+     "key": "domain-k-g/domain-post-key.pdf",
+     "pages": 3,
+     "minutes": 15,
+     "items": [
+      {
+       "id": "DOMAIN_K_G-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "a dot in the 3rd square",
+       "accept": [
+        "a dot in the 3rd square"
+       ],
+       "paper_answer": "a dot in the 3rd square",
+       "answer_full": "a dot in the 3rd square",
+       "points": 1,
+       "help": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-post-1.png",
+       "source_lesson": {
+        "id": "K_Describe_position_forwards_and_backwards",
+        "title": "Describe position - forwards and backwards",
+        "url": "/lessons/k-describe-position-forwards-and-backwards/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": "track",
+        "slug": "k-describe-position-forwards-and-backwards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Draw a square below the triangle.",
+       "form_prompt": "Draw a square below the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a square under the triangle",
+       "answer_full": "a square under the triangle",
+       "points": 1,
+       "help": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-post-2.png",
+       "source_lesson": {
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "draw_space",
+        "slug": "k-describe-position-above-and-below"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
+       "prompt": "Circle the cubes.",
+       "form_prompt": "Circle the cubes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
+       "points": 1,
+       "help": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-post-3.png",
+       "source_lesson": {
+        "id": "K_Recognise_and_name_3D_shapes",
+        "title": "Recognize and name 3D shapes",
+        "url": "/lessons/k-recognise-and-name-3d-shapes/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "row3",
+        "slug": "k-recognise-and-name-3d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
+       "prompt": "Circle the triangles.",
+       "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B and C",
+       "answer_full": "B and C",
+       "points": 1,
+       "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-post-4.png",
+       "source_lesson": {
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "row",
+        "slug": "k-recognise-and-name-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.B.4"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.4",
+       "prompt": "Circle each vertex. Count.",
+       "form_prompt": "Circle each vertex. Count. This shape has ___ vertices.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7 vertices",
+       "answer_full": "7 vertices",
+       "points": 1,
+       "help": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "This shape has ___ vertices.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-post-5.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "pic",
+        "slug": "g1-count-vertices-on-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.B.4"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.B.4",
+       "prompt": "Circle the label for this group.",
+       "form_prompt": "Circle the label for this group.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "triangles",
+        "squares"
+       ],
+       "answer": "squares",
+       "accept": [
+        "squares"
+       ],
+       "paper_answer": "squares",
+       "answer_full": "squares (some are turned: 4 sides, all the same)",
+       "points": 1,
+       "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"triangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "triangles squares",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-post-6.png",
+       "source_lesson": {
+        "id": "K_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/k-sort-2d-shapes/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "hp",
+        "slug": "k-sort-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "The repeating pattern is ___, ___. Circle.",
+       "form_prompt": "The repeating pattern is ___, ___. Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "square, square",
+        "square, triangle"
+       ],
+       "answer": "square, triangle",
+       "accept": [
+        "square, triangle"
+       ],
+       "paper_answer": "square, triangle",
+       "answer_full": "square, triangle",
+       "points": 1,
+       "help": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "square, square square, triangle",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-post-7.png",
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "prow",
+        "slug": "k-patterns-with-2d-and-3d-shapes"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
+       "prompt": "Count the sides.",
+       "form_prompt": "Count the sides. ___ sides",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ sides",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-post-8.png",
+       "source_lesson": {
+        "id": "K_Build_and_draw_shapes",
+        "title": "Build and draw shapes",
+        "url": "/lessons/k-build-and-draw-shapes/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "sticks",
+        "slug": "k-build-and-draw-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.5",
+       "prompt": "Complete the triangle. Draw the last side.",
+       "form_prompt": "Complete the triangle. Draw the last side. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a line along the dashed side",
+       "answer_full": "a line along the dashed side",
+       "points": 1,
+       "help": "Say: \"Complete the triangle. Draw the last side.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the triangle. Draw the last side.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-post-9.png",
+       "source_lesson": {
+        "id": "K_Build_and_draw_shapes",
+        "title": "Build and draw shapes",
+        "url": "/lessons/k-build-and-draw-shapes/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "sticks",
+        "slug": "k-build-and-draw-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_G-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the squares in the rectangle.",
+       "form_prompt": "Count the squares in the rectangle.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-g/img/DOMAIN_K_G-domain-post-10.png",
+       "source_lesson": {
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "tiles",
+        "slug": "k-compose-shapes-from-smaller-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W17-W21"
+        }
+       ]
+      }
+     ],
+     "week": "W21"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "G",
+ "domain_name": "Geometry",
+ "blocks": [
+  {
+   "id": "5",
+   "weeks": "W17-W21"
+  }
+ ],
+ "pre_week": "W17",
+ "post_week": "W21",
+ "standards_taught": [
+  "K.G.A.1",
+  "K.G.A.2",
+  "K.G.A.3",
+  "K.G.B.4",
+  "K.G.B.5",
+  "K.G.B.6"
+ ],
+ "standards_covered": [
+  "K.G.A.1",
+  "K.G.A.2",
+  "K.G.A.3",
+  "K.G.B.4",
+  "K.G.B.5",
+  "K.G.B.6"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {
+  "k-build-and-draw-shapes Exit ticket 1": "split into parts on one form only (pre and post not parallel)",
+  "k-recognise-and-name-2d-shapes Exit ticket 1": "split into parts on one form only (pre and post not parallel)"
+ }
+}

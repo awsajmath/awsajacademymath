@@ -1,0 +1,1673 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G1.OA",
+ "name": "Operations and Algebraic Thinking",
+ "grade": "G1",
+ "strand": "Operations and Algebraic Thinking",
+ "slug": "domain-g1-oa",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G1_Bonds_to_10",
+     "title": "Bonds to 10",
+     "week": "W19",
+     "codes": [
+      "1.OA.C.6",
+      "K.OA.A.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Draw_pictograms_1_1",
+     "title": "Draw pictograms (1-1)",
+     "week": "W19",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Interpret_pictograms_1_1",
+     "title": "Interpret pictograms (1-1)",
+     "week": "W19",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+     "title": "Fact families - addition and subtraction bonds within 20",
+     "week": "W20",
+     "codes": [
+      "1.OA.B.3",
+      "1.OA.B.4",
+      "1.OA.C.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Related_facts",
+     "title": "Related facts",
+     "week": "W20",
+     "codes": [
+      "1.OA.B.3",
+      "1.OA.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Add_and_subtract_1s",
+     "title": "Add and subtract 1s",
+     "week": "W20",
+     "codes": [
+      "1.OA.C.5",
+      "1.OA.C.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Add_by_counting_on_within_20",
+     "title": "Add by counting on within 10",
+     "week": "W21",
+     "codes": [
+      "K.OA.A.1",
+      "1.OA.C.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Subtraction_counting_back",
+     "title": "Subtraction - counting back",
+     "week": "W21",
+     "codes": [
+      "K.OA.A.1",
+      "1.OA.C.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Add_by_making_10",
+     "title": "Add by making 10",
+     "week": "W21",
+     "codes": [
+      "1.OA.B.3",
+      "1.OA.C.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Add_three_1digit_numbers",
+     "title": "Add three 1-digit numbers",
+     "week": "W22",
+     "codes": [
+      "1.OA.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G1_Subtract_across_10",
+     "title": "Subtract across 10",
+     "week": "W22",
+     "codes": [
+      "1.OA.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Compare_number_sentences",
+     "title": "Compare number sentences",
+     "week": "W23",
+     "codes": [
+      "1.OA.D.7"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Missing_number_problems",
+     "title": "Missing number problems",
+     "week": "W23",
+     "codes": [
+      "1.OA.D.8"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Word_problems_within_20_bar_models",
+     "title": "Solve one-step word problems within 20 using bar models",
+     "week": "W23",
+     "codes": [
+      "1.OA.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 13,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain pre 7",
+      "rule": "alignment",
+      "msg": "K_Add_by_counting_on_within_20 is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Add_by_making_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Add_three_1digit_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain pre 11",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Missing_number_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain post 7",
+      "rule": "alignment",
+      "msg": "K_Add_by_counting_on_within_20 is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Add_by_making_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain post 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Add_three_1digit_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain post 11",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Missing_number_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain",
+      "rule": "sampled",
+      "msg": "\"Bonds to 10\" (G1_Bonds_to_10, W19) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain",
+      "rule": "sampled",
+      "msg": "\"Subtraction - counting back\" (K_Subtraction_counting_back, W21) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract across 10\" (G1_Subtract_across_10, W22) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g1-oa/domain-pre.pdf",
+     "key": "domain-g1-oa/domain-pre-key.pdf",
+     "pages": 4,
+     "minutes": 20,
+     "items": [
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Complete the pictogram. Use the numbers.",
+       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "blue 7, red 4 circles",
+       "answer_full": "blue 7, red 4 circles",
+       "points": 1,
+       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "blank",
+        "slug": "g1-draw-pictograms-1-1"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "5": "7"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Which lunch did the most teachers have? Circle.",
+       "form_prompt": "Which lunch did the most teachers have? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "salad",
+        "rice",
+        "fish"
+       ],
+       "answer": "rice",
+       "accept": [
+        "rice"
+       ],
+       "paper_answer": "rice",
+       "answer_full": "rice",
+       "points": 1,
+       "help": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"salad\", \"rice\", \"fish\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"salad\", \"rice\", \"fish\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "salad rice fish",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "Name",
+        "slug": "g1-interpret-pictograms-1-1"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
+       "prompt": "Complete the facts.",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11 · 4",
+       "points": 1,
+       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"4 + 7 = blank 11 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"4 + 7 = blank 11 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 + 7 = ___ 11 − 7 = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "PW",
+        "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "6": "7"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
+       "prompt": "Write the fact family for 8, 7 and 15.",
+       "form_prompt": "Write the fact family for 8, 7 and 15. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "8 + 7 = 15",
+       "answer_full": "8 + 7 = 15 · 7 + 8 = 15 · 15 − 8 = 7 · 15 − 7 = 8",
+       "points": 1,
+       "help": "Say: \"Write the fact family for 8, 7 and 15.\" Read the answer line: \"8 + blank = 15 7 + blank = 15 15 − 8 = blank 15 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fact family for 8, 7 and 15.\" Read the answer line: \"8 + blank = 15 7 + blank = 15 15 − 8 = blank 15 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 + ___ = 15 7 + ___ = 15 15 − 8 = ___ 15 − 7 = ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "7",
+        "9": "8",
+        "17": "15"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.NBT.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4",
+       "prompt": "Which fact is related to 3 + 4 = 7? Circle it.",
+       "form_prompt": "Which fact is related to 3 + 4 = 7? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 30 + 40 = 70",
+        "b) 30 + 4 = 70",
+        "c) 3 + 40 = 70"
+       ],
+       "answer": "a) 30 + 40 = 70",
+       "accept": [
+        "a) 30 + 40 = 70",
+        "a",
+        "30 + 40 = 70"
+       ],
+       "paper_answer": "a) 30 + 40 = 70",
+       "answer_full": "a) 30 + 40 = 70",
+       "points": 1,
+       "help": "Say: \"Which fact is related to 3 + 4 = 7? Circle it.\" Read the choices: \"a) 30 + 40 = 70\", \"b) 30 + 4 = 70\", \"c) 3 + 40 = 70\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which fact is related to 3 + 4 = 7? Circle it.\" Read the choices: \"a) 30 + 40 = 70\", \"b) 30 + 4 = 70\", \"c) 3 + 40 = 70\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 30 + 40 = 70 b) 30 + 4 = 70 c) 3 + 40 = 70",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Related_facts",
+        "title": "Related facts",
+        "url": "/lessons/g1-related-facts/",
+        "week": "W20",
+        "problem": "You Do 5",
+        "helper": "",
+        "slug": "g1-related-facts"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4",
+        "40": "30",
+        "50": "40",
+        "9": "7",
+        "90": "70"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.OA.C.5",
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.5 · 1.OA.C.6",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 61 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "62; 95",
+       "accept": [
+        "62; 95",
+        "62, 95"
+       ],
+       "paper_answer": "95",
+       "answer_full": "62; 95",
+       "points": 1,
+       "help": "Say: \"Find the answers.\" Read the answer line: \"61 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"61 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "61 + 1 = ___ 96 − 1 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g1-add-and-subtract-1s/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": "",
+        "slug": "g1-add-and-subtract-1s"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "71": "61",
+        "86": "96",
+        "72": "62",
+        "85": "95"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Circle the greater number. Count on from it. Find 3 + 4.",
+       "form_prompt": "Circle the greater number. Count on from it. Find 3 + 4. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4. 3 + 4 = 7.",
+       "points": 1,
+       "help": "Say: \"Circle the greater number. Count on from it. Find 3 + 4.\" Read the answer line: \"3 4 3 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the greater number. Count on from it. Find 3 + 4.\" Read the answer line: \"3 4 3 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 4 3 + 4 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-7.png",
+       "source_lesson": {
+        "id": "K_Add_by_counting_on_within_20",
+        "title": "Add by counting on within 10",
+        "url": "/lessons/k-add-by-counting-on-within-20/",
+        "week": "W21",
+        "problem": "You Do 6",
+        "helper": "",
+        "slug": "k-add-by-counting-on-within-20"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "4"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
+       "prompt": "Find 9 + 3. Fill the ten frame first.",
+       "form_prompt": "Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 2; 12",
+       "accept": [
+        "1; 2; 12",
+        "1, 2, 12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "1; 2; 12",
+       "points": 1,
+       "help": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "9 + ___ = 10 10 + ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Add_by_making_10",
+        "title": "Add by making 10",
+        "url": "/lessons/g1-add-by-making-10/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "frames_start",
+        "slug": "g1-add-by-making-10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "1.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.2",
+       "prompt": "Find the total.",
+       "form_prompt": "Find the total. 2 + 5 + 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 + 5 + 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G1_Add_three_1digit_numbers",
+        "title": "Add three 1-digit numbers",
+        "url": "/lessons/g1-add-three-1-digit-numbers/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "dots3",
+        "slug": "g1-add-three-1-digit-numbers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 5 + 4 ___ 5 + 6",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "5 + 4 < 5 + 6",
+       "answer_full": "5 + 4 < 5 + 6",
+       "points": 1,
+       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"5 + 4 blank 5 + 6\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"5 + 4 blank 5 + 6\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 + 4 ___ 5 + 6",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "two_bars",
+        "slug": "g1-compare-number-sentences"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "5": "6"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-11",
+       "n": 11,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.8",
+       "prompt": "Find the missing number. Make both sides the same.",
+       "form_prompt": "Find the missing number. Make both sides the same. 10 + 4 = 12 + ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "10 + 4 = 12 + ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-11.png",
+       "source_lesson": {
+        "id": "G1_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/g1-missing-number-problems/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "frames",
+        "slug": "g1-missing-number-problems"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "There are 9 green apples and 5 red apples. Find how many apples in all.",
+       "form_prompt": "There are 9 green apples and 5 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "9 + 5 = 14 apples",
+       "answer_full": "9 + 5 = 14 apples",
+       "points": 1,
+       "help": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-12.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "bm",
+        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "7": "9",
+        "13": "14"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      }
+     ],
+     "week": "W19"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g1-oa/domain-post.pdf",
+     "key": "domain-g1-oa/domain-post-key.pdf",
+     "pages": 4,
+     "minutes": 20,
+     "items": [
+      {
+       "id": "DOMAIN_G1_OA-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Complete the pictogram. Use the numbers.",
+       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "blue 7, red 5 circles",
+       "answer_full": "blue 7, red 5 circles",
+       "points": 1,
+       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-1.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "blank",
+        "slug": "g1-draw-pictograms-1-1"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "5": "7"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Find how many more teachers had rice than fish.",
+       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 − 3 = 3",
+       "accept": [
+        "6 − 3 = 3"
+       ],
+       "paper_answer": "6 − 3 = 3 more",
+       "answer_full": "6 − 3 = 3 more",
+       "points": 1,
+       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-2.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "Name",
+        "slug": "g1-interpret-pictograms-1-1"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
+       "prompt": "Complete the facts.",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11 · 3",
+       "points": 1,
+       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 8 = ___ 11 − 8 = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-3.png",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "PW",
+        "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "8"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
+       "prompt": "Write the fact family for 8, 6 and 14.",
+       "form_prompt": "Write the fact family for 8, 6 and 14. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "8 + 6 = 14",
+       "answer_full": "8 + 6 = 14 · 6 + 8 = 14 · 14 − 8 = 6 · 14 − 6 = 8",
+       "points": 1,
+       "help": "Say: \"Write the fact family for 8, 6 and 14.\" Read the answer line: \"8 + blank = 14 6 + blank = 14 14 − 8 = blank 14 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fact family for 8, 6 and 14.\" Read the answer line: \"8 + blank = 14 6 + blank = 14 14 − 8 = blank 14 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 + ___ = 14 6 + ___ = 14 14 − 8 = ___ 14 − 6 = ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-4.png",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "6",
+        "9": "8",
+        "17": "14"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "1.NBT.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4",
+       "prompt": "Which fact is related to 3 + 6 = 9? Circle it.",
+       "form_prompt": "Which fact is related to 3 + 6 = 9? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 30 + 60 = 90",
+        "b) 30 + 6 = 90",
+        "c) 3 + 60 = 90"
+       ],
+       "answer": "a) 30 + 60 = 90",
+       "accept": [
+        "a) 30 + 60 = 90",
+        "a",
+        "30 + 60 = 90"
+       ],
+       "paper_answer": "a) 30 + 60 = 90",
+       "answer_full": "a) 30 + 60 = 90",
+       "points": 1,
+       "help": "Say: \"Which fact is related to 3 + 6 = 9? Circle it.\" Read the choices: \"a) 30 + 60 = 90\", \"b) 30 + 6 = 90\", \"c) 3 + 60 = 90\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which fact is related to 3 + 6 = 9? Circle it.\" Read the choices: \"a) 30 + 60 = 90\", \"b) 30 + 6 = 90\", \"c) 3 + 60 = 90\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 30 + 60 = 90 b) 30 + 6 = 90 c) 3 + 60 = 90",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-5.png",
+       "source_lesson": {
+        "id": "G1_Related_facts",
+        "title": "Related facts",
+        "url": "/lessons/g1-related-facts/",
+        "week": "W20",
+        "problem": "You Do 5",
+        "helper": "",
+        "slug": "g1-related-facts"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "5": "6",
+        "40": "30",
+        "50": "60"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "1.OA.C.5",
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.5 · 1.OA.C.6",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 81 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "82; 95",
+       "accept": [
+        "82; 95",
+        "82, 95"
+       ],
+       "paper_answer": "95",
+       "answer_full": "82; 95",
+       "points": 1,
+       "help": "Say: \"Find the answers.\" Read the answer line: \"81 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"81 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "81 + 1 = ___ 96 − 1 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-6.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g1-add-and-subtract-1s/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": "",
+        "slug": "g1-add-and-subtract-1s"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "71": "81",
+        "86": "96",
+        "72": "82",
+        "85": "95"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Circle the greater number. Count on from it. Find 3 + 6.",
+       "form_prompt": "Circle the greater number. Count on from it. Find 3 + 6. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6. 3 + 6 = 9.",
+       "points": 1,
+       "help": "Say: \"Circle the greater number. Count on from it. Find 3 + 6.\" Read the answer line: \"3 6 3 + 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the greater number. Count on from it. Find 3 + 6.\" Read the answer line: \"3 6 3 + 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 6 3 + 6 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-7.png",
+       "source_lesson": {
+        "id": "K_Add_by_counting_on_within_20",
+        "title": "Add by counting on within 10",
+        "url": "/lessons/k-add-by-counting-on-within-20/",
+        "week": "W21",
+        "problem": "You Do 6",
+        "helper": "",
+        "slug": "k-add-by-counting-on-within-20"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "6",
+        "7": "9"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
+       "prompt": "Find 6 + 5. Fill the ten frame first.",
+       "form_prompt": "Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 1; 11",
+       "accept": [
+        "4; 1; 11",
+        "4, 1, 11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "4; 1; 11",
+       "points": 1,
+       "help": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 + ___ = 10 10 + ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-8.png",
+       "source_lesson": {
+        "id": "G1_Add_by_making_10",
+        "title": "Add by making 10",
+        "url": "/lessons/g1-add-by-making-10/",
+        "week": "W21",
+        "problem": "You Do 2",
+        "helper": "frames_start",
+        "slug": "g1-add-by-making-10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "1.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.2",
+       "prompt": "Work it out.",
+       "form_prompt": "Work it out.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15 (8 + 2 = 10, 10 + 5 = 15)",
+       "points": 1,
+       "help": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 + 5 + 2 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-9.png",
+       "source_lesson": {
+        "id": "G1_Add_three_1digit_numbers",
+        "title": "Add three 1-digit numbers",
+        "url": "/lessons/g1-add-three-1-digit-numbers/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g1-add-three-1-digit-numbers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 3 + 2 ___ 3 + 4",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "3 + 2 < 3 + 4",
+       "answer_full": "3 + 2 < 3 + 4",
+       "points": 1,
+       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 2 ___ 3 + 4",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-10.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "two_bars",
+        "slug": "g1-compare-number-sentences"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "4": "3",
+        "5": "4"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-11",
+       "n": 11,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.8",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 20 + 9 = 25 + ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "20 + 9 = 25 + ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-11.png",
+       "source_lesson": {
+        "id": "G1_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/g1-missing-number-problems/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g1-missing-number-problems"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-12",
+       "n": 12,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+       "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "8 + 4 = 12 apples",
+       "answer_full": "8 + 4 = 12 apples",
+       "points": 1,
+       "help": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-12.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "bm",
+        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "7": "8",
+        "13": "12"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      }
+     ],
+     "week": "W25"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "OA",
+ "domain_name": "Operations and Algebraic Thinking",
+ "blocks": [
+  {
+   "id": "1",
+   "weeks": "W19-W25"
+  }
+ ],
+ "pre_week": "W19",
+ "post_week": "W25",
+ "standards_taught": [
+  "1.MD.C.4",
+  "1.OA.A.1",
+  "1.OA.A.2",
+  "1.OA.B.3",
+  "1.OA.B.4",
+  "1.OA.C.5",
+  "1.OA.C.6",
+  "1.OA.D.7",
+  "1.OA.D.8"
+ ],
+ "standards_covered": [
+  "1.MD.C.4",
+  "1.NBT.C.4",
+  "1.OA.A.1",
+  "1.OA.A.2",
+  "1.OA.B.3",
+  "1.OA.B.4",
+  "1.OA.C.5",
+  "1.OA.C.6",
+  "1.OA.D.7",
+  "1.OA.D.8"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

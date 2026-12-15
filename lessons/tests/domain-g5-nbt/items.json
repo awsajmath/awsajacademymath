@@ -1,0 +1,2265 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G5.NBT",
+ "name": "Number and Operations in Base Ten",
+ "grade": "G5",
+ "strand": "Number and Operations in Base Ten",
+ "slug": "domain-g5-nbt",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G5_Numbers_to_1000000",
+     "title": "Numbers to 1,000,000",
+     "week": "W01",
+     "codes": [
+      "5.NBT.A.1",
+      "4.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Numbers_to_10000000",
+     "title": "Numbers to 10,000,000",
+     "week": "W01",
+     "codes": [
+      "5.NBT.A.1",
+      "4.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Read_and_write_numbers_to_10000000",
+     "title": "Read and write numbers to 10,000,000",
+     "week": "W01",
+     "codes": [
+      "5.NBT.A.1",
+      "4.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Powers_of_10",
+     "title": "Powers of 10",
+     "week": "W01",
+     "codes": [
+      "5.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Number_line_to_10000000",
+     "title": "Number line to 10,000,000",
+     "week": "W02",
+     "codes": [
+      "5.NBT.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Multiply_up_to_4digit_by_1digit",
+     "title": "Multiply up to a 4-digit number by a 1-digit number",
+     "week": "W02",
+     "codes": [
+      "5.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+     "title": "Multiply a 3-digit number by a 2-digit number",
+     "week": "W02",
+     "codes": [
+      "5.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+     "title": "Multiply up to a 4-digit number by a 2-digit number",
+     "week": "W02",
+     "codes": [
+      "5.NBT.B.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Solve_problems_with_multiplication",
+     "title": "Solve problems with multiplication",
+     "week": "W02",
+     "codes": [
+      "5.NBT.B.5",
+      "4.OA.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Short_division",
+     "title": "Short division",
+     "week": "W03",
+     "codes": [
+      "5.NBT.B.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Division_using_factors",
+     "title": "Division using factors",
+     "week": "W03",
+     "codes": [
+      "5.NBT.B.6",
+      "3.OA.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
+     "title": "Divide by a 2-digit number with an area model",
+     "week": "W03",
+     "codes": [
+      "5.NBT.B.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Introduction_to_long_division",
+     "title": "Introduction to long division",
+     "week": "W04",
+     "codes": [
+      "5.NBT.B.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Long_division_with_remainders",
+     "title": "Long division with remainders",
+     "week": "W04",
+     "codes": [
+      "5.NBT.B.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Solve_problems_with_division",
+     "title": "Solve problems with division",
+     "week": "W04",
+     "codes": [
+      "5.NBT.B.6",
+      "4.OA.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Reason_from_known_facts",
+     "title": "Reason from known facts",
+     "week": "W04",
+     "codes": [
+      "5.NBT.B.5",
+      "3.OA.B.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G5_Place_value_within_1",
+     "title": "Place value within 1",
+     "week": "W05",
+     "codes": [
+      "5.NBT.A.1",
+      "5.NBT.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Place_value_integers_and_decimals",
+     "title": "Place value - integers and decimals",
+     "week": "W05",
+     "codes": [
+      "5.NBT.A.1",
+      "5.NBT.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Compare_digit_values",
+     "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+     "week": "W05",
+     "codes": [
+      "5.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Read_write_decimals_thousandths",
+     "title": "Read and write decimals to thousandths in word form and expanded form",
+     "week": "W05",
+     "codes": [
+      "5.NBT.A.3.A"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+     "title": "Order and compare any decimals with up to 3 decimal places",
+     "week": "W06",
+     "codes": [
+      "4.NF.C.7",
+      "5.NBT.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Round_decimals",
+     "title": "Round decimals",
+     "week": "W06",
+     "codes": [
+      "5.NBT.A.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+     "title": "Add decimals with the same number of decimal places",
+     "week": "W06",
+     "codes": [
+      "5.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+     "title": "Subtract decimals with the same number of decimal places",
+     "week": "W06",
+     "codes": [
+      "5.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Add_and_subtract_decimals",
+     "title": "Add and subtract decimals",
+     "week": "W07",
+     "codes": [
+      "5.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Multiply_by_10_100_and_1000",
+     "title": "Multiply by 10, 100 and 1,000",
+     "week": "W07",
+     "codes": [
+      "5.NBT.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Divide_by_10_100_and_1000",
+     "title": "Divide by 10, 100 and 1,000",
+     "week": "W07",
+     "codes": [
+      "5.NBT.A.2",
+      "5.NBT.B.7"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Powers_of_10_with_exponents",
+     "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+     "week": "W07",
+     "codes": [
+      "5.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Multiply_decimals_by_integers",
+     "title": "Multiply decimals by integers",
+     "week": "W07",
+     "codes": [
+      "5.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Multiply_decimals_by_decimals",
+     "title": "Multiply decimals by decimals",
+     "week": "W08",
+     "codes": [
+      "5.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Divide_decimals_by_integers",
+     "title": "Divide decimals by integers",
+     "week": "W08",
+     "codes": [
+      "5.NBT.B.7"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Divide_by_a_decimal",
+     "title": "Divide by a decimal",
+     "week": "W08",
+     "codes": [
+      "5.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Multiply_and_divide_decimals_in_context",
+     "title": "Multiply and divide decimals in context",
+     "week": "W08",
+     "codes": [
+      "5.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 40,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Solve_problems_with_multiplication as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Introduction_to_long_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Long_division_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G5_Solve_problems_with_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Reason_from_known_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Compare_digit_values as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 9",
+      "rule": "alignment",
+      "msg": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Round_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 11",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Round_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Solve_problems_with_multiplication as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Introduction_to_long_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Long_division_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Solve_problems_with_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Reason_from_known_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Compare_digit_values as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 9",
+      "rule": "alignment",
+      "msg": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Round_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 11",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Round_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Numbers to 1,000,000\" (G5_Numbers_to_1000000, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Numbers to 10,000,000\" (G5_Numbers_to_10000000, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Read and write numbers to 10,000,000\" (G5_Read_and_write_numbers_to_10000000, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Powers of 10\" (G5_Powers_of_10, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Number line to 10,000,000\" (G5_Number_line_to_10000000, W02) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply up to a 4-digit number by a 1-digit number\" (G4_Multiply_up_to_4digit_by_1digit, W02) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply a 3-digit number by a 2-digit number\" (G4_Multiply_a_3_digit_number_by_a_2_digit_number, W02) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Short division\" (G5_Short_division, W03) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Division using factors\" (G5_Division_using_factors, W03) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Divide by a 2-digit number with an area model\" (G5_Divide_by_a_2digit_number_with_an_area_model, W03) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Place value - integers and decimals\" (G5_Place_value_integers_and_decimals, W05) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W05) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add decimals with the same number of decimal places\" (G4_Add_decimals_with_the_same_number_of_decimal_places, W06) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract decimals with the same number of decimal places\" (G4_Subtract_decimals_with_the_same_number_of_decimal_places, W06) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add and subtract decimals\" (G5_Add_and_subtract_decimals, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern\" (G5_Powers_of_10_with_exponents, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply decimals by integers\" (G5_Multiply_decimals_by_integers, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply decimals by decimals\" (G5_Multiply_decimals_by_decimals, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply and divide decimals in context\" (G5_Multiply_and_divide_decimals_in_context, W08) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g5-nbt/domain-pre.pdf",
+     "key": "domain-g5-nbt/domain-pre-key.pdf",
+     "pages": 4,
+     "minutes": 28,
+     "items": [
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "936; 6,240; 7,176",
+       "accept": [
+        "936; 6,240; 7,176",
+        "936; 6240; 7176",
+        "936, 6,240, 7,176"
+       ],
+       "paper_answer": "936; 6,240; 7,176",
+       "answer_full": "936; 6,240; 7,176",
+       "points": 1,
+       "help": "Say: \"Find 312 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 312 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+        "title": "Multiply up to a 4-digit number by a 2-digit number",
+        "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
+        "week": "W02",
+        "problem": "Exit ticket 1",
+        "helper": "G",
+        "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find 514 × 21. Use the bar model.",
+       "form_prompt": "Find 514 × 21. Use the bar model. 514 × 10 = (a) ___ (b) ___ + (c) ___ + 514 = (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5,140; 5,140; 5,140; 10,794",
+       "accept": [
+        "5,140; 5,140; 5,140; 10,794",
+        "5140; 5140; 5140; 10794",
+        "5,140, 5,140, 5,140, 10,794"
+       ],
+       "paper_answer": "10,794",
+       "answer_full": "5,140; 5,140 + 5,140 + 514 = 10,794",
+       "points": 1,
+       "help": "Say: \"Find 514 × 21. Use the bar model.\" Point to the picture. Read the answer line: \"514 × 10 = blank blank + blank + 514 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 514 × 21. Use the bar model.\" Point to the picture. Read the answer line: \"514 × 10 = blank blank + blank + 514 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "514 × 10 = ___ ___ + ___ + 514 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G5_Solve_problems_with_multiplication",
+        "title": "Solve problems with multiplication",
+        "url": "/lessons/g5-solve-problems-with-multiplication/",
+        "week": "W02",
+        "problem": "You Do 1",
+        "helper": "pbar",
+        "slug": "g5-solve-problems-with-multiplication"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Divide 714 ÷ 42. Use long division.",
+       "form_prompt": "Divide 714 ÷ 42. Use long division.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
+       "accept": [
+        "17"
+       ],
+       "paper_answer": "17",
+       "answer_full": "17",
+       "points": 1,
+       "help": "Say: \"Divide 714 ÷ 42. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide 714 ÷ 42. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Introduction_to_long_division",
+        "title": "Introduction to long division",
+        "url": "/lessons/g5-introduction-to-long-division/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "ldiv",
+        "slug": "g5-introduction-to-long-division"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Divide 834 ÷ 18. Use long division.",
+       "form_prompt": "Divide 834 ÷ 18. Use long division.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "46 r 6",
+       "accept": [
+        "46 r 6"
+       ],
+       "paper_answer": "46 r 6",
+       "answer_full": "46 r 6",
+       "points": 1,
+       "help": "Say: \"Divide 834 ÷ 18. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide 834 ÷ 18. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Long_division_with_remainders",
+        "title": "Long division with remainders",
+        "url": "/lessons/g5-long-division-with-remainders/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "big_pic",
+        "slug": "g5-long-division-with-remainders"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Circle all that are true.",
+       "form_prompt": "Circle all that are true.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 500 ÷ 200 = 2.5",
+        "b) 1,200 ÷ 300 = 4",
+        "c) 4,800 ÷ 60 = 8",
+        "d) 90 ÷ 5 = 18"
+       ],
+       "answer": "a), b) and d)",
+       "accept": [
+        "a), b) and d)",
+        "a",
+        ", b) and d)"
+       ],
+       "paper_answer": "a), b) and d)",
+       "answer_full": "a), b) and d). 4,800 ÷ 60 = 80.",
+       "points": 1,
+       "help": "Say: \"Circle all that are true.\" Read the choices: \"a) 500 ÷ 200 = 2.5\", \"b) 1,200 ÷ 300 = 4\", \"c) 4,800 ÷ 60 = 8\", \"d) 90 ÷ 5 = 18\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all that are true.\" Read the choices: \"a) 500 ÷ 200 = 2.5\", \"b) 1,200 ÷ 300 = 4\", \"c) 4,800 ÷ 60 = 8\", \"d) 90 ÷ 5 = 18\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 500 ÷ 200 = 2.5 b) 1,200 ÷ 300 = 4 c) 4,800 ÷ 60 = 8 d) 90 ÷ 5 = 18",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G5_Solve_problems_with_division",
+        "title": "Solve problems with division",
+        "url": "/lessons/g5-solve-problems-with-division/",
+        "week": "W04",
+        "problem": "You Do 5",
+        "helper": "",
+        "slug": "g5-solve-problems-with-division"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Use 7 × 6 = 42.",
+       "form_prompt": "Use 7 × 6 = 42. I know: 7 × 6 = 42 70 × 6 = (a) ___ 7 × 600 = (b) ___ 0.7 × 6 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "420; 4,200; 4.2",
+       "accept": [
+        "420; 4,200; 4.2",
+        "420; 4200; 4.2",
+        "420, 4,200, 4.2"
+       ],
+       "paper_answer": "4.2",
+       "answer_full": "420; 4,200; 4.2",
+       "points": 1,
+       "help": "Say: \"Use 7 × 6 = 42.\" Read the answer line: \"I know: 7 × 6 = 42 70 × 6 = blank 7 × 600 = blank 0.7 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use 7 × 6 = 42.\" Read the answer line: \"I know: 7 × 6 = 42 70 × 6 = blank 7 × 600 = blank 0.7 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "I know: 7 × 6 = 42 70 × 6 = ___ 7 × 600 = ___ 0.7 × 6 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G5_Reason_from_known_facts",
+        "title": "Reason from known facts",
+        "url": "/lessons/g5-reason-from-known-facts/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "",
+        "slug": "g5-reason-from-known-facts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "5.NBT.A.1",
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False (9 hundredths). True. True.",
+       "points": 1,
+       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "0.09 = 9 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G5_Place_value_within_1",
+        "title": "Place value within 1",
+        "url": "/lessons/g5-place-value-within-1/",
+        "week": "W05",
+        "problem": "You Do 6",
+        "helper": "",
+        "slug": "g5-place-value-within-1"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.07": "0.09",
+        "7": "9"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Compare the 4 in the ones place and the 4 in the tenths place.",
+       "form_prompt": "Compare the 4 in the ones place and the 4 in the tenths place. 4 = ___ × 0.4",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10 (4 is 10 times 0.4)",
+       "points": 1,
+       "help": "Say: \"Compare the 4 in the ones place and the 4 in the tenths place.\" Point to the picture. Read the answer line: \"4 = blank × 0.4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare the 4 in the ones place and the 4 in the tenths place.\" Point to the picture. Read the answer line: \"4 = blank × 0.4\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 = ___ × 0.4",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G5_Compare_digit_values",
+        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
+        "week": "W05",
+        "problem": "Exit ticket 2",
+        "helper": "pv",
+        "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3",
+       "prompt": "Order from smallest to greatest: 0.35, 0.554, 0.536, 0.205",
+       "form_prompt": "Order from smallest to greatest: 0.35, 0.554, 0.536, 0.205 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.205; 0.35; 0.536; 0",
+       "accept": [
+        "0.205; 0.35; 0.536; 0",
+        "0.205, 0.35, 0.536, 0"
+       ],
+       "paper_answer": "0.205, 0.35, 0.536, 0.554",
+       "answer_full": "0.205, 0.35, 0.536, 0.554",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest: 0.35, 0.554, 0.536, 0.205\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 0.35, 0.554, 0.536, 0.205\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+        "title": "Order and compare any decimals with up to 3 decimal places",
+        "url": "/lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
+        "week": "W06",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.405": "0.205",
+        "0.45": "0.35",
+        "0.546": "0.536",
+        "0.654": "0.554"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.4",
+       "prompt": "Round 3.3 to the nearest whole number.",
+       "form_prompt": "Round 3.3 to the nearest whole number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Round 3.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G5_Round_decimals",
+        "title": "Round decimals",
+        "url": "/lessons/g5-round-decimals/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "line",
+        "slug": "g5-round-decimals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-11",
+       "n": 11,
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.4",
+       "prompt": "Round 5.63 to the nearest tenth.",
+       "form_prompt": "Round 5.63 to the nearest tenth.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5.6",
+       "accept": [
+        "5.6"
+       ],
+       "paper_answer": "5.6",
+       "answer_full": "5.6",
+       "points": 1,
+       "help": "Say: \"Round 5.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 5.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-11.png",
+       "source_lesson": {
+        "id": "G5_Round_decimals",
+        "title": "Round decimals",
+        "url": "/lessons/g5-round-decimals/",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "line",
+        "slug": "g5-round-decimals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Follow the arrows. 7.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 7.7 × 10 = ? 7.7 × 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "77",
+       "accept": [
+        "77"
+       ],
+       "paper_answer": "77",
+       "answer_full": "77",
+       "points": 1,
+       "help": "Say: \"Follow the arrows. 7.7 × 10 = ?\" Point to the picture. Read the answer line: \"7.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 7.7 × 10 = ?\" Point to the picture. Read the answer line: \"7.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7.7 × 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-12.png",
+       "source_lesson": {
+        "id": "G5_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "pv_shift",
+        "slug": "g5-multiply-by-10-100-and-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5.7": "7.7",
+        "57": "77"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "5.NBT.A.2",
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2 · 5.NBT.B.7",
+       "prompt": "Follow the arrows. 84 ÷ 10 = ?",
+       "form_prompt": "Follow the arrows. 84 ÷ 10 = ? 84 ÷ 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8.4",
+       "accept": [
+        "8.4"
+       ],
+       "paper_answer": "8.4",
+       "answer_full": "8.4",
+       "points": 1,
+       "help": "Say: \"Follow the arrows. 84 ÷ 10 = ?\" Point to the picture. Read the answer line: \"84 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 84 ÷ 10 = ?\" Point to the picture. Read the answer line: \"84 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "84 ÷ 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-13.png",
+       "source_lesson": {
+        "id": "G5_Divide_by_10_100_and_1000",
+        "title": "Divide by 10, 100 and 1,000",
+        "url": "/lessons/g5-divide-by-10-100-and-1000/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "pv_shift",
+        "slug": "g5-divide-by-10-100-and-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "64": "84",
+        "6.4": "8.4"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-14",
+       "n": 14,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Use short division: 11.2 ÷ 7",
+       "form_prompt": "Use short division: 11.2 ÷ 7 11.2 ÷ 7 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1.6",
+       "accept": [
+        "1.6"
+       ],
+       "paper_answer": "1.6",
+       "answer_full": "1.6",
+       "points": 1,
+       "help": "Say: \"Use short division: 11.2 ÷ 7\" Point to the picture. Read the answer line: \"11.2 ÷ 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use short division: 11.2 ÷ 7\" Point to the picture. Read the answer line: \"11.2 ÷ 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "11.2 ÷ 7 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-14.png",
+       "source_lesson": {
+        "id": "G5_Divide_decimals_by_integers",
+        "title": "Divide decimals by integers",
+        "url": "/lessons/g5-divide-decimals-by-integers/",
+        "week": "W08",
+        "problem": "You Do 4",
+        "helper": "bus",
+        "slug": "g5-divide-decimals-by-integers"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "13.2": "11.2",
+        "2.2": "1.6"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      }
+     ],
+     "week": "W01"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g5-nbt/domain-post.pdf",
+     "key": "domain-g5-nbt/domain-post-key.pdf",
+     "pages": 4,
+     "minutes": 28,
+     "items": [
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "16,144; 80,720; 96,864",
+       "accept": [
+        "16,144; 80,720; 96,864",
+        "16144; 80720; 96864",
+        "16,144, 80,720, 96,864"
+       ],
+       "paper_answer": "16,144; 80,720; 96,864",
+       "answer_full": "16,144; 80,720; 96,864",
+       "points": 1,
+       "help": "Say: \"Find 4,036 × 24. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 4,036 × 24. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-1.png",
+       "source_lesson": {
+        "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+        "title": "Multiply up to a 4-digit number by a 2-digit number",
+        "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
+        "week": "W02",
+        "problem": "You Do 1",
+        "helper": "G",
+        "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "630",
+       "accept": [
+        "630"
+       ],
+       "paper_answer": "630",
+       "answer_full": "630",
+       "points": 1,
+       "help": "Say: \"Find the answer.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answer.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "126 × 5 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-2.png",
+       "source_lesson": {
+        "id": "G5_Solve_problems_with_multiplication",
+        "title": "Solve problems with multiplication",
+        "url": "/lessons/g5-solve-problems-with-multiplication/",
+        "week": "W02",
+        "problem": "You Do 3",
+        "helper": "",
+        "slug": "g5-solve-problems-with-multiplication"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.",
+       "form_prompt": "Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "21",
+       "accept": [
+        "21"
+       ],
+       "paper_answer": "21",
+       "answer_full": "21",
+       "points": 1,
+       "help": "Say: \"Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-3.png",
+       "source_lesson": {
+        "id": "G5_Introduction_to_long_division",
+        "title": "Introduction to long division",
+        "url": "/lessons/g5-introduction-to-long-division/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "ldiv",
+        "slug": "g5-introduction-to-long-division"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Divide 760 ÷ 15. Multiples of 15: 15, 30, 45, 60, 75.",
+       "form_prompt": "Divide 760 ÷ 15. Multiples of 15: 15, 30, 45, 60, 75.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "50 r 10",
+       "accept": [
+        "50 r 10"
+       ],
+       "paper_answer": "50 r 10",
+       "answer_full": "50 r 10",
+       "points": 1,
+       "help": "Say: \"Divide 760 ÷ 15. Multiples of 15: 15, 30, 45, 60, 75.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide 760 ÷ 15. Multiples of 15: 15, 30, 45, 60, 75.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-4.png",
+       "source_lesson": {
+        "id": "G5_Long_division_with_remainders",
+        "title": "Long division with remainders",
+        "url": "/lessons/g5-long-division-with-remainders/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "ldiv",
+        "slug": "g5-long-division-with-remainders"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "A coach seats 24 people. 768 people travel. How many coaches are needed?",
+       "form_prompt": "A coach seats 24 people. 768 people travel. How many coaches are needed? 768 ÷ 24 = (a) ___ (b) ___ coaches are needed. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "32 coaches",
+       "accept": [
+        "32 coaches"
+       ],
+       "paper_answer": "32 coaches",
+       "answer_full": "32 coaches",
+       "points": 1,
+       "help": "Say: \"A coach seats 24 people. 768 people travel. How many coaches are needed?\" Read the answer line: \"768 ÷ 24 = blank blank coaches are needed.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A coach seats 24 people. 768 people travel. How many coaches are needed?\" Read the answer line: \"768 ÷ 24 = blank blank coaches are needed.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "768 ÷ 24 = ___ ___ coaches are needed.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-5.png",
+       "source_lesson": {
+        "id": "G5_Solve_problems_with_division",
+        "title": "Solve problems with division",
+        "url": "/lessons/g5-solve-problems-with-division/",
+        "week": "W04",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g5-solve-problems-with-division"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.5",
+       "prompt": "Circle all that are equal to 4,000.",
+       "form_prompt": "Circle all that are equal to 4,000.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 6,000 − 2,000",
+        "b) 5,999 − 1,999",
+        "c) 6,001 − 2,001",
+        "d) 6,000 − 1,999"
+       ],
+       "answer": "a), b) and c)",
+       "accept": [
+        "a), b) and c)",
+        "a",
+        ", b) and c)"
+       ],
+       "paper_answer": "a), b) and c)",
+       "answer_full": "a), b) and c). 6,000 − 1,999 = 4,001.",
+       "points": 1,
+       "help": "Say: \"Circle all that are equal to 4,000.\" Read the choices: \"a) 6,000 − 2,000\", \"b) 5,999 − 1,999\", \"c) 6,001 − 2,001\", \"d) 6,000 − 1,999\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all that are equal to 4,000.\" Read the choices: \"a) 6,000 − 2,000\", \"b) 5,999 − 1,999\", \"c) 6,001 − 2,001\", \"d) 6,000 − 1,999\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 6,000 − 2,000 b) 5,999 − 1,999 c) 6,001 − 2,001 d) 6,000 − 1,999",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-6.png",
+       "source_lesson": {
+        "id": "G5_Reason_from_known_facts",
+        "title": "Reason from known facts",
+        "url": "/lessons/g5-reason-from-known-facts/",
+        "week": "W04",
+        "problem": "You Do 6",
+        "helper": "",
+        "slug": "g5-reason-from-known-facts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "5.NBT.A.1",
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False (5 hundredths). True. True.",
+       "points": 1,
+       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "0.05 = 5 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-7.png",
+       "source_lesson": {
+        "id": "G5_Place_value_within_1",
+        "title": "Place value within 1",
+        "url": "/lessons/g5-place-value-within-1/",
+        "week": "W05",
+        "problem": "You Do 6",
+        "helper": "",
+        "slug": "g5-place-value-within-1"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.07": "0.05",
+        "7": "5"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Write the value of each 5.",
+       "form_prompt": "Write the value of each 5. tens: (a) ___ ones: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "50; 5",
+       "accept": [
+        "50; 5",
+        "50, 5"
+       ],
+       "paper_answer": "50; 5",
+       "answer_full": "50; 5",
+       "points": 1,
+       "help": "Say: \"Write the value of each 5.\" Point to the picture. Read the answer line: \"tens: blank ones: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the value of each 5.\" Point to the picture. Read the answer line: \"tens: blank ones: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "tens: ___ ones: ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-8.png",
+       "source_lesson": {
+        "id": "G5_Compare_digit_values",
+        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "WR",
+        "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3",
+       "prompt": "Order from smallest to greatest: 0.55, 0.954, 0.646, 0.375",
+       "form_prompt": "Order from smallest to greatest: 0.55, 0.954, 0.646, 0.375 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.375; 0.55; 0.646; 0",
+       "accept": [
+        "0.375; 0.55; 0.646; 0",
+        "0.375, 0.55, 0.646, 0"
+       ],
+       "paper_answer": "0.375, 0.55, 0.646, 0.954",
+       "answer_full": "0.375, 0.55, 0.646, 0.954",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest: 0.55, 0.954, 0.646, 0.375\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 0.55, 0.954, 0.646, 0.375\" Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Order_and_compare_any_decimals_with_up_to_3_decimal_places",
+        "title": "Order and compare any decimals with up to 3 decimal places",
+        "url": "/lessons/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/",
+        "week": "W06",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.405": "0.375",
+        "0.45": "0.55",
+        "0.546": "0.646",
+        "0.654": "0.954"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.4",
+       "prompt": "Round 6.84.",
+       "form_prompt": "Round 6.84. nearest whole number: (a) ___ nearest tenth: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 6.8",
+       "accept": [
+        "7; 6.8",
+        "7, 6.8"
+       ],
+       "paper_answer": "6.8",
+       "answer_full": "7; 6.8",
+       "points": 1,
+       "help": "Say: \"Round 6.84.\" Read the answer line: \"nearest whole number: blank nearest tenth: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 6.84.\" Read the answer line: \"nearest whole number: blank nearest tenth: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "nearest whole number: ___ nearest tenth: ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-10.png",
+       "source_lesson": {
+        "id": "G5_Round_decimals",
+        "title": "Round decimals",
+        "url": "/lessons/g5-round-decimals/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g5-round-decimals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-11",
+       "n": 11,
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.4",
+       "prompt": "Round 22.745 to the nearest hundredth.",
+       "form_prompt": "Round 22.745 to the nearest hundredth. 22.745 rounds to ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "22.75",
+       "accept": [
+        "22.75"
+       ],
+       "paper_answer": "22.75",
+       "answer_full": "22.75",
+       "points": 1,
+       "help": "Say: \"Round 22.745 to the nearest hundredth.\" Read the answer line: \"22.745 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 22.745 to the nearest hundredth.\" Read the answer line: \"22.745 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "22.745 rounds to ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-11.png",
+       "source_lesson": {
+        "id": "G5_Round_decimals",
+        "title": "Round decimals",
+        "url": "/lessons/g5-round-decimals/",
+        "week": "W06",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g5-round-decimals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-12",
+       "n": 12,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Follow the arrows. 8.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 8.7 × 10 = ? 8.7 × 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "87",
+       "accept": [
+        "87"
+       ],
+       "paper_answer": "87",
+       "answer_full": "87",
+       "points": 1,
+       "help": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8.7 × 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-12.png",
+       "source_lesson": {
+        "id": "G5_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "pv_shift",
+        "slug": "g5-multiply-by-10-100-and-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5.7": "8.7",
+        "57": "87"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-13",
+       "n": 13,
+       "ccss": [
+        "5.NBT.A.2",
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2 · 5.NBT.B.7",
+       "prompt": "Follow the arrows. 54 ÷ 10 = ?",
+       "form_prompt": "Follow the arrows. 54 ÷ 10 = ? 54 ÷ 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5.4",
+       "accept": [
+        "5.4"
+       ],
+       "paper_answer": "5.4",
+       "answer_full": "5.4",
+       "points": 1,
+       "help": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "54 ÷ 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-13.png",
+       "source_lesson": {
+        "id": "G5_Divide_by_10_100_and_1000",
+        "title": "Divide by 10, 100 and 1,000",
+        "url": "/lessons/g5-divide-by-10-100-and-1000/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "pv_shift",
+        "slug": "g5-divide-by-10-100-and-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "64": "54",
+        "6.4": "5.4"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-14",
+       "n": 14,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Use short division: 23.2 ÷ 8",
+       "form_prompt": "Use short division: 23.2 ÷ 8 23.2 ÷ 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2.9",
+       "accept": [
+        "2.9"
+       ],
+       "paper_answer": "2.9",
+       "answer_full": "2.9",
+       "points": 1,
+       "help": "Say: \"Use short division: 23.2 ÷ 8\" Point to the picture. Read the answer line: \"23.2 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use short division: 23.2 ÷ 8\" Point to the picture. Read the answer line: \"23.2 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "23.2 ÷ 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-14.png",
+       "source_lesson": {
+        "id": "G5_Divide_decimals_by_integers",
+        "title": "Divide decimals by integers",
+        "url": "/lessons/g5-divide-decimals-by-integers/",
+        "week": "W08",
+        "problem": "You Do 4",
+        "helper": "bus",
+        "slug": "g5-divide-decimals-by-integers"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "8",
+        "13.2": "23.2",
+        "2.2": "2.9"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      }
+     ],
+     "week": "W09"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "NBT",
+ "domain_name": "Number and Operations in Base Ten",
+ "blocks": [
+  {
+   "id": "1",
+   "weeks": "W01-W09"
+  }
+ ],
+ "pre_week": "W01",
+ "post_week": "W09",
+ "standards_taught": [
+  "5.NBT.A.1",
+  "5.NBT.A.2",
+  "5.NBT.A.3",
+  "5.NBT.A.4",
+  "5.NBT.B.5",
+  "5.NBT.B.6",
+  "5.NBT.B.7"
+ ],
+ "standards_covered": [
+  "5.NBT.A.1",
+  "5.NBT.A.2",
+  "5.NBT.A.3",
+  "5.NBT.A.4",
+  "5.NBT.B.5",
+  "5.NBT.B.6",
+  "5.NBT.B.7"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

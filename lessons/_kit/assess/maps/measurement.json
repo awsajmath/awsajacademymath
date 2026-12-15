@@ -1,0 +1,4897 @@
+{
+ "strand": "Measurement",
+ "skills": [
+  {
+   "id": "length-compare",
+   "name": "Compare and order lengths",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compare-size",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-explore-length",
+     "key": false
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-compare-length",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-explore-height",
+     "key": false
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-compare-height",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-compare-lengths-and-heights",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-compare-lengths-and-heights",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-order-lengths-and-heights",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-metres-centimetres-and-millimetres",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-compare-lengths",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "length-measure",
+   "name": "Measure length",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compare-length",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-measure-length-using-objects",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-measure-length-in-centimetres",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-measure-in-centimetres",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-measure-in-metres",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-and-draw-accurately",
+     "key": false,
+     "other_strand": "Geometry"
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-in-metres-and-centimetres",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-in-millimetres",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-in-centimetres-and-millimetres",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-metres-centimetres-and-millimetres",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-and-estimate-in-inches-and-feet",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-measure-in-kilometres-and-metres",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-measure-to-the-half-and-quarter-inch",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "length-convert",
+   "name": "Convert metric units",
+   "ladder": [
+    {
+     "grade": "G2",
+     "slug": "g2-equivalent-lengths-metres-and-centimetres",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-equivalent-lengths-centimetres-and-millimetres",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-equivalent-lengths-kilometres-and-metres",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-kilograms-and-kilometres",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-millimetres-and-millilitres",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-convert-units-of-length",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-metric-measures",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-convert-metric-measures",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "length-calc",
+   "name": "Add and subtract lengths",
+   "ladder": [
+    {
+     "grade": "G1",
+     "slug": "g1-four-operations-with-lengths-and-heights",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-lengths",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-subtract-lengths",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-solve-longer-by-problems-using-bar-models",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-solve-shorter-by-problems-using-bar-models",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-find-missing-lengths-in-rectilinear-shapes",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "customary",
+   "name": "Inches, feet, customary units",
+   "ladder": [
+    {
+     "grade": "G2",
+     "slug": "g2-measure-and-estimate-in-inches-and-feet",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-measure-to-the-half-and-quarter-inch",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-convert-between-metric-and-imperial-units",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-miles-and-kilometres",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-imperial-measures",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "mass",
+   "name": "Compare and measure mass",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compare-mass",
+     "key": false
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-compare-mass-spring",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-find-a-balance",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-heavier-and-lighter",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-measure-mass",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-compare-mass",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-compare-mass",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-measure-in-grams",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-measure-in-kilograms",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-four-operations-with-mass",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-equivalent-masses-kilograms-and-grams",
+     "key": false,
+     "other_strand": "Addition and Subtraction"
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-mass-in-grams",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-mass-in-kilograms-and-grams",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-compare-mass",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-and-subtract-mass",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-kilograms-and-kilometres",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-metric-measures",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-convert-metric-measures",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "capacity",
+   "name": "Compare and measure capacity",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compare-capacity",
+     "key": false
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-explore-capacity",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-compare-capacity-spring",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-full-and-empty",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-compare-volume",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-measure-capacity",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-compare-capacity",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-compare-volume-and-capacity",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-measure-in-millilitres",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-measure-in-litres",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-four-operations-with-volume-and-capacity",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+     "key": false,
+     "other_strand": "Addition and Subtraction"
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-capacity-and-volume-in-millilitres",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-compare-capacity-and-volume",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-and-subtract-capacity-and-volume",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-millimetres-and-millilitres",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-estimate-capacity",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-metric-measures",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-convert-metric-measures",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "scales",
+   "name": "Read scales and thermometers",
+   "ladder": [
+    {
+     "grade": "K",
+     "slug": "k-the-number-line-to-100",
+     "key": false,
+     "other_strand": "Counting and Place Value"
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-10s-on-the-number-line-to-100",
+     "key": false,
+     "other_strand": "Counting and Place Value"
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-measure-in-grams",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-measure-in-millilitres",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-temperature",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-number-line-to-1000",
+     "key": false,
+     "other_strand": "Counting and Place Value"
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-use-scales",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-mass-in-grams",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-capacity-and-volume-in-millilitres",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "name": "Tell the time",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-my-day-and-night",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-tell-the-time-to-the-hour",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-tell-the-time-to-the-half-hour",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-o-clock-and-half-past",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-quarter-past-and-quarter-to",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-tell-time-past-the-hour",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-tell-time-to-the-hour",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-tell-the-time-to-5-minutes",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-hours-in-a-day",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-tell-the-time-to-5-minutes",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-tell-the-time-to-the-minute",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-read-time-on-a-digital-clock",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-use-am-and-pm",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-convert-between-analogue-and-digital-times",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-convert-to-the-24-hour-clock",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-convert-from-the-24-hour-clock",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "time-units",
+   "name": "Hours, minutes and seconds",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-talk-about-time",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-hours-minutes-and-seconds",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-hours-in-a-day",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-minutes-in-an-hour",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-days-and-hours",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-minutes-and-seconds",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-units-of-time",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-years-months-weeks-and-days",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-hours-minutes-and-seconds",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-convert-units-of-time",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "calendar",
+   "name": "Days, weeks, months, years",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-order-and-sequence-time",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-before-and-after",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-days-of-the-week",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-months-of-the-year",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-years-months-and-days",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-years-months-weeks-and-days",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-convert-units-of-time",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "duration",
+   "name": "Find how long",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-talk-about-time",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-hours-minutes-and-seconds",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-minutes-in-an-hour",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-hours-and-minutes-use-start-and-end-times",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-hours-and-minutes-use-durations",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-solve-problems-with-time",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-read-and-interpret-timetables",
+     "key": false,
+     "other_strand": "Statistics and Data"
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-calculate-with-timetables",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "money-count",
+   "name": "Count and write money",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-find-9-and-10",
+     "key": false,
+     "other_strand": "Counting and Place Value"
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-coins",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-notes-us-dollars-cents",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-in-coins",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-money-pence-us-dollars-cents",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-money-pounds-notes-and-coins-us-dollars-cents",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-money-notes-and-coins-us-dollars-cents",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-money-pounds-and-pence",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-choose-notes-and-coins",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-make-the-same-amount-us-dollars-cents",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-compare-amounts-of-money",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-make-a-pound",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-pounds-and-pence-us-dollars-cents",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-pounds-tens-ones-and-pence-us-dollars-cents",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-write-money-using-decimals",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-convert-between-pounds-and-pence",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-compare-amounts-of-money",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "money-calc",
+   "name": "Calculate with money",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-find-9-and-10",
+     "key": false,
+     "other_strand": "Counting and Place Value"
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-calculate-with-money",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-find-change-us-dollars-cents",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-two-step-problems-us-dollars-cents",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-money-us-dollars-cents",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-subtract-money-us-dollars-cents",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-find-change-us-dollars-cents",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-estimate-with-money-us-dollars-cents",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-calculate-with-money-us-dollars-cents",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-solve-problems-with-money-us-dollars-cents",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "perimeter",
+   "name": "Find perimeter",
+   "ladder": [
+    {
+     "grade": "G2",
+     "slug": "g2-what-is-perimeter",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-perimeter",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-calculate-perimeter",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-perimeter-on-a-grid",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-perimeter-of-a-rectangle",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-perimeter-of-rectilinear-shapes",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-find-missing-lengths-in-rectilinear-shapes",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-calculate-the-perimeter-of-rectilinear-shapes",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-perimeter-of-regular-polygons",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-perimeter-of-polygons",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-perimeter-of-rectangles",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-perimeter-of-rectilinear-shapes",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-perimeter-of-polygons",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-area-and-perimeter",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "area",
+   "name": "Find area",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compose-shapes",
+     "key": false,
+     "other_strand": "Geometry"
+    },
+    {
+     "grade": "K",
+     "slug": "k-compose-shapes-from-smaller-shapes",
+     "key": false,
+     "other_strand": "Geometry"
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-compose-and-recompose-shapes",
+     "key": false,
+     "other_strand": "Geometry"
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+     "key": false,
+     "other_strand": "Fractions, Decimals and Percentages"
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-use-arrays",
+     "key": false,
+     "other_strand": "Multiplication and Division"
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-what-is-area",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-count-squares",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-make-shapes",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-compare-areas",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-area-as-multiplication",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-distributive-and-additive-area",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-partition-shapes-into-equal-areas",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-area-of-rectangles",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-area-of-compound-shapes",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-estimate-area",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-shapes-same-area",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-area-and-perimeter",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-area-of-a-triangle-counting-squares",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-area-of-a-right-angled-triangle",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-area-of-any-triangle",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-area-of-a-parallelogram",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "volume",
+   "name": "Find volume with cubes",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-explore-capacity",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-measure-capacity",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+     "key": false,
+     "other_strand": "Fractions, Decimals and Percentages"
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-area-as-multiplication",
+     "key": false,
+     "other_strand": "Measurement"
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-cubic-centimetres",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-compare-volume",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-estimate-volume",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-volume-counting-cubes",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-volume-of-a-cuboid",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-volume-of-composite-solids",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "line-plots",
+   "name": "Measurement data, line plots",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sort-objects-to-a-type",
+     "key": false,
+     "other_strand": "Counting and Place Value"
+    },
+    {
+     "grade": "K",
+     "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-make-tally-charts",
+     "key": false,
+     "other_strand": "Statistics and Data"
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-tables",
+     "key": false,
+     "other_strand": "Statistics and Data"
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-record-the-measurement-data-in-a-table",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-show-measurement-data-on-a-line-plot",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-build-a-line-plot-from-inch-measurements",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-line-plots-with-fractions",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-fraction-line-plots",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "measure-problems",
+   "name": "Measurement word problems",
+   "ladder": [
+    {
+     "grade": "G1",
+     "slug": "g1-four-operations-with-mass",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-four-operations-with-volume-and-capacity",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-solve-longer-by-problems-using-bar-models",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-solve-shorter-by-problems-using-bar-models",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-and-subtract-mass",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-and-subtract-capacity-and-volume",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-solve-problems-with-money-us-dollars-cents",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-calculate-with-metric-measures",
+     "key": true
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "slug": "pk-compare-size",
+   "grade": "PK",
+   "skills": [
+    "length-compare"
+   ],
+   "requires": [],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "General big/small language; also feeds mass and capacity."
+  },
+  {
+   "slug": "pk-explore-length",
+   "grade": "PK",
+   "skills": [
+    "length-compare"
+   ],
+   "requires": [
+    "pk-compare-size"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-compare-length",
+   "grade": "PK",
+   "skills": [
+    "length-compare",
+    "length-measure"
+   ],
+   "requires": [
+    "pk-explore-length"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-explore-height",
+   "grade": "PK",
+   "skills": [
+    "length-compare"
+   ],
+   "requires": [
+    "pk-explore-length"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-compare-height",
+   "grade": "PK",
+   "skills": [
+    "length-compare"
+   ],
+   "requires": [
+    "pk-explore-height",
+    "pk-compare-length"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-compare-mass",
+   "grade": "PK",
+   "skills": [
+    "mass"
+   ],
+   "requires": [
+    "pk-compare-size"
+   ],
+   "ladder": [],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "Autumn pass. Near duplicate of pk-compare-mass-spring (the key version)."
+  },
+  {
+   "slug": "pk-compare-mass-spring",
+   "grade": "PK",
+   "skills": [
+    "mass"
+   ],
+   "requires": [
+    "pk-compare-mass"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-find-a-balance",
+   "grade": "PK",
+   "skills": [
+    "mass"
+   ],
+   "requires": [
+    "pk-compare-mass-spring"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high",
+   "note": "First measuring of mass: count cubes that balance."
+  },
+  {
+   "slug": "pk-compare-capacity",
+   "grade": "PK",
+   "skills": [
+    "capacity"
+   ],
+   "requires": [
+    "pk-compare-size"
+   ],
+   "ladder": [],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "Autumn pass. Near duplicate of pk-compare-capacity-spring (the key version)."
+  },
+  {
+   "slug": "pk-explore-capacity",
+   "grade": "PK",
+   "skills": [
+    "capacity",
+    "volume"
+   ],
+   "requires": [
+    "pk-compare-capacity"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Fill and count what fits: the first rung for capacity and for volume."
+  },
+  {
+   "slug": "pk-compare-capacity-spring",
+   "grade": "PK",
+   "skills": [
+    "capacity"
+   ],
+   "requires": [
+    "pk-explore-capacity"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-my-day-and-night",
+   "grade": "PK",
+   "skills": [
+    "clock"
+   ],
+   "requires": [],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "PK anchor for clock, a.m./p.m. and 24-hour ladders."
+  },
+  {
+   "slug": "pk-talk-about-time",
+   "grade": "PK",
+   "skills": [
+    "time-units",
+    "duration"
+   ],
+   "requires": [
+    "pk-my-day-and-night"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Uses a 30-second timer: PK anchor for units of time and duration."
+  },
+  {
+   "slug": "pk-order-and-sequence-time",
+   "grade": "PK",
+   "skills": [
+    "calendar"
+   ],
+   "requires": [
+    "pk-my-day-and-night",
+    "pk-talk-about-time"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-compare-lengths-and-heights",
+   "grade": "K",
+   "skills": [
+    "length-compare"
+   ],
+   "requires": [
+    "pk-compare-length",
+    "pk-compare-height"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "pk-compare-height"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+   "grade": "K",
+   "skills": [
+    "line-plots"
+   ],
+   "requires": [
+    "k-sort-objects",
+    "pk-sort-objects-to-a-type"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Sorting and counting (K.MD.B.3), not length. Sits in unit K.MD.1. See strand_moves."
+  },
+  {
+   "slug": "k-measure-length-using-objects",
+   "grade": "K",
+   "skills": [
+    "length-measure"
+   ],
+   "requires": [
+    "k-compare-lengths-and-heights"
+   ],
+   "ladder": [
+    "pk-compare-length"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar. First unit-counting lesson for length."
+  },
+  {
+   "slug": "k-measure-length-in-centimetres",
+   "grade": "K",
+   "skills": [
+    "length-measure"
+   ],
+   "requires": [
+    "k-measure-length-using-objects",
+    "k-the-number-line-to-20"
+   ],
+   "ladder": [
+    "pk-compare-length"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "First ruler lesson (start at 0). Above K standard; not on the pacing calendar."
+  },
+  {
+   "slug": "k-heavier-and-lighter",
+   "grade": "K",
+   "skills": [
+    "mass"
+   ],
+   "requires": [
+    "pk-compare-mass-spring"
+   ],
+   "ladder": [
+    "pk-compare-mass-spring"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-measure-mass",
+   "grade": "K",
+   "skills": [
+    "mass"
+   ],
+   "requires": [
+    "k-heavier-and-lighter",
+    "pk-find-a-balance"
+   ],
+   "ladder": [
+    "pk-find-a-balance"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-compare-mass",
+   "grade": "K",
+   "skills": [
+    "mass"
+   ],
+   "requires": [
+    "k-measure-mass"
+   ],
+   "ladder": [
+    "pk-compare-mass-spring"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-full-and-empty",
+   "grade": "K",
+   "skills": [
+    "capacity"
+   ],
+   "requires": [
+    "pk-compare-capacity-spring"
+   ],
+   "ladder": [
+    "pk-compare-capacity-spring"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-compare-volume",
+   "grade": "K",
+   "skills": [
+    "capacity"
+   ],
+   "requires": [
+    "k-full-and-empty"
+   ],
+   "ladder": [
+    "pk-compare-capacity-spring"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-measure-capacity",
+   "grade": "K",
+   "skills": [
+    "capacity",
+    "volume"
+   ],
+   "requires": [
+    "k-full-and-empty",
+    "pk-explore-capacity"
+   ],
+   "ladder": [
+    "pk-explore-capacity"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-compare-capacity",
+   "grade": "K",
+   "skills": [
+    "capacity"
+   ],
+   "requires": [
+    "k-measure-capacity"
+   ],
+   "ladder": [
+    "pk-compare-capacity-spring"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-before-and-after",
+   "grade": "K",
+   "skills": [
+    "calendar"
+   ],
+   "requires": [
+    "pk-order-and-sequence-time"
+   ],
+   "ladder": [
+    "pk-order-and-sequence-time"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-days-of-the-week",
+   "grade": "K",
+   "skills": [
+    "calendar"
+   ],
+   "requires": [
+    "k-before-and-after"
+   ],
+   "ladder": [
+    "pk-order-and-sequence-time"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-months-of-the-year",
+   "grade": "K",
+   "skills": [
+    "calendar"
+   ],
+   "requires": [
+    "k-days-of-the-week"
+   ],
+   "ladder": [
+    "pk-order-and-sequence-time"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-hours-minutes-and-seconds",
+   "grade": "K",
+   "skills": [
+    "time-units",
+    "duration"
+   ],
+   "requires": [
+    "pk-talk-about-time"
+   ],
+   "ladder": [
+    "pk-talk-about-time"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar. Only K rung for units of time."
+  },
+  {
+   "slug": "k-tell-the-time-to-the-hour",
+   "grade": "K",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "k-the-number-line-to-20",
+    "k-hours-minutes-and-seconds"
+   ],
+   "ladder": [
+    "pk-my-day-and-night"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar, but it is the only o'clock-only lesson."
+  },
+  {
+   "slug": "k-tell-the-time-to-the-half-hour",
+   "grade": "K",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "k-tell-the-time-to-the-hour",
+    "k-recognise-a-half-of-an-object-or-a-shape"
+   ],
+   "ladder": [
+    "pk-my-day-and-night"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "k-recognise-coins",
+   "grade": "K",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "k-count-from-20-to-50"
+   ],
+   "ladder": [
+    "pk-find-9-and-10"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Money starts here. PK has no money lesson: the PK rung is counting objects."
+  },
+  {
+   "slug": "k-recognise-notes-us-dollars-cents",
+   "grade": "K",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "k-recognise-coins",
+    "k-compare-numbers-to-20"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Slug says US dollars; the lesson uses QR riyal notes."
+  },
+  {
+   "slug": "k-count-in-coins",
+   "grade": "K",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "k-recognise-coins",
+    "k-count-in-5s",
+    "k-count-in-10s"
+   ],
+   "ladder": [
+    "pk-find-9-and-10"
+   ],
+   "tag": "key",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g1-measure-in-centimetres",
+   "grade": "G1",
+   "skills": [
+    "length-measure"
+   ],
+   "requires": [
+    "k-measure-length-using-objects",
+    "k-compare-lengths-and-heights"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Slug says centimetres; the lesson is \"Measure length with cubes\" (1.MD.A.2)."
+  },
+  {
+   "slug": "g1-measure-in-metres",
+   "grade": "G1",
+   "skills": [
+    "length-measure"
+   ],
+   "requires": [
+    "g1-measure-in-centimetres",
+    "k-measure-length-in-centimetres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "k-measure-length-in-centimetres"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "First standard-unit lesson in G1; not on the pacing calendar."
+  },
+  {
+   "slug": "g1-compare-lengths-and-heights",
+   "grade": "G1",
+   "skills": [
+    "length-compare"
+   ],
+   "requires": [
+    "g1-measure-in-centimetres",
+    "k-compare-lengths-and-heights"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-compare-lengths-and-heights"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-order-lengths-and-heights",
+   "grade": "G1",
+   "skills": [
+    "length-compare"
+   ],
+   "requires": [
+    "g1-compare-lengths-and-heights"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-compare-lengths-and-heights"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-four-operations-with-lengths-and-heights",
+   "grade": "G1",
+   "skills": [
+    "length-calc"
+   ],
+   "requires": [
+    "g1-compare-lengths-and-heights",
+    "g1-add-two-2-digit-numbers-not-across-a-10"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Above G1 standard (2.MD.B.5). Bridge to g2-add-lengths."
+  },
+  {
+   "slug": "g1-compare-mass",
+   "grade": "G1",
+   "skills": [
+    "mass"
+   ],
+   "requires": [
+    "k-heavier-and-lighter",
+    "k-measure-mass"
+   ],
+   "ladder": [
+    "pk-compare-mass-spring",
+    "k-heavier-and-lighter"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-measure-in-grams",
+   "grade": "G1",
+   "skills": [
+    "mass",
+    "scales"
+   ],
+   "requires": [
+    "g1-compare-mass",
+    "k-measure-mass",
+    "g1-10s-on-the-number-line-to-100"
+   ],
+   "ladder": [
+    "pk-find-a-balance",
+    "k-measure-mass"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar. First standard unit of mass and first scale reading."
+  },
+  {
+   "slug": "g1-measure-in-kilograms",
+   "grade": "G1",
+   "skills": [
+    "mass"
+   ],
+   "requires": [
+    "g1-measure-in-grams"
+   ],
+   "ladder": [
+    "pk-find-a-balance",
+    "k-measure-mass"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g1-four-operations-with-mass",
+   "grade": "G1",
+   "skills": [
+    "mass",
+    "measure-problems"
+   ],
+   "requires": [
+    "g1-measure-in-grams",
+    "g1-measure-in-kilograms",
+    "g1-add-two-2-digit-numbers-not-across-a-10"
+   ],
+   "ladder": [
+    "pk-find-a-balance",
+    "k-measure-mass"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "3.MD.A.2 content at G1."
+  },
+  {
+   "slug": "g1-compare-volume-and-capacity",
+   "grade": "G1",
+   "skills": [
+    "capacity"
+   ],
+   "requires": [
+    "k-compare-capacity",
+    "k-compare-volume"
+   ],
+   "ladder": [
+    "pk-compare-capacity-spring",
+    "k-compare-capacity"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-measure-in-millilitres",
+   "grade": "G1",
+   "skills": [
+    "capacity",
+    "scales"
+   ],
+   "requires": [
+    "g1-compare-volume-and-capacity",
+    "k-measure-capacity",
+    "g1-10s-on-the-number-line-to-100"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar. First standard unit of capacity."
+  },
+  {
+   "slug": "g1-measure-in-litres",
+   "grade": "G1",
+   "skills": [
+    "capacity"
+   ],
+   "requires": [
+    "g1-measure-in-millilitres"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g1-four-operations-with-volume-and-capacity",
+   "grade": "G1",
+   "skills": [
+    "capacity",
+    "measure-problems"
+   ],
+   "requires": [
+    "g1-measure-in-millilitres",
+    "g1-measure-in-litres"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "3.MD.A.2 content at G1."
+  },
+  {
+   "slug": "g1-temperature",
+   "grade": "G1",
+   "skills": [
+    "scales"
+   ],
+   "requires": [
+    "g1-count-in-2s-5s-and-10s",
+    "g1-10s-on-the-number-line-to-100"
+   ],
+   "ladder": [
+    "pk-verbal-counting-beyond-20",
+    "k-the-number-line-to-50"
+   ],
+   "tag": "support",
+   "confidence": "low",
+   "note": "Reading a thermometer is reading a number line in 5s. No later temperature lesson. PK rung is weak."
+  },
+  {
+   "slug": "g1-o-clock-and-half-past",
+   "grade": "G1",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "k-tell-the-time-to-the-hour",
+    "k-tell-the-time-to-the-half-hour",
+    "g1-recognise-a-half"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-quarter-past-and-quarter-to",
+   "grade": "G1",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "g1-o-clock-and-half-past",
+    "g1-recognise-a-quarter"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-tell-time-past-the-hour",
+   "grade": "G1",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "g1-quarter-past-and-quarter-to",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-tell-time-to-the-hour",
+   "grade": "G1",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "g1-tell-time-past-the-hour"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Title misleads: the lesson is \"minutes TO the next hour\"."
+  },
+  {
+   "slug": "g1-tell-the-time-to-5-minutes",
+   "grade": "G1",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "g1-tell-time-to-the-hour",
+    "g1-tell-time-past-the-hour"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Near duplicate of g2-tell-the-time-to-5-minutes (same step one grade up, on the calendar). Kept as support, not variant, because it is in a different grade."
+  },
+  {
+   "slug": "g1-hours-in-a-day",
+   "grade": "G1",
+   "skills": [
+    "time-units",
+    "clock"
+   ],
+   "requires": [
+    "g1-o-clock-and-half-past"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-minutes-in-an-hour",
+   "grade": "G1",
+   "skills": [
+    "time-units",
+    "duration"
+   ],
+   "requires": [
+    "g1-o-clock-and-half-past",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-talk-about-time",
+    "k-hours-minutes-and-seconds"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-count-money-pence-us-dollars-cents",
+   "grade": "G1",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "k-count-in-coins",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Counts dirham coins. Slug carries both UK and US words."
+  },
+  {
+   "slug": "g1-count-money-pounds-notes-and-coins-us-dollars-cents",
+   "grade": "G1",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g1-count-money-pence-us-dollars-cents",
+    "k-recognise-notes-us-dollars-cents"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Counts riyal notes only (whole riyals)."
+  },
+  {
+   "slug": "g1-count-money-notes-and-coins-us-dollars-cents",
+   "grade": "G1",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g1-count-money-pounds-notes-and-coins-us-dollars-cents",
+    "g1-count-money-pence-us-dollars-cents"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins"
+   ],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "US-version twin of g1-count-money-pounds-notes-and-coins-us-dollars-cents (both are WRM Step 2). Uses 100 dh = QR 1 before g1-make-a-pound teaches it."
+  },
+  {
+   "slug": "g1-count-money-pounds-and-pence",
+   "grade": "G1",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g1-count-money-pence-us-dollars-cents",
+    "g1-count-money-pounds-notes-and-coins-us-dollars-cents"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins"
+   ],
+   "tag": "key",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g1-choose-notes-and-coins",
+   "grade": "G1",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g1-count-money-pounds-and-pence"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g1-make-the-same-amount-us-dollars-cents",
+   "grade": "G1",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g1-choose-notes-and-coins"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g1-compare-amounts-of-money",
+   "grade": "G1",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g1-count-money-pounds-and-pence",
+    "g1-compare-numbers"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-recognise-notes-us-dollars-cents"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g1-calculate-with-money",
+   "grade": "G1",
+   "skills": [
+    "money-calc"
+   ],
+   "requires": [
+    "g1-count-money-pounds-and-pence",
+    "g1-add-two-2-digit-numbers-not-across-a-10"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins"
+   ],
+   "tag": "key",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g1-make-a-pound",
+   "grade": "G1",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g1-count-money-pence-us-dollars-cents",
+    "g1-bonds-to-100-tens"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "100 dirhams = QR 1. Every later convert and change lesson needs it."
+  },
+  {
+   "slug": "g1-find-change-us-dollars-cents",
+   "grade": "G1",
+   "skills": [
+    "money-calc"
+   ],
+   "requires": [
+    "g1-make-a-pound",
+    "g1-calculate-with-money"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g1-two-step-problems-us-dollars-cents",
+   "grade": "G1",
+   "skills": [
+    "money-calc"
+   ],
+   "requires": [
+    "g1-find-change-us-dollars-cents",
+    "g1-calculate-with-money"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+   "grade": "G2",
+   "skills": [
+    "length-calc"
+   ],
+   "requires": [
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "g1-add-two-2-digit-numbers-not-across-a-10"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-subtraction-on-a-number-line",
+    "g1-10s-and-1s-on-the-number-line-to-100"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Number work, not measurement. See strand_moves."
+  },
+  {
+   "slug": "g2-measure-in-metres-and-centimetres",
+   "grade": "G2",
+   "skills": [
+    "length-measure"
+   ],
+   "requires": [
+    "g1-measure-in-centimetres",
+    "g1-measure-in-metres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g1-measure-in-metres"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-measure-in-millimetres",
+   "grade": "G2",
+   "skills": [
+    "length-measure"
+   ],
+   "requires": [
+    "g2-measure-in-metres-and-centimetres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g1-measure-in-metres"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-measure-in-centimetres-and-millimetres",
+   "grade": "G2",
+   "skills": [
+    "length-measure"
+   ],
+   "requires": [
+    "g2-measure-in-millimetres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g1-measure-in-metres"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-metres-centimetres-and-millimetres",
+   "grade": "G2",
+   "skills": [
+    "length-measure",
+    "length-compare"
+   ],
+   "requires": [
+    "g2-measure-in-centimetres-and-millimetres",
+    "g2-measure-in-metres-and-centimetres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g1-measure-in-metres"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-equivalent-lengths-metres-and-centimetres",
+   "grade": "G2",
+   "skills": [
+    "length-convert"
+   ],
+   "requires": [
+    "g2-measure-in-metres-and-centimetres",
+    "g2-hundreds"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-in-centimetres",
+    "g1-measure-in-metres"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar, but g2-compare-lengths and g2-add-lengths say \"convert first\"."
+  },
+  {
+   "slug": "g2-equivalent-lengths-centimetres-and-millimetres",
+   "grade": "G2",
+   "skills": [
+    "length-convert"
+   ],
+   "requires": [
+    "g2-measure-in-centimetres-and-millimetres",
+    "g2-equivalent-lengths-metres-and-centimetres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-in-centimetres",
+    "g1-measure-in-metres"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-compare-lengths",
+   "grade": "G2",
+   "skills": [
+    "length-compare"
+   ],
+   "requires": [
+    "g2-equivalent-lengths-metres-and-centimetres",
+    "g2-metres-centimetres-and-millimetres",
+    "g1-compare-lengths-and-heights"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-compare-lengths-and-heights",
+    "g1-compare-lengths-and-heights"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-add-lengths",
+   "grade": "G2",
+   "skills": [
+    "length-calc"
+   ],
+   "requires": [
+    "g2-measure-in-metres-and-centimetres",
+    "g2-equivalent-lengths-metres-and-centimetres",
+    "g2-add-two-numbers-across-a-10"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-four-operations-with-lengths-and-heights"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-subtract-lengths",
+   "grade": "G2",
+   "skills": [
+    "length-calc"
+   ],
+   "requires": [
+    "g2-add-lengths",
+    "g2-compare-lengths"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-four-operations-with-lengths-and-heights"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-what-is-perimeter",
+   "grade": "G2",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g2-add-lengths",
+    "g1-count-sides-on-2d-shapes"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar. The only G2 rung for perimeter."
+  },
+  {
+   "slug": "g2-measure-perimeter",
+   "grade": "G2",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g2-what-is-perimeter",
+    "g2-measure-in-metres-and-centimetres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-calculate-perimeter",
+   "grade": "G2",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g2-measure-perimeter",
+    "g2-add-lengths"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-measure-and-estimate-in-inches-and-feet",
+   "grade": "G2",
+   "skills": [
+    "customary",
+    "length-measure"
+   ],
+   "requires": [
+    "g2-measure-in-metres-and-centimetres",
+    "g1-measure-in-centimetres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+   "grade": "G2",
+   "skills": [
+    "customary"
+   ],
+   "requires": [
+    "g2-measure-and-estimate-in-inches-and-feet",
+    "g2-measure-in-metres-and-centimetres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "2.MD.A.2: smaller unit, bigger number. Early root of conversion."
+  },
+  {
+   "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+   "grade": "G2",
+   "skills": [
+    "line-plots",
+    "length-measure"
+   ],
+   "requires": [
+    "g2-measure-and-estimate-in-inches-and-feet",
+    "g2-measure-in-metres-and-centimetres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-record-the-measurement-data-in-a-table",
+   "grade": "G2",
+   "skills": [
+    "line-plots"
+   ],
+   "requires": [
+    "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+    "g1-tables"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-tables"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-show-measurement-data-on-a-line-plot",
+   "grade": "G2",
+   "skills": [
+    "line-plots"
+   ],
+   "requires": [
+    "g2-record-the-measurement-data-in-a-table",
+    "g2-number-line-to-100"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-make-tally-charts"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-solve-longer-by-problems-using-bar-models",
+   "grade": "G2",
+   "skills": [
+    "length-calc",
+    "measure-problems"
+   ],
+   "requires": [
+    "g2-compare-lengths",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-compare-lengths-and-heights",
+    "g1-compare-lengths-and-heights"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-solve-shorter-by-problems-using-bar-models",
+   "grade": "G2",
+   "skills": [
+    "length-calc",
+    "measure-problems"
+   ],
+   "requires": [
+    "g2-solve-longer-by-problems-using-bar-models"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-compare-lengths-and-heights",
+    "g1-compare-lengths-and-heights"
+   ],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "Twin of g2-solve-longer-by-problems-using-bar-models (same rule, \"shorter\" wording)."
+  },
+  {
+   "slug": "g2-use-scales",
+   "grade": "G2",
+   "skills": [
+    "scales"
+   ],
+   "requires": [
+    "g2-number-line-to-100",
+    "g2-number-line-to-1000"
+   ],
+   "ladder": [
+    "pk-verbal-counting-beyond-20",
+    "k-the-number-line-to-100",
+    "g1-10s-on-the-number-line-to-100"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar. Every G2 mass and capacity lesson needs it."
+  },
+  {
+   "slug": "g2-measure-mass-in-grams",
+   "grade": "G2",
+   "skills": [
+    "mass",
+    "scales"
+   ],
+   "requires": [
+    "g2-use-scales",
+    "g1-measure-in-grams"
+   ],
+   "ladder": [
+    "pk-find-a-balance",
+    "k-measure-mass",
+    "g1-measure-in-grams"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-measure-mass-in-kilograms-and-grams",
+   "grade": "G2",
+   "skills": [
+    "mass"
+   ],
+   "requires": [
+    "g2-measure-mass-in-grams",
+    "g2-equivalent-masses-kilograms-and-grams",
+    "g1-measure-in-kilograms"
+   ],
+   "ladder": [
+    "pk-find-a-balance",
+    "k-measure-mass",
+    "g1-measure-in-grams"
+   ],
+   "tag": "key",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-compare-mass",
+   "grade": "G2",
+   "skills": [
+    "mass"
+   ],
+   "requires": [
+    "g2-measure-mass-in-kilograms-and-grams",
+    "g2-compare-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-compare-mass-spring",
+    "k-heavier-and-lighter",
+    "g1-compare-mass"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-add-and-subtract-mass",
+   "grade": "G2",
+   "skills": [
+    "mass",
+    "measure-problems"
+   ],
+   "requires": [
+    "g2-measure-mass-in-kilograms-and-grams",
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "ladder": [
+    "pk-find-a-balance",
+    "k-measure-mass",
+    "g1-four-operations-with-mass"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Carries 3.MD.A.2 (G3 standard). See gap-g3-mass-volume-problems."
+  },
+  {
+   "slug": "g2-measure-capacity-and-volume-in-millilitres",
+   "grade": "G2",
+   "skills": [
+    "capacity",
+    "scales"
+   ],
+   "requires": [
+    "g2-use-scales",
+    "g1-measure-in-millilitres"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-measure-in-millilitres"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+   "grade": "G2",
+   "skills": [
+    "capacity"
+   ],
+   "requires": [
+    "g2-measure-capacity-and-volume-in-millilitres",
+    "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+    "g1-measure-in-litres"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-measure-in-millilitres"
+   ],
+   "tag": "key",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-compare-capacity-and-volume",
+   "grade": "G2",
+   "skills": [
+    "capacity"
+   ],
+   "requires": [
+    "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+    "g2-compare-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-compare-capacity-spring",
+    "k-compare-capacity",
+    "g1-compare-volume-and-capacity"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-add-and-subtract-capacity-and-volume",
+   "grade": "G2",
+   "skills": [
+    "capacity",
+    "measure-problems"
+   ],
+   "requires": [
+    "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-four-operations-with-volume-and-capacity"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Carries 3.MD.A.2 (G3 standard). See gap-g3-mass-volume-problems."
+  },
+  {
+   "slug": "g2-pounds-and-pence-us-dollars-cents",
+   "grade": "G2",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g1-count-money-pounds-and-pence",
+    "g1-make-a-pound"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins",
+    "g1-count-money-pounds-and-pence"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+   "grade": "G2",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g2-pounds-and-pence-us-dollars-cents",
+    "g2-hundreds"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins",
+    "g1-make-a-pound"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-add-money-us-dollars-cents",
+   "grade": "G2",
+   "skills": [
+    "money-calc"
+   ],
+   "requires": [
+    "g2-convert-pounds-and-pence-us-dollars-cents",
+    "g2-add-two-numbers-across-a-10"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins",
+    "g1-calculate-with-money"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-subtract-money-us-dollars-cents",
+   "grade": "G2",
+   "skills": [
+    "money-calc"
+   ],
+   "requires": [
+    "g2-add-money-us-dollars-cents",
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins",
+    "g1-calculate-with-money"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-find-change-us-dollars-cents",
+   "grade": "G2",
+   "skills": [
+    "money-calc"
+   ],
+   "requires": [
+    "g2-subtract-money-us-dollars-cents",
+    "g2-complements-to-100"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins",
+    "g1-find-change-us-dollars-cents"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-tell-the-time-to-5-minutes",
+   "grade": "G2",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "g1-quarter-past-and-quarter-to",
+    "g1-minutes-in-an-hour",
+    "g1-o-clock-and-half-past"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour",
+    "g1-o-clock-and-half-past",
+    "g1-quarter-past-and-quarter-to"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-tell-the-time-to-the-minute",
+   "grade": "G2",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "g2-tell-the-time-to-5-minutes"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour",
+    "g1-o-clock-and-half-past",
+    "g1-quarter-past-and-quarter-to"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar. Needed for G3 analogue-digital and for elapsed time."
+  },
+  {
+   "slug": "g2-read-time-on-a-digital-clock",
+   "grade": "G2",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "g2-tell-the-time-to-5-minutes"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour",
+    "g1-o-clock-and-half-past",
+    "g1-quarter-past-and-quarter-to"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-use-am-and-pm",
+   "grade": "G2",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "g2-read-time-on-a-digital-clock",
+    "g1-hours-in-a-day"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour",
+    "g1-hours-in-a-day"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-years-months-and-days",
+   "grade": "G2",
+   "skills": [
+    "calendar"
+   ],
+   "requires": [
+    "k-months-of-the-year",
+    "k-days-of-the-week"
+   ],
+   "ladder": [
+    "pk-order-and-sequence-time",
+    "k-days-of-the-week",
+    "g1-hours-in-a-day"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "G1 has no calendar lesson; the G1 rung is g1-hours-in-a-day (the day as a unit)."
+  },
+  {
+   "slug": "g2-days-and-hours",
+   "grade": "G2",
+   "skills": [
+    "time-units"
+   ],
+   "requires": [
+    "g1-hours-in-a-day",
+    "g2-years-months-and-days"
+   ],
+   "ladder": [
+    "pk-talk-about-time",
+    "k-hours-minutes-and-seconds",
+    "g1-hours-in-a-day"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-hours-and-minutes-use-start-and-end-times",
+   "grade": "G2",
+   "skills": [
+    "duration"
+   ],
+   "requires": [
+    "g2-tell-the-time-to-the-minute",
+    "g2-read-time-on-a-digital-clock",
+    "g1-minutes-in-an-hour"
+   ],
+   "ladder": [
+    "pk-talk-about-time",
+    "k-hours-minutes-and-seconds",
+    "g1-minutes-in-an-hour"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar. Carries 3.MD.A.1 (elapsed time). See gap-g3-elapsed-time."
+  },
+  {
+   "slug": "g2-hours-and-minutes-use-durations",
+   "grade": "G2",
+   "skills": [
+    "duration"
+   ],
+   "requires": [
+    "g2-hours-and-minutes-use-start-and-end-times"
+   ],
+   "ladder": [
+    "pk-talk-about-time",
+    "k-hours-minutes-and-seconds",
+    "g1-minutes-in-an-hour"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-minutes-and-seconds",
+   "grade": "G2",
+   "skills": [
+    "time-units"
+   ],
+   "requires": [
+    "g1-minutes-in-an-hour",
+    "k-hours-minutes-and-seconds"
+   ],
+   "ladder": [
+    "pk-talk-about-time",
+    "k-hours-minutes-and-seconds",
+    "g1-minutes-in-an-hour"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-units-of-time",
+   "grade": "G2",
+   "skills": [
+    "time-units"
+   ],
+   "requires": [
+    "g2-minutes-and-seconds",
+    "g2-days-and-hours"
+   ],
+   "ladder": [
+    "pk-talk-about-time",
+    "k-hours-minutes-and-seconds",
+    "g1-minutes-in-an-hour"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-solve-problems-with-time",
+   "grade": "G2",
+   "skills": [
+    "duration"
+   ],
+   "requires": [
+    "g2-hours-and-minutes-use-durations",
+    "g2-hours-and-minutes-use-start-and-end-times"
+   ],
+   "ladder": [
+    "pk-talk-about-time",
+    "k-hours-minutes-and-seconds",
+    "g1-minutes-in-an-hour"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g3-what-is-area",
+   "grade": "G3",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "PK to G1 rungs are shape-composing lessons (covering a region): medium confidence."
+  },
+  {
+   "slug": "g3-count-squares",
+   "grade": "G3",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g3-what-is-area"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Same \"I can\" as g3-what-is-area."
+  },
+  {
+   "slug": "g3-make-shapes",
+   "grade": "G3",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g3-count-squares"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-compare-areas",
+   "grade": "G3",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g3-count-squares"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-area-as-multiplication",
+   "grade": "G3",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g3-count-squares",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g2-use-arrays"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g2-use-arrays"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-distributive-and-additive-area",
+   "grade": "G3",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g3-area-as-multiplication"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g2-use-arrays"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-partition-shapes-into-equal-areas",
+   "grade": "G3",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g3-what-is-area",
+    "g2-understand-the-whole"
+   ],
+   "ladder": [
+    "pk-decompose-shapes",
+    "k-find-a-quarter-of-an-object-or-a-shape",
+    "g1-recognise-a-quarter",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Fractions of a shape (3.G.A.2). See strand_moves."
+  },
+  {
+   "slug": "g3-measure-in-kilometres-and-metres",
+   "grade": "G3",
+   "skills": [
+    "length-measure"
+   ],
+   "requires": [
+    "g2-measure-in-metres-and-centimetres",
+    "g2-metres-centimetres-and-millimetres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g1-measure-in-metres",
+    "g2-measure-in-metres-and-centimetres"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar."
+  },
+  {
+   "slug": "g3-equivalent-lengths-kilometres-and-metres",
+   "grade": "G3",
+   "skills": [
+    "length-convert"
+   ],
+   "requires": [
+    "g3-measure-in-kilometres-and-metres",
+    "g2-equivalent-lengths-metres-and-centimetres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-in-centimetres",
+    "g1-measure-in-metres",
+    "g2-equivalent-lengths-metres-and-centimetres"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar. The only G3 conversion rung: G4 converting rests on it."
+  },
+  {
+   "slug": "g3-perimeter-on-a-grid",
+   "grade": "G3",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g2-what-is-perimeter",
+    "g2-add-lengths"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-what-is-perimeter"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-perimeter-of-a-rectangle",
+   "grade": "G3",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g3-perimeter-on-a-grid",
+    "g2-calculate-perimeter"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-what-is-perimeter"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-perimeter-of-rectilinear-shapes",
+   "grade": "G3",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g3-perimeter-of-a-rectangle"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-what-is-perimeter"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-find-missing-lengths-in-rectilinear-shapes",
+   "grade": "G3",
+   "skills": [
+    "perimeter",
+    "length-calc"
+   ],
+   "requires": [
+    "g3-perimeter-of-rectilinear-shapes",
+    "g2-subtract-lengths"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-what-is-perimeter",
+    "g2-subtract-lengths"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-calculate-the-perimeter-of-rectilinear-shapes",
+   "grade": "G3",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g3-find-missing-lengths-in-rectilinear-shapes",
+    "g3-perimeter-of-rectilinear-shapes"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-what-is-perimeter"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-perimeter-of-regular-polygons",
+   "grade": "G3",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g3-perimeter-of-a-rectangle",
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-what-is-perimeter"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-perimeter-of-polygons",
+   "grade": "G3",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g3-perimeter-of-regular-polygons",
+    "g3-perimeter-of-rectilinear-shapes"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-what-is-perimeter"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+   "grade": "G3",
+   "skills": [
+    "mass",
+    "capacity",
+    "scales"
+   ],
+   "requires": [
+    "g2-measure-mass-in-kilograms-and-grams",
+    "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+    "g2-use-scales"
+   ],
+   "ladder": [
+    "pk-find-a-balance",
+    "pk-explore-capacity",
+    "k-measure-mass",
+    "k-measure-capacity",
+    "g1-measure-in-grams",
+    "g1-measure-in-millilitres",
+    "g2-measure-mass-in-kilograms-and-grams",
+    "g2-measure-capacity-and-volume-in-litres-and-millilitres"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Two measures in one lesson, so two rungs per grade. Sits in the Length and Perimeter unit."
+  },
+  {
+   "slug": "g3-measure-to-the-half-and-quarter-inch",
+   "grade": "G3",
+   "skills": [
+    "customary",
+    "length-measure"
+   ],
+   "requires": [
+    "g2-measure-and-estimate-in-inches-and-feet",
+    "g3-fractions-on-a-number-line"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-measure-and-estimate-in-inches-and-feet"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-build-a-line-plot-from-inch-measurements",
+   "grade": "G3",
+   "skills": [
+    "line-plots"
+   ],
+   "requires": [
+    "g3-measure-to-the-half-and-quarter-inch",
+    "g2-show-measurement-data-on-a-line-plot"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-make-tally-charts",
+    "g2-show-measurement-data-on-a-line-plot"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-pounds-tens-ones-and-pence-us-dollars-cents",
+   "grade": "G3",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g2-pounds-and-pence-us-dollars-cents",
+    "g2-convert-pounds-and-pence-us-dollars-cents"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins",
+    "g1-count-money-pounds-and-pence",
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "UK-style twin of g3-write-money-using-decimals (both are WRM Step 1): writes \"QR 4 and 54 dh\", no decimal point. Also repeats g2-pounds-and-pence-us-dollars-cents. Title still says pounds/pence and \"(US: dollars & cents)\"."
+  },
+  {
+   "slug": "g3-write-money-using-decimals",
+   "grade": "G3",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g2-convert-pounds-and-pence-us-dollars-cents",
+    "g3-hundredths-as-decimals"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins",
+    "g1-count-money-pounds-and-pence",
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Needs hundredths as decimals, which is not on the G3 pacing calendar."
+  },
+  {
+   "slug": "g3-convert-between-pounds-and-pence",
+   "grade": "G3",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g2-convert-pounds-and-pence-us-dollars-cents"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins",
+    "g1-make-a-pound",
+    "g2-convert-pounds-and-pence-us-dollars-cents"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Title still says pounds and pence; content is riyals and dirhams. Repeats g2-convert-pounds-and-pence-us-dollars-cents with bigger numbers."
+  },
+  {
+   "slug": "g3-compare-amounts-of-money",
+   "grade": "G3",
+   "skills": [
+    "money-count"
+   ],
+   "requires": [
+    "g3-convert-between-pounds-and-pence",
+    "g1-compare-amounts-of-money"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-recognise-notes-us-dollars-cents",
+    "g1-compare-amounts-of-money",
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-estimate-with-money-us-dollars-cents",
+   "grade": "G3",
+   "skills": [
+    "money-calc"
+   ],
+   "requires": [
+    "g3-convert-between-pounds-and-pence",
+    "g3-round-to-the-nearest-10"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins",
+    "g1-calculate-with-money",
+    "g2-add-money-us-dollars-cents"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-calculate-with-money-us-dollars-cents",
+   "grade": "G3",
+   "skills": [
+    "money-calc"
+   ],
+   "requires": [
+    "g2-add-money-us-dollars-cents",
+    "g2-subtract-money-us-dollars-cents",
+    "g3-convert-between-pounds-and-pence"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins",
+    "g1-calculate-with-money",
+    "g2-add-money-us-dollars-cents"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-solve-problems-with-money-us-dollars-cents",
+   "grade": "G3",
+   "skills": [
+    "money-calc",
+    "measure-problems"
+   ],
+   "requires": [
+    "g3-calculate-with-money-us-dollars-cents",
+    "g2-find-change-us-dollars-cents"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-in-coins",
+    "g1-calculate-with-money",
+    "g2-add-money-us-dollars-cents"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-years-months-weeks-and-days",
+   "grade": "G3",
+   "skills": [
+    "calendar",
+    "time-units"
+   ],
+   "requires": [
+    "g2-years-months-and-days",
+    "g3-multiply-and-divide-by-7"
+   ],
+   "ladder": [
+    "pk-order-and-sequence-time",
+    "k-days-of-the-week",
+    "g1-hours-in-a-day",
+    "g2-years-months-and-days"
+   ],
+   "tag": "key",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g3-hours-minutes-and-seconds",
+   "grade": "G3",
+   "skills": [
+    "time-units"
+   ],
+   "requires": [
+    "g2-minutes-and-seconds",
+    "g2-days-and-hours"
+   ],
+   "ladder": [
+    "pk-talk-about-time",
+    "k-hours-minutes-and-seconds",
+    "g1-minutes-in-an-hour",
+    "g2-minutes-and-seconds"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-convert-between-analogue-and-digital-times",
+   "grade": "G3",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "g2-read-time-on-a-digital-clock",
+    "g2-tell-the-time-to-the-minute",
+    "g2-use-am-and-pm"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour",
+    "g1-o-clock-and-half-past",
+    "g1-quarter-past-and-quarter-to",
+    "g2-tell-the-time-to-5-minutes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-convert-to-the-24-hour-clock",
+   "grade": "G3",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "g3-convert-between-analogue-and-digital-times",
+    "g2-use-am-and-pm"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour",
+    "g1-hours-in-a-day",
+    "g2-use-am-and-pm"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-convert-from-the-24-hour-clock",
+   "grade": "G3",
+   "skills": [
+    "clock"
+   ],
+   "requires": [
+    "g3-convert-to-the-24-hour-clock"
+   ],
+   "ladder": [
+    "pk-my-day-and-night",
+    "k-tell-the-time-to-the-hour",
+    "g1-hours-in-a-day",
+    "g2-use-am-and-pm"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-perimeter-of-rectangles",
+   "grade": "G4",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g3-perimeter-of-a-rectangle"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-what-is-perimeter",
+    "g3-perimeter-of-a-rectangle"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-perimeter-of-rectilinear-shapes",
+   "grade": "G4",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g4-perimeter-of-rectangles",
+    "g3-find-missing-lengths-in-rectilinear-shapes"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-what-is-perimeter",
+    "g3-perimeter-of-rectilinear-shapes"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-perimeter-of-polygons",
+   "grade": "G4",
+   "skills": [
+    "perimeter"
+   ],
+   "requires": [
+    "g4-perimeter-of-rectilinear-shapes",
+    "g3-perimeter-of-regular-polygons"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-what-is-perimeter",
+    "g3-perimeter-of-polygons"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-area-of-rectangles",
+   "grade": "G4",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g3-area-as-multiplication"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g2-use-arrays",
+    "g3-area-as-multiplication"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-area-of-compound-shapes",
+   "grade": "G4",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g4-area-of-rectangles",
+    "g3-distributive-and-additive-area"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-distributive-and-additive-area"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-estimate-area",
+   "grade": "G4",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g3-count-squares",
+    "g3-compare-areas"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-count-squares"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-kilograms-and-kilometres",
+   "grade": "G4",
+   "skills": [
+    "mass",
+    "length-convert"
+   ],
+   "requires": [
+    "g4-multiply-by-10-100-and-1000",
+    "g3-equivalent-lengths-kilometres-and-metres",
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "ladder": [
+    "pk-find-a-balance",
+    "k-measure-mass",
+    "g1-measure-in-kilograms",
+    "g2-equivalent-masses-kilograms-and-grams",
+    "g3-equivalent-lengths-kilometres-and-metres",
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Two measures (kg and km), so two G3 rungs. Lower rungs follow mass."
+  },
+  {
+   "slug": "g4-millimetres-and-millilitres",
+   "grade": "G4",
+   "skills": [
+    "capacity",
+    "length-convert"
+   ],
+   "requires": [
+    "g4-kilograms-and-kilometres",
+    "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+    "g2-measure-in-millimetres"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-measure-in-litres",
+    "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+    "g2-measure-in-millimetres",
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Two measures (mm and mL), so two G2 rungs. Lower rungs follow capacity."
+  },
+  {
+   "slug": "g4-convert-units-of-length",
+   "grade": "G4",
+   "skills": [
+    "length-convert"
+   ],
+   "requires": [
+    "g4-kilograms-and-kilometres",
+    "g4-millimetres-and-millilitres",
+    "g4-divide-by-10-100-and-1000"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-in-centimetres",
+    "g1-measure-in-metres",
+    "g2-equivalent-lengths-metres-and-centimetres",
+    "g3-equivalent-lengths-kilometres-and-metres"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-convert-between-metric-and-imperial-units",
+   "grade": "G4",
+   "skills": [
+    "customary"
+   ],
+   "requires": [
+    "g4-convert-units-of-length",
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-compare-units-inches-feet-yards-and-centimetres",
+    "g3-measure-to-the-half-and-quarter-inch"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Cross-system conversion is beyond 4.MD.A.1; leads only to g5-miles-and-kilometres."
+  },
+  {
+   "slug": "g4-convert-units-of-time",
+   "grade": "G4",
+   "skills": [
+    "time-units",
+    "calendar"
+   ],
+   "requires": [
+    "g3-hours-minutes-and-seconds",
+    "g3-years-months-weeks-and-days"
+   ],
+   "ladder": [
+    "pk-talk-about-time",
+    "k-hours-minutes-and-seconds",
+    "g1-minutes-in-an-hour",
+    "g2-minutes-and-seconds",
+    "g3-hours-minutes-and-seconds",
+    "g3-years-months-weeks-and-days"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-calculate-with-timetables",
+   "grade": "G4",
+   "skills": [
+    "duration"
+   ],
+   "requires": [
+    "g4-read-and-interpret-timetables",
+    "g3-convert-from-the-24-hour-clock",
+    "g2-hours-and-minutes-use-start-and-end-times"
+   ],
+   "ladder": [
+    "pk-talk-about-time",
+    "k-hours-minutes-and-seconds",
+    "g1-minutes-in-an-hour",
+    "g2-hours-and-minutes-use-start-and-end-times",
+    "g3-convert-to-the-24-hour-clock",
+    "GAP:gap-g3-elapsed-time"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "G3 has no elapsed-time lesson: see gap-g3-elapsed-time."
+  },
+  {
+   "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+   "grade": "G4",
+   "skills": [
+    "customary"
+   ],
+   "requires": [
+    "g2-measure-and-estimate-in-inches-and-feet",
+    "g2-compare-units-inches-feet-yards-and-centimetres",
+    "g3-12-times-table-and-division-facts"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-measure-and-estimate-in-inches-and-feet",
+    "g3-measure-to-the-half-and-quarter-inch"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Ounces and pounds have no earlier lesson; this lesson introduces them."
+  },
+  {
+   "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+   "grade": "G4",
+   "skills": [
+    "customary",
+    "capacity"
+   ],
+   "requires": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-measure-in-millilitres",
+    "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Cups, pints, quarts and gallons have no earlier lesson."
+  },
+  {
+   "slug": "g4-line-plots-with-fractions",
+   "grade": "G4",
+   "skills": [
+    "line-plots"
+   ],
+   "requires": [
+    "g3-build-a-line-plot-from-inch-measurements",
+    "g4-add-and-subtract-fractions-with-the-same-denominator"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-make-tally-charts",
+    "g2-show-measurement-data-on-a-line-plot",
+    "g3-build-a-line-plot-from-inch-measurements"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+   "grade": "G4",
+   "skills": [
+    "measure-problems"
+   ],
+   "requires": [
+    "g4-convert-units-of-length",
+    "g3-solve-problems-with-money-us-dollars-cents",
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-four-operations-with-lengths-and-heights",
+    "g2-add-lengths",
+    "g3-solve-problems-with-money-us-dollars-cents",
+    "GAP:gap-g3-mass-volume-problems"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Mixed measures: no single clean ladder. Rungs follow length and money problems."
+  },
+  {
+   "slug": "g4-estimate-capacity",
+   "grade": "G4",
+   "skills": [
+    "capacity"
+   ],
+   "requires": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-measure-in-millilitres",
+    "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Liquid capacity. Sits in the Volume unit beside the cube lessons, which are a different skill."
+  },
+  {
+   "slug": "g4-cubic-centimetres",
+   "grade": "G4",
+   "skills": [
+    "volume"
+   ],
+   "requires": [
+    "g3-count-squares",
+    "g4-area-of-rectangles"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-compare-volume-and-capacity",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-area-as-multiplication"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not on the pacing calendar. G1 to G3 rungs are the nearest ideas (space filled, rows of unit squares): medium confidence."
+  },
+  {
+   "slug": "g4-compare-volume",
+   "grade": "G4",
+   "skills": [
+    "volume"
+   ],
+   "requires": [
+    "g4-cubic-centimetres"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-compare-volume-and-capacity",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-area-as-multiplication"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g4-estimate-volume",
+   "grade": "G4",
+   "skills": [
+    "volume"
+   ],
+   "requires": [
+    "g4-compare-volume",
+    "g4-cubic-centimetres"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-compare-volume-and-capacity",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-area-as-multiplication"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Layers times cubes in a layer: bridge to g5-volume-counting-cubes."
+  },
+  {
+   "slug": "g5-metric-measures",
+   "grade": "G5",
+   "skills": [
+    "length-convert",
+    "mass",
+    "capacity"
+   ],
+   "requires": [
+    "g4-convert-units-of-length",
+    "g4-kilograms-and-kilometres",
+    "g4-millimetres-and-millilitres"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-metres",
+    "g2-metres-centimetres-and-millimetres",
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+    "g4-convert-units-of-length"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Choosing a sensible unit."
+  },
+  {
+   "slug": "g5-convert-metric-measures",
+   "grade": "G5",
+   "skills": [
+    "length-convert",
+    "mass",
+    "capacity"
+   ],
+   "requires": [
+    "g4-convert-units-of-length",
+    "g5-multiply-by-10-100-and-1000",
+    "g5-divide-by-10-100-and-1000"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-in-centimetres",
+    "g1-measure-in-metres",
+    "g2-equivalent-lengths-metres-and-centimetres",
+    "g3-equivalent-lengths-kilometres-and-metres",
+    "g4-kilograms-and-kilometres",
+    "g4-convert-units-of-length"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-calculate-with-metric-measures",
+   "grade": "G5",
+   "skills": [
+    "measure-problems"
+   ],
+   "requires": [
+    "g5-convert-metric-measures",
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-four-operations-with-lengths-and-heights",
+    "g2-add-lengths",
+    "g3-solve-problems-with-money-us-dollars-cents",
+    "GAP:gap-g3-mass-volume-problems",
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-miles-and-kilometres",
+   "grade": "G5",
+   "skills": [
+    "customary"
+   ],
+   "requires": [
+    "g4-convert-between-metric-and-imperial-units",
+    "g5-convert-metric-measures"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-metres",
+    "g2-compare-units-inches-feet-yards-and-centimetres",
+    "g3-measure-in-kilometres-and-metres",
+    "g4-convert-between-metric-and-imperial-units"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g5-imperial-measures",
+   "grade": "G5",
+   "skills": [
+    "customary"
+   ],
+   "requires": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+    "g4-customary-capacity-cups-pints-quarts-and-gallons"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-measure-and-estimate-in-inches-and-feet",
+    "g3-measure-to-the-half-and-quarter-inch",
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
+   ],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "UK \"imperial\" twin of the US customary lessons: repeats g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds and overlaps g5-convert-customary-units-of-length-inches-feet-yards-miles."
+  },
+  {
+   "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+   "grade": "G5",
+   "skills": [
+    "customary"
+   ],
+   "requires": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-using-objects",
+    "g1-measure-in-centimetres",
+    "g2-measure-and-estimate-in-inches-and-feet",
+    "g3-measure-to-the-half-and-quarter-inch",
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Sits in the Area, Perimeter and Volume unit; belongs with Converting Units."
+  },
+  {
+   "slug": "g5-shapes-same-area",
+   "grade": "G5",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g4-area-of-rectangles",
+    "g4-area-of-compound-shapes"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-area-as-multiplication",
+    "g4-area-of-rectangles"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-area-and-perimeter",
+   "grade": "G5",
+   "skills": [
+    "area",
+    "perimeter"
+   ],
+   "requires": [
+    "g4-area-of-rectangles",
+    "g4-perimeter-of-rectangles",
+    "g5-shapes-same-area"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-area-as-multiplication",
+    "g3-perimeter-of-a-rectangle",
+    "g4-area-of-rectangles",
+    "g4-perimeter-of-rectangles"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Two skills, so two rungs in G3 and G4. Below G3 the ladder follows area; perimeter rungs are in g4-perimeter-of-rectangles."
+  },
+  {
+   "slug": "g5-area-of-a-triangle-counting-squares",
+   "grade": "G5",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g4-estimate-area",
+    "g3-count-squares"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-count-squares",
+    "g4-estimate-area"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-area-of-a-right-angled-triangle",
+   "grade": "G5",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g5-area-of-a-triangle-counting-squares",
+    "g4-area-of-rectangles"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-area-as-multiplication",
+    "g4-area-of-rectangles"
+   ],
+   "tag": "enrichment",
+   "confidence": "high",
+   "note": "Grade 6 content (6.G.A.1)."
+  },
+  {
+   "slug": "g5-area-of-any-triangle",
+   "grade": "G5",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g5-area-of-a-right-angled-triangle"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-area-as-multiplication",
+    "g4-area-of-rectangles"
+   ],
+   "tag": "enrichment",
+   "confidence": "high",
+   "note": "Grade 6 content (6.G.A.1)."
+  },
+  {
+   "slug": "g5-area-of-a-parallelogram",
+   "grade": "G5",
+   "skills": [
+    "area"
+   ],
+   "requires": [
+    "g5-area-of-a-right-angled-triangle",
+    "g4-area-of-rectangles"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-compose-and-recompose-shapes",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-area-as-multiplication",
+    "g4-area-of-rectangles"
+   ],
+   "tag": "enrichment",
+   "confidence": "high",
+   "note": "Grade 6 content (6.G.A.1)."
+  },
+  {
+   "slug": "g5-volume-counting-cubes",
+   "grade": "G5",
+   "skills": [
+    "volume"
+   ],
+   "requires": [
+    "g4-cubic-centimetres",
+    "g4-estimate-volume"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-compare-volume-and-capacity",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-area-as-multiplication",
+    "g4-cubic-centimetres"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-volume-of-a-cuboid",
+   "grade": "G5",
+   "skills": [
+    "volume"
+   ],
+   "requires": [
+    "g5-volume-counting-cubes",
+    "g4-area-of-rectangles",
+    "g3-multiply-three-numbers"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-compare-volume-and-capacity",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-area-as-multiplication",
+    "g4-cubic-centimetres",
+    "g4-area-of-rectangles"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-volume-of-composite-solids",
+   "grade": "G5",
+   "skills": [
+    "volume"
+   ],
+   "requires": [
+    "g5-volume-of-a-cuboid",
+    "g4-area-of-compound-shapes"
+   ],
+   "ladder": [
+    "pk-explore-capacity",
+    "k-measure-capacity",
+    "g1-compare-volume-and-capacity",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "g3-distributive-and-additive-area",
+    "g4-cubic-centimetres",
+    "g4-area-of-compound-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-fraction-line-plots",
+   "grade": "G5",
+   "skills": [
+    "line-plots"
+   ],
+   "requires": [
+    "g4-line-plots-with-fractions",
+    "g5-add-and-subtract-any-two-fractions"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-make-tally-charts",
+    "g2-show-measurement-data-on-a-line-plot",
+    "g3-build-a-line-plot-from-inch-measurements",
+    "g4-line-plots-with-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  }
+ ],
+ "gaps": [
+  {
+   "id": "gap-g3-elapsed-time",
+   "grade": "G3",
+   "title": "Time intervals in minutes",
+   "ccss": [
+    "3.MD.A.1"
+   ],
+   "why": "G3 has no elapsed-time lesson. The only ones are G2 steps that are off the pacing calendar (g2-hours-and-minutes-*). Build a G3 lesson or re-home those.",
+   "needed_by": [
+    "g4-calculate-with-timetables"
+   ]
+  },
+  {
+   "id": "gap-g3-mass-volume-problems",
+   "grade": "G3",
+   "title": "One-step mass and volume problems",
+   "ccss": [
+    "3.MD.A.2"
+   ],
+   "why": "G3 only measures and estimates g, kg, mL, L. Calculating with them sits in off-calendar G2 lessons (g2-add-and-subtract-mass, g2-add-and-subtract-capacity-and-volume). Build a G3 lesson or re-home those.",
+   "needed_by": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+    "g5-calculate-with-metric-measures"
+   ]
+  }
+ ],
+ "old_map_fixes": [
+  {
+   "slug": "pk-explore-height",
+   "old": "requires pk-compare-height | chain (none)",
+   "new": "requires pk-explore-length | ladder (none)",
+   "why": "Order was reversed (explore required compare). Now explore comes first."
+  },
+  {
+   "slug": "pk-find-a-balance",
+   "old": "requires pk-compare-capacity-spring | chain (none)",
+   "new": "requires pk-compare-mass-spring | ladder (none)",
+   "why": "Mass required comparing capacity. Now comparing mass."
+  },
+  {
+   "slug": "pk-compare-capacity",
+   "old": "requires pk-compare-mass | chain (none)",
+   "new": "requires pk-compare-size | ladder (none)",
+   "why": "Capacity required comparing mass. Now comparing size."
+  },
+  {
+   "slug": "pk-compare-capacity-spring",
+   "old": "requires pk-compare-mass-spring | chain (none)",
+   "new": "requires pk-explore-capacity | ladder (none)",
+   "why": "Capacity required comparing mass. Now exploring capacity."
+  },
+  {
+   "slug": "pk-talk-about-time",
+   "old": "requires pk-explore-height, pk-my-day-and-night | chain (none)",
+   "new": "requires pk-my-day-and-night | ladder (none)",
+   "why": "Time required exploring height. Now day and night."
+  },
+  {
+   "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+   "old": "requires pk-explore-height | chain pk-explore-height",
+   "new": "requires k-sort-objects, pk-sort-objects-to-a-type | ladder pk-sort-objects-to-a-type",
+   "why": "Sorting required exploring height. Now the sorting lessons."
+  },
+  {
+   "slug": "g1-compare-volume-and-capacity",
+   "old": "requires g1-compare-mass, k-compare-capacity | chain k-compare-capacity > pk-compare-capacity-spring",
+   "new": "requires k-compare-capacity, k-compare-volume | ladder pk-compare-capacity-spring > k-compare-capacity",
+   "why": "First link was comparing mass. Now the K capacity lessons."
+  },
+  {
+   "slug": "g1-temperature",
+   "old": "requires g1-compare-volume-and-capacity, k-compare-capacity | chain k-compare-capacity > pk-compare-capacity-spring",
+   "new": "requires g1-count-in-2s-5s-and-10s, g1-10s-on-the-number-line-to-100 | ladder pk-verbal-counting-beyond-20 > k-the-number-line-to-50",
+   "why": "Thermometer was chained to comparing capacity. Now skip counting and the number line."
+  },
+  {
+   "slug": "g1-o-clock-and-half-past",
+   "old": "requires k-count-within-20 | chain k-count-within-20 > pk-verbal-counting-patterns",
+   "new": "requires k-tell-the-time-to-the-hour, k-tell-the-time-to-the-half-hour, g1-recognise-a-half | ladder pk-my-day-and-night > k-tell-the-time-to-the-hour",
+   "why": "Only link was counting within 20. Now the K clock lessons and one half."
+  },
+  {
+   "slug": "g1-hours-in-a-day",
+   "old": "requires g1-o-clock-and-half-past | chain k-count-within-20 > pk-verbal-counting-patterns",
+   "new": "requires g1-o-clock-and-half-past | ladder pk-my-day-and-night > k-tell-the-time-to-the-hour",
+   "why": "Chain was counting within 20. Now clock and day/night."
+  },
+  {
+   "slug": "g2-measure-in-metres-and-centimetres",
+   "old": "requires g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones, g1-measure-in-centimetres | chain g1-measure-in-centimetres > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g1-measure-in-centimetres, g1-measure-in-metres | ladder pk-compare-length > k-measure-length-using-objects > g1-measure-in-centimetres > g1-measure-in-metres",
+   "why": "First link was number-line addition. Now the G1 measuring lessons."
+  },
+  {
+   "slug": "g2-measure-and-estimate-in-inches-and-feet",
+   "old": "requires g2-compare-units-inches-feet-yards-and-centimetres, g1-measure-in-centimetres | chain g1-measure-in-centimetres > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g2-measure-in-metres-and-centimetres, g1-measure-in-centimetres | ladder pk-compare-length > k-measure-length-using-objects > g1-measure-in-centimetres",
+   "why": "Order was reversed: it required the compare-units lesson that depends on it."
+  },
+  {
+   "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+   "old": "requires g2-subtract-lengths, g1-measure-in-centimetres | chain g1-measure-in-centimetres > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g2-measure-and-estimate-in-inches-and-feet, g2-measure-in-metres-and-centimetres | ladder pk-compare-length > k-measure-length-using-objects > g1-measure-in-centimetres",
+   "why": "Required subtracting lengths. Now measuring in inches and in centimetres."
+  },
+  {
+   "slug": "g2-pounds-and-pence-us-dollars-cents",
+   "old": "requires g1-count-in-2s-5s-and-10s | chain g1-count-in-2s-5s-and-10s > k-count-from-50-to-100 > pk-verbal-counting-patterns",
+   "new": "requires g1-count-money-pounds-and-pence, g1-make-a-pound | ladder pk-find-9-and-10 > k-count-in-coins > g1-count-money-pounds-and-pence",
+   "why": "Money required only skip counting; its chain never touched money. Now the G1 and K money lessons."
+  },
+  {
+   "slug": "g2-find-change-us-dollars-cents",
+   "old": "requires g2-subtract-money-us-dollars-cents, g1-mixed-addition-and-subtraction | chain g1-mixed-addition-and-subtraction > k-subtraction-finding-the-difference > pk-how-many-did-i-take-away",
+   "new": "requires g2-subtract-money-us-dollars-cents, g2-complements-to-100 | ladder pk-find-9-and-10 > k-count-in-coins > g1-find-change-us-dollars-cents",
+   "why": "Chain was plain subtraction down to PK. Now the money ladder (find change, count coins)."
+  },
+  {
+   "slug": "g2-tell-the-time-to-5-minutes",
+   "old": "requires g1-minutes-in-an-hour | chain g1-minutes-in-an-hour > k-count-from-50-to-100 > pk-verbal-counting-patterns",
+   "new": "requires g1-quarter-past-and-quarter-to, g1-minutes-in-an-hour, g1-o-clock-and-half-past | ladder pk-my-day-and-night > k-tell-the-time-to-the-hour > g1-o-clock-and-half-past > g1-quarter-past-and-quarter-to",
+   "why": "Chain was minutes in an hour, then counting to 100. Now clock reading down to o'clock."
+  },
+  {
+   "slug": "g2-years-months-and-days",
+   "old": "requires g2-use-am-and-pm, g1-minutes-in-an-hour | chain g1-minutes-in-an-hour > k-count-from-50-to-100 > pk-verbal-counting-patterns",
+   "new": "requires k-months-of-the-year, k-days-of-the-week | ladder pk-order-and-sequence-time > k-days-of-the-week > g1-hours-in-a-day",
+   "why": "Calendar required a.m./p.m. and minutes in an hour. Now days of the week and months of the year."
+  },
+  {
+   "slug": "g3-count-squares",
+   "old": "requires g3-what-is-area, g2-solve-shorter-by-problems-using-bar-models | chain g2-solve-shorter-by-problems-using-bar-models > g1-order-lengths-and-heights > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g3-what-is-area | ladder pk-compose-shapes > k-compose-shapes-from-smaller-shapes > g1-compose-and-recompose-shapes > g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+   "why": "Counting squares was chained to \"shorter by\" bar models and ordering lengths. Now what-is-area and partitioning rectangles."
+  },
+  {
+   "slug": "g3-compare-areas",
+   "old": "requires g3-make-shapes, g2-compare-lengths | chain g2-compare-lengths > g1-compare-lengths-and-heights > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g3-count-squares | ladder pk-compose-shapes > k-compose-shapes-from-smaller-shapes > g1-compose-and-recompose-shapes > g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+   "why": "Area was chained to comparing lengths. Now counting squares."
+  },
+  {
+   "slug": "g3-area-as-multiplication",
+   "old": "requires g3-partition-shapes-into-equal-areas, g2-units-of-time | chain g2-units-of-time > g1-minutes-in-an-hour > k-count-from-50-to-100 > pk-sharing",
+   "new": "requires g3-count-squares, g2-partition-a-rectangle-into-rows-and-columns-of-squares, g2-use-arrays | ladder pk-compose-shapes > k-compose-shapes-from-smaller-shapes > g1-compose-and-recompose-shapes > g2-partition-a-rectangle-into-rows-and-columns-of-squares > g2-use-arrays",
+   "why": "Area was chained to units of time. Now: count squares, rows and columns, arrays."
+  },
+  {
+   "slug": "g3-distributive-and-additive-area",
+   "old": "requires g3-area-as-multiplication, g2-units-of-time | chain g2-units-of-time > g1-minutes-in-an-hour > k-count-from-50-to-100 > pk-verbal-counting-patterns",
+   "new": "requires g3-area-as-multiplication | ladder pk-compose-shapes > k-compose-shapes-from-smaller-shapes > g1-compose-and-recompose-shapes > g2-partition-a-rectangle-into-rows-and-columns-of-squares > g2-use-arrays",
+   "why": "Advisor example. Old chain ran through time and counting. Now it runs through area and arrays."
+  },
+  {
+   "slug": "g3-perimeter-on-a-grid",
+   "old": "requires g3-distributive-and-additive-area, g2-solve-longer-by-problems-using-bar-models | chain g2-solve-longer-by-problems-using-bar-models > g1-order-lengths-and-heights > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g2-what-is-perimeter, g2-add-lengths | ladder pk-compare-length > k-measure-length-using-objects > g1-measure-in-centimetres > g2-what-is-perimeter",
+   "why": "Perimeter required additive area and a \"longer by\" bar model. Now what-is-perimeter and add lengths."
+  },
+  {
+   "slug": "g3-perimeter-of-polygons",
+   "old": "requires g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l, g2-solve-longer-by-problems-using-bar-models | chain g2-solve-longer-by-problems-using-bar-models > g1-order-lengths-and-heights > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g3-perimeter-of-regular-polygons, g3-perimeter-of-rectilinear-shapes | ladder pk-compare-length > k-measure-length-using-objects > g1-measure-in-centimetres > g2-what-is-perimeter",
+   "why": "Perimeter required the mass and liquid volume lesson. Now the perimeter lessons before it."
+  },
+  {
+   "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+   "old": "requires g3-perimeter-of-regular-polygons, g2-measure-in-centimetres-and-millimetres | chain g2-measure-in-centimetres-and-millimetres > g1-measure-in-centimetres > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g2-measure-mass-in-kilograms-and-grams, g2-measure-capacity-and-volume-in-litres-and-millilitres, g2-use-scales | ladder pk-find-a-balance > pk-explore-capacity > k-measure-mass > k-measure-capacity > g1-measure-in-grams > g1-measure-in-millilitres > g2-measure-mass-in-kilograms-and-grams > g2-measure-capacity-and-volume-in-litres-and-millilitres",
+   "why": "Mass and liquid volume were chained to perimeter and to cm/mm length. Now G2 mass, capacity and scales."
+  },
+  {
+   "slug": "g3-pounds-tens-ones-and-pence-us-dollars-cents",
+   "old": "requires g3-compare-amounts-of-money, g2-find-change-us-dollars-cents | chain g2-find-change-us-dollars-cents > g1-mixed-addition-and-subtraction > k-subtraction-finding-the-difference > pk-how-many-did-i-take-away",
+   "new": "requires g2-pounds-and-pence-us-dollars-cents, g2-convert-pounds-and-pence-us-dollars-cents | ladder pk-find-9-and-10 > k-count-in-coins > g1-count-money-pounds-and-pence > g2-pounds-and-pence-us-dollars-cents",
+   "why": "It required g3-compare-amounts-of-money, which comes after it."
+  },
+  {
+   "slug": "g3-write-money-using-decimals",
+   "old": "requires g3-pounds-tens-ones-and-pence-us-dollars-cents, g2-subtract-money-us-dollars-cents | chain g2-subtract-money-us-dollars-cents > g1-add-two-2-digit-numbers-across-a-10 > k-subtraction-finding-the-difference > pk-build-numbers-beyond-10-14-20",
+   "new": "requires g2-convert-pounds-and-pence-us-dollars-cents, g3-hundredths-as-decimals | ladder pk-find-9-and-10 > k-count-in-coins > g1-count-money-pounds-and-pence > g2-pounds-and-pence-us-dollars-cents",
+   "why": "Required subtracting money. Now converting riyals/dirhams and hundredths as decimals."
+  },
+  {
+   "slug": "g4-area-of-rectangles",
+   "old": "requires g4-perimeter-of-polygons, g3-distributive-and-additive-area | chain g3-distributive-and-additive-area > g2-units-of-time > g1-minutes-in-an-hour > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g3-area-as-multiplication | ladder pk-compose-shapes > k-compose-shapes-from-smaller-shapes > g1-compose-and-recompose-shapes > g2-partition-a-rectangle-into-rows-and-columns-of-squares > g2-use-arrays > g3-area-as-multiplication",
+   "why": "Old first link was perimeter of polygons and the chain passed through g2-units-of-time. Now area as multiplication."
+  },
+  {
+   "slug": "g4-convert-units-of-length",
+   "old": "requires g4-customary-capacity-cups-pints-quarts-and-gallons, g2-metres-centimetres-and-millimetres | chain g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l > g2-metres-centimetres-and-millimetres > g1-order-lengths-and-heights > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g4-kilograms-and-kilometres, g4-millimetres-and-millilitres, g4-divide-by-10-100-and-1000 | ladder pk-compare-length > k-measure-length-in-centimetres > g1-measure-in-metres > g2-equivalent-lengths-metres-and-centimetres > g3-equivalent-lengths-kilometres-and-metres",
+   "why": "Old first link was customary capacity. Now the metric length facts."
+  },
+  {
+   "slug": "g4-convert-between-metric-and-imperial-units",
+   "old": "requires g4-measurement-word-problems-distance-time-mass-money-and-capacity | chain g3-solve-problems-with-money-us-dollars-cents > g2-subtract-money-us-dollars-cents > g1-measure-in-centimetres > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g4-convert-units-of-length, g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds | ladder pk-compare-length > k-measure-length-using-objects > g1-measure-in-centimetres > g2-compare-units-inches-feet-yards-and-centimetres > g3-measure-to-the-half-and-quarter-inch",
+   "why": "Old link was the mixed word problems lesson and a money chain. Now metric and customary conversion."
+  },
+  {
+   "slug": "g4-convert-units-of-time",
+   "old": "requires g4-convert-units-of-length, g3-hours-minutes-and-seconds, g3-years-months-weeks-and-days | chain g3-years-months-weeks-and-days > g2-metres-centimetres-and-millimetres > g1-order-lengths-and-heights > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g3-hours-minutes-and-seconds, g3-years-months-weeks-and-days | ladder pk-talk-about-time > k-hours-minutes-and-seconds > g1-minutes-in-an-hour > g2-minutes-and-seconds > g3-hours-minutes-and-seconds > g3-years-months-weeks-and-days",
+   "why": "Time conversion required converting length and its chain went down the length ladder. Now the G3 time lessons."
+  },
+  {
+   "slug": "g4-calculate-with-timetables",
+   "old": "requires g4-convert-between-metric-and-imperial-units, g3-convert-from-the-24-hour-clock, g4-read-and-interpret-timetables | chain g3-convert-from-the-24-hour-clock > g2-days-and-hours > g1-minutes-in-an-hour > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g4-read-and-interpret-timetables, g3-convert-from-the-24-hour-clock, g2-hours-and-minutes-use-start-and-end-times | ladder pk-talk-about-time > k-hours-minutes-and-seconds > g1-minutes-in-an-hour > g2-hours-and-minutes-use-start-and-end-times > g3-convert-to-the-24-hour-clock > GAP:gap-g3-elapsed-time",
+   "why": "Old first link was metric-imperial conversion; chain ended in comparing heights. Now timetables, 24-hour clock and elapsed time."
+  },
+  {
+   "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+   "old": "requires g4-convert-units-of-time, g3-measure-to-the-half-and-quarter-inch | chain g3-measure-to-the-half-and-quarter-inch > g2-measure-in-metres-and-centimetres > g1-measure-in-centimetres > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g2-measure-and-estimate-in-inches-and-feet, g2-compare-units-inches-feet-yards-and-centimetres, g3-12-times-table-and-division-facts | ladder pk-compare-length > k-measure-length-using-objects > g1-measure-in-centimetres > g2-measure-and-estimate-in-inches-and-feet > g3-measure-to-the-half-and-quarter-inch",
+   "why": "Old first link was converting units of time. Now inches and feet."
+  },
+  {
+   "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+   "old": "requires g4-millimetres-and-millilitres | chain g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l > g2-measure-in-centimetres-and-millimetres > g1-measure-in-centimetres > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds, g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l | ladder pk-explore-capacity > k-measure-capacity > g1-measure-in-millilitres > g2-measure-capacity-and-volume-in-litres-and-millilitres > g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+   "why": "Capacity was chained to cm and mm length. Now the capacity ladder."
+  },
+  {
+   "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+   "old": "requires g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds, g3-solve-problems-with-money-us-dollars-cents | chain g3-solve-problems-with-money-us-dollars-cents > g2-subtract-money-us-dollars-cents > g1-measure-in-centimetres > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g4-convert-units-of-length, g3-solve-problems-with-money-us-dollars-cents, g4-solve-problems-with-multiplication-and-division | ladder pk-compare-length > k-measure-length-using-objects > g1-four-operations-with-lengths-and-heights > g2-add-lengths > g3-solve-problems-with-money-us-dollars-cents > GAP:gap-g3-mass-volume-problems",
+   "why": "Old first link was one customary lesson. Now converting, money problems and choosing an operation."
+  },
+  {
+   "slug": "g4-estimate-capacity",
+   "old": "requires g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l | chain g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l > g2-measure-in-centimetres-and-millimetres > g1-measure-in-centimetres > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l | ladder pk-explore-capacity > k-measure-capacity > g1-measure-in-millilitres > g2-measure-capacity-and-volume-in-litres-and-millilitres > g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+   "why": "Capacity chain ran down the length ladder (cm, mm, heights). Now the capacity ladder."
+  },
+  {
+   "slug": "g5-shapes-same-area",
+   "old": "requires g5-convert-customary-units-of-length-inches-feet-yards-miles, g4-perimeter-of-rectilinear-shapes | chain g4-perimeter-of-rectilinear-shapes > g3-perimeter-of-rectilinear-shapes > g2-metres-centimetres-and-millimetres > g1-order-lengths-and-heights > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g4-area-of-rectangles, g4-area-of-compound-shapes | ladder pk-compose-shapes > k-compose-shapes-from-smaller-shapes > g1-compose-and-recompose-shapes > g2-partition-a-rectangle-into-rows-and-columns-of-squares > g3-area-as-multiplication > g4-area-of-rectangles",
+   "why": "Area required customary length conversion and perimeter. Now area of rectangles and compound shapes."
+  },
+  {
+   "slug": "g5-volume-counting-cubes",
+   "old": "requires g5-area-of-a-triangle-counting-squares, g4-estimate-capacity | chain g4-estimate-capacity > g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l > g2-measure-in-centimetres-and-millimetres > g1-measure-in-centimetres > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g4-cubic-centimetres, g4-estimate-volume | ladder pk-explore-capacity > k-measure-capacity > g1-compare-volume-and-capacity > g2-partition-a-rectangle-into-rows-and-columns-of-squares > g3-area-as-multiplication > g4-cubic-centimetres",
+   "why": "Old links were triangle area and liquid capacity. Now counting unit cubes (g4-cubic-centimetres)."
+  },
+  {
+   "slug": "g5-volume-of-a-cuboid",
+   "old": "requires g5-volume-counting-cubes, g4-area-of-rectangles | chain g4-area-of-rectangles > g3-distributive-and-additive-area > g2-units-of-time > g1-minutes-in-an-hour > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g5-volume-counting-cubes, g4-area-of-rectangles, g3-multiply-three-numbers | ladder pk-explore-capacity > k-measure-capacity > g1-compare-volume-and-capacity > g2-partition-a-rectangle-into-rows-and-columns-of-squares > g3-area-as-multiplication > g4-cubic-centimetres > g4-area-of-rectangles",
+   "why": "Old chain passed through g2-units-of-time and minutes in an hour. Now cubes, layers and area of a rectangle."
+  },
+  {
+   "slug": "g5-volume-of-composite-solids",
+   "old": "requires g5-volume-of-a-cuboid, g4-area-of-compound-shapes | chain g4-area-of-compound-shapes > g3-make-shapes > g2-solve-shorter-by-problems-using-bar-models > g1-order-lengths-and-heights > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g5-volume-of-a-cuboid, g4-area-of-compound-shapes | ladder pk-explore-capacity > k-measure-capacity > g1-compare-volume-and-capacity > g2-partition-a-rectangle-into-rows-and-columns-of-squares > g3-distributive-and-additive-area > g4-cubic-centimetres > g4-area-of-compound-shapes",
+   "why": "Chain ran through \"shorter by\" bar models and ordering lengths. Now the volume ladder."
+  },
+  {
+   "slug": "g5-fraction-line-plots",
+   "old": "requires g5-volume-of-composite-solids, g4-line-plots-with-fractions | chain g4-line-plots-with-fractions > g3-measure-to-the-half-and-quarter-inch > g2-measure-in-metres-and-centimetres > g1-measure-in-centimetres > k-compare-lengths-and-heights > pk-compare-height",
+   "new": "requires g4-line-plots-with-fractions, g5-add-and-subtract-any-two-fractions | ladder pk-sort-objects-to-a-type > k-sort-into-categories-count-each-group-and-find-the-total > g1-make-tally-charts > g2-show-measurement-data-on-a-line-plot > g3-build-a-line-plot-from-inch-measurements > g4-line-plots-with-fractions",
+   "why": "Line plots required volume of composite solids. Now G4 line plots and adding fractions."
+  }
+ ],
+ "strand_moves": [
+  {
+   "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+   "from": "Measurement",
+   "to": "Counting and Place Value",
+   "why": "K.MD.B.3 sort and count; same skill as k-sort-objects. Nothing about length (it sits in unit K.MD.1 Length and Height). Could also go to Statistics and Data."
+  },
+  {
+   "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+   "from": "Measurement",
+   "to": "Addition and Subtraction",
+   "why": "2.NBT.B.5 on a number line. It is calculation, not measuring. It was the first prerequisite of g2-measure-in-metres-and-centimetres in the old map."
+  },
+  {
+   "slug": "g3-partition-shapes-into-equal-areas",
+   "from": "Measurement",
+   "to": "Fractions, Decimals and Percentages",
+   "why": "3.G.A.2: equal parts named as unit fractions. Area is only the context."
+  },
+  {
+   "slug": "g2-equivalent-masses-kilograms-and-grams",
+   "from": "Addition and Subtraction",
+   "to": "Measurement",
+   "why": "1 kg = 1,000 g (strand was a guess). Suggested map: skill mass, support, requires g2-measure-mass-in-grams; used here as the G2 rung of g4-kilograms-and-kilometres."
+  },
+  {
+   "slug": "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+   "from": "Addition and Subtraction",
+   "to": "Measurement",
+   "why": "1 L = 1,000 mL (strand was a guess). Suggested map: skill capacity, support, requires g2-measure-capacity-and-volume-in-millilitres; used here as a G2 rung of g4-millimetres-and-millilitres."
+  }
+ ]
+}

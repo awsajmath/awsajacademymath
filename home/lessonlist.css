@@ -316,6 +316,18 @@
 /* a test ticked "given" for the open class (class Progress page store): strand panel + Progress page */
 .gb-as.given{background:#1A1614;color:#FBF7EF}.gb-as.k-post.given::before{display:none}
 .gb-mark[data-give-box]:not(:empty){margin:10px 0 2px}
+/* the weekly quiz card (Tim, 13 Dec, Option A, handoff/mockups/decisions/1a-weekly-quiz-card.png): the last item of each week,
+   light yellow, told apart by the words "Weekly quiz" and the black circled Q (never colour alone) */
+.ll-wq{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 14px;border:2px solid #B98A14;border-left-width:8px;border-radius:14px;background:#FFF6DC;color:#1A1614}
+.ll-qb{display:inline-grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;background:#1A1614;color:#fff;font-size:15px;font-weight:800}
+.ll-wqt{display:flex;flex-direction:column;flex:1 1 260px;min-width:0}
+.ll-wqt .ll-wqk{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#6E4B00}
+.ll-wqt b{font-size:17px}
+.ll-wqt small{font-size:14px;color:#4F473F;font-family:"JetBrains Mono","DejaVu Sans Mono",ui-monospace,monospace;letter-spacing:-.02em}
+.ll-wq .as-btns{margin-left:auto}
+.ll-wq .as-b.as-q{background:#F6C96A !important;color:#1A1614 !important;border:2px solid #B98A14}
+.ll-wq .as-b.as-key{color:#6E4B00 !important;border-color:#B98A14}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ll-wq{background:#3A3216;color:var(--ink);border-color:#8A7432}:root:not([data-theme="light"]) .ll-wqt .ll-wqk,:root:not([data-theme="light"]) .ll-wqt small{color:#E9D9A8}}
 /* domain tiles (Tim 15 Dec, design B): the Intervention pathway's strand tiles, with the unit names inside */
 .ll-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 @media (max-width:1000px){.ll-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
