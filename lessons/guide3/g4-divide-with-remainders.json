@@ -33,7 +33,7 @@
    "say": "Look at our path: today we divide a 4-digit number by a 1-digit number and write the remainder.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to divide a 4-digit number by a 1-digit number.",
+    "right": "We learned to divide and find the remainder.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

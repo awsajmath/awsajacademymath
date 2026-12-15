@@ -20,7 +20,7 @@
 /* Who may reset PINs: first name + last initial, small letters, any class. Edit this line to add someone. */
 const PROGRESS_ADMINS = ['tim m'];
 
-const PROGRESS_ALLOWED = ['https://awsaj-math.tjm-my-worker.workers.dev', 'https://timjmills.github.io', 'https://awsajmath.github.io'];
+const PROGRESS_ALLOWED = ['https://awsaj-math.tjm-my-worker.workers.dev', 'https://awsajmath.cultivatingthedigital.org', 'https://awsajmath.github.io', 'https://timjmills.github.io'];
 let progressReady = false;
 
 async function handleProgress(request, env) {
