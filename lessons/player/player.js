@@ -2380,6 +2380,45 @@
   async function loadHtmlSheet(box, src) {
     src = src || L.sheet;
     box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
+    const S = await readHtmlPages(src);
+    if (!S.pages.length) throw new Error('no pages');
+    // Extra Practice (Tim, 15 Dec): its pages (extra.html) follow the sheet's pages in this view, so the teacher keeps
+    // teaching the same lesson; their problems have their own data-q keys (the Extra Practice guide problems)
+    let X = null;
+    if (L.extraHtml) { try { X = await readHtmlPages(new URL(L.extraHtml, location.href).href); } catch (e) { X = null; } }
+    const all = S.pages.map(pg => ({ pg, R: S })).concat(X ? X.pages.map(pg => ({ pg, R: X, xp: true })) : []);
+    const yd = S.pages.findIndex(pg => pg.querySelector('.sec-youdo'));
+    // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
+    if (!SMAP.length) S.pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+        SMAP.push({ q: el.dataset.q, p: pi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
+    // the Extra Practice problems: on the pages after the sheet's (measured again once each page is shown)
+    if (X) X.pages.forEach((pg, xi) => { const pr = pg.getBoundingClientRect(), pi = S.pages.length + xi;
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+        SMAP.push({ q: el.dataset.q, p: pi, xp: true, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
+    if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
+    box.innerHTML = '';
+    xpPage0 = X ? S.pages.length : -1;
+    all.forEach(({ pg, R, xp }, i) => {
+      const el = document.createElement('div'); el.className = 'spage hpage' + (xp ? ' xppage' : '');
+      el.innerHTML = xp ? `<span class="plabel">Extra Practice · page ${i - S.pages.length + 1} of ${X.pages.length}</span>` : `<span class="plabel">Page ${i + 1} of ${S.pages.length}</span>`;
+      const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
+      f.srcdoc = `<!doctype html><html${R.hAttr}><head><meta charset="utf-8"><base href="${R.base}">${R.css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body${R.lvlAttr}${R.bAttr}>${R.wrapped(pg)}</body></html>`;
+      const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
+      cv.width = 1240; cv.height = Math.round(1240 * 296.5 / 210); cv.dataset.page = i;
+      el.appendChild(f); el.appendChild(cv); box.appendChild(el);
+      sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = 1240; cv._lh = Math.round(1240 * 296.5 / 210); watchPage(i); watchHtmlPage(i, f);
+      bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
+      redrawSheetPage(i);
+    });
+    S.fr.remove(); if (X) X.fr.remove(); fitHtmlPages(); updateSheetCount();
+    // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
+    if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
+  }
+  // the first Extra Practice page in the sheet view (-1: none)
+  let xpPage0 = -1;
+  // an HTML paper's A4 pages, laid out in a hidden frame: its pages, its style and the attributes they need
+  async function readHtmlPages(src) {
     const fr = document.createElement('iframe');
     fr.style.cssText = 'position:absolute;left:-10000px;top:0;width:210mm;height:297mm;border:0;visibility:hidden';
     fr.src = src; document.body.appendChild(fr);
@@ -2396,32 +2435,12 @@
     const esc = v => String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
     const bAttr = (d.body.className ? ` class="${esc(d.body.className)}"` : '') + (d.body.getAttribute('style') ? ` style="${esc(d.body.getAttribute('style'))}"` : '');
     const hAttr = (d.documentElement.className ? ` class="${esc(d.documentElement.className)}"` : '') + (d.documentElement.getAttribute('style') ? ` style="${esc(d.documentElement.getAttribute('style'))}"` : '');
+    const lvlAttr = d.body.hasAttribute('data-level') ? ` data-level="${esc(lvl)}"` : '';
     // and the page's own wrappers (e.g. <div id="pages" data-level="2">): rules such as div[data-level="2"] .cell .vis size
     // the pictures, so the page goes back inside a copy of each wrapper it sat in
     const wrapped = pg => { let h = pg.outerHTML; for (let a = pg.parentElement; a && a !== d.body && a !== d.documentElement; a = a.parentElement) {
       const c = a.cloneNode(false); ['margin', 'padding', 'border'].forEach(k => c.style.setProperty(k, '0', 'important')); c.innerHTML = '\u0001'; h = c.outerHTML.replace('\u0001', () => h); } return h; };
-    const yd = pages.findIndex(pg => pg.querySelector('.sec-youdo'));
-    // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
-    if (!SMAP.length) pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
-      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
-        SMAP.push({ q: el.dataset.q, p: pi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
-    if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
-    box.innerHTML = '';
-    pages.forEach((pg, i) => {
-      const el = document.createElement('div'); el.className = 'spage hpage';
-      el.innerHTML = `<span class="plabel">Page ${i + 1} of ${pages.length}</span>`;
-      const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
-      f.srcdoc = `<!doctype html><html${hAttr}><head><meta charset="utf-8"><base href="${base}">${css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body${d.body.hasAttribute('data-level') ? ` data-level="${esc(lvl)}"` : ''}${bAttr}>${wrapped(pg)}</body></html>`;
-      const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
-      cv.width = 1240; cv.height = Math.round(1240 * 296.5 / 210); cv.dataset.page = i;
-      el.appendChild(f); el.appendChild(cv); box.appendChild(el);
-      sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = 1240; cv._lh = Math.round(1240 * 296.5 / 210); watchPage(i); watchHtmlPage(i, f);
-      bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
-      redrawSheetPage(i);
-    });
-    fr.remove(); fitHtmlPages(); updateSheetCount();
-    // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
-    if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
+    return { fr, pages, css, base, bAttr, hAttr, lvlAttr, wrapped };
   }
   let sheetW = 0;
   function fitHtmlPages() {
@@ -2825,6 +2844,8 @@
   if (L.extra || XP0 >= 0) $('xpBtn').hidden = false;
   function extraPractice() {
     if ($('xpBtn').hidden) return;
+    // the sheet view: its Extra Practice pages follow the sheet's (Tim, 15 Dec), so it scrolls to them
+    if (mode === 'sheet' && xpPage0 >= 0 && sheetPages[xpPage0]) { const m = SMAP.find(x => x.p === xpPage0); if (m) focusSheet(m); scrollToPage(xpPage0); return; }
     if (mode === 'sheet' || XP0 < 0) {
       if (L.extra) window.open(L.extra, '_blank', 'noopener'); else { setMode('slides'); show(XP0); }
       return;
