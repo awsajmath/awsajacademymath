@@ -1,0 +1,4 @@
+document.head.insertAdjacentHTML('beforeend',CSS+XCSS+DCSS);
+const sums={W10:['1 lesson + 3 to finish D2','1 lesson + 3 to finish D2','1 lesson + 3 to finish D2'],W11:['2 lessons + 3 support days','1 lesson + 4 support days','1 lesson + 4 support days'],W12:['3 lessons + 1 support day','2 lessons + 2 support days','1 lesson + 3 support days']};
+r.innerHTML=page(l=>row3(l,{paths:1,stack:1}),'<span style="border:0;margin-left:auto;color:var(--ink-2);font-weight:500;align-self:center">S P E on each lesson = which paths teach it</span>',
+ w=>{const s=sums[w.w];return `<div class=wsum><b>THIS WEEK BY PATH</b><span style="color:#1565C0;font-weight:700">S</span> ${s[0]}<br><span style="color:#0F7B74;font-weight:700">P</span> ${s[1]}<br><span style="color:#6A1B9A;font-weight:700">E</span> ${s[2]}</div>`;});
