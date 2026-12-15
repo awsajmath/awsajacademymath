@@ -434,7 +434,7 @@
      "name": "Post-assessment",
      "paper": "pk-numbers-0-to-5/standard-post.pdf",
      "key": "pk-numbers-0-to-5/standard-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -1086,7 +1086,7 @@
      "name": "Post-assessment",
      "paper": "pk-numbers-0-to-5/priority-post.pdf",
      "key": "pk-numbers-0-to-5/priority-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -1738,7 +1738,7 @@
      "name": "Post-assessment",
      "paper": "pk-numbers-0-to-5/essential-post.pdf",
      "key": "pk-numbers-0-to-5/essential-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {

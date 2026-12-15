@@ -29,11 +29,30 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G1_Compare_objects",
-     "title": "Compare objects",
+     "id": "G1_Count_objects_to_100_by_making_10s",
+     "title": "Count objects to 100 by making 10s",
      "week": "W00",
      "codes": [
-      "1.NBT.B.3"
+      "1.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Recognise_tens_and_ones",
+     "title": "Recognize tens and ones",
+     "week": "W00",
+     "codes": [
+      "1.NBT.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Partition_numbers_to_100",
+     "title": "Partition numbers to 100",
+     "week": "W00",
+     "codes": [
+      "1.NBT.B.2"
      ],
      "tested": true
     },
@@ -47,36 +66,108 @@
      "tested": true
     },
     {
-     "id": "G1_Order_objects_and_numbers",
-     "title": "Order objects and numbers",
+     "id": "G1_Count_on_to_120",
+     "title": "Count on to 120",
      "week": "W00",
      "codes": [
-      "1.NBT.B.3"
+      "1.NBT.A.1"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Recognise_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Recognise_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G1_Compare_numbers as the lesson has it"
      },
      {
       "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_on_to_120 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_on_to_120 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G1_Recognise_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Recognise_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Compare_numbers as the lesson has it"
      },
      {
       "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step post 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Count_on_to_120 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step post 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G1_Count_on_to_120 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Recognise_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "RUNG.counting-place-value.G1 Step postb 4",
       "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G1_Recognise_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step postb 8",
+      "rule": "numbers",
       "msg": "no number to change: You Do 5 of G1_Compare_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step postb 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G1_Count_on_to_120 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G1 Step postb 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of G1_Count_on_to_120 as the lesson has it"
      }
     ]
    },
@@ -85,110 +176,279 @@
      "name": "Before",
      "paper": "rung-counting-place-value-g1/rung-pre.pdf",
      "key": "rung-counting-place-value-g1/rung-pre-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 4,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_counting-place-value_G1-rung-pre-1",
        "n": 1,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1",
+        "1.NBT.B.2"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 8 tens 3 ones ___ 1 ten 7 ones",
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "83 > 17",
+       "answer": "66",
        "accept": [
-        "83 > 17"
+        "66"
        ],
-       "paper_answer": "83 > 17",
-       "answer_full": "83 > 17",
+       "paper_answer": "66",
+       "answer_full": "66",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"8 tens 3 ones blank 1 ten 7 ones\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"8 tens 3 ones blank 1 ten 7 ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "8 tens 3 ones ___ 1 ten 7 ones",
+       "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-1.png",
        "source_lesson": {
-        "id": "G1_Compare_objects",
-        "title": "Compare objects",
-        "url": "/lessons/g1-compare-objects/",
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "row_lab"
+        "problem": "Exit ticket 2",
+        "helper": "cube_rows"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "47": "17",
-        "53": "83"
+        "46": "66"
        },
        "skill": 1,
-       "step": "g1-compare-objects"
+       "step": "g1-count-objects-to-100-by-making-10s"
       },
       {
        "id": "RUNG_counting-place-value_G1-rung-pre-2",
        "n": 2,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1",
+        "1.NBT.B.2"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 10 ___ 9",
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": ">",
+       "answer": "15",
        "accept": [
-        ">"
+        "15"
        ],
-       "paper_answer": "10 > 9",
-       "answer_full": "10 > 9",
+       "paper_answer": "15",
+       "answer_full": "15",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"10 blank 9\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"10 blank 9\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "10 ___ 9",
+       "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-2.png",
        "source_lesson": {
-        "id": "G1_Compare_objects",
-        "title": "Compare objects",
-        "url": "/lessons/g1-compare-objects/",
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "row_lab"
+        "problem": "You Do 4",
+        "helper": "cube_rows"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7": "9"
+        "35": "15"
        },
        "skill": 1,
-       "step": "g1-compare-objects"
+       "step": "g1-count-objects-to-100-by-making-10s"
       },
       {
        "id": "RUNG_counting-place-value_G1-rung-pre-3",
        "n": 3,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "4 tens 5 ones",
+       "answer_full": "4 tens 5 ones · 45",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-recognise-tens-and-ones"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Tiny says the number is 14. Is Tiny right? What is the number?",
+       "form_prompt": "Tiny says the number is 14. Is Tiny right? What is the number? Yes No The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 86 (8 tens and 6 ones)",
+       "points": 1,
+       "help": "Say: \"Tiny says the number is 14. Is Tiny right? What is the number?\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says the number is 14. Is Tiny right? What is the number?\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-recognise-tens-and-ones"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 80 + 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "88",
+       "accept": [
+        "88"
+       ],
+       "paper_answer": "88",
+       "answer_full": "88",
+       "points": 1,
+       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "80 + 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g1-partition-numbers-to-100/",
+        "week": "W00",
+        "problem": "You Do 7",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8",
+        "50": "80",
+        "59": "88"
+       },
+       "skill": 3,
+       "step": "g1-partition-numbers-to-100"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Tiny says the whole is 59. Is Tiny right? Circle.",
+       "form_prompt": "Tiny says the whole is 59. Is Tiny right? Circle. Yes No The whole is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "63",
+       "accept": [
+        "63"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 60 + 3 = 63",
+       "points": 1,
+       "help": "Say: \"Tiny says the whole is 59. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says the whole is 59. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No The whole is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g1-partition-numbers-to-100/",
+        "week": "W00",
+        "problem": "You Do 8",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "39": "59",
+        "90": "60",
+        "93": "63"
+       },
+       "skill": 3,
+       "step": "g1-partition-numbers-to-100"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-pre-7",
+       "n": 7,
        "ccss": [
         "1.NBT.B.3"
        ],
        "review": false,
        "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 83 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "83 > 49",
+       "answer": "1",
        "accept": [
-        "83 > 49"
+        "1"
        ],
        "paper_answer": "83 > 49",
        "answer_full": "83 > 49 · 52 < 59",
@@ -199,7 +459,7 @@
        "answer_line": "83 ___ 49 52 ___ 59",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-7.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -215,12 +475,12 @@
         "69": "59",
         "93": "83"
        },
-       "skill": 2,
+       "skill": 4,
        "step": "g1-compare-numbers"
       },
       {
-       "id": "RUNG_counting-place-value_G1-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_counting-place-value_G1-rung-pre-8",
+       "n": 8,
        "ccss": [
         "1.NBT.B.3"
        ],
@@ -244,7 +504,7 @@
        "answer_line": "27 is less than greater than equal to 23.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-8.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -255,98 +515,89 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 4,
        "step": "g1-compare-numbers"
       },
       {
-       "id": "RUNG_counting-place-value_G1-rung-pre-5",
-       "n": 5,
+       "id": "RUNG_counting-place-value_G1-rung-pre-9",
+       "n": 9,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write from greatest to smallest: 83, 27, 80",
-       "form_prompt": "Write from greatest to smallest: 83, 27, 80 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "1.NBT.A.1",
+       "prompt": "Count on from 96.",
+       "form_prompt": "Count on from 96. Type the 4 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "83; 80; 27",
+       "answer": "98; 99; 100; 101",
        "accept": [
-        "83; 80; 27",
-        "83, 80, 27"
+        "98; 99; 100; 101",
+        "98, 99, 100, 101"
        ],
-       "paper_answer": "83, 80, 27",
-       "answer_full": "83, 80, 27",
+       "paper_answer": "98, 99, 100, 101",
+       "answer_full": "98, 99, 100, 101",
        "points": 1,
-       "help": "Say: \"Write from greatest to smallest: 83, 27, 80\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write from greatest to smallest: 83, 27, 80\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count on from 96.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count on from 96.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-9.png",
        "source_lesson": {
-        "id": "G1_Order_objects_and_numbers",
-        "title": "Order objects and numbers",
-        "url": "/lessons/g1-order-objects-and-numbers/",
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
         "problem": "Exit ticket 1",
-        "helper": ""
+        "helper": "trk"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "37": "27",
-        "70": "80",
-        "73": "83"
-       },
-       "skill": 3,
-       "step": "g1-order-objects-and-numbers"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g1-count-on-to-120"
       },
       {
-       "id": "RUNG_counting-place-value_G1-rung-pre-6",
-       "n": 6,
+       "id": "RUNG_counting-place-value_G1-rung-pre-10",
+       "n": 10,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write from greatest to smallest: 83, 47, 80",
-       "form_prompt": "Write from greatest to smallest: 83, 47, 80 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "1.NBT.A.1",
+       "prompt": "Count the straws. Write the number.",
+       "form_prompt": "Count the straws. Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "83; 80; 47",
+       "answer": "113",
        "accept": [
-        "83; 80; 47",
-        "83, 80, 47"
+        "113"
        ],
-       "paper_answer": "83, 80, 47",
-       "answer_full": "83, 80, 47",
+       "paper_answer": "113",
+       "answer_full": "113",
        "points": 1,
-       "help": "Say: \"Write from greatest to smallest: 83, 47, 80\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write from greatest to smallest: 83, 47, 80\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "The number is ___ .",
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-10.png",
        "source_lesson": {
-        "id": "G1_Order_objects_and_numbers",
-        "title": "Order objects and numbers",
-        "url": "/lessons/g1-order-objects-and-numbers/",
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "bundles"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "37": "47",
-        "70": "80",
-        "73": "83"
-       },
-       "skill": 3,
-       "step": "g1-order-objects-and-numbers"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g1-count-on-to-120"
       }
      ]
     },
@@ -354,110 +605,279 @@
      "name": "After · Form A",
      "paper": "rung-counting-place-value-g1/rung-post.pdf",
      "key": "rung-counting-place-value-g1/rung-post-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 4,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_counting-place-value_G1-rung-post-1",
        "n": 1,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1",
+        "1.NBT.B.2"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 4 tens 3 ones ___ 1 ten 7 ones",
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "43 > 17",
+       "answer": "76",
        "accept": [
-        "43 > 17"
+        "76"
        ],
-       "paper_answer": "43 > 17",
-       "answer_full": "43 > 17",
+       "paper_answer": "76",
+       "answer_full": "76",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 tens 3 ones blank 1 ten 7 ones\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 tens 3 ones blank 1 ten 7 ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 tens 3 ones ___ 1 ten 7 ones",
+       "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-1.png",
        "source_lesson": {
-        "id": "G1_Compare_objects",
-        "title": "Compare objects",
-        "url": "/lessons/g1-compare-objects/",
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "row_lab"
+        "problem": "Exit ticket 2",
+        "helper": "cube_rows"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "47": "17",
-        "53": "43"
+        "46": "76"
        },
        "skill": 1,
-       "step": "g1-compare-objects"
+       "step": "g1-count-objects-to-100-by-making-10s"
       },
       {
        "id": "RUNG_counting-place-value_G1-rung-post-2",
        "n": 2,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1",
+        "1.NBT.B.2"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 10 ___ 8",
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": ">",
+       "answer": "25",
        "accept": [
-        ">"
+        "25"
        ],
-       "paper_answer": "10 > 8",
-       "answer_full": "10 > 8",
+       "paper_answer": "25",
+       "answer_full": "25",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"10 blank 8\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"10 blank 8\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "10 ___ 8",
+       "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-2.png",
        "source_lesson": {
-        "id": "G1_Compare_objects",
-        "title": "Compare objects",
-        "url": "/lessons/g1-compare-objects/",
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "row_lab"
+        "problem": "You Do 4",
+        "helper": "cube_rows"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7": "8"
+        "35": "25"
        },
        "skill": 1,
-       "step": "g1-compare-objects"
+       "step": "g1-count-objects-to-100-by-making-10s"
       },
       {
        "id": "RUNG_counting-place-value_G1-rung-post-3",
        "n": 3,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Count the straws.",
+       "form_prompt": "Count the straws. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "60",
+       "accept": [
+        "60"
+       ],
+       "paper_answer": "6 tens 0 ones",
+       "answer_full": "6 tens 0 ones · 60",
+       "points": 1,
+       "help": "Say: \"Count the straws.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-3.png",
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "bundles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-recognise-tens-and-ones"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "72",
+       "accept": [
+        "72"
+       ],
+       "paper_answer": "7 tens 2 ones",
+       "answer_full": "7 tens 2 ones · 72",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-4.png",
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-recognise-tens-and-ones"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 80 + 7 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "87",
+       "accept": [
+        "87"
+       ],
+       "paper_answer": "87",
+       "answer_full": "87",
+       "points": 1,
+       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "80 + 7 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-5.png",
+       "source_lesson": {
+        "id": "G1_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g1-partition-numbers-to-100/",
+        "week": "W00",
+        "problem": "You Do 7",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "50": "80",
+        "59": "87"
+       },
+       "skill": 3,
+       "step": "g1-partition-numbers-to-100"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Tiny says the whole is 49. Is Tiny right? Circle.",
+       "form_prompt": "Tiny says the whole is 49. Is Tiny right? Circle. Yes No The whole is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "83",
+       "accept": [
+        "83"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 80 + 3 = 83",
+       "points": 1,
+       "help": "Say: \"Tiny says the whole is 49. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says the whole is 49. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No The whole is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-6.png",
+       "source_lesson": {
+        "id": "G1_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g1-partition-numbers-to-100/",
+        "week": "W00",
+        "problem": "You Do 8",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "39": "49",
+        "90": "80",
+        "93": "83"
+       },
+       "skill": 3,
+       "step": "g1-partition-numbers-to-100"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-post-7",
+       "n": 7,
        "ccss": [
         "1.NBT.B.3"
        ],
        "review": false,
        "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 83 (a) ___ 29 52 (b) ___ 59 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "83 > 29",
+       "answer": "1",
        "accept": [
-        "83 > 29"
+        "1"
        ],
        "paper_answer": "83 > 29",
        "answer_full": "83 > 29 · 52 < 59",
@@ -468,7 +888,7 @@
        "answer_line": "83 ___ 29 52 ___ 59",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-7.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -484,12 +904,12 @@
         "69": "59",
         "93": "83"
        },
-       "skill": 2,
+       "skill": 4,
        "step": "g1-compare-numbers"
       },
       {
-       "id": "RUNG_counting-place-value_G1-rung-post-4",
-       "n": 4,
+       "id": "RUNG_counting-place-value_G1-rung-post-8",
+       "n": 8,
        "ccss": [
         "1.NBT.B.3"
        ],
@@ -516,7 +936,7 @@
        "answer_line": "9 ones 9 tens ___ > ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-8.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -527,98 +947,90 @@
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 4,
        "step": "g1-compare-numbers"
       },
       {
-       "id": "RUNG_counting-place-value_G1-rung-post-5",
-       "n": 5,
+       "id": "RUNG_counting-place-value_G1-rung-post-9",
+       "n": 9,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write from greatest to smallest: 93, 57, 90",
-       "form_prompt": "Write from greatest to smallest: 93, 57, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "1.NBT.A.1",
+       "prompt": "Count on to 120.",
+       "form_prompt": "Count on to 120. Type the 4 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "93; 90; 57",
+       "answer": "117; 118; 119; 120",
        "accept": [
-        "93; 90; 57",
-        "93, 90, 57"
+        "117; 118; 119; 120",
+        "117, 118, 119, 120"
        ],
-       "paper_answer": "93, 90, 57",
-       "answer_full": "93, 90, 57",
+       "paper_answer": "117, 118, 119, 120",
+       "answer_full": "117, 118, 119, 120",
        "points": 1,
-       "help": "Say: \"Write from greatest to smallest: 93, 57, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write from greatest to smallest: 93, 57, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count on to 120.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count on to 120.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-9.png",
        "source_lesson": {
-        "id": "G1_Order_objects_and_numbers",
-        "title": "Order objects and numbers",
-        "url": "/lessons/g1-order-objects-and-numbers/",
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "trk"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "37": "57",
-        "70": "90",
-        "73": "93"
-       },
-       "skill": 3,
-       "step": "g1-order-objects-and-numbers"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g1-count-on-to-120"
       },
       {
-       "id": "RUNG_counting-place-value_G1-rung-post-6",
-       "n": 6,
+       "id": "RUNG_counting-place-value_G1-rung-post-10",
+       "n": 10,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write from greatest to smallest: 83, 67, 80",
-       "form_prompt": "Write from greatest to smallest: 83, 67, 80 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "1.NBT.A.1",
+       "prompt": "Count back.",
+       "form_prompt": "Count back. Type the 3 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "83; 80; 67",
+       "answer": "118; 117; 116",
        "accept": [
-        "83; 80; 67",
-        "83, 80, 67"
+        "118; 117; 116",
+        "118, 117, 116"
        ],
-       "paper_answer": "83, 80, 67",
-       "answer_full": "83, 80, 67",
+       "paper_answer": "118, 117, 116",
+       "answer_full": "118, 117, 116",
        "points": 1,
-       "help": "Say: \"Write from greatest to smallest: 83, 67, 80\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write from greatest to smallest: 83, 67, 80\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count back.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count back.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-10.png",
        "source_lesson": {
-        "id": "G1_Order_objects_and_numbers",
-        "title": "Order objects and numbers",
-        "url": "/lessons/g1-order-objects-and-numbers/",
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 5",
+        "helper": "trk"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "37": "67",
-        "70": "80",
-        "73": "83"
-       },
-       "skill": 3,
-       "step": "g1-order-objects-and-numbers"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g1-count-on-to-120"
       }
      ]
     },
@@ -626,110 +1038,279 @@
      "name": "After · Form B",
      "paper": "rung-counting-place-value-g1/rung-postb.pdf",
      "key": "rung-counting-place-value-g1/rung-postb-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 5,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_counting-place-value_G1-rung-postb-1",
        "n": 1,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1",
+        "1.NBT.B.2"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 6 tens 3 ones ___ 2 tens 7 ones",
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "63 > 27",
+       "answer": "16",
        "accept": [
-        "63 > 27"
+        "16"
        ],
-       "paper_answer": "63 > 27",
-       "answer_full": "63 > 27",
+       "paper_answer": "16",
+       "answer_full": "16",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"6 tens 3 ones blank 2 tens 7 ones\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"6 tens 3 ones blank 2 tens 7 ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6 tens 3 ones ___ 2 tens 7 ones",
+       "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-1.png",
        "source_lesson": {
-        "id": "G1_Compare_objects",
-        "title": "Compare objects",
-        "url": "/lessons/g1-compare-objects/",
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "row_lab"
+        "problem": "Exit ticket 2",
+        "helper": "cube_rows"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "47": "27",
-        "53": "63"
+        "46": "16"
        },
        "skill": 1,
-       "step": "g1-compare-objects"
+       "step": "g1-count-objects-to-100-by-making-10s"
       },
       {
        "id": "RUNG_counting-place-value_G1-rung-postb-2",
        "n": 2,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1",
+        "1.NBT.B.2"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 10 ___ 6",
+       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": ">",
+       "answer": "45",
        "accept": [
-        ">"
+        "45"
        ],
-       "paper_answer": "10 > 6",
-       "answer_full": "10 > 6",
+       "paper_answer": "45",
+       "answer_full": "45",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"10 blank 6\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"10 blank 6\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "10 ___ 6",
+       "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-2.png",
        "source_lesson": {
-        "id": "G1_Compare_objects",
-        "title": "Compare objects",
-        "url": "/lessons/g1-compare-objects/",
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "row_lab"
+        "problem": "You Do 4",
+        "helper": "cube_rows"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7": "6"
+        "35": "45"
        },
        "skill": 1,
-       "step": "g1-compare-objects"
+       "step": "g1-count-objects-to-100-by-making-10s"
       },
       {
        "id": "RUNG_counting-place-value_G1-rung-postb-3",
        "n": 3,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "34",
+       "accept": [
+        "34"
+       ],
+       "paper_answer": "3 tens 4 ones",
+       "answer_full": "3 tens 4 ones · 34",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-recognise-tens-and-ones"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "83",
+       "accept": [
+        "83"
+       ],
+       "paper_answer": "8 tens 3 ones",
+       "answer_full": "8 tens 3 ones · 83",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G1_Recognise_tens_and_ones",
+        "title": "Recognize tens and ones",
+        "url": "/lessons/g1-recognise-tens-and-ones/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-recognise-tens-and-ones"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 70 + 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "78",
+       "accept": [
+        "78"
+       ],
+       "paper_answer": "78",
+       "answer_full": "78",
+       "points": 1,
+       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"70 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"70 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "70 + 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G1_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g1-partition-numbers-to-100/",
+        "week": "W00",
+        "problem": "You Do 7",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8",
+        "50": "70",
+        "59": "78"
+       },
+       "skill": 3,
+       "step": "g1-partition-numbers-to-100"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2",
+       "prompt": "Tiny says the whole is 69. Is Tiny right? Circle.",
+       "form_prompt": "Tiny says the whole is 69. Is Tiny right? Circle. Yes No The whole is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "83",
+       "accept": [
+        "83"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 80 + 3 = 83",
+       "points": 1,
+       "help": "Say: \"Tiny says the whole is 69. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says the whole is 69. Is Tiny right? Circle.\" Point to the picture. Read the answer line: \"Yes No The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No The whole is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G1_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g1-partition-numbers-to-100/",
+        "week": "W00",
+        "problem": "You Do 8",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "39": "69",
+        "90": "80",
+        "93": "83"
+       },
+       "skill": 3,
+       "step": "g1-partition-numbers-to-100"
+      },
+      {
+       "id": "RUNG_counting-place-value_G1-rung-postb-7",
+       "n": 7,
        "ccss": [
         "1.NBT.B.3"
        ],
        "review": false,
        "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "83 > 29",
+       "answer": "1",
        "accept": [
-        "83 > 29"
+        "1"
        ],
        "paper_answer": "83 > 29",
        "answer_full": "83 > 29 · 72 < 79",
@@ -740,7 +1321,7 @@
        "answer_line": "83 ___ 29 72 ___ 79",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-7.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -756,12 +1337,12 @@
         "69": "79",
         "93": "83"
        },
-       "skill": 2,
+       "skill": 4,
        "step": "g1-compare-numbers"
       },
       {
-       "id": "RUNG_counting-place-value_G1-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_counting-place-value_G1-rung-postb-8",
+       "n": 8,
        "ccss": [
         "1.NBT.B.3"
        ],
@@ -785,7 +1366,7 @@
        "answer_line": "31 is less than greater than equal to 34. 16 is less than greater than equal to 6. 70 is less than greater than equal to 17.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-8.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -796,98 +1377,89 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 4,
        "step": "g1-compare-numbers"
       },
       {
-       "id": "RUNG_counting-place-value_G1-rung-postb-5",
-       "n": 5,
+       "id": "RUNG_counting-place-value_G1-rung-postb-9",
+       "n": 9,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write from greatest to smallest: 93, 17, 90",
-       "form_prompt": "Write from greatest to smallest: 93, 17, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "1.NBT.A.1",
+       "prompt": "Count the straws. Write the number.",
+       "form_prompt": "Count the straws. Write the number. (a) ___ tens and (b) ___ ones. The number is (c) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "93; 90; 17",
+       "answer": "10; 6; 106",
        "accept": [
-        "93; 90; 17",
-        "93, 90, 17"
+        "10; 6; 106",
+        "10, 6, 106"
        ],
-       "paper_answer": "93, 90, 17",
-       "answer_full": "93, 90, 17",
+       "paper_answer": "106",
+       "answer_full": "10 tens and 6 ones. 106.",
        "points": 1,
-       "help": "Say: \"Write from greatest to smallest: 93, 17, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write from greatest to smallest: 93, 17, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"blank tens and blank ones. The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"blank tens and blank ones. The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ tens and ___ ones. The number is ___ .",
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-9.png",
        "source_lesson": {
-        "id": "G1_Order_objects_and_numbers",
-        "title": "Order objects and numbers",
-        "url": "/lessons/g1-order-objects-and-numbers/",
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 6",
+        "helper": "bundles"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "37": "17",
-        "70": "90",
-        "73": "93"
-       },
-       "skill": 3,
-       "step": "g1-order-objects-and-numbers"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g1-count-on-to-120"
       },
       {
-       "id": "RUNG_counting-place-value_G1-rung-postb-6",
-       "n": 6,
+       "id": "RUNG_counting-place-value_G1-rung-postb-10",
+       "n": 10,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write from greatest to smallest: 93, 47, 90",
-       "form_prompt": "Write from greatest to smallest: 93, 47, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "1.NBT.A.1",
+       "prompt": "Fill in the 120 chart.",
+       "form_prompt": "Fill in the 120 chart. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "93; 90; 47",
+       "answer": "1",
        "accept": [
-        "93; 90; 47",
-        "93, 90, 47"
+        "1"
        ],
-       "paper_answer": "93, 90, 47",
-       "answer_full": "93, 90, 47",
+       "paper_answer": "98, 100",
+       "answer_full": "98, 100 · 107, 109 · 118, 120",
        "points": 1,
-       "help": "Say: \"Write from greatest to smallest: 93, 47, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write from greatest to smallest: 93, 47, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Fill in the 120 chart.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Fill in the 120 chart.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-postb-10.png",
        "source_lesson": {
-        "id": "G1_Order_objects_and_numbers",
-        "title": "Order objects and numbers",
-        "url": "/lessons/g1-order-objects-and-numbers/",
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 7",
+        "helper": "hwin"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "37": "47",
-        "70": "90",
-        "73": "93"
-       },
-       "skill": 3,
-       "step": "g1-order-objects-and-numbers"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g1-count-on-to-120"
       }
      ]
     }
@@ -905,16 +1477,36 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g1-compare-objects",
-   "title": "Compare objects",
-   "ccss": "1.NBT.B.3",
+   "step": "g1-count-objects-to-100-by-making-10s",
+   "title": "Count objects to 100 by making 10s",
+   "ccss": "1.NBT.A.1, 1.NBT.B.2",
    "role": "key skill",
    "lessons": [
-    "G1_Compare_objects"
+    "G1_Count_objects_to_100_by_making_10s"
    ]
   },
   {
    "skill": 2,
+   "step": "g1-recognise-tens-and-ones",
+   "title": "Recognize tens and ones",
+   "ccss": "1.NBT.B.2",
+   "role": "key skill",
+   "lessons": [
+    "G1_Recognise_tens_and_ones"
+   ]
+  },
+  {
+   "skill": 3,
+   "step": "g1-partition-numbers-to-100",
+   "title": "Partition numbers to 100",
+   "ccss": "1.NBT.B.2",
+   "role": "key skill",
+   "lessons": [
+    "G1_Partition_numbers_to_100"
+   ]
+  },
+  {
+   "skill": 4,
    "step": "g1-compare-numbers",
    "title": "Compare numbers",
    "ccss": "1.NBT.B.3",
@@ -924,13 +1516,13 @@
    ]
   },
   {
-   "skill": 3,
-   "step": "g1-order-objects-and-numbers",
-   "title": "Order objects and numbers",
-   "ccss": "1.NBT.B.3",
+   "skill": 5,
+   "step": "g1-count-on-to-120",
+   "title": "Count on to 120",
+   "ccss": "1.NBT.A.1",
    "role": "key skill",
    "lessons": [
-    "G1_Order_objects_and_numbers"
+    "G1_Count_on_to_120"
    ]
   }
  ],

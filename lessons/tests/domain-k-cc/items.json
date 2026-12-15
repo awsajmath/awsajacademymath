@@ -273,7 +273,7 @@
      "codes": [
       "K.CC.A.3"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -466,23 +466,38 @@
       "S",
       "P"
      ]
+    },
+    {
+     "id": "K_Understand_20",
+     "title": "Understand 20",
+     "week": "W10",
+     "codes": [
+      "K.CC.A.3",
+      "K.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 23,
+    "warn": 24,
     "findings": [
      {
       "level": "WARN",
-      "where": "DOMAIN.K.CC Domain pre 7",
+      "where": "DOMAIN.K.CC Domain pre 10",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_The_number_line_to_20 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Understand_20 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.K.CC Domain post 7",
+      "where": "DOMAIN.K.CC Domain post 10",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_The_number_line_to_20 as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Understand_20 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -554,6 +569,12 @@
       "level": "WARN",
       "where": "DOMAIN.K.CC Domain",
       "rule": "sampled",
+      "msg": "\"The number line to 20\" (K_The_number_line_to_20, W06) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.CC Domain",
+      "rule": "sampled",
       "msg": "\"Use a number line to 20\" (K_Use_a_number_line_to_20, W06) has no item: the exam samples the lessons"
      },
      {
@@ -617,7 +638,7 @@
      "name": "Pre-assessment",
      "paper": "domain-k-cc/domain-pre.pdf",
      "key": "domain-k-cc/domain-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 15,
      "items": [
       {
@@ -941,56 +962,6 @@
        "id": "DOMAIN_K_CC-domain-pre-7",
        "n": 7,
        "ccss": [
-        "K.CC.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.3",
-       "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "9, 10, 12",
-       "answer_full": "9, 10, 12",
-       "points": 1,
-       "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-pre-7.png",
-       "source_lesson": {
-        "id": "K_The_number_line_to_20",
-        "title": "The number line to 20",
-        "url": "/lessons/k-the-number-line-to-20/",
-        "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "nl",
-        "slug": "k-the-number-line-to-20"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "1",
-         "weeks": "W01-W10"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_K_CC-domain-pre-8",
-       "n": 8,
-       "ccss": [
         "K.CC.B.4"
        ],
        "review": false,
@@ -1013,7 +984,7 @@
        "answer_line": "1 less: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-pre-8.png",
+       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-pre-7.png",
        "source_lesson": {
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
@@ -1043,8 +1014,8 @@
        ]
       },
       {
-       "id": "DOMAIN_K_CC-domain-pre-9",
-       "n": 9,
+       "id": "DOMAIN_K_CC-domain-pre-8",
+       "n": 8,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -1068,7 +1039,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-pre-9.png",
+       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-pre-8.png",
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -1101,8 +1072,8 @@
        ]
       },
       {
-       "id": "DOMAIN_K_CC-domain-pre-10",
-       "n": 10,
+       "id": "DOMAIN_K_CC-domain-pre-9",
+       "n": 9,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -1127,7 +1098,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-pre-10.png",
+       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-pre-9.png",
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -1153,6 +1124,58 @@
          "weeks": "W01-W10"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_K_CC-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 20 is (a) ___ tens and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 0",
+       "accept": [
+        "2; 0",
+        "2, 0"
+       ],
+       "paper_answer": "0",
+       "answer_full": "2; 0",
+       "points": 1,
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "20 is ___ tens and ___ ones.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-pre-10.png",
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": "frames",
+        "slug": "k-understand-20"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
       }
      ],
      "week": "W01"
@@ -1161,7 +1184,7 @@
      "name": "Post-assessment",
      "paper": "domain-k-cc/domain-post.pdf",
      "key": "domain-k-cc/domain-post-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 15,
      "items": [
       {
@@ -1485,56 +1508,6 @@
        "id": "DOMAIN_K_CC-domain-post-7",
        "n": 7,
        "ccss": [
-        "K.CC.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.3",
-       "prompt": "Write the 2 numbers before 20.",
-       "form_prompt": "Write the 2 numbers before 20.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "18, 19",
-       "accept": [
-        "18, 19"
-       ],
-       "paper_answer": "18, 19",
-       "answer_full": "18, 19",
-       "points": 1,
-       "help": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-post-7.png",
-       "source_lesson": {
-        "id": "K_The_number_line_to_20",
-        "title": "The number line to 20",
-        "url": "/lessons/k-the-number-line-to-20/",
-        "week": "W06",
-        "problem": "Exit ticket 2",
-        "helper": "nl",
-        "slug": "k-the-number-line-to-20"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "1",
-         "weeks": "W01-W10"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_K_CC-domain-post-8",
-       "n": 8,
-       "ccss": [
         "K.CC.B.4"
        ],
        "review": false,
@@ -1557,7 +1530,7 @@
        "answer_line": "1 less: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-post-8.png",
+       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-post-7.png",
        "source_lesson": {
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
@@ -1587,8 +1560,8 @@
        ]
       },
       {
-       "id": "DOMAIN_K_CC-domain-post-9",
-       "n": 9,
+       "id": "DOMAIN_K_CC-domain-post-8",
+       "n": 8,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -1612,7 +1585,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-post-9.png",
+       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-post-8.png",
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -1645,8 +1618,8 @@
        ]
       },
       {
-       "id": "DOMAIN_K_CC-domain-post-10",
-       "n": 10,
+       "id": "DOMAIN_K_CC-domain-post-9",
+       "n": 9,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -1671,7 +1644,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-post-10.png",
+       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-post-9.png",
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -1686,6 +1659,61 @@
         "7": "5",
         "70": "50"
        },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_CC-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
+       "prompt": "Circle the ten frames that show 20.",
+       "form_prompt": "Circle the ten frames that show 20.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-cc/img/DOMAIN_K_CC-domain-post-10.png",
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "week": "W10",
+        "problem": "Exit ticket 2",
+        "helper": "labeled",
+        "slug": "k-understand-20"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1722,7 +1750,8 @@
   "K.CC.B.4",
   "K.CC.B.5",
   "K.CC.C.6",
-  "K.CC.C.7"
+  "K.CC.C.7",
+  "K.NBT.A.1"
  ],
  "standards_covered": [
   "K.CC.A.1",
@@ -1731,7 +1760,8 @@
   "K.CC.B.4",
   "K.CC.B.5",
   "K.CC.C.6",
-  "K.CC.C.7"
+  "K.CC.C.7",
+  "K.NBT.A.1"
  ],
  "standards_uncovered": {},
  "left_out": {},

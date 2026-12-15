@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Addition and subtraction pathway · review day",
      "paper": "quiz-path-addition-subtraction-g3/w01.pdf",
      "key": "quiz-path-addition-subtraction-g3/w01-key.pdf",
@@ -94,7 +96,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 5
      },
      "items": [
       {
@@ -379,6 +381,8 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Addition and subtraction pathway · review day",
      "paper": "quiz-path-addition-subtraction-g3/w02.pdf",
      "key": "quiz-path-addition-subtraction-g3/w02-key.pdf",
@@ -443,7 +447,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {

@@ -25,13 +25,15 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Geometry pathway · review day",
      "paper": "quiz-path-geometry-pk/w01.pdf",
      "key": "quiz-path-geometry-pk/w01-key.pdf",
      "html": "quiz-path-geometry-pk/w01.html",
      "key_html": "quiz-path-geometry-pk/w01-key.html",
-     "pages": 2,
-     "minutes": 9,
+     "pages": 1,
+     "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -40,24 +42,26 @@
        "slug": "pk-identify-and-name-circles-and-triangles",
        "id": "PK_Identify_and_name_circles_and_triangles",
        "title": "Identify and name circles and triangles"
-      },
-      {
-       "slug": "pk-describe-position",
-       "id": "PK_Describe_position",
-       "title": "Describe position"
-      },
-      {
-       "slug": "pk-identify-and-name-shapes-with-4-sides",
-       "id": "PK_Identify_and_name_shapes_with_4_sides",
-       "title": "Identify and name shapes with 4 sides"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 12,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
+        "where": "quiz-path-geometry-pk W01",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W01",
+        "rule": "count",
+        "msg": "3 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-geometry-pk W01 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -89,42 +93,6 @@
        {
         "level": "WARN",
         "where": "quiz-path-geometry-pk W01 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W01 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W01 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W01 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W01 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W01 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W01 6",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        }
@@ -236,6 +204,169 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Trace the circle.",
+       "form_prompt": "Trace the circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the circle traced",
+       "accept": [
+        "the circle traced"
+       ],
+       "paper_answer": "the circle traced",
+       "answer_full": "the circle traced",
+       "points": 1,
+       "help": "Trace the circle.",
+       "read_aloud": "Trace the circle.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-pk/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "PK_Identify_and_name_circles_and_triangles",
+        "title": "Identify and name circles and triangles",
+        "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
+        "slug": "pk-identify-and-name-circles-and-triangles",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "trace"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Geometry pathway · review day",
+     "paper": "quiz-path-geometry-pk/w02.pdf",
+     "key": "quiz-path-geometry-pk/w02-key.pdf",
+     "html": "quiz-path-geometry-pk/w02.html",
+     "key_html": "quiz-path-geometry-pk/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "pk-describe-position",
+       "id": "PK_Describe_position",
+       "title": "Describe position"
+      },
+      {
+       "slug": "pk-identify-and-name-shapes-with-4-sides",
+       "id": "PK_Identify_and_name_shapes_with_4_sides",
+       "title": "Identify and name shapes with 4 sides"
+      },
+      {
+       "slug": "pk-recognise-and-name-3-d-shapes",
+       "id": "PK_Recognise_and_name_3_D_shapes",
+       "title": "Recognize and name 3-D shapes"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 12,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W02 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-geometry-pk-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
         "K.G.A.1"
        ],
        "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
@@ -259,15 +390,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-pk/w01.html",
-        "cell": "youdo-2"
+        "html": "quiz-path-geometry-pk/w02.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",
         "url": "/lessons/pk-describe-position/",
         "slug": "pk-describe-position",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "Exit ticket 1",
         "helper": "pos"
        },
@@ -280,8 +411,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w01-4",
-       "n": 4,
+       "id": "quiz-path-geometry-pk-w02-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -307,15 +438,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-pk/w01.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-geometry-pk/w02.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",
         "url": "/lessons/pk-describe-position/",
         "slug": "pk-describe-position",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 1",
         "helper": "_w"
        },
@@ -328,8 +459,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w01-5",
-       "n": 5,
+       "id": "quiz-path-geometry-pk-w02-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -355,15 +486,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-pk/w01.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-geometry-pk/w02.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "PK_Identify_and_name_shapes_with_4_sides",
         "title": "Identify and name shapes with 4 sides",
         "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
         "slug": "pk-identify-and-name-shapes-with-4-sides",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "Exit ticket 1",
         "helper": "side"
        },
@@ -376,8 +507,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w01-6",
-       "n": 6,
+       "id": "quiz-path-geometry-pk-w02-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -403,15 +534,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-pk/w01.html",
-        "cell": "youdo-5"
+        "html": "quiz-path-geometry-pk/w02.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "PK_Identify_and_name_shapes_with_4_sides",
         "title": "Identify and name shapes with 4 sides",
         "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
         "slug": "pk-identify-and-name-shapes-with-4-sides",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 1",
         "helper": "opts"
        },
@@ -422,160 +553,10 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
-      }
-     ]
-    },
-    "w02": {
-     "name": "Week 2 quiz",
-     "week": 2,
-     "subtitle": "Geometry pathway · review day",
-     "paper": "quiz-path-geometry-pk/w02.pdf",
-     "key": "quiz-path-geometry-pk/w02-key.pdf",
-     "html": "quiz-path-geometry-pk/w02.html",
-     "key_html": "quiz-path-geometry-pk/w02-key.html",
-     "pages": 2,
-     "minutes": 12,
-     "merged_weeks": [
-      3
-     ],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "pk-recognise-and-name-3-d-shapes",
-       "id": "PK_Recognise_and_name_3_D_shapes",
-       "title": "Recognize and name 3-D shapes"
       },
       {
-       "slug": "pk-compose-shapes",
-       "id": "PK_Compose_shapes",
-       "title": "Compose shapes"
-      },
-      {
-       "slug": "pk-decompose-shapes",
-       "id": "PK_Decompose_shapes",
-       "title": "Decompose shapes"
-      },
-      {
-       "slug": "pk-describe-positions",
-       "id": "PK_Describe_positions",
-       "title": "Describe positions"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 17,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02",
-        "rule": "count",
-        "msg": "8 questions (pathway: 6)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 7",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 7",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 8",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-pk W02 8",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 1
-     },
-     "items": [
-      {
-       "id": "quiz-path-geometry-pk-w02-1",
-       "n": 1,
+       "id": "quiz-path-geometry-pk-w02-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -603,7 +584,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-0"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
@@ -623,8 +604,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w02-2",
-       "n": 2,
+       "id": "quiz-path-geometry-pk-w02-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -652,7 +633,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-1"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
@@ -670,10 +651,127 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Geometry pathway · review day",
+     "paper": "quiz-path-geometry-pk/w03.pdf",
+     "key": "quiz-path-geometry-pk/w03-key.pdf",
+     "html": "quiz-path-geometry-pk/w03.html",
+     "key_html": "quiz-path-geometry-pk/w03-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [
+      4
+     ],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "pk-compose-shapes",
+       "id": "PK_Compose_shapes",
+       "title": "Compose shapes"
       },
       {
-       "id": "quiz-path-geometry-pk-w02-3",
-       "n": 3,
+       "slug": "pk-decompose-shapes",
+       "id": "PK_Decompose_shapes",
+       "title": "Decompose shapes"
+      },
+      {
+       "slug": "pk-describe-positions",
+       "id": "PK_Describe_positions",
+       "title": "Describe positions"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 12,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-pk W03 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-geometry-pk-w03-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -699,15 +797,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-2"
+        "html": "quiz-path-geometry-pk/w03.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "PK_Compose_shapes",
         "title": "Compose shapes",
         "url": "/lessons/pk-compose-shapes/",
         "slug": "pk-compose-shapes",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 1",
         "helper": "stack"
        },
@@ -720,8 +818,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w02-4",
-       "n": 4,
+       "id": "quiz-path-geometry-pk-w03-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -747,15 +845,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-geometry-pk/w03.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "PK_Compose_shapes",
         "title": "Compose shapes",
         "url": "/lessons/pk-compose-shapes/",
         "slug": "pk-compose-shapes",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 2",
         "helper": "stack"
        },
@@ -768,8 +866,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w02-5",
-       "n": 5,
+       "id": "quiz-path-geometry-pk-w03-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -795,15 +893,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-geometry-pk/w03.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "PK_Decompose_shapes",
         "title": "Decompose shapes",
         "url": "/lessons/pk-decompose-shapes/",
         "slug": "pk-decompose-shapes",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "Exit ticket 1",
         "helper": "side"
        },
@@ -816,8 +914,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w02-6",
-       "n": 6,
+       "id": "quiz-path-geometry-pk-w03-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -843,15 +941,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-5"
+        "html": "quiz-path-geometry-pk/w03.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "PK_Decompose_shapes",
         "title": "Decompose shapes",
         "url": "/lessons/pk-decompose-shapes/",
         "slug": "pk-decompose-shapes",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 1",
         "helper": "stack"
        },
@@ -864,8 +962,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w02-7",
-       "n": 7,
+       "id": "quiz-path-geometry-pk-w03-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -891,15 +989,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-6"
+        "html": "quiz-path-geometry-pk/w03.html",
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "PK_Describe_positions",
         "title": "Describe positions",
         "url": "/lessons/pk-describe-positions/",
         "slug": "pk-describe-positions",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 1",
         "helper": "_w"
        },
@@ -912,8 +1010,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-pk-w02-8",
-       "n": 8,
+       "id": "quiz-path-geometry-pk-w03-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -939,15 +1037,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-geometry-pk/w02.html",
-        "cell": "youdo-7"
+        "html": "quiz-path-geometry-pk/w03.html",
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "PK_Describe_positions",
         "title": "Describe positions",
         "url": "/lessons/pk-describe-positions/",
         "slug": "pk-describe-positions",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 2",
         "helper": "_w"
        },

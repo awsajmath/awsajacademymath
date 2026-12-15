@@ -628,10 +628,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24.; 24; 16",
+       "answer": "24; 24; 16",
        "accept": [
-        "24.; 24; 16",
-        "24., 24, 16"
+        "24; 24; 16",
+        "24, 24, 16"
        ],
        "paper_answer": "3 × 8 = 24",
        "answer_full": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.",
@@ -941,7 +941,7 @@
    "step": "g3-properties-of-multiplication-commutative-identity-and-distributive",
    "title": "Properties of multiplication: commutative, identity and distributive",
    "ccss": "3.OA.B.5",
-   "role": "prerequisite",
+   "role": "key skill",
    "lessons": [
     "G3_Properties_of_multiplication"
    ]
@@ -951,7 +951,7 @@
    "step": "g3-two-step-word-problems-with-the-four-operations",
    "title": "Two-step word problems with the four operations",
    "ccss": "3.OA.D.8",
-   "role": "prerequisite",
+   "role": "key skill",
    "lessons": [
     "G3_Two_step_word_problems_with_the_four_operations"
    ]

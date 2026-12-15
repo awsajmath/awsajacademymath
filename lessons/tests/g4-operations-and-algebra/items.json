@@ -50,7 +50,7 @@
     {
      "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
      "title": "Follow a given rule to extend a number pattern",
-     "week": "W32",
+     "week": "W31",
      "codes": [
       "4.OA.C.5"
      ],
@@ -168,7 +168,7 @@
      "name": "Pre-assessment",
      "paper": "g4-operations-and-algebra/standard-pre.pdf",
      "key": "g4-operations-and-algebra/standard-pre-key.pdf",
-     "pages": 5,
+     "pages": 7,
      "minutes": 9,
      "items": [
       {
@@ -402,7 +402,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": "T"
        },
@@ -424,12 +424,13 @@
        "review": false,
        "ccss_label": "4.OA.C.5",
        "prompt": "Start at 9. Add 6 each time.",
-       "form_prompt": "Start at 9. Add 6 each time.",
-       "form": "as on paper",
+       "form_prompt": "Start at 9. Add 6 each time. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "15, 21, 27, 33",
+       "answer": "15; 21; 27; 33",
        "accept": [
+        "15; 21; 27; 33",
         "15, 21, 27, 33"
        ],
        "paper_answer": "15, 21, 27, 33",
@@ -446,7 +447,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "T"
        },
@@ -537,7 +538,7 @@
      "name": "Post-assessment",
      "paper": "g4-operations-and-algebra/standard-post.pdf",
      "key": "g4-operations-and-algebra/standard-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -731,7 +732,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": "T"
        },
@@ -753,12 +754,13 @@
        "review": false,
        "ccss_label": "4.OA.C.5",
        "prompt": "Start at 5. Add 5 each time.",
-       "form_prompt": "Start at 5. Add 5 each time.",
-       "form": "as on paper",
+       "form_prompt": "Start at 5. Add 5 each time. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "15, 20, 25",
+       "answer": "15; 20; 25",
        "accept": [
+        "15; 20; 25",
         "15, 20, 25"
        ],
        "paper_answer": "15, 20, 25",
@@ -775,7 +777,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W32",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "T"
        },
@@ -879,7 +881,7 @@
     {
      "id": "G4_Find_emergent_features",
      "title": "Find emergent features (e.g., units digit cycle)",
-     "week": "W31",
+     "week": "W32",
      "codes": [
       "4.OA.C.5"
      ],
@@ -1006,7 +1008,7 @@
      "name": "Pre-assessment",
      "paper": "g4-operations-and-algebra/priority-pre.pdf",
      "key": "g4-operations-and-algebra/priority-pre-key.pdf",
-     "pages": 5,
+     "pages": 7,
      "minutes": 9,
      "items": [
       {
@@ -1118,7 +1120,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "two"
        },
@@ -1160,7 +1162,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "two"
        },
@@ -1202,7 +1204,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "two"
        },
@@ -1262,12 +1264,13 @@
        "review": false,
        "ccss_label": "4.OA.C.5",
        "prompt": "Start at 9. Add 6 each time.",
-       "form_prompt": "Start at 9. Add 6 each time.",
-       "form": "as on paper",
+       "form_prompt": "Start at 9. Add 6 each time. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "15, 21, 27, 33",
+       "answer": "15; 21; 27; 33",
        "accept": [
+        "15; 21; 27; 33",
         "15, 21, 27, 33"
        ],
        "paper_answer": "15, 21, 27, 33",
@@ -1375,7 +1378,7 @@
      "name": "Post-assessment",
      "paper": "g4-operations-and-algebra/priority-post.pdf",
      "key": "g4-operations-and-algebra/priority-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -1489,7 +1492,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "two"
        },
@@ -1531,7 +1534,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W32",
         "problem": "You Do 4",
         "helper": "two"
        },
@@ -1591,12 +1594,13 @@
        "review": false,
        "ccss_label": "4.OA.C.5",
        "prompt": "Start at 5. Add 5 each time.",
-       "form_prompt": "Start at 5. Add 5 each time.",
-       "form": "as on paper",
+       "form_prompt": "Start at 5. Add 5 each time. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "15, 20, 25",
+       "answer": "15; 20; 25",
        "accept": [
+        "15; 20; 25",
         "15, 20, 25"
        ],
        "paper_answer": "15, 20, 25",
@@ -1717,7 +1721,7 @@
     {
      "id": "G4_Find_emergent_features",
      "title": "Find emergent features (e.g., units digit cycle)",
-     "week": "W31",
+     "week": "W32",
      "codes": [
       "4.OA.C.5"
      ],
@@ -1844,7 +1848,7 @@
      "name": "Pre-assessment",
      "paper": "g4-operations-and-algebra/essential-pre.pdf",
      "key": "g4-operations-and-algebra/essential-pre-key.pdf",
-     "pages": 5,
+     "pages": 7,
      "minutes": 9,
      "items": [
       {
@@ -1956,7 +1960,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "two"
        },
@@ -1998,7 +2002,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "two"
        },
@@ -2040,7 +2044,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W32",
         "problem": "Exit ticket 2",
         "helper": "two"
        },
@@ -2100,12 +2104,13 @@
        "review": false,
        "ccss_label": "4.OA.C.5",
        "prompt": "Start at 9. Add 6 each time.",
-       "form_prompt": "Start at 9. Add 6 each time.",
-       "form": "as on paper",
+       "form_prompt": "Start at 9. Add 6 each time. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "15, 21, 27, 33",
+       "answer": "15; 21; 27; 33",
        "accept": [
+        "15; 21; 27; 33",
         "15, 21, 27, 33"
        ],
        "paper_answer": "15, 21, 27, 33",
@@ -2213,7 +2218,7 @@
      "name": "Post-assessment",
      "paper": "g4-operations-and-algebra/essential-post.pdf",
      "key": "g4-operations-and-algebra/essential-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -2327,7 +2332,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "two"
        },
@@ -2369,7 +2374,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W32",
         "problem": "You Do 4",
         "helper": "two"
        },
@@ -2429,12 +2434,13 @@
        "review": false,
        "ccss_label": "4.OA.C.5",
        "prompt": "Start at 5. Add 5 each time.",
-       "form_prompt": "Start at 5. Add 5 each time.",
-       "form": "as on paper",
+       "form_prompt": "Start at 5. Add 5 each time. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "15, 20, 25",
+       "answer": "15; 20; 25",
        "accept": [
+        "15; 20; 25",
         "15, 20, 25"
        ],
        "paper_answer": "15, 20, 25",
@@ -2554,9 +2560,9 @@
   "skills": [
    {
     "n": 1,
-    "key_lesson": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
-    "key_title": "Follow a given rule to extend a number pattern",
-    "key_slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+    "key_lesson": "G4_Extend_growing_shape_patterns",
+    "key_title": "Extend growing shape patterns",
+    "key_slug": "g4-extend-growing-shape-patterns",
     "ccss": [
      "4.OA.C.5"
     ],
@@ -2567,9 +2573,9 @@
       "title": "10 more, 10 less"
      },
      "G2": {
-      "slug": "g2-find-1-10-or-100-more-or-less",
-      "lesson": "G2_Find_1_10_or_100_more_or_less",
-      "title": "Find 1, 10 or 100 more or less"
+      "slug": "g2-spot-the-pattern",
+      "lesson": "G2_Spot_the_pattern",
+      "title": "Spot the pattern"
      },
      "G3": {
       "slug": "g3-find-the-rule-in-an-input-output-table",
@@ -2726,45 +2732,47 @@
     "id": "G4_OA_3-part1-G2-1",
     "n": 3,
     "ccss": [
+     "2.NBT.B.5",
      "2.NBT.B.8"
     ],
     "review": false,
-    "ccss_label": "2.NBT.B.8",
-    "prompt": "Find 1 more than 499.",
-    "form_prompt": "Find 1 more than 499. 1 more than 499 is ___",
+    "ccss_label": "2.NBT.B.5 · 2.NBT.B.8",
+    "prompt": "295 comes out of the machine. What number went in?",
+    "form_prompt": "295 comes out of the machine. What number went in?",
     "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "500",
+    "answer": "225",
     "accept": [
-     "500"
+     "225"
     ],
-    "paper_answer": "500",
-    "answer_full": "500",
+    "paper_answer": "225",
+    "answer_full": "225 (295 − 70)",
     "points": 1,
-    "help": "Say: \"Find 1 more than 499.\" Read the answer line: \"1 more than 499 is blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find 1 more than 499.\" Read the answer line: \"1 more than 499 is blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"295 comes out of the machine. What number went in?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"295 comes out of the machine. What number went in?\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "1 more than 499 is ___",
+    "answer_line": null,
     "scoring": "auto",
-    "picture": false,
+    "picture": true,
     "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-part1-G2-1.png",
     "source_lesson": {
-     "id": "G2_Find_1_10_or_100_more_or_less",
-     "title": "Find 1, 10 or 100 more or less",
-     "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+     "id": "G2_Spot_the_pattern",
+     "title": "Spot the pattern",
+     "url": "/lessons/g2-spot-the-pattern/",
      "week": "W00",
-     "problem": "You Do 4",
-     "helper": ""
+     "problem": "Exit ticket 2",
+     "helper": "machine"
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "299": "499",
-     "300": "500"
+     "495": "295",
+     "50": "70",
+     "445": "225"
     },
     "grade": "G2",
     "skill": 1,
-    "rung": "g2-find-1-10-or-100-more-or-less"
+    "rung": "g2-spot-the-pattern"
    },
    {
     "id": "G4_OA_3-part1-G2-2",

@@ -638,6 +638,19 @@ def dark(hx, f=0.72):
     return '#%02x%02x%02x' % (int(r * f), int(gg * f), int(b * f))
 
 
+def unit_week(Q, n):
+    """Tim 15 Dec: a grade-level quiz belongs to its domain block and is numbered by the block's own weeks (unit week 1,
+    unit week 2 ...), so it moves with its unit when the pacing changes. Pathway quizzes: their own week n."""
+    if Q['kind'] == 'path': return n
+    b = (Q['block'].get(n) or {}).get('id')
+    ws = sorted(m for m in Q['weeks'] if (Q['block'].get(m) or {}).get('id') == b)
+    return ws.index(n) + 1 if n in ws else n
+
+
+def qname(Q, n):
+    return f'Week {unit_week(Q, n)} quiz'
+
+
 def subtitle(Q, n, its=None):
     g = Q['grade']
     if Q['kind'] == 'path': return f'{strand_label(Q["strand"], g)} pathway · review day'
@@ -666,7 +679,7 @@ def chips(Q):
 def foot_text(Q, n, sub):
     g = Q['grade']
     if Q['kind'] == 'path': return f'{strand_label(Q["strand"], g)} pathway · {gname(g)} step · Week {n} quiz · Awsaj Academy'
-    return f'{gname(g)} · {sub} · Week {n} quiz · {PNAME[Q["tr"]]} · Awsaj Academy'
+    return f'{gname(g)} · {sub} · {qname(Q, n)} (calendar week {n}) · {PNAME[Q["tr"]]} · Awsaj Academy'
 
 
 def qrange(a, b):
@@ -683,7 +696,7 @@ def build_html(Q, n, its, key=False):
     if key: ch += '<span class="qchip key">Answer key</span>'
     head = (f'<div class="hdr"><div>Name: <span style="width:96mm">&nbsp;</span></div>'
             f'<div>Date: <span style="width:44mm">&nbsp;</span></div></div>'
-            f'<div class="qtitle">{ch}<h1>Week {n} quiz</h1></div><div class="qsub">{H.escape(sub)}</div>')
+            f'<div class="qtitle">{ch}<h1>{qname(Q, n)}</h1></div><div class="qsub">{H.escape(sub)}{"" if Q["kind"] == "path" else f" · calendar week {n}"}</div>')
     foot = f'<span>{H.escape(foot_text(Q, n, sub))}</span>'
     blocks = []
     def blk(inner, grow=False):
@@ -717,7 +730,7 @@ def build_html(Q, n, its, key=False):
     style = (css + R2.LAYOUT_CSS + R2.GRADE_CSS + (R2.PK_CSS if pk else '') + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + RU.CSS3
              + (RU.KEY_DGT_CSS if key else '') + QCSS)
     body = f'pk fillg {R2.GRADE_SCALE["PK4"]}' if pk else RT._grade_body(g)
-    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Week {n} quiz · {H.escape(G_)}</title><style>{style}</style></head>'
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{qname(Q, n)} · {H.escape(G_)}</title><style>{style}</style></head>'
             f'<body class="{body}"><template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
             f'<div id="pages"></div><div id="pool">{pool}</div><script>{R2.PAGINATE_JS}</script></body></html>')
 
@@ -796,7 +809,7 @@ def notes_html(Q, n, its):
              'that are only in the picture. The student may point, say or write the answer.</li>'
              '<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right.</li></ul>')
     title = (f'Week {n} quiz · {H.escape(strand_label(Q["strand"], g))} pathway · {gname(g)} step · Key' if Q['kind'] == 'path'
-             else f'Week {n} quiz · {gname(g)} · {PNAME[Q["tr"]]} · Key')
+             else f'{qname(Q, n)} · {gname(g)} · {PNAME[Q["tr"]]} · Key')
     return (f'<style>{NX_CSS}</style><h1>{title}<small>answers, accepted forms, CCSS, source lessons, read-aloud</small></h1>'
             f'{lead}<table class="kt">{head}{"".join(rows)}</table>'
             f'<h2 class="nx">What to do next</h2><table class="nx"><tr><th style="width:16mm">Questions</th><th style="width:62mm">Lesson</th>'
@@ -879,7 +892,7 @@ def write_items(Q, built):
     v = dict(name=PNAME[Q['tr']] + ('' if Q['kind'] == 'path' else ' pacing'), forms={})
     for n, (its, pages, F, L) in sorted(built.items()):
         fk = f'w{n:02d}'
-        v['forms'][fk] = dict(name=f'Week {n} quiz', week=n, subtitle=subtitle(Q, n), paper=f'{sl}/{fk}.pdf', key=f'{sl}/{fk}-key.pdf',
+        v['forms'][fk] = dict(name=qname(Q, n), week=n, unit_week=unit_week(Q, n), block=(Q.get('block', {}).get(n) or {}).get('name'), subtitle=subtitle(Q, n), paper=f'{sl}/{fk}.pdf', key=f'{sl}/{fk}-key.pdf',
                               html=f'{sl}/{fk}.html', key_html=f'{sl}/{fk}-key.html', pages=pages, minutes=round(len(its) * 1.5),
                               merged_weeks=Q['merged'].get(n, []), sampled_out=Q['sampled'].get(n, []), left_out=(Q.get('missing') or {}).get(n, []),
                               lessons=[dict(slug=x.slug, id=x.id, title=x.l.title) for x in Q['weeks'][n]],

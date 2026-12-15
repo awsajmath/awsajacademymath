@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W30",
+   "test_week": "W14",
    "lessons": [
     {
      "id": "G3_Patterns_on_the_multiplication_table",
      "title": "Patterns on the multiplication table",
-     "week": "W29",
+     "week": "W13",
      "codes": [
       "3.OA.D.9",
       "3.OA.C.7"
@@ -42,7 +42,7 @@
     {
      "id": "G3_Find_the_rule_in_an_input_output_table",
      "title": "Find the rule in an input-output table",
-     "week": "W29",
+     "week": "W13",
      "codes": [
       "3.OA.D.9"
      ],
@@ -51,7 +51,7 @@
     {
      "id": "G3_Properties_of_multiplication",
      "title": "Properties of multiplication: commutative, identity and distributive",
-     "week": "W30",
+     "week": "W14",
      "codes": [
       "3.OA.B.5"
      ],
@@ -60,7 +60,7 @@
     {
      "id": "G3_Two_step_word_problems_with_the_four_operations",
      "title": "Two-step word problems with the four operations",
-     "week": "W30",
+     "week": "W14",
      "codes": [
       "3.OA.D.8"
      ],
@@ -197,7 +197,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "mchart"
        },
@@ -236,7 +236,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "mchart"
        },
@@ -274,7 +274,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "IO"
        },
@@ -312,7 +312,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "IO"
        },
@@ -350,7 +350,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -390,7 +390,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "arr"
        },
@@ -429,7 +429,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "bar"
        },
@@ -468,7 +468,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "bar"
        },
@@ -518,7 +518,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": "mchart"
        },
@@ -560,7 +560,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -598,7 +598,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "IO"
        },
@@ -636,7 +636,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": "IO"
        },
@@ -674,7 +674,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -715,7 +715,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "side"
        },
@@ -753,7 +753,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -773,10 +773,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24.; 24; 16",
+       "answer": "24; 24; 16",
        "accept": [
-        "24.; 24; 16",
-        "24., 24, 16"
+        "24; 24; 16",
+        "24, 24, 16"
        ],
        "paper_answer": "3 × 8 = 24",
        "answer_full": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.",
@@ -792,7 +792,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 3",
         "helper": "bar"
        },
@@ -806,12 +806,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W30",
+   "test_week": "W14",
    "lessons": [
     {
      "id": "G3_Patterns_on_the_multiplication_table",
      "title": "Patterns on the multiplication table",
-     "week": "W29",
+     "week": "W12",
      "codes": [
       "3.OA.D.9",
       "3.OA.C.7"
@@ -821,7 +821,7 @@
     {
      "id": "G3_Find_the_rule_in_an_input_output_table",
      "title": "Find the rule in an input-output table",
-     "week": "W29",
+     "week": "W13",
      "codes": [
       "3.OA.D.9"
      ],
@@ -830,7 +830,7 @@
     {
      "id": "G3_Properties_of_multiplication",
      "title": "Properties of multiplication: commutative, identity and distributive",
-     "week": "W30",
+     "week": "W13",
      "codes": [
       "3.OA.B.5"
      ],
@@ -839,7 +839,7 @@
     {
      "id": "G3_Two_step_word_problems_with_the_four_operations",
      "title": "Two-step word problems with the four operations",
-     "week": "W30",
+     "week": "W13",
      "codes": [
       "3.OA.D.8"
      ],
@@ -976,7 +976,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "mchart"
        },
@@ -1015,7 +1015,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "mchart"
        },
@@ -1053,7 +1053,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "IO"
        },
@@ -1091,7 +1091,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "IO"
        },
@@ -1129,7 +1129,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1169,7 +1169,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "arr"
        },
@@ -1208,7 +1208,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "bar"
        },
@@ -1247,7 +1247,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": "bar"
        },
@@ -1297,7 +1297,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W12",
         "problem": "You Do 2",
         "helper": "mchart"
        },
@@ -1339,7 +1339,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W12",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1377,7 +1377,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "IO"
        },
@@ -1415,7 +1415,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": "IO"
        },
@@ -1453,7 +1453,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1494,7 +1494,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "side"
        },
@@ -1532,7 +1532,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1552,10 +1552,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24.; 24; 16",
+       "answer": "24; 24; 16",
        "accept": [
-        "24.; 24; 16",
-        "24., 24, 16"
+        "24; 24; 16",
+        "24, 24, 16"
        ],
        "paper_answer": "3 × 8 = 24",
        "answer_full": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.",
@@ -1571,7 +1571,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 3",
         "helper": "bar"
        },
@@ -1585,12 +1585,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W30",
+   "test_week": "W15",
    "lessons": [
     {
      "id": "G3_Patterns_on_the_multiplication_table",
      "title": "Patterns on the multiplication table",
-     "week": "W29",
+     "week": "W13",
      "codes": [
       "3.OA.D.9",
       "3.OA.C.7"
@@ -1600,7 +1600,7 @@
     {
      "id": "G3_Find_the_rule_in_an_input_output_table",
      "title": "Find the rule in an input-output table",
-     "week": "W29",
+     "week": "W14",
      "codes": [
       "3.OA.D.9"
      ],
@@ -1609,7 +1609,7 @@
     {
      "id": "G3_Properties_of_multiplication",
      "title": "Properties of multiplication: commutative, identity and distributive",
-     "week": "W30",
+     "week": "W15",
      "codes": [
       "3.OA.B.5"
      ],
@@ -1618,7 +1618,7 @@
     {
      "id": "G3_Two_step_word_problems_with_the_four_operations",
      "title": "Two-step word problems with the four operations",
-     "week": "W30",
+     "week": "W15",
      "codes": [
       "3.OA.D.8"
      ],
@@ -1755,7 +1755,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "mchart"
        },
@@ -1794,7 +1794,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "mchart"
        },
@@ -1832,7 +1832,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "IO"
        },
@@ -1870,7 +1870,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "IO"
        },
@@ -1908,7 +1908,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1948,7 +1948,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "arr"
        },
@@ -1987,7 +1987,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 1",
         "helper": "bar"
        },
@@ -2026,7 +2026,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": "bar"
        },
@@ -2076,7 +2076,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": "mchart"
        },
@@ -2118,7 +2118,7 @@
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2156,7 +2156,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "IO"
        },
@@ -2194,7 +2194,7 @@
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "IO"
        },
@@ -2232,7 +2232,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -2273,7 +2273,7 @@
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 1",
         "helper": "side"
        },
@@ -2311,7 +2311,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2331,10 +2331,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24.; 24; 16",
+       "answer": "24; 24; 16",
        "accept": [
-        "24.; 24; 16",
-        "24., 24, 16"
+        "24; 24; 16",
+        "24, 24, 16"
        ],
        "paper_answer": "3 × 8 = 24",
        "answer_full": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.",
@@ -2350,7 +2350,7 @@
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 3",
         "helper": "bar"
        },
@@ -2417,9 +2417,9 @@
       "title": "Make arrays"
      },
      "G1": {
-      "slug": "g1-flexibly-partition-numbers-to-100",
-      "lesson": "G1_Flexibly_partition_numbers_to_100",
-      "title": "Flexibly partition numbers to 100"
+      "slug": "g1-doubling-and-halving",
+      "lesson": "G1_Doubling_and_halving",
+      "title": "Doubling and halving"
      },
      "G2": {
       "slug": "g2-use-arrays",
@@ -2664,48 +2664,45 @@
     "id": "G3_OA_4-part1-G1-2",
     "n": 5,
     "ccss": [
-     "1.NBT.B.2"
+     "1.OA.C.6"
     ],
     "review": false,
-    "ccss_label": "1.NBT.B.2",
-    "prompt": "Tiny says: “84 = 20 + 60.” Circle True or False.",
-    "form_prompt": "Tiny says: “84 = 20 + 60.” Circle True or False.",
+    "ccss_label": "1.OA.C.6",
+    "prompt": "Draw the double. Complete.",
+    "form_prompt": "Draw the double. Complete. 2 + 2 = ___",
     "form": "as on paper",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "False",
+    "answer": "4",
     "accept": [
-     "False",
-     "false"
+     "4"
     ],
-    "paper_answer": "False",
-    "answer_full": "False. 20 + 60 = 80, not 84.",
+    "paper_answer": "Draw 2 more cubes",
+    "answer_full": "Draw 2 more cubes (4 in all). 2 + 2 = 4",
     "points": 1,
-    "help": "Say: \"Tiny says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Tiny says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "True False",
+    "answer_line": "2 + 2 = ___",
     "scoring": "auto",
-    "picture": false,
+    "picture": true,
     "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-part1-G1-2.png",
     "source_lesson": {
-     "id": "G1_Flexibly_partition_numbers_to_100",
-     "title": "Flexibly partition numbers to 100",
-     "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
+     "id": "G1_Doubling_and_halving",
+     "title": "Doubling and halving",
+     "url": "/lessons/g1-doubling-and-halving/",
      "week": "W00",
-     "problem": "Exit ticket 2",
-     "helper": ""
+     "problem": "You Do 1",
+     "helper": "pair"
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "30": "20",
-     "40": "60",
-     "74": "84",
-     "70": "80"
+     "4": "2",
+     "8": "4"
     },
     "grade": "G1",
     "skill": 2,
-    "rung": "g1-flexibly-partition-numbers-to-100"
+    "rung": "g1-doubling-and-halving"
    },
    {
     "id": "G3_OA_4-part1-G1-3",

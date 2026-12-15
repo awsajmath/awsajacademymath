@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W25",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G1_Make_tally_charts",
      "title": "Make tally charts",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.C.4"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G1_Tables",
      "title": "Tables",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.C.4"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G1_Block_diagrams",
      "title": "Block diagrams",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -60,7 +60,7 @@
     {
      "id": "G1_Draw_pictograms_1_1",
      "title": "Draw pictograms (1-1)",
-     "week": "W24",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -70,7 +70,7 @@
     {
      "id": "G1_Interpret_pictograms_1_1",
      "title": "Interpret pictograms (1-1)",
-     "week": "W25",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -147,7 +147,7 @@
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -188,7 +188,7 @@
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W23",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": "dtable"
        },
@@ -226,7 +226,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -266,7 +266,7 @@
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W24",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -311,7 +311,7 @@
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -360,7 +360,7 @@
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -405,7 +405,7 @@
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W23",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -443,7 +443,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -483,7 +483,7 @@
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W24",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -524,7 +524,7 @@
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -538,12 +538,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W25",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G1_Make_tally_charts",
      "title": "Make tally charts",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.C.4"
      ],
@@ -552,7 +552,7 @@
     {
      "id": "G1_Tables",
      "title": "Tables",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.C.4"
      ],
@@ -561,7 +561,7 @@
     {
      "id": "G1_Block_diagrams",
      "title": "Block diagrams",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -571,7 +571,7 @@
     {
      "id": "G1_Draw_pictograms_1_1",
      "title": "Draw pictograms (1-1)",
-     "week": "W24",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -581,7 +581,7 @@
     {
      "id": "G1_Interpret_pictograms_1_1",
      "title": "Interpret pictograms (1-1)",
-     "week": "W25",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -658,7 +658,7 @@
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -699,7 +699,7 @@
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W23",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": "dtable"
        },
@@ -737,7 +737,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -777,7 +777,7 @@
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W24",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -822,7 +822,7 @@
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -871,7 +871,7 @@
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -916,7 +916,7 @@
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W23",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -954,7 +954,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -994,7 +994,7 @@
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W24",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1035,7 +1035,7 @@
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -1049,12 +1049,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W25",
+   "test_week": "W19",
    "lessons": [
     {
      "id": "G1_Make_tally_charts",
      "title": "Make tally charts",
-     "week": "W23",
+     "week": "W18",
      "codes": [
       "1.MD.C.4"
      ],
@@ -1063,7 +1063,7 @@
     {
      "id": "G1_Tables",
      "title": "Tables",
-     "week": "W23",
+     "week": "W18",
      "codes": [
       "1.MD.C.4"
      ],
@@ -1072,7 +1072,7 @@
     {
      "id": "G1_Block_diagrams",
      "title": "Block diagrams",
-     "week": "W23",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -1082,7 +1082,7 @@
     {
      "id": "G1_Draw_pictograms_1_1",
      "title": "Draw pictograms (1-1)",
-     "week": "W24",
+     "week": "W19",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -1092,7 +1092,7 @@
     {
      "id": "G1_Interpret_pictograms_1_1",
      "title": "Interpret pictograms (1-1)",
-     "week": "W25",
+     "week": "W19",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -1169,7 +1169,7 @@
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -1210,7 +1210,7 @@
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W23",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "dtable"
        },
@@ -1248,7 +1248,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W23",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -1288,7 +1288,7 @@
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W24",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1333,7 +1333,7 @@
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -1382,7 +1382,7 @@
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -1427,7 +1427,7 @@
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W23",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -1465,7 +1465,7 @@
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W23",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -1505,7 +1505,7 @@
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W24",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1546,7 +1546,7 @@
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },

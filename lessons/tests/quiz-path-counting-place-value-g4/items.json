@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
      "paper": "quiz-path-counting-place-value-g4/w01.pdf",
      "key": "quiz-path-counting-place-value-g4/w01-key.pdf",
@@ -82,7 +84,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 6
      },
      "items": [
       {
@@ -140,25 +142,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NBT.A.2"
+        "2.NBT.B.8"
        ],
-       "prompt": "Find 7,904 + 100.",
-       "form_prompt": "Find 7,904 + 100. 7,904 + 100 = ___",
+       "prompt": "Find 4,256 − 100. Circle the place that changes.",
+       "form_prompt": "Find 4,256 − 100. Circle the place that changes. 4,256 − 100 = ___ thousands hundreds tens ones",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,004",
+       "answer": "4,156",
        "accept": [
-        "8,004",
-        "8004"
+        "4,156",
+        "4156"
        ],
-       "paper_answer": "8,004",
-       "answer_full": "8,004",
+       "paper_answer": "4,156; the hundreds",
+       "answer_full": "4,156; the hundreds",
        "points": 1,
-       "help": "Find 7,904 + 100. What is 7,904 plus 100?",
-       "read_aloud": "Find 7,904 + 100. What is 7,904 plus 100?",
+       "help": "Find 4,256 − 100. Circle the place that changes. What is 4,256 minus 100?",
+       "read_aloud": "Find 4,256 − 100. Circle the place that changes. What is 4,256 minus 100?",
        "model_boxes": false,
-       "answer_line": "7,904 + 100 = ___",
+       "answer_line": "4,256 − 100 = ___ thousands hundreds tens ones",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -169,14 +171,14 @@
         "url": "/lessons/g4-numbers-to-10000/",
         "slug": "g4-numbers-to-10000",
         "week": "Week 1",
-        "problem": "You Do 8",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "6904": "7904",
-        "7004": "8004"
+        "1256": "4256",
+        "1156": "4156"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -191,40 +193,42 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 70,300 = (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "70,000 + 300",
-       "accept": [
-        "70,000 + 300",
-        "70000 + 300"
+       "prompt": "Circle all the numbers with a 7 in the ten thousands place.",
+       "form_prompt": "Circle all the numbers with a 7 in the ten thousands place.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "70,503",
+        "17,350",
+        "71,035",
+        "7,350"
        ],
-       "paper_answer": "70,000 + 300",
-       "answer_full": "70,000 + 300",
+       "answer": "71,035 and 70,503",
+       "accept": [
+        "71,035 and 70,503",
+        "71035 and 70503"
+       ],
+       "paper_answer": "71,035 and 70,503",
+       "answer_full": "71,035 and 70,503",
        "points": 1,
-       "help": "Complete. What numbers are missing in the number sentence?",
-       "read_aloud": "Complete. What numbers are missing in the number sentence?",
+       "help": "Circle all the numbers with a 7 in the ten thousands place. Is it 70,503, 17,350, 71,035 or 7,350?",
+       "read_aloud": "Circle all the numbers with a 7 in the ten thousands place. Is it 70,503, 17,350, 71,035 or 7,350?",
        "model_boxes": false,
-       "answer_line": "70,300 = ___ + ___",
+       "answer_line": "70,503 17,350 71,035 7,350",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w01.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G4_Numbers_to_100000",
         "title": "Numbers to 100,000",
         "url": "/lessons/g4-numbers-to-100000/",
         "slug": "g4-numbers-to-100000",
         "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": "pwl"
+        "problem": "You Do 6",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -240,38 +244,35 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "What number is shown?",
-       "form_prompt": "What number is shown?",
+       "prompt": "Write the numeral.",
+       "form_prompt": "Write the numeral. forty-one thousand, two hundred six ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24,153",
+       "answer": "41,206",
        "accept": [
-        "24,153",
-        "24153"
+        "41,206",
+        "41206"
        ],
-       "paper_answer": "24,153",
-       "answer_full": "24,153",
+       "paper_answer": "41,206",
+       "answer_full": "41,206",
        "points": 1,
-       "help": "What number is shown? What number is missing in box?",
-       "read_aloud": "What number is shown? What number is missing in box?",
+       "help": "Write the numeral. What number is missing in box?",
+       "read_aloud": "Write the numeral. What number is missing in box?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "forty-one thousand, two hundred six ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w01.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G4_Numbers_to_100000",
         "title": "Numbers to 100,000",
         "url": "/lessons/g4-numbers-to-100000/",
         "slug": "g4-numbers-to-100000",
         "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "pvc"
+        "problem": "You Do 7",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -289,42 +290,40 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Circle all the numbers with a 5 in the hundred thousands place.",
-       "form_prompt": "Circle all the numbers with a 5 in the hundred thousands place.",
+       "prompt": "Write the numeral for three hundred thousand, forty-two.",
+       "form_prompt": "Write the numeral for three hundred thousand, forty-two.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "50,300",
-        "512,064",
-        "152,064",
-        "500,300"
-       ],
-       "answer": "512,064 and 500,300",
+       "kind": "number",
+       "choices": [],
+       "answer": "300,042",
        "accept": [
-        "512,064 and 500,300",
-        "512064 and 500300"
+        "300,042",
+        "300042"
        ],
-       "paper_answer": "512,064 and 500,300",
-       "answer_full": "512,064 and 500,300",
+       "paper_answer": "300,042",
+       "answer_full": "300,042",
        "points": 1,
-       "help": "Circle all the numbers with a 5 in the hundred thousands place. Is it 50,300, 512,064, 152,064 or 500,300?",
-       "read_aloud": "Circle all the numbers with a 5 in the hundred thousands place. Is it 50,300, 512,064, 152,064 or 500,300?",
+       "help": "Write the numeral for three hundred thousand, forty-two.",
+       "read_aloud": "Write the numeral for three hundred thousand, forty-two.",
        "model_boxes": false,
-       "answer_line": "50,300 512,064 152,064 500,300",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g4/w01.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
         "id": "G4_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g4-numbers-to-1000000/",
         "slug": "g4-numbers-to-1000000",
         "week": "Week 1",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "pvc"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -340,34 +339,38 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Write < or >.",
-       "form_prompt": "Write < or >. 99,999 ___ 100,000",
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "<",
+       "answer": "215,403",
        "accept": [
-        "<"
+        "215,403",
+        "215403"
        ],
-       "paper_answer": "<",
-       "answer_full": "<",
+       "paper_answer": "215,403",
+       "answer_full": "215,403",
        "points": 1,
-       "help": "Write < or >. What number is missing in 99,999 box 100,000?",
-       "read_aloud": "Write < or >. What number is missing in 99,999 box 100,000?",
+       "help": "What number is shown? What number is missing in box?",
+       "read_aloud": "What number is shown? What number is missing in box?",
        "model_boxes": false,
-       "answer_line": "99,999 ___ 100,000",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g4/w01.html",
+        "cell": "youdo-5"
+       },
        "source_lesson": {
         "id": "G4_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g4-numbers-to-1000000/",
         "slug": "g4-numbers-to-1000000",
         "week": "Week 1",
-        "problem": "You Do 7",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "pvc"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -382,6 +385,8 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
      "paper": "quiz-path-counting-place-value-g4/w02.pdf",
      "key": "quiz-path-counting-place-value-g4/w02-key.pdf",
@@ -427,7 +432,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -438,41 +443,42 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Write 207,045 in expanded form and in words.",
-       "form_prompt": "Write 207,045 in expanded form and in words.",
+       "prompt": "Circle all the ways to show 45,060.",
+       "form_prompt": "Circle all the ways to show 45,060.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "200,000 + 7,000 + 40 + 5; two hundred seven thousand, forty-five",
-       "accept": [
-        "200,000 + 7,000 + 40 + 5; two hundred seven thousand, forty-five",
-        "200000 + 7000 + 40 + 5; two hundred seven thousand, forty-five",
-        "200,000 + 7,000 + 40 + 5, two hundred seven thousand, forty-five"
+       "kind": "choice",
+       "choices": [
+        "45 thousands, 6 tens",
+        "forty-five thousand, sixty",
+        "4,000 + 500 + 60",
+        "40,000 + 5,000 + 60"
        ],
-       "paper_answer": "200,000 + 7,000 + 40 + 5; two hundred seven thousand, forty-five",
-       "answer_full": "200,000 + 7,000 + 40 + 5; two hundred seven thousand, forty-five",
+       "answer": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
+       "accept": [
+        "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
+        "40000 + 5000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens"
+       ],
+       "paper_answer": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
+       "answer_full": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
        "points": 1,
-       "help": "Write 207,045 in expanded form and in words.",
-       "read_aloud": "Write 207,045 in expanded form and in words.",
+       "help": "Circle all the ways to show 45,060.",
+       "read_aloud": "Circle all the ways to show 45,060.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "45 thousands, 6 tens forty-five thousand, sixty 4,000 + 500 + 60 40,000 + 5,000 + 60",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w02.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G4_Read_and_write_numbers_to_1000000",
         "title": "Read and write numbers to 1,000,000",
         "url": "/lessons/g4-read-and-write-numbers-to-1000000/",
         "slug": "g4-read-and-write-numbers-to-1000000",
         "week": "Week 2",
-        "problem": "Exit ticket 1",
-        "helper": "Subscript"
+        "problem": "You Do 7",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -488,38 +494,34 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Write three hundred six thousand, fifteen in standard form.",
-       "form_prompt": "Write three hundred six thousand, fifteen in standard form.",
+       "prompt": "Write 608,030 in words.",
+       "form_prompt": "Write 608,030 in words.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "306,015",
+       "answer": "six hundred eight thousand, thirty",
        "accept": [
-        "306,015",
-        "306015"
+        "six hundred eight thousand, thirty"
        ],
-       "paper_answer": "306,015",
-       "answer_full": "306,015",
+       "paper_answer": "six hundred eight thousand, thirty",
+       "answer_full": "six hundred eight thousand, thirty",
        "points": 1,
-       "help": "Write three hundred six thousand, fifteen in standard form.",
-       "read_aloud": "Write three hundred six thousand, fifteen in standard form.",
+       "help": "Write 608,030 in words.",
+       "read_aloud": "Write 608,030 in words.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w02.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G4_Read_and_write_numbers_to_1000000",
         "title": "Read and write numbers to 1,000,000",
         "url": "/lessons/g4-read-and-write-numbers-to-1000000/",
         "slug": "g4-read-and-write-numbers-to-1000000",
         "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": "pvc"
+        "problem": "You Do 8",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -758,6 +760,8 @@
     "w03": {
      "name": "Week 3 quiz",
      "week": 3,
+     "unit_week": 3,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
      "paper": "quiz-path-counting-place-value-g4/w03.pdf",
      "key": "quiz-path-counting-place-value-g4/w03-key.pdf",
@@ -1035,8 +1039,8 @@
        "paper_answer": ">",
        "answer_full": ">",
        "points": 1,
-       "help": "Write <, > or =. What number is missing in 365,008 box 356,008?",
-       "read_aloud": "Write <, > or =. What number is missing in 365,008 box 356,008?",
+       "help": "Write <, > or =. Which sign goes between 365,008 and 356,008: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 365,008 and 356,008: greater than, less than or equal to?",
        "model_boxes": false,
        "answer_line": "365,008 ___ 356,008",
        "scoring": "auto",
@@ -1114,6 +1118,8 @@
     "w04": {
      "name": "Week 4 quiz",
      "week": 4,
+     "unit_week": 4,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
      "paper": "quiz-path-counting-place-value-g4/w04.pdf",
      "key": "quiz-path-counting-place-value-g4/w04-key.pdf",
@@ -1196,7 +1202,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -1207,42 +1213,44 @@
        "ccss": [
         "4.NBT.A.3"
        ],
-       "prompt": "Round 9,877.",
-       "form_prompt": "Round 9,877. to the nearest 10: (a) ___ to the nearest 100: (b) ___ to the nearest 1,000: (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Round 54 to the nearest 10.",
+       "form_prompt": "Round 54 to the nearest 10.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "9,880; 9,900; 10,000",
+       "answer": "50",
        "accept": [
-        "9,880; 9,900; 10,000",
-        "9880; 9900; 10000",
-        "9,880, 9,900, 10,000"
+        "50"
        ],
-       "paper_answer": "10,000",
-       "answer_full": "9,880; 9,900; 10,000",
+       "paper_answer": "50",
+       "answer_full": "50",
        "points": 1,
-       "help": "Round 9,877.",
-       "read_aloud": "Round 9,877.",
+       "help": "Round 54 to the nearest 10. What number is missing in box?",
+       "read_aloud": "Round 54 to the nearest 10. What number is missing in box?",
        "model_boxes": false,
-       "answer_line": "to the nearest 10: ___ to the nearest 100: ___ to the nearest 1,000: ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g4/w04.html",
+        "cell": "youdo-0"
+       },
        "source_lesson": {
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
         "slug": "g4-round-to-the-nearest-10-100-or-1000",
         "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "rline"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "9867": "9877",
-        "9870": "9880"
+        "74": "54",
+        "70": "50",
+        "80": "60"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1257,30 +1265,24 @@
        "ccss": [
         "4.NBT.A.3"
        ],
-       "prompt": "Round 41,075 to the nearest 1,000. Circle the answer.",
-       "form_prompt": "Round 41,075 to the nearest 1,000. Circle the answer.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 40,000",
-        "b) 41,000",
-        "c) 41,100",
-        "d) 42,000"
-       ],
-       "answer": "b) 41,000",
+       "prompt": "Round 4,268.",
+       "form_prompt": "Round 4,268. to the nearest 10: (a) ___ to the nearest 100: (b) ___ to the nearest 1,000: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4,270; 4,300; 4,000",
        "accept": [
-        "b) 41,000",
-        "b) 41000",
-        "b",
-        "41,000"
+        "4,270; 4,300; 4,000",
+        "4270; 4300; 4000",
+        "4,270, 4,300, 4,000"
        ],
-       "paper_answer": "b) 41,000",
-       "answer_full": "b) 41,000",
+       "paper_answer": "4,000",
+       "answer_full": "4,270; 4,300; 4,000",
        "points": 1,
-       "help": "Round 41,075 to the nearest 1,000. Circle the answer. Is it a) 40,000, b) 41,000, c) 41,100 or d) 42,000?",
-       "read_aloud": "Round 41,075 to the nearest 1,000. Circle the answer. Is it a) 40,000, b) 41,000, c) 41,100 or d) 42,000?",
+       "help": "Round 4,268.",
+       "read_aloud": "Round 4,268.",
        "model_boxes": false,
-       "answer_line": "a) 40,000 b) 41,000 c) 41,100 d) 42,000",
+       "answer_line": "to the nearest 10: ___ to the nearest 100: ___ to the nearest 1,000: ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -1291,17 +1293,15 @@
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
         "slug": "g4-round-to-the-nearest-10-100-or-1000",
         "week": "Week 4",
-        "problem": "You Do 6",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "20000": "40000",
-        "21075": "41075",
-        "21000": "41000",
-        "21100": "41100",
-        "22000": "42000"
+        "4368": "4268",
+        "4370": "4270",
+        "4400": "4300"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

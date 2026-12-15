@@ -13,11 +13,11 @@
   "G5"
  ],
  "first_blocks": {
-  "G1": "Measurement & Data (W20)",
-  "G2": "Measurement & Data (W12)",
-  "G3": "Measurement & Data (W18)",
-  "G4": "Measurement & Data (W25)",
-  "G5": "Measurement & Data (W18)"
+  "G1": "Measurement & Data (W15)",
+  "G2": "Measurement & Data (W10)",
+  "G3": "Measurement & Data (W19)",
+  "G4": "Measurement & Data (W21)",
+  "G5": "Measurement & Data (W16)"
  },
  "normalize": [
   "strip",
@@ -34,7 +34,7 @@
  },
  "gate": {
   "fail": 0,
-  "warn": 24,
+  "warn": 28,
   "findings": [
    {
     "level": "WARN",
@@ -99,8 +99,14 @@
    {
     "level": "WARN",
     "where": "STRAND.statistics-data.G4 Step A 1",
+    "rule": "ccss",
+    "msg": "3.MD.B.3 is below G4 (the lesson has no G4 code)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.statistics-data.G4 Step A 1",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G4_Read_and_interpret_tables as the lesson has it"
+    "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_tables as the lesson has it"
    },
    {
     "level": "WARN",
@@ -112,13 +118,19 @@
     "level": "WARN",
     "where": "STRAND.statistics-data.G4 Step A 3",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G4_Two_way_tables as the lesson has it"
+    "msg": "no number to change: You Do 3 of G4_Two_way_tables as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.statistics-data.G4 Step B 1",
+    "rule": "ccss",
+    "msg": "3.MD.B.3 is below G4 (the lesson has no G4 code)"
    },
    {
     "level": "WARN",
     "where": "STRAND.statistics-data.G4 Step B 1",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_tables as the lesson has it"
+    "msg": "no number to change: You Do 1 of G4_Read_and_interpret_tables as the lesson has it"
    },
    {
     "level": "WARN",
@@ -130,7 +142,7 @@
     "level": "WARN",
     "where": "STRAND.statistics-data.G4 Step B 3",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G4_Two_way_tables as the lesson has it"
+    "msg": "no number to change: You Do 5 of G4_Two_way_tables as the lesson has it"
    },
    {
     "level": "WARN",
@@ -147,14 +159,20 @@
    {
     "level": "WARN",
     "where": "STRAND.statistics-data.G5 Step A 2",
+    "rule": "ccss",
+    "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.statistics-data.G5 Step A 2",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+    "msg": "no number to change: You Do 1 of G5_Dual_bar_charts as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.statistics-data.G5 Step A 3",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+    "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
    },
    {
     "level": "WARN",
@@ -166,19 +184,25 @@
     "level": "WARN",
     "where": "STRAND.statistics-data.G5 Step B 1",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G5_Dual_bar_charts as the lesson has it"
+    "msg": "no number to change: You Do 1 of G5_Dual_bar_charts as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.statistics-data.G5 Step B 2",
+    "rule": "ccss",
+    "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
    },
    {
     "level": "WARN",
     "where": "STRAND.statistics-data.G5 Step B 2",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+    "msg": "no number to change: You Do 3 of G5_Dual_bar_charts as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.statistics-data.G5 Step B 3",
     "rule": "numbers",
-    "msg": "no number to change: You Do 2 of G5_Line_graphs as the lesson has it"
+    "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
    }
   ]
  },
@@ -505,20 +529,26 @@
        "id": "STRAND_statistics-data_G4-rung-A-1",
        "n": 10,
        "ccss": [
-        "4.OA.A.3"
+        "3.MD.B.3"
        ],
-       "prompt": "Find how many more children chose blue than red.",
-       "form_prompt": "Find how many more children chose blue than red. ___ more children",
+       "prompt": "Circle the winner of the 50 m run.",
+       "form_prompt": "Circle the winner of the 50 m run.",
        "form": "as on paper",
-       "help": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "14",
-       "accept": [
-        "14"
+       "help": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "Amir",
+        "Dana",
+        "Rami",
+        "Omar"
        ],
-       "paper_answer": "14",
-       "read_aloud": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "answer": "Rami",
+       "accept": [
+        "Rami",
+        "rami"
+       ],
+       "paper_answer": "Rami",
+       "read_aloud": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G4-rung-A-1.png",
@@ -530,7 +560,7 @@
         "id": "G4_Read_and_interpret_tables",
         "title": "Read and interpret tables",
         "url": "/lessons/g4-read-and-interpret-tables/",
-        "problem": "Exit ticket 1"
+        "problem": "Exit ticket 2"
        }
       },
       {
@@ -572,18 +602,18 @@
        "ccss": [
         "4.OA.A.3"
        ],
-       "prompt": "How many boys go by bus?",
-       "form_prompt": "How many boys go by bus? ___ boys",
+       "prompt": "Find the missing number a.",
+       "form_prompt": "Find the missing number a. a = 30 − 21 = ___",
        "form": "as on paper",
-       "help": "Say: \"How many boys go by bus?\" Point to the picture. Read the answer line: \"blank boys\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing number a.\" Point to the picture. Read the answer line: \"a = 30 − 21 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "18",
+       "answer": "9",
        "accept": [
-        "18"
+        "9"
        ],
-       "paper_answer": "18",
-       "read_aloud": "Say: \"How many boys go by bus?\" Point to the picture. Read the answer line: \"blank boys\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "9",
+       "read_aloud": "Say: \"Find the missing number a.\" Point to the picture. Read the answer line: \"a = 30 − 21 = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G4-rung-A-3.png",
@@ -595,7 +625,7 @@
         "id": "G4_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g4-two-way-tables/",
-        "problem": "Exit ticket 1"
+        "problem": "You Do 3"
        }
       }
      ]
@@ -627,7 +657,7 @@
        "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-A-1.png",
        "step": "g5-dual-bar-charts",
        "step_title": "Dual bar charts",
-       "role": "core step",
+       "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
         "id": "G5_Dual_bar_charts",
@@ -639,6 +669,38 @@
       {
        "id": "STRAND_statistics-data_G5-rung-A-2",
        "n": 14,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many Grade 4 students chose football?",
+       "form_prompt": "How many Grade 4 students chose football? ___ students",
+       "form": "as on paper",
+       "help": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "read_aloud": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-A-2.png",
+       "step": "g5-dual-bar-charts",
+       "step_title": "Dual bar charts",
+       "role": "another problem",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_statistics-data_G5-rung-A-3",
+       "n": 15,
        "ccss": [
         "5.G.A.2"
        ],
@@ -656,7 +718,7 @@
        "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-A-2.png",
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-A-3.png",
        "step": "g5-line-graphs",
        "step_title": "Line graphs",
        "role": "critical step",
@@ -666,39 +728,6 @@
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
         "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_statistics-data_G5-rung-A-3",
-       "n": 15,
-       "ccss": [
-        "5.G.A.2"
-       ],
-       "prompt": "Find how much colder London is than Doha in March.",
-       "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "25; 10; 15",
-       "accept": [
-        "25; 10; 15",
-        "25, 10, 15"
-       ],
-       "paper_answer": "25 − 10 = 15",
-       "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-A-3.png",
-       "step": "g5-line-graphs",
-       "step_title": "Line graphs",
-       "role": "another problem",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G5_Line_graphs",
-        "title": "Line graphs",
-        "url": "/lessons/g5-line-graphs/",
-        "problem": "Exit ticket 2"
        }
       }
      ]
@@ -1025,26 +1054,20 @@
        "id": "STRAND_statistics-data_G4-rung-B-1",
        "n": 10,
        "ccss": [
-        "4.OA.A.3"
+        "3.MD.B.3"
        ],
-       "prompt": "Circle the winner of the 50 m run.",
-       "form_prompt": "Circle the winner of the 50 m run.",
+       "prompt": "Find the books on Tuesday.",
+       "form_prompt": "Find the books on Tuesday. ___ books",
        "form": "as on paper",
-       "help": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
-       "kind": "choice",
-       "choices": [
-        "Amir",
-        "Dana",
-        "Rami",
-        "Omar"
-       ],
-       "answer": "Rami",
+       "help": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
        "accept": [
-        "Rami",
-        "rami"
+        "17"
        ],
-       "paper_answer": "Rami",
-       "read_aloud": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "17",
+       "read_aloud": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G4-rung-B-1.png",
@@ -1056,7 +1079,7 @@
         "id": "G4_Read_and_interpret_tables",
         "title": "Read and interpret tables",
         "url": "/lessons/g4-read-and-interpret-tables/",
-        "problem": "Exit ticket 2"
+        "problem": "You Do 1"
        }
       },
       {
@@ -1103,12 +1126,12 @@
        "help": "Say: \"Find a and b.\" Point to the picture. Read the answer line: \"a = blank b = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "13; 20",
+       "answer": "16; 27",
        "accept": [
-        "13; 20",
-        "13, 20"
+        "16; 27",
+        "16, 27"
        ],
-       "paper_answer": "20",
+       "paper_answer": "27",
        "read_aloud": "Say: \"Find a and b.\" Point to the picture. Read the answer line: \"a = blank b = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
@@ -1121,7 +1144,7 @@
         "id": "G4_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g4-two-way-tables/",
-        "problem": "Exit ticket 2"
+        "problem": "You Do 5"
        }
       }
      ]
@@ -1136,35 +1159,73 @@
        "ccss": [
         "3.MD.B.3"
        ],
-       "prompt": "Find the difference between adults and children in April.",
-       "form_prompt": "Find the difference between adults and children in April. ___ visitors",
+       "prompt": "How many Grade 4 students chose football?",
+       "form_prompt": "How many Grade 4 students chose football? ___ students",
        "form": "as on paper",
-       "help": "Say: \"Find the difference between adults and children in April.\" Point to the picture. Read the answer line: \"blank visitors\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "300",
+       "answer": "14",
        "accept": [
-        "300"
+        "14"
        ],
-       "paper_answer": "300",
-       "read_aloud": "Say: \"Find the difference between adults and children in April.\" Point to the picture. Read the answer line: \"blank visitors\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "14",
+       "read_aloud": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-B-1.png",
        "step": "g5-dual-bar-charts",
        "step_title": "Dual bar charts",
-       "role": "core step",
+       "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
         "id": "G5_Dual_bar_charts",
         "title": "Dual bar charts",
         "url": "/lessons/g5-dual-bar-charts/",
-        "problem": "Exit ticket 2"
+        "problem": "You Do 1"
        }
       },
       {
        "id": "STRAND_statistics-data_G5-rung-B-2",
        "n": 14,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Which sport did the most Grade 5 students choose? Circle one.",
+       "form_prompt": "Which sport did the most Grade 5 students choose? Circle one.",
+       "form": "as on paper",
+       "help": "Say: \"Which sport did the most Grade 5 students choose? Circle one.\" Point to the picture. Read the choices: \"Football\", \"Basketball\", \"Swimming\", \"Running\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "Football",
+        "Basketball",
+        "Swimming",
+        "Running"
+       ],
+       "answer": "Basketball",
+       "accept": [
+        "Basketball",
+        "basketball"
+       ],
+       "paper_answer": "Basketball",
+       "read_aloud": "Say: \"Which sport did the most Grade 5 students choose? Circle one.\" Point to the picture. Read the choices: \"Football\", \"Basketball\", \"Swimming\", \"Running\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-B-2.png",
+       "step": "g5-dual-bar-charts",
+       "step_title": "Dual bar charts",
+       "role": "another problem",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
+        "problem": "You Do 3"
+       }
+      },
+      {
+       "id": "STRAND_statistics-data_G5-rung-B-3",
+       "n": 15,
        "ccss": [
         "5.G.A.2"
        ],
@@ -1183,7 +1244,7 @@
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-B-2.png",
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-B-3.png",
        "step": "g5-line-graphs",
        "step_title": "Line graphs",
        "role": "critical step",
@@ -1193,38 +1254,6 @@
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
         "problem": "Exit ticket 2"
-       }
-      },
-      {
-       "id": "STRAND_statistics-data_G5-rung-B-3",
-       "n": 15,
-       "ccss": [
-        "5.G.A.2"
-       ],
-       "prompt": "Find the height of the plant after 5 weeks.",
-       "form_prompt": "Find the height of the plant after 5 weeks. ___ cm",
-       "form": "as on paper",
-       "help": "Say: \"Find the height of the plant after 5 weeks.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "14",
-       "accept": [
-        "14"
-       ],
-       "paper_answer": "14",
-       "read_aloud": "Say: \"Find the height of the plant after 5 weeks.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-B-3.png",
-       "step": "g5-line-graphs",
-       "step_title": "Line graphs",
-       "role": "another problem",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G5_Line_graphs",
-        "title": "Line graphs",
-        "url": "/lessons/g5-line-graphs/",
-        "problem": "You Do 2"
        }
       }
      ]

@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W23",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "G5_Convert_customary_units_of_length",
      "title": "Convert customary units of length (inches, feet, yards, miles)",
-     "week": "W19",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G5_Convert_customary_units_of_weight_and_capacity",
      "title": "Convert customary units of weight and capacity",
-     "week": "W19",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G5_Volume_counting_cubes",
      "title": "Volume - counting cubes",
-     "week": "W21",
+     "week": "W19",
      "codes": [
       "5.MD.C.3",
       "5.MD.C.4"
@@ -60,7 +60,7 @@
     {
      "id": "G5_Volume_of_a_cuboid",
      "title": "Volume of a cuboid",
-     "week": "W21",
+     "week": "W19",
      "codes": [
       "5.MD.C.5",
       "5.MD.C.5.A",
@@ -71,7 +71,7 @@
     {
      "id": "G5_Volume_of_composite_solids",
      "title": "Volume of composite solids",
-     "week": "W22",
+     "week": "W20",
      "codes": [
       "5.MD.C.5",
       "5.MD.C.5.C"
@@ -81,16 +81,16 @@
     {
      "id": "G5_The_mean",
      "title": "The mean",
-     "week": "W23",
+     "week": "W20",
      "codes": [
       "5.MD.B.2"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Fraction_line_plots",
      "title": "Fraction line plots",
-     "week": "W23",
+     "week": "W20",
      "codes": [
       "5.MD.B.2"
      ],
@@ -99,13 +99,13 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 13,
     "findings": [
      {
       "level": "WARN",
       "where": "G5.MD.2 Standard pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
@@ -133,15 +133,15 @@
      },
      {
       "level": "WARN",
-      "where": "G5.MD.2 Standard pre 7",
+      "where": "G5.MD.2 Standard pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Fraction_line_plots as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Fraction_line_plots as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.2 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
@@ -169,9 +169,15 @@
      },
      {
       "level": "WARN",
-      "where": "G5.MD.2 Standard post 7",
+      "where": "G5.MD.2 Standard post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Fraction_line_plots as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Fraction_line_plots as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.2 Standard",
+      "rule": "sampled",
+      "msg": "\"The mean\" (G5_The_mean, W20) has no problem that makes an assessment item"
      }
     ]
    },
@@ -180,8 +186,8 @@
      "name": "Pre-assessment",
      "paper": "g5-area-perimeter-and-volume/standard-pre.pdf",
      "key": "g5-area-perimeter-and-volume/standard-pre-key.pdf",
-     "pages": 5,
-     "minutes": 7,
+     "pages": 6,
+     "minutes": 6,
      "items": [
       {
        "id": "G5_MD_2-standard-pre-1",
@@ -192,31 +198,31 @@
        "review": false,
        "ccss_label": "5.MD.A.1",
        "prompt": "Convert feet to inches.",
-       "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
+       "form_prompt": "Convert feet to inches. 8 feet = ___ inches",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "96",
        "accept": [
-        "24"
+        "96"
        ],
-       "paper_answer": "24",
-       "answer_full": "24",
+       "paper_answer": "96",
+       "answer_full": "96",
        "points": 1,
-       "help": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 feet = ___ inches",
+       "answer_line": "8 feet = ___ inches",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W19",
-        "problem": "You Do 1",
-        "helper": "conv_table"
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -252,7 +258,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W19",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -291,7 +297,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W21",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -331,7 +337,7 @@
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W21",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "box"
        },
@@ -372,7 +378,7 @@
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
         "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W22",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "with_col"
        },
@@ -387,88 +393,46 @@
        ],
        "review": false,
        "ccss_label": "5.MD.B.2",
-       "prompt": "The mean of 2 numbers is 21. What is their total?",
-       "form_prompt": "The mean of 2 numbers is 21. What is their total? Total = ___",
+       "prompt": "Find the difference between the longest lace and the shortest lace.",
+       "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "42",
+       "answer": "1¾ − ¼ = 1½",
        "accept": [
-        "42"
+        "1¾ − ¼ = 1½"
        ],
-       "paper_answer": "42",
-       "answer_full": "42",
+       "paper_answer": "1¾ − ¼ = 1½ feet",
+       "answer_full": "1¾ − ¼ = 1½ feet",
        "points": 1,
-       "help": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Total = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-6.png",
-       "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "11": "21",
-        "44": "42"
-       }
-      },
-      {
-       "id": "G5_MD_2-standard-pre-7",
-       "n": 7,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Count the bead strings that are ¾ inch long.",
-       "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3 strings",
-       "answer_full": "3 strings",
-       "points": 1,
-       "help": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ strings",
+       "answer_line": "___ feet",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-7.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
         "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W23",
-        "problem": "Exit ticket 1",
+        "week": "W20",
+        "problem": "Exit ticket 2",
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 16"
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g5-area-perimeter-and-volume/standard-post.pdf",
      "key": "g5-area-perimeter-and-volume/standard-post-key.pdf",
      "pages": 2,
-     "minutes": 7,
+     "minutes": 6,
      "items": [
       {
        "id": "G5_MD_2-standard-post-1",
@@ -478,32 +442,32 @@
        ],
        "review": false,
        "ccss_label": "5.MD.A.1",
-       "prompt": "Convert yards to feet.",
-       "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
+       "prompt": "Convert feet to yards.",
+       "form_prompt": "Convert feet to yards. 24 feet = ___ yards",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "9",
+       "answer": "8",
        "accept": [
-        "9"
+        "8"
        ],
-       "paper_answer": "9",
-       "answer_full": "9",
+       "paper_answer": "8",
+       "answer_full": "8",
        "points": 1,
-       "help": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 yards = ___ feet",
+       "answer_line": "24 feet = ___ yards",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W19",
-        "problem": "You Do 2",
-        "helper": "conv_table"
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -539,7 +503,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W19",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -578,7 +542,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W21",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "cuboid"
        },
@@ -618,7 +582,7 @@
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W21",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "box"
        },
@@ -659,7 +623,7 @@
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
         "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W22",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "with_col"
        },
@@ -674,74 +638,32 @@
        ],
        "review": false,
        "ccss_label": "5.MD.B.2",
-       "prompt": "The mean of 2 numbers is 31. What is their total?",
-       "form_prompt": "The mean of 2 numbers is 31. What is their total? Total = ___",
-       "form": "as on paper",
+       "prompt": "Draw an X for each pencil length.",
+       "form_prompt": "Draw an X for each pencil length. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "62",
+       "answer": "1",
        "accept": [
-        "62"
+        "1"
        ],
-       "paper_answer": "62",
-       "answer_full": "62",
+       "paper_answer": "½: 2 X; 1: 1 X; 1½: 3 X",
+       "answer_full": "½: 2 X; 1: 1 X; 1½: 3 X",
        "points": 1,
-       "help": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw an X for each pencil length.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an X for each pencil length.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Total = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-6.png",
-       "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "11": "31",
-        "44": "62"
-       }
-      },
-      {
-       "id": "G5_MD_2-standard-post-7",
-       "n": 7,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Find the difference between the longest lace and the shortest lace.",
-       "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "1¾ − ¼ = 1½",
-       "accept": [
-        "1¾ − ¼ = 1½"
-       ],
-       "paper_answer": "1¾ − ¼ = 1½ feet",
-       "answer_full": "1¾ − ¼ = 1½ feet",
-       "points": 1,
-       "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ feet",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-7.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
         "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "fplot"
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": "make"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -753,12 +675,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W24",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "G5_Convert_customary_units_of_length",
      "title": "Convert customary units of length (inches, feet, yards, miles)",
-     "week": "W19",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -767,7 +689,7 @@
     {
      "id": "G5_Convert_customary_units_of_weight_and_capacity",
      "title": "Convert customary units of weight and capacity",
-     "week": "W20",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -776,7 +698,7 @@
     {
      "id": "G5_Volume_counting_cubes",
      "title": "Volume - counting cubes",
-     "week": "W22",
+     "week": "W18",
      "codes": [
       "5.MD.C.3",
       "5.MD.C.4"
@@ -786,7 +708,7 @@
     {
      "id": "G5_Volume_of_a_cuboid",
      "title": "Volume of a cuboid",
-     "week": "W23",
+     "week": "W19",
      "codes": [
       "5.MD.C.5",
       "5.MD.C.5.A",
@@ -797,7 +719,7 @@
     {
      "id": "G5_Volume_of_composite_solids",
      "title": "Volume of composite solids",
-     "week": "W23",
+     "week": "W19",
      "codes": [
       "5.MD.C.5",
       "5.MD.C.5.C"
@@ -807,16 +729,16 @@
     {
      "id": "G5_The_mean",
      "title": "The mean",
-     "week": "W23",
+     "week": "W20",
      "codes": [
       "5.MD.B.2"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Fraction_line_plots",
      "title": "Fraction line plots",
-     "week": "W24",
+     "week": "W20",
      "codes": [
       "5.MD.B.2"
      ],
@@ -825,13 +747,13 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 13,
     "findings": [
      {
       "level": "WARN",
       "where": "G5.MD.2 Priority pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
@@ -859,15 +781,15 @@
      },
      {
       "level": "WARN",
-      "where": "G5.MD.2 Priority pre 7",
+      "where": "G5.MD.2 Priority pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Fraction_line_plots as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Fraction_line_plots as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.2 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
@@ -895,9 +817,15 @@
      },
      {
       "level": "WARN",
-      "where": "G5.MD.2 Priority post 7",
+      "where": "G5.MD.2 Priority post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Fraction_line_plots as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Fraction_line_plots as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.2 Priority",
+      "rule": "sampled",
+      "msg": "\"The mean\" (G5_The_mean, W20) has no problem that makes an assessment item"
      }
     ]
    },
@@ -906,8 +834,8 @@
      "name": "Pre-assessment",
      "paper": "g5-area-perimeter-and-volume/priority-pre.pdf",
      "key": "g5-area-perimeter-and-volume/priority-pre-key.pdf",
-     "pages": 5,
-     "minutes": 7,
+     "pages": 6,
+     "minutes": 6,
      "items": [
       {
        "id": "G5_MD_2-priority-pre-1",
@@ -918,31 +846,31 @@
        "review": false,
        "ccss_label": "5.MD.A.1",
        "prompt": "Convert feet to inches.",
-       "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
+       "form_prompt": "Convert feet to inches. 8 feet = ___ inches",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "96",
        "accept": [
-        "24"
+        "96"
        ],
-       "paper_answer": "24",
-       "answer_full": "24",
+       "paper_answer": "96",
+       "answer_full": "96",
        "points": 1,
-       "help": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 feet = ___ inches",
+       "answer_line": "8 feet = ___ inches",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W19",
-        "problem": "You Do 1",
-        "helper": "conv_table"
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -978,7 +906,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W20",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -1017,7 +945,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W22",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -1057,7 +985,7 @@
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W23",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "box"
        },
@@ -1098,7 +1026,7 @@
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
         "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W23",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "with_col"
        },
@@ -1113,88 +1041,46 @@
        ],
        "review": false,
        "ccss_label": "5.MD.B.2",
-       "prompt": "The mean of 2 numbers is 21. What is their total?",
-       "form_prompt": "The mean of 2 numbers is 21. What is their total? Total = ___",
+       "prompt": "Find the difference between the longest lace and the shortest lace.",
+       "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "42",
+       "answer": "1¾ − ¼ = 1½",
        "accept": [
-        "42"
+        "1¾ − ¼ = 1½"
        ],
-       "paper_answer": "42",
-       "answer_full": "42",
+       "paper_answer": "1¾ − ¼ = 1½ feet",
+       "answer_full": "1¾ − ¼ = 1½ feet",
        "points": 1,
-       "help": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Total = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-6.png",
-       "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "11": "21",
-        "44": "42"
-       }
-      },
-      {
-       "id": "G5_MD_2-priority-pre-7",
-       "n": 7,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Count the bead strings that are ¾ inch long.",
-       "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3 strings",
-       "answer_full": "3 strings",
-       "points": 1,
-       "help": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ strings",
+       "answer_line": "___ feet",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-7.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
         "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W24",
-        "problem": "Exit ticket 1",
+        "week": "W20",
+        "problem": "Exit ticket 2",
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 16"
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g5-area-perimeter-and-volume/priority-post.pdf",
      "key": "g5-area-perimeter-and-volume/priority-post-key.pdf",
      "pages": 2,
-     "minutes": 7,
+     "minutes": 6,
      "items": [
       {
        "id": "G5_MD_2-priority-post-1",
@@ -1204,32 +1090,32 @@
        ],
        "review": false,
        "ccss_label": "5.MD.A.1",
-       "prompt": "Convert yards to feet.",
-       "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
+       "prompt": "Convert feet to yards.",
+       "form_prompt": "Convert feet to yards. 24 feet = ___ yards",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "9",
+       "answer": "8",
        "accept": [
-        "9"
+        "8"
        ],
-       "paper_answer": "9",
-       "answer_full": "9",
+       "paper_answer": "8",
+       "answer_full": "8",
        "points": 1,
-       "help": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 yards = ___ feet",
+       "answer_line": "24 feet = ___ yards",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W19",
-        "problem": "You Do 2",
-        "helper": "conv_table"
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1265,7 +1151,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W20",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -1304,7 +1190,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W22",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "cuboid"
        },
@@ -1344,7 +1230,7 @@
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W23",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "box"
        },
@@ -1385,7 +1271,7 @@
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
         "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W23",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "with_col"
        },
@@ -1400,74 +1286,32 @@
        ],
        "review": false,
        "ccss_label": "5.MD.B.2",
-       "prompt": "The mean of 2 numbers is 31. What is their total?",
-       "form_prompt": "The mean of 2 numbers is 31. What is their total? Total = ___",
-       "form": "as on paper",
+       "prompt": "Draw an X for each pencil length.",
+       "form_prompt": "Draw an X for each pencil length. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "62",
+       "answer": "1",
        "accept": [
-        "62"
+        "1"
        ],
-       "paper_answer": "62",
-       "answer_full": "62",
+       "paper_answer": "½: 2 X; 1: 1 X; 1½: 3 X",
+       "answer_full": "½: 2 X; 1: 1 X; 1½: 3 X",
        "points": 1,
-       "help": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw an X for each pencil length.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an X for each pencil length.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Total = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-6.png",
-       "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "11": "31",
-        "44": "62"
-       }
-      },
-      {
-       "id": "G5_MD_2-priority-post-7",
-       "n": 7,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Find the difference between the longest lace and the shortest lace.",
-       "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "1¾ − ¼ = 1½",
-       "accept": [
-        "1¾ − ¼ = 1½"
-       ],
-       "paper_answer": "1¾ − ¼ = 1½ feet",
-       "answer_full": "1¾ − ¼ = 1½ feet",
-       "points": 1,
-       "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ feet",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-7.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
         "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W24",
-        "problem": "Exit ticket 2",
-        "helper": "fplot"
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": "make"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1479,12 +1323,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W24",
+   "test_week": "W21",
    "lessons": [
     {
      "id": "G5_Convert_customary_units_of_length",
      "title": "Convert customary units of length (inches, feet, yards, miles)",
-     "week": "W19",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -1493,7 +1337,7 @@
     {
      "id": "G5_Convert_customary_units_of_weight_and_capacity",
      "title": "Convert customary units of weight and capacity",
-     "week": "W20",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -1502,7 +1346,7 @@
     {
      "id": "G5_Volume_counting_cubes",
      "title": "Volume - counting cubes",
-     "week": "W22",
+     "week": "W19",
      "codes": [
       "5.MD.C.3",
       "5.MD.C.4"
@@ -1512,7 +1356,7 @@
     {
      "id": "G5_Volume_of_a_cuboid",
      "title": "Volume of a cuboid",
-     "week": "W23",
+     "week": "W20",
      "codes": [
       "5.MD.C.5",
       "5.MD.C.5.A",
@@ -1523,7 +1367,7 @@
     {
      "id": "G5_Volume_of_composite_solids",
      "title": "Volume of composite solids",
-     "week": "W23",
+     "week": "W20",
      "codes": [
       "5.MD.C.5",
       "5.MD.C.5.C"
@@ -1533,16 +1377,16 @@
     {
      "id": "G5_The_mean",
      "title": "The mean",
-     "week": "W23",
+     "week": "W20",
      "codes": [
       "5.MD.B.2"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Fraction_line_plots",
      "title": "Fraction line plots",
-     "week": "W24",
+     "week": "W21",
      "codes": [
       "5.MD.B.2"
      ],
@@ -1551,13 +1395,13 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 13,
     "findings": [
      {
       "level": "WARN",
       "where": "G5.MD.2 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1585,15 +1429,15 @@
      },
      {
       "level": "WARN",
-      "where": "G5.MD.2 Essential pre 7",
+      "where": "G5.MD.2 Essential pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Fraction_line_plots as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Fraction_line_plots as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.2 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Convert_customary_units_of_length as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Convert_customary_units_of_length as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1621,9 +1465,15 @@
      },
      {
       "level": "WARN",
-      "where": "G5.MD.2 Essential post 7",
+      "where": "G5.MD.2 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Fraction_line_plots as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Fraction_line_plots as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.2 Essential",
+      "rule": "sampled",
+      "msg": "\"The mean\" (G5_The_mean, W20) has no problem that makes an assessment item"
      }
     ]
    },
@@ -1632,8 +1482,8 @@
      "name": "Pre-assessment",
      "paper": "g5-area-perimeter-and-volume/essential-pre.pdf",
      "key": "g5-area-perimeter-and-volume/essential-pre-key.pdf",
-     "pages": 5,
-     "minutes": 7,
+     "pages": 6,
+     "minutes": 6,
      "items": [
       {
        "id": "G5_MD_2-essential-pre-1",
@@ -1644,31 +1494,31 @@
        "review": false,
        "ccss_label": "5.MD.A.1",
        "prompt": "Convert feet to inches.",
-       "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
+       "form_prompt": "Convert feet to inches. 8 feet = ___ inches",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "96",
        "accept": [
-        "24"
+        "96"
        ],
-       "paper_answer": "24",
-       "answer_full": "24",
+       "paper_answer": "96",
+       "answer_full": "96",
        "points": 1,
-       "help": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert feet to inches.\" Read the answer line: \"8 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 feet = ___ inches",
+       "answer_line": "8 feet = ___ inches",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W19",
-        "problem": "You Do 1",
-        "helper": "conv_table"
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1704,7 +1554,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W20",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "conv_table"
        },
@@ -1743,7 +1593,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W22",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -1783,7 +1633,7 @@
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W23",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "box"
        },
@@ -1824,7 +1674,7 @@
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
         "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W23",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "with_col"
        },
@@ -1839,88 +1689,46 @@
        ],
        "review": false,
        "ccss_label": "5.MD.B.2",
-       "prompt": "The mean of 2 numbers is 21. What is their total?",
-       "form_prompt": "The mean of 2 numbers is 21. What is their total? Total = ___",
+       "prompt": "Find the difference between the longest lace and the shortest lace.",
+       "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "42",
+       "answer": "1¾ − ¼ = 1½",
        "accept": [
-        "42"
+        "1¾ − ¼ = 1½"
        ],
-       "paper_answer": "42",
-       "answer_full": "42",
+       "paper_answer": "1¾ − ¼ = 1½ feet",
+       "answer_full": "1¾ − ¼ = 1½ feet",
        "points": 1,
-       "help": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Total = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-6.png",
-       "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "11": "21",
-        "44": "42"
-       }
-      },
-      {
-       "id": "G5_MD_2-essential-pre-7",
-       "n": 7,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Count the bead strings that are ¾ inch long.",
-       "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3 strings",
-       "answer_full": "3 strings",
-       "points": 1,
-       "help": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ strings",
+       "answer_line": "___ feet",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-7.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
         "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W24",
-        "problem": "Exit ticket 1",
+        "week": "W21",
+        "problem": "Exit ticket 2",
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 16"
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 18"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g5-area-perimeter-and-volume/essential-post.pdf",
      "key": "g5-area-perimeter-and-volume/essential-post-key.pdf",
      "pages": 2,
-     "minutes": 7,
+     "minutes": 6,
      "items": [
       {
        "id": "G5_MD_2-essential-post-1",
@@ -1930,32 +1738,32 @@
        ],
        "review": false,
        "ccss_label": "5.MD.A.1",
-       "prompt": "Convert yards to feet.",
-       "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
+       "prompt": "Convert feet to yards.",
+       "form_prompt": "Convert feet to yards. 24 feet = ___ yards",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "9",
+       "answer": "8",
        "accept": [
-        "9"
+        "8"
        ],
-       "paper_answer": "9",
-       "answer_full": "9",
+       "paper_answer": "8",
+       "answer_full": "8",
        "points": 1,
-       "help": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert feet to yards.\" Read the answer line: \"24 feet = blank yards\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 yards = ___ feet",
+       "answer_line": "24 feet = ___ yards",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "week": "W19",
-        "problem": "You Do 2",
-        "helper": "conv_table"
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1991,7 +1799,7 @@
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
         "title": "Convert customary units of weight and capacity",
         "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
-        "week": "W20",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "conv_table"
        },
@@ -2030,7 +1838,7 @@
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
         "url": "/lessons/g5-volume-counting-cubes/",
-        "week": "W22",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "cuboid"
        },
@@ -2070,7 +1878,7 @@
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
-        "week": "W23",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "box"
        },
@@ -2111,7 +1919,7 @@
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
         "url": "/lessons/g5-volume-of-composite-solids/",
-        "week": "W23",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "with_col"
        },
@@ -2126,74 +1934,32 @@
        ],
        "review": false,
        "ccss_label": "5.MD.B.2",
-       "prompt": "The mean of 2 numbers is 31. What is their total?",
-       "form_prompt": "The mean of 2 numbers is 31. What is their total? Total = ___",
-       "form": "as on paper",
+       "prompt": "Draw an X for each pencil length.",
+       "form_prompt": "Draw an X for each pencil length. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "62",
+       "answer": "1",
        "accept": [
-        "62"
+        "1"
        ],
-       "paper_answer": "62",
-       "answer_full": "62",
+       "paper_answer": "½: 2 X; 1: 1 X; 1½: 3 X",
+       "answer_full": "½: 2 X; 1: 1 X; 1½: 3 X",
        "points": 1,
-       "help": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw an X for each pencil length.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an X for each pencil length.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Total = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-6.png",
-       "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "11": "31",
-        "44": "62"
-       }
-      },
-      {
-       "id": "G5_MD_2-essential-post-7",
-       "n": 7,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Find the difference between the longest lace and the shortest lace.",
-       "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "1¾ − ¼ = 1½",
-       "accept": [
-        "1¾ − ¼ = 1½"
-       ],
-       "paper_answer": "1¾ − ¼ = 1½ feet",
-       "answer_full": "1¾ − ¼ = 1½ feet",
-       "points": 1,
-       "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ feet",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-7.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-6.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
         "url": "/lessons/g5-fraction-line-plots/",
-        "week": "W24",
-        "problem": "Exit ticket 2",
-        "helper": "fplot"
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": "make"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2252,9 +2018,9 @@
     ],
     "rungs": {
      "G2": {
-      "slug": "g2-metres-centimetres-and-millimetres",
-      "lesson": "G2_Metres_centimetres_and_millimetres",
-      "title": "Meters, centimeters and millimeters"
+      "slug": "g2-measure-in-metres-and-centimetres",
+      "lesson": "G2_Measure_in_metres_and_centimetres",
+      "title": "Measure in meters and centimeters"
      },
      "G3": {
       "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
@@ -2294,18 +2060,38 @@
       "title": "Area of rectangles"
      }
     }
+   },
+   {
+    "n": 4,
+    "key_lesson": "G5_Fraction_line_plots",
+    "key_title": "Fraction line plots",
+    "key_slug": "g5-fraction-line-plots",
+    "ccss": [
+     "5.MD.B.2"
+    ],
+    "rungs": {
+     "G2": {
+      "slug": "g2-show-measurement-data-on-a-line-plot",
+      "lesson": "G2_Show_measurement_data_on_a_line_plot",
+      "title": "Show measurement data on a line plot"
+     },
+     "G3": {
+      "slug": "g3-build-a-line-plot-from-inch-measurements",
+      "lesson": "G3_Build_a_line_plot_from_inch_measurements",
+      "title": "Build a line plot from inch measurements"
+     },
+     "G4": {
+      "slug": "g4-line-plots-with-fractions",
+      "lesson": "G4_Line_plots_with_fractions",
+      "title": "Line plots with fractions"
+     }
+    }
    }
   ],
   "gate": {
    "fail": 0,
-   "warn": 5,
+   "warn": 7,
    "findings": [
-    {
-     "level": "WARN",
-     "where": "G5.MD.2 Part 1 2",
-     "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G2_Metres_centimetres_and_millimetres as the lesson has it"
-    },
     {
      "level": "WARN",
      "where": "G5.MD.2 Part 1 3",
@@ -2316,19 +2102,37 @@
      "level": "WARN",
      "where": "G5.MD.2 Part 1 4",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 2 of G3_Hours_minutes_and_seconds as the lesson has it"
+     "msg": "no number to change: You Do 1 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "G5.MD.2 Part 1 7",
+     "where": "G5.MD.2 Part 1 5",
      "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G4_Customary_length_and_weight as the lesson has it"
+     "msg": "no number to change: You Do 3 of G3_Hours_minutes_and_seconds as the lesson has it"
     },
     {
      "level": "WARN",
      "where": "G5.MD.2 Part 1 8",
      "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.MD.2 Part 1 9",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G4_Customary_length_and_weight as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.MD.2 Part 1 10",
+     "rule": "numbers",
      "msg": "no number to change: You Do 3 of G4_Convert_units_of_length as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.MD.2 Part 1 12",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G4_Line_plots_with_fractions as the lesson has it"
     }
    ]
   },
@@ -2380,42 +2184,45 @@
     "id": "G5_MD_2-part1-G2-2",
     "n": 2,
     "ccss": [
-     "2.MD.A.1"
+     "2.MD.A.1",
+     "2.MD.A.2"
     ],
     "review": false,
-    "ccss_label": "2.MD.A.1",
-    "prompt": "Write <, > or =.",
-    "form_prompt": "Write <, > or =. 50 cm ___ 1 m",
+    "ccss_label": "2.MD.A.1 · 2.MD.A.2",
+    "prompt": "Find the length of the red line.",
+    "form_prompt": "Find the length of the red line. ___ cm",
     "form": "as on paper",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "<",
+    "answer": "4",
     "accept": [
-     "<"
+     "4"
     ],
-    "paper_answer": "<",
-    "answer_full": "< (1 m = 100 cm)",
+    "paper_answer": "4 cm",
+    "answer_full": "4 cm",
     "points": 1,
-    "help": "Say: \"Write <, > or =.\" Read the answer line: \"50 cm blank 1 m\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"50 cm blank 1 m\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "50 cm ___ 1 m",
+    "answer_line": "___ cm",
     "scoring": "auto",
-    "picture": false,
+    "picture": true,
     "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-part1-G2-2.png",
     "source_lesson": {
-     "id": "G2_Metres_centimetres_and_millimetres",
-     "title": "Meters, centimeters and millimeters",
-     "url": "/lessons/g2-metres-centimetres-and-millimetres/",
+     "id": "G2_Measure_in_metres_and_centimetres",
+     "title": "Measure in meters and centimeters",
+     "url": "/lessons/g2-measure-in-metres-and-centimetres/",
      "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": ""
+     "problem": "You Do 1",
+     "helper": "on_ruler"
     },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
+    "how": "numbers changed",
+    "numbers_changed": {
+     "5": "4"
+    },
     "grade": "G2",
     "skill": 2,
-    "rung": "g2-metres-centimetres-and-millimetres"
+    "rung": "g2-measure-in-metres-and-centimetres"
    },
    {
     "id": "G5_MD_2-part1-G2-3",
@@ -2460,32 +2267,74 @@
     "rung": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
    },
    {
-    "id": "G5_MD_2-part1-G3-1",
+    "id": "G5_MD_2-part1-G2-4",
     "n": 4,
+    "ccss": [
+     "2.MD.D.9"
+    ],
+    "review": false,
+    "ccss_label": "2.MD.D.9",
+    "prompt": "Count the crayons that are 5 inches long.",
+    "form_prompt": "Count the crayons that are 5 inches long. ___ crayons",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "3",
+    "accept": [
+     "3"
+    ],
+    "paper_answer": "3 crayons",
+    "answer_full": "3 crayons",
+    "points": 1,
+    "help": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ crayons",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-part1-G2-4.png",
+    "source_lesson": {
+     "id": "G2_Show_measurement_data_on_a_line_plot",
+     "title": "Show measurement data on a line plot",
+     "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "line_plot"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 4,
+    "rung": "g2-show-measurement-data-on-a-line-plot"
+   },
+   {
+    "id": "G5_MD_2-part1-G3-1",
+    "n": 5,
     "ccss": [
      "3.MD.A.1"
     ],
     "review": false,
     "ccss_label": "3.MD.A.1",
-    "prompt": "Circle the longer time.",
-    "form_prompt": "Circle the longer time.",
+    "prompt": "Circle the time it takes to brush your teeth.",
+    "form_prompt": "Circle the time it takes to brush your teeth.",
     "form": "as on paper",
     "kind": "choice",
     "choices": [
-     "360 seconds",
-     "5 minutes"
+     "2 hours",
+     "2 seconds",
+     "2 minutes"
     ],
-    "answer": "360 seconds",
+    "answer": "2 minutes",
     "accept": [
-     "360 seconds"
+     "2 minutes"
     ],
-    "paper_answer": "360 seconds",
-    "answer_full": "360 seconds (6 minutes)",
+    "paper_answer": "2 minutes",
+    "answer_full": "2 minutes",
     "points": 1,
-    "help": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 seconds\", \"2 minutes\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 seconds\", \"2 minutes\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "360 seconds 5 minutes",
+    "answer_line": "2 hours 2 seconds 2 minutes",
     "scoring": "auto",
     "picture": false,
     "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-part1-G3-1.png",
@@ -2494,10 +2343,10 @@
      "title": "Hours, minutes and seconds",
      "url": "/lessons/g3-hours-minutes-and-seconds/",
      "week": "W00",
-     "problem": "Exit ticket 2",
+     "problem": "You Do 3",
      "helper": "Constant"
     },
-    "how": "as in the lesson, no number to change",
+    "how": "as in the lesson, no number to change, choices in a new order",
     "numbers_changed": {},
     "grade": "G3",
     "skill": 1,
@@ -2505,7 +2354,7 @@
    },
    {
     "id": "G5_MD_2-part1-G3-2",
-    "n": 5,
+    "n": 6,
     "ccss": [
      "3.MD.A.2"
     ],
@@ -2549,7 +2398,7 @@
    },
    {
     "id": "G5_MD_2-part1-G3-3",
-    "n": 6,
+    "n": 7,
     "ccss": [
      "3.MD.C.7",
      "3.MD.C.7.A"
@@ -2594,8 +2443,49 @@
     "rung": "g3-area-as-multiplication"
    },
    {
+    "id": "G5_MD_2-part1-G3-4",
+    "n": 8,
+    "ccss": [
+     "3.MD.B.4"
+    ],
+    "review": false,
+    "ccss_label": "3.MD.B.4",
+    "prompt": "Find how many crayons are 3 inches long.",
+    "form_prompt": "Find how many crayons are 3 inches long. ___ crayons",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "4",
+    "accept": [
+     "4"
+    ],
+    "paper_answer": "4 crayons",
+    "answer_full": "4 crayons",
+    "points": 1,
+    "help": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ crayons",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-part1-G3-4.png",
+    "source_lesson": {
+     "id": "G3_Build_a_line_plot_from_inch_measurements",
+     "title": "Build a line plot from inch measurements",
+     "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "lplot"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 4,
+    "rung": "g3-build-a-line-plot-from-inch-measurements"
+   },
+   {
     "id": "G5_MD_2-part1-G4-1",
-    "n": 7,
+    "n": 9,
     "ccss": [
      "4.MD.A.1"
     ],
@@ -2636,7 +2526,7 @@
    },
    {
     "id": "G5_MD_2-part1-G4-2",
-    "n": 8,
+    "n": 10,
     "ccss": [
      "4.MD.A.1"
     ],
@@ -2678,7 +2568,7 @@
    },
    {
     "id": "G5_MD_2-part1-G4-3",
-    "n": 9,
+    "n": 11,
     "ccss": [
      "4.MD.A.3"
     ],
@@ -2721,6 +2611,47 @@
     "grade": "G4",
     "skill": 3,
     "rung": "g4-area-of-rectangles"
+   },
+   {
+    "id": "G5_MD_2-part1-G4-4",
+    "n": 12,
+    "ccss": [
+     "4.MD.B.4"
+    ],
+    "review": false,
+    "ccss_label": "4.MD.B.4",
+    "prompt": "Find the difference between the longest and the shortest.",
+    "form_prompt": "Find the difference between the longest and the shortest.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "6/8 − 2/8 = 4/8 inch",
+    "accept": [
+     "6/8 − 2/8 = 4/8 inch"
+    ],
+    "paper_answer": "6/8 − 2/8 = 4/8 inch",
+    "answer_full": "6/8 − 2/8 = 4/8 inch",
+    "points": 1,
+    "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-part1-G4-4.png",
+    "source_lesson": {
+     "id": "G4_Line_plots_with_fractions",
+     "title": "Line plots with fractions",
+     "url": "/lessons/g4-line-plots-with-fractions/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "diff"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G4",
+    "skill": 4,
+    "rung": "g4-line-plots-with-fractions"
    }
   ]
  }

@@ -29,16 +29,6 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G1_Bonds_to_10",
-     "title": "Bonds to 10",
-     "week": "W00",
-     "codes": [
-      "1.OA.C.6",
-      "K.OA.A.4"
-     ],
-     "tested": true
-    },
-    {
      "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
      "title": "Fact families - addition and subtraction bonds within 20",
      "week": "W00",
@@ -50,12 +40,12 @@
      "tested": true
     },
     {
-     "id": "G1_Add_and_subtract_1s",
-     "title": "Add and subtract 1s",
+     "id": "G1_Add_by_making_10",
+     "title": "Add by making 10",
      "week": "W00",
      "codes": [
-      "1.OA.C.5",
-      "1.NBT.C.4"
+      "1.OA.B.3",
+      "1.OA.C.6"
      ],
      "tested": true
     },
@@ -69,8 +59,17 @@
      "tested": true
     },
     {
-     "id": "G1_Add_to_the_next_10",
-     "title": "Add to the next 10",
+     "id": "G1_Subtract_across_10",
+     "title": "Subtract across 10",
+     "week": "W00",
+     "codes": [
+      "1.OA.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_across_a_10",
+     "title": "Add across a 10",
      "week": "W00",
      "codes": [
       "1.NBT.C.4",
@@ -90,43 +89,55 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 24,
+    "warn": 30,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G1 Step pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Bonds_to_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.addition-subtraction.G1 Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Bonds_to_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G1 Step pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Fact_families_addition_and_subtraction_bonds_within_20 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G1 Step pre 8",
+      "where": "RUNG.addition-subtraction.G1 Step pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Add_by_making_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Add_by_making_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Word_problems_within_20_bar_models as the lesson has it"
      },
      {
       "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Subtract_across_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Subtract_across_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "RUNG.addition-subtraction.G1 Step pre 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Add_to_the_next_10 as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Add_across_a_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G1 Step pre 10",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Add_to_the_next_10 as the lesson has it"
+      "msg": "no number to change: You Do 6 of G1_Add_across_a_10 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -142,39 +153,51 @@
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G1 Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Bonds_to_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.addition-subtraction.G1 Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Bonds_to_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G1 Step post 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Fact_families_addition_and_subtraction_bonds_within_20 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G1 Step post 8",
+      "where": "RUNG.addition-subtraction.G1 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Add_by_making_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Add_by_making_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G1_Word_problems_within_20_bar_models as the lesson has it"
      },
      {
       "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Subtract_across_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Subtract_across_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "RUNG.addition-subtraction.G1 Step post 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Add_to_the_next_10 as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Add_across_a_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G1 Step post 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Add_to_the_next_10 as the lesson has it"
+      "msg": "no number to change: You Do 6 of G1_Add_across_a_10 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -190,39 +213,51 @@
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G1 Step postb 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G1_Bonds_to_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.addition-subtraction.G1 Step postb 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Bonds_to_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G1 Step postb 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G1_Fact_families_addition_and_subtraction_bonds_within_20 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G1 Step postb 8",
+      "where": "RUNG.addition-subtraction.G1 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Add_by_making_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G1_Add_by_making_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step postb 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G1_Word_problems_within_20_bar_models as the lesson has it"
      },
      {
       "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step postb 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Subtract_across_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G1 Step postb 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G1_Subtract_across_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "RUNG.addition-subtraction.G1 Step postb 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Add_to_the_next_10 as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Add_across_a_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G1 Step postb 10",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Add_to_the_next_10 as the lesson has it"
+      "msg": "no number to change: You Do 6 of G1_Add_across_a_10 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -250,86 +285,6 @@
        "id": "RUNG_addition-subtraction_G1-rung-pre-1",
        "n": 1,
        "ccss": [
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.6",
-       "prompt": "Add or subtract. Write the answer under the line.",
-       "form_prompt": "Add or subtract. Write the answer under the line.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "10, 4",
-       "accept": [
-        "10, 4"
-       ],
-       "paper_answer": "10, 4",
-       "answer_full": "10, 4",
-       "points": 1,
-       "help": "Say: \"Add or subtract. Write the answer under the line.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Add or subtract. Write the answer under the line.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-1.png",
-       "source_lesson": {
-        "id": "G1_Bonds_to_10",
-        "title": "Bonds to 10",
-        "url": "/lessons/g1-bonds-to-10/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "cols"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g1-bonds-to-10"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G1-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.6",
-       "prompt": "Find how many more make 10.",
-       "form_prompt": "Find how many more make 10. 9 + ___ = 10",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1",
-       "answer_full": "1",
-       "points": 1,
-       "help": "Say: \"Find how many more make 10.\" Point to the picture. Read the answer line: \"9 + blank = 10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many more make 10.\" Point to the picture. Read the answer line: \"9 + blank = 10\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "9 + ___ = 10",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-2.png",
-       "source_lesson": {
-        "id": "G1_Bonds_to_10",
-        "title": "Bonds to 10",
-        "url": "/lessons/g1-bonds-to-10/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "tf2"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g1-bonds-to-10"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G1-rung-pre-3",
-       "n": 3,
-       "ccss": [
         "1.OA.B.3",
         "1.OA.B.4"
        ],
@@ -353,7 +308,7 @@
        "answer_line": "4 + 7 = ___ 11 − 7 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-1.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -367,12 +322,12 @@
         "5": "4",
         "6": "7"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g1-fact-families-addition-and-subtraction-bonds-within-20"
       },
       {
-       "id": "RUNG_addition-subtraction_G1-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_addition-subtraction_G1-rung-pre-2",
+       "n": 2,
        "ccss": [
         "1.OA.B.3",
         "1.OA.B.4"
@@ -398,7 +353,7 @@
        "answer_line": "16 + 4 = ___ 4 + 16 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-2.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -409,104 +364,96 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g1-fact-families-addition-and-subtraction-bonds-within-20"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G1-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
+       "prompt": "Find 9 + 3. Fill the ten frame first.",
+       "form_prompt": "Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 2; 12",
+       "accept": [
+        "1; 2; 12",
+        "1, 2, 12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "1; 2; 12",
+       "points": 1,
+       "help": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "9 + ___ = 10 10 + ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Add_by_making_10",
+        "title": "Add by making 10",
+        "url": "/lessons/g1-add-by-making-10/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "frames_start"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-add-by-making-10"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G1-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
+       "prompt": "Find 6 + 5. Fill the ten frame first.",
+       "form_prompt": "Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 1; 11",
+       "accept": [
+        "4; 1; 11",
+        "4, 1, 11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "4; 1; 11",
+       "points": 1,
+       "help": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 + ___ = 10 10 + ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Add_by_making_10",
+        "title": "Add by making 10",
+        "url": "/lessons/g1-add-by-making-10/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "frames_start"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-add-by-making-10"
       },
       {
        "id": "RUNG_addition-subtraction_G1-rung-pre-5",
        "n": 5,
-       "ccss": [
-        "1.OA.C.5",
-        "1.NBT.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "77",
-       "accept": [
-        "77"
-       ],
-       "paper_answer": "77",
-       "answer_full": "77",
-       "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G1_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "COL"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "69": "79",
-        "65": "77"
-       },
-       "skill": 3,
-       "step": "g1-add-and-subtract-1s"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G1-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "1.OA.C.5",
-        "1.NBT.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Find the answers.",
-       "form_prompt": "Find the answers. 81 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "82; 95",
-       "accept": [
-        "82; 95",
-        "82, 95"
-       ],
-       "paper_answer": "95",
-       "answer_full": "82; 95",
-       "points": 1,
-       "help": "Say: \"Find the answers.\" Read the answer line: \"81 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"81 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "81 + 1 = ___ 96 − 1 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-6.png",
-       "source_lesson": {
-        "id": "G1_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "71": "81",
-        "86": "96",
-        "72": "82",
-        "85": "95"
-       },
-       "skill": 3,
-       "step": "g1-add-and-subtract-1s"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G1-rung-pre-7",
-       "n": 7,
        "ccss": [
         "1.OA.A.1"
        ],
@@ -530,7 +477,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-7.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-5.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -545,12 +492,12 @@
         "7": "9",
         "13": "14"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
       },
       {
-       "id": "RUNG_addition-subtraction_G1-rung-pre-8",
-       "n": 8,
+       "id": "RUNG_addition-subtraction_G1-rung-pre-6",
+       "n": 6,
        "ccss": [
         "1.OA.A.1"
        ],
@@ -574,7 +521,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-6.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -585,8 +532,89 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G1-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Add or subtract.",
+       "form_prompt": "Add or subtract.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8 · 3 · 8",
+       "points": 1,
+       "help": "Say: \"Add or subtract.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add or subtract.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Subtract_across_10",
+        "title": "Subtract across 10",
+        "url": "/lessons/g1-subtract-across-10/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "vfacts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g1-subtract-across-10"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G1-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Find 15 − 7. Get to 10 first.",
+       "form_prompt": "Find 15 − 7. Get to 10 first. 15 − 5 = (a) ___ 10 − 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10; 8",
+       "accept": [
+        "10; 8",
+        "10, 8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "10; 8",
+       "points": 1,
+       "help": "Say: \"Find 15 − 7. Get to 10 first.\" Point to the picture. Read the answer line: \"15 − 5 = blank 10 − 2 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 15 − 7. Get to 10 first.\" Point to the picture. Read the answer line: \"15 − 5 = blank 10 − 2 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "15 − 5 = ___ 10 − 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Subtract_across_10",
+        "title": "Subtract across 10",
+        "url": "/lessons/g1-subtract-across-10/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "TF_"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g1-subtract-across-10"
       },
       {
        "id": "RUNG_addition-subtraction_G1-rung-pre-9",
@@ -597,38 +625,38 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.C.4 · 1.OA.C.6",
-       "prompt": "Draw 2 counters in the ten frames.",
-       "form_prompt": "Draw 2 counters in the ten frames. 8 + 2 = (a) ___ 28 + 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Use the number line.",
+       "form_prompt": "Use the number line. 16 + 4 = (a) ___ 16 + 5 = (b) ___ 16 + 6 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10; 30",
+       "answer": "20; 21; 22",
        "accept": [
-        "10; 30",
-        "10, 30"
+        "20; 21; 22",
+        "20, 21, 22"
        ],
-       "paper_answer": "30",
-       "answer_full": "10 · 30",
+       "paper_answer": "22",
+       "answer_full": "20 · 21 · 22",
        "points": 1,
-       "help": "Say: \"Draw 2 counters in the ten frames.\" Point to the picture. Read the answer line: \"8 + 2 = blank 28 + 2 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw 2 counters in the ten frames.\" Point to the picture. Read the answer line: \"8 + 2 = blank 28 + 2 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "8 + 2 = ___ 28 + 2 = ___",
+       "answer_line": "16 + 4 = ___ 16 + 5 = ___ 16 + 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-9.png",
        "source_lesson": {
-        "id": "G1_Add_to_the_next_10",
-        "title": "Add to the next 10",
-        "url": "/lessons/g1-add-to-the-next-10/",
+        "id": "G1_Add_across_a_10",
+        "title": "Add across a 10",
+        "url": "/lessons/g1-add-across-a-10/",
         "week": "W00",
         "problem": "You Do 1",
-        "helper": "tfn"
+        "helper": "bridge_line"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
-       "step": "g1-add-to-the-next-10"
+       "step": "g1-add-across-a-10"
       },
       {
        "id": "RUNG_addition-subtraction_G1-rung-pre-10",
@@ -639,37 +667,38 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.C.4 · 1.OA.C.6",
-       "prompt": "Find the missing number. Say the bond.",
-       "form_prompt": "Find the missing number. Say the bond. (a) ___ + 53 = 60 The bond to 10 for 3 is (b) ___ . Type the answers in order, with a ; between them.",
+       "prompt": "Complete the additions.",
+       "form_prompt": "Complete the additions. 14 + 7 = (a) ___ 13 + 9 = (b) ___ 19 + 6 = (c) ___ 4 + 19 = (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7",
+       "answer": "21; 22; 25; 23",
        "accept": [
-        "7"
+        "21; 22; 25; 23",
+        "21, 22, 25, 23"
        ],
-       "paper_answer": "7",
-       "answer_full": "7",
+       "paper_answer": "23",
+       "answer_full": "21 · 22 · 25 · 23",
        "points": 1,
-       "help": "Say: \"Find the missing number. Say the bond.\" Read the answer line: \"blank + 53 = 60 The bond to 10 for 3 is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number. Say the bond.\" Read the answer line: \"blank + 53 = 60 The bond to 10 for 3 is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ + 53 = 60 The bond to 10 for 3 is ___ .",
+       "answer_line": "14 + 7 = ___ 13 + 9 = ___ 19 + 6 = ___ 4 + 19 = ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-10.png",
        "source_lesson": {
-        "id": "G1_Add_to_the_next_10",
-        "title": "Add to the next 10",
-        "url": "/lessons/g1-add-to-the-next-10/",
+        "id": "G1_Add_across_a_10",
+        "title": "Add across a 10",
+        "url": "/lessons/g1-add-across-a-10/",
         "week": "W00",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
-       "step": "g1-add-to-the-next-10"
+       "step": "g1-add-across-a-10"
       },
       {
        "id": "RUNG_addition-subtraction_G1-rung-pre-11",
@@ -724,9 +753,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "57",
+       "answer": "37; 57",
        "accept": [
-        "57"
+        "37; 57",
+        "37, 57"
        ],
        "paper_answer": "57",
        "answer_full": "37 · 57",
@@ -764,87 +794,6 @@
        "id": "RUNG_addition-subtraction_G1-rung-post-1",
        "n": 1,
        "ccss": [
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.6",
-       "prompt": "Complete the number bonds.",
-       "form_prompt": "Complete the number bonds. 3 + (a) ___ = 10 10 = (b) ___ + 4 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "7; 6",
-       "accept": [
-        "7; 6",
-        "7, 6"
-       ],
-       "paper_answer": "7, 6",
-       "answer_full": "7, 6",
-       "points": 1,
-       "help": "Say: \"Complete the number bonds.\" Read the answer line: \"3 + blank = 10 10 = blank + 4\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the number bonds.\" Read the answer line: \"3 + blank = 10 10 = blank + 4\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 + ___ = 10 10 = ___ + 4",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-1.png",
-       "source_lesson": {
-        "id": "G1_Bonds_to_10",
-        "title": "Bonds to 10",
-        "url": "/lessons/g1-bonds-to-10/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g1-bonds-to-10"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G1-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.6",
-       "prompt": "Draw counters to make 10. Complete.",
-       "form_prompt": "Draw counters to make 10. Complete. 2 + ___ = 10",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8",
-       "points": 1,
-       "help": "Say: \"Draw counters to make 10. Complete.\" Point to the picture. Read the answer line: \"2 + blank = 10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw counters to make 10. Complete.\" Point to the picture. Read the answer line: \"2 + blank = 10\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2 + ___ = 10",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-2.png",
-       "source_lesson": {
-        "id": "G1_Bonds_to_10",
-        "title": "Bonds to 10",
-        "url": "/lessons/g1-bonds-to-10/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "tfw"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g1-bonds-to-10"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G1-rung-post-3",
-       "n": 3,
-       "ccss": [
         "1.OA.B.3",
         "1.OA.B.4"
        ],
@@ -868,7 +817,7 @@
        "answer_line": "3 + 7 = ___ 10 − 7 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-1.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -883,12 +832,12 @@
         "6": "7",
         "11": "10"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g1-fact-families-addition-and-subtraction-bonds-within-20"
       },
       {
-       "id": "RUNG_addition-subtraction_G1-rung-post-4",
-       "n": 4,
+       "id": "RUNG_addition-subtraction_G1-rung-post-2",
+       "n": 2,
        "ccss": [
         "1.OA.B.3",
         "1.OA.B.4"
@@ -914,7 +863,7 @@
        "answer_line": "13 + ___ = 15 15 − ___ = 13",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-2.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -925,104 +874,95 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g1-fact-families-addition-and-subtraction-bonds-within-20"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G1-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 8 + 7 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"8 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"8 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 + 7 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-3.png",
+       "source_lesson": {
+        "id": "G1_Add_by_making_10",
+        "title": "Add by making 10",
+        "url": "/lessons/g1-add-by-making-10/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "nlj"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-add-by-making-10"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G1-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
+       "prompt": "Make 10 to add 8 + 5.",
+       "form_prompt": "Make 10 to add 8 + 5. 8 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 3; 13",
+       "accept": [
+        "2; 3; 13",
+        "2, 3, 13"
+       ],
+       "paper_answer": "13",
+       "answer_full": "2; 3; 13",
+       "points": 1,
+       "help": "Say: \"Make 10 to add 8 + 5.\" Read the answer line: \"8 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Make 10 to add 8 + 5.\" Read the answer line: \"8 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 + ___ = 10 10 + ___ = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-4.png",
+       "source_lesson": {
+        "id": "G1_Add_by_making_10",
+        "title": "Add by making 10",
+        "url": "/lessons/g1-add-by-making-10/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-add-by-making-10"
       },
       {
        "id": "RUNG_addition-subtraction_G1-rung-post-5",
        "n": 5,
-       "ccss": [
-        "1.OA.C.5",
-        "1.NBT.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "87",
-       "accept": [
-        "87"
-       ],
-       "paper_answer": "87",
-       "answer_full": "87",
-       "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-5.png",
-       "source_lesson": {
-        "id": "G1_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "COL"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "69": "89",
-        "65": "87"
-       },
-       "skill": 3,
-       "step": "g1-add-and-subtract-1s"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G1-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "1.OA.C.5",
-        "1.NBT.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Find the answers.",
-       "form_prompt": "Find the answers. 61 + 1 = (a) ___ 76 − 1 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "62; 75",
-       "accept": [
-        "62; 75",
-        "62, 75"
-       ],
-       "paper_answer": "75",
-       "answer_full": "62; 75",
-       "points": 1,
-       "help": "Say: \"Find the answers.\" Read the answer line: \"61 + 1 = blank 76 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"61 + 1 = blank 76 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "61 + 1 = ___ 76 − 1 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-6.png",
-       "source_lesson": {
-        "id": "G1_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "71": "61",
-        "86": "76",
-        "72": "62",
-        "85": "75"
-       },
-       "skill": 3,
-       "step": "g1-add-and-subtract-1s"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G1-rung-post-7",
-       "n": 7,
        "ccss": [
         "1.OA.A.1"
        ],
@@ -1046,7 +986,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-7.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-5.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -1061,12 +1001,12 @@
         "7": "8",
         "13": "12"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
       },
       {
-       "id": "RUNG_addition-subtraction_G1-rung-post-8",
-       "n": 8,
+       "id": "RUNG_addition-subtraction_G1-rung-post-6",
+       "n": 6,
        "ccss": [
         "1.OA.A.1"
        ],
@@ -1090,7 +1030,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-6.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -1101,8 +1041,89 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G1-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Find 11 − 4. Partition 4.",
+       "form_prompt": "Find 11 − 4. Partition 4. 11 − 1 = (a) ___ 10 − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10; 3; 7",
+       "accept": [
+        "10; 3; 7",
+        "10, 3, 7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "10; 10 − 3 = 7",
+       "points": 1,
+       "help": "Say: \"Find 11 − 4. Partition 4.\" Point to the picture. Read the answer line: \"11 − 1 = blank 10 − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 11 − 4. Partition 4.\" Point to the picture. Read the answer line: \"11 − 1 = blank 10 − blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "11 − 1 = ___ 10 − ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-7.png",
+       "source_lesson": {
+        "id": "G1_Subtract_across_10",
+        "title": "Subtract across 10",
+        "url": "/lessons/g1-subtract-across-10/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "pw_split"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g1-subtract-across-10"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G1-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Find 14 − 5. Draw the jumps.",
+       "form_prompt": "Find 14 − 5. Draw the jumps. 14 − 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9",
+       "points": 1,
+       "help": "Say: \"Find 14 − 5. Draw the jumps.\" Point to the picture. Read the answer line: \"14 − 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 14 − 5. Draw the jumps.\" Point to the picture. Read the answer line: \"14 − 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "14 − 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-8.png",
+       "source_lesson": {
+        "id": "G1_Subtract_across_10",
+        "title": "Subtract across 10",
+        "url": "/lessons/g1-subtract-across-10/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "jl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g1-subtract-across-10"
       },
       {
        "id": "RUNG_addition-subtraction_G1-rung-post-9",
@@ -1114,36 +1135,37 @@
        "review": false,
        "ccss_label": "1.NBT.C.4 · 1.OA.C.6",
        "prompt": "Use the number line.",
-       "form_prompt": "Use the number line. 32 + ___ = 40",
-       "form": "as on paper",
-       "kind": "number",
+       "form_prompt": "Use the number line. 16 + 4 = (a) ___ 16 + 5 = (b) ___ 16 + 6 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "8",
+       "answer": "20; 21; 22",
        "accept": [
-        "8"
+        "20; 21; 22",
+        "20, 21, 22"
        ],
-       "paper_answer": "8",
-       "answer_full": "8",
+       "paper_answer": "22",
+       "answer_full": "20 · 21 · 22",
        "points": 1,
-       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"32 + blank = 40\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"32 + blank = 40\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "32 + ___ = 40",
+       "answer_line": "16 + 4 = ___ 16 + 5 = ___ 16 + 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-9.png",
        "source_lesson": {
-        "id": "G1_Add_to_the_next_10",
-        "title": "Add to the next 10",
-        "url": "/lessons/g1-add-to-the-next-10/",
+        "id": "G1_Add_across_a_10",
+        "title": "Add across a 10",
+        "url": "/lessons/g1-add-across-a-10/",
         "week": "W00",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "bridge_line"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
-       "step": "g1-add-to-the-next-10"
+       "step": "g1-add-across-a-10"
       },
       {
        "id": "RUNG_addition-subtraction_G1-rung-post-10",
@@ -1154,38 +1176,38 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.C.4 · 1.OA.C.6",
-       "prompt": "Write the next 10.",
-       "form_prompt": "Write the next 10. 27 → (a) ___ 16 → (b) ___ 45 → (c) ___ 81 → (d) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Complete the additions.",
+       "form_prompt": "Complete the additions. 14 + 7 = (a) ___ 13 + 9 = (b) ___ 19 + 6 = (c) ___ 4 + 19 = (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30; 20; 50; 90",
+       "answer": "21; 22; 25; 23",
        "accept": [
-        "30; 20; 50; 90",
-        "30, 20, 50, 90"
+        "21; 22; 25; 23",
+        "21, 22, 25, 23"
        ],
-       "paper_answer": "90",
-       "answer_full": "30 · 20 · 50 · 90",
+       "paper_answer": "23",
+       "answer_full": "21 · 22 · 25 · 23",
        "points": 1,
-       "help": "Say: \"Write the next 10.\" Read the answer line: \"27 → blank 16 → blank 45 → blank 81 → blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the next 10.\" Read the answer line: \"27 → blank 16 → blank 45 → blank 81 → blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "27 → ___ 16 → ___ 45 → ___ 81 → ___",
+       "answer_line": "14 + 7 = ___ 13 + 9 = ___ 19 + 6 = ___ 4 + 19 = ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-10.png",
        "source_lesson": {
-        "id": "G1_Add_to_the_next_10",
-        "title": "Add to the next 10",
-        "url": "/lessons/g1-add-to-the-next-10/",
+        "id": "G1_Add_across_a_10",
+        "title": "Add across a 10",
+        "url": "/lessons/g1-add-across-a-10/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
-       "step": "g1-add-to-the-next-10"
+       "step": "g1-add-across-a-10"
       },
       {
        "id": "RUNG_addition-subtraction_G1-rung-post-11",
@@ -1274,92 +1296,12 @@
      "name": "After · Form B",
      "paper": "rung-addition-subtraction-g1/rung-postb.pdf",
      "key": "rung-addition-subtraction-g1/rung-postb-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 12,
      "items": [
       {
        "id": "RUNG_addition-subtraction_G1-rung-postb-1",
        "n": 1,
-       "ccss": [
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.6",
-       "prompt": "Circle all the bonds to 10.",
-       "form_prompt": "Circle all the bonds to 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "3 + 7, 8 + 2 and 1 + 9",
-       "answer_full": "3 + 7, 8 + 2 and 1 + 9",
-       "points": 1,
-       "help": "Say: \"Circle all the bonds to 10.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the bonds to 10.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-1.png",
-       "source_lesson": {
-        "id": "G1_Bonds_to_10",
-        "title": "Bonds to 10",
-        "url": "/lessons/g1-bonds-to-10/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "cards"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g1-bonds-to-10"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G1-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.6",
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "True, False, True",
-       "answer_full": "True, False, True",
-       "points": 1,
-       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4 + 6 = 10 True False 3 + 6 = 10 True False 10 = 2 + 8 True False",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-2.png",
-       "source_lesson": {
-        "id": "G1_Bonds_to_10",
-        "title": "Bonds to 10",
-        "url": "/lessons/g1-bonds-to-10/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g1-bonds-to-10"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G1-rung-postb-3",
-       "n": 3,
        "ccss": [
         "1.OA.B.3",
         "1.OA.B.4"
@@ -1384,7 +1326,7 @@
        "answer_line": "3 + 8 = ___ 11 − 8 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-1.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -1398,12 +1340,12 @@
         "5": "3",
         "6": "8"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g1-fact-families-addition-and-subtraction-bonds-within-20"
       },
       {
-       "id": "RUNG_addition-subtraction_G1-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_addition-subtraction_G1-rung-postb-2",
+       "n": 2,
        "ccss": [
         "1.OA.B.3",
         "1.OA.B.4"
@@ -1428,7 +1370,7 @@
        "answer_line": "2 + 15 = ___ 17 − 15 = ___ 17 − 2 = ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-2.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -1439,104 +1381,94 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g1-fact-families-addition-and-subtraction-bonds-within-20"
       },
       {
-       "id": "RUNG_addition-subtraction_G1-rung-postb-5",
-       "n": 5,
+       "id": "RUNG_addition-subtraction_G1-rung-postb-3",
+       "n": 3,
        "ccss": [
-        "1.OA.C.5",
-        "1.NBT.C.4"
+        "1.OA.B.3",
+        "1.OA.C.6"
        ],
        "review": false,
-       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
+       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 9 + 7 is the same as 10 + ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "76",
+       "answer": "6",
        "accept": [
-        "76"
+        "6"
        ],
-       "paper_answer": "76",
-       "answer_full": "76",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the sentence.\" Read the answer line: \"9 + 7 is the same as 10 + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the sentence.\" Read the answer line: \"9 + 7 is the same as 10 + blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "9 + 7 is the same as 10 + ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G1_Add_by_making_10",
+        "title": "Add by making 10",
+        "url": "/lessons/g1-add-by-making-10/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-add-by-making-10"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G1-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
+       "prompt": "Add. Make 10 to help.",
+       "form_prompt": "Add. Make 10 to help.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Say: \"Add. Make 10 to help.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Make 10 to help.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-4.png",
        "source_lesson": {
-        "id": "G1_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g1-add-and-subtract-1s/",
+        "id": "G1_Add_by_making_10",
+        "title": "Add by making 10",
+        "url": "/lessons/g1-add-by-making-10/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "COL"
+        "problem": "You Do 5",
+        "helper": "cg"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "69": "79",
-        "65": "76"
-       },
-       "skill": 3,
-       "step": "g1-add-and-subtract-1s"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-add-by-making-10"
       },
       {
-       "id": "RUNG_addition-subtraction_G1-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "1.OA.C.5",
-        "1.NBT.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Find the answers.",
-       "form_prompt": "Find the answers. 61 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "62; 95",
-       "accept": [
-        "62; 95",
-        "62, 95"
-       ],
-       "paper_answer": "95",
-       "answer_full": "62; 95",
-       "points": 1,
-       "help": "Say: \"Find the answers.\" Read the answer line: \"61 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"61 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "61 + 1 = ___ 96 − 1 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-6.png",
-       "source_lesson": {
-        "id": "G1_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "71": "61",
-        "86": "96",
-        "72": "62",
-        "85": "95"
-       },
-       "skill": 3,
-       "step": "g1-add-and-subtract-1s"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G1-rung-postb-7",
-       "n": 7,
+       "id": "RUNG_addition-subtraction_G1-rung-postb-5",
+       "n": 5,
        "ccss": [
         "1.OA.A.1"
        ],
@@ -1560,7 +1492,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-7.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-5.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -1574,12 +1506,12 @@
         "6": "4",
         "7": "9"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
       },
       {
-       "id": "RUNG_addition-subtraction_G1-rung-postb-8",
-       "n": 8,
+       "id": "RUNG_addition-subtraction_G1-rung-postb-6",
+       "n": 6,
        "ccss": [
         "1.OA.A.1"
        ],
@@ -1603,7 +1535,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-6.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -1614,8 +1546,88 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G1-rung-postb-7",
+       "n": 7,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Find 13 − 5. Get to 10 first.",
+       "form_prompt": "Find 13 − 5. Get to 10 first. 13 − 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8 (13 − 3 = 10, 10 − 2 = 8)",
+       "points": 1,
+       "help": "Say: \"Find 13 − 5. Get to 10 first.\" Read the answer line: \"13 − 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 13 − 5. Get to 10 first.\" Read the answer line: \"13 − 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "13 − 5 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-7.png",
+       "source_lesson": {
+        "id": "G1_Subtract_across_10",
+        "title": "Subtract across 10",
+        "url": "/lessons/g1-subtract-across-10/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g1-subtract-across-10"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G1-rung-postb-8",
+       "n": 8,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Subtract.",
+       "form_prompt": "Subtract.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6 · 7 · 7",
+       "points": 1,
+       "help": "Say: \"Subtract.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-8.png",
+       "source_lesson": {
+        "id": "G1_Subtract_across_10",
+        "title": "Subtract across 10",
+        "url": "/lessons/g1-subtract-across-10/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "vfacts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g1-subtract-across-10"
       },
       {
        "id": "RUNG_addition-subtraction_G1-rung-postb-9",
@@ -1626,38 +1638,38 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.C.4 · 1.OA.C.6",
-       "prompt": "Draw 2 counters in the ten frames.",
-       "form_prompt": "Draw 2 counters in the ten frames. 8 + 2 = (a) ___ 28 + 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Use the number line.",
+       "form_prompt": "Use the number line. 16 + 4 = (a) ___ 16 + 5 = (b) ___ 16 + 6 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10; 30",
+       "answer": "20; 21; 22",
        "accept": [
-        "10; 30",
-        "10, 30"
+        "20; 21; 22",
+        "20, 21, 22"
        ],
-       "paper_answer": "30",
-       "answer_full": "10 · 30",
+       "paper_answer": "22",
+       "answer_full": "20 · 21 · 22",
        "points": 1,
-       "help": "Say: \"Draw 2 counters in the ten frames.\" Point to the picture. Read the answer line: \"8 + 2 = blank 28 + 2 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw 2 counters in the ten frames.\" Point to the picture. Read the answer line: \"8 + 2 = blank 28 + 2 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "8 + 2 = ___ 28 + 2 = ___",
+       "answer_line": "16 + 4 = ___ 16 + 5 = ___ 16 + 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-9.png",
        "source_lesson": {
-        "id": "G1_Add_to_the_next_10",
-        "title": "Add to the next 10",
-        "url": "/lessons/g1-add-to-the-next-10/",
+        "id": "G1_Add_across_a_10",
+        "title": "Add across a 10",
+        "url": "/lessons/g1-add-across-a-10/",
         "week": "W00",
         "problem": "You Do 1",
-        "helper": "tfn"
+        "helper": "bridge_line"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
-       "step": "g1-add-to-the-next-10"
+       "step": "g1-add-across-a-10"
       },
       {
        "id": "RUNG_addition-subtraction_G1-rung-postb-10",
@@ -1668,37 +1680,38 @@
        ],
        "review": false,
        "ccss_label": "1.NBT.C.4 · 1.OA.C.6",
-       "prompt": "Find the missing number. Say the bond.",
-       "form_prompt": "Find the missing number. Say the bond. (a) ___ + 53 = 60 The bond to 10 for 3 is (b) ___ . Type the answers in order, with a ; between them.",
+       "prompt": "Complete the additions.",
+       "form_prompt": "Complete the additions. 14 + 7 = (a) ___ 13 + 9 = (b) ___ 19 + 6 = (c) ___ 4 + 19 = (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7",
+       "answer": "21; 22; 25; 23",
        "accept": [
-        "7"
+        "21; 22; 25; 23",
+        "21, 22, 25, 23"
        ],
-       "paper_answer": "7",
-       "answer_full": "7",
+       "paper_answer": "23",
+       "answer_full": "21 · 22 · 25 · 23",
        "points": 1,
-       "help": "Say: \"Find the missing number. Say the bond.\" Read the answer line: \"blank + 53 = 60 The bond to 10 for 3 is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number. Say the bond.\" Read the answer line: \"blank + 53 = 60 The bond to 10 for 3 is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ + 53 = 60 The bond to 10 for 3 is ___ .",
+       "answer_line": "14 + 7 = ___ 13 + 9 = ___ 19 + 6 = ___ 4 + 19 = ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-postb-10.png",
        "source_lesson": {
-        "id": "G1_Add_to_the_next_10",
-        "title": "Add to the next 10",
-        "url": "/lessons/g1-add-to-the-next-10/",
+        "id": "G1_Add_across_a_10",
+        "title": "Add across a 10",
+        "url": "/lessons/g1-add-across-a-10/",
         "week": "W00",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
-       "step": "g1-add-to-the-next-10"
+       "step": "g1-add-across-a-10"
       },
       {
        "id": "RUNG_addition-subtraction_G1-rung-postb-11",
@@ -1796,16 +1809,6 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g1-bonds-to-10",
-   "title": "Bonds to 10",
-   "ccss": "1.OA.C.6, K.OA.A.4",
-   "role": "key skill",
-   "lessons": [
-    "G1_Bonds_to_10"
-   ]
-  },
-  {
-   "skill": 2,
    "step": "g1-fact-families-addition-and-subtraction-bonds-within-20",
    "title": "Fact families - addition and subtraction bonds within 20",
    "ccss": "1.OA.B.3, 1.OA.B.4, 1.OA.C.6",
@@ -1815,17 +1818,17 @@
    ]
   },
   {
-   "skill": 3,
-   "step": "g1-add-and-subtract-1s",
-   "title": "Add and subtract 1s",
-   "ccss": "1.OA.C.5, 1.NBT.C.4",
+   "skill": 2,
+   "step": "g1-add-by-making-10",
+   "title": "Add by making 10",
+   "ccss": "1.OA.B.3, 1.OA.C.6",
    "role": "key skill",
    "lessons": [
-    "G1_Add_and_subtract_1s"
+    "G1_Add_by_making_10"
    ]
   },
   {
-   "skill": 4,
+   "skill": 3,
    "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
    "title": "Solve one-step word problems within 20 using bar models",
    "ccss": "1.OA.A.1",
@@ -1835,13 +1838,23 @@
    ]
   },
   {
+   "skill": 4,
+   "step": "g1-subtract-across-10",
+   "title": "Subtract across 10",
+   "ccss": "1.OA.C.6",
+   "role": "key skill",
+   "lessons": [
+    "G1_Subtract_across_10"
+   ]
+  },
+  {
    "skill": 5,
-   "step": "g1-add-to-the-next-10",
-   "title": "Add to the next 10",
+   "step": "g1-add-across-a-10",
+   "title": "Add across a 10",
    "ccss": "1.NBT.C.4, 1.OA.C.6",
    "role": "key skill",
    "lessons": [
-    "G1_Add_to_the_next_10"
+    "G1_Add_across_a_10"
    ]
   },
   {
@@ -1855,12 +1868,6 @@
    ]
   }
  ],
- "not_used": [
-  {
-   "step": "g1-bonds-to-100-tens",
-   "role": "key skill",
-   "why": "only one problem makes an item"
-  }
- ],
+ "not_used": [],
  "dropped": {}
 }

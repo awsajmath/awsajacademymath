@@ -29,20 +29,20 @@
    "lessons_per_week": 2,
    "lessons": [
     {
+     "id": "G2_Interpret_bar_charts",
+     "title": "Interpret bar charts",
+     "week": "W00",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
      "id": "G5_Dual_bar_charts",
      "title": "Dual bar charts",
      "week": "W00",
      "codes": [
       "3.MD.B.3"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_The_mean",
-     "title": "The mean",
-     "week": "W00",
-     "codes": [
-      "5.MD.B.2"
      ],
      "tested": true
     },
@@ -58,37 +58,67 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 21,
+    "warn": 36,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step pre 1",
+      "rule": "alignment",
+      "msg": "G2_Interpret_bar_charts is a G2 lesson, not G5 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step pre 1",
+      "rule": "ccss",
+      "msg": "2.MD.D.10 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step pre 2",
+      "rule": "alignment",
+      "msg": "G2_Interpret_bar_charts is a G2 lesson, not G5 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step pre 2",
+      "rule": "ccss",
+      "msg": "2.MD.D.10 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step pre 3",
       "rule": "ccss",
       "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G5 Step pre 1",
+      "where": "RUNG.statistics-data.G5 Step pre 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Dual_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G5 Step pre 2",
+      "where": "RUNG.statistics-data.G5 Step pre 4",
       "rule": "ccss",
       "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G5 Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Dual_bar_charts as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_The_mean as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Dual_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -105,32 +135,62 @@
      {
       "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step post 1",
+      "rule": "alignment",
+      "msg": "G2_Interpret_bar_charts is a G2 lesson, not G5 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step post 1",
       "rule": "ccss",
-      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+      "msg": "2.MD.D.10 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Dual_bar_charts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step post 2",
+      "rule": "alignment",
+      "msg": "G2_Interpret_bar_charts is a G2 lesson, not G5 (placed on this rung by the pathway)"
      },
      {
       "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step post 2",
       "rule": "ccss",
-      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+      "msg": "2.MD.D.10 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step post 3",
+      "rule": "ccss",
+      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Dual_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step post 4",
+      "rule": "ccss",
+      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_The_mean as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Dual_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -147,32 +207,62 @@
      {
       "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step postb 1",
+      "rule": "alignment",
+      "msg": "G2_Interpret_bar_charts is a G2 lesson, not G5 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step postb 1",
       "rule": "ccss",
-      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+      "msg": "2.MD.D.10 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Dual_bar_charts as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step postb 2",
+      "rule": "alignment",
+      "msg": "G2_Interpret_bar_charts is a G2 lesson, not G5 (placed on this rung by the pathway)"
      },
      {
       "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step postb 2",
       "rule": "ccss",
-      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+      "msg": "2.MD.D.10 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step postb 3",
+      "rule": "ccss",
+      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step postb 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G5_Dual_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.statistics-data.G5 Step postb 4",
+      "rule": "ccss",
+      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_The_mean as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Dual_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -193,12 +283,93 @@
      "name": "Before",
      "paper": "rung-statistics-data-g5/rung-pre.pdf",
      "key": "rung-statistics-data-g5/rung-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 6,
      "items": [
       {
        "id": "RUNG_statistics-data_G5-rung-pre-1",
        "n": 1,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.D.10",
+       "prompt": "Find how many points Ali got.",
+       "form_prompt": "Find how many points Ali got. ___ points",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "45 (halfway between 40 and 50)",
+       "points": 1,
+       "help": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ points",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "C6"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g2-interpret-bar-charts"
+      },
+      {
+       "id": "RUNG_statistics-data_G5-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.D.10",
+       "prompt": "Find how many more points Sam got than Teddy.",
+       "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 40; 30",
+       "accept": [
+        "70; 40; 30",
+        "70, 40, 30"
+       ],
+       "paper_answer": "70 − 40 = 30 more",
+       "answer_full": "70 − 40 = 30 more",
+       "points": 1,
+       "help": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "C6"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g2-interpret-bar-charts"
+      },
+      {
+       "id": "RUNG_statistics-data_G5-rung-pre-3",
+       "n": 3,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -222,7 +393,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-pre-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G5_Dual_bar_charts",
         "title": "Dual bar charts",
@@ -233,132 +404,48 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-dual-bar-charts"
-      },
-      {
-       "id": "RUNG_statistics-data_G5-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "3.MD.B.3"
-       ],
-       "review": true,
-       "ccss_label": "Review · 3.MD.B.3",
-       "prompt": "Find the difference between adults and children in April.",
-       "form_prompt": "Find the difference between adults and children in April. ___ visitors",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "300",
-       "accept": [
-        "300"
-       ],
-       "paper_answer": "300",
-       "answer_full": "300 (900 − 600)",
-       "points": 1,
-       "help": "Say: \"Find the difference between adults and children in April.\" Point to the picture. Read the answer line: \"blank visitors\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the difference between adults and children in April.\" Point to the picture. Read the answer line: \"blank visitors\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ visitors",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-pre-2.png",
-       "source_lesson": {
-        "id": "G5_Dual_bar_charts",
-        "title": "Dual bar charts",
-        "url": "/lessons/g5-dual-bar-charts/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "MUSEUM"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-dual-bar-charts"
-      },
-      {
-       "id": "RUNG_statistics-data_G5-rung-pre-3",
-       "n": 3,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "The mean of 3 numbers is 21. What is their total?",
-       "form_prompt": "The mean of 3 numbers is 21. What is their total? Total = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "63",
-       "accept": [
-        "63"
-       ],
-       "paper_answer": "63",
-       "answer_full": "63",
-       "points": 1,
-       "help": "Say: \"The mean of 3 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The mean of 3 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Total = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-pre-3.png",
-       "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "11": "21",
-        "44": "63"
-       },
        "skill": 2,
-       "step": "g5-the-mean"
+       "step": "g5-dual-bar-charts"
       },
       {
        "id": "RUNG_statistics-data_G5-rung-pre-4",
        "n": 4,
        "ccss": [
-        "5.MD.B.2"
+        "3.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Find the mean of 6, 2 and 4.",
-       "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
+       "review": true,
+       "ccss_label": "Review · 3.MD.B.3",
+       "prompt": "How many Grade 4 students chose football?",
+       "form_prompt": "How many Grade 4 students chose football? ___ students",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "14",
        "accept": [
-        "4"
+        "14"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "14",
+       "answer_full": "14",
        "points": 1,
-       "help": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Mean = ___",
+       "answer_line": "___ students",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-pre-4.png",
        "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
         "week": "W00",
         "problem": "You Do 1",
-        "helper": "towers"
+        "helper": "SPORT"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g5-the-mean"
+       "step": "g5-dual-bar-charts"
       },
       {
        "id": "RUNG_statistics-data_G5-rung-pre-5",
@@ -454,45 +541,91 @@
        "id": "RUNG_statistics-data_G5-rung-post-1",
        "n": 1,
        "ccss": [
-        "3.MD.B.3"
+        "2.MD.D.10"
        ],
        "review": true,
-       "ccss_label": "Review · 3.MD.B.3",
-       "prompt": "How many Grade 4 students chose football?",
-       "form_prompt": "How many Grade 4 students chose football? ___ students",
+       "ccss_label": "Review · 2.MD.D.10",
+       "prompt": "Find how many children have a dog.",
+       "form_prompt": "Find how many children have a dog. ___ children",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "7",
        "accept": [
-        "14"
+        "7"
        ],
-       "paper_answer": "14",
-       "answer_full": "14",
+       "paper_answer": "7",
+       "answer_full": "7",
        "points": 1,
-       "help": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ students",
+       "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-post-1.png",
        "source_lesson": {
-        "id": "G5_Dual_bar_charts",
-        "title": "Dual bar charts",
-        "url": "/lessons/g5-dual-bar-charts/",
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
         "week": "W00",
         "problem": "You Do 1",
-        "helper": "SPORT"
+        "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g5-dual-bar-charts"
+       "step": "g2-interpret-bar-charts"
       },
       {
        "id": "RUNG_statistics-data_G5-rung-post-2",
        "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.D.10",
+       "prompt": "Circle the pet with the fewest children.",
+       "form_prompt": "Circle the pet with the fewest children.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) cat",
+        "b) fish",
+        "c) bird"
+       ],
+       "answer": "c) bird",
+       "accept": [
+        "c) bird",
+        "c",
+        "bird"
+       ],
+       "paper_answer": "c) bird",
+       "answer_full": "c) bird (2)",
+       "points": 1,
+       "help": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) cat b) fish c) bird",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-post-2.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "C4"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g2-interpret-bar-charts"
+      },
+      {
+       "id": "RUNG_statistics-data_G5-rung-post-3",
+       "n": 3,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -516,7 +649,7 @@
        "answer_line": "___ students",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-post-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-post-3.png",
        "source_lesson": {
         "id": "G5_Dual_bar_charts",
         "title": "Dual bar charts",
@@ -527,98 +660,54 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-dual-bar-charts"
-      },
-      {
-       "id": "RUNG_statistics-data_G5-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "The mean of 2 numbers is 21. What is their total?",
-       "form_prompt": "The mean of 2 numbers is 21. What is their total? Total = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "42",
-       "accept": [
-        "42"
-       ],
-       "paper_answer": "42",
-       "answer_full": "42",
-       "points": 1,
-       "help": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Total = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-post-3.png",
-       "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "11": "21",
-        "44": "42"
-       },
        "skill": 2,
-       "step": "g5-the-mean"
+       "step": "g5-dual-bar-charts"
       },
       {
        "id": "RUNG_statistics-data_G5-rung-post-4",
        "n": 4,
        "ccss": [
-        "5.MD.B.2"
+        "3.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
-       "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+       "review": true,
+       "ccss_label": "Review · 3.MD.B.3",
+       "prompt": "Which sport did the most Grade 5 students choose? Circle one.",
+       "form_prompt": "Which sport did the most Grade 5 students choose? Circle one.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 16",
-        "b) 4",
-        "c) 5"
+        "Football",
+        "Basketball",
+        "Swimming",
+        "Running"
        ],
-       "answer": "b) 4",
+       "answer": "Basketball",
        "accept": [
-        "b) 4",
-        "b",
-        "4"
+        "Basketball",
+        "basketball"
        ],
-       "paper_answer": "b) 4",
-       "answer_full": "b) 4",
+       "paper_answer": "Basketball",
+       "answer_full": "Basketball",
        "points": 1,
-       "help": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which sport did the most Grade 5 students choose? Circle one.\" Point to the picture. Read the choices: \"Football\", \"Basketball\", \"Swimming\", \"Running\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which sport did the most Grade 5 students choose? Circle one.\" Point to the picture. Read the choices: \"Football\", \"Basketball\", \"Swimming\", \"Running\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 16 b) 4 c) 5",
+       "answer_line": "Football Basketball Swimming Running",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-post-4.png",
        "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
         "week": "W00",
-        "problem": "You Do 6",
-        "helper": "Constant"
+        "problem": "You Do 3",
+        "helper": "SPORT"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g5-the-mean"
+       "step": "g5-dual-bar-charts"
       },
       {
        "id": "RUNG_statistics-data_G5-rung-post-5",
@@ -713,51 +802,86 @@
        "id": "RUNG_statistics-data_G5-rung-postb-1",
        "n": 1,
        "ccss": [
-        "3.MD.B.3"
+        "2.MD.D.10"
        ],
        "review": true,
-       "ccss_label": "Review · 3.MD.B.3",
-       "prompt": "Which sport did the most Grade 5 students choose? Circle one.",
-       "form_prompt": "Which sport did the most Grade 5 students choose? Circle one.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Football",
-        "Basketball",
-        "Swimming",
-        "Running"
-       ],
-       "answer": "Basketball",
+       "ccss_label": "Review · 2.MD.D.10",
+       "prompt": "Find how many more children have a cat than a fish.",
+       "form_prompt": "Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 3; 2",
        "accept": [
-        "Basketball",
-        "basketball"
+        "5; 3; 2",
+        "5, 3, 2"
        ],
-       "paper_answer": "Basketball",
-       "answer_full": "Basketball",
+       "paper_answer": "5 − 3 = 2 more",
+       "answer_full": "5 − 3 = 2 more",
        "points": 1,
-       "help": "Say: \"Which sport did the most Grade 5 students choose? Circle one.\" Point to the picture. Read the choices: \"Football\", \"Basketball\", \"Swimming\", \"Running\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which sport did the most Grade 5 students choose? Circle one.\" Point to the picture. Read the choices: \"Football\", \"Basketball\", \"Swimming\", \"Running\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many more children have a cat than a fish.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more children have a cat than a fish.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Football Basketball Swimming Running",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-postb-1.png",
        "source_lesson": {
-        "id": "G5_Dual_bar_charts",
-        "title": "Dual bar charts",
-        "url": "/lessons/g5-dual-bar-charts/",
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
         "week": "W00",
         "problem": "You Do 3",
-        "helper": "SPORT"
+        "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g5-dual-bar-charts"
+       "step": "g2-interpret-bar-charts"
       },
       {
        "id": "RUNG_statistics-data_G5-rung-postb-2",
        "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.D.10",
+       "prompt": "The scale goes up in 2s. Find how many books Omar read.",
+       "form_prompt": "The scale goes up in 2s. Find how many books Omar read. ___ books",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9 (halfway between 8 and 10)",
+       "points": 1,
+       "help": "Say: \"The scale goes up in 2s. Find how many books Omar read.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The scale goes up in 2s. Find how many books Omar read.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-postb-2.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "C5"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g2-interpret-bar-charts"
+      },
+      {
+       "id": "RUNG_statistics-data_G5-rung-postb-3",
+       "n": 3,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -781,7 +905,7 @@
        "answer_line": "___ more students",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-postb-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-postb-3.png",
        "source_lesson": {
         "id": "G5_Dual_bar_charts",
         "title": "Dual bar charts",
@@ -792,92 +916,56 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-dual-bar-charts"
-      },
-      {
-       "id": "RUNG_statistics-data_G5-rung-postb-3",
-       "n": 3,
-       "ccss": [
-        "5.MD.B.2"
-       ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "The mean of 2 numbers is 31. What is their total?",
-       "form_prompt": "The mean of 2 numbers is 31. What is their total? Total = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "62",
-       "accept": [
-        "62"
-       ],
-       "paper_answer": "62",
-       "answer_full": "62",
-       "points": 1,
-       "help": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Total = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-postb-3.png",
-       "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "11": "31",
-        "44": "62"
-       },
        "skill": 2,
-       "step": "g5-the-mean"
+       "step": "g5-dual-bar-charts"
       },
       {
        "id": "RUNG_statistics-data_G5-rung-postb-4",
        "n": 4,
        "ccss": [
-        "5.MD.B.2"
+        "3.MD.B.3"
        ],
-       "review": false,
-       "ccss_label": "5.MD.B.2",
-       "prompt": "Find the mean of 6, 2 and 4.",
-       "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
+       "review": true,
+       "ccss_label": "Review · 3.MD.B.3",
+       "prompt": "Which sport has a difference of 3 between the grades? Circle one.",
+       "form_prompt": "Which sport has a difference of 3 between the grades? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
+       "kind": "choice",
+       "choices": [
+        "a) Football",
+        "b) Basketball",
+        "c) Swimming",
+        "d) Running"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "answer": "d) Running",
+       "accept": [
+        "d) Running",
+        "d",
+        "Running",
+        "d) running"
+       ],
+       "paper_answer": "d) Running",
+       "answer_full": "d) Running (9 − 6)",
        "points": 1,
-       "help": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which sport has a difference of 3 between the grades? Circle one.\" Point to the picture. Read the choices: \"a) Football\", \"b) Basketball\", \"c) Swimming\", \"d) Running\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which sport has a difference of 3 between the grades? Circle one.\" Point to the picture. Read the choices: \"a) Football\", \"b) Basketball\", \"c) Swimming\", \"d) Running\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Mean = ___",
+       "answer_line": "a) Football b) Basketball c) Swimming d) Running",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-statistics-data-g5/img/RUNG_statistics-data_G5-rung-postb-4.png",
        "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "towers"
+        "problem": "You Do 5",
+        "helper": "SPORT"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g5-the-mean"
+       "step": "g5-dual-bar-charts"
       },
       {
        "id": "RUNG_statistics-data_G5-rung-postb-5",
@@ -976,22 +1064,22 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g5-dual-bar-charts",
-   "title": "Dual bar charts",
-   "ccss": "3.MD.B.3",
-   "role": "step on this rung",
+   "step": "g2-interpret-bar-charts",
+   "title": "Interpret bar charts",
+   "ccss": "2.MD.D.10",
+   "role": "earlier step",
    "lessons": [
-    "G5_Dual_bar_charts"
+    "G2_Interpret_bar_charts"
    ]
   },
   {
    "skill": 2,
-   "step": "g5-the-mean",
-   "title": "The mean",
-   "ccss": "5.MD.B.2",
-   "role": "core step",
+   "step": "g5-dual-bar-charts",
+   "title": "Dual bar charts",
+   "ccss": "3.MD.B.3",
+   "role": "key skill",
    "lessons": [
-    "G5_The_mean"
+    "G5_Dual_bar_charts"
    ]
   },
   {
@@ -1005,6 +1093,12 @@
    ]
   }
  ],
- "not_used": [],
+ "not_used": [
+  {
+   "step": "g5-the-mean",
+   "role": "core step",
+   "why": "G5_The_mean: no problem makes a parallel item"
+  }
+ ],
  "dropped": {}
 }

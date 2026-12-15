@@ -234,7 +234,7 @@
      "name": "Pre-assessment",
      "paper": "g4-place-value/standard-pre.pdf",
      "key": "g4-place-value/standard-pre-key.pdf",
-     "pages": 5,
+     "pages": 6,
      "minutes": 8,
      "items": [
       {
@@ -245,23 +245,24 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.2",
-       "prompt": "Find 1,266 − 100. Circle the place that changes.",
-       "form_prompt": "Find 1,266 − 100. Circle the place that changes. 1,266 − 100 = ___ thousands hundreds tens ones",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 2,382 + 1,000 = (a) ___ 2,382 + 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1,166",
+       "answer": "3,382; 2,392",
        "accept": [
-        "1,166",
-        "1166"
+        "3,382; 2,392",
+        "3382; 2392",
+        "3,382, 2,392"
        ],
-       "paper_answer": "1,166; the hundreds",
-       "answer_full": "1,166; the hundreds",
+       "paper_answer": "2,392",
+       "answer_full": "3,382; 2,392",
        "points": 1,
-       "help": "Say: \"Find 1,266 − 100. Circle the place that changes.\" Read the answer line: \"1,266 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1,266 − 100. Circle the place that changes.\" Read the answer line: \"1,266 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"2,382 + 1,000 = blank 2,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"2,382 + 1,000 = blank 2,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1,266 − 100 = ___ thousands hundreds tens ones",
+       "answer_line": "2,382 + 1,000 = ___ 2,382 + 10 = ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-1.png",
@@ -270,13 +271,14 @@
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
         "week": "W01",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "1256": "1266",
-        "1156": "1166"
+        "4382": "2382",
+        "4392": "2392",
+        "5382": "3382"
        }
       },
       {
@@ -594,23 +596,24 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.2",
-       "prompt": "Find 2,256 − 100. Circle the place that changes.",
-       "form_prompt": "Find 2,256 − 100. Circle the place that changes. 2,256 − 100 = ___ thousands hundreds tens ones",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 3,382 + 1,000 = (a) ___ 3,382 + 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2,156",
+       "answer": "4,382; 3,392",
        "accept": [
-        "2,156",
-        "2156"
+        "4,382; 3,392",
+        "4382; 3392",
+        "4,382, 3,392"
        ],
-       "paper_answer": "2,156; the hundreds",
-       "answer_full": "2,156; the hundreds",
+       "paper_answer": "3,392",
+       "answer_full": "4,382; 3,392",
        "points": 1,
-       "help": "Say: \"Find 2,256 − 100. Circle the place that changes.\" Read the answer line: \"2,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 2,256 − 100. Circle the place that changes.\" Read the answer line: \"2,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"3,382 + 1,000 = blank 3,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"3,382 + 1,000 = blank 3,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2,256 − 100 = ___ thousands hundreds tens ones",
+       "answer_line": "3,382 + 1,000 = ___ 3,382 + 10 = ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-1.png",
@@ -619,13 +622,14 @@
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
         "week": "W01",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "1256": "2256",
-        "1156": "2156"
+        "4382": "3382",
+        "4392": "3392",
+        "5382": "4382"
        }
       },
       {
@@ -1139,7 +1143,7 @@
      "name": "Pre-assessment",
      "paper": "g4-place-value/priority-pre.pdf",
      "key": "g4-place-value/priority-pre-key.pdf",
-     "pages": 5,
+     "pages": 6,
      "minutes": 8,
      "items": [
       {
@@ -1150,23 +1154,24 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.2",
-       "prompt": "Find 1,266 − 100. Circle the place that changes.",
-       "form_prompt": "Find 1,266 − 100. Circle the place that changes. 1,266 − 100 = ___ thousands hundreds tens ones",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 2,382 + 1,000 = (a) ___ 2,382 + 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1,166",
+       "answer": "3,382; 2,392",
        "accept": [
-        "1,166",
-        "1166"
+        "3,382; 2,392",
+        "3382; 2392",
+        "3,382, 2,392"
        ],
-       "paper_answer": "1,166; the hundreds",
-       "answer_full": "1,166; the hundreds",
+       "paper_answer": "2,392",
+       "answer_full": "3,382; 2,392",
        "points": 1,
-       "help": "Say: \"Find 1,266 − 100. Circle the place that changes.\" Read the answer line: \"1,266 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1,266 − 100. Circle the place that changes.\" Read the answer line: \"1,266 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"2,382 + 1,000 = blank 2,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"2,382 + 1,000 = blank 2,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1,266 − 100 = ___ thousands hundreds tens ones",
+       "answer_line": "2,382 + 1,000 = ___ 2,382 + 10 = ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-1.png",
@@ -1175,13 +1180,14 @@
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
         "week": "W01",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "1256": "1266",
-        "1156": "1166"
+        "4382": "2382",
+        "4392": "2392",
+        "5382": "3382"
        }
       },
       {
@@ -1499,23 +1505,24 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.2",
-       "prompt": "Find 2,256 − 100. Circle the place that changes.",
-       "form_prompt": "Find 2,256 − 100. Circle the place that changes. 2,256 − 100 = ___ thousands hundreds tens ones",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 3,382 + 1,000 = (a) ___ 3,382 + 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2,156",
+       "answer": "4,382; 3,392",
        "accept": [
-        "2,156",
-        "2156"
+        "4,382; 3,392",
+        "4382; 3392",
+        "4,382, 3,392"
        ],
-       "paper_answer": "2,156; the hundreds",
-       "answer_full": "2,156; the hundreds",
+       "paper_answer": "3,392",
+       "answer_full": "4,382; 3,392",
        "points": 1,
-       "help": "Say: \"Find 2,256 − 100. Circle the place that changes.\" Read the answer line: \"2,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 2,256 − 100. Circle the place that changes.\" Read the answer line: \"2,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"3,382 + 1,000 = blank 3,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"3,382 + 1,000 = blank 3,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2,256 − 100 = ___ thousands hundreds tens ones",
+       "answer_line": "3,382 + 1,000 = ___ 3,382 + 10 = ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-1.png",
@@ -1524,13 +1531,14 @@
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
         "week": "W01",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "1256": "2256",
-        "1156": "2156"
+        "4382": "3382",
+        "4392": "3392",
+        "5382": "4382"
        }
       },
       {
@@ -2025,23 +2033,24 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.2",
-       "prompt": "Find 1,266 − 100. Circle the place that changes.",
-       "form_prompt": "Find 1,266 − 100. Circle the place that changes. 1,266 − 100 = ___ thousands hundreds tens ones",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 2,382 + 1,000 = (a) ___ 2,382 + 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1,166",
+       "answer": "3,382; 2,392",
        "accept": [
-        "1,166",
-        "1166"
+        "3,382; 2,392",
+        "3382; 2392",
+        "3,382, 2,392"
        ],
-       "paper_answer": "1,166; the hundreds",
-       "answer_full": "1,166; the hundreds",
+       "paper_answer": "2,392",
+       "answer_full": "3,382; 2,392",
        "points": 1,
-       "help": "Say: \"Find 1,266 − 100. Circle the place that changes.\" Read the answer line: \"1,266 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1,266 − 100. Circle the place that changes.\" Read the answer line: \"1,266 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"2,382 + 1,000 = blank 2,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"2,382 + 1,000 = blank 2,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1,266 − 100 = ___ thousands hundreds tens ones",
+       "answer_line": "2,382 + 1,000 = ___ 2,382 + 10 = ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-1.png",
@@ -2050,13 +2059,14 @@
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
         "week": "W01",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "1256": "1266",
-        "1156": "1166"
+        "4382": "2382",
+        "4392": "2392",
+        "5382": "3382"
        }
       },
       {
@@ -2374,23 +2384,24 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.2",
-       "prompt": "Find 2,256 − 100. Circle the place that changes.",
-       "form_prompt": "Find 2,256 − 100. Circle the place that changes. 2,256 − 100 = ___ thousands hundreds tens ones",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 3,382 + 1,000 = (a) ___ 3,382 + 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2,156",
+       "answer": "4,382; 3,392",
        "accept": [
-        "2,156",
-        "2156"
+        "4,382; 3,392",
+        "4382; 3392",
+        "4,382, 3,392"
        ],
-       "paper_answer": "2,156; the hundreds",
-       "answer_full": "2,156; the hundreds",
+       "paper_answer": "3,392",
+       "answer_full": "4,382; 3,392",
        "points": 1,
-       "help": "Say: \"Find 2,256 − 100. Circle the place that changes.\" Read the answer line: \"2,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 2,256 − 100. Circle the place that changes.\" Read the answer line: \"2,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"3,382 + 1,000 = blank 3,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"3,382 + 1,000 = blank 3,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2,256 − 100 = ___ thousands hundreds tens ones",
+       "answer_line": "3,382 + 1,000 = ___ 3,382 + 10 = ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-1.png",
@@ -2399,13 +2410,14 @@
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
         "week": "W01",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "1256": "2256",
-        "1156": "2156"
+        "4382": "3382",
+        "4392": "3392",
+        "5382": "4382"
        }
       },
       {

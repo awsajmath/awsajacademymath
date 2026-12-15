@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Addition and subtraction pathway · review day",
      "paper": "quiz-path-addition-subtraction-pk/w01.pdf",
      "key": "quiz-path-addition-subtraction-pk/w01-key.pdf",
@@ -130,7 +132,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {

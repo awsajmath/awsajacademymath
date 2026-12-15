@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Fractions and decimals pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g5/w01.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g5/w01-key.pdf",
@@ -54,7 +56,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -91,16 +93,10 @@
         "where": "quiz-path-fractions-decimals-percentages-g5 W01 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g5 W01 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -112,35 +108,37 @@
         "5.NBT.A.1",
         "5.NBT.A.3"
        ],
-       "prompt": "Partition 0.573.",
-       "form_prompt": "Partition 0.573. 0.573 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "0.5; 0.07; 0.003",
+       "answer": "0.463",
        "accept": [
-        "0.5; 0.07; 0.003",
-        "0.5, 0.07, 0.003"
+        "0.463"
        ],
-       "paper_answer": "0.5 + 0.07 + 0.003",
-       "answer_full": "0.5 + 0.07 + 0.003",
+       "paper_answer": "0.463",
+       "answer_full": "0.463",
        "points": 1,
-       "help": "Partition 0.573. What numbers are missing in the number sentence?",
-       "read_aloud": "Partition 0.573. What numbers are missing in the number sentence?",
+       "help": "Write the number. What is the number?",
+       "read_aloud": "Write the number. What is the number?",
        "model_boxes": false,
-       "answer_line": "0.573 = ___ + ___ + ___",
+       "answer_line": "The number is ___ .",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g5/w01.html",
+        "cell": "youdo-0"
+       },
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
         "slug": "g5-place-value-within-1",
         "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "Exit ticket 1",
+        "helper": "ch"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -159,34 +157,37 @@
         "5.NBT.A.1",
         "5.NBT.A.3"
        ],
-       "prompt": "Write the value of the 9.",
-       "form_prompt": "Write the value of the 9. 0.392 The 9 is worth ___ .",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "0.09",
+       "answer": "0.257",
        "accept": [
-        "0.09"
+        "0.257"
        ],
-       "paper_answer": "0.09",
-       "answer_full": "0.09 (9 hundredths)",
+       "paper_answer": "0.257",
+       "answer_full": "0.257",
        "points": 1,
-       "help": "Write the value of the 9.",
-       "read_aloud": "Write the value of the 9.",
+       "help": "Write the number. What is the number?",
+       "read_aloud": "Write the number. What is the number?",
        "model_boxes": false,
-       "answer_line": "0.392 The 9 is worth ___ .",
+       "answer_line": "The number is ___ .",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g5/w01.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
         "slug": "g5-place-value-within-1",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "ch"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -205,22 +206,29 @@
         "5.NBT.A.1",
         "5.NBT.A.3"
        ],
-       "prompt": "Write the number: 6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths.",
-       "form_prompt": "Write the number: 6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths.",
+       "prompt": "Which number has 6 thousandths? Circle the answer.",
+       "form_prompt": "Which number has 6 thousandths? Circle the answer.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "61.059",
-       "accept": [
-        "61.059"
+       "kind": "choice",
+       "choices": [
+        "a) 6.215",
+        "b) 2.165",
+        "c) 1.256",
+        "d) 5.162"
        ],
-       "paper_answer": "61.059",
-       "answer_full": "61.059",
+       "answer": "c) 1.256",
+       "accept": [
+        "c) 1.256",
+        "c",
+        "1.256"
+       ],
+       "paper_answer": "c) 1.256",
+       "answer_full": "c) 1.256",
        "points": 1,
-       "help": "Write the number: 6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths. What number is missing in box?",
-       "read_aloud": "Write the number: 6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths. What number is missing in box?",
+       "help": "Which number has 6 thousandths? Circle the answer. Is it a) 6.215, b) 2.165, c) 1.256 or d) 5.162?",
+       "read_aloud": "Which number has 6 thousandths? Circle the answer. Is it a) 6.215, b) 2.165, c) 1.256 or d) 5.162?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a) 6.215 b) 2.165 c) 1.256 d) 5.162",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -231,7 +239,7 @@
         "url": "/lessons/g5-place-value-integers-and-decimals/",
         "slug": "g5-place-value-integers-and-decimals",
         "week": "Week 1",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 5",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -251,22 +259,29 @@
         "5.NBT.A.1",
         "5.NBT.A.3"
        ],
-       "prompt": "Write the number: 5 tens, 0 ones, 3 tenths, 8 hundredths.",
-       "form_prompt": "Write the number: 5 tens, 0 ones, 3 tenths, 8 hundredths.",
+       "prompt": "Circle all that are equal to 4.3.",
+       "form_prompt": "Circle all that are equal to 4.3.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "50.38",
-       "accept": [
-        "50.38"
+       "kind": "choice",
+       "choices": [
+        "a) 4.30",
+        "b) 4.03",
+        "c) 4.300",
+        "d) 43"
        ],
-       "paper_answer": "50.38",
-       "answer_full": "50.38",
+       "answer": "a) and c)",
+       "accept": [
+        "a) and c)",
+        "a",
+        "and c)"
+       ],
+       "paper_answer": "a) and c)",
+       "answer_full": "a) and c).",
        "points": 1,
-       "help": "Write the number: 5 tens, 0 ones, 3 tenths, 8 hundredths. What number is missing in box?",
-       "read_aloud": "Write the number: 5 tens, 0 ones, 3 tenths, 8 hundredths. What number is missing in box?",
+       "help": "Circle all that are equal to 4.3. Is it a) 4.30, b) 4.03, c) 4.300 or d) 43?",
+       "read_aloud": "Circle all that are equal to 4.3. Is it a) 4.30, b) 4.03, c) 4.300 or d) 43?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a) 4.30 b) 4.03 c) 4.300 d) 43",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -277,7 +292,7 @@
         "url": "/lessons/g5-place-value-integers-and-decimals/",
         "slug": "g5-place-value-integers-and-decimals",
         "week": "Week 1",
-        "problem": "You Do 2",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -296,36 +311,42 @@
        "ccss": [
         "5.NBT.A.1"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1/10 of 0.5 = ___",
+       "prompt": "Compare the two 8s in 880.",
+       "form_prompt": "Compare the two 8s in 880.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "0.05",
-       "accept": [
-        "0.05"
+       "kind": "choice",
+       "choices": [
+        "800 is 1/10 of 80.",
+        "800 is 10 times 80."
        ],
-       "paper_answer": "0.05",
-       "answer_full": "0.05",
+       "answer": "10 times 80",
+       "accept": [
+        "10 times 80"
+       ],
+       "paper_answer": "10 times 80",
+       "answer_full": "10 times 80",
        "points": 1,
-       "help": "Complete.",
-       "read_aloud": "Complete.",
+       "help": "Compare the two 8s in 880.",
+       "read_aloud": "Compare the two 8s in 880.",
        "model_boxes": false,
-       "answer_line": "1/10 of 0.5 = ___",
+       "answer_line": "800 is 1/10 of 80. 800 is 10 times 80.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g5/w01.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
         "id": "G5_Compare_digit_values",
         "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
         "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
         "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
         "week": "Week 1",
-        "problem": "You Do 7",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "pv"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -341,23 +362,24 @@
        "ccss": [
         "5.NBT.A.1"
        ],
-       "prompt": "Compare the 4 in the ones place and the 4 in the tenths place.",
-       "form_prompt": "Compare the 4 in the ones place and the 4 in the tenths place. 4 = ___ × 0.4",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the value of each 3.",
+       "form_prompt": "Write the value of each 3. tenths: (a) ___ hundredths: (b) ___ 0.3 is (c) ___ times 0.03. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "10",
+       "answer": "0.3; 0.03; 10",
        "accept": [
-        "10"
+        "0.3; 0.03; 10",
+        "0.3, 0.03, 10"
        ],
-       "paper_answer": "10",
-       "answer_full": "10 (4 is 10 times 0.4)",
+       "paper_answer": "0.3; 0.03; 10",
+       "answer_full": "0.3; 0.03; 10",
        "points": 1,
-       "help": "Compare the 4 in the ones place and the 4 in the tenths place. What number is missing in 4 equals box times 0.4?",
-       "read_aloud": "Compare the 4 in the ones place and the 4 in the tenths place. What number is missing in 4 equals box times 0.4?",
+       "help": "Write the value of each 3.",
+       "read_aloud": "Write the value of each 3.",
        "model_boxes": false,
-       "answer_line": "4 = ___ × 0.4",
-       "scoring": "auto",
+       "answer_line": "tenths: ___ hundredths: ___ 0.3 is ___ times 0.03.",
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -370,11 +392,11 @@
         "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
         "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
         "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": "pv"
+        "problem": "You Do 5",
+        "helper": "WR"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -386,6 +408,8 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Fractions and decimals pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g5/w02.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g5/w02-key.pdf",
@@ -415,8 +439,20 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g5 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g5 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
        {
         "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g5 W02 3",
@@ -443,7 +479,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 2
      },
      "items": [
       {
@@ -454,43 +490,42 @@
        "ccss": [
         "5.NBT.A.3.A"
        ],
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number. 4 + 0.2 + 0.05 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write 0.25 in expanded form.",
+       "form_prompt": "Write 0.25 in expanded form. 0.25 = (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "4.25",
+       "answer": "0.2; 0.05",
        "accept": [
-        "4.25"
+        "0.2; 0.05",
+        "0.2, 0.05"
        ],
-       "paper_answer": "4.25",
-       "answer_full": "4.25",
+       "paper_answer": "0.2 + 0.05",
+       "answer_full": "0.2 + 0.05",
        "points": 1,
-       "help": "Write the number. What is 4 plus 0.2 plus 0.05?",
-       "read_aloud": "Write the number. What is 4 plus 0.2 plus 0.05?",
+       "help": "Write 0.25 in expanded form. What is 0.25? What number is missing in plus box?",
+       "read_aloud": "Write 0.25 in expanded form. What is 0.25? What number is missing in plus box?",
        "model_boxes": false,
-       "answer_line": "4 + 0.2 + 0.05 = ___",
+       "answer_line": "0.25 = ___ + ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g5/w02.html",
+        "cell": "youdo-0"
+       },
        "source_lesson": {
         "id": "G5_Read_write_decimals_thousandths",
         "title": "Read and write decimals to thousandths in word form and expanded form",
         "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
         "slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
         "week": "Week 2",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "pv"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "0.06": "0.05",
-        "0.4": "0.2",
-        "3": "4",
-        "3.46": "4.25"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -504,22 +539,23 @@
        "ccss": [
         "5.NBT.A.3.A"
        ],
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number. 4 + 0.3 + 0.07 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete the expanded form of 2.375.",
+       "form_prompt": "Complete the expanded form of 2.375. 2.375 = 2 × 1 + (a) ___ × 1/10 + (b) ___ × 1/100 + (c) ___ × 1/1000 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "4.37",
+       "answer": "3; 7; 5",
        "accept": [
-        "4.37"
+        "3; 7; 5",
+        "3, 7, 5"
        ],
-       "paper_answer": "4.37",
-       "answer_full": "4.37",
+       "paper_answer": "3, 7, 5",
+       "answer_full": "3, 7, 5 (2 × 1 + 3 × 1/10 + 7 × 1/100 + 5 × 1/1000)",
        "points": 1,
-       "help": "Write the number. What is 4 plus 0.3 plus 0.07?",
-       "read_aloud": "Write the number. What is 4 plus 0.3 plus 0.07?",
+       "help": "Complete the expanded form of 2.375. What number is missing in 2.375 equals 2 times 1 plus box times 1/10? What numbers are missing in the number sentence?",
+       "read_aloud": "Complete the expanded form of 2.375. What number is missing in 2.375 equals 2 times 1 plus box times 1/10? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "4 + 0.3 + 0.07 = ___",
+       "answer_line": "2.375 = 2 × 1 + ___ × 1/10 + ___ × 1/100 + ___ × 1/1000",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -530,17 +566,12 @@
         "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
         "slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
         "week": "Week 2",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "0.06": "0.07",
-        "0.4": "0.3",
-        "3": "4",
-        "3.46": "4.37"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -751,6 +782,8 @@
     "w03": {
      "name": "Week 3 quiz",
      "week": 3,
+     "unit_week": 3,
+     "block": null,
      "subtitle": "Fractions and decimals pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g5/w03.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g5/w03-key.pdf",
@@ -780,7 +813,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -802,25 +835,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g5 W03 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g5 W03 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g5 W03 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 7
+      "layout_warn": 2
      },
      "items": [
       {
@@ -960,7 +981,7 @@
         "helper": "hgrid"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1006,7 +1027,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1073,22 +1094,22 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "Use the column method. Work out 1.79 × 7.",
-       "form_prompt": "Use the column method. Work out 1.79 × 7. 1.79 × 7 = ___",
+       "prompt": "Use the column method. Work out 3.86 × 3.",
+       "form_prompt": "Use the column method. Work out 3.86 × 3. 3.86 × 3 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12.53",
+       "answer": "11.58",
        "accept": [
-        "12.53"
+        "11.58"
        ],
-       "paper_answer": "12.53",
-       "answer_full": "12.53",
+       "paper_answer": "11.58",
+       "answer_full": "11.58",
        "points": 1,
-       "help": "Use the column method. Work out 1.79 × 7. What is 1.79 times 7?",
-       "read_aloud": "Use the column method. Work out 1.79 × 7. What is 1.79 times 7?",
+       "help": "Use the column method. Work out 3.86 × 3. What is 3.86 times 3?",
+       "read_aloud": "Use the column method. Work out 3.86 × 3. What is 3.86 times 3?",
        "model_boxes": false,
-       "answer_line": "1.79 × 7 = ___",
+       "answer_line": "3.86 × 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1102,15 +1123,15 @@
         "url": "/lessons/g5-multiply-decimals-by-integers/",
         "slug": "g5-multiply-decimals-by-integers",
         "week": "Week 3",
-        "problem": "You Do 5",
+        "problem": "You Do 4",
         "helper": "colmul"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "2.09": "1.79",
-        "6": "7",
-        "12.54": "12.53"
+        "4": "3",
+        "4.86": "3.86",
+        "19.44": "11.58"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1122,6 +1143,8 @@
     "w04": {
      "name": "Week 4 quiz",
      "week": 4,
+     "unit_week": 4,
+     "block": null,
      "subtitle": "Fractions and decimals pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g5/w04.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g5/w04-key.pdf",
@@ -1398,54 +1421,6 @@
        "ccss": [
         "4.NF.A.1"
        ],
-       "prompt": "Write the point two ways.",
-       "form_prompt": "Write the point two ways.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "4/6 = 2/3",
-       "accept": [
-        "4/6 = 2/3"
-       ],
-       "paper_answer": "4/6 = 2/3",
-       "answer_full": "4/6 = 2/3",
-       "points": 1,
-       "help": "Write the point two ways.",
-       "read_aloud": "Write the point two ways.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g5/w04.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G5_Equivalent_fractions_on_a_number_line",
-        "title": "Equivalent fractions on a number line",
-        "url": "/lessons/g5-equivalent-fractions-on-a-number-line/",
-        "slug": "g5-equivalent-fractions-on-a-number-line",
-        "week": "Week 4",
-        "problem": "Exit ticket 1",
-        "helper": "fl2"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g5-w04-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NF.A.1"
-       ],
        "prompt": "Write 6/10 in its simplest form.",
        "form_prompt": "Write 6/10 in its simplest form.",
        "form": "as on paper",
@@ -1467,7 +1442,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-fractions-decimals-percentages-g5/w04.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G5_Equivalent_fractions_on_a_number_line",
@@ -1485,19 +1460,69 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g5-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "prompt": "Write the point two ways.",
+       "form_prompt": "Write the point two ways.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2/4 = 1/2",
+       "accept": [
+        "2/4 = 1/2"
+       ],
+       "paper_answer": "2/4 = 1/2",
+       "answer_full": "2/4 = 1/2",
+       "points": 1,
+       "help": "Write the point two ways.",
+       "read_aloud": "Write the point two ways.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g5/w04.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G5_Equivalent_fractions_on_a_number_line",
+        "title": "Equivalent fractions on a number line",
+        "url": "/lessons/g5-equivalent-fractions-on-a-number-line/",
+        "slug": "g5-equivalent-fractions-on-a-number-line",
+        "week": "Week 4",
+        "problem": "You Do 1",
+        "helper": "fl2"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
       }
      ]
     },
     "w05": {
      "name": "Week 5 quiz",
      "week": 5,
+     "unit_week": 5,
+     "block": null,
      "subtitle": "Fractions and decimals pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g5/w05.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g5/w05-key.pdf",
      "html": "quiz-path-fractions-decimals-percentages-g5/w05.html",
      "key_html": "quiz-path-fractions-decimals-percentages-g5/w05-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -1520,14 +1545,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 9,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g5 W05",
-        "rule": "count",
-        "msg": "5 questions (pathway: 6)"
-       },
        {
         "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g5 W05 1",
@@ -1569,6 +1588,18 @@
         "where": "quiz-path-fractions-decimals-percentages-g5 W05 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g5 W05 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g5 W05 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -1819,18 +1850,72 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g5-w05-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NF.A.1"
+       ],
+       "prompt": "Find 1/3 + 1/4. Circle the answer.",
+       "form_prompt": "Find 1/3 + 1/4. Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "2/7",
+        "7/12",
+        "2/12"
+       ],
+       "answer": "7/12",
+       "accept": [
+        "7/12"
+       ],
+       "paper_answer": "7/12",
+       "answer_full": "7/12",
+       "points": 1,
+       "help": "Find 1/3 + 1/4. Circle the answer. Is it 2/7, 7/12 or 2/12?",
+       "read_aloud": "Find 1/3 + 1/4. Circle the answer. Is it 2/7, 7/12 or 2/12?",
+       "model_boxes": false,
+       "answer_line": "2/7 7/12 2/12",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g5/w05.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G5_Add_and_subtract_any_two_fractions",
+        "title": "Add and subtract any two fractions",
+        "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
+        "slug": "g5-add-and-subtract-any-two-fractions",
+        "week": "Week 5",
+        "problem": "You Do 3 (post)",
+        "helper": "E"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
       }
      ]
     },
     "w06": {
      "name": "Week 6 quiz",
      "week": 6,
+     "unit_week": 6,
+     "block": null,
      "subtitle": "Fractions and decimals pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g5/w06.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g5/w06-key.pdf",
      "html": "quiz-path-fractions-decimals-percentages-g5/w06.html",
      "key_html": "quiz-path-fractions-decimals-percentages-g5/w06-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -1876,7 +1961,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1944,9 +2029,9 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "7 3/4",
+        "3 1/2",
         "3 1/4",
-        "3 1/2"
+        "7 3/4"
        ],
        "answer": "3 1/4",
        "accept": [
@@ -1955,10 +2040,10 @@
        "paper_answer": "3 1/4",
        "answer_full": "3 1/4",
        "points": 1,
-       "help": "Find 5 1/2 − 2 1/4. Circle the answer. Is it 7 3/4, 3 1/4 or 3 1/2?",
-       "read_aloud": "Find 5 1/2 − 2 1/4. Circle the answer. Is it 7 3/4, 3 1/4 or 3 1/2?",
+       "help": "Find 5 1/2 − 2 1/4. Circle the answer. Is it 3 1/2, 3 1/4 or 7 3/4?",
+       "read_aloud": "Find 5 1/2 − 2 1/4. Circle the answer. Is it 3 1/2, 3 1/4 or 7 3/4?",
        "model_boxes": false,
-       "answer_line": "7 3/4 3 1/4 3 1/2",
+       "answer_line": "3 1/2 3 1/4 7 3/4",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2094,6 +2179,8 @@
     "w07": {
      "name": "Week 7 quiz",
      "week": 7,
+     "unit_week": 7,
+     "block": null,
      "subtitle": "Fractions and decimals pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g5/w07.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g5/w07-key.pdf",
@@ -2123,7 +2210,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -2136,6 +2223,12 @@
         "where": "quiz-path-fractions-decimals-percentages-g5 W07 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g5 W07 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -2163,12 +2256,60 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
        "id": "quiz-path-fractions-decimals-percentages-g5-w07-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "8/9",
+       "accept": [
+        "8/9"
+       ],
+       "paper_answer": "8/9",
+       "answer_full": "8/9",
+       "points": 1,
+       "help": "Find the product.",
+       "read_aloud": "Find the product.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g5/w07.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G5_Multiply_fractions_by_integers",
+        "title": "Multiply fractions by integers",
+        "url": "/lessons/g5-multiply-fractions-by-integers/",
+        "slug": "g5-multiply-fractions-by-integers",
+        "week": "Week 7",
+        "problem": "You Do 3",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g5-w07-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2202,7 +2343,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-fractions-decimals-percentages-g5/w07.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
@@ -2214,55 +2355,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g5-w07-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.NF.B.4"
-       ],
-       "prompt": "Find the product.",
-       "form_prompt": "Find the product.",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "6/7",
-       "accept": [
-        "6/7"
-       ],
-       "paper_answer": "6/7",
-       "answer_full": "6/7",
-       "points": 1,
-       "help": "Find the product.",
-       "read_aloud": "Find the product.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g5/w07.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G5_Multiply_fractions_by_integers",
-        "title": "Multiply fractions by integers",
-        "url": "/lessons/g5-multiply-fractions-by-integers/",
-        "slug": "g5-multiply-fractions-by-integers",
-        "week": "Week 7",
-        "problem": "You Do 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2277,20 +2370,20 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Find the product.",
-       "form_prompt": "Find the product.",
+       "prompt": "Find the product. Write it in simplest form.",
+       "form_prompt": "Find the product. Write it in simplest form.",
        "form": "as on paper",
-       "kind": "fraction",
+       "kind": "text",
        "choices": [],
-       "answer": "1/10",
+       "answer": "6/40 = 3/20",
        "accept": [
-        "1/10"
+        "6/40 = 3/20"
        ],
-       "paper_answer": "1/10",
-       "answer_full": "1/10",
+       "paper_answer": "6/40 = 3/20",
+       "answer_full": "6/40 = 3/20",
        "points": 1,
-       "help": "Find the product.",
-       "read_aloud": "Find the product.",
+       "help": "Find the product. Write it in simplest form.",
+       "read_aloud": "Find the product. Write it in simplest form.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2306,7 +2399,7 @@
         "url": "/lessons/g5-multiply-fractions-by-fractions/",
         "slug": "g5-multiply-fractions-by-fractions",
         "week": "Week 7",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 5",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -2325,20 +2418,20 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Find the product in simplest form.",
-       "form_prompt": "Find the product in simplest form.",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "6/36 = 1/6",
+       "answer": "5",
        "accept": [
-        "6/36 = 1/6"
+        "5"
        ],
-       "paper_answer": "6/36 = 1/6",
-       "answer_full": "6/36 = 1/6",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Find the product in simplest form.",
-       "read_aloud": "Find the product in simplest form.",
+       "help": "Find the missing number.",
+       "read_aloud": "Find the missing number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2354,7 +2447,7 @@
         "url": "/lessons/g5-multiply-fractions-by-fractions/",
         "slug": "g5-multiply-fractions-by-fractions",
         "week": "Week 7",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 6",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -2466,6 +2559,8 @@
     "w08": {
      "name": "Week 8 quiz",
      "week": 8,
+     "unit_week": 8,
+     "block": null,
      "subtitle": "Fractions and decimals pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g5/w08.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g5/w08-key.pdf",
@@ -2495,7 +2590,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -2505,9 +2600,21 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g5 W08 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g5 W08 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g5 W08 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -2523,60 +2630,12 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 4
      },
      "items": [
       {
        "id": "quiz-path-fractions-decimals-percentages-g5-w08-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.NF.B.7"
-       ],
-       "prompt": "Share the shaded parts between 2.",
-       "form_prompt": "Share the shaded parts between 2. 4/5 ÷ 2 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2/5",
-       "accept": [
-        "2/5"
-       ],
-       "paper_answer": "2/5",
-       "answer_full": "2/5",
-       "points": 1,
-       "help": "Share the shaded parts between 2. What number is missing in 4/5 divided by 2 equals box /?",
-       "read_aloud": "Share the shaded parts between 2. What number is missing in 4/5 divided by 2 equals box /?",
-       "model_boxes": false,
-       "answer_line": "4/5 ÷ 2 = ___ /",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g5/w08.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G5_Divide_a_fraction_by_an_integer",
-        "title": "Divide a fraction by an integer",
-        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
-        "slug": "g5-divide-a-fraction-by-an-integer",
-        "week": "Week 8",
-        "problem": "You Do 1",
-        "helper": "share_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g5-w08-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2612,7 +2671,55 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g5-w08-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NF.B.7"
+       ],
+       "prompt": "Split every part. Find the answers.",
+       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ / 1/9 ÷ 3 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/27",
+       "accept": [
+        "1/27"
+       ],
+       "paper_answer": "1/27",
+       "answer_full": "1/10. 1/27.",
+       "points": 1,
+       "help": "Split every part. Find the answers. What number is missing in 1/5 divided by 2 equals box /? What number is missing in 1/9 divided by 3 equals box /?",
+       "read_aloud": "Split every part. Find the answers. What number is missing in 1/5 divided by 2 equals box /? What number is missing in 1/9 divided by 3 equals box /?",
+       "model_boxes": false,
+       "answer_line": "1/5 ÷ 2 = ___ / 1/9 ÷ 3 = ___ /",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g5/w08.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G5_Divide_a_fraction_by_an_integer",
+        "title": "Divide a fraction by an integer",
+        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
+        "slug": "g5-divide-a-fraction-by-an-integer",
+        "week": "Week 8",
+        "problem": "You Do 4",
+        "helper": "split_bar"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2727,54 +2834,6 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Find 3/4 of 28.",
-       "form_prompt": "Find 3/4 of 28. 3/4 of 28 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "21",
-       "accept": [
-        "21"
-       ],
-       "paper_answer": "21",
-       "answer_full": "21",
-       "points": 1,
-       "help": "Find 3/4 of 28.",
-       "read_aloud": "Find 3/4 of 28.",
-       "model_boxes": false,
-       "answer_line": "3/4 of 28 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g5/w08.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G5_Fraction_of_an_amount",
-        "title": "Fraction of an amount",
-        "url": "/lessons/g5-fraction-of-an-amount/",
-        "slug": "g5-fraction-of-an-amount",
-        "week": "Week 8",
-        "problem": "You Do 2",
-        "helper": "fbar"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g5-w08-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.NF.B.4"
-       ],
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer.",
        "form": "as on paper",
@@ -2811,12 +2870,59 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g5-w08-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NF.B.4"
+       ],
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "18",
+       "answer_full": "18 (45 ÷ 5 = 9, 9 × 2 = 18)",
+       "points": 1,
+       "help": "Find the answer.",
+       "read_aloud": "Find the answer.",
+       "model_boxes": false,
+       "answer_line": "2/5 of 45 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Fraction_of_an_amount",
+        "title": "Fraction of an amount",
+        "url": "/lessons/g5-fraction-of-an-amount/",
+        "slug": "g5-fraction-of-an-amount",
+        "week": "Week 8",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
       }
      ]
     },
     "w09": {
      "name": "Week 9 quiz",
      "week": 9,
+     "unit_week": 9,
+     "block": null,
      "subtitle": "Fractions and decimals pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g5/w09.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g5/w09-key.pdf",
@@ -2846,7 +2952,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -2857,18 +2963,6 @@
        {
         "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g5 W09 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g5 W09 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g5 W09 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -2892,7 +2986,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -2997,25 +3091,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "5.NF.B.3"
+        "4.NF.C.6"
        ],
-       "prompt": "Write 17/20 as a decimal.",
-       "form_prompt": "Write 17/20 as a decimal. 17/20 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Write each decimal as a fraction.",
+       "form_prompt": "Write each decimal as a fraction. 0.9 = (a) ___ / 0.09 = (b) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "85/100 = 0.85",
+       "answer": "9/10",
        "accept": [
-        "85/100 = 0.85"
+        "9/10"
        ],
-       "paper_answer": "85/100 = 0.85",
-       "answer_full": "85/100 = 0.85",
+       "paper_answer": "9/10",
+       "answer_full": "9/10. 9/100.",
        "points": 1,
-       "help": "Write 17/20 as a decimal. What numbers are missing in the number sentence?",
-       "read_aloud": "Write 17/20 as a decimal. What numbers are missing in the number sentence?",
+       "help": "Write each decimal as a fraction. What number is missing in 0.9 equals box /? What number is missing in 0.09 equals box /?",
+       "read_aloud": "Write each decimal as a fraction. What number is missing in 0.9 equals box /? What number is missing in 0.09 equals box /?",
        "model_boxes": false,
-       "answer_line": "17/20 = ___ /100 = ___",
-       "scoring": "auto",
+       "answer_line": "0.9 = ___ / 0.09 = ___ /",
+       "scoring": "teacher",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -3025,12 +3119,16 @@
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
         "slug": "g5-decimal-and-fraction-equivalents",
         "week": "Week 9",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 3",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "0.07": "0.09",
+        "0.7": "0.9",
+        "7": "9"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -3042,40 +3140,46 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "5.NF.B.3"
+        "4.NF.C.6"
        ],
-       "prompt": "Write 137/500 as a decimal.",
-       "form_prompt": "Write 137/500 as a decimal. 137/500 = (a) ___ /1,000 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.",
+       "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "274/1000 = 0.274",
+       "answer": "33/100 = 0.33",
        "accept": [
-        "274/1000 = 0.274"
+        "33/100 = 0.33"
        ],
-       "paper_answer": "274/1000 = 0.274",
-       "answer_full": "274/1000 = 0.274",
+       "paper_answer": "33/100 = 0.33",
+       "answer_full": "33/100 = 0.33",
        "points": 1,
-       "help": "Write 137/500 as a decimal. What numbers are missing in the number sentence?",
-       "read_aloud": "Write 137/500 as a decimal. What numbers are missing in the number sentence?",
+       "help": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. What numbers are missing in the number sentence?",
+       "read_aloud": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "137/500 = ___ /1,000 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g5/w09.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
         "url": "/lessons/g5-decimal-and-fraction-equivalents/",
         "slug": "g5-decimal-and-fraction-equivalents",
         "week": "Week 9",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "W"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "23": "33",
+        "0.23": "0.33"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

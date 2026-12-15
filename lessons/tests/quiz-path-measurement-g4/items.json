@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Measurement pathway · review day",
      "paper": "quiz-path-measurement-g4/w01.pdf",
      "key": "quiz-path-measurement-g4/w01-key.pdf",
@@ -54,7 +56,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -67,6 +69,12 @@
         "where": "quiz-path-measurement-g4 W01 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W01 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -94,7 +102,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -105,37 +113,41 @@
        "ccss": [
         "4.MD.A.3"
        ],
-       "prompt": "Find the perimeter of the rectangle.",
-       "form_prompt": "Find the perimeter of the rectangle. Perimeter = ___ cm",
+       "prompt": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
+       "form_prompt": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "24",
-       "accept": [
-        "24"
+       "kind": "choice",
+       "choices": [
+        "a) 6 cm by 4 cm",
+        "b) 8 cm by 2 cm",
+        "c) 5 cm by 5 cm",
+        "d) 10 cm by 10 cm"
        ],
-       "paper_answer": "9 + 3 + 9 + 3 = 24 cm",
-       "answer_full": "9 + 3 + 9 + 3 = 24 cm",
+       "answer": "a), b) and c)",
+       "accept": [
+        "a), b) and c)",
+        "a",
+        ", b) and c)"
+       ],
+       "paper_answer": "a), b) and c)",
+       "answer_full": "a), b) and c)",
        "points": 1,
-       "help": "Find the perimeter of the rectangle.",
-       "read_aloud": "Find the perimeter of the rectangle.",
+       "help": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
+       "read_aloud": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": "a) 6 cm by 4 cm b) 8 cm by 2 cm c) 5 cm by 5 cm d) 10 cm by 10 cm",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-g4/w01.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
         "slug": "g4-perimeter-of-rectangles",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "rect"
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -154,21 +166,21 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the perimeter.",
-       "form_prompt": "Find the perimeter. Perimeter = ___ m",
+       "form_prompt": "Find the perimeter. 6 + 3 + 6 + 3 = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "38",
+       "answer": "18",
        "accept": [
-        "38"
+        "18"
        ],
-       "paper_answer": "15 + 4 + 15 + 4 = 38 m",
-       "answer_full": "15 + 4 + 15 + 4 = 38 m",
+       "paper_answer": "18 cm",
+       "answer_full": "18 cm",
        "points": 1,
        "help": "Find the perimeter.",
        "read_aloud": "Find the perimeter.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ m",
+       "answer_line": "6 + 3 + 6 + 3 = ___ cm",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -182,11 +194,11 @@
         "url": "/lessons/g4-perimeter-of-rectangles/",
         "slug": "g4-perimeter-of-rectangles",
         "week": "Week 1",
-        "problem": "You Do 5",
+        "problem": "You Do 1",
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -196,55 +208,6 @@
       {
        "id": "quiz-path-measurement-g4-w01-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.MD.A.3"
-       ],
-       "prompt": "Each square is 1 square cm. Find the area.",
-       "form_prompt": "Each square is 1 square cm. Find the area. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 4; 12; 12",
-       "accept": [
-        "3; 4; 12; 12",
-        "3, 4, 12, 12"
-       ],
-       "paper_answer": "3 × 4 = 12",
-       "answer_full": "3 × 4 = 12. 12 square cm.",
-       "points": 1,
-       "help": "Each square is 1 square cm. Find the area. What numbers are missing in the number sentence?",
-       "read_aloud": "Each square is 1 square cm. Find the area. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "___ × ___ = ___ Area = ___ square cm",
-       "scoring": "teacher",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-g4/w01.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G4_Area_of_rectangles",
-        "title": "Area of rectangles",
-        "url": "/lessons/g4-area-of-rectangles/",
-        "slug": "g4-area-of-rectangles",
-        "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "area"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-g4-w01-4",
-       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -272,7 +235,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g4/w01.html",
-        "cell": "youdo-3"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
@@ -281,6 +244,55 @@
         "slug": "g4-area-of-rectangles",
         "week": "Week 1",
         "problem": "You Do 2",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square m Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "9; 4; 36; 36",
+       "accept": [
+        "9; 4; 36; 36",
+        "9, 4, 36, 36"
+       ],
+       "paper_answer": "36 square m",
+       "answer_full": "9 × 4 = 36. 36 square m.",
+       "points": 1,
+       "help": "Find the area of the rectangle. What numbers are missing in the number sentence?",
+       "read_aloud": "Find the area of the rectangle. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = ___ Area = ___ square m",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "slug": "g4-area-of-rectangles",
+        "week": "Week 1",
+        "problem": "You Do 4",
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
@@ -394,6 +406,8 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Measurement pathway · review day",
      "paper": "quiz-path-measurement-g4/w02.pdf",
      "key": "quiz-path-measurement-g4/w02-key.pdf",
@@ -474,20 +488,20 @@
        "ccss": [
         "4.MD.B.4"
        ],
-       "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest.",
+       "prompt": "4 erasers are 2/8 inch thick. Find their total.",
+       "form_prompt": "4 erasers are 2/8 inch thick. Find their total.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "7/8 − 3/8 = 4/8 inch",
+       "answer": "8/8 = 1 inch",
        "accept": [
-        "7/8 − 3/8 = 4/8 inch"
+        "8/8 = 1 inch"
        ],
-       "paper_answer": "7/8 − 3/8 = 4/8 inch",
-       "answer_full": "7/8 − 3/8 = 4/8 inch",
+       "paper_answer": "8/8 = 1 inch",
+       "answer_full": "8/8 = 1 inch",
        "points": 1,
-       "help": "Find the difference between the longest and the shortest.",
-       "read_aloud": "Find the difference between the longest and the shortest.",
+       "help": "4 erasers are 2/8 inch thick. Find their total.",
+       "read_aloud": "4 erasers are 2/8 inch thick. Find their total.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -503,8 +517,8 @@
         "url": "/lessons/g4-line-plots-with-fractions/",
         "slug": "g4-line-plots-with-fractions",
         "week": "Week 2",
-        "problem": "You Do 3",
-        "helper": "diff"
+        "problem": "You Do 5",
+        "helper": "WR"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -522,20 +536,20 @@
        "ccss": [
         "4.MD.B.4"
        ],
-       "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
+       "prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2 3/4 − 1 1/4 = 1 2/4 inches",
        "accept": [
-        "1"
+        "2 3/4 − 1 1/4 = 1 2/4 inches"
        ],
-       "paper_answer": "2/8: 1 X",
-       "answer_full": "2/8: 1 X · 4/8: 3 X · 5/8: 1 X · 7/8: 1 X",
+       "paper_answer": "2 3/4 − 1 1/4 = 1 2/4 inches",
+       "answer_full": "2 3/4 − 1 1/4 = 1 2/4 inches",
        "points": 1,
-       "help": "Show the data on the line plot.",
-       "read_aloud": "Show the data on the line plot.",
+       "help": "Find the difference between the longest and the shortest.",
+       "read_aloud": "Find the difference between the longest and the shortest.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -551,8 +565,8 @@
         "url": "/lessons/g4-line-plots-with-fractions/",
         "slug": "g4-line-plots-with-fractions",
         "week": "Week 2",
-        "problem": "You Do 4",
-        "helper": "show"
+        "problem": "You Do 6",
+        "helper": "WR"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -761,6 +775,8 @@
     "w03": {
      "name": "Week 3 quiz",
      "week": 3,
+     "unit_week": 3,
+     "block": null,
      "subtitle": "Measurement pathway · review day",
      "paper": "quiz-path-measurement-g4/w03.pdf",
      "key": "quiz-path-measurement-g4/w03-key.pdf",
@@ -790,7 +806,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -833,12 +849,6 @@
         "where": "quiz-path-measurement-g4 W03 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-measurement-g4 W03 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -1042,41 +1052,40 @@
        "ccss": [
         "4.MD.A.1"
        ],
-       "prompt": "Compare. Circle >, < or =.",
-       "form_prompt": "Compare. Circle >, < or =.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        ">",
-        "<",
-        "="
-       ],
-       "answer": "<",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "<"
+        "1"
        ],
-       "paper_answer": "<",
-       "answer_full": "< (3 pounds = 48 ounces)",
+       "paper_answer": "60, 72, 84",
+       "answer_full": "60, 72, 84",
        "points": 1,
-       "help": "Compare. Circle >, < or =. Is it >, < or =?",
-       "read_aloud": "Compare. Circle >, < or =. Is it >, < or =?",
+       "help": "Complete the table.",
+       "read_aloud": "Complete the table.",
        "model_boxes": false,
-       "answer_line": "3 pounds ○ 50 ounces > < =",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w03.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
         "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
         "week": "Week 3",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "conv_table"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1092,16 +1101,16 @@
         "4.MD.A.1"
        ],
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "64",
+       "answer": "1",
        "accept": [
-        "64"
+        "1"
        ],
-       "paper_answer": "64",
-       "answer_full": "64",
+       "paper_answer": "96, 112",
+       "answer_full": "96, 112",
        "points": 1,
        "help": "Complete the table.",
        "read_aloud": "Complete the table.",
@@ -1120,11 +1129,11 @@
         "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
         "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
         "week": "Week 3",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "conv_table"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1136,6 +1145,8 @@
     "w04": {
      "name": "Week 4 quiz",
      "week": 4,
+     "unit_week": 4,
+     "block": null,
      "subtitle": "Measurement pathway · review day",
      "paper": "quiz-path-measurement-g4/w04.pdf",
      "key": "quiz-path-measurement-g4/w04-key.pdf",
@@ -1160,7 +1171,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 10,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -1215,12 +1226,6 @@
         "where": "quiz-path-measurement-g4 W04 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-measurement-g4 W04 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -1376,34 +1381,37 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "A lesson starts at 08:35. It ends at 09:20. Find how long the lesson is.",
-       "form_prompt": "A lesson starts at 08:35. It ends at 09:20. Find how long the lesson is. The lesson is ___ minutes.",
+       "prompt": "Use the metro timetable. Find when Train 2 gets to the Museum.",
+       "form_prompt": "Use the metro timetable. Find when Train 2 gets to the Museum. Train 2 gets to the Museum at ___ .",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "time",
        "choices": [],
-       "answer": "45",
+       "answer": "10:48",
        "accept": [
-        "45"
+        "10:48"
        ],
-       "paper_answer": "25 + 20 = 45 minutes",
-       "answer_full": "25 + 20 = 45 minutes",
+       "paper_answer": "10:48",
+       "answer_full": "10:48",
        "points": 1,
-       "help": "A lesson starts at 08:35. It ends at 09:20. Find how long the lesson is.",
-       "read_aloud": "A lesson starts at 08:35. It ends at 09:20. Find how long the lesson is.",
+       "help": "Use the metro timetable. Find when Train 2 gets to the Museum.",
+       "read_aloud": "Use the metro timetable. Find when Train 2 gets to the Museum.",
        "model_boxes": false,
-       "answer_line": "The lesson is ___ minutes.",
+       "answer_line": "Train 2 gets to the Museum at ___ .",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w04.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
         "url": "/lessons/g4-calculate-with-timetables/",
         "slug": "g4-calculate-with-timetables",
         "week": "Week 4",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1421,22 +1429,22 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "Use the metro timetable. Find how long Train 1 takes from Al Wakra to the Stadium.",
-       "form_prompt": "Use the metro timetable. Find how long Train 1 takes from Al Wakra to the Stadium. The duration is ___ minutes.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the duration from 13:50 to 15:05.",
+       "form_prompt": "Find the duration from 13:50 to 15:05. The duration is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "10 min + 1 h + 5 min = 1 h 15 min",
        "accept": [
-        "45"
+        "10 min + 1 h + 5 min = 1 h 15 min"
        ],
-       "paper_answer": "09:50 to 10:35: 10 + 35 = 45 minutes",
-       "answer_full": "09:50 to 10:35: 10 + 35 = 45 minutes",
+       "paper_answer": "10 min + 1 h + 5 min = 1 h 15 min",
+       "answer_full": "10 min + 1 h + 5 min = 1 h 15 min",
        "points": 1,
-       "help": "Use the metro timetable. Find how long Train 1 takes from Al Wakra to the Stadium.",
-       "read_aloud": "Use the metro timetable. Find how long Train 1 takes from Al Wakra to the Stadium.",
+       "help": "Find the duration from 13:50 to 15:05.",
+       "read_aloud": "Find the duration from 13:50 to 15:05.",
        "model_boxes": false,
-       "answer_line": "The duration is ___ minutes.",
+       "answer_line": "The duration is ___ h ___ min.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1450,8 +1458,8 @@
         "url": "/lessons/g4-calculate-with-timetables/",
         "slug": "g4-calculate-with-timetables",
         "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": "Name"
+        "problem": "You Do 3",
+        "helper": "tline"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1469,23 +1477,22 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
-       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Use the bus timetable. It is 08:20 at the Souq. Find the time of the next bus.",
+       "form_prompt": "Use the bus timetable. It is 08:20 at the Souq. Find the time of the next bus. The next bus is at ___ .",
+       "form": "as on paper",
+       "kind": "time",
        "choices": [],
-       "answer": "1; 17",
+       "answer": "08:23",
        "accept": [
-        "1; 17",
-        "1, 17"
+        "08:23"
        ],
-       "paper_answer": "1 h 17 min",
-       "answer_full": "1 h 17 min",
+       "paper_answer": "08:23",
+       "answer_full": "08:23 (Bus B)",
        "points": 1,
-       "help": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
-       "read_aloud": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
+       "help": "Use the bus timetable. It is 08:20 at the Souq. Find the time of the next bus.",
+       "read_aloud": "Use the bus timetable. It is 08:20 at the Souq. Find the time of the next bus.",
        "model_boxes": false,
-       "answer_line": "The journey is ___ h ___ min.",
+       "answer_line": "The next bus is at ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1499,11 +1506,11 @@
         "url": "/lessons/g4-calculate-with-timetables/",
         "slug": "g4-calculate-with-timetables",
         "week": "Week 4",
-        "problem": "Exit ticket 1",
-        "helper": "tline"
+        "problem": "Exit ticket 2",
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

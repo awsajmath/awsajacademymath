@@ -29,16 +29,6 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G5_Numbers_to_1000000",
-     "title": "Numbers to 1,000,000",
-     "week": "W00",
-     "codes": [
-      "5.NBT.A.1",
-      "4.NBT.A.2"
-     ],
-     "tested": true
-    },
-    {
      "id": "G5_Numbers_to_10000000",
      "title": "Numbers to 10,000,000",
      "week": "W00",
@@ -66,92 +56,107 @@
       "5.NBT.A.2"
      ],
      "tested": true
-    },
-    {
-     "id": "G5_Number_line_to_10000000",
-     "title": "Number line to 10,000,000",
-     "week": "W00",
-     "codes": [
-      "5.NBT.A.1"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G5 Step pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Numbers_to_1000000 as the lesson has it"
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G5 Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Numbers_to_1000000 as the lesson has it"
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step pre 5",
+      "where": "RUNG.counting-place-value.G5 Step pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Numbers_to_1000000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Numbers_to_1000000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step post 5",
+      "where": "RUNG.counting-place-value.G5 Step pre 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step post 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+      "where": "RUNG.counting-place-value.G5 Step post 1",
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step postb 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 8 of G5_Numbers_to_1000000 as the lesson has it"
+      "where": "RUNG.counting-place-value.G5 Step post 2",
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step postb 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Numbers_to_1000000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step postb 5",
+      "where": "RUNG.counting-place-value.G5 Step post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step postb 6",
+      "where": "RUNG.counting-place-value.G5 Step post 4",
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G5 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G5 Step postb 1",
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G5 Step postb 2",
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G5 Step postb 3",
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G5 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G5 Step postb 4",
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G5 Step postb 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 6 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G5 Step postb",
+      "rule": "coverage",
+      "msg": "5.NBT.A.1: the other form tests it; this form tests the same lessons"
      }
     ]
    },
@@ -160,99 +165,17 @@
      "name": "Before",
      "paper": "rung-counting-place-value-g5/rung-pre.pdf",
      "key": "rung-counting-place-value-g5/rung-pre-key.pdf",
-     "pages": 3,
-     "minutes": 10,
+     "pages": 2,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_counting-place-value_G5-rung-pre-1",
        "n": 1,
        "ccss": [
-        "5.NBT.A.1"
+        "4.NBT.A.2"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the number shown.",
-       "form_prompt": "Write the number shown.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "430,562",
-       "accept": [
-        "430,562",
-        "430562"
-       ],
-       "paper_answer": "430,562",
-       "answer_full": "430,562",
-       "points": 1,
-       "help": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-1.png",
-       "source_lesson": {
-        "id": "G5_Numbers_to_1000000",
-        "title": "Numbers to 1,000,000",
-        "url": "/lessons/g5-numbers-to-1000000/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "pvc"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-numbers-to-1000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Partition 352,140.",
-       "form_prompt": "Partition 352,140.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "300,000 + 50,000 + 2,000 + 100 + 40",
-       "accept": [
-        "300,000 + 50,000 + 2,000 + 100 + 40",
-        "300000 + 50000 + 2000 + 100 + 40"
-       ],
-       "paper_answer": "300,000 + 50,000 + 2,000 + 100 + 40",
-       "answer_full": "300,000 + 50,000 + 2,000 + 100 + 40",
-       "points": 1,
-       "help": "Say: \"Partition 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Partition 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-2.png",
-       "source_lesson": {
-        "id": "G5_Numbers_to_1000000",
-        "title": "Numbers to 1,000,000",
-        "url": "/lessons/g5-numbers-to-1000000/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "Subscript"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-numbers-to-1000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-pre-3",
-       "n": 3,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
        "prompt": "Write the number with commas.",
        "form_prompt": "Write the number with commas. 1060325 = ___",
        "form": "as on paper",
@@ -272,7 +195,7 @@
        "answer_line": "1060325 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-1.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -285,17 +208,17 @@
        "numbers_changed": {
         "1360325": "1060325"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g5-numbers-to-10000000"
       },
       {
-       "id": "RUNG_counting-place-value_G5-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_counting-place-value_G5-rung-pre-2",
+       "n": 2,
        "ccss": [
-        "5.NBT.A.1"
+        "4.NBT.A.2"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
        "prompt": "Write the number with commas.",
        "form_prompt": "Write the number with commas. 1160325 = ___",
        "form": "as on paper",
@@ -315,7 +238,7 @@
        "answer_line": "1160325 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-2.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -328,12 +251,12 @@
        "numbers_changed": {
         "1360325": "1160325"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g5-numbers-to-10000000"
       },
       {
-       "id": "RUNG_counting-place-value_G5-rung-pre-5",
-       "n": 5,
+       "id": "RUNG_counting-place-value_G5-rung-pre-3",
+       "n": 3,
        "ccss": [
         "5.NBT.A.1"
        ],
@@ -357,7 +280,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
@@ -368,53 +291,54 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 2,
        "step": "g5-read-and-write-numbers-to-10000000"
       },
       {
-       "id": "RUNG_counting-place-value_G5-rung-pre-6",
-       "n": 6,
+       "id": "RUNG_counting-place-value_G5-rung-pre-4",
+       "n": 4,
        "ccss": [
         "5.NBT.A.1"
        ],
        "review": false,
        "ccss_label": "5.NBT.A.1",
-       "prompt": "Write 3,704,215 in expanded form.",
-       "form_prompt": "Write 3,704,215 in expanded form.",
-       "form": "as on paper",
+       "prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million.",
+       "form_prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million. Digits: (a) ___ Half a million: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "answer": "2,083,012; 500,000",
        "accept": [
-        "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
-        "3000000 + 700000 + 4000 + 200 + 10 + 5"
+        "2,083,012; 500,000",
+        "2083012; 500000",
+        "2,083,012, 500,000"
        ],
-       "paper_answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
-       "answer_full": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "paper_answer": "500,000",
+       "answer_full": "2,083,012; 500,000",
        "points": 1,
-       "help": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Digits: ___ Half a million: ___",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-6.png",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-4.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "Subscript"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 2,
        "step": "g5-read-and-write-numbers-to-10000000"
       },
       {
-       "id": "RUNG_counting-place-value_G5-rung-pre-7",
-       "n": 7,
+       "id": "RUNG_counting-place-value_G5-rung-pre-5",
+       "n": 5,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -439,7 +363,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-5.png",
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -453,12 +377,12 @@
         "47": "67",
         "47000": "67000"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g5-powers-of-10"
       },
       {
-       "id": "RUNG_counting-place-value_G5-rung-pre-8",
-       "n": 8,
+       "id": "RUNG_counting-place-value_G5-rung-pre-6",
+       "n": 6,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -484,7 +408,7 @@
        "answer_line": "412 × 10 = ___ 412 × 100 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-6.png",
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -499,96 +423,8 @@
         "6120": "4120",
         "61200": "41200"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g5-powers-of-10"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-pre-9",
-       "n": 9,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the number at the arrow.",
-       "form_prompt": "Write the number at the arrow. The arrow points to ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3,000,000",
-       "accept": [
-        "3,000,000",
-        "3000000"
-       ],
-       "paper_answer": "3,000,000",
-       "answer_full": "3,000,000",
-       "points": 1,
-       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The arrow points to ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-9.png",
-       "source_lesson": {
-        "id": "G5_Number_line_to_10000000",
-        "title": "Number line to 10,000,000",
-        "url": "/lessons/g5-number-line-to-10000000/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "nl"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4000000": "3000000"
-       },
-       "skill": 5,
-       "step": "g5-number-line-to-10000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-pre-10",
-       "n": 10,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Find the midpoint of 4,000,000 and 5,000,000.",
-       "form_prompt": "Find the midpoint of 4,000,000 and 5,000,000. The midpoint is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4,500,000",
-       "accept": [
-        "4,500,000",
-        "4500000"
-       ],
-       "paper_answer": "4,500,000",
-       "answer_full": "4,500,000",
-       "points": 1,
-       "help": "Say: \"Find the midpoint of 4,000,000 and 5,000,000.\" Read the answer line: \"The midpoint is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the midpoint of 4,000,000 and 5,000,000.\" Read the answer line: \"The midpoint is blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The midpoint is ___ .",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-10.png",
-       "source_lesson": {
-        "id": "G5_Number_line_to_10000000",
-        "title": "Number line to 10,000,000",
-        "url": "/lessons/g5-number-line-to-10000000/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3000000": "4000000",
-        "4000000": "5000000",
-        "3500000": "4500000"
-       },
-       "skill": 5,
-       "step": "g5-number-line-to-10000000"
       }
      ]
     },
@@ -596,100 +432,17 @@
      "name": "After · Form A",
      "paper": "rung-counting-place-value-g5/rung-post.pdf",
      "key": "rung-counting-place-value-g5/rung-post-key.pdf",
-     "pages": 4,
-     "minutes": 10,
+     "pages": 2,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_counting-place-value_G5-rung-post-1",
        "n": 1,
        "ccss": [
-        "5.NBT.A.1"
+        "4.NBT.A.2"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the value of the 4 in 472,692.",
-       "form_prompt": "Write the value of the 4 in 472,692.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "400,000",
-       "accept": [
-        "400,000",
-        "400000"
-       ],
-       "paper_answer": "400,000",
-       "answer_full": "400,000",
-       "points": 1,
-       "help": "Say: \"Write the value of the 4 in 472,692.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the value of the 4 in 472,692.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G5_Numbers_to_1000000",
-        "title": "Numbers to 1,000,000",
-        "url": "/lessons/g5-numbers-to-1000000/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-numbers-to-1000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 604,821 = 600,000 + (a) ___ + (b) ___ + 20 + 1 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4,000; 800",
-       "accept": [
-        "4,000; 800",
-        "4000; 800",
-        "4,000, 800"
-       ],
-       "paper_answer": "4,000 and 800",
-       "answer_full": "4,000 and 800",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"604,821 = 600,000 + blank + blank + 20 + 1\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"604,821 = 600,000 + blank + blank + 20 + 1\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "604,821 = 600,000 + ___ + ___ + 20 + 1",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-2.png",
-       "source_lesson": {
-        "id": "G5_Numbers_to_1000000",
-        "title": "Numbers to 1,000,000",
-        "url": "/lessons/g5-numbers-to-1000000/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-numbers-to-1000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
        "prompt": "Write the number with commas.",
        "form_prompt": "Write the number with commas. 1360345 = ___",
        "form": "as on paper",
@@ -709,7 +462,7 @@
        "answer_line": "1360345 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-1.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -722,17 +475,17 @@
        "numbers_changed": {
         "1360325": "1360345"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g5-numbers-to-10000000"
       },
       {
-       "id": "RUNG_counting-place-value_G5-rung-post-4",
-       "n": 4,
+       "id": "RUNG_counting-place-value_G5-rung-post-2",
+       "n": 2,
        "ccss": [
-        "5.NBT.A.1"
+        "4.NBT.A.2"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
        "prompt": "Write the number with commas.",
        "form_prompt": "Write the number with commas. 1360305 = ___",
        "form": "as on paper",
@@ -752,7 +505,7 @@
        "answer_line": "1360305 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-2.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -765,58 +518,284 @@
        "numbers_changed": {
         "1360325": "1360305"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g5-numbers-to-10000000"
       },
       {
-       "id": "RUNG_counting-place-value_G5-rung-post-5",
-       "n": 5,
+       "id": "RUNG_counting-place-value_G5-rung-post-3",
+       "n": 3,
        "ccss": [
         "5.NBT.A.1"
        ],
        "review": false,
        "ccss_label": "5.NBT.A.1",
-       "prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million.",
-       "form_prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million. Digits: (a) ___ Half a million: (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Write in digits.",
+       "form_prompt": "Write in digits. four million, two hundred thousand, sixty ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "500,000",
+       "answer": "4,200,060",
        "accept": [
-        "500,000",
-        "500000"
+        "4,200,060",
+        "4200060"
        ],
-       "paper_answer": "500,000",
-       "answer_full": "2,083,012; 500,000",
+       "paper_answer": "4,200,060",
+       "answer_full": "4,200,060",
        "points": 1,
-       "help": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Digits: ___ Half a million: ___",
+       "answer_line": "four million, two hundred thousand, sixty ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-3.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
         "week": "W00",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 2,
        "step": "g5-read-and-write-numbers-to-10000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G5-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
+       "prompt": "Write 3,704,215 in expanded form.",
+       "form_prompt": "Write 3,704,215 in expanded form.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "accept": [
+        "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+        "3000000 + 700000 + 4000 + 200 + 10 + 5"
+       ],
+       "paper_answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "answer_full": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "points": 1,
+       "help": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-4.png",
+       "source_lesson": {
+        "id": "G5_Read_and_write_numbers_to_10000000",
+        "title": "Read and write numbers to 10,000,000",
+        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "Subscript"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g5-read-and-write-numbers-to-10000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G5-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Find 77 × 1,000.",
+       "form_prompt": "Find 77 × 1,000.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "77,000",
+       "accept": [
+        "77,000",
+        "77000"
+       ],
+       "paper_answer": "77,000",
+       "answer_full": "77,000",
+       "points": 1,
+       "help": "Say: \"Find 77 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 77 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-5.png",
+       "source_lesson": {
+        "id": "G5_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g5-powers-of-10/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "shift"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "47": "77",
+        "47000": "77000"
+       },
+       "skill": 3,
+       "step": "g5-powers-of-10"
       },
       {
        "id": "RUNG_counting-place-value_G5-rung-post-6",
        "n": 6,
        "ccss": [
-        "5.NBT.A.1"
+        "5.NBT.A.2"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.1",
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 312 × 10 = (a) ___ 312 × 100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3,120; 31,200",
+       "accept": [
+        "3,120; 31,200",
+        "3120; 31200",
+        "3,120, 31,200"
+       ],
+       "paper_answer": "31,200",
+       "answer_full": "3,120; 31,200",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"312 × 10 = blank 312 × 100 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"312 × 10 = blank 312 × 100 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "312 × 10 = ___ 312 × 100 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-6.png",
+       "source_lesson": {
+        "id": "G5_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g5-powers-of-10/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "612": "312",
+        "6120": "3120",
+        "61200": "31200"
+       },
+       "skill": 3,
+       "step": "g5-powers-of-10"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-counting-place-value-g5/rung-postb.pdf",
+     "key": "rung-counting-place-value-g5/rung-postb-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_counting-place-value_G5-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
+       "prompt": "Write the number with commas.",
+       "form_prompt": "Write the number with commas. 3360325 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,360,325",
+       "accept": [
+        "3,360,325",
+        "3360325"
+       ],
+       "paper_answer": "3,360,325",
+       "answer_full": "3,360,325",
+       "points": 1,
+       "help": "Say: \"Write the number with commas.\" Read the answer line: \"3360325 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"3360325 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3360325 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-1.png",
+       "source_lesson": {
+        "id": "G5_Numbers_to_10000000",
+        "title": "Numbers to 10,000,000",
+        "url": "/lessons/g5-numbers-to-10000000/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "1360325": "3360325"
+       },
+       "skill": 1,
+       "step": "g5-numbers-to-10000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G5-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
+       "prompt": "Write the number with commas.",
+       "form_prompt": "Write the number with commas. 1360315 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,360,315",
+       "accept": [
+        "1,360,315",
+        "1360315"
+       ],
+       "paper_answer": "1,360,315",
+       "answer_full": "1,360,315",
+       "points": 1,
+       "help": "Say: \"Write the number with commas.\" Read the answer line: \"1360315 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"1360315 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1360315 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-2.png",
+       "source_lesson": {
+        "id": "G5_Numbers_to_10000000",
+        "title": "Numbers to 10,000,000",
+        "url": "/lessons/g5-numbers-to-10000000/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "1360325": "1360315"
+       },
+       "skill": 1,
+       "step": "g5-numbers-to-10000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G5-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
        "prompt": "Write 4,505,604 in words.",
        "form_prompt": "Write 4,505,604 in words.",
        "form": "as on paper",
@@ -846,413 +825,17 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-read-and-write-numbers-to-10000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-post-7",
-       "n": 7,
-       "ccss": [
-        "5.NBT.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.2",
-       "prompt": "Find 77 × 1,000.",
-       "form_prompt": "Find 77 × 1,000.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "77,000",
-       "accept": [
-        "77,000",
-        "77000"
-       ],
-       "paper_answer": "77,000",
-       "answer_full": "77,000",
-       "points": 1,
-       "help": "Say: \"Find 77 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 77 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-7.png",
-       "source_lesson": {
-        "id": "G5_Powers_of_10",
-        "title": "Powers of 10",
-        "url": "/lessons/g5-powers-of-10/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "shift"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "47": "77",
-        "47000": "77000"
-       },
-       "skill": 4,
-       "step": "g5-powers-of-10"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-post-8",
-       "n": 8,
-       "ccss": [
-        "5.NBT.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.2",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 312 × 10 = (a) ___ 312 × 100 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3,120; 31,200",
-       "accept": [
-        "3,120; 31,200",
-        "3120; 31200",
-        "3,120, 31,200"
-       ],
-       "paper_answer": "31,200",
-       "answer_full": "3,120; 31,200",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"312 × 10 = blank 312 × 100 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"312 × 10 = blank 312 × 100 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "312 × 10 = ___ 312 × 100 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-8.png",
-       "source_lesson": {
-        "id": "G5_Powers_of_10",
-        "title": "Powers of 10",
-        "url": "/lessons/g5-powers-of-10/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "612": "312",
-        "6120": "3120",
-        "61200": "31200"
-       },
-       "skill": 4,
-       "step": "g5-powers-of-10"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-post-9",
-       "n": 9,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the number at the arrow.",
-       "form_prompt": "Write the number at the arrow. The arrow points to ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7,000,000",
-       "accept": [
-        "7,000,000",
-        "7000000"
-       ],
-       "paper_answer": "7,000,000",
-       "answer_full": "7,000,000",
-       "points": 1,
-       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The arrow points to ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-9.png",
-       "source_lesson": {
-        "id": "G5_Number_line_to_10000000",
-        "title": "Number line to 10,000,000",
-        "url": "/lessons/g5-number-line-to-10000000/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "nl"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4000000": "7000000"
-       },
-       "skill": 5,
-       "step": "g5-number-line-to-10000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-post-10",
-       "n": 10,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Find the midpoint of 2,000,000 and 3,000,000.",
-       "form_prompt": "Find the midpoint of 2,000,000 and 3,000,000. The midpoint is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2,500,000",
-       "accept": [
-        "2,500,000",
-        "2500000"
-       ],
-       "paper_answer": "2,500,000",
-       "answer_full": "2,500,000",
-       "points": 1,
-       "help": "Say: \"Find the midpoint of 2,000,000 and 3,000,000.\" Read the answer line: \"The midpoint is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the midpoint of 2,000,000 and 3,000,000.\" Read the answer line: \"The midpoint is blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The midpoint is ___ .",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-10.png",
-       "source_lesson": {
-        "id": "G5_Number_line_to_10000000",
-        "title": "Number line to 10,000,000",
-        "url": "/lessons/g5-number-line-to-10000000/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3000000": "2000000",
-        "4000000": "3000000",
-        "3500000": "2500000"
-       },
-       "skill": 5,
-       "step": "g5-number-line-to-10000000"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-counting-place-value-g5/rung-postb.pdf",
-     "key": "rung-counting-place-value-g5/rung-postb-key.pdf",
-     "pages": 4,
-     "minutes": 10,
-     "items": [
-      {
-       "id": "RUNG_counting-place-value_G5-rung-postb-1",
-       "n": 1,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Find the missing part.",
-       "form_prompt": "Find the missing part. 1,000,000 = 900,000 + ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "100,000",
-       "accept": [
-        "100,000",
-        "100000"
-       ],
-       "paper_answer": "100,000",
-       "answer_full": "100,000",
-       "points": 1,
-       "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"1,000,000 = 900,000 + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"1,000,000 = 900,000 + blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1,000,000 = 900,000 + ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-1.png",
-       "source_lesson": {
-        "id": "G5_Numbers_to_1000000",
-        "title": "Numbers to 1,000,000",
-        "url": "/lessons/g5-numbers-to-1000000/",
-        "week": "W00",
-        "problem": "You Do 8",
-        "helper": "pwl"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-numbers-to-1000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the value of the 9 in 591,036.",
-       "form_prompt": "Write the value of the 9 in 591,036.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "90,000",
-       "accept": [
-        "90,000",
-        "90000"
-       ],
-       "paper_answer": "90,000",
-       "answer_full": "90,000",
-       "points": 1,
-       "help": "Say: \"Write the value of the 9 in 591,036.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the value of the 9 in 591,036.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G5_Numbers_to_1000000",
-        "title": "Numbers to 1,000,000",
-        "url": "/lessons/g5-numbers-to-1000000/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-numbers-to-1000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-postb-3",
-       "n": 3,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the number with commas.",
-       "form_prompt": "Write the number with commas. 3360325 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3,360,325",
-       "accept": [
-        "3,360,325",
-        "3360325"
-       ],
-       "paper_answer": "3,360,325",
-       "answer_full": "3,360,325",
-       "points": 1,
-       "help": "Say: \"Write the number with commas.\" Read the answer line: \"3360325 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"3360325 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3360325 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-3.png",
-       "source_lesson": {
-        "id": "G5_Numbers_to_10000000",
-        "title": "Numbers to 10,000,000",
-        "url": "/lessons/g5-numbers-to-10000000/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "1360325": "3360325"
-       },
        "skill": 2,
-       "step": "g5-numbers-to-10000000"
+       "step": "g5-read-and-write-numbers-to-10000000"
       },
       {
        "id": "RUNG_counting-place-value_G5-rung-postb-4",
        "n": 4,
        "ccss": [
-        "5.NBT.A.1"
+        "4.NBT.A.2"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the number with commas.",
-       "form_prompt": "Write the number with commas. 1360315 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1,360,315",
-       "accept": [
-        "1,360,315",
-        "1360315"
-       ],
-       "paper_answer": "1,360,315",
-       "answer_full": "1,360,315",
-       "points": 1,
-       "help": "Say: \"Write the number with commas.\" Read the answer line: \"1360315 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"1360315 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1360315 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-4.png",
-       "source_lesson": {
-        "id": "G5_Numbers_to_10000000",
-        "title": "Numbers to 10,000,000",
-        "url": "/lessons/g5-numbers-to-10000000/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "1360325": "1360315"
-       },
-       "skill": 2,
-       "step": "g5-numbers-to-10000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-postb-5",
-       "n": 5,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write in digits.",
-       "form_prompt": "Write in digits. four million, two hundred thousand, sixty ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4,200,060",
-       "accept": [
-        "4,200,060",
-        "4200060"
-       ],
-       "paper_answer": "4,200,060",
-       "answer_full": "4,200,060",
-       "points": 1,
-       "help": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "four million, two hundred thousand, sixty ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-5.png",
-       "source_lesson": {
-        "id": "G5_Read_and_write_numbers_to_10000000",
-        "title": "Read and write numbers to 10,000,000",
-        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-read-and-write-numbers-to-10000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
        "prompt": "Which is six million, thirteen thousand, thirty? Circle.",
        "form_prompt": "Which is six million, thirteen thousand, thirty? Circle.",
        "form": "as on paper",
@@ -1279,7 +862,7 @@
        "answer_line": "a) 6,130,030 b) 6,013,030 c) 6,013,300 d) 6,300,013",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-4.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
@@ -1290,12 +873,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 2,
        "step": "g5-read-and-write-numbers-to-10000000"
       },
       {
-       "id": "RUNG_counting-place-value_G5-rung-postb-7",
-       "n": 7,
+       "id": "RUNG_counting-place-value_G5-rung-postb-5",
+       "n": 5,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1320,7 +903,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-5.png",
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -1334,12 +917,12 @@
         "47": "17",
         "47000": "17000"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g5-powers-of-10"
       },
       {
-       "id": "RUNG_counting-place-value_G5-rung-postb-8",
-       "n": 8,
+       "id": "RUNG_counting-place-value_G5-rung-postb-6",
+       "n": 6,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1365,7 +948,7 @@
        "answer_line": "712 × 10 = ___ 712 × 100 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-6.png",
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -1380,96 +963,8 @@
         "6120": "7120",
         "61200": "71200"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g5-powers-of-10"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-postb-9",
-       "n": 9,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the number at the arrow.",
-       "form_prompt": "Write the number at the arrow. The arrow points to ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2,000,000",
-       "accept": [
-        "2,000,000",
-        "2000000"
-       ],
-       "paper_answer": "2,000,000",
-       "answer_full": "2,000,000",
-       "points": 1,
-       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The arrow points to ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-9.png",
-       "source_lesson": {
-        "id": "G5_Number_line_to_10000000",
-        "title": "Number line to 10,000,000",
-        "url": "/lessons/g5-number-line-to-10000000/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "nl"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4000000": "2000000"
-       },
-       "skill": 5,
-       "step": "g5-number-line-to-10000000"
-      },
-      {
-       "id": "RUNG_counting-place-value_G5-rung-postb-10",
-       "n": 10,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Find the midpoint of 1,000,000 and 2,000,000.",
-       "form_prompt": "Find the midpoint of 1,000,000 and 2,000,000. The midpoint is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1,500,000",
-       "accept": [
-        "1,500,000",
-        "1500000"
-       ],
-       "paper_answer": "1,500,000",
-       "answer_full": "1,500,000",
-       "points": 1,
-       "help": "Say: \"Find the midpoint of 1,000,000 and 2,000,000.\" Read the answer line: \"The midpoint is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the midpoint of 1,000,000 and 2,000,000.\" Read the answer line: \"The midpoint is blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The midpoint is ___ .",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-10.png",
-       "source_lesson": {
-        "id": "G5_Number_line_to_10000000",
-        "title": "Number line to 10,000,000",
-        "url": "/lessons/g5-number-line-to-10000000/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3000000": "1000000",
-        "4000000": "2000000",
-        "3500000": "1500000"
-       },
-       "skill": 5,
-       "step": "g5-number-line-to-10000000"
       }
      ]
     }
@@ -1487,16 +982,6 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g5-numbers-to-1000000",
-   "title": "Numbers to 1,000,000",
-   "ccss": "5.NBT.A.1, 4.NBT.A.2",
-   "role": "key skill",
-   "lessons": [
-    "G5_Numbers_to_1000000"
-   ]
-  },
-  {
-   "skill": 2,
    "step": "g5-numbers-to-10000000",
    "title": "Numbers to 10,000,000",
    "ccss": "5.NBT.A.1, 4.NBT.A.2",
@@ -1506,7 +991,7 @@
    ]
   },
   {
-   "skill": 3,
+   "skill": 2,
    "step": "g5-read-and-write-numbers-to-10000000",
    "title": "Read and write numbers to 10,000,000",
    "ccss": "5.NBT.A.1, 4.NBT.A.2",
@@ -1516,23 +1001,13 @@
    ]
   },
   {
-   "skill": 4,
+   "skill": 3,
    "step": "g5-powers-of-10",
    "title": "Powers of 10",
    "ccss": "5.NBT.A.2",
    "role": "key skill",
    "lessons": [
     "G5_Powers_of_10"
-   ]
-  },
-  {
-   "skill": 5,
-   "step": "g5-number-line-to-10000000",
-   "title": "Number line to 10,000,000",
-   "ccss": "5.NBT.A.1",
-   "role": "key skill",
-   "lessons": [
-    "G5_Number_line_to_10000000"
    ]
   }
  ],

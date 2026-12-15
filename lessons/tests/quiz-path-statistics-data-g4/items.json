@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Statistics and data pathway · review day",
      "paper": "quiz-path-statistics-data-g4/w01.pdf",
      "key": "quiz-path-statistics-data-g4/w01-key.pdf",
@@ -199,60 +201,7 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.OA.A.3"
-       ],
-       "prompt": "Circle all the classes with more girls than boys.",
-       "form_prompt": "Circle all the classes with more girls than boys.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "4C",
-        "4A",
-        "4B"
-       ],
-       "answer": "4A and 4C",
-       "accept": [
-        "4A and 4C",
-        "4a and 4c"
-       ],
-       "paper_answer": "4A and 4C",
-       "answer_full": "4A and 4C",
-       "points": 1,
-       "help": "Circle all the classes with more girls than boys. Is it 4C, 4A or 4B?",
-       "read_aloud": "Circle all the classes with more girls than boys. Is it 4C, 4A or 4B?",
-       "model_boxes": false,
-       "answer_line": "4C 4A 4B",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-statistics-data-g4/w01.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G4_Read_and_interpret_tables",
-        "title": "Read and interpret tables",
-        "url": "/lessons/g4-read-and-interpret-tables/",
-        "slug": "g4-read-and-interpret-tables",
-        "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "classes"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-statistics-data-g4-w01-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.A.3"
+        "3.MD.B.3"
        ],
        "prompt": "Find how many children saw more than 3 birds.",
        "form_prompt": "Find how many children saw more than 3 birds. ___ children",
@@ -275,7 +224,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-statistics-data-g4/w01.html",
-        "cell": "youdo-3"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G4_Read_and_interpret_tables",
@@ -295,30 +244,77 @@
        }
       },
       {
+       "id": "quiz-path-statistics-data-g4-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more children chose blue than red.",
+       "form_prompt": "Find how many more children chose blue than red. ___ more children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14 (17 − 3)",
+       "points": 1,
+       "help": "Find how many more children chose blue than red.",
+       "read_aloud": "Find how many more children chose blue than red.",
+       "model_boxes": false,
+       "answer_line": "___ more children",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g4/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "slug": "g4-read-and-interpret-tables",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "colors"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-path-statistics-data-g4-w01-5",
        "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.OA.A.3"
+        "3.MD.B.3"
        ],
-       "prompt": "Find a and b.",
-       "form_prompt": "Find a and b. a = (a) ___ b = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Find the missing number b.",
+       "form_prompt": "Find the missing number b. b = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "16; 27",
+       "answer": "24",
        "accept": [
-        "16; 27",
-        "16, 27"
+        "24"
        ],
-       "paper_answer": "27",
-       "answer_full": "16; 27",
+       "paper_answer": "24",
+       "answer_full": "24",
        "points": 1,
-       "help": "Find a and b.",
-       "read_aloud": "Find a and b.",
+       "help": "Find the missing number b.",
+       "read_aloud": "Find the missing number b.",
        "model_boxes": false,
-       "answer_line": "a = ___ b = ___",
+       "answer_line": "b = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -332,7 +328,7 @@
         "url": "/lessons/g4-two-way-tables/",
         "slug": "g4-two-way-tables",
         "week": "Week 1",
-        "problem": "You Do 5",
+        "problem": "You Do 4",
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
@@ -349,7 +345,7 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.OA.A.3"
+        "3.MD.B.3"
        ],
        "prompt": "How many more Grade 4 children like bananas than apples? Circle.",
        "form_prompt": "How many more Grade 4 children like bananas than apples? Circle.",

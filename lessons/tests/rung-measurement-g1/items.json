@@ -39,16 +39,6 @@
      "tested": true
     },
     {
-     "id": "G1_Compare_lengths_and_heights",
-     "title": "Compare lengths and heights",
-     "week": "W00",
-     "codes": [
-      "1.MD.A.1",
-      "2.MD.A.4"
-     ],
-     "tested": true
-    },
-    {
      "id": "G1_Order_lengths_and_heights",
      "title": "Order lengths and heights",
      "week": "W00",
@@ -65,161 +55,65 @@
       "1.MD.B.3"
      ],
      "tested": true
-    },
-    {
-     "id": "G1_Hours_in_a_day",
-     "title": "Hours in a day",
-     "week": "W00",
-     "codes": [
-      "1.MD.B.3 (readiness)",
-      "2.MD.C.7 (readiness)",
-      "1.MD.B.3",
-      "2.MD.C.7"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Minutes_in_an_hour",
-     "title": "Minutes in an hour",
-     "week": "W00",
-     "codes": [
-      "1.MD.B.3 (readiness)",
-      "2.MD.C.7 (readiness)",
-      "1.MD.B.3",
-      "2.MD.C.7"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 21,
+    "warn": 9,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G1 Step pre 8",
+      "where": "RUNG.measurement.G1 Step pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G1 Step pre 9",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Hours_in_a_day as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G1 Step pre 10",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Hours_in_a_day as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G1 Step pre 11",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Minutes_in_an_hour as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G1 Step pre 12",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Minutes_in_an_hour as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.measurement.G1 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G1 Step post 8",
+      "where": "RUNG.measurement.G1 Step post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G1 Step post 9",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Hours_in_a_day as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G1 Step post 10",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Hours_in_a_day as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G1 Step post 11",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Minutes_in_an_hour as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G1 Step post 12",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Minutes_in_an_hour as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.measurement.G1 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G1 Step postb 8",
+      "where": "RUNG.measurement.G1 Step postb 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G1_Oclock_and_half_past as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G1 Step postb 9",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Hours_in_a_day as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G1 Step postb 10",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Hours_in_a_day as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G1 Step postb 11",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Minutes_in_an_hour as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G1 Step postb 12",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Minutes_in_an_hour as the lesson has it"
      }
     ]
    },
@@ -228,8 +122,8 @@
      "name": "Before",
      "paper": "rung-measurement-g1/rung-pre.pdf",
      "key": "rung-measurement-g1/rung-pre-key.pdf",
-     "pages": 5,
-     "minutes": 12,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_measurement_G1-rung-pre-1",
@@ -326,37 +220,39 @@
        ],
        "review": false,
        "ccss_label": "1.MD.A.1",
-       "prompt": "Measure both. Write <, > or =.",
-       "form_prompt": "Measure both. Write <, > or =. 11 cm ___ 7 cm",
-       "form": "as on paper",
+       "prompt": "Order the lines from longest to shortest. Write the letters.",
+       "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": ">",
+       "answer": "B; A; C",
        "accept": [
-        ">"
+        "B; A; C",
+        "B, A, C",
+        "b; a; c"
        ],
-       "paper_answer": ">",
-       "answer_full": ">",
+       "paper_answer": "B, A, C",
+       "answer_full": "B, A, C",
        "points": 1,
-       "help": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"11 cm blank 7 cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"11 cm blank 7 cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "11 cm ___ 7 cm",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-3.png",
        "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
         "week": "W00",
         "problem": "Exit ticket 1",
-        "helper": "rulers"
+        "helper": "lines_abc"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-compare-lengths-and-heights"
+       "step": "g1-order-lengths-and-heights"
       },
       {
        "id": "RUNG_measurement_G1-rung-pre-4",
@@ -366,131 +262,43 @@
        ],
        "review": false,
        "ccss_label": "1.MD.A.1",
-       "prompt": "Order the lengths. Start with the shortest.",
-       "form_prompt": "Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Order the lines from shortest to longest. Write the letters.",
+       "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "C; A; B",
+       "answer": "A; C; B",
        "accept": [
-        "C; A; B",
-        "C, A, B",
-        "c; a; b"
+        "A; C; B",
+        "A, C, B",
+        "a; c; b"
        ],
-       "paper_answer": "C, A, B",
-       "answer_full": "C, A, B",
+       "paper_answer": "A, C, B",
+       "answer_full": "A, C, B",
        "points": 1,
-       "help": "Say: \"Order the lengths. Start with the shortest.\" Point to the picture. Read the answer line: \"blank blank blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Point to the picture. Read the answer line: \"blank blank blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-4.png",
        "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "strips"
+        "problem": "You Do 1",
+        "helper": "lines_abc"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-compare-lengths-and-heights"
+       "step": "g1-order-lengths-and-heights"
       },
       {
        "id": "RUNG_measurement_G1-rung-pre-5",
        "n": 5,
-       "ccss": [
-        "1.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
-       "prompt": "Order the heights. Start with the shortest.",
-       "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 cm, 4 cm, 7 cm",
-       "answer_full": "2 cm, 4 cm, 7 cm",
-       "points": 1,
-       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"4 cm · 7 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"4 cm · 7 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4 cm · 7 cm · 2 cm ___ , ___ , ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G1_Order_lengths_and_heights",
-        "title": "Order lengths and heights",
-        "url": "/lessons/g1-order-lengths-and-heights/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "6": "4",
-        "9": "7"
-       },
-       "skill": 3,
-       "step": "g1-order-lengths-and-heights"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "1.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
-       "prompt": "Order the heights. Start with the shortest.",
-       "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "5 cm, 7 cm, 8 cm",
-       "answer_full": "5 cm, 7 cm, 8 cm",
-       "points": 1,
-       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 5 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 5 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "7 cm · 8 cm · 5 cm ___ , ___ , ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-6.png",
-       "source_lesson": {
-        "id": "G1_Order_lengths_and_heights",
-        "title": "Order lengths and heights",
-        "url": "/lessons/g1-order-lengths-and-heights/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5",
-        "6": "7",
-        "9": "8"
-       },
-       "skill": 3,
-       "step": "g1-order-lengths-and-heights"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-pre-7",
-       "n": 7,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -515,7 +323,7 @@
        "answer_line": "It is half past ___ . ___ : ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-7.png",
+       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-5.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -528,12 +336,12 @@
        "numbers_changed": {
         "8": "7"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g1-o-clock-and-half-past"
       },
       {
-       "id": "RUNG_measurement_G1-rung-pre-8",
-       "n": 8,
+       "id": "RUNG_measurement_G1-rung-pre-6",
+       "n": 6,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -557,7 +365,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-8.png",
+       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-6.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -568,174 +376,8 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g1-o-clock-and-half-past"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-pre-9",
-       "n": 9,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "How many hours in 1 day?",
-       "form_prompt": "How many hours in 1 day? ___ hours",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "24",
-       "accept": [
-        "24"
-       ],
-       "paper_answer": "24 hours",
-       "answer_full": "24 hours",
-       "points": 1,
-       "help": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ hours",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-9.png",
-       "source_lesson": {
-        "id": "G1_Hours_in_a_day",
-        "title": "Hours in a day",
-        "url": "/lessons/g1-hours-in-a-day/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g1-hours-in-a-day"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-pre-10",
-       "n": 10,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "Circle the time when a new day starts.",
-       "form_prompt": "Circle the time when a new day starts.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) noon",
-        "b) midnight"
-       ],
-       "answer": "b) midnight",
-       "accept": [
-        "b) midnight",
-        "b",
-        "midnight"
-       ],
-       "paper_answer": "b) midnight",
-       "answer_full": "b) midnight",
-       "points": 1,
-       "help": "Say: \"Circle the time when a new day starts.\" Read the choices: \"a) noon\", \"b) midnight\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the time when a new day starts.\" Read the choices: \"a) noon\", \"b) midnight\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) noon b) midnight",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-10.png",
-       "source_lesson": {
-        "id": "G1_Hours_in_a_day",
-        "title": "Hours in a day",
-        "url": "/lessons/g1-hours-in-a-day/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g1-hours-in-a-day"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-pre-11",
-       "n": 11,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "1 hour and 15 minutes. How many minutes?",
-       "form_prompt": "1 hour and 15 minutes. How many minutes? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "75",
-       "accept": [
-        "75"
-       ],
-       "paper_answer": "75",
-       "answer_full": "75",
-       "points": 1,
-       "help": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ minutes",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-11.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "min_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-minutes-in-an-hour"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-pre-12",
-       "n": 12,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 hour: (a) ___ minutes A quarter of an hour: (b) ___ minutes Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "60; 15",
-       "accept": [
-        "60; 15",
-        "60, 15"
-       ],
-       "paper_answer": "15",
-       "answer_full": "60; 15",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 hour: blank minutes A quarter of an hour: blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 hour: blank minutes A quarter of an hour: blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1 hour: ___ minutes A quarter of an hour: ___ minutes",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-12.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-minutes-in-an-hour"
       }
      ]
     },
@@ -743,8 +385,8 @@
      "name": "After · Form A",
      "paper": "rung-measurement-g1/rung-post.pdf",
      "key": "rung-measurement-g1/rung-post-key.pdf",
-     "pages": 4,
-     "minutes": 12,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_measurement_G1-rung-post-1",
@@ -841,37 +483,42 @@
        ],
        "review": false,
        "ccss_label": "1.MD.A.1",
-       "prompt": "Circle the word.",
-       "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Circle the tallest tower.",
+       "form_prompt": "Circle the tallest tower.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
        ],
-       "paper_answer": "shorter",
-       "answer_full": "shorter",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the tallest tower.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the tallest tower.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A is longer shorter than B.",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-3.png",
        "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "strips"
+        "problem": "You Do 2",
+        "helper": "towers"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-compare-lengths-and-heights"
+       "step": "g1-order-lengths-and-heights"
       },
       {
        "id": "RUNG_measurement_G1-rung-post-4",
@@ -881,129 +528,43 @@
        ],
        "review": false,
        "ccss_label": "1.MD.A.1",
-       "prompt": "Measure both. Write <, > or =.",
-       "form_prompt": "Measure both. Write <, > or =. 9 cm ___ 6 cm",
-       "form": "as on paper",
+       "prompt": "Order the bars from longest to shortest. Write the letters.",
+       "form_prompt": "Order the bars from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": ">",
+       "answer": "C; A; B",
        "accept": [
-        ">"
+        "C; A; B",
+        "C, A, B",
+        "c; a; b"
        ],
-       "paper_answer": ">",
-       "answer_full": ">",
+       "paper_answer": "C, A, B",
+       "answer_full": "C, A, B",
        "points": 1,
-       "help": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"9 cm blank 6 cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"9 cm blank 6 cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order the bars from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the bars from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "9 cm ___ 6 cm",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-4.png",
        "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
         "week": "W00",
         "problem": "You Do 3",
-        "helper": "rulers"
+        "helper": "lines_abc"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-compare-lengths-and-heights"
+       "step": "g1-order-lengths-and-heights"
       },
       {
        "id": "RUNG_measurement_G1-rung-post-5",
        "n": 5,
-       "ccss": [
-        "1.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
-       "prompt": "Order the heights. Start with the shortest.",
-       "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "3 cm, 7 cm, 8 cm",
-       "answer_full": "3 cm, 7 cm, 8 cm",
-       "points": 1,
-       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 3 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 3 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "7 cm · 8 cm · 3 cm ___ , ___ , ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-5.png",
-       "source_lesson": {
-        "id": "G1_Order_lengths_and_heights",
-        "title": "Order lengths and heights",
-        "url": "/lessons/g1-order-lengths-and-heights/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "6": "7",
-        "9": "8"
-       },
-       "skill": 3,
-       "step": "g1-order-lengths-and-heights"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "1.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
-       "prompt": "Order the heights. Start with the shortest.",
-       "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "3 cm, 5 cm, 7 cm",
-       "answer_full": "3 cm, 5 cm, 7 cm",
-       "points": 1,
-       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"5 cm · 7 cm · 3 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"5 cm · 7 cm · 3 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "5 cm · 7 cm · 3 cm ___ , ___ , ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-6.png",
-       "source_lesson": {
-        "id": "G1_Order_lengths_and_heights",
-        "title": "Order lengths and heights",
-        "url": "/lessons/g1-order-lengths-and-heights/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "6": "5",
-        "9": "7"
-       },
-       "skill": 3,
-       "step": "g1-order-lengths-and-heights"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-post-7",
-       "n": 7,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -1028,7 +589,7 @@
        "answer_line": "It is half past ___ . ___ : ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-7.png",
+       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-5.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1041,12 +602,12 @@
        "numbers_changed": {
         "8": "6"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g1-o-clock-and-half-past"
       },
       {
-       "id": "RUNG_measurement_G1-rung-post-8",
-       "n": 8,
+       "id": "RUNG_measurement_G1-rung-post-6",
+       "n": 6,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -1070,7 +631,7 @@
        "answer_line": "It is half past ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-8.png",
+       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-6.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1081,179 +642,8 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g1-o-clock-and-half-past"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-post-9",
-       "n": 9,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "Circle the times you could be asleep.",
-       "form_prompt": "Circle the times you could be asleep.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "2 at night",
-        "2 in the day",
-        "half past 10 at night",
-        "half past 10 in the morning"
-       ],
-       "answer": "2 at night and half past 10 at night",
-       "accept": [
-        "2 at night",
-        "half past 10 at night"
-       ],
-       "paper_answer": "2 at night and half past 10 at night",
-       "answer_full": "2 at night and half past 10 at night (2 in the day = mixes up day and night; half past 10 in the morning = mixes up morning and night)",
-       "points": 1,
-       "help": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"2 at night\", \"2 in the day\", \"half past 10 at night\", \"half past 10 in the morning\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"2 at night\", \"2 in the day\", \"half past 10 at night\", \"half past 10 in the morning\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "A 2 at night B 2 in the day C half past 10 at night D half past 10 in the morning",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-9.png",
-       "source_lesson": {
-        "id": "G1_Hours_in_a_day",
-        "title": "Hours in a day",
-        "url": "/lessons/g1-hours-in-a-day/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "labeled"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "multi": true,
-       "mistakes": {
-        "2 in the day": "mixes up day and night",
-        "half past 10 in the morning": "mixes up morning and night"
-       },
-       "skill": 5,
-       "step": "g1-hours-in-a-day"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-post-10",
-       "n": 10,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "How many hours in 1 day?",
-       "form_prompt": "How many hours in 1 day? ___ hours",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "24",
-       "accept": [
-        "24"
-       ],
-       "paper_answer": "24 hours",
-       "answer_full": "24 hours",
-       "points": 1,
-       "help": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ hours",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-10.png",
-       "source_lesson": {
-        "id": "G1_Hours_in_a_day",
-        "title": "Hours in a day",
-        "url": "/lessons/g1-hours-in-a-day/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g1-hours-in-a-day"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-post-11",
-       "n": 11,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "1 hour and 10 minutes. How many minutes?",
-       "form_prompt": "1 hour and 10 minutes. How many minutes? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "70",
-       "accept": [
-        "70"
-       ],
-       "paper_answer": "70",
-       "answer_full": "70",
-       "points": 1,
-       "help": "Say: \"1 hour and 10 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 hour and 10 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ minutes",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-11.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "min_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-minutes-in-an-hour"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-post-12",
-       "n": 12,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "85 minutes is 1 hour and how many minutes?",
-       "form_prompt": "85 minutes is 1 hour and how many minutes? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "25",
-       "accept": [
-        "25"
-       ],
-       "paper_answer": "25",
-       "answer_full": "25",
-       "points": 1,
-       "help": "Say: \"85 minutes is 1 hour and how many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"85 minutes is 1 hour and how many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ minutes",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-12.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "min_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-minutes-in-an-hour"
       }
      ]
     },
@@ -1261,8 +651,8 @@
      "name": "After · Form B",
      "paper": "rung-measurement-g1/rung-postb.pdf",
      "key": "rung-measurement-g1/rung-postb-key.pdf",
-     "pages": 4,
-     "minutes": 12,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_measurement_G1-rung-postb-1",
@@ -1355,41 +745,41 @@
        "id": "RUNG_measurement_G1-rung-postb-3",
        "n": 3,
        "ccss": [
-        "1.MD.A.1"
+        "1.NBT.B.3"
        ],
        "review": false,
-       "ccss_label": "1.MD.A.1",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 60 cm ___ 60 cm",
-       "form": "as on paper",
-       "kind": "text",
+       "ccss_label": "1.NBT.B.3",
+       "prompt": "Order the lengths. Start with the shortest.",
+       "form_prompt": "Order the lengths. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "=",
+       "answer": "1",
        "accept": [
-        "="
+        "1"
        ],
-       "paper_answer": "=",
-       "answer_full": "=",
+       "paper_answer": "18 cm, 25 cm, 31 cm",
+       "answer_full": "18 cm, 25 cm, 31 cm",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"60 cm blank 60 cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"60 cm blank 60 cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"25 cm · 18 cm · 31 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"25 cm · 18 cm · 31 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "60 cm ___ 60 cm",
+       "answer_line": "25 cm · 18 cm · 31 cm ___ , ___ , ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-3.png",
        "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
         "week": "W00",
         "problem": "You Do 4",
-        "helper": "heights"
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-compare-lengths-and-heights"
+       "step": "g1-order-lengths-and-heights"
       },
       {
        "id": "RUNG_measurement_G1-rung-postb-4",
@@ -1399,129 +789,43 @@
        ],
        "review": false,
        "ccss_label": "1.MD.A.1",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 14 cm ___ 17 cm",
-       "form": "as on paper",
+       "prompt": "Order the lines from longest to shortest. Write the letters.",
+       "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "B; A; C",
        "accept": [
-        "<"
+        "B; A; C",
+        "B, A, C",
+        "b; a; c"
        ],
-       "paper_answer": "<",
-       "answer_full": "<",
+       "paper_answer": "B, A, C",
+       "answer_full": "B, A, C",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"14 cm blank 17 cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"14 cm blank 17 cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "14 cm ___ 17 cm",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-4.png",
        "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "Constant"
+        "problem": "Exit ticket 1",
+        "helper": "lines_abc"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-compare-lengths-and-heights"
+       "step": "g1-order-lengths-and-heights"
       },
       {
        "id": "RUNG_measurement_G1-rung-postb-5",
        "n": 5,
-       "ccss": [
-        "1.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
-       "prompt": "Order the heights. Start with the shortest.",
-       "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 cm, 7 cm, 8 cm",
-       "answer_full": "2 cm, 7 cm, 8 cm",
-       "points": 1,
-       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "7 cm · 8 cm · 2 cm ___ , ___ , ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-5.png",
-       "source_lesson": {
-        "id": "G1_Order_lengths_and_heights",
-        "title": "Order lengths and heights",
-        "url": "/lessons/g1-order-lengths-and-heights/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "6": "7",
-        "9": "8"
-       },
-       "skill": 3,
-       "step": "g1-order-lengths-and-heights"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "1.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
-       "prompt": "Order the heights. Start with the shortest.",
-       "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 cm, 4 cm, 8 cm",
-       "answer_full": "2 cm, 4 cm, 8 cm",
-       "points": 1,
-       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"4 cm · 8 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"4 cm · 8 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4 cm · 8 cm · 2 cm ___ , ___ , ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-6.png",
-       "source_lesson": {
-        "id": "G1_Order_lengths_and_heights",
-        "title": "Order lengths and heights",
-        "url": "/lessons/g1-order-lengths-and-heights/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "6": "4",
-        "9": "8"
-       },
-       "skill": 3,
-       "step": "g1-order-lengths-and-heights"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-postb-7",
-       "n": 7,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -1546,7 +850,7 @@
        "answer_line": "It is half past ___ . ___ : ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-7.png",
+       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-5.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1559,12 +863,12 @@
        "numbers_changed": {
         "8": "9"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g1-o-clock-and-half-past"
       },
       {
-       "id": "RUNG_measurement_G1-rung-postb-8",
-       "n": 8,
+       "id": "RUNG_measurement_G1-rung-postb-6",
+       "n": 6,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -1588,7 +892,7 @@
        "answer_line": "It is ___ o’clock.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-8.png",
+       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-6.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1599,173 +903,8 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g1-o-clock-and-half-past"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-postb-9",
-       "n": 9,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "Circle noon.",
-       "form_prompt": "Circle noon.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 12 in the day",
-        "b) 12 at night"
-       ],
-       "answer": "a) 12 in the day",
-       "accept": [
-        "a) 12 in the day",
-        "a",
-        "12 in the day"
-       ],
-       "paper_answer": "a) 12 in the day",
-       "answer_full": "a) 12 in the day",
-       "points": 1,
-       "help": "Say: \"Circle noon.\" Read the choices: \"a) 12 in the day\", \"b) 12 at night\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle noon.\" Read the choices: \"a) 12 in the day\", \"b) 12 at night\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 12 in the day b) 12 at night",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-9.png",
-       "source_lesson": {
-        "id": "G1_Hours_in_a_day",
-        "title": "Hours in a day",
-        "url": "/lessons/g1-hours-in-a-day/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g1-hours-in-a-day"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-postb-10",
-       "n": 10,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "Circle the unit.",
-       "form_prompt": "Circle the unit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "seconds",
-       "answer_full": "seconds",
-       "points": 1,
-       "help": "Say: \"Circle the unit.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the unit.\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Clap 1 time: seconds minutes hours",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-10.png",
-       "source_lesson": {
-        "id": "G1_Hours_in_a_day",
-        "title": "Hours in a day",
-        "url": "/lessons/g1-hours-in-a-day/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g1-hours-in-a-day"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-postb-11",
-       "n": 11,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "How many minutes in 1 hour?",
-       "form_prompt": "How many minutes in 1 hour? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "60",
-       "accept": [
-        "60"
-       ],
-       "paper_answer": "60",
-       "answer_full": "60",
-       "points": 1,
-       "help": "Say: \"How many minutes in 1 hour?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many minutes in 1 hour?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ minutes",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-11.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-minutes-in-an-hour"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-postb-12",
-       "n": 12,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "How many minutes in half an hour?",
-       "form_prompt": "How many minutes in half an hour? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "30",
-       "accept": [
-        "30"
-       ],
-       "paper_answer": "30",
-       "answer_full": "30",
-       "points": 1,
-       "help": "Say: \"How many minutes in half an hour?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many minutes in half an hour?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ minutes",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-12.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-minutes-in-an-hour"
       }
      ]
     }
@@ -1793,16 +932,6 @@
   },
   {
    "skill": 2,
-   "step": "g1-compare-lengths-and-heights",
-   "title": "Compare lengths and heights",
-   "ccss": "1.MD.A.1, 2.MD.A.4",
-   "role": "key skill",
-   "lessons": [
-    "G1_Compare_lengths_and_heights"
-   ]
-  },
-  {
-   "skill": 3,
    "step": "g1-order-lengths-and-heights",
    "title": "Order lengths and heights",
    "ccss": "1.MD.A.1",
@@ -1812,33 +941,13 @@
    ]
   },
   {
-   "skill": 4,
+   "skill": 3,
    "step": "g1-o-clock-and-half-past",
    "title": "O'clock and half past",
    "ccss": "1.MD.B.3",
    "role": "key skill",
    "lessons": [
     "G1_Oclock_and_half_past"
-   ]
-  },
-  {
-   "skill": 5,
-   "step": "g1-hours-in-a-day",
-   "title": "Hours in a day",
-   "ccss": "1.MD.B.3, 2.MD.C.7",
-   "role": "key skill",
-   "lessons": [
-    "G1_Hours_in_a_day"
-   ]
-  },
-  {
-   "skill": 6,
-   "step": "g1-minutes-in-an-hour",
-   "title": "Minutes in an hour",
-   "ccss": "1.MD.B.3, 2.MD.C.7",
-   "role": "key skill",
-   "lessons": [
-    "G1_Minutes_in_an_hour"
    ]
   }
  ],

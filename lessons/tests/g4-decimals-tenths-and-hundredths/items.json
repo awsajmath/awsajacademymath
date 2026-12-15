@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W19",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G4_Decimals_up_to_2_decimal_places",
      "title": "Decimals up to 2 decimal places",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "4.NF.C.6"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_tenths",
      "title": "Equivalent fractions and decimals (tenths)",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "4.NF.C.6"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_hundredths",
      "title": "Equivalent fractions and decimals (hundredths)",
-     "week": "W18",
+     "week": "W17",
      "codes": [
       "4.NF.C.6"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals",
      "title": "Equivalent fractions and decimals",
-     "week": "W19",
+     "week": "W17",
      "codes": [
       "4.NF.C.6"
      ],
@@ -159,7 +159,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "pvd"
        },
@@ -198,7 +198,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": "hsq"
        },
@@ -236,7 +236,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -283,7 +283,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -330,7 +330,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -380,7 +380,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -422,7 +422,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W17",
         "problem": "You Do 2",
         "helper": "fline"
        },
@@ -461,7 +461,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -510,7 +510,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -548,7 +548,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -586,7 +586,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -633,7 +633,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -680,7 +680,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -730,7 +730,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -772,7 +772,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -810,7 +810,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -824,12 +824,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W19",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G4_Decimals_up_to_2_decimal_places",
      "title": "Decimals up to 2 decimal places",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "4.NF.C.6"
      ],
@@ -838,7 +838,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_tenths",
      "title": "Equivalent fractions and decimals (tenths)",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "4.NF.C.6"
      ],
@@ -847,7 +847,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_hundredths",
      "title": "Equivalent fractions and decimals (hundredths)",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "4.NF.C.6"
      ],
@@ -856,7 +856,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals",
      "title": "Equivalent fractions and decimals",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "4.NF.C.6"
      ],
@@ -956,7 +956,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 1",
         "helper": "pvd"
        },
@@ -995,7 +995,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": "hsq"
        },
@@ -1033,7 +1033,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1080,7 +1080,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1127,7 +1127,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W17",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1177,7 +1177,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1219,7 +1219,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": "fline"
        },
@@ -1258,7 +1258,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1307,7 +1307,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1345,7 +1345,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1383,7 +1383,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1430,7 +1430,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1477,7 +1477,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W17",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1527,7 +1527,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1569,7 +1569,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1607,7 +1607,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1621,12 +1621,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W19",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G4_Decimals_up_to_2_decimal_places",
      "title": "Decimals up to 2 decimal places",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "4.NF.C.6"
      ],
@@ -1635,7 +1635,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_tenths",
      "title": "Equivalent fractions and decimals (tenths)",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "4.NF.C.6"
      ],
@@ -1644,7 +1644,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_hundredths",
      "title": "Equivalent fractions and decimals (hundredths)",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "4.NF.C.6"
      ],
@@ -1653,7 +1653,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals",
      "title": "Equivalent fractions and decimals",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "4.NF.C.6"
      ],
@@ -1753,7 +1753,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 1",
         "helper": "pvd"
        },
@@ -1792,7 +1792,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": "hsq"
        },
@@ -1830,7 +1830,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1877,7 +1877,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1924,7 +1924,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1974,7 +1974,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -2016,7 +2016,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": "fline"
        },
@@ -2055,7 +2055,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2104,7 +2104,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2142,7 +2142,7 @@
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2180,7 +2180,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2227,7 +2227,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2274,7 +2274,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2324,7 +2324,7 @@
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -2366,7 +2366,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -2404,7 +2404,7 @@
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -2468,9 +2468,9 @@
       "title": "Compose and recompose shapes"
      },
      "G2": {
-      "slug": "g2-understand-the-numerators-of-non-unit-fractions",
-      "lesson": "G2_Understand_the_numerators_of_non_unit_fractions",
-      "title": "Understand the numerators of non-unit fractions"
+      "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+      "lesson": "G2_Partition_rectangle_rows_columns_squares",
+      "title": "Partition a rectangle into rows and columns of squares"
      },
      "G3": {
       "slug": "g3-equivalent-fraction-families",
@@ -2482,13 +2482,19 @@
   ],
   "gate": {
    "fail": 0,
-   "warn": 5,
+   "warn": 6,
    "findings": [
     {
      "level": "WARN",
      "where": "G4.NF.3 Part 1 1",
      "rule": "numbers",
      "msg": "no number to change: Exit ticket 1 of G1_Equal_and_unequal_parts as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.NF.3 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G1_Compose_and_recompose_shapes as the lesson has it"
     },
     {
      "level": "WARN",
@@ -2500,7 +2506,7 @@
      "level": "WARN",
      "where": "G4.NF.3 Part 1 4",
      "rule": "numbers",
-     "msg": "no number to change: You Do 6 of G2_Understand_the_numerators_of_non_unit_fractions as the lesson has it"
+     "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
     },
     {
      "level": "WARN",
@@ -2566,22 +2572,25 @@
     ],
     "review": false,
     "ccss_label": "1.G.A.2",
-    "prompt": "Count the cubes.",
-    "form_prompt": "Count the cubes.",
+    "prompt": "Circle the shape the 2 triangles make.",
+    "form_prompt": "Circle the shape the 2 triangles make.",
     "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "3",
-    "accept": [
-     "3"
+    "kind": "choice",
+    "choices": [
+     "circle",
+     "square"
     ],
-    "paper_answer": "3 cubes",
-    "answer_full": "3 cubes",
+    "answer": "square",
+    "accept": [
+     "square"
+    ],
+    "paper_answer": "square",
+    "answer_full": "square",
     "points": 1,
-    "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": null,
+    "answer_line": "circle square",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G1-2.png",
@@ -2590,13 +2599,11 @@
      "title": "Compose and recompose shapes",
      "url": "/lessons/g1-compose-and-recompose-shapes/",
      "week": "W00",
-     "problem": "You Do 3",
-     "helper": "cubes"
+     "problem": "Exit ticket 1",
+     "helper": "join"
     },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "5": "3"
-    },
+    "how": "as in the lesson, no number to change, choices in a new order",
+    "numbers_changed": {},
     "grade": "G1",
     "skill": 2,
     "rung": "g1-compose-and-recompose-shapes"
@@ -2646,42 +2653,43 @@
     "id": "G4_NF_3-part1-G2-2",
     "n": 4,
     "ccss": [
-     "2.G.A.3"
+     "2.G.A.2"
     ],
     "review": false,
-    "ccss_label": "2.G.A.3",
-    "prompt": "Complete.",
-    "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
-    "kind": "number",
+    "ccss_label": "2.G.A.2",
+    "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+    "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
     "choices": [],
-    "answer": "1",
+    "answer": "2; 5; 10",
     "accept": [
-     "1"
+     "2; 5; 10",
+     "2, 5, 10"
     ],
-    "paper_answer": "4 and 3",
-    "answer_full": "4 and 3",
+    "paper_answer": "2 rows of 5",
+    "answer_full": "2 rows of 5 · 10 squares",
     "points": 1,
-    "help": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": null,
-    "scoring": "auto",
+    "answer_line": "___ rows ___ in each row ___ squares",
+    "scoring": "teacher",
     "picture": true,
     "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G2-2.png",
     "source_lesson": {
-     "id": "G2_Understand_the_numerators_of_non_unit_fractions",
-     "title": "Understand the numerators of non-unit fractions",
-     "url": "/lessons/g2-understand-the-numerators-of-non-unit-fractions/",
+     "id": "G2_Partition_rectangle_rows_columns_squares",
+     "title": "Partition a rectangle into rows and columns of squares",
+     "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
      "week": "W00",
-     "problem": "You Do 6",
-     "helper": "Constant"
+     "problem": "You Do 1",
+     "helper": "rect_grid"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G2",
     "skill": 2,
-    "rung": "g2-understand-the-numerators-of-non-unit-fractions"
+    "rung": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
    },
    {
     "id": "G4_NF_3-part1-G3-2",

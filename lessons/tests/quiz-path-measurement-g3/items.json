@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Measurement pathway · review day",
      "paper": "quiz-path-measurement-g3/w01.pdf",
      "key": "quiz-path-measurement-g3/w01-key.pdf",
@@ -54,7 +56,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -64,21 +66,9 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-measurement-g3 W01 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-measurement-g3 W01 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-measurement-g3 W01 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -117,22 +107,26 @@
        "ccss": [
         "3.G.A.2"
        ],
-       "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
+       "form_prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "6 equal parts",
-       "accept": [
-        "6 equal parts"
+       "kind": "choice",
+       "choices": [
+        "not equal",
+        "equal"
        ],
-       "paper_answer": "6 equal parts",
-       "answer_full": "6 equal parts. The shaded part is 1/6 of the area.",
+       "answer": "Equal: 4 squares each",
+       "accept": [
+        "Equal: 4 squares each",
+        "equal: 4 squares each"
+       ],
+       "paper_answer": "Equal: 4 squares each",
+       "answer_full": "Equal: 4 squares each. 3 equal parts: each is 1/3 of the area.",
        "points": 1,
-       "help": "What fraction of the area is the shaded part?",
-       "read_aloud": "What fraction of the area is the shaded part?",
+       "help": "Count the squares. Are the parts equal? What fraction of the area is each part? Is it not equal or equal?",
+       "read_aloud": "Count the squares. Are the parts equal? What fraction of the area is each part? Is it not equal or equal?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "not equal equal",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -146,11 +140,11 @@
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
         "slug": "g3-partition-shapes-into-equal-areas",
         "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "rparts"
+        "problem": "You Do 4",
+        "helper": "G"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -165,22 +159,26 @@
        "ccss": [
         "3.G.A.2"
        ],
-       "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "prompt": "Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right?",
+       "form_prompt": "Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right?",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "8 equal parts",
-       "accept": [
-        "8 equal parts"
+       "kind": "choice",
+       "choices": [
+        "No",
+        "Yes"
        ],
-       "paper_answer": "8 equal parts",
-       "answer_full": "8 equal parts. The shaded part is 1/8 of the area.",
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The parts have 2, 2 and 4 squares. They are not equal.",
        "points": 1,
-       "help": "What fraction of the area is the shaded part?",
-       "read_aloud": "What fraction of the area is the shaded part?",
+       "help": "Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right? Is it No or Yes?",
+       "read_aloud": "Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right? Is it No or Yes?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "No Yes",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -194,11 +192,11 @@
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
         "slug": "g3-partition-shapes-into-equal-areas",
         "week": "Week 1",
-        "problem": "You Do 2",
-        "helper": "cparts"
+        "problem": "You Do 6",
+        "helper": "G"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -400,12 +398,14 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Measurement pathway · review day",
      "paper": "quiz-path-measurement-g3/w02.pdf",
      "key": "quiz-path-measurement-g3/w02-key.pdf",
      "html": "quiz-path-measurement-g3/w02.html",
      "key_html": "quiz-path-measurement-g3/w02-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
@@ -469,7 +469,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -578,22 +578,22 @@
         "3.MD.C.7.A"
        ],
        "prompt": "Find the area.",
-       "form_prompt": "Find the area. (a) ___ rows of (b) ___ squares (c) ___ × (d) ___ = (e) ___ square units Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the area. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 5; 2; 5; 10",
+       "answer": "2; 7; 14",
        "accept": [
-        "2; 5; 2; 5; 10",
-        "2, 5, 2, 5, 10"
+        "2; 7; 14",
+        "2, 7, 14"
        ],
-       "paper_answer": "10 square units",
-       "answer_full": "2 rows of 5. 2 × 5 = 10 square units.",
+       "paper_answer": "2 × 7 = 14 square cm",
+       "answer_full": "2 × 7 = 14 square cm",
        "points": 1,
        "help": "Find the area. What numbers are missing in the number sentence?",
        "read_aloud": "Find the area. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "___ rows of ___ squares ___ × ___ = ___ square units",
+       "answer_line": "___ × ___ = ___ square cm",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -607,7 +607,7 @@
         "url": "/lessons/g3-area-as-multiplication/",
         "slug": "g3-area-as-multiplication",
         "week": "Week 2",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "area"
        },
        "how": "as in the lesson, no number to change",
@@ -627,23 +627,23 @@
         "3.MD.C.7",
         "3.MD.C.7.A"
        ],
-       "prompt": "Find the area.",
-       "form_prompt": "Find the area. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
+       "prompt": "A garden is 5 m wide and 7 m long. Find the area.",
+       "form_prompt": "A garden is 5 m wide and 7 m long. Find the area. (a) ___ × (b) ___ = (c) ___ square m Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 4; 12",
+       "answer": "5; 7; 35",
        "accept": [
-        "3; 4; 12",
-        "3, 4, 12"
+        "5; 7; 35",
+        "5, 7, 35"
        ],
-       "paper_answer": "3 × 4 = 12 square cm",
-       "answer_full": "3 × 4 = 12 square cm",
+       "paper_answer": "5 × 7 = 35 square m",
+       "answer_full": "5 × 7 = 35 square m",
        "points": 1,
-       "help": "Find the area. What numbers are missing in the number sentence?",
-       "read_aloud": "Find the area. What numbers are missing in the number sentence?",
+       "help": "A garden is 5 m wide and 7 m long. Find the area. What numbers are missing in the number sentence?",
+       "read_aloud": "A garden is 5 m wide and 7 m long. Find the area. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "___ × ___ = ___ square cm",
+       "answer_line": "___ × ___ = ___ square m",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -657,7 +657,7 @@
         "url": "/lessons/g3-area-as-multiplication/",
         "slug": "g3-area-as-multiplication",
         "week": "Week 2",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "area"
        },
        "how": "as in the lesson, no number to change",
@@ -682,10 +682,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A = 12",
+       "answer": "12; 6; 18",
        "accept": [
-        "A = 12",
-        "a = 12"
+        "12; 6; 18",
+        "12, 6, 18"
        ],
        "paper_answer": "A = 12",
        "answer_full": "A = 12. B = 6. 12 + 6 = 18 square units.",
@@ -732,9 +732,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "12 square units",
+       "answer": "8; 4; 12",
        "accept": [
-        "12 square units"
+        "8; 4; 12",
+        "8, 4, 12"
        ],
        "paper_answer": "12 square units",
        "answer_full": "A = 8. B = 4. 8 + 4 = 12 square units.",
@@ -772,6 +773,8 @@
     "w03": {
      "name": "Week 3 quiz",
      "week": 3,
+     "unit_week": 3,
+     "block": null,
      "subtitle": "Measurement pathway · review day",
      "paper": "quiz-path-measurement-g3/w03.pdf",
      "key": "quiz-path-measurement-g3/w03-key.pdf",
@@ -801,7 +804,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -823,9 +826,21 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-measurement-g3 W03 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-measurement-g3 W03 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g3 W03 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -853,21 +868,22 @@
         "3.MD.D.8"
        ],
        "prompt": "Each square is 1 cm. Find the perimeter.",
-       "form_prompt": "Each square is 1 cm. Find the perimeter. Perimeter = ___ cm",
-       "form": "as on paper",
-       "kind": "number",
+       "form_prompt": "Each square is 1 cm. Find the perimeter. (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "18",
+       "answer": "6; 2; 6; 2; 16",
        "accept": [
-        "18"
+        "6; 2; 6; 2; 16",
+        "6, 2, 6, 2, 16"
        ],
-       "paper_answer": "7 + 2 + 7 + 2 = 18 cm",
-       "answer_full": "7 + 2 + 7 + 2 = 18 cm",
+       "paper_answer": "6 + 2 + 6 + 2 = 16 cm",
+       "answer_full": "6 + 2 + 6 + 2 = 16 cm",
        "points": 1,
-       "help": "Each square is 1 cm. Find the perimeter.",
-       "read_aloud": "Each square is 1 cm. Find the perimeter.",
+       "help": "Each square is 1 cm. Find the perimeter. What numbers are missing in the number sentence?",
+       "read_aloud": "Each square is 1 cm. Find the perimeter. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": "___ + ___ + ___ + ___ = ___ cm",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -881,7 +897,7 @@
         "url": "/lessons/g3-perimeter-on-a-grid/",
         "slug": "g3-perimeter-on-a-grid",
         "week": "Week 3",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "pgrid"
        },
        "how": "as in the lesson, no number to change",
@@ -905,12 +921,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "18",
        "accept": [
-        "14"
+        "18"
        ],
-       "paper_answer": "14 cm",
-       "answer_full": "14 cm",
+       "paper_answer": "18 cm",
+       "answer_full": "18 cm",
        "points": 1,
        "help": "Each square is 1 cm. Find the perimeter of the shape.",
        "read_aloud": "Each square is 1 cm. Find the perimeter of the shape.",
@@ -929,7 +945,7 @@
         "url": "/lessons/g3-perimeter-on-a-grid/",
         "slug": "g3-perimeter-on-a-grid",
         "week": "Week 3",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 5",
         "helper": "pgrid"
        },
        "how": "as in the lesson, no number to change",
@@ -948,22 +964,22 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Find the perimeter.",
-       "form_prompt": "Find the perimeter. 2 × 9 + 2 × 4 = ___ cm",
+       "prompt": "The perimeter is 30 cm. Find the width.",
+       "form_prompt": "The perimeter is 30 cm. Find the width. The width is ___ cm.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "26",
+       "answer": "4",
        "accept": [
-        "26"
+        "4"
        ],
-       "paper_answer": "26 cm",
-       "answer_full": "26 cm",
+       "paper_answer": "4 cm",
+       "answer_full": "4 cm",
        "points": 1,
-       "help": "Find the perimeter.",
-       "read_aloud": "Find the perimeter.",
+       "help": "The perimeter is 30 cm. Find the width.",
+       "read_aloud": "The perimeter is 30 cm. Find the width.",
        "model_boxes": false,
-       "answer_line": "2 × 9 + 2 × 4 = ___ cm",
+       "answer_line": "The width is ___ cm.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -977,11 +993,11 @@
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "slug": "g3-perimeter-of-a-rectangle",
         "week": "Week 3",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 2",
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -997,21 +1013,21 @@
         "3.MD.D.8"
        ],
        "prompt": "Find the perimeter.",
-       "form_prompt": "Find the perimeter. The perimeter is ___ cm.",
+       "form_prompt": "Find the perimeter. 6 + 2 + 6 + 2 = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "30",
+       "answer": "16",
        "accept": [
-        "30"
+        "16"
        ],
-       "paper_answer": "30 cm",
-       "answer_full": "30 cm",
+       "paper_answer": "16 cm",
+       "answer_full": "16 cm",
        "points": 1,
        "help": "Find the perimeter.",
        "read_aloud": "Find the perimeter.",
        "model_boxes": false,
-       "answer_line": "The perimeter is ___ cm.",
+       "answer_line": "6 + 2 + 6 + 2 = ___ cm",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1025,11 +1041,11 @@
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "slug": "g3-perimeter-of-a-rectangle",
         "week": "Week 3",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1137,13 +1153,15 @@
     "w04": {
      "name": "Week 4 quiz",
      "week": 4,
+     "unit_week": 4,
+     "block": null,
      "subtitle": "Measurement pathway · review day",
      "paper": "quiz-path-measurement-g3/w04.pdf",
      "key": "quiz-path-measurement-g3/w04-key.pdf",
      "html": "quiz-path-measurement-g3/w04.html",
      "key_html": "quiz-path-measurement-g3/w04-key.html",
-     "pages": 2,
-     "minutes": 9,
+     "pages": 1,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -1166,13 +1184,25 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g3 W04",
+        "rule": "count",
+        "msg": "5 questions (pathway: 6)"
+       },
        {
         "level": "WARN",
         "where": "quiz-path-measurement-g3 W04 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g3 W04 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1182,74 +1212,24 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-measurement-g3 W04 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-path-measurement-g3 W04 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-measurement-g3 W04 6",
+        "where": "quiz-path-measurement-g3 W04 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-path-measurement-g3-w04-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.MD.A.2"
-       ],
-       "prompt": "Read the mass.",
-       "form_prompt": "Read the mass. ___ g",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "400",
-       "accept": [
-        "400"
-       ],
-       "paper_answer": "400 g",
-       "answer_full": "400 g",
-       "points": 1,
-       "help": "Read the mass. How many g?",
-       "read_aloud": "Read the mass. How many g?",
-       "model_boxes": false,
-       "answer_line": "___ g",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-g3/w04.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
-        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
-        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
-        "week": "Week 4",
-        "problem": "You Do 1",
-        "helper": "dial"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "200": "400"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-g3-w04-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1276,7 +1256,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g3/w04.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
@@ -1298,6 +1278,56 @@
        }
       },
       {
+       "id": "quiz-path-measurement-g3-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "730",
+       "accept": [
+        "730"
+       ],
+       "paper_answer": "730 g",
+       "answer_full": "730 g",
+       "points": 1,
+       "help": "Read the mass. How many g?",
+       "read_aloud": "Read the mass. How many g?",
+       "model_boxes": false,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g3/w04.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+        "week": "Week 4",
+        "problem": "You Do 4",
+        "helper": "dial"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "750": "730"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-path-measurement-g3-w04-3",
        "n": 3,
        "section": "week",
@@ -1305,37 +1335,41 @@
        "ccss": [
         "3.MD.A.1"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 56 days = ___ weeks",
+       "prompt": "Write the days.",
+       "form_prompt": "Write the days.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "8",
+       "answer": "31; 30",
        "accept": [
-        "8"
+        "31; 30",
+        "31, 30"
        ],
-       "paper_answer": "8",
-       "answer_full": "8",
+       "paper_answer": "31; 30",
+       "answer_full": "31; 30",
        "points": 1,
-       "help": "Complete.",
-       "read_aloud": "Complete.",
+       "help": "Write the days.",
+       "read_aloud": "Write the days.",
        "model_boxes": false,
-       "answer_line": "56 days = ___ weeks",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g3/w04.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
         "slug": "g3-years-months-weeks-and-days",
         "week": "Week 4",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "ttable"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1350,24 +1384,23 @@
        "ccss": [
         "3.MD.A.1"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 15 days (a) ___ 2 weeks 20 months (b) ___ 2 years Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle True or False. A month is always 4 weeks.",
+       "form_prompt": "Circle True or False. A month is always 4 weeks. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": ">; <",
+       "answer": "1",
        "accept": [
-        ">; <",
-        ">, <"
+        "1"
        ],
-       "paper_answer": ">; <",
-       "answer_full": ">; <",
+       "paper_answer": "False",
+       "answer_full": "False. 4 weeks = 28 days. Most months have 30 or 31 days.",
        "points": 1,
-       "help": "Write <, > or =.",
-       "read_aloud": "Write <, > or =.",
+       "help": "Circle True or False. A month is always 4 weeks.",
+       "read_aloud": "Circle True or False. A month is always 4 weeks.",
        "model_boxes": false,
-       "answer_line": "15 days ___ 2 weeks 20 months ___ 2 years",
-       "scoring": "teacher",
+       "answer_line": "True False",
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -1377,11 +1410,11 @@
         "url": "/lessons/g3-years-months-weeks-and-days/",
         "slug": "g3-years-months-weeks-and-days",
         "week": "Week 4",
-        "problem": "You Do 6",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1396,74 +1429,26 @@
        "ccss": [
         "3.MD.A.1"
        ],
-       "prompt": "Compare. Write <, > or =.",
-       "form_prompt": "Compare. Write <, > or =. 4 minutes ___ 250 seconds",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "<",
-       "answer_full": "< (4 minutes = 240 seconds)",
-       "points": 1,
-       "help": "Compare. Write <, > or =.",
-       "read_aloud": "Compare. Write <, > or =.",
-       "model_boxes": false,
-       "answer_line": "4 minutes ___ 250 seconds",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "slug": "g3-hours-minutes-and-seconds",
-        "week": "Week 4",
-        "problem": "You Do 5",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-g3-w04-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "prompt": "Which is the same as 2 hours? Circle one.",
-       "form_prompt": "Which is the same as 2 hours? Circle one.",
+       "prompt": "Circle the time it takes to brush your teeth.",
+       "form_prompt": "Circle the time it takes to brush your teeth.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 20 minutes",
-        "b) 100 minutes",
-        "c) 120 minutes",
-        "d) 200 minutes"
+        "2 seconds",
+        "2 hours",
+        "2 minutes"
        ],
-       "answer": "c) 120 minutes",
+       "answer": "2 minutes",
        "accept": [
-        "c) 120 minutes",
-        "c",
-        "120 minutes"
+        "2 minutes"
        ],
-       "paper_answer": "c) 120 minutes",
-       "answer_full": "c) 120 minutes",
+       "paper_answer": "2 minutes",
+       "answer_full": "2 minutes",
        "points": 1,
-       "help": "Which is the same as 2 hours? Circle one. Is it a) 20 minutes, b) 100 minutes, c) 120 minutes or d) 200 minutes?",
-       "read_aloud": "Which is the same as 2 hours? Circle one. Is it a) 20 minutes, b) 100 minutes, c) 120 minutes or d) 200 minutes?",
+       "help": "Circle the time it takes to brush your teeth. Is it 2 seconds, 2 hours or 2 minutes?",
+       "read_aloud": "Circle the time it takes to brush your teeth. Is it 2 seconds, 2 hours or 2 minutes?",
        "model_boxes": false,
-       "answer_line": "a) 20 minutes b) 100 minutes c) 120 minutes d) 200 minutes",
+       "answer_line": "2 seconds 2 hours 2 minutes",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -1474,11 +1459,11 @@
         "url": "/lessons/g3-hours-minutes-and-seconds/",
         "slug": "g3-hours-minutes-and-seconds",
         "week": "Week 4",
-        "problem": "You Do 6",
+        "problem": "You Do 3",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1490,6 +1475,8 @@
     "w05": {
      "name": "Week 5 quiz",
      "week": 5,
+     "unit_week": 5,
+     "block": null,
      "subtitle": "Measurement pathway · review day",
      "paper": "quiz-path-measurement-g3/w05.pdf",
      "key": "quiz-path-measurement-g3/w05-key.pdf",
@@ -1553,7 +1540,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
@@ -1562,7 +1549,7 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
        "prompt": "It is just after midnight. Write the digital time.",
        "form_prompt": "It is just after midnight. Write the digital time. ___ a.m.",
@@ -1612,7 +1599,7 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
        "prompt": "Write the digital time for quarter past 7 in the evening.",
        "form_prompt": "Write the digital time for quarter past 7 in the evening. ___ p.m.",

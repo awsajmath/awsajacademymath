@@ -25,13 +25,15 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Fractions pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g3/w01.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g3/w01-key.pdf",
      "html": "quiz-path-fractions-decimals-percentages-g3/w01.html",
      "key_html": "quiz-path-fractions-decimals-percentages-g3/w01-key.html",
-     "pages": 3,
-     "minutes": 12,
+     "pages": 2,
+     "minutes": 10,
      "merged_weeks": [
       2
      ],
@@ -61,19 +63,25 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 12,
+      "warn": 14,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g3 W01",
         "rule": "count",
-        "msg": "8 questions (pathway: 6)"
+        "msg": "7 questions (pathway: 6)"
        },
        {
         "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g3 W01 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W01 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -95,12 +103,24 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g3 W01 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g3 W01 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g3 W01 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -116,12 +136,6 @@
         "where": "quiz-path-fractions-decimals-percentages-g3 W01 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -131,13 +145,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g3 W01 8",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-path-fractions-decimals-percentages-g3 W01 7",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -148,28 +162,22 @@
        "ccss": [
         "3.NF.A.1"
        ],
-       "prompt": "Circle all the shapes with equal parts.",
-       "form_prompt": "Circle all the shapes with equal parts.",
+       "prompt": "How many equal parts make 1 whole? Write each part.",
+       "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-       ],
-       "answer": "A and C",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 equal",
        "accept": [
-        "A and C",
-        "a and c"
+        "6 equal"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "paper_answer": "6 equal parts",
+       "answer_full": "6 equal parts. Each part is 1/6.",
        "points": 1,
-       "help": "Circle all the shapes with equal parts. Is it A, B, C or D?",
-       "read_aloud": "Circle all the shapes with equal parts. Is it A, B, C or D?",
+       "help": "How many equal parts make 1 whole? Write each part. How many parts?",
+       "read_aloud": "How many equal parts make 1 whole? Write each part. How many parts?",
        "model_boxes": false,
-       "answer_line": "A B C D",
+       "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -183,11 +191,11 @@
         "url": "/lessons/g3-understand-the-whole/",
         "slug": "g3-understand-the-whole",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "row"
+        "problem": "You Do 1",
+        "helper": "BAR"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -251,22 +259,22 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
-       "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
+       "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "12 quarters: 12/4",
        "accept": [
-        "1"
+        "12 quarters: 12/4"
        ],
-       "paper_answer": "3/3, 4/3, 6/3, 9/3",
-       "answer_full": "3/3, 4/3, 6/3, 9/3",
+       "paper_answer": "12 quarters: 12/4",
+       "answer_full": "12 quarters: 12/4",
        "points": 1,
-       "help": "Complete the number line.",
-       "read_aloud": "Complete the number line.",
+       "help": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. How many quarters?",
+       "read_aloud": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. How many quarters?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ quarters",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -280,11 +288,11 @@
         "url": "/lessons/g3-understand-improper-fractions/",
         "slug": "g3-understand-improper-fractions",
         "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "nl"
+        "problem": "Exit ticket 1",
+        "helper": "B"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -300,20 +308,20 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
-       "prompt": "Find how many wholes.",
-       "form_prompt": "Find how many wholes.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5, 3, 2",
+       "answer": "1",
        "accept": [
-        "5, 3, 2"
+        "1"
        ],
-       "paper_answer": "5, 3, 2",
-       "answer_full": "5, 3, 2",
+       "paper_answer": "4/4 = 1 whole, 8/4 = 2 wholes",
+       "answer_full": "4/4 = 1 whole, 8/4 = 2 wholes",
        "points": 1,
-       "help": "Find how many wholes.",
-       "read_aloud": "Find how many wholes.",
+       "help": "Complete.",
+       "read_aloud": "Complete.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -329,11 +337,11 @@
         "url": "/lessons/g3-understand-improper-fractions/",
         "slug": "g3-understand-improper-fractions",
         "week": "Week 1",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": "col"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -395,23 +403,22 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.NF.A.2",
-        "3.NF.A.3.A"
+        "3.NF.A.3.B"
        ],
-       "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Use the fraction wall to complete the family.",
+       "form_prompt": "Use the fraction wall to complete the family.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "1/5 = 2/10 = 3/15",
        "accept": [
-        "1"
+        "1/5 = 2/10 = 3/15"
        ],
-       "paper_answer": "4/5 = 8/10 and 2/5 = 4/10",
-       "answer_full": "4/5 = 8/10 and 2/5 = 4/10",
+       "paper_answer": "1/5 = 2/10 = 3/15",
+       "answer_full": "1/5 = 2/10 = 3/15",
        "points": 1,
-       "help": "Complete the equivalent fractions.",
-       "read_aloud": "Complete the equivalent fractions.",
+       "help": "Use the fraction wall to complete the family.",
+       "read_aloud": "Use the fraction wall to complete the family.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -422,16 +429,16 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G3_Equivalent_fractions_on_a_number_line",
-        "title": "Equivalent fractions on a number line",
-        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
-        "slug": "g3-equivalent-fractions-on-a-number-line",
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "slug": "g3-equivalent-fraction-families",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "nc"
+        "problem": "You Do 5",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -446,20 +453,20 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
-       "prompt": "Shade the bottom bar to show the same amount.",
-       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Split each third into 3 equal parts. Complete.",
+       "form_prompt": "Split each third into 3 equal parts. Complete.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2/3 = 6/9",
        "accept": [
-        "1"
+        "2/3 = 6/9"
        ],
-       "paper_answer": "2/8",
-       "answer_full": "2/8",
+       "paper_answer": "2/3 = 6/9",
+       "answer_full": "2/3 = 6/9",
        "points": 1,
-       "help": "Shade the bottom bar to show the same amount.",
-       "read_aloud": "Shade the bottom bar to show the same amount.",
+       "help": "Split each third into 3 equal parts. Complete.",
+       "read_aloud": "Split each third into 3 equal parts. Complete.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -475,59 +482,11 @@
         "url": "/lessons/g3-equivalent-fraction-families/",
         "slug": "g3-equivalent-fraction-families",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "pic"
+        "problem": "Exit ticket 1",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g3-w01-8",
-       "n": 8,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.NF.A.3.B"
-       ],
-       "prompt": "Use the fraction wall to complete the family.",
-       "form_prompt": "Use the fraction wall to complete the family.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "1/2 = 2/4 = 4/8",
-       "accept": [
-        "1/2 = 2/4 = 4/8"
-       ],
-       "paper_answer": "1/2 = 2/4 = 4/8",
-       "answer_full": "1/2 = 2/4 = 4/8",
-       "points": 1,
-       "help": "Use the fraction wall to complete the family.",
-       "read_aloud": "Use the fraction wall to complete the family.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g3/w01.html",
-        "cell": "youdo-7"
-       },
-       "source_lesson": {
-        "id": "G3_Equivalent_fraction_families",
-        "title": "Equivalent fraction families",
-        "url": "/lessons/g3-equivalent-fraction-families/",
-        "slug": "g3-equivalent-fraction-families",
-        "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "pic"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

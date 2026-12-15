@@ -128,7 +128,7 @@
       "level": "WARN",
       "where": "PK.CC.8 Standard pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Even_and_odd_sharing as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Even_and_odd_sharing as the lesson has it"
      },
      {
       "level": "WARN",
@@ -176,7 +176,7 @@
       "level": "WARN",
       "where": "PK.CC.8 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Even_and_odd_sharing as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Even_and_odd_sharing as the lesson has it"
      },
      {
       "level": "WARN",
@@ -356,8 +356,8 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.3",
-       "prompt": "Show 8 counters in 2 groups. Circle odd or even.",
-       "form_prompt": "Show 8 counters in 2 groups. Circle odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw the 4 counters on the 2 plates.",
+       "form_prompt": "Draw the 4 counters on the 2 plates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -365,11 +365,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "4 and 4: even",
-       "answer_full": "4 and 4: even. (If time: 7 counters: 3 and 3, 1 left over: odd.)",
+       "paper_answer": "2 counters on each plate",
+       "answer_full": "2 counters on each plate (4 is even)",
        "points": 1,
-       "help": "Say: \"Show 8 counters in 2 groups. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show 8 counters in 2 groups. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -380,8 +380,8 @@
         "title": "Even and odd sharing",
         "url": "/lessons/pk-even-and-odd-sharing/",
         "week": "W34",
-        "problem": "Exit ticket 1",
-        "helper": "stack"
+        "problem": "You Do 1",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -595,20 +595,20 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.3",
-       "prompt": "Draw the 4 counters on the 2 plates.",
-       "form_prompt": "Draw the 4 counters on the 2 plates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Show 9 counters in 2 groups. Circle even or odd.",
+       "form_prompt": "Show 9 counters in 2 groups. Circle even or odd. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "left",
        "accept": [
-        "1"
+        "left"
        ],
-       "paper_answer": "2 counters on each plate",
-       "answer_full": "2 counters on each plate (4 is even)",
+       "paper_answer": "4 and 4, 1 left over: odd",
+       "answer_full": "4 and 4, 1 left over: odd",
        "points": 1,
-       "help": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show 9 counters in 2 groups. Circle even or odd.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show 9 counters in 2 groups. Circle even or odd.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -619,7 +619,7 @@
         "title": "Even and odd sharing",
         "url": "/lessons/pk-even-and-odd-sharing/",
         "week": "W34",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1584,7 +1584,7 @@
      "name": "Post-assessment",
      "paper": "pk-sharing-grouping-doubles/essential-post.pdf",
      "key": "pk-sharing-grouping-doubles/essential-post-key.pdf",
-     "pages": 1,
+     "pages": 2,
      "minutes": 5,
      "items": [
       {

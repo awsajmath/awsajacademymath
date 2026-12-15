@@ -31,7 +31,7 @@
     {
      "id": "G2_Partition_rectangle_rows_columns_squares",
      "title": "Partition a rectangle into rows and columns of squares",
-     "week": "W25",
+     "week": "W22",
      "codes": [
       "2.G.A.2"
      ],
@@ -45,7 +45,7 @@
     {
      "id": "G2_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W26",
+     "week": "W23",
      "codes": [
       "2.G.A.3",
       "3.NF.A.1"
@@ -60,12 +60,12 @@
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W26",
+     "week": "W23",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -75,7 +75,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W27",
+     "week": "W23",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -90,11 +90,11 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W27",
+     "week": "W23",
      "codes": [
       "2.G.A.1"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -104,14 +104,14 @@
     {
      "id": "G2_Make_3D_shapes",
      "title": "Make 3D shapes",
-     "week": "W27",
+     "week": "W24",
      "codes": [
       "2.G.A.1",
       "1.G.A.1",
       "K.G.B.5",
       "1.G.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S"
      ]
@@ -119,12 +119,12 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W28",
+     "week": "W24",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -134,7 +134,7 @@
     {
      "id": "G2_Draw_polygons",
      "title": "Draw polygons",
-     "week": "W28",
+     "week": "W25",
      "codes": [
       "2.G.A.1"
      ],
@@ -178,19 +178,19 @@
       "level": "WARN",
       "where": "DOMAIN.G2.G Domain pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.G Domain pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Turns_and_angles as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.G Domain pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Right_angles as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Make_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -226,19 +226,19 @@
       "level": "WARN",
       "where": "DOMAIN.G2.G Domain post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.G Domain post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Turns_and_angles as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.G Domain post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Right_angles as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Make_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -250,13 +250,13 @@
       "level": "WARN",
       "where": "DOMAIN.G2.G Domain",
       "rule": "sampled",
-      "msg": "\"Recognize and describe 2D shapes\" (G2_Recognise_and_describe_2D_shapes, W26) has no item: the exam samples the lessons"
+      "msg": "\"Turns and angles\" (G2_Turns_and_angles, W23) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.G Domain",
       "rule": "sampled",
-      "msg": "\"Make 3D shapes\" (G2_Make_3D_shapes, W27) has no item: the exam samples the lessons"
+      "msg": "\"Right angles\" (G2_Right_angles, W24) has no problem that makes an assessment item"
      }
     ]
    },
@@ -300,7 +300,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "rect_grid",
         "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
@@ -315,7 +315,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
@@ -350,7 +350,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "rect_grid",
         "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
@@ -365,7 +365,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
@@ -400,7 +400,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W26",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "BAR",
         "slug": "g2-understand-the-whole"
@@ -415,7 +415,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
@@ -454,7 +454,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W26",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "BAR",
         "slug": "g2-understand-the-whole"
@@ -469,13 +469,63 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
       {
        "id": "DOMAIN_G2_G-domain-pre-5",
        "n": 5,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Name the shape. How do you know?",
+       "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "hexagon, 6",
+       "accept": [
+        "hexagon, 6"
+       ],
+       "paper_answer": "hexagon, 6",
+       "answer_full": "hexagon, 6",
+       "points": 1,
+       "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ . It has ___ straight sides.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-g/img/DOMAIN_G2_G-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "pshape",
+        "slug": "g2-recognise-and-describe-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W22-W26"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_G-domain-pre-6",
+       "n": 6,
        "ccss": [
         "2.G.A.1"
        ],
@@ -500,12 +550,12 @@
        "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-g/img/DOMAIN_G2_G-domain-pre-5.png",
+       "image": "/lessons/tests/domain-g2-g/img/DOMAIN_G2_G-domain-pre-6.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W27",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "solid",
         "slug": "g2-recognise-and-describe-3d-shapes"
@@ -520,63 +570,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G2_G-domain-pre-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
-       "form_prompt": "The minute hand turns from 12 to 9. Circle the turn.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) quarter turn clockwise",
-        "b) half turn clockwise",
-        "c) three-quarter turn clockwise"
-       ],
-       "answer": "c) three-quarter turn clockwise",
-       "accept": [
-        "c) three-quarter turn clockwise",
-        "c",
-        "three-quarter turn clockwise"
-       ],
-       "paper_answer": "c) three-quarter turn clockwise",
-       "answer_full": "c) three-quarter turn clockwise",
-       "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g2-g/img/DOMAIN_G2_G-domain-pre-6.png",
-       "source_lesson": {
-        "id": "G2_Turns_and_angles",
-        "title": "Turns and angles",
-        "url": "/lessons/g2-turns-and-angles/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
-        "helper": "BIG",
-        "slug": "g2-turns-and-angles"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
@@ -588,46 +582,44 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Is this a right angle? How do you know?",
-       "form_prompt": "Is this a right angle? How do you know?",
-       "form": "as on paper",
+       "prompt": "How many straws and clay balls make a square-based pyramid?",
+       "form_prompt": "How many straws and clay balls make a square-based pyramid? (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "8; 5",
        "accept": [
-        "Yes",
-        "yes"
+        "8; 5",
+        "8, 5"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. The checker fits. It is a quarter turn.",
+       "paper_answer": "5 clay balls",
+       "answer_full": "8 straws; 5 clay balls",
        "points": 1,
-       "help": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many straws and clay balls make a square-based pyramid?\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many straws and clay balls make a square-based pyramid?\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "___ straws ___ clay balls",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-g/img/DOMAIN_G2_G-domain-pre-7.png",
        "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "BIG",
-        "slug": "g2-right-angles"
+        "id": "G2_Make_3D_shapes",
+        "title": "Make 3D shapes",
+        "url": "/lessons/g2-make-3d-shapes/",
+        "week": "W24",
+        "problem": "Exit ticket 1",
+        "helper": "solid",
+        "slug": "g2-make-3d-shapes"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "pacings": [
-        "S",
-        "P",
-        "E"
+        "S"
        ],
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
@@ -662,7 +654,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W28",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "dotpaper",
         "slug": "g2-draw-polygons"
@@ -677,12 +669,12 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       }
      ],
-     "week": "W25"
+     "week": "W22"
     },
     "post": {
      "name": "Post-assessment",
@@ -723,7 +715,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W22",
         "problem": "You Do 3",
         "helper": "rect_grid",
         "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
@@ -738,7 +730,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
@@ -773,7 +765,7 @@
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W25",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
@@ -788,7 +780,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
@@ -823,7 +815,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W26",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "PIE",
         "slug": "g2-understand-the-whole"
@@ -838,7 +830,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
@@ -873,7 +865,7 @@
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W26",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "BAR",
         "slug": "g2-understand-the-whole"
@@ -888,7 +880,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
@@ -905,12 +897,12 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "cone",
+       "answer": "triangle",
        "accept": [
-        "cone"
+        "triangle"
        ],
-       "paper_answer": "cone",
-       "answer_full": "cone",
+       "paper_answer": "triangle",
+       "answer_full": "triangle",
        "points": 1,
        "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
@@ -920,11 +912,61 @@
        "picture": true,
        "image": "/lessons/tests/domain-g2-g/img/DOMAIN_G2_G-domain-post-5.png",
        "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "pshape",
+        "slug": "g2-recognise-and-describe-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W22-W26"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_G-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Count the flat faces of the cylinder.",
+       "form_prompt": "Count the flat faces of the cylinder. ___ flat faces",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ flat faces",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-g/img/DOMAIN_G2_G-domain-post-6.png",
+       "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
+        "week": "W23",
+        "problem": "You Do 2",
         "helper": "solid",
         "slug": "g2-recognise-and-describe-3d-shapes"
        },
@@ -938,63 +980,7 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G2_G-domain-post-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Circle the turn.",
-       "form_prompt": "Circle the turn.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) quarter turn clockwise",
-        "b) quarter turn counterclockwise",
-        "c) half turn clockwise"
-       ],
-       "answer": "a) quarter turn clockwise",
-       "accept": [
-        "a) quarter turn clockwise",
-        "a",
-        "quarter turn clockwise"
-       ],
-       "paper_answer": "a) quarter turn clockwise",
-       "answer_full": "a) quarter turn clockwise",
-       "points": 1,
-       "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g2-g/img/DOMAIN_G2_G-domain-post-6.png",
-       "source_lesson": {
-        "id": "G2_Turns_and_angles",
-        "title": "Turns and angles",
-        "url": "/lessons/g2-turns-and-angles/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "BIG",
-        "slug": "g2-turns-and-angles"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
@@ -1006,46 +992,44 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Is this a right angle?",
-       "form_prompt": "Is this a right angle?",
-       "form": "as on paper",
+       "prompt": "Count the straws and the clay balls.",
+       "form_prompt": "Count the straws and the clay balls. (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "6; 4",
        "accept": [
-        "Yes",
-        "yes"
+        "6; 4",
+        "6, 4"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes",
+       "paper_answer": "4 clay balls",
+       "answer_full": "6 straws; 4 clay balls",
        "points": 1,
-       "help": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the straws and the clay balls.\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws and the clay balls.\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "___ straws ___ clay balls",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-g/img/DOMAIN_G2_G-domain-post-7.png",
        "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "week": "W28",
+        "id": "G2_Make_3D_shapes",
+        "title": "Make 3D shapes",
+        "url": "/lessons/g2-make-3d-shapes/",
+        "week": "W24",
         "problem": "You Do 1",
-        "helper": "BIG",
-        "slug": "g2-right-angles"
+        "helper": "skeleton",
+        "slug": "g2-make-3d-shapes"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "pacings": [
-        "S",
-        "P",
-        "E"
+        "S"
        ],
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       },
@@ -1080,7 +1064,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W28",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "shape",
         "slug": "g2-draw-polygons"
@@ -1095,12 +1079,12 @@
        "blocks": [
         {
          "id": "4",
-         "weeks": "W25-W29"
+         "weeks": "W22-W26"
         }
        ]
       }
      ],
-     "week": "W29"
+     "week": "W26"
     }
    }
   }
@@ -1111,11 +1095,11 @@
  "blocks": [
   {
    "id": "4",
-   "weeks": "W25-W29"
+   "weeks": "W22-W26"
   }
  ],
- "pre_week": "W25",
- "post_week": "W29",
+ "pre_week": "W22",
+ "post_week": "W26",
  "standards_taught": [
   "2.G.A.1",
   "2.G.A.2",

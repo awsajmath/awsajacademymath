@@ -16,12 +16,12 @@
  ],
  "first_blocks": {
   "PK": "Talk about measure and patterns (W03)",
-  "K": "Measurement & Data (W21)",
-  "G1": "Number & Operations in Base Ten (W04)",
-  "G2": "Measurement & Data (W12)",
-  "G3": "Geometry (W27)",
-  "G4": "Number & Operations: Fractions (W11)",
-  "G5": "Operations & Algebraic Thinking (W09)"
+  "K": "Measurement & Data (W13)",
+  "G1": "Geometry (W09)",
+  "G2": "Measurement & Data (W10)",
+  "G3": "Measurement & Data (W19)",
+  "G4": "Number & Operations: Fractions (W09)",
+  "G5": "Geometry (W23)"
  },
  "normalize": [
   "strip",
@@ -38,139 +38,133 @@
  },
  "gate": {
   "fail": 0,
-  "warn": 38,
+  "warn": 36,
   "findings": [
    {
     "level": "WARN",
     "where": "STRAND.geometry.PK Step A 1",
-    "rule": "ccss",
-    "msg": "K.G.A.1: the lesson has no code; the unit's code"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.geometry.PK Step A 1",
-    "rule": "ccss",
-    "msg": "K.G.A.2: the lesson has no code; the unit's code"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.geometry.PK Step A 1",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of PK_Copy_and_continue_simple_patterns as the lesson has it"
+    "msg": "no number to change: Exit ticket 1 of PK_Identify_and_name_circles_and_triangles as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.PK Step A 2",
     "rule": "numbers",
-    "msg": "no number to change: You Do 1 of PK_Recognise_and_name_3_D_shapes as the lesson has it"
+    "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.PK Step A 3",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of PK_Decompose_shapes as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.geometry.PK Step B 1",
-    "rule": "ccss",
-    "msg": "K.G.A.1: the lesson has no code; the unit's code"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.geometry.PK Step B 1",
-    "rule": "ccss",
-    "msg": "K.G.A.2: the lesson has no code; the unit's code"
+    "msg": "no number to change: You Do 1 of PK_Describe_positions as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.PK Step B 1",
     "rule": "numbers",
-    "msg": "no number to change: You Do 1 of PK_Copy_and_continue_simple_patterns as the lesson has it"
+    "msg": "no number to change: You Do 1 of PK_Identify_and_name_circles_and_triangles as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.PK Step B 2",
     "rule": "numbers",
-    "msg": "no number to change: You Do 2 of PK_Recognise_and_name_3_D_shapes as the lesson has it"
+    "msg": "no number to change: You Do 2 of PK_Compose_shapes as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.PK Step B 3",
     "rule": "numbers",
-    "msg": "no number to change: You Do 1 of PK_Decompose_shapes as the lesson has it"
+    "msg": "no number to change: You Do 2 of PK_Describe_positions as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.K Step A 1",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of K_Describe_turns as the lesson has it"
+    "msg": "no number to change: Exit ticket 2 of K_Describe_position_left_and_right as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.K Step A 2",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of K_Describe_position_left_and_right as the lesson has it"
+    "msg": "no number to change: Exit ticket 2 of K_Recognise_and_name_2D_shapes as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.K Step A 3",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of K_Describe_position_above_and_below as the lesson has it"
+    "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.K Step B 1",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of K_Describe_turns as the lesson has it"
+    "msg": "no number to change: You Do 3 of K_Describe_position_left_and_right as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.K Step B 2",
     "rule": "numbers",
-    "msg": "no number to change: You Do 3 of K_Describe_position_left_and_right as the lesson has it"
+    "msg": "no number to change: You Do 1 of K_Recognise_and_name_2D_shapes as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.K Step B 3",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of K_Describe_position_above_and_below as the lesson has it"
+    "msg": "no number to change: Exit ticket 2 of K_Compose_shapes as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.G1 Step A 1",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+    "msg": "no number to change: Exit ticket 1 of G1_Count_sides_on_2D_shapes as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.G1 Step A 2",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G1_Count_faces_on_3D_shapes as the lesson has it"
+    "msg": "no number to change: Exit ticket 2 of G1_Sort_2D_shapes as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.geometry.G1 Step A 3",
+    "rule": "ccss",
+    "msg": "K.CC.B.5 is below G1 (the lesson has no G1 code)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.geometry.G1 Step A",
+    "rule": "coverage",
+    "msg": "1.G.A.2: not sampled in this grade's 3 questions"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.G1 Step B 1",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+    "msg": "no number to change: Exit ticket 2 of G1_Count_sides_on_2D_shapes as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.G1 Step B 2",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G1_Count_faces_on_3D_shapes as the lesson has it"
+    "msg": "no number to change: Exit ticket 1 of G1_Sort_2D_shapes as the lesson has it"
    },
    {
     "level": "WARN",
-    "where": "STRAND.geometry.G2 Step A 2",
+    "where": "STRAND.geometry.G1 Step B 3",
     "rule": "ccss",
-    "msg": "2.G.A.1: the lesson has no code; the unit's code"
+    "msg": "K.CC.B.5 is below G1 (the lesson has no G1 code)"
    },
    {
     "level": "WARN",
-    "where": "STRAND.geometry.G2 Step A 2",
-    "rule": "ccss",
-    "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+    "where": "STRAND.geometry.G1 Step B",
+    "rule": "coverage",
+    "msg": "1.G.A.2: not sampled in this grade's 3 questions"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.geometry.G2 Step A 1",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
    },
    {
     "level": "WARN",
@@ -182,31 +176,25 @@
     "level": "WARN",
     "where": "STRAND.geometry.G2 Step A 3",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G2_Right_angles as the lesson has it"
+    "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
    },
    {
     "level": "WARN",
-    "where": "STRAND.geometry.G2 Step B 2",
-    "rule": "ccss",
-    "msg": "2.G.A.1: the lesson has no code; the unit's code"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.geometry.G2 Step B 2",
-    "rule": "ccss",
-    "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+    "where": "STRAND.geometry.G2 Step B 1",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.G2 Step B 2",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+    "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.G2 Step B 3",
     "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G2_Right_angles as the lesson has it"
+    "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
    },
    {
     "level": "WARN",
@@ -218,7 +206,7 @@
     "level": "WARN",
     "where": "STRAND.geometry.G3 Step A 2",
     "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G3_Triangles as the lesson has it"
+    "msg": "no number to change: Exit ticket 2 of G3_Triangles as the lesson has it"
    },
    {
     "level": "WARN",
@@ -230,13 +218,13 @@
     "level": "WARN",
     "where": "STRAND.geometry.G3 Step B 1",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G3_Polygons as the lesson has it"
+    "msg": "no number to change: You Do 1 of G3_Polygons as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.geometry.G3 Step B 2",
     "rule": "numbers",
-    "msg": "no number to change: You Do 2 of G3_Triangles as the lesson has it"
+    "msg": "no number to change: You Do 4 of G3_Triangles as the lesson has it"
    },
    {
     "level": "WARN",
@@ -266,7 +254,7 @@
     "level": "WARN",
     "where": "STRAND.geometry.G5 Step B 3",
     "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+    "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
    }
   ]
  },
@@ -282,33 +270,32 @@
        "id": "STRAND_geometry_PK-rung-A-1",
        "n": 1,
        "ccss": [
-        "K.G.A.1",
         "K.G.A.2"
        ],
-       "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube.",
+       "prompt": "Find the triangle. Say how you know.",
+       "form_prompt": "Find the triangle. Say how you know.",
        "form": "as on paper",
-       "help": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "text",
        "choices": [],
-       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
        "accept": [
-        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+        "the middle shape: “It has 3 straight sides and 3 corners.”",
+        "the middle shape: “it has 3 straight sides and 3 corners.”"
        ],
-       "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-       "read_aloud": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "read_aloud": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_PK-rung-A-1.png",
-       "step": "pk-copy-and-continue-simple-patterns",
-       "step_title": "Copy and continue simple patterns",
+       "step": "pk-identify-and-name-circles-and-triangles",
+       "step_title": "Identify and name circles and triangles",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "PK_Copy_and_continue_simple_patterns",
-        "title": "Copy and continue simple patterns",
-        "url": "/lessons/pk-copy-and-continue-simple-patterns/",
+        "id": "PK_Identify_and_name_circles_and_triangles",
+        "title": "Identify and name circles and triangles",
+        "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
         "problem": "Exit ticket 1"
        }
       },
@@ -316,32 +303,31 @@
        "id": "STRAND_geometry_PK-rung-A-2",
        "n": 2,
        "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
+        "K.G.B.6"
        ],
-       "prompt": "Circle the cylinder.",
-       "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "the cylinder",
-       "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "3",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_PK-rung-A-2.png",
-       "step": "pk-recognise-and-name-3-d-shapes",
-       "step_title": "Recognize and name 3-D shapes",
+       "step": "pk-compose-shapes",
+       "step_title": "Compose shapes",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "PK_Recognise_and_name_3_D_shapes",
-        "title": "Recognize and name 3-D shapes",
-        "url": "/lessons/pk-recognise-and-name-3-d-shapes/",
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
         "problem": "You Do 1"
        }
       },
@@ -349,32 +335,32 @@
        "id": "STRAND_geometry_PK-rung-A-3",
        "n": 3,
        "ccss": [
-        "K.G.B.6"
+        "K.G.A.1"
        ],
-       "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form": "as on paper",
-       "help": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "prompt": "Circle the dog under the bench.",
+       "form_prompt": "Circle the dog under the bench. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "help": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "text",
        "choices": [],
-       "answer": "the 2 triangles",
+       "answer": "right",
        "accept": [
-        "the 2 triangles"
+        "right"
        ],
-       "paper_answer": "the 2 triangles",
-       "read_aloud": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "the picture on the right",
+       "read_aloud": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_PK-rung-A-3.png",
-       "step": "pk-decompose-shapes",
-       "step_title": "Decompose shapes",
+       "step": "pk-describe-positions",
+       "step_title": "Describe positions",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "PK_Decompose_shapes",
-        "title": "Decompose shapes",
-        "url": "/lessons/pk-decompose-shapes/",
-        "problem": "Exit ticket 1"
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "problem": "You Do 1"
        }
       }
      ]
@@ -386,44 +372,6 @@
       {
        "id": "STRAND_geometry_K-rung-A-1",
        "n": 4,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "prompt": "The arrow turns. What turn is it?",
-       "form_prompt": "The arrow turns. What turn is it?",
-       "form": "as on paper",
-       "help": "Say: \"The arrow turns. What turn is it?\" Point to the picture. Read the choices: \"a) quarter turn\", \"b) half turn\", \"c) full turn\". The child may point, say or write the answer. Record what they show.",
-       "kind": "choice",
-       "choices": [
-        "a) quarter turn",
-        "b) half turn",
-        "c) full turn"
-       ],
-       "answer": "b) half turn",
-       "accept": [
-        "b) half turn",
-        "b",
-        "half turn"
-       ],
-       "paper_answer": "b) half turn",
-       "read_aloud": "Say: \"The arrow turns. What turn is it?\" Point to the picture. Read the choices: \"a) quarter turn\", \"b) half turn\", \"c) full turn\". The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_K-rung-A-1.png",
-       "step": "k-describe-turns",
-       "step_title": "Describe turns",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "K_Describe_turns",
-        "title": "Describe turns",
-        "url": "/lessons/k-describe-turns/",
-        "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_geometry_K-rung-A-2",
-       "n": 5,
        "ccss": [
         "K.G.A.1"
        ],
@@ -441,7 +389,7 @@
        "read_aloud": "Say: \"Move the triangle 2 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_K-rung-A-2.png",
+       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_K-rung-A-1.png",
        "step": "k-describe-position-left-and-right",
        "step_title": "Describe position - left and right",
        "role": "critical step",
@@ -454,34 +402,70 @@
        }
       },
       {
-       "id": "STRAND_geometry_K-rung-A-3",
-       "n": 6,
+       "id": "STRAND_geometry_K-rung-A-2",
+       "n": 5,
        "ccss": [
-        "K.G.A.1"
+        "K.G.A.2",
+        "K.G.A.3"
        ],
-       "prompt": "The heart is ___ the star. Circle the word.",
-       "form_prompt": "The heart is ___ the star. Circle the word.",
-       "form": "as on paper",
-       "help": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
+       "prompt": "Circle the triangles.",
+       "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
        "choices": [],
-       "answer": "above",
+       "answer": "1",
        "accept": [
-        "above"
+        "1"
        ],
-       "paper_answer": "above",
-       "read_aloud": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "B and C",
+       "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_K-rung-A-3.png",
-       "step": "k-describe-position-above-and-below",
-       "step_title": "Describe position - above and below",
+       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_K-rung-A-2.png",
+       "step": "k-recognise-and-name-2d-shapes",
+       "step_title": "Recognize and name 2D shapes",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "K_Describe_position_above_and_below",
-        "title": "Describe position - above and below",
-        "url": "/lessons/k-describe-position-above-and-below/",
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "problem": "Exit ticket 2"
+       }
+      },
+      {
+       "id": "STRAND_geometry_K-rung-A-3",
+       "n": 6,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Circle the shape the 2 triangles make.",
+       "form_prompt": "Circle the shape the 2 triangles make.",
+       "form": "as on paper",
+       "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
+       "kind": "choice",
+       "choices": [
+        "circle",
+        "rectangle"
+       ],
+       "answer": "rectangle",
+       "accept": [
+        "rectangle"
+       ],
+       "paper_answer": "rectangle",
+       "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_K-rung-A-3.png",
+       "step": "k-compose-shapes-from-smaller-shapes",
+       "step_title": "Compose shapes from smaller shapes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
         "problem": "Exit ticket 1"
        }
       }
@@ -497,30 +481,29 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Count the vertices.",
-       "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Mark each side. Count the sides. Write the name.",
+       "form_prompt": "Mark each side. Count the sides. Write the name. It has ___ sides. It is a ________.",
+       "form": "as on paper",
+       "help": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "5; 6",
+       "answer": "5",
        "accept": [
-        "5; 6",
-        "5, 6"
+        "5"
        ],
-       "paper_answer": "A pentagon has 5 vertices",
-       "read_aloud": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". Do not read out numbers that are only in the picture.",
-       "scoring": "teacher",
+       "paper_answer": "It has 5 sides",
+       "read_aloud": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G1-rung-A-1.png",
-       "step": "g1-count-vertices-on-2d-shapes",
-       "step_title": "Count vertices on 2D shapes",
+       "step": "g1-count-sides-on-2d-shapes",
+       "step_title": "Count sides on 2D shapes",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G1_Count_vertices_on_2D_shapes",
-        "title": "Count vertices on 2D shapes",
-        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
         "problem": "Exit ticket 1"
        }
       },
@@ -530,37 +513,38 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "How many faces on each?",
-       "form_prompt": "How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
+       "prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form_prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form": "as on paper",
+       "help": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "rectangular prism 6 faces",
+       "answer": "Yes",
        "accept": [
-        "rectangular prism 6 faces"
+        "Yes",
+        "yes"
        ],
-       "paper_answer": "rectangular prism 6 faces",
-       "read_aloud": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
-       "scoring": "teacher",
+       "paper_answer": "Yes",
+       "read_aloud": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G1-rung-A-2.png",
-       "step": "g1-count-faces-on-3d-shapes",
-       "step_title": "Count faces on 3D shapes",
+       "step": "g1-sort-2d-shapes",
+       "step_title": "Sort 2D shapes",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G1_Count_faces_on_3D_shapes",
-        "title": "Count faces on 3D shapes",
-        "url": "/lessons/g1-count-faces-on-3d-shapes/",
-        "problem": "Exit ticket 1"
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "problem": "Exit ticket 2"
        }
       },
       {
        "id": "STRAND_geometry_G1-rung-A-3",
        "n": 9,
        "ccss": [
-        "1.G.A.2"
+        "K.CC.B.5"
        ],
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
@@ -598,31 +582,31 @@
        "id": "STRAND_geometry_G2-rung-A-1",
        "n": 10,
        "ccss": [
-        "2.MD.A.1"
+        "2.G.A.1"
        ],
-       "prompt": "How long is the line?",
-       "form_prompt": "How long is the line? ___ cm",
-       "form": "as on paper",
-       "help": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "prompt": "Name the shape. How do you know?",
+       "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "hexagon, 6",
        "accept": [
-        "6"
+        "hexagon, 6"
        ],
-       "paper_answer": "6 cm",
-       "read_aloud": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "hexagon, 6",
+       "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G2-rung-A-1.png",
-       "step": "g2-measure-and-draw-accurately",
-       "step_title": "Measure and draw accurately",
+       "step": "g2-recognise-and-describe-2d-shapes",
+       "step_title": "Recognize and describe 2D shapes",
        "role": "critical step",
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G2_Measure_and_draw_accurately",
-        "title": "Measure and draw accurately",
-        "url": "/lessons/g2-measure-and-draw-accurately/",
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
         "problem": "Exit ticket 1"
        }
       },
@@ -630,8 +614,7 @@
        "id": "STRAND_geometry_G2-rung-A-2",
        "n": 11,
        "ccss": [
-        "2.G.A.1",
-        "2.MD.A.1"
+        "2.G.A.1"
        ],
        "prompt": "Count the faces, edges and vertices.",
        "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
@@ -666,31 +649,30 @@
        "ccss": [
         "2.G.A.1"
        ],
-       "prompt": "Is this a right angle? How do you know?",
-       "form_prompt": "Is this a right angle? How do you know?",
-       "form": "as on paper",
-       "help": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Draw a rectangle that is not a square.",
+       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "Yes",
+       "answer": "1",
        "accept": [
-        "Yes",
-        "yes"
+        "1"
        ],
-       "paper_answer": "Yes",
-       "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "paper_answer": "Any rectangle with 2 long and 2 short sides",
+       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G2-rung-A-3.png",
-       "step": "g2-right-angles",
-       "step_title": "Right angles",
+       "step": "g2-draw-polygons",
+       "step_title": "Draw polygons",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "problem": "Exit ticket 2"
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "problem": "Exit ticket 1"
        }
       }
      ]
@@ -738,22 +720,21 @@
        "ccss": [
         "3.G.A.1"
        ],
-       "prompt": "Circle all the triangles.",
-       "form_prompt": "Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form_prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form": "as on paper",
+       "help": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "A; C; E",
+       "answer": "False",
        "accept": [
-        "A; C; E",
-        "A, C, E",
-        "a; c; e"
+        "False",
+        "false"
        ],
-       "paper_answer": "A, C, E",
-       "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "False",
+       "read_aloud": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G3-rung-A-2.png",
        "step": "g3-triangles",
        "step_title": "Triangles",
@@ -763,7 +744,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "problem": "You Do 1"
+        "problem": "Exit ticket 2"
        }
       },
       {
@@ -845,66 +826,63 @@
        "id": "STRAND_geometry_G4-rung-A-2",
        "n": 17,
        "ccss": [
-        "4.G.A.1",
         "4.MD.C.6"
        ],
-       "prompt": "Draw a 80° angle. The vertex is the red dot.",
-       "form_prompt": "Draw a 80° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Draw a 80° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Measure the angle.",
+       "form_prompt": "Measure the angle. The angle is ___ °.",
+       "form": "as on paper",
+       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "35",
        "accept": [
-        "1"
+        "35"
        ],
-       "paper_answer": "An acute angle of 80°",
-       "read_aloud": "Say: \"Draw a 80° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "paper_answer": "35°",
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G4-rung-A-2.png",
-       "step": "g4-draw-lines-and-angles-accurately",
-       "step_title": "Draw lines and angles accurately",
+       "step": "g4-measure-angles-up-to-180",
+       "step_title": "Measure angles up to 180°",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G4_Draw_lines_and_angles_accurately",
-        "title": "Draw lines and angles accurately",
-        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "problem": "You Do 1"
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "problem": "Exit ticket 1"
        }
       },
       {
        "id": "STRAND_geometry_G4-rung-A-3",
        "n": 18,
        "ccss": [
-        "4.G.A.2",
         "4.MD.C.7"
        ],
-       "prompt": "Find the missing lengths a and b.",
-       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 90 − 30 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 30 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "32; 3",
+       "answer": "60",
        "accept": [
-        "32; 3",
-        "32, 3"
+        "60"
        ],
-       "paper_answer": "3",
-       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "60°",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 30 = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G4-rung-A-3.png",
-       "step": "g4-lengths-and-angles-in-shapes",
-       "step_title": "Lengths and angles in shapes",
+       "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+       "step_title": "Angles are additive: find an unknown angle in a decomposed angle",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "id": "G4_Angles_are_additive",
+        "title": "Angles are additive: find an unknown angle in a decomposed angle",
+        "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "problem": "You Do 2"
        }
       }
@@ -921,21 +899,25 @@
         "5.G.A.1",
         "5.G.A.2"
        ],
-       "prompt": "Write the coordinates of a point 5 across and 6 up.",
-       "form_prompt": "Write the coordinates of a point 5 across and 6 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Write the coordinates of a point 5 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Tiny says this point is (7, 3). Is Tiny correct? Circle.",
+       "form_prompt": "Tiny says this point is (7, 3). Is Tiny correct? Circle.",
+       "form": "as on paper",
+       "help": "Say: \"Tiny says this point is (7, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "(5, 6)",
-       "read_aloud": "Say: \"Write the coordinates of a point 5 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "read_aloud": "Say: \"Tiny says this point is (7, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G5-rung-A-1.png",
        "step": "g5-the-first-quadrant",
        "step_title": "The first quadrant",
        "role": "critical step",
@@ -944,7 +926,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "problem": "Exit ticket 1"
+        "problem": "You Do 5"
        }
       },
       {
@@ -954,22 +936,25 @@
         "5.G.A.1",
         "5.G.A.2"
        ],
-       "prompt": "A point is on the y-axis, 5 up. Write its coordinates.",
-       "form_prompt": "A point is on the y-axis, 5 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"A point is on the y-axis, 5 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 5",
-       "accept": [
-        "0; 5",
-        "0, 5"
+       "prompt": "Tiny says this point is (6, 4). Is Tiny correct? Circle.",
+       "form_prompt": "Tiny says this point is (6, 4). Is Tiny correct? Circle.",
+       "form": "as on paper",
+       "help": "Say: \"Tiny says this point is (6, 4). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "(0, 5)",
-       "read_aloud": "Say: \"A point is on the y-axis, 5 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "read_aloud": "Say: \"Tiny says this point is (6, 4). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G5-rung-A-2.png",
        "step": "g5-the-first-quadrant",
        "step_title": "The first quadrant",
        "role": "another problem",
@@ -978,7 +963,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "problem": "Exit ticket 2"
+        "problem": "You Do 5"
        }
       },
       {
@@ -1032,32 +1017,31 @@
        "id": "STRAND_geometry_PK-rung-B-1",
        "n": 1,
        "ccss": [
-        "K.G.A.1",
         "K.G.A.2"
        ],
-       "prompt": "Color the next cube.",
-       "form_prompt": "Color the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the triangles.",
+       "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
-       "help": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
        "answer": "1",
        "accept": [
         "1"
        ],
-       "paper_answer": "red",
-       "read_aloud": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "the 1st and 3rd shapes",
+       "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_PK-rung-B-1.png",
-       "step": "pk-copy-and-continue-simple-patterns",
-       "step_title": "Copy and continue simple patterns",
+       "step": "pk-identify-and-name-circles-and-triangles",
+       "step_title": "Identify and name circles and triangles",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "PK_Copy_and_continue_simple_patterns",
-        "title": "Copy and continue simple patterns",
-        "url": "/lessons/pk-copy-and-continue-simple-patterns/",
+        "id": "PK_Identify_and_name_circles_and_triangles",
+        "title": "Identify and name circles and triangles",
+        "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
         "problem": "You Do 1"
        }
       },
@@ -1065,32 +1049,31 @@
        "id": "STRAND_geometry_PK-rung-B-2",
        "n": 2,
        "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
+        "K.G.B.6"
        ],
-       "prompt": "Circle the cube.",
-       "form_prompt": "Circle the cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "the cube",
-       "read_aloud": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "6",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_PK-rung-B-2.png",
-       "step": "pk-recognise-and-name-3-d-shapes",
-       "step_title": "Recognize and name 3-D shapes",
+       "step": "pk-compose-shapes",
+       "step_title": "Compose shapes",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "PK_Recognise_and_name_3_D_shapes",
-        "title": "Recognize and name 3-D shapes",
-        "url": "/lessons/pk-recognise-and-name-3-d-shapes/",
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
         "problem": "You Do 2"
        }
       },
@@ -1098,32 +1081,32 @@
        "id": "STRAND_geometry_PK-rung-B-3",
        "n": 3,
        "ccss": [
-        "K.G.B.6"
+        "K.G.A.1"
        ],
-       "prompt": "Cut on the line. Circle the shapes you make.",
-       "form_prompt": "Cut on the line. Circle the shapes you make.",
-       "form": "as on paper",
-       "help": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
+       "prompt": "Circle the fruit under the bananas.",
+       "form_prompt": "Circle the fruit under the bananas. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
        "choices": [],
-       "answer": "the 2 triangles",
+       "answer": "1",
        "accept": [
-        "the 2 triangles"
+        "1"
        ],
-       "paper_answer": "the 2 triangles",
-       "read_aloud": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "the strawberries",
+       "read_aloud": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_PK-rung-B-3.png",
-       "step": "pk-decompose-shapes",
-       "step_title": "Decompose shapes",
+       "step": "pk-describe-positions",
+       "step_title": "Describe positions",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "PK_Decompose_shapes",
-        "title": "Decompose shapes",
-        "url": "/lessons/pk-decompose-shapes/",
-        "problem": "You Do 1"
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "problem": "You Do 2"
        }
       }
      ]
@@ -1135,38 +1118,6 @@
       {
        "id": "STRAND_geometry_K-rung-B-1",
        "n": 4,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "prompt": "Complete the sentence. Circle the turn.",
-       "form_prompt": "Complete the sentence. Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Complete the sentence. Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "quarter turn",
-       "read_aloud": "Say: \"Complete the sentence. Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_K-rung-B-1.png",
-       "step": "k-describe-turns",
-       "step_title": "Describe turns",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "K_Describe_turns",
-        "title": "Describe turns",
-        "url": "/lessons/k-describe-turns/",
-        "problem": "Exit ticket 2"
-       }
-      },
-      {
-       "id": "STRAND_geometry_K-rung-B-2",
-       "n": 5,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1184,7 +1135,7 @@
        "read_aloud": "Say: \"Draw a square to the right of the star.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_K-rung-B-2.png",
+       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_K-rung-B-1.png",
        "step": "k-describe-position-left-and-right",
        "step_title": "Describe position - left and right",
        "role": "critical step",
@@ -1197,34 +1148,70 @@
        }
       },
       {
+       "id": "STRAND_geometry_K-rung-B-2",
+       "n": 5,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "prompt": "Circle the name.",
+       "form_prompt": "Circle the name.",
+       "form": "as on paper",
+       "help": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
+       "kind": "choice",
+       "choices": [
+        "square",
+        "circle"
+       ],
+       "answer": "circle",
+       "accept": [
+        "circle"
+       ],
+       "paper_answer": "circle",
+       "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_K-rung-B-2.png",
+       "step": "k-recognise-and-name-2d-shapes",
+       "step_title": "Recognize and name 2D shapes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "problem": "You Do 1"
+       }
+      },
+      {
        "id": "STRAND_geometry_K-rung-B-3",
        "n": 6,
        "ccss": [
-        "K.G.A.1"
+        "K.G.B.6"
        ],
-       "prompt": "Draw a square below the triangle.",
-       "form_prompt": "Draw a square below the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "prompt": "Count the squares in the rectangle.",
+       "form_prompt": "Count the squares in the rectangle.",
+       "form": "as on paper",
+       "help": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4"
        ],
-       "paper_answer": "a square under the triangle",
-       "read_aloud": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "4",
+       "read_aloud": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_K-rung-B-3.png",
-       "step": "k-describe-position-above-and-below",
-       "step_title": "Describe position - above and below",
+       "step": "k-compose-shapes-from-smaller-shapes",
+       "step_title": "Compose shapes from smaller shapes",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "K_Describe_position_above_and_below",
-        "title": "Describe position - above and below",
-        "url": "/lessons/k-describe-position-above-and-below/",
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
         "problem": "Exit ticket 2"
        }
       }
@@ -1240,29 +1227,29 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Circle each vertex. Count.",
-       "form_prompt": "Circle each vertex. Count. This shape has ___ vertices.",
+       "prompt": "Kim says it is a square. Circle Yes or No.",
+       "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
        "form": "as on paper",
-       "help": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "6",
        "accept": [
-        "7"
+        "6"
        ],
-       "paper_answer": "7 vertices",
-       "read_aloud": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "No",
+       "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G1-rung-B-1.png",
-       "step": "g1-count-vertices-on-2d-shapes",
-       "step_title": "Count vertices on 2D shapes",
+       "step": "g1-count-sides-on-2d-shapes",
+       "step_title": "Count sides on 2D shapes",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G1_Count_vertices_on_2D_shapes",
-        "title": "Count vertices on 2D shapes",
-        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
         "problem": "Exit ticket 2"
        }
       },
@@ -1272,41 +1259,43 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "True or false? A square-based pyramid has 4 faces.",
-       "form_prompt": "True or false? A square-based pyramid has 4 faces.",
+       "prompt": "Circle the word that names this shape.",
+       "form_prompt": "Circle the word that names this shape.",
        "form": "as on paper",
-       "help": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
        "kind": "choice",
        "choices": [
-        "False",
-        "True"
+        "a) triangle",
+        "b) trapezoid",
+        "c) square"
        ],
-       "answer": "False",
+       "answer": "a) triangle",
        "accept": [
-        "False",
-        "false"
+        "a) triangle",
+        "a",
+        "triangle"
        ],
-       "paper_answer": "False",
-       "read_aloud": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "a) triangle",
+       "read_aloud": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G1-rung-B-2.png",
-       "step": "g1-count-faces-on-3d-shapes",
-       "step_title": "Count faces on 3D shapes",
+       "step": "g1-sort-2d-shapes",
+       "step_title": "Sort 2D shapes",
        "role": "critical step",
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G1_Count_faces_on_3D_shapes",
-        "title": "Count faces on 3D shapes",
-        "url": "/lessons/g1-count-faces-on-3d-shapes/",
-        "problem": "Exit ticket 2"
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "problem": "Exit ticket 1"
        }
       },
       {
        "id": "STRAND_geometry_G1-rung-B-3",
        "n": 9,
        "ccss": [
-        "1.G.A.2"
+        "K.CC.B.5"
        ],
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
@@ -1344,40 +1333,7 @@
        "id": "STRAND_geometry_G2-rung-B-1",
        "n": 10,
        "ccss": [
-        "2.MD.A.1"
-       ],
-       "prompt": "How long is the line?",
-       "form_prompt": "How long is the line? ___ cm",
-       "form": "as on paper",
-       "help": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8 cm",
-       "read_aloud": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G2-rung-B-1.png",
-       "step": "g2-measure-and-draw-accurately",
-       "step_title": "Measure and draw accurately",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G2_Measure_and_draw_accurately",
-        "title": "Measure and draw accurately",
-        "url": "/lessons/g2-measure-and-draw-accurately/",
-        "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_geometry_G2-rung-B-2",
-       "n": 11,
-       "ccss": [
-        "2.G.A.1",
-        "2.MD.A.1"
+        "2.G.A.1"
        ],
        "prompt": "Write the name of the shape.",
        "form_prompt": "Write the name of the shape. It is a ___ .",
@@ -1385,12 +1341,44 @@
        "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "cone",
+       "answer": "triangle",
        "accept": [
-        "cone"
+        "triangle"
        ],
-       "paper_answer": "cone",
+       "paper_answer": "triangle",
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G2-rung-B-1.png",
+       "step": "g2-recognise-and-describe-2d-shapes",
+       "step_title": "Recognize and describe 2D shapes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_geometry_G2-rung-B-2",
+       "n": 11,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "prompt": "Count the flat faces of the cylinder.",
+       "form_prompt": "Count the flat faces of the cylinder. ___ flat faces",
+       "form": "as on paper",
+       "help": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "read_aloud": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G2-rung-B-2.png",
@@ -1402,7 +1390,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "problem": "Exit ticket 2"
+        "problem": "You Do 2"
        }
       },
       {
@@ -1411,31 +1399,30 @@
        "ccss": [
         "2.G.A.1"
        ],
-       "prompt": "Is this a right angle?",
-       "form_prompt": "Is this a right angle?",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
-       "help": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "hexagon",
        "accept": [
-        "Yes",
-        "yes"
+        "hexagon"
        ],
-       "paper_answer": "Yes",
-       "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "paper_answer": "hexagon",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G2-rung-B-3.png",
-       "step": "g2-right-angles",
-       "step_title": "Right angles",
+       "step": "g2-draw-polygons",
+       "step_title": "Draw polygons",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "problem": "You Do 1"
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "problem": "Exit ticket 2"
        }
       }
      ]
@@ -1450,18 +1437,18 @@
        "ccss": [
         "3.G.A.1"
        ],
-       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
-       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
+       "prompt": "Count the sides. Write the name.",
+       "form_prompt": "Count the sides. Write the name. It is a ___ .",
        "form": "as on paper",
-       "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "pentagon",
        "accept": [
-        "25"
+        "pentagon"
        ],
-       "paper_answer": "25",
-       "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "pentagon",
+       "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G3-rung-B-1.png",
@@ -1473,7 +1460,7 @@
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
-        "problem": "Exit ticket 2"
+        "problem": "You Do 1"
        }
       },
       {
@@ -1482,18 +1469,19 @@
        "ccss": [
         "3.G.A.1"
        ],
-       "prompt": "Name the triangle.",
-       "form_prompt": "Name the triangle. It is ___",
+       "prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "form_prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
        "form": "as on paper",
-       "help": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? This shape has 3 sides, so it is a triangle. Explain why.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "equilateral",
+       "answer": "False",
        "accept": [
-        "equilateral"
+        "False",
+        "false"
        ],
-       "paper_answer": "equilateral",
-       "read_aloud": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "False",
+       "read_aloud": "Say: \"True or false? This shape has 3 sides, so it is a triangle. Explain why.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G3-rung-B-2.png",
@@ -1505,7 +1493,7 @@
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
-        "problem": "You Do 2"
+        "problem": "You Do 4"
        }
       },
       {
@@ -1582,66 +1570,63 @@
        "id": "STRAND_geometry_G4-rung-B-2",
        "n": 17,
        "ccss": [
-        "4.G.A.1",
         "4.MD.C.6"
        ],
-       "prompt": "Draw a 50° angle. The vertex is the red dot.",
-       "form_prompt": "Draw a 50° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Draw a 50° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Measure the angle.",
+       "form_prompt": "Measure the angle. The angle is ___ °.",
+       "form": "as on paper",
+       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "65",
        "accept": [
-        "1"
+        "65"
        ],
-       "paper_answer": "An acute angle of 50°",
-       "read_aloud": "Say: \"Draw a 50° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "paper_answer": "65°",
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G4-rung-B-2.png",
-       "step": "g4-draw-lines-and-angles-accurately",
-       "step_title": "Draw lines and angles accurately",
+       "step": "g4-measure-angles-up-to-180",
+       "step_title": "Measure angles up to 180°",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G4_Draw_lines_and_angles_accurately",
-        "title": "Draw lines and angles accurately",
-        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "problem": "You Do 1"
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "problem": "Exit ticket 1"
        }
       },
       {
        "id": "STRAND_geometry_G4-rung-B-3",
        "n": 18,
        "ccss": [
-        "4.G.A.2",
         "4.MD.C.7"
        ],
-       "prompt": "Find the missing lengths a and b.",
-       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 90 − 20 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "22; 3",
+       "answer": "70",
        "accept": [
-        "22; 3",
-        "22, 3"
+        "70"
        ],
-       "paper_answer": "3",
-       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "70°",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G4-rung-B-3.png",
-       "step": "g4-lengths-and-angles-in-shapes",
-       "step_title": "Lengths and angles in shapes",
+       "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+       "step_title": "Angles are additive: find an unknown angle in a decomposed angle",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "id": "G4_Angles_are_additive",
+        "title": "Angles are additive: find an unknown angle in a decomposed angle",
+        "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "problem": "You Do 2"
        }
       }
@@ -1658,21 +1643,25 @@
         "5.G.A.1",
         "5.G.A.2"
        ],
-       "prompt": "Write the coordinates of a point 2 across and 7 up.",
-       "form_prompt": "Write the coordinates of a point 2 across and 7 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Write the coordinates of a point 2 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Tiny says this point is (6, 3). Is Tiny correct? Circle.",
+       "form_prompt": "Tiny says this point is (6, 3). Is Tiny correct? Circle.",
+       "form": "as on paper",
+       "help": "Say: \"Tiny says this point is (6, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "(2, 7)",
-       "read_aloud": "Say: \"Write the coordinates of a point 2 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "read_aloud": "Say: \"Tiny says this point is (6, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G5-rung-B-1.png",
        "step": "g5-the-first-quadrant",
        "step_title": "The first quadrant",
        "role": "critical step",
@@ -1681,7 +1670,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "problem": "Exit ticket 1"
+        "problem": "You Do 5"
        }
       },
       {
@@ -1691,22 +1680,25 @@
         "5.G.A.1",
         "5.G.A.2"
        ],
-       "prompt": "A point is on the y-axis, 8 up. Write its coordinates.",
-       "form_prompt": "A point is on the y-axis, 8 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"A point is on the y-axis, 8 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 8",
-       "accept": [
-        "0; 8",
-        "0, 8"
+       "prompt": "Tiny says this point is (4, 3). Is Tiny correct? Circle.",
+       "form_prompt": "Tiny says this point is (4, 3). Is Tiny correct? Circle.",
+       "form": "as on paper",
+       "help": "Say: \"Tiny says this point is (4, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "(0, 8)",
-       "read_aloud": "Say: \"A point is on the y-axis, 8 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "read_aloud": "Say: \"Tiny says this point is (4, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G5-rung-B-2.png",
        "step": "g5-the-first-quadrant",
        "step_title": "The first quadrant",
        "role": "another problem",
@@ -1715,7 +1707,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "problem": "Exit ticket 2"
+        "problem": "You Do 5"
        }
       },
       {
@@ -1725,26 +1717,21 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
-       "prompt": "Circle every name for this rhombus.",
-       "form_prompt": "Circle every name for this rhombus.",
+       "prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
        "form": "as on paper",
-       "help": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "kind": "choice",
        "choices": [
-        "quadrilateral",
-        "parallelogram",
-        "rectangle",
-        "rhombus",
-        "square"
+        "True",
+        "False"
        ],
-       "answer": "quadrilateral and parallelogram and rhombus",
+       "answer": "True",
        "accept": [
-        "quadrilateral",
-        "parallelogram",
-        "rhombus"
+        "True"
        ],
-       "paper_answer": "quadrilateral and parallelogram and rhombus",
-       "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "True",
+       "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-geometry/img/STRAND_geometry_G5-rung-B-3.png",
@@ -1756,7 +1743,7 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "problem": "You Do 1"
+        "problem": "You Do 2"
        }
       }
      ]

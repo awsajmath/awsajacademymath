@@ -409,6 +409,11 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
   padding: 0 1mm; z-index: 2; }
 .knote { font: 8.5pt Andika, sans-serif; color: #c62828; text-align: center; margin-top: 1mm; }
 
+/* QC 15 Dec: a working grid never runs past its card (wide calc grids in half-width cells) */
+.row > .cell.hasgrid { overflow: hidden; }
+/* a calc question in a half-width card: the big sum line fits the card (126 × 5 = [ ] pushed G5.NBT post past the page) */
+.row > .cell.calcA:not(:only-child) { min-width: 0; }
+.row > .cell.calcA:not(:only-child) .cq { font-size: 7.6mm !important; }
 /* audit 05 fixed choice items: option 5 (DESIGN_RULES 2): a blue letter circle, then the bare choice, one per line at the
    bottom of the card; picture letters print as the circles alone, in one row */
 p.chl5 { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6mm; margin: 2.5mm 0 1mm 3mm; flex: none; }
@@ -449,6 +454,17 @@ p.choices.lets5 .ch.cl5.kc { border-radius: 50%; color: #c62828; }
 .cband .ccss { font: 700 7.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7; border: 1px solid #9aa6b2; border-radius: 1.5mm; padding: 0.2mm 1.3mm; }
 .knote { position: absolute; right: 1.5mm; bottom: 1mm; max-width: 70%; font: 700 10pt Andika, sans-serif; color: #c62828; text-align: right;
   background: rgba(255,255,255,.92); border: 1px solid #c62828; border-radius: 1.5mm; padding: 0.4mm 1.5mm; z-index: 4; }
+/* QC 15 Dec: a key's answer note that could not go in a box sits on its own row at the bottom of the card, under
+   the picture and the answer row, never over them */
+.cell > .knote.krow, .cell .mleft > .knote.krow { position: static !important; flex: none; align-self: flex-end; width: max-content; max-width: 100%;
+  box-sizing: border-box; margin: 0.6mm -1mm -2mm auto; font-size: 8pt; line-height: 1.1; padding: 0.2mm 1.4mm; }   /* into the card's bottom padding */
+.cell.kr > .vis, .cell.kr .pw > .vis, .cell.kr > .pw, html body .cell.kr.kr > .vis:is(div, div), html body .cell.kr.kr .pw > .vis:is(div, div) { min-height: 0 !important; }   /* the key's picture may give the note row its height */
+.cell.calcA > .knote.krow { margin: 0.5mm 1.5mm 1mm auto; }
+/* a calculation cell's answer box at the end of the problem line (calc_box) */
+.cq .box.cqb { display: inline-block; position: relative; width: 3.2em; height: 1.15em; vertical-align: -0.22em; border: 2px solid #111;
+  border-radius: 1.2mm; background: #fff; box-sizing: border-box; margin-left: 0.12em; }
+/* QC 15 Dec: the squared working grid stays inside its card (it ran past the card's border to the page margin) */
+body .row > .cell.hasgrid > .gridpad { margin: 1mm 0 0.3mm !important; border: 1px solid #9fb6cf !important; border-radius: 1mm; }
 .qh > .num, .cband > .num { width: 7mm; height: 7mm; line-height: 7mm; font-size: 12pt; background: #1565c0; flex: none; margin-right: 1.8mm; } .qh > .prompt { padding-top: 0.6mm; }.row > *:only-child { width: 100%; }
 .row > *:first-child:nth-last-child(2), .row > *:first-child:nth-last-child(2) ~ * { width: calc((100% - 1 * 3mm) / 2); }
 .row > *:first-child:nth-last-child(3), .row > *:first-child:nth-last-child(3) ~ * { width: calc((100% - 2 * 3mm) / 3); }

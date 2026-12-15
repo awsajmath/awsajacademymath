@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W20",
+   "test_week": "W12",
    "lessons": [
     {
      "id": "K_1_more_and_1_less",
@@ -90,7 +90,7 @@
     {
      "id": "K_Count_by_making_groups_of_tens",
      "title": "Count by making groups of tens",
-     "week": "W19",
+     "week": "W12",
      "codes": [
       "K.NBT.A.1",
       "1.NBT.A.1"
@@ -100,7 +100,7 @@
     {
      "id": "K_Groups_of_tens_and_ones",
      "title": "Groups of tens and ones",
-     "week": "W20",
+     "week": "W12",
      "codes": [
       "K.NBT.A.1",
       "1.NBT.B.2"
@@ -110,7 +110,7 @@
     {
      "id": "K_Partition_into_tens_and_ones",
      "title": "Partition into tens and ones",
-     "week": "W20",
+     "week": "W12",
      "codes": [
       "K.NBT.A.1",
       "1.NBT.B.2"
@@ -120,7 +120,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 11,
+    "warn": 13,
     "findings": [
      {
       "level": "WARN",
@@ -138,13 +138,19 @@
       "level": "WARN",
       "where": "K.NBT.1 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Count_by_making_groups_of_tens as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.NBT.1 Standard pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Groups_of_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Groups_of_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
@@ -168,19 +174,25 @@
       "level": "WARN",
       "where": "K.NBT.1 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Count_by_making_groups_of_tens as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.NBT.1 Standard post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Groups_of_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 6 of K_Groups_of_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.NBT.1 Standard post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of K_Partition_into_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 7 of K_Partition_into_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
@@ -246,12 +258,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track.",
-       "form": "as on paper",
+       "form_prompt": "Count forwards. Complete the number track. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30, 31",
+       "answer": "30; 31",
        "accept": [
+        "30; 31",
         "30, 31"
        ],
        "paper_answer": "30, 31",
@@ -328,25 +341,22 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.2",
-       "prompt": "Where does 38 go? Circle.",
-       "form_prompt": "Where does 38 go? Circle.",
+       "prompt": "Write a number between 30 and 35.",
+       "form_prompt": "Write a number between 30 and 35.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "left of 35",
-        "right of 35"
-       ],
-       "answer": "right of 35",
+       "kind": "number",
+       "choices": [],
+       "answer": "31",
        "accept": [
-        "right of 35"
+        "31"
        ],
-       "paper_answer": "right of 35",
-       "answer_full": "right of 35",
+       "paper_answer": "31, 32, 33 or 34",
+       "answer_full": "31, 32, 33 or 34",
        "points": 1,
-       "help": "Say: \"Where does 38 go? Circle.\" Point to the picture. Read the choices: \"left of 35\", \"right of 35\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Where does 38 go? Circle.\" Point to the picture. Read the choices: \"left of 35\", \"right of 35\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Write a number between 30 and 35.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write a number between 30 and 35.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "left of 35 right of 35",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-standard-pre-4.png",
@@ -355,7 +365,7 @@
         "title": "Estimate on a number line to 50",
         "url": "/lessons/k-estimate-on-a-number-line-to-50/",
         "week": "W08",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 5",
         "helper": "nl"
        },
        "how": "as in the lesson, no number to change",
@@ -412,22 +422,22 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Count the groups of ten.",
-       "form_prompt": "Count the groups of ten. ___ tens",
+       "prompt": "Count the groups of ten. Write the total.",
+       "form_prompt": "Count the groups of ten. Write the total. ___ in all",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "30",
        "accept": [
-        "4"
+        "30"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "30",
+       "answer_full": "30",
        "points": 1,
-       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the groups of ten. Write the total.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of ten. Write the total.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens",
+       "answer_line": "___ in all",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-standard-pre-6.png",
@@ -435,14 +445,12 @@
         "id": "K_Count_by_making_groups_of_tens",
         "title": "Count by making groups of tens",
         "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "week": "W19",
-        "problem": "You Do 2",
+        "week": "W12",
+        "problem": "You Do 3",
         "helper": "loops"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "K_NBT_1-standard-pre-7",
@@ -452,23 +460,23 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Draw tens and ones to show 32.",
-       "form_prompt": "Draw tens and ones to show 32. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "prompt": "Count the tens. Count the ones. Complete.",
+       "form_prompt": "Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 2",
+       "answer": "1; 6",
        "accept": [
-        "3; 2",
-        "3, 2"
+        "1; 6",
+        "1, 6"
        ],
-       "paper_answer": "3 tens",
-       "answer_full": "3 tens (rods) and 2 ones (cubes).",
+       "paper_answer": "1 ten and 6 ones",
+       "answer_full": "1 ten and 6 ones (16)",
        "points": 1,
-       "help": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Read the answer line: \"blank ten and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Read the answer line: \"blank ten and blank ones\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens and ___ ones",
+       "answer_line": "___ ten and ___ ones",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-standard-pre-7.png",
@@ -476,9 +484,9 @@
         "id": "K_Groups_of_tens_and_ones",
         "title": "Groups of tens and ones",
         "url": "/lessons/k-groups-of-tens-and-ones/",
-        "week": "W20",
-        "problem": "Exit ticket 2",
-        "helper": "Name"
+        "week": "W12",
+        "problem": "You Do 3",
+        "helper": "tens_ones"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -515,7 +523,7 @@
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
-        "week": "W20",
+        "week": "W12",
         "problem": "You Do 4",
         "helper": "TO"
        },
@@ -580,12 +588,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track.",
-       "form": "as on paper",
+       "form_prompt": "Count forwards. Complete the number track. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20, 21",
+       "answer": "20; 21",
        "accept": [
+        "20; 21",
         "20, 21"
        ],
        "paper_answer": "20, 21",
@@ -661,22 +670,25 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.2",
-       "prompt": "Write the number at halfway.",
-       "form_prompt": "Write the number at halfway.",
+       "prompt": "Where does 43 go? Circle.",
+       "form_prompt": "Where does 43 go? Circle.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "30",
-       "accept": [
-        "30"
+       "kind": "choice",
+       "choices": [
+        "left of 45",
+        "right of 45"
        ],
-       "paper_answer": "30",
-       "answer_full": "30",
+       "answer": "left of 45",
+       "accept": [
+        "left of 45"
+       ],
+       "paper_answer": "left of 45",
+       "answer_full": "left of 45",
        "points": 1,
-       "help": "Say: \"Write the number at halfway.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the number at halfway.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Where does 43 go? Circle.\" Point to the picture. Read the choices: \"left of 45\", \"right of 45\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Where does 43 go? Circle.\" Point to the picture. Read the choices: \"left of 45\", \"right of 45\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "left of 45 right of 45",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-standard-post-4.png",
@@ -685,7 +697,7 @@
         "title": "Estimate on a number line to 50",
         "url": "/lessons/k-estimate-on-a-number-line-to-50/",
         "week": "W08",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "nl"
        },
        "how": "as in the lesson, no number to change",
@@ -742,22 +754,22 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Count the groups of ten.",
-       "form_prompt": "Count the groups of ten. ___ tens",
+       "prompt": "Each pack has 10 pencils. Count the pencils.",
+       "form_prompt": "Each pack has 10 pencils. Count the pencils. ___ in all",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "43",
        "accept": [
-        "3"
+        "43"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "43",
+       "answer_full": "43",
        "points": 1,
-       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Each pack has 10 pencils. Count the pencils.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Each pack has 10 pencils. Count the pencils.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens",
+       "answer_line": "___ in all",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-standard-post-6.png",
@@ -765,14 +777,12 @@
         "id": "K_Count_by_making_groups_of_tens",
         "title": "Count by making groups of tens",
         "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "week": "W19",
-        "problem": "You Do 2",
-        "helper": "loops"
+        "week": "W12",
+        "problem": "You Do 4",
+        "helper": "pencil_packs"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "K_NBT_1-standard-post-7",
@@ -782,23 +792,22 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Count the tens and ones. Complete.",
-       "form_prompt": "Count the tens and ones. Complete. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Complete. Use the picture to help.",
+       "form_prompt": "Complete. Use the picture to help. 2 tens and 10 ones = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 5",
+       "answer": "30",
        "accept": [
-        "2; 5",
-        "2, 5"
+        "30"
        ],
-       "paper_answer": "2 tens and 5 ones",
-       "answer_full": "2 tens and 5 ones (25)",
+       "paper_answer": "30",
+       "answer_full": "30. 10 ones make 1 more ten: 3 tens.",
        "points": 1,
-       "help": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Complete. Use the picture to help.\" Point to the picture. Read the answer line: \"2 tens and 10 ones = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete. Use the picture to help.\" Point to the picture. Read the answer line: \"2 tens and 10 ones = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens and ___ ones",
+       "answer_line": "2 tens and 10 ones = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-standard-post-7.png",
@@ -806,8 +815,8 @@
         "id": "K_Groups_of_tens_and_ones",
         "title": "Groups of tens and ones",
         "url": "/lessons/k-groups-of-tens-and-ones/",
-        "week": "W20",
-        "problem": "You Do 1",
+        "week": "W12",
+        "problem": "You Do 6",
         "helper": "tens_ones"
        },
        "how": "as in the lesson, no number to change",
@@ -821,28 +830,29 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Circle the parts of 36.",
-       "form_prompt": "Circle the parts of 36.",
+       "prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
+       "form_prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 3 and 6",
-        "b) 30 and 6",
-        "c) 60 and 3"
+        "a) Noor",
+        "b) Rami",
+        "c) both"
        ],
-       "answer": "b) 30 and 6",
+       "answer": "b) Rami",
        "accept": [
-        "b) 30 and 6",
+        "b) Rami",
         "b",
-        "30 and 6"
+        "Rami",
+        "b) rami"
        ],
-       "paper_answer": "b) 30 and 6",
-       "answer_full": "b) 30 and 6",
+       "paper_answer": "b) Rami",
+       "answer_full": "b) Rami",
        "points": 1,
-       "help": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "a) 3 and 6 b) 30 and 6 c) 60 and 3",
+       "answer_line": "a) Noor b) Rami c) both",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-standard-post-8.png",
@@ -850,8 +860,8 @@
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
-        "week": "W20",
-        "problem": "You Do 6",
+        "week": "W12",
+        "problem": "You Do 7",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -864,7 +874,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W21",
+   "test_week": "W13",
    "lessons": [
     {
      "id": "K_1_more_and_1_less",
@@ -927,7 +937,7 @@
     {
      "id": "K_Count_by_making_groups_of_tens",
      "title": "Count by making groups of tens",
-     "week": "W20",
+     "week": "W12",
      "codes": [
       "K.NBT.A.1",
       "1.NBT.A.1"
@@ -937,7 +947,7 @@
     {
      "id": "K_Groups_of_tens_and_ones",
      "title": "Groups of tens and ones",
-     "week": "W20",
+     "week": "W12",
      "codes": [
       "K.NBT.A.1",
       "1.NBT.B.2"
@@ -947,7 +957,7 @@
     {
      "id": "K_Partition_into_tens_and_ones",
      "title": "Partition into tens and ones",
-     "week": "W21",
+     "week": "W13",
      "codes": [
       "K.NBT.A.1",
       "1.NBT.B.2"
@@ -957,7 +967,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 11,
+    "warn": 13,
     "findings": [
      {
       "level": "WARN",
@@ -975,13 +985,19 @@
       "level": "WARN",
       "where": "K.NBT.1 Priority pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Count_by_making_groups_of_tens as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.NBT.1 Priority pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Groups_of_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Groups_of_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1005,19 +1021,25 @@
       "level": "WARN",
       "where": "K.NBT.1 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Count_by_making_groups_of_tens as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.NBT.1 Priority post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Groups_of_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 6 of K_Groups_of_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.NBT.1 Priority post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of K_Partition_into_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 7 of K_Partition_into_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1083,12 +1105,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track.",
-       "form": "as on paper",
+       "form_prompt": "Count forwards. Complete the number track. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30, 31",
+       "answer": "30; 31",
        "accept": [
+        "30; 31",
         "30, 31"
        ],
        "paper_answer": "30, 31",
@@ -1165,25 +1188,22 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.2",
-       "prompt": "Where does 38 go? Circle.",
-       "form_prompt": "Where does 38 go? Circle.",
+       "prompt": "Write a number between 30 and 35.",
+       "form_prompt": "Write a number between 30 and 35.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "left of 35",
-        "right of 35"
-       ],
-       "answer": "right of 35",
+       "kind": "number",
+       "choices": [],
+       "answer": "31",
        "accept": [
-        "right of 35"
+        "31"
        ],
-       "paper_answer": "right of 35",
-       "answer_full": "right of 35",
+       "paper_answer": "31, 32, 33 or 34",
+       "answer_full": "31, 32, 33 or 34",
        "points": 1,
-       "help": "Say: \"Where does 38 go? Circle.\" Point to the picture. Read the choices: \"left of 35\", \"right of 35\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Where does 38 go? Circle.\" Point to the picture. Read the choices: \"left of 35\", \"right of 35\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Write a number between 30 and 35.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write a number between 30 and 35.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "left of 35 right of 35",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-priority-pre-4.png",
@@ -1192,7 +1212,7 @@
         "title": "Estimate on a number line to 50",
         "url": "/lessons/k-estimate-on-a-number-line-to-50/",
         "week": "W08",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 5",
         "helper": "nl"
        },
        "how": "as in the lesson, no number to change",
@@ -1249,22 +1269,22 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Count the groups of ten.",
-       "form_prompt": "Count the groups of ten. ___ tens",
+       "prompt": "Count the groups of ten. Write the total.",
+       "form_prompt": "Count the groups of ten. Write the total. ___ in all",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "30",
        "accept": [
-        "4"
+        "30"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "30",
+       "answer_full": "30",
        "points": 1,
-       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the groups of ten. Write the total.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of ten. Write the total.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens",
+       "answer_line": "___ in all",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-priority-pre-6.png",
@@ -1272,14 +1292,12 @@
         "id": "K_Count_by_making_groups_of_tens",
         "title": "Count by making groups of tens",
         "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "week": "W20",
-        "problem": "You Do 2",
+        "week": "W12",
+        "problem": "You Do 3",
         "helper": "loops"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "K_NBT_1-priority-pre-7",
@@ -1289,23 +1307,23 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Draw tens and ones to show 32.",
-       "form_prompt": "Draw tens and ones to show 32. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "prompt": "Count the tens. Count the ones. Complete.",
+       "form_prompt": "Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 2",
+       "answer": "1; 6",
        "accept": [
-        "3; 2",
-        "3, 2"
+        "1; 6",
+        "1, 6"
        ],
-       "paper_answer": "3 tens",
-       "answer_full": "3 tens (rods) and 2 ones (cubes).",
+       "paper_answer": "1 ten and 6 ones",
+       "answer_full": "1 ten and 6 ones (16)",
        "points": 1,
-       "help": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Read the answer line: \"blank ten and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Read the answer line: \"blank ten and blank ones\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens and ___ ones",
+       "answer_line": "___ ten and ___ ones",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-priority-pre-7.png",
@@ -1313,9 +1331,9 @@
         "id": "K_Groups_of_tens_and_ones",
         "title": "Groups of tens and ones",
         "url": "/lessons/k-groups-of-tens-and-ones/",
-        "week": "W20",
-        "problem": "Exit ticket 2",
-        "helper": "Name"
+        "week": "W12",
+        "problem": "You Do 3",
+        "helper": "tens_ones"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1352,7 +1370,7 @@
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
-        "week": "W21",
+        "week": "W13",
         "problem": "You Do 4",
         "helper": "TO"
        },
@@ -1417,12 +1435,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track.",
-       "form": "as on paper",
+       "form_prompt": "Count forwards. Complete the number track. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20, 21",
+       "answer": "20; 21",
        "accept": [
+        "20; 21",
         "20, 21"
        ],
        "paper_answer": "20, 21",
@@ -1498,22 +1517,25 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.2",
-       "prompt": "Write the number at halfway.",
-       "form_prompt": "Write the number at halfway.",
+       "prompt": "Where does 43 go? Circle.",
+       "form_prompt": "Where does 43 go? Circle.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "30",
-       "accept": [
-        "30"
+       "kind": "choice",
+       "choices": [
+        "left of 45",
+        "right of 45"
        ],
-       "paper_answer": "30",
-       "answer_full": "30",
+       "answer": "left of 45",
+       "accept": [
+        "left of 45"
+       ],
+       "paper_answer": "left of 45",
+       "answer_full": "left of 45",
        "points": 1,
-       "help": "Say: \"Write the number at halfway.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the number at halfway.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Where does 43 go? Circle.\" Point to the picture. Read the choices: \"left of 45\", \"right of 45\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Where does 43 go? Circle.\" Point to the picture. Read the choices: \"left of 45\", \"right of 45\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "left of 45 right of 45",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-priority-post-4.png",
@@ -1522,7 +1544,7 @@
         "title": "Estimate on a number line to 50",
         "url": "/lessons/k-estimate-on-a-number-line-to-50/",
         "week": "W08",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "nl"
        },
        "how": "as in the lesson, no number to change",
@@ -1579,22 +1601,22 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Count the groups of ten.",
-       "form_prompt": "Count the groups of ten. ___ tens",
+       "prompt": "Each pack has 10 pencils. Count the pencils.",
+       "form_prompt": "Each pack has 10 pencils. Count the pencils. ___ in all",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "43",
        "accept": [
-        "3"
+        "43"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "43",
+       "answer_full": "43",
        "points": 1,
-       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Each pack has 10 pencils. Count the pencils.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Each pack has 10 pencils. Count the pencils.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens",
+       "answer_line": "___ in all",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-priority-post-6.png",
@@ -1602,14 +1624,12 @@
         "id": "K_Count_by_making_groups_of_tens",
         "title": "Count by making groups of tens",
         "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "week": "W20",
-        "problem": "You Do 2",
-        "helper": "loops"
+        "week": "W12",
+        "problem": "You Do 4",
+        "helper": "pencil_packs"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "K_NBT_1-priority-post-7",
@@ -1619,23 +1639,22 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Count the tens and ones. Complete.",
-       "form_prompt": "Count the tens and ones. Complete. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Complete. Use the picture to help.",
+       "form_prompt": "Complete. Use the picture to help. 2 tens and 10 ones = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 5",
+       "answer": "30",
        "accept": [
-        "2; 5",
-        "2, 5"
+        "30"
        ],
-       "paper_answer": "2 tens and 5 ones",
-       "answer_full": "2 tens and 5 ones (25)",
+       "paper_answer": "30",
+       "answer_full": "30. 10 ones make 1 more ten: 3 tens.",
        "points": 1,
-       "help": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Complete. Use the picture to help.\" Point to the picture. Read the answer line: \"2 tens and 10 ones = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete. Use the picture to help.\" Point to the picture. Read the answer line: \"2 tens and 10 ones = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens and ___ ones",
+       "answer_line": "2 tens and 10 ones = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-priority-post-7.png",
@@ -1643,8 +1662,8 @@
         "id": "K_Groups_of_tens_and_ones",
         "title": "Groups of tens and ones",
         "url": "/lessons/k-groups-of-tens-and-ones/",
-        "week": "W20",
-        "problem": "You Do 1",
+        "week": "W12",
+        "problem": "You Do 6",
         "helper": "tens_ones"
        },
        "how": "as in the lesson, no number to change",
@@ -1658,28 +1677,29 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Circle the parts of 36.",
-       "form_prompt": "Circle the parts of 36.",
+       "prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
+       "form_prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 3 and 6",
-        "b) 30 and 6",
-        "c) 60 and 3"
+        "a) Noor",
+        "b) Rami",
+        "c) both"
        ],
-       "answer": "b) 30 and 6",
+       "answer": "b) Rami",
        "accept": [
-        "b) 30 and 6",
+        "b) Rami",
         "b",
-        "30 and 6"
+        "Rami",
+        "b) rami"
        ],
-       "paper_answer": "b) 30 and 6",
-       "answer_full": "b) 30 and 6",
+       "paper_answer": "b) Rami",
+       "answer_full": "b) Rami",
        "points": 1,
-       "help": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "a) 3 and 6 b) 30 and 6 c) 60 and 3",
+       "answer_line": "a) Noor b) Rami c) both",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-priority-post-8.png",
@@ -1687,8 +1707,8 @@
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
-        "week": "W21",
-        "problem": "You Do 6",
+        "week": "W13",
+        "problem": "You Do 7",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1701,7 +1721,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W21",
+   "test_week": "W13",
    "lessons": [
     {
      "id": "K_1_more_and_1_less",
@@ -1744,7 +1764,7 @@
     {
      "id": "K_Count_by_making_groups_of_tens",
      "title": "Count by making groups of tens",
-     "week": "W20",
+     "week": "W12",
      "codes": [
       "K.NBT.A.1",
       "1.NBT.A.1"
@@ -1754,7 +1774,7 @@
     {
      "id": "K_Groups_of_tens_and_ones",
      "title": "Groups of tens and ones",
-     "week": "W20",
+     "week": "W13",
      "codes": [
       "K.NBT.A.1",
       "1.NBT.B.2"
@@ -1764,7 +1784,7 @@
     {
      "id": "K_Partition_into_tens_and_ones",
      "title": "Partition into tens and ones",
-     "week": "W21",
+     "week": "W13",
      "codes": [
       "K.NBT.A.1",
       "1.NBT.B.2"
@@ -1774,7 +1794,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -1790,9 +1810,15 @@
      },
      {
       "level": "WARN",
+      "where": "K.NBT.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Count_by_making_groups_of_tens as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "K.NBT.1 Essential pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Groups_of_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Groups_of_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1814,15 +1840,21 @@
      },
      {
       "level": "WARN",
+      "where": "K.NBT.1 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Count_by_making_groups_of_tens as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "K.NBT.1 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Groups_of_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 6 of K_Groups_of_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.NBT.1 Essential post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of K_Partition_into_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 7 of K_Partition_into_tens_and_ones as the lesson has it"
      }
     ]
    },
@@ -1882,12 +1914,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track.",
-       "form": "as on paper",
+       "form_prompt": "Count forwards. Complete the number track. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30, 31",
+       "answer": "30; 31",
        "accept": [
+        "30; 31",
         "30, 31"
        ],
        "paper_answer": "30, 31",
@@ -2007,22 +2040,22 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Count the groups of ten.",
-       "form_prompt": "Count the groups of ten. ___ tens",
+       "prompt": "Count the groups of ten. Write the total.",
+       "form_prompt": "Count the groups of ten. Write the total. ___ in all",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "30",
        "accept": [
-        "4"
+        "30"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "30",
+       "answer_full": "30",
        "points": 1,
-       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the groups of ten. Write the total.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of ten. Write the total.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens",
+       "answer_line": "___ in all",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-essential-pre-5.png",
@@ -2030,14 +2063,12 @@
         "id": "K_Count_by_making_groups_of_tens",
         "title": "Count by making groups of tens",
         "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "week": "W20",
-        "problem": "You Do 2",
+        "week": "W12",
+        "problem": "You Do 3",
         "helper": "loops"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "K_NBT_1-essential-pre-6",
@@ -2047,23 +2078,23 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Draw tens and ones to show 32.",
-       "form_prompt": "Draw tens and ones to show 32. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "prompt": "Count the tens. Count the ones. Complete.",
+       "form_prompt": "Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 2",
+       "answer": "1; 6",
        "accept": [
-        "3; 2",
-        "3, 2"
+        "1; 6",
+        "1, 6"
        ],
-       "paper_answer": "3 tens",
-       "answer_full": "3 tens (rods) and 2 ones (cubes).",
+       "paper_answer": "1 ten and 6 ones",
+       "answer_full": "1 ten and 6 ones (16)",
        "points": 1,
-       "help": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Read the answer line: \"blank ten and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Read the answer line: \"blank ten and blank ones\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens and ___ ones",
+       "answer_line": "___ ten and ___ ones",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-essential-pre-6.png",
@@ -2071,9 +2102,9 @@
         "id": "K_Groups_of_tens_and_ones",
         "title": "Groups of tens and ones",
         "url": "/lessons/k-groups-of-tens-and-ones/",
-        "week": "W20",
-        "problem": "Exit ticket 2",
-        "helper": "Name"
+        "week": "W13",
+        "problem": "You Do 3",
+        "helper": "tens_ones"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2110,7 +2141,7 @@
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
-        "week": "W21",
+        "week": "W13",
         "problem": "You Do 4",
         "helper": "TO"
        },
@@ -2175,12 +2206,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track.",
-       "form": "as on paper",
+       "form_prompt": "Count forwards. Complete the number track. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20, 21",
+       "answer": "20; 21",
        "accept": [
+        "20; 21",
         "20, 21"
        ],
        "paper_answer": "20, 21",
@@ -2299,22 +2331,22 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Count the groups of ten.",
-       "form_prompt": "Count the groups of ten. ___ tens",
+       "prompt": "Each pack has 10 pencils. Count the pencils.",
+       "form_prompt": "Each pack has 10 pencils. Count the pencils. ___ in all",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "43",
        "accept": [
-        "3"
+        "43"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "43",
+       "answer_full": "43",
        "points": 1,
-       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Each pack has 10 pencils. Count the pencils.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Each pack has 10 pencils. Count the pencils.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens",
+       "answer_line": "___ in all",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-essential-post-5.png",
@@ -2322,14 +2354,12 @@
         "id": "K_Count_by_making_groups_of_tens",
         "title": "Count by making groups of tens",
         "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "week": "W20",
-        "problem": "You Do 2",
-        "helper": "loops"
+        "week": "W12",
+        "problem": "You Do 4",
+        "helper": "pencil_packs"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "K_NBT_1-essential-post-6",
@@ -2339,23 +2369,22 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Count the tens and ones. Complete.",
-       "form_prompt": "Count the tens and ones. Complete. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Complete. Use the picture to help.",
+       "form_prompt": "Complete. Use the picture to help. 2 tens and 10 ones = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 5",
+       "answer": "30",
        "accept": [
-        "2; 5",
-        "2, 5"
+        "30"
        ],
-       "paper_answer": "2 tens and 5 ones",
-       "answer_full": "2 tens and 5 ones (25)",
+       "paper_answer": "30",
+       "answer_full": "30. 10 ones make 1 more ten: 3 tens.",
        "points": 1,
-       "help": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Complete. Use the picture to help.\" Point to the picture. Read the answer line: \"2 tens and 10 ones = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete. Use the picture to help.\" Point to the picture. Read the answer line: \"2 tens and 10 ones = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ tens and ___ ones",
+       "answer_line": "2 tens and 10 ones = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-essential-post-6.png",
@@ -2363,8 +2392,8 @@
         "id": "K_Groups_of_tens_and_ones",
         "title": "Groups of tens and ones",
         "url": "/lessons/k-groups-of-tens-and-ones/",
-        "week": "W20",
-        "problem": "You Do 1",
+        "week": "W13",
+        "problem": "You Do 6",
         "helper": "tens_ones"
        },
        "how": "as in the lesson, no number to change",
@@ -2378,28 +2407,29 @@
        ],
        "review": false,
        "ccss_label": "K.NBT.A.1",
-       "prompt": "Circle the parts of 36.",
-       "form_prompt": "Circle the parts of 36.",
+       "prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
+       "form_prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 3 and 6",
-        "b) 30 and 6",
-        "c) 60 and 3"
+        "a) Noor",
+        "b) Rami",
+        "c) both"
        ],
-       "answer": "b) 30 and 6",
+       "answer": "b) Rami",
        "accept": [
-        "b) 30 and 6",
+        "b) Rami",
         "b",
-        "30 and 6"
+        "Rami",
+        "b) rami"
        ],
-       "paper_answer": "b) 30 and 6",
-       "answer_full": "b) 30 and 6",
+       "paper_answer": "b) Rami",
+       "answer_full": "b) Rami",
        "points": 1,
-       "help": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "a) 3 and 6 b) 30 and 6 c) 60 and 3",
+       "answer_line": "a) Noor b) Rami c) both",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/k-place-value-within-50/img/K_NBT_1-essential-post-7.png",
@@ -2407,8 +2437,8 @@
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
-        "week": "W21",
-        "problem": "You Do 6",
+        "week": "W13",
+        "problem": "You Do 7",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -2464,9 +2494,9 @@
    },
    {
     "n": 3,
-    "key_lesson": "K_Count_by_making_groups_of_tens",
-    "key_title": "Count by making groups of tens",
-    "key_slug": "k-count-by-making-groups-of-tens",
+    "key_lesson": "K_Groups_of_tens_and_ones",
+    "key_title": "Groups of tens and ones",
+    "key_slug": "k-groups-of-tens-and-ones",
     "ccss": [
      "K.NBT.A.1"
     ],

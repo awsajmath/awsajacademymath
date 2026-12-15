@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Operations and algebra pathway · review day",
      "paper": "quiz-path-operations-algebra-g3/w01.pdf",
      "key": "quiz-path-operations-algebra-g3/w01-key.pdf",
@@ -345,9 +347,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "36",
+       "answer": "30; 6; 36",
        "accept": [
-        "36"
+        "30; 6; 36",
+        "30, 6, 36"
        ],
        "paper_answer": "36",
        "answer_full": "30 · 6 · 36",

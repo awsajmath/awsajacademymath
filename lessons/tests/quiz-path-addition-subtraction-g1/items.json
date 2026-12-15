@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Addition and subtraction pathway · review day",
      "paper": "quiz-path-addition-subtraction-g1/w01.pdf",
      "key": "quiz-path-addition-subtraction-g1/w01-key.pdf",
@@ -70,7 +72,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 3
      },
      "items": [
       {
@@ -180,56 +182,6 @@
         "1.OA.B.3",
         "1.OA.B.4"
        ],
-       "prompt": "Write the fact family for 8, 7 and 15.",
-       "form_prompt": "Write the fact family for 8, 7 and 15. 8 + (a) ___ = 15 7 + (b) ___ = 15 15 − 8 = (c) ___ 15 − 7 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8 + 7 = 15",
-       "accept": [
-        "8 + 7 = 15"
-       ],
-       "paper_answer": "8 + 7 = 15",
-       "answer_full": "8 + 7 = 15 · 7 + 8 = 15 · 15 − 8 = 7 · 15 − 7 = 8",
-       "points": 1,
-       "help": "Write the fact family for 8, 7 and 15. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
-       "read_aloud": "Write the fact family for 8, 7 and 15. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "8 + ___ = 15 7 + ___ = 15 15 − 8 = ___ 15 − 7 = ___",
-       "scoring": "teacher",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
-        "title": "Fact families - addition and subtraction bonds within 20",
-        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
-        "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "8": "7",
-        "9": "8",
-        "17": "15"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-g1-w01-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.OA.B.3",
-        "1.OA.B.4"
-       ],
        "prompt": "Cross out the wrong facts.",
        "form_prompt": "Cross out the wrong facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -271,6 +223,56 @@
        }
       },
       {
+       "id": "quiz-path-addition-subtraction-g1-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "prompt": "Use the bond to 10.",
+       "form_prompt": "Use the bond to 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "14",
+       "answer_full": "20 · 14",
+       "points": 1,
+       "help": "Use the bond to 10. What is 14 plus 6? What is 20 minus 6?",
+       "read_aloud": "Use the bond to 10. What is 14 plus 6? What is 20 minus 6?",
+       "model_boxes": false,
+       "answer_line": "4 + 6 = 10 14 + 6 = ___ 20 − 6 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "7": "6",
+        "13": "14"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-path-addition-subtraction-g1-w01-5",
        "n": 5,
        "section": "week",
@@ -279,37 +281,35 @@
         "1.OA.B.3",
         "1.OA.C.6"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 8 + 7 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 7 + 5 is the same as 10 + (a) ___ 9 + 8 is the same as 10 + (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "15",
+       "answer": "2; 7",
        "accept": [
-        "15"
+        "2; 7",
+        "2, 7"
        ],
-       "paper_answer": "15",
-       "answer_full": "15",
+       "paper_answer": "7",
+       "answer_full": "2; 7",
        "points": 1,
-       "help": "Complete. What is 8 plus 7?",
-       "read_aloud": "Complete. What is 8 plus 7?",
+       "help": "Complete the sentence.",
+       "read_aloud": "Complete the sentence.",
        "model_boxes": false,
-       "answer_line": "8 + 7 = ___",
+       "answer_line": "7 + 5 is the same as 10 + ___ 9 + 8 is the same as 10 + ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g1/w01.html",
-        "cell": "youdo-4"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G1_Add_by_making_10",
         "title": "Add by making 10",
         "url": "/lessons/g1-add-by-making-10/",
         "slug": "g1-add-by-making-10",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "nlj"
+        "problem": "You Do 4",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -328,23 +328,29 @@
         "1.OA.B.3",
         "1.OA.C.6"
        ],
-       "prompt": "Make 10 to add 8 + 5.",
-       "form_prompt": "Make 10 to add 8 + 5. 8 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 3; 13",
-       "accept": [
-        "2; 3; 13",
-        "2, 3, 13"
+       "prompt": "Circle all that make 13.",
+       "form_prompt": "Circle all that make 13.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 9 + 4",
+        "b) 8 + 5",
+        "c) 7 + 5",
+        "d) 6 + 7"
        ],
-       "paper_answer": "13",
-       "answer_full": "2; 3; 13",
+       "answer": "a), b) and d)",
+       "accept": [
+        "a), b) and d)",
+        "a",
+        ", b) and d)"
+       ],
+       "paper_answer": "a), b) and d)",
+       "answer_full": "a), b) and d). 7 + 5 = 12.",
        "points": 1,
-       "help": "Make 10 to add 8 + 5. What number is missing in 8 plus box equals 10? What numbers are missing in the number sentence?",
-       "read_aloud": "Make 10 to add 8 + 5. What number is missing in 8 plus box equals 10? What numbers are missing in the number sentence?",
+       "help": "Circle all that make 13. Is it a) 9 + 4, b) 8 + 5, c) 7 + 5 or d) 6 + 7?",
+       "read_aloud": "Circle all that make 13. Is it a) 9 + 4, b) 8 + 5, c) 7 + 5 or d) 6 + 7?",
        "model_boxes": false,
-       "answer_line": "8 + ___ = 10 10 + ___ = ___",
+       "answer_line": "a) 9 + 4 b) 8 + 5 c) 7 + 5 d) 6 + 7",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -355,7 +361,7 @@
         "url": "/lessons/g1-add-by-making-10/",
         "slug": "g1-add-by-making-10",
         "week": "Week 1",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -371,6 +377,8 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Addition and subtraction pathway · review day",
      "paper": "quiz-path-addition-subtraction-g1/w02.pdf",
      "key": "quiz-path-addition-subtraction-g1/w02-key.pdf",
@@ -434,7 +442,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -548,37 +556,35 @@
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Add or subtract.",
-       "form_prompt": "Add or subtract.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete. What do you notice?",
+       "form_prompt": "Complete. What do you notice? 11 − 4 = (a) ___ 13 − 6 = (b) ___ 15 − 8 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "8",
+       "answer": "7; 7; 7",
        "accept": [
-        "8"
+        "7; 7; 7",
+        "7, 7, 7"
        ],
-       "paper_answer": "8",
-       "answer_full": "8 · 3 · 8",
+       "paper_answer": "7",
+       "answer_full": "7 · 7 · 7. The answers are all 7.",
        "points": 1,
-       "help": "Add or subtract.",
-       "read_aloud": "Add or subtract.",
+       "help": "Complete. What do you notice? What is 11 minus 4? What is 13 minus 6?",
+       "read_aloud": "Complete. What do you notice? What is 11 minus 4? What is 13 minus 6?",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "11 − 4 = ___ 13 − 6 = ___ 15 − 8 = ___",
+       "scoring": "teacher",
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g1/w02.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G1_Subtract_across_10",
         "title": "Subtract across 10",
         "url": "/lessons/g1-subtract-across-10/",
         "slug": "g1-subtract-across-10",
         "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": "vfacts"
+        "problem": "You Do 4",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -596,38 +602,34 @@
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Find 15 − 7. Get to 10 first.",
-       "form_prompt": "Find 15 − 7. Get to 10 first. 15 − 5 = (a) ___ 10 − 2 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Eva sees 15 birds. Some fly away. Now there are 7. How many fly away?",
+       "form_prompt": "Eva sees 15 birds. Some fly away. Now there are 7. How many fly away? 15 − ___ = 7",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 8",
+       "answer": "8",
        "accept": [
-        "10; 8",
-        "10, 8"
+        "8"
        ],
        "paper_answer": "8",
-       "answer_full": "10; 8",
+       "answer_full": "8",
        "points": 1,
-       "help": "Find 15 − 7. Get to 10 first. What is 15 minus 5? What is 10 minus 2?",
-       "read_aloud": "Find 15 − 7. Get to 10 first. What is 15 minus 5? What is 10 minus 2?",
+       "help": "Eva sees 15 birds. Some fly away. Now there are 7. How many fly away? What number is missing in 15 minus box equals 7?",
+       "read_aloud": "Eva sees 15 birds. Some fly away. Now there are 7. How many fly away? What number is missing in 15 minus box equals 7?",
        "model_boxes": false,
-       "answer_line": "15 − 5 = ___ 10 − 2 = ___",
+       "answer_line": "15 − ___ = 7",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g1/w02.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G1_Subtract_across_10",
         "title": "Subtract across 10",
         "url": "/lessons/g1-subtract-across-10/",
         "slug": "g1-subtract-across-10",
         "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "TF_"
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -735,6 +737,8 @@
     "w03": {
      "name": "Week 3 quiz",
      "week": 3,
+     "unit_week": 3,
+     "block": null,
      "subtitle": "Addition and subtraction pathway · review day",
      "paper": "quiz-path-addition-subtraction-g1/w03.pdf",
      "key": "quiz-path-addition-subtraction-g1/w03-key.pdf",
@@ -828,7 +832,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1097,9 +1101,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "57",
+       "answer": "37; 57",
        "accept": [
-        "57"
+        "37; 57",
+        "37, 57"
        ],
        "paper_answer": "57",
        "answer_full": "37 · 57",
@@ -1137,6 +1142,8 @@
     "w04": {
      "name": "Week 4 quiz",
      "week": 4,
+     "unit_week": 4,
+     "block": null,
      "subtitle": "Addition and subtraction pathway · review day",
      "paper": "quiz-path-addition-subtraction-g1/w04.pdf",
      "key": "quiz-path-addition-subtraction-g1/w04-key.pdf",
@@ -1173,7 +1180,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 10,
       "findings": [
        {
         "level": "WARN",
@@ -1216,10 +1223,28 @@
         "where": "quiz-path-addition-subtraction-g1 W04 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g1 W04 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g1 W04 8",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g1 W04 8",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -1422,23 +1447,22 @@
        "ccss": [
         "1.NBT.C.4"
        ],
-       "prompt": "Count the ones. Exchange 10 ones.",
-       "form_prompt": "Count the ones. Exchange 10 ones. (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Use base 10. Find 35 + 26.",
+       "form_prompt": "Use base 10. Find 35 + 26. 35 + 26 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1; and 2",
+       "answer": "61",
        "accept": [
-        "1; and 2",
-        "1, and 2"
+        "61"
        ],
-       "paper_answer": "1 ten and 2 ones",
-       "answer_full": "1 ten and 2 ones",
+       "paper_answer": "11 ones = 1 ten 1 one",
+       "answer_full": "11 ones = 1 ten 1 one · 61",
        "points": 1,
-       "help": "Count the ones. Exchange 10 ones. How many ten? How many ones?",
-       "read_aloud": "Count the ones. Exchange 10 ones. How many ten? How many ones?",
+       "help": "Use base 10. Find 35 + 26. What is 35 plus 26?",
+       "read_aloud": "Use base 10. Find 35 + 26. What is 35 plus 26?",
        "model_boxes": false,
-       "answer_line": "___ ten ___ ones",
+       "answer_line": "35 + 26 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1452,8 +1476,8 @@
         "url": "/lessons/g1-add-two-2-digit-numbers-across-a-10/",
         "slug": "g1-add-two-2-digit-numbers-across-a-10",
         "week": "Week 4",
-        "problem": "You Do 1",
-        "helper": "to_chart"
+        "problem": "Exit ticket 1",
+        "helper": "TC"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1520,23 +1544,23 @@
         "1.NBT.C.4",
         "1.OA.A.1"
        ],
-       "prompt": "Complete the bar model. Write + or −.",
-       "form_prompt": "Complete the bar model. Write + or −. 92 (a) ___ 16 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Ali has 34 counters. 17 are blue. The rest are green. How many are green?",
+       "form_prompt": "Ali has 34 counters. 17 are blue. The rest are green. How many are green? 34 (a) ___ 17 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "−; 76",
+       "answer": "−; 17",
        "accept": [
-        "−; 76",
-        "−, 76"
+        "−; 17",
+        "−, 17"
        ],
-       "paper_answer": "92 − 16 = 76",
-       "answer_full": "92 − 16 = 76",
+       "paper_answer": "34 − 17 = 17 green",
+       "answer_full": "34 − 17 = 17 green",
        "points": 1,
-       "help": "Complete the bar model. Write + or −. What numbers are missing in the number sentence?",
-       "read_aloud": "Complete the bar model. Write + or −. What numbers are missing in the number sentence?",
+       "help": "Ali has 34 counters. 17 are blue. The rest are green. How many are green? What numbers are missing in the number sentence?",
+       "read_aloud": "Ali has 34 counters. 17 are blue. The rest are green. How many are green? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "92 ___ 16 = ___",
+       "answer_line": "34 ___ 17 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1550,16 +1574,12 @@
         "url": "/lessons/g1-mixed-addition-and-subtraction/",
         "slug": "g1-mixed-addition-and-subtraction",
         "week": "Week 4",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": "bar"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "36": "16",
-        "82": "92",
-        "46": "76"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1574,23 +1594,23 @@
         "1.NBT.C.4",
         "1.OA.A.1"
        ],
-       "prompt": "Complete the bar model. Write + or −.",
-       "form_prompt": "Complete the bar model. Write + or −. 92 (a) ___ 26 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Use the number line.",
+       "form_prompt": "Use the number line. 37 + 2 = (a) ___ 44 − 3 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "−; 66",
+       "answer": "39; 41",
        "accept": [
-        "−; 66",
-        "−, 66"
+        "39; 41",
+        "39, 41"
        ],
-       "paper_answer": "92 − 26 = 66",
-       "answer_full": "92 − 26 = 66",
+       "paper_answer": "41",
+       "answer_full": "39 · 41",
        "points": 1,
-       "help": "Complete the bar model. Write + or −. What numbers are missing in the number sentence?",
-       "read_aloud": "Complete the bar model. Write + or −. What numbers are missing in the number sentence?",
+       "help": "Use the number line. What numbers are missing in the number sentence?",
+       "read_aloud": "Use the number line. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "92 ___ 26 = ___",
+       "answer_line": "37 + 2 = ___ 44 − 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1604,16 +1624,12 @@
         "url": "/lessons/g1-mixed-addition-and-subtraction/",
         "slug": "g1-mixed-addition-and-subtraction",
         "week": "Week 4",
-        "problem": "You Do 5",
-        "helper": "bar"
+        "problem": "You Do 1",
+        "helper": "Name"
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "36": "26",
-        "82": "92",
-        "46": "66"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

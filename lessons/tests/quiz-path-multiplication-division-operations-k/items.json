@@ -25,12 +25,14 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Multiplication and division pathway · review day",
      "paper": "quiz-path-multiplication-division-operations-k/w01.pdf",
      "key": "quiz-path-multiplication-division-operations-k/w01-key.pdf",
      "html": "quiz-path-multiplication-division-operations-k/w01.html",
      "key_html": "quiz-path-multiplication-division-operations-k/w01-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
@@ -49,7 +51,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 11,
+      "warn": 12,
       "findings": [
        {
         "level": "WARN",
@@ -95,6 +97,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-k W01 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-multiplication-division-operations-k W01 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -119,7 +127,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 3
      },
      "items": [
       {
@@ -178,55 +186,6 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. 6, 16, 26, 36, 46: the ones digit stays 6.",
-       "points": 1,
-       "help": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "read_aloud": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-k/w01.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "K_Count_in_10s",
-        "title": "Count in 10s",
-        "url": "/lessons/k-count-in-10s/",
-        "slug": "k-count-in-10s",
-        "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": "trk"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-k-w01-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.1"
-       ],
        "prompt": "How many apples?",
        "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -249,7 +208,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-k/w01.html",
-        "cell": "youdo-2"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Count_in_10s",
@@ -269,47 +228,48 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-k-w01-4",
-       "n": 4,
+       "id": "quiz-path-multiplication-division-operations-k-w01-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.1"
+        "K.CC.A.1"
        ],
-       "prompt": "Draw the same on the empty ten frame. Complete.",
-       "form_prompt": "Draw the same on the empty ten frame. Complete. Double 7 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "How many counters?",
+       "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "14",
+       "answer": "2; 20",
        "accept": [
-        "14"
+        "2; 20",
+        "2, 20"
        ],
-       "paper_answer": "Draw 7",
-       "answer_full": "Draw 7. Double 7 is 14.",
+       "paper_answer": "20 in total",
+       "answer_full": "2 frames. 20 in total.",
        "points": 1,
-       "help": "Draw the same on the empty ten frame. Complete. What is double 7?",
-       "read_aloud": "Draw the same on the empty ten frame. Complete. What is double 7?",
+       "help": "How many counters?",
+       "read_aloud": "How many counters?",
        "model_boxes": false,
-       "answer_line": "Double 7 is ___ .",
+       "answer_line": "I have ___ full ten frames. I have ___ in total.",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-k/w01.html",
-        "cell": "youdo-3"
+        "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Make_doubles",
-        "title": "Make doubles",
-        "url": "/lessons/k-make-doubles/",
-        "slug": "k-make-doubles",
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "slug": "k-count-in-10s",
         "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "TF2"
+        "problem": "You Do 3",
+        "helper": "tfn"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -317,8 +277,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-k-w01-5",
-       "n": 5,
+       "id": "quiz-path-multiplication-division-operations-k-w01-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -345,7 +305,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-k/w01.html",
-        "cell": "youdo-4"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Make_doubles",
@@ -365,8 +325,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-k-w01-6",
-       "n": 6,
+       "id": "quiz-path-multiplication-division-operations-k-w01-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -377,10 +337,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10.; 10",
+       "answer": "10; 10",
        "accept": [
-        "10.; 10",
-        "10., 10"
+        "10; 10",
+        "10, 10"
        ],
        "paper_answer": "5 + 5 = 10",
        "answer_full": "5 + 5 = 10. Double 5 is 10.",
@@ -394,7 +354,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-k/w01.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "K_Make_doubles",
@@ -404,6 +364,54 @@
         "week": "Week 1",
         "problem": "Exit ticket 2",
         "helper": "TF2"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-k-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Make the same again. Complete.",
+       "form_prompt": "Make the same again. Complete. Double 4 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "Double 4 is 8",
+       "answer_full": "Double 4 is 8.",
+       "points": 1,
+       "help": "Make the same again. Complete. What is double 4?",
+       "read_aloud": "Make the same again. Complete. What is double 4?",
+       "model_boxes": false,
+       "answer_line": "Double 4 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-k/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "K_Make_doubles",
+        "title": "Make doubles",
+        "url": "/lessons/k-make-doubles/",
+        "slug": "k-make-doubles",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "arrow_pair"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",

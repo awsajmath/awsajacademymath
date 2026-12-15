@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W27",
+   "test_week": "W26",
    "lessons": [
     {
      "id": "G5_Line_graphs",
      "title": "Line graphs",
-     "week": "W26",
+     "week": "W25",
      "codes": [
       "5.G.A.2"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
      "title": "Classify two-dimensional figures in a hierarchy",
-     "week": "W27",
+     "week": "W26",
      "codes": [
       "5.G.B.3",
       "5.G.B.4"
@@ -75,7 +75,7 @@
       "level": "WARN",
       "where": "G5.G.1 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      },
      {
       "level": "WARN",
@@ -93,13 +93,13 @@
       "level": "WARN",
       "where": "G5.G.1 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 7 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      }
     ]
    },
@@ -142,7 +142,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "BIKE"
        },
@@ -181,7 +181,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -223,7 +223,7 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "quads_row"
        },
@@ -242,30 +242,25 @@
        ],
        "review": false,
        "ccss_label": "5.G.B.3 · 5.G.B.4",
-       "prompt": "Circle every name for this rhombus.",
-       "form_prompt": "Circle every name for this rhombus.",
+       "prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "quadrilateral",
-        "parallelogram",
-        "rectangle",
-        "rhombus",
-        "square"
+        "True",
+        "False"
        ],
-       "answer": "quadrilateral and parallelogram and rhombus",
+       "answer": "True",
        "accept": [
-        "quadrilateral",
-        "parallelogram",
-        "rhombus"
+        "True"
        ],
-       "paper_answer": "quadrilateral and parallelogram and rhombus",
-       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks a rhombus is not a parallelogram because its sides slant)",
        "points": 1,
-       "help": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A quadrilateral B parallelogram C rectangle D rhombus E square",
+       "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-4.png",
@@ -273,16 +268,14 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "quad"
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "multi": true,
        "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
-        "square": "equal sides make it a square (a square also needs right angles)"
+        "False": "thinks a rhombus is not a parallelogram because its sides slant"
        }
       }
      ],
@@ -293,7 +286,7 @@
      "name": "Post-assessment",
      "paper": "g5-shape/standard-post.pdf",
      "key": "g5-shape/standard-post-key.pdf",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "items": [
       {
@@ -327,7 +320,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "BIKE"
        },
@@ -365,7 +358,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "PLANT"
        },
@@ -381,25 +374,26 @@
        ],
        "review": false,
        "ccss_label": "5.G.B.3 · 5.G.B.4",
-       "prompt": "Circle True or False. All rhombuses are parallelograms.",
-       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "prompt": "Circle True or False. All parallelograms are rectangles.",
+       "form_prompt": "Circle True or False. All parallelograms are rectangles.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "True",
         "False"
        ],
-       "answer": "True",
+       "answer": "False: a parallelogram does not always have right angles",
        "accept": [
-        "True"
+        "False: a parallelogram does not always have right angles",
+        "false: a parallelogram does not always have right angles"
        ],
-       "paper_answer": "True",
-       "answer_full": "True (False = thinks a rhombus is not a parallelogram because its sides slant)",
+       "paper_answer": "False: a parallelogram does not always have right angles",
+       "answer_full": "False: a parallelogram does not always have right angles.",
        "points": 1,
-       "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False. All parallelograms are rectangles.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. All parallelograms are rectangles.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A True B False",
+       "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-3.png",
@@ -407,15 +401,12 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
-        "problem": "You Do 2",
+        "week": "W26",
+        "problem": "You Do 4",
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "mistakes": {
-        "False": "thinks a rhombus is not a parallelogram because its sides slant"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "G5_G_1-standard-post-4",
@@ -426,29 +417,29 @@
        ],
        "review": false,
        "ccss_label": "5.G.B.3 · 5.G.B.4",
-       "prompt": "Circle every name for this parallelogram.",
-       "form_prompt": "Circle every name for this parallelogram.",
+       "prompt": "Circle the shapes that are parallelograms.",
+       "form_prompt": "Circle the shapes that are parallelograms.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "quadrilateral",
-        "parallelogram",
-        "rectangle",
-        "rhombus",
-        "square"
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
        ],
-       "answer": "quadrilateral and parallelogram",
+       "answer": "A, C and E",
        "accept": [
-        "quadrilateral",
-        "parallelogram"
+        "A, C and E",
+        "a, c and e"
        ],
-       "paper_answer": "quadrilateral and parallelogram",
-       "answer_full": "quadrilateral and parallelogram (rectangle = any 4-sided shape is a rectangle (a parallelogram needs no right angles); rhombus = any slanted shape is a rhombus (a rhombus needs 4 equal sides); square = a square needs 4 equal sides and 4 right angles)",
+       "paper_answer": "A, C and E",
+       "answer_full": "A, C and E (square, rhombus, rectangle)",
        "points": 1,
-       "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shapes that are parallelograms.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\", \"E\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shapes that are parallelograms.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\", \"E\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A quadrilateral B parallelogram C rectangle D rhombus E square",
+       "answer_line": "A B C D E",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-4.png",
@@ -456,18 +447,12 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
-        "problem": "You Do 7",
-        "helper": "quad"
+        "week": "W26",
+        "problem": "You Do 5",
+        "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "multi": true,
-       "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a parallelogram needs no right angles)",
-        "rhombus": "any slanted shape is a rhombus (a rhombus needs 4 equal sides)",
-        "square": "a square needs 4 equal sides and 4 right angles"
-       }
+       "numbers_changed": {}
       }
      ]
     }
@@ -476,12 +461,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W27",
+   "test_week": "W26",
    "lessons": [
     {
      "id": "G5_Line_graphs",
      "title": "Line graphs",
-     "week": "W26",
+     "week": "W23",
      "codes": [
       "5.G.A.2"
      ],
@@ -490,7 +475,7 @@
     {
      "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
      "title": "Classify two-dimensional figures in a hierarchy",
-     "week": "W27",
+     "week": "W26",
      "codes": [
       "5.G.B.3",
       "5.G.B.4"
@@ -524,7 +509,7 @@
       "level": "WARN",
       "where": "G5.G.1 Priority pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      },
      {
       "level": "WARN",
@@ -542,13 +527,13 @@
       "level": "WARN",
       "where": "G5.G.1 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 7 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      }
     ]
    },
@@ -591,7 +576,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "BIKE"
        },
@@ -630,7 +615,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -672,7 +657,7 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "quads_row"
        },
@@ -691,30 +676,25 @@
        ],
        "review": false,
        "ccss_label": "5.G.B.3 · 5.G.B.4",
-       "prompt": "Circle every name for this rhombus.",
-       "form_prompt": "Circle every name for this rhombus.",
+       "prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "quadrilateral",
-        "parallelogram",
-        "rectangle",
-        "rhombus",
-        "square"
+        "True",
+        "False"
        ],
-       "answer": "quadrilateral and parallelogram and rhombus",
+       "answer": "True",
        "accept": [
-        "quadrilateral",
-        "parallelogram",
-        "rhombus"
+        "True"
        ],
-       "paper_answer": "quadrilateral and parallelogram and rhombus",
-       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks a rhombus is not a parallelogram because its sides slant)",
        "points": 1,
-       "help": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A quadrilateral B parallelogram C rectangle D rhombus E square",
+       "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-4.png",
@@ -722,16 +702,14 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "quad"
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "multi": true,
        "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
-        "square": "equal sides make it a square (a square also needs right angles)"
+        "False": "thinks a rhombus is not a parallelogram because its sides slant"
        }
       }
      ],
@@ -742,7 +720,7 @@
      "name": "Post-assessment",
      "paper": "g5-shape/priority-post.pdf",
      "key": "g5-shape/priority-post-key.pdf",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "items": [
       {
@@ -776,7 +754,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "BIKE"
        },
@@ -814,7 +792,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "PLANT"
        },
@@ -830,25 +808,26 @@
        ],
        "review": false,
        "ccss_label": "5.G.B.3 · 5.G.B.4",
-       "prompt": "Circle True or False. All rhombuses are parallelograms.",
-       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "prompt": "Circle True or False. All parallelograms are rectangles.",
+       "form_prompt": "Circle True or False. All parallelograms are rectangles.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "True",
         "False"
        ],
-       "answer": "True",
+       "answer": "False: a parallelogram does not always have right angles",
        "accept": [
-        "True"
+        "False: a parallelogram does not always have right angles",
+        "false: a parallelogram does not always have right angles"
        ],
-       "paper_answer": "True",
-       "answer_full": "True (False = thinks a rhombus is not a parallelogram because its sides slant)",
+       "paper_answer": "False: a parallelogram does not always have right angles",
+       "answer_full": "False: a parallelogram does not always have right angles.",
        "points": 1,
-       "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False. All parallelograms are rectangles.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. All parallelograms are rectangles.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A True B False",
+       "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-3.png",
@@ -856,15 +835,12 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
-        "problem": "You Do 2",
+        "week": "W26",
+        "problem": "You Do 4",
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "mistakes": {
-        "False": "thinks a rhombus is not a parallelogram because its sides slant"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "G5_G_1-priority-post-4",
@@ -875,29 +851,29 @@
        ],
        "review": false,
        "ccss_label": "5.G.B.3 · 5.G.B.4",
-       "prompt": "Circle every name for this parallelogram.",
-       "form_prompt": "Circle every name for this parallelogram.",
+       "prompt": "Circle the shapes that are parallelograms.",
+       "form_prompt": "Circle the shapes that are parallelograms.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "quadrilateral",
-        "parallelogram",
-        "rectangle",
-        "rhombus",
-        "square"
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
        ],
-       "answer": "quadrilateral and parallelogram",
+       "answer": "A, C and E",
        "accept": [
-        "quadrilateral",
-        "parallelogram"
+        "A, C and E",
+        "a, c and e"
        ],
-       "paper_answer": "quadrilateral and parallelogram",
-       "answer_full": "quadrilateral and parallelogram (rectangle = any 4-sided shape is a rectangle (a parallelogram needs no right angles); rhombus = any slanted shape is a rhombus (a rhombus needs 4 equal sides); square = a square needs 4 equal sides and 4 right angles)",
+       "paper_answer": "A, C and E",
+       "answer_full": "A, C and E (square, rhombus, rectangle)",
        "points": 1,
-       "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shapes that are parallelograms.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\", \"E\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shapes that are parallelograms.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\", \"E\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A quadrilateral B parallelogram C rectangle D rhombus E square",
+       "answer_line": "A B C D E",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-4.png",
@@ -905,18 +881,12 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
-        "problem": "You Do 7",
-        "helper": "quad"
+        "week": "W26",
+        "problem": "You Do 5",
+        "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "multi": true,
-       "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a parallelogram needs no right angles)",
-        "rhombus": "any slanted shape is a rhombus (a rhombus needs 4 equal sides)",
-        "square": "a square needs 4 equal sides and 4 right angles"
-       }
+       "numbers_changed": {}
       }
      ]
     }
@@ -925,12 +895,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W27",
+   "test_week": "W26",
    "lessons": [
     {
      "id": "G5_Line_graphs",
      "title": "Line graphs",
-     "week": "W26",
+     "week": "W23",
      "codes": [
       "5.G.A.2"
      ],
@@ -939,7 +909,7 @@
     {
      "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
      "title": "Classify two-dimensional figures in a hierarchy",
-     "week": "W27",
+     "week": "W24",
      "codes": [
       "5.G.B.3",
       "5.G.B.4"
@@ -973,7 +943,7 @@
       "level": "WARN",
       "where": "G5.G.1 Essential pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      },
      {
       "level": "WARN",
@@ -991,13 +961,13 @@
       "level": "WARN",
       "where": "G5.G.1 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.G.1 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 7 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      }
     ]
    },
@@ -1040,7 +1010,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "BIKE"
        },
@@ -1079,7 +1049,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -1121,7 +1091,7 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
+        "week": "W24",
         "problem": "Exit ticket 2",
         "helper": "quads_row"
        },
@@ -1140,30 +1110,25 @@
        ],
        "review": false,
        "ccss_label": "5.G.B.3 · 5.G.B.4",
-       "prompt": "Circle every name for this rhombus.",
-       "form_prompt": "Circle every name for this rhombus.",
+       "prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "quadrilateral",
-        "parallelogram",
-        "rectangle",
-        "rhombus",
-        "square"
+        "True",
+        "False"
        ],
-       "answer": "quadrilateral and parallelogram and rhombus",
+       "answer": "True",
        "accept": [
-        "quadrilateral",
-        "parallelogram",
-        "rhombus"
+        "True"
        ],
-       "paper_answer": "quadrilateral and parallelogram and rhombus",
-       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks a rhombus is not a parallelogram because its sides slant)",
        "points": 1,
-       "help": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A quadrilateral B parallelogram C rectangle D rhombus E square",
+       "answer_line": "A True B False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-4.png",
@@ -1171,16 +1136,14 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "quad"
+        "week": "W24",
+        "problem": "You Do 2",
+        "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "multi": true,
        "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
-        "square": "equal sides make it a square (a square also needs right angles)"
+        "False": "thinks a rhombus is not a parallelogram because its sides slant"
        }
       }
      ],
@@ -1191,7 +1154,7 @@
      "name": "Post-assessment",
      "paper": "g5-shape/essential-post.pdf",
      "key": "g5-shape/essential-post-key.pdf",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "items": [
       {
@@ -1225,7 +1188,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "BIKE"
        },
@@ -1263,7 +1226,7 @@
         "id": "G5_Line_graphs",
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
-        "week": "W26",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "PLANT"
        },
@@ -1279,25 +1242,26 @@
        ],
        "review": false,
        "ccss_label": "5.G.B.3 · 5.G.B.4",
-       "prompt": "Circle True or False. All rhombuses are parallelograms.",
-       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "prompt": "Circle True or False. All parallelograms are rectangles.",
+       "form_prompt": "Circle True or False. All parallelograms are rectangles.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "True",
         "False"
        ],
-       "answer": "True",
+       "answer": "False: a parallelogram does not always have right angles",
        "accept": [
-        "True"
+        "False: a parallelogram does not always have right angles",
+        "false: a parallelogram does not always have right angles"
        ],
-       "paper_answer": "True",
-       "answer_full": "True (False = thinks a rhombus is not a parallelogram because its sides slant)",
+       "paper_answer": "False: a parallelogram does not always have right angles",
+       "answer_full": "False: a parallelogram does not always have right angles.",
        "points": 1,
-       "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False. All parallelograms are rectangles.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. All parallelograms are rectangles.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A True B False",
+       "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-3.png",
@@ -1305,15 +1269,12 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
-        "problem": "You Do 2",
+        "week": "W24",
+        "problem": "You Do 4",
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "mistakes": {
-        "False": "thinks a rhombus is not a parallelogram because its sides slant"
-       }
+       "numbers_changed": {}
       },
       {
        "id": "G5_G_1-essential-post-4",
@@ -1324,29 +1285,29 @@
        ],
        "review": false,
        "ccss_label": "5.G.B.3 · 5.G.B.4",
-       "prompt": "Circle every name for this parallelogram.",
-       "form_prompt": "Circle every name for this parallelogram.",
+       "prompt": "Circle the shapes that are parallelograms.",
+       "form_prompt": "Circle the shapes that are parallelograms.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "quadrilateral",
-        "parallelogram",
-        "rectangle",
-        "rhombus",
-        "square"
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
        ],
-       "answer": "quadrilateral and parallelogram",
+       "answer": "A, C and E",
        "accept": [
-        "quadrilateral",
-        "parallelogram"
+        "A, C and E",
+        "a, c and e"
        ],
-       "paper_answer": "quadrilateral and parallelogram",
-       "answer_full": "quadrilateral and parallelogram (rectangle = any 4-sided shape is a rectangle (a parallelogram needs no right angles); rhombus = any slanted shape is a rhombus (a rhombus needs 4 equal sides); square = a square needs 4 equal sides and 4 right angles)",
+       "paper_answer": "A, C and E",
+       "answer_full": "A, C and E (square, rhombus, rectangle)",
        "points": 1,
-       "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shapes that are parallelograms.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\", \"E\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shapes that are parallelograms.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\", \"E\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A quadrilateral B parallelogram C rectangle D rhombus E square",
+       "answer_line": "A B C D E",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-4.png",
@@ -1354,18 +1315,12 @@
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "week": "W27",
-        "problem": "You Do 7",
-        "helper": "quad"
+        "week": "W24",
+        "problem": "You Do 5",
+        "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "multi": true,
-       "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a parallelogram needs no right angles)",
-        "rhombus": "any slanted shape is a rhombus (a rhombus needs 4 equal sides)",
-        "square": "a square needs 4 equal sides and 4 right angles"
-       }
+       "numbers_changed": {}
       }
      ]
     }
@@ -1422,9 +1377,9 @@
     ],
     "rungs": {
      "G2": {
-      "slug": "g2-draw-polygons",
-      "lesson": "G2_Draw_polygons",
-      "title": "Draw polygons"
+      "slug": "g2-recognise-and-describe-2d-shapes",
+      "lesson": "G2_Recognise_and_describe_2D_shapes",
+      "title": "Recognize and describe 2D shapes"
      },
      "G3": {
       "slug": "g3-triangles",
@@ -1453,7 +1408,7 @@
      "level": "WARN",
      "where": "G5.G.1 Part 1 2",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
+     "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
     },
     {
      "level": "WARN",
@@ -1465,7 +1420,7 @@
      "level": "WARN",
      "where": "G5.G.1 Part 1 4",
      "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G3_Triangles as the lesson has it"
+     "msg": "no number to change: Exit ticket 2 of G3_Triangles as the lesson has it"
     },
     {
      "level": "WARN",
@@ -1531,38 +1486,38 @@
     ],
     "review": false,
     "ccss_label": "2.G.A.1",
-    "prompt": "Draw a rectangle that is not a square.",
-    "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
-    "kind": "number",
+    "prompt": "Name the shape. How do you know?",
+    "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
     "choices": [],
-    "answer": "1",
+    "answer": "hexagon, 6",
     "accept": [
-     "1"
+     "hexagon, 6"
     ],
-    "paper_answer": "Any rectangle with 2 long and 2 short sides",
-    "answer_full": "Any rectangle with 2 long and 2 short sides.",
+    "paper_answer": "hexagon, 6",
+    "answer_full": "hexagon, 6",
     "points": 1,
-    "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": null,
+    "answer_line": "It is a ___ . It has ___ straight sides.",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g5-shape/img/G5_G_1-part1-G2-2.png",
     "source_lesson": {
-     "id": "G2_Draw_polygons",
-     "title": "Draw polygons",
-     "url": "/lessons/g2-draw-polygons/",
+     "id": "G2_Recognise_and_describe_2D_shapes",
+     "title": "Recognize and describe 2D shapes",
+     "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
      "week": "W00",
      "problem": "Exit ticket 1",
-     "helper": "dotpaper"
+     "helper": "pshape"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G2",
     "skill": 2,
-    "rung": "g2-draw-polygons"
+    "rung": "g2-recognise-and-describe-2d-shapes"
    },
    {
     "id": "G5_G_1-part1-G3-1",
@@ -1613,34 +1568,33 @@
     ],
     "review": false,
     "ccss_label": "3.G.A.1",
-    "prompt": "Circle all the triangles.",
-    "form_prompt": "Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-    "form": "rephrased",
+    "prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+    "form_prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+    "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "A; C; E",
+    "answer": "False",
     "accept": [
-     "A; C; E",
-     "A, C, E",
-     "a; c; e"
+     "False",
+     "false"
     ],
-    "paper_answer": "A, C, E",
-    "answer_full": "A, C, E",
+    "paper_answer": "False",
+    "answer_full": "False. Sides must be straight.",
     "points": 1,
-    "help": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": null,
+    "answer_line": "True False",
     "scoring": "auto",
-    "picture": true,
+    "picture": false,
     "image": "/lessons/tests/g5-shape/img/G5_G_1-part1-G3-2.png",
     "source_lesson": {
      "id": "G3_Triangles",
      "title": "Triangles",
      "url": "/lessons/g3-triangles/",
      "week": "W00",
-     "problem": "You Do 1",
-     "helper": "row"
+     "problem": "Exit ticket 2",
+     "helper": ""
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},

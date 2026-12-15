@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Fractions pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g2/w01.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g2/w01-key.pdf",
@@ -101,7 +103,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {

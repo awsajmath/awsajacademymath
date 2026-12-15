@@ -17,9 +17,9 @@
  "first_blocks": {
   "PK": "Match, sort and compare (W01)",
   "K": "Counting & Cardinality (W01)",
-  "G1": "Operations & Algebraic Thinking (W01)",
+  "G1": "Number & Operations in Base Ten (W01)",
   "G2": "Number & Operations in Base Ten (W01)",
-  "G3": "Number & Operations: Fractions (W08)",
+  "G3": "Number & Operations in Base Ten (W01)",
   "G4": "Number & Operations in Base Ten (W01)",
   "G5": "Number & Operations in Base Ten (W01)"
  },
@@ -38,8 +38,104 @@
  },
  "gate": {
   "fail": 0,
-  "warn": 2,
+  "warn": 19,
   "findings": [
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.PK Step A 1",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of PK_Find_4_and_5 as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.PK Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.PK Step B 1",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 4 of PK_Find_4_and_5 as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.PK Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.K Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of K_1_more_and_1_less as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.K Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of K_1_more_and_1_less as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.G2 Step",
+    "rule": "coverage",
+    "msg": "2.NBT.B.8: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.G3 Step A 1",
+    "rule": "ccss",
+    "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.G3 Step A 1",
+    "rule": "ccss",
+    "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.G3 Step A 1",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G3_Partition_numbers_to_1000 as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.G3 Step B 1",
+    "rule": "ccss",
+    "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.G3 Step B 1",
+    "rule": "ccss",
+    "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.G3 Step B 1",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 5 of G3_Partition_numbers_to_1000 as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.G4 Step A 1",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of G4_Numbers_to_100000 as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.G4 Step B 1",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G4_Numbers_to_100000 as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.counting-place-value.G5 Step A 1",
+    "rule": "ccss",
+    "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
+   },
    {
     "level": "WARN",
     "where": "STRAND.counting-place-value.G5 Step A 2",
@@ -48,9 +144,15 @@
    },
    {
     "level": "WARN",
+    "where": "STRAND.counting-place-value.G5 Step B 1",
+    "rule": "ccss",
+    "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
+   },
+   {
+    "level": "WARN",
     "where": "STRAND.counting-place-value.G5 Step B 2",
     "rule": "numbers",
-    "msg": "no number to change: You Do 5 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+    "msg": "no number to change: Exit ticket 1 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
    }
   ]
  },
@@ -66,69 +168,38 @@
        "id": "STRAND_counting-place-value_PK-rung-A-1",
        "n": 1,
        "ccss": [
+        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Match each plate to a hand.",
-       "form_prompt": "Match each plate to a hand. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "prompt": "Count the cookies out loud. How many?",
+       "form_prompt": "Count the cookies out loud. How many?",
+       "form": "as on paper",
+       "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "5",
        "accept": [
-        "1"
+        "5"
        ],
-       "paper_answer": "the cross of 5 to 5 fingers, the line of 4 to 4 fingers",
-       "read_aloud": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "5",
+       "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_PK-rung-A-1.png",
-       "step": "pk-subitise-4-and-5",
-       "step_title": "Subitise 4 and 5",
+       "step": "pk-find-4-and-5",
+       "step_title": "Find 4 and 5",
        "role": "critical step",
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "PK_Subitise_4_and_5",
-        "title": "Subitize 4 and 5",
-        "url": "/lessons/pk-subitise-4-and-5/",
-        "problem": "You Do 4"
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "Exit ticket 1"
        }
       },
       {
        "id": "STRAND_counting-place-value_PK-rung-A-2",
        "n": 2,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Color 1 red. Color 3 yellow.",
-       "form_prompt": "Color 1 red. Color 3 yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Color 1 red. Color 3 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1 red and 3 yellow; the whole is 4",
-       "read_aloud": "Say: \"Color 1 red. Color 3 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_PK-rung-A-2.png",
-       "step": "pk-composition",
-       "step_title": "Composition",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "PK_Composition",
-        "title": "Composition",
-        "url": "/lessons/pk-composition/",
-        "problem": "You Do 5"
-       }
-      },
-      {
-       "id": "STRAND_counting-place-value_PK-rung-A-3",
-       "n": 3,
        "ccss": [
         "K.CC.C.6",
         "K.CC.C.7"
@@ -147,7 +218,7 @@
        "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_PK-rung-A-3.png",
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_PK-rung-A-2.png",
        "step": "pk-compare-numbers-to-10",
        "step_title": "Compare numbers to 10",
        "role": "critical step",
@@ -157,6 +228,39 @@
         "title": "Compare numbers to 10",
         "url": "/lessons/pk-compare-numbers-to-10/",
         "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_counting-place-value_PK-rung-A-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Color 16 cubes. Say: “16 has 10 and ___.”",
+       "form_prompt": "Color 16 cubes. Say: “16 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "read_aloud": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_PK-rung-A-3.png",
+       "step": "pk-build-numbers-beyond-10-14-20",
+       "step_title": "Build numbers beyond 10 (14-20)",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+        "problem": "Exit ticket 1"
        }
       }
      ]
@@ -169,31 +273,31 @@
        "id": "STRAND_counting-place-value_K-rung-A-1",
        "n": 4,
        "ccss": [
-        "K.CC.B.4"
+        "K.CC.B.5"
        ],
-       "prompt": "Draw 1 more counter. Write the number.",
-       "form_prompt": "Draw 1 more counter. Write the number. 1 more than 5 is ___ .",
-       "form": "as on paper",
-       "help": "Say: \"Draw 1 more counter. Write the number.\" Point to the picture. Read the answer line: \"1 more than 5 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "prompt": "Circle 4 apples.",
+       "form_prompt": "Circle 4 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Circle 4 apples.\" Point to the picture. Read the answer line: \"The last number I said was blank .\". The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
-       "paper_answer": "6",
-       "read_aloud": "Say: \"Draw 1 more counter. Write the number.\" Point to the picture. Read the answer line: \"1 more than 5 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "4 apples circled; 4",
+       "read_aloud": "Say: \"Circle 4 apples.\" Point to the picture. Read the answer line: \"The last number I said was blank .\". The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_K-rung-A-1.png",
-       "step": "k-1-more",
-       "step_title": "1 more",
+       "step": "k-count-objects-from-a-larger-group",
+       "step_title": "Count objects from a larger group",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "K_1_more",
-        "title": "1 more",
-        "url": "/lessons/k-1-more/",
+        "id": "K_Count_objects_from_a_larger_group",
+        "title": "Count objects from a larger group",
+        "url": "/lessons/k-count-objects-from-a-larger-group/",
         "problem": "Exit ticket 1"
        }
       },
@@ -201,31 +305,32 @@
        "id": "STRAND_counting-place-value_K-rung-A-2",
        "n": 5,
        "ccss": [
-        "K.CC.A.1"
+        "K.CC.B.4"
        ],
-       "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track.",
-       "form": "as on paper",
-       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "prompt": "Use the track. Fill in the boxes.",
+       "form_prompt": "Use the track. Fill in the boxes. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "kind": "text",
        "choices": [],
-       "answer": "30, 31",
+       "answer": "18; 19",
        "accept": [
-        "30, 31"
+        "18; 19",
+        "18, 19"
        ],
-       "paper_answer": "30, 31",
-       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "18 and 19",
+       "read_aloud": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_K-rung-A-2.png",
-       "step": "k-count-from-20-to-50",
-       "step_title": "Count from 20 to 50",
+       "step": "k-1-more-and-1-less",
+       "step_title": "1 more and 1 less",
        "role": "critical step",
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "K_Count_from_20_to_50",
-        "title": "Count from 20 to 50",
-        "url": "/lessons/k-count-from-20-to-50/",
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
         "problem": "Exit ticket 1"
        }
       },
@@ -233,32 +338,32 @@
        "id": "STRAND_counting-place-value_K-rung-A-3",
        "n": 6,
        "ccss": [
-        "K.NBT.A.1"
+        "K.CC.A.1"
        ],
-       "prompt": "Count the groups of ten.",
-       "form_prompt": "Count the groups of ten. ___ tens",
-       "form": "as on paper",
-       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
-       "paper_answer": "4",
-       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "61, 62, 63, 65",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_K-rung-A-3.png",
-       "step": "k-count-by-making-groups-of-tens",
-       "step_title": "Count by making groups of tens",
+       "step": "k-count-from-50-to-100",
+       "step_title": "Count from 50 to 100",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "problem": "You Do 2"
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
+        "problem": "You Do 4"
        }
       }
      ]
@@ -271,64 +376,65 @@
        "id": "STRAND_counting-place-value_G1-rung-A-1",
        "n": 7,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1",
+        "1.NBT.B.2"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 3 tens 3 ones ___ 2 tens 7 ones",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"3 tens 3 ones blank 2 tens 7 ones\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "33 > 27",
+       "answer": "66",
        "accept": [
-        "33 > 27"
+        "66"
        ],
-       "paper_answer": "33 > 27",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"3 tens 3 ones blank 2 tens 7 ones\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "66",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G1-rung-A-1.png",
-       "step": "g1-compare-objects",
-       "step_title": "Compare objects",
+       "step": "g1-count-objects-to-100-by-making-10s",
+       "step_title": "Count objects to 100 by making 10s",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G1_Compare_objects",
-        "title": "Compare objects",
-        "url": "/lessons/g1-compare-objects/",
-        "problem": "Exit ticket 1"
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
+        "problem": "Exit ticket 2"
        }
       },
       {
        "id": "STRAND_counting-place-value_G1-rung-A-2",
        "n": 8,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.B.2"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 83 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 60 + 7 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "83 > 49",
+       "answer": "67",
        "accept": [
-        "83 > 49"
+        "67"
        ],
-       "paper_answer": "83 > 49",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
-       "scoring": "teacher",
-       "picture": false,
+       "paper_answer": "67",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G1-rung-A-2.png",
-       "step": "g1-compare-numbers",
-       "step_title": "Compare numbers",
+       "step": "g1-partition-numbers-to-100",
+       "step_title": "Partition numbers to 100",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G1_Compare_numbers",
-        "title": "Compare numbers",
-        "url": "/lessons/g1-compare-numbers/",
-        "problem": "Exit ticket 1"
+        "id": "G1_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g1-partition-numbers-to-100/",
+        "problem": "You Do 7"
        }
       },
       {
@@ -337,30 +443,29 @@
        "ccss": [
         "1.NBT.B.3"
        ],
-       "prompt": "Write from greatest to smallest: 83, 67, 80",
-       "form_prompt": "Write from greatest to smallest: 83, 67, 80 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Write from greatest to smallest: 83, 67, 80\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "83; 80; 67",
+       "answer": "1",
        "accept": [
-        "83; 80; 67",
-        "83, 80, 67"
+        "1"
        ],
-       "paper_answer": "83, 80, 67",
-       "read_aloud": "Say: \"Write from greatest to smallest: 83, 67, 80\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
+       "paper_answer": "83 > 49",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
-       "step": "g1-order-objects-and-numbers",
-       "step_title": "Order objects and numbers",
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G1-rung-A-3.png",
+       "step": "g1-compare-numbers",
+       "step_title": "Compare numbers",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G1_Order_objects_and_numbers",
-        "title": "Order objects and numbers",
-        "url": "/lessons/g1-order-objects-and-numbers/",
+        "id": "G1_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/g1-compare-numbers/",
         "problem": "Exit ticket 1"
        }
       }
@@ -377,96 +482,94 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 90 + 4 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"90 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "94",
+       "answer": "748",
        "accept": [
-        "94"
+        "748"
        ],
-       "paper_answer": "94",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"90 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "748",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G2-rung-A-1.png",
-       "step": "g2-partition-numbers-to-100",
-       "step_title": "Partition numbers to 100",
+       "step": "g2-represent-numbers-to-1000",
+       "step_title": "Represent numbers to 1,000",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
-        "url": "/lessons/g2-partition-numbers-to-100/",
-        "problem": "You Do 5"
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "problem": "You Do 4"
        }
       },
       {
        "id": "STRAND_counting-place-value_G2-rung-A-2",
        "n": 11,
        "ccss": [
-        "2.NBT.A.3"
+        "2.NBT.A.2"
        ],
-       "prompt": "Write the numeral for 20 + 8 + 700.",
-       "form_prompt": "Write the numeral for 20 + 8 + 700.",
+       "prompt": "Find 1 more than 499.",
+       "form_prompt": "Find 1 more than 499. 1 more than 499 is ___",
        "form": "as on paper",
-       "help": "Say: \"Write the numeral for 20 + 8 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1 more than 499.\" Read the answer line: \"1 more than 499 is blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "728",
+       "answer": "500",
        "accept": [
-        "728"
+        "500"
        ],
-       "paper_answer": "728",
-       "read_aloud": "Say: \"Write the numeral for 20 + 8 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "500",
+       "read_aloud": "Say: \"Find 1 more than 499.\" Read the answer line: \"1 more than 499 is blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": false,
-       "image": null,
-       "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
-       "step_title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G2-rung-A-2.png",
+       "step": "g2-find-1-10-or-100-more-or-less",
+       "step_title": "Find 1, 10 or 100 more or less",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G2_Read_write_numbers_to_1000",
-        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
-        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
-        "problem": "You Do 7"
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "problem": "You Do 4"
        }
       },
       {
        "id": "STRAND_counting-place-value_G2-rung-A-3",
        "n": 12,
        "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
+        "2.NBT.A.4"
        ],
-       "prompt": "What numbers are the arrows pointing to?",
-       "form_prompt": "What numbers are the arrows pointing to? The arrows point to (a) ___ , (b) ___ and (c) ___ . Each interval is worth (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"What numbers are the arrows pointing to?\" Point to the picture. Read the answer line: \"The arrows point to blank , blank and blank . Each interval is worth blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "73; 76; 79; 1",
+       "answer": "<",
        "accept": [
-        "73; 76; 79; 1",
-        "73, 76, 79, 1"
+        "<"
        ],
-       "paper_answer": "79",
-       "read_aloud": "Say: \"What numbers are the arrows pointing to?\" Point to the picture. Read the answer line: \"The arrows point to blank , blank and blank . Each interval is worth blank\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "265 < 342",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G2-rung-A-3.png",
-       "step": "g2-number-line-to-100",
-       "step_title": "Number line to 100",
+       "step": "g2-compare-numbers-to-1000",
+       "step_title": "Compare numbers to 1,000",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G2_Number_line_to_100",
-        "title": "Number line to 100",
-        "url": "/lessons/g2-number-line-to-100/",
-        "problem": "You Do 5"
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "problem": "You Do 1"
        }
       }
      ]
@@ -478,6 +581,39 @@
       {
        "id": "STRAND_counting-place-value_G3-rung-A-1",
        "n": 13,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Partition 364.",
+       "form_prompt": "Partition 364.",
+       "form": "as on paper",
+       "help": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "364 = 300 + 60 + 4",
+       "accept": [
+        "364 = 300 + 60 + 4"
+       ],
+       "paper_answer": "364 = 300 + 60 + 4",
+       "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-A-1.png",
+       "step": "g3-partition-numbers-to-1000",
+       "step_title": "Partition numbers to 1,000",
+       "role": "prerequisite",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_counting-place-value_G3-rung-A-2",
+       "n": 14,
        "ccss": [
         "3.NBT.A.1"
        ],
@@ -496,7 +632,7 @@
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 135 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-A-1.png",
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-A-2.png",
        "step": "g3-round-to-the-nearest-10",
        "step_title": "Round to the nearest 10",
        "role": "critical step",
@@ -509,8 +645,8 @@
        }
       },
       {
-       "id": "STRAND_counting-place-value_G3-rung-A-2",
-       "n": 14,
+       "id": "STRAND_counting-place-value_G3-rung-A-3",
+       "n": 15,
        "ccss": [
         "3.NBT.A.1"
        ],
@@ -529,7 +665,7 @@
        "read_aloud": "Say: \"Round 723 to the nearest 100.\" Read the answer line: \"723 is between blank and blank . 723 rounds to blank\". Do not read out numbers that are only in the picture.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-A-2.png",
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-A-3.png",
        "step": "g3-round-to-the-nearest-100",
        "step_title": "Round to the nearest 100",
        "role": "critical step",
@@ -539,39 +675,6 @@
         "title": "Round to the nearest 100",
         "url": "/lessons/g3-round-to-the-nearest-100/",
         "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_counting-place-value_G3-rung-A-3",
-       "n": 15,
-       "ccss": [
-        "3.NBT.A.1"
-       ],
-       "prompt": "Round 3,352 to the nearest 10.",
-       "form_prompt": "Round 3,352 to the nearest 10. 3,352 → ___",
-       "form": "as on paper",
-       "help": "Say: \"Round 3,352 to the nearest 10.\" Point to the picture. Read the answer line: \"3,352 → blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "3,350",
-       "accept": [
-        "3,350",
-        "3350"
-       ],
-       "paper_answer": "3,350",
-       "read_aloud": "Say: \"Round 3,352 to the nearest 10.\" Point to the picture. Read the answer line: \"3,352 → blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-A-3.png",
-       "step": "g3-round-to-the-nearest-10-100-or-1000",
-       "step_title": "Round to the nearest 10, 100 or 1,000",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G3_Round_to_nearest_10_100_or_1000",
-        "title": "Round to the nearest 10, 100 or 1,000",
-        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
-        "problem": "You Do 1"
        }
       }
      ]
@@ -586,30 +689,30 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Find 3,256 − 100. Circle the place that changes.",
-       "form_prompt": "Find 3,256 − 100. Circle the place that changes. 3,256 − 100 = ___ thousands hundreds tens ones",
-       "form": "as on paper",
-       "help": "Say: \"Find 3,256 − 100. Circle the place that changes.\" Read the answer line: \"3,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 70,300 = (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"70,300 = blank + blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "3,156",
+       "answer": "70,000 + 300",
        "accept": [
-        "3,156",
-        "3156"
+        "70,000 + 300",
+        "70000 + 300"
        ],
-       "paper_answer": "3,156; the hundreds",
-       "read_aloud": "Say: \"Find 3,256 − 100. Circle the place that changes.\" Read the answer line: \"3,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "70,000 + 300",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"70,300 = blank + blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G4-rung-A-1.png",
-       "step": "g4-numbers-to-10000",
-       "step_title": "Numbers to 10,000",
+       "step": "g4-numbers-to-100000",
+       "step_title": "Numbers to 100,000",
        "role": "critical step",
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G4_Numbers_to_10000",
-        "title": "Numbers to 10,000",
-        "url": "/lessons/g4-numbers-to-10000/",
+        "id": "G4_Numbers_to_100000",
+        "title": "Numbers to 100,000",
+        "url": "/lessons/g4-numbers-to-100000/",
         "problem": "Exit ticket 2"
        }
       },
@@ -617,34 +720,33 @@
        "id": "STRAND_counting-place-value_G4-rung-A-2",
        "n": 17,
        "ccss": [
-        "4.NBT.A.1"
+        "4.NBT.A.2"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1,000 less than 40,417 is (a) ___ . (b) ___ is 10 less than 40,417. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Complete.\" Read the answer line: \"1,000 less than 40,417 is blank . blank is 10 less than 40,417.\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Write the number in standard form.",
+       "form_prompt": "Write the number in standard form. 60,000 + 700 + 7 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Write the number in standard form.\" Read the answer line: \"60,000 + 700 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "39,417; 40,407",
+       "answer": "60,707",
        "accept": [
-        "39,417; 40,407",
-        "39417; 40407",
-        "39,417, 40,407"
+        "60,707",
+        "60707"
        ],
-       "paper_answer": "40,407",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1,000 less than 40,417 is blank . blank is 10 less than 40,417.\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "60,707",
+       "read_aloud": "Say: \"Write the number in standard form.\" Read the answer line: \"60,000 + 700 + 7 = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G4-rung-A-2.png",
-       "step": "g4-10-100-1000-10000-100000-more-or-less",
-       "step_title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+       "step": "g4-partition-numbers-to-1000000",
+       "step_title": "Partition numbers to 1,000,000",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G4_10_100_1000_10000_100000_more_or_less",
-        "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
-        "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
-        "problem": "Exit ticket 1"
+        "id": "G4_Partition_numbers_to_1000000",
+        "title": "Partition numbers to 1,000,000",
+        "url": "/lessons/g4-partition-numbers-to-1000000/",
+        "problem": "Exit ticket 2"
        }
       },
       {
@@ -690,7 +792,7 @@
        "id": "STRAND_counting-place-value_G5-rung-A-1",
        "n": 19,
        "ccss": [
-        "5.NBT.A.1"
+        "4.NBT.A.2"
        ],
        "prompt": "Write the number with commas.",
        "form_prompt": "Write the number with commas. 1160325 = ___",
@@ -799,69 +901,38 @@
        "id": "STRAND_counting-place-value_PK-rung-B-1",
        "n": 1,
        "ccss": [
+        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Match each plate to a hand.",
-       "form_prompt": "Match each plate to a hand. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "prompt": "How many ducks? Circle the number.",
+       "form_prompt": "How many ducks? Circle the number.",
+       "form": "as on paper",
+       "help": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "5",
        "accept": [
-        "1"
+        "5"
        ],
-       "paper_answer": "the cross of 5 to 5 fingers, the line of 2 to 2 fingers",
-       "read_aloud": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "5",
+       "read_aloud": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_PK-rung-B-1.png",
-       "step": "pk-subitise-4-and-5",
-       "step_title": "Subitise 4 and 5",
+       "step": "pk-find-4-and-5",
+       "step_title": "Find 4 and 5",
        "role": "critical step",
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "PK_Subitise_4_and_5",
-        "title": "Subitize 4 and 5",
-        "url": "/lessons/pk-subitise-4-and-5/",
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
         "problem": "You Do 4"
        }
       },
       {
        "id": "STRAND_counting-place-value_PK-rung-B-2",
        "n": 2,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Color 1 red. Color 2 yellow.",
-       "form_prompt": "Color 1 red. Color 2 yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Color 1 red. Color 2 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1 red and 2 yellow; the whole is 3",
-       "read_aloud": "Say: \"Color 1 red. Color 2 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_PK-rung-B-2.png",
-       "step": "pk-composition",
-       "step_title": "Composition",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "PK_Composition",
-        "title": "Composition",
-        "url": "/lessons/pk-composition/",
-        "problem": "You Do 5"
-       }
-      },
-      {
-       "id": "STRAND_counting-place-value_PK-rung-B-3",
-       "n": 3,
        "ccss": [
         "K.CC.C.6",
         "K.CC.C.7"
@@ -880,7 +951,7 @@
        "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_PK-rung-B-3.png",
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_PK-rung-B-2.png",
        "step": "pk-compare-numbers-to-10",
        "step_title": "Compare numbers to 10",
        "role": "critical step",
@@ -889,6 +960,39 @@
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
         "url": "/lessons/pk-compare-numbers-to-10/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_counting-place-value_PK-rung-B-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the cubes. Circle the number.",
+       "form_prompt": "Count the cubes. Circle the number.",
+       "form": "as on paper",
+       "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_PK-rung-B-3.png",
+       "step": "pk-build-numbers-beyond-10-14-20",
+       "step_title": "Build numbers beyond 10 (14-20)",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
         "problem": "You Do 1"
        }
       }
@@ -902,31 +1006,31 @@
        "id": "STRAND_counting-place-value_K-rung-B-1",
        "n": 4,
        "ccss": [
-        "K.CC.B.4"
+        "K.CC.B.5"
        ],
-       "prompt": "Draw 1 more counter. Write the number.",
-       "form_prompt": "Draw 1 more counter. Write the number. 1 more than 4 is ___ .",
-       "form": "as on paper",
-       "help": "Say: \"Draw 1 more counter. Write the number.\" Point to the picture. Read the answer line: \"1 more than 4 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "prompt": "Circle 6 apples.",
+       "form_prompt": "Circle 6 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Circle 6 apples.\" Point to the picture. Read the answer line: \"The last number I said was blank .\". The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
-       "paper_answer": "5",
-       "read_aloud": "Say: \"Draw 1 more counter. Write the number.\" Point to the picture. Read the answer line: \"1 more than 4 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "6 apples circled; 6",
+       "read_aloud": "Say: \"Circle 6 apples.\" Point to the picture. Read the answer line: \"The last number I said was blank .\". The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_K-rung-B-1.png",
-       "step": "k-1-more",
-       "step_title": "1 more",
+       "step": "k-count-objects-from-a-larger-group",
+       "step_title": "Count objects from a larger group",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "K_1_more",
-        "title": "1 more",
-        "url": "/lessons/k-1-more/",
+        "id": "K_Count_objects_from_a_larger_group",
+        "title": "Count objects from a larger group",
+        "url": "/lessons/k-count-objects-from-a-larger-group/",
         "problem": "Exit ticket 1"
        }
       },
@@ -934,64 +1038,64 @@
        "id": "STRAND_counting-place-value_K-rung-B-2",
        "n": 5,
        "ccss": [
-        "K.CC.A.1"
+        "K.CC.B.4"
        ],
-       "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track.",
+       "prompt": "13 children sit down. 1 more child sits down. How many children now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many children now? 1 more than 13 is ___ .",
        "form": "as on paper",
-       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
        "choices": [],
-       "answer": "20, 21",
+       "answer": "14",
        "accept": [
-        "20, 21"
+        "14"
        ],
-       "paper_answer": "20, 21",
-       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "1 more than 13 is 14",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_K-rung-B-2.png",
-       "step": "k-count-from-20-to-50",
-       "step_title": "Count from 20 to 50",
+       "step": "k-1-more-and-1-less",
+       "step_title": "1 more and 1 less",
        "role": "critical step",
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "K_Count_from_20_to_50",
-        "title": "Count from 20 to 50",
-        "url": "/lessons/k-count-from-20-to-50/",
-        "problem": "Exit ticket 1"
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "problem": "You Do 1"
        }
       },
       {
        "id": "STRAND_counting-place-value_K-rung-B-3",
        "n": 6,
        "ccss": [
-        "K.NBT.A.1"
+        "K.CC.A.1"
        ],
-       "prompt": "Count the groups of ten.",
-       "form_prompt": "Count the groups of ten. ___ tens",
-       "form": "as on paper",
-       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "3",
-       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "51, 52, 53, 55",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_K-rung-B-3.png",
-       "step": "k-count-by-making-groups-of-tens",
-       "step_title": "Count by making groups of tens",
+       "step": "k-count-from-50-to-100",
+       "step_title": "Count from 50 to 100",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "problem": "You Do 2"
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
+        "problem": "You Do 4"
        }
       }
      ]
@@ -1004,64 +1108,65 @@
        "id": "STRAND_counting-place-value_G1-rung-B-1",
        "n": 7,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1",
+        "1.NBT.B.2"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 4 tens 3 ones ___ 1 ten 7 ones",
+       "prompt": "Count the cubes. Write how many.",
+       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
        "form": "as on paper",
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 tens 3 ones blank 1 ten 7 ones\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "43 > 17",
+       "answer": "56",
        "accept": [
-        "43 > 17"
+        "56"
        ],
-       "paper_answer": "43 > 17",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 tens 3 ones blank 1 ten 7 ones\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "56",
+       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G1-rung-B-1.png",
-       "step": "g1-compare-objects",
-       "step_title": "Compare objects",
+       "step": "g1-count-objects-to-100-by-making-10s",
+       "step_title": "Count objects to 100 by making 10s",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G1_Compare_objects",
-        "title": "Compare objects",
-        "url": "/lessons/g1-compare-objects/",
-        "problem": "Exit ticket 1"
+        "id": "G1_Count_objects_to_100_by_making_10s",
+        "title": "Count objects to 100 by making 10s",
+        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
+        "problem": "Exit ticket 2"
        }
       },
       {
        "id": "STRAND_counting-place-value_G1-rung-B-2",
        "n": 8,
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.B.2"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 83 (a) ___ 29 52 (b) ___ 59 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 29 52 blank 59\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 80 + 7 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "83 > 29",
+       "answer": "87",
        "accept": [
-        "83 > 29"
+        "87"
        ],
-       "paper_answer": "83 > 29",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 29 52 blank 59\". Do not read out numbers that are only in the picture.",
-       "scoring": "teacher",
-       "picture": false,
+       "paper_answer": "87",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G1-rung-B-2.png",
-       "step": "g1-compare-numbers",
-       "step_title": "Compare numbers",
+       "step": "g1-partition-numbers-to-100",
+       "step_title": "Partition numbers to 100",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G1_Compare_numbers",
-        "title": "Compare numbers",
-        "url": "/lessons/g1-compare-numbers/",
-        "problem": "Exit ticket 1"
+        "id": "G1_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g1-partition-numbers-to-100/",
+        "problem": "You Do 7"
        }
       },
       {
@@ -1070,30 +1175,29 @@
        "ccss": [
         "1.NBT.B.3"
        ],
-       "prompt": "Write from greatest to smallest: 63, 57, 60",
-       "form_prompt": "Write from greatest to smallest: 63, 57, 60 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Write from greatest to smallest: 63, 57, 60\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 29 52 blank 59\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "63; 60; 57",
+       "answer": "1",
        "accept": [
-        "63; 60; 57",
-        "63, 60, 57"
+        "1"
        ],
-       "paper_answer": "63, 60, 57",
-       "read_aloud": "Say: \"Write from greatest to smallest: 63, 57, 60\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
+       "paper_answer": "83 > 29",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 29 52 blank 59\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
-       "step": "g1-order-objects-and-numbers",
-       "step_title": "Order objects and numbers",
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G1-rung-B-3.png",
+       "step": "g1-compare-numbers",
+       "step_title": "Compare numbers",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G1_Order_objects_and_numbers",
-        "title": "Order objects and numbers",
-        "url": "/lessons/g1-order-objects-and-numbers/",
+        "id": "G1_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/g1-compare-numbers/",
         "problem": "Exit ticket 1"
        }
       }
@@ -1110,96 +1214,94 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 50 + 4 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"50 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "54",
+       "answer": "615",
        "accept": [
-        "54"
+        "615"
        ],
-       "paper_answer": "54",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"50 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "615",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G2-rung-B-1.png",
-       "step": "g2-partition-numbers-to-100",
-       "step_title": "Partition numbers to 100",
+       "step": "g2-represent-numbers-to-1000",
+       "step_title": "Represent numbers to 1,000",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
-        "url": "/lessons/g2-partition-numbers-to-100/",
-        "problem": "You Do 5"
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "problem": "You Do 4"
        }
       },
       {
        "id": "STRAND_counting-place-value_G2-rung-B-2",
        "n": 11,
        "ccss": [
-        "2.NBT.A.3"
+        "2.NBT.A.2"
        ],
-       "prompt": "Write the numeral for 30 + 5 + 700.",
-       "form_prompt": "Write the numeral for 30 + 5 + 700.",
+       "prompt": "Find 1 more than 399.",
+       "form_prompt": "Find 1 more than 399. 1 more than 399 is ___",
        "form": "as on paper",
-       "help": "Say: \"Write the numeral for 30 + 5 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "735",
+       "answer": "400",
        "accept": [
-        "735"
+        "400"
        ],
-       "paper_answer": "735",
-       "read_aloud": "Say: \"Write the numeral for 30 + 5 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "400",
+       "read_aloud": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": false,
-       "image": null,
-       "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
-       "step_title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G2-rung-B-2.png",
+       "step": "g2-find-1-10-or-100-more-or-less",
+       "step_title": "Find 1, 10 or 100 more or less",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G2_Read_write_numbers_to_1000",
-        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
-        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
-        "problem": "You Do 7"
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "problem": "You Do 4"
        }
       },
       {
        "id": "STRAND_counting-place-value_G2-rung-B-3",
        "n": 12,
        "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
+        "2.NBT.A.4"
        ],
-       "prompt": "What numbers are the arrows pointing to?",
-       "form_prompt": "What numbers are the arrows pointing to? The arrows point to (a) ___ , (b) ___ and (c) ___ . Each interval is worth (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"What numbers are the arrows pointing to?\" Point to the picture. Read the answer line: \"The arrows point to blank , blank and blank . Each interval is worth blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "53; 56; 59; 1",
+       "answer": "<",
        "accept": [
-        "53; 56; 59; 1",
-        "53, 56, 59, 1"
+        "<"
        ],
-       "paper_answer": "59",
-       "read_aloud": "Say: \"What numbers are the arrows pointing to?\" Point to the picture. Read the answer line: \"The arrows point to blank , blank and blank . Each interval is worth blank\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "285 < 342",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G2-rung-B-3.png",
-       "step": "g2-number-line-to-100",
-       "step_title": "Number line to 100",
+       "step": "g2-compare-numbers-to-1000",
+       "step_title": "Compare numbers to 1,000",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G2_Number_line_to_100",
-        "title": "Number line to 100",
-        "url": "/lessons/g2-number-line-to-100/",
-        "problem": "You Do 5"
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "problem": "You Do 1"
        }
       }
      ]
@@ -1211,6 +1313,39 @@
       {
        "id": "STRAND_counting-place-value_G3-rung-B-1",
        "n": 13,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the number shown. Partition it.",
+       "form_prompt": "Write the number shown. Partition it.",
+       "form": "as on paper",
+       "help": "Say: \"Write the number shown. Partition it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "216 = 200 + 10 + 6",
+       "accept": [
+        "216 = 200 + 10 + 6"
+       ],
+       "paper_answer": "216 = 200 + 10 + 6",
+       "read_aloud": "Say: \"Write the number shown. Partition it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-B-1.png",
+       "step": "g3-partition-numbers-to-1000",
+       "step_title": "Partition numbers to 1,000",
+       "role": "prerequisite",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "problem": "You Do 5"
+       }
+      },
+      {
+       "id": "STRAND_counting-place-value_G3-rung-B-2",
+       "n": 14,
        "ccss": [
         "3.NBT.A.1"
        ],
@@ -1229,7 +1364,7 @@
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 145 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-B-1.png",
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-B-2.png",
        "step": "g3-round-to-the-nearest-10",
        "step_title": "Round to the nearest 10",
        "role": "critical step",
@@ -1242,8 +1377,8 @@
        }
       },
       {
-       "id": "STRAND_counting-place-value_G3-rung-B-2",
-       "n": 14,
+       "id": "STRAND_counting-place-value_G3-rung-B-3",
+       "n": 15,
        "ccss": [
         "3.NBT.A.1"
        ],
@@ -1262,7 +1397,7 @@
        "read_aloud": "Say: \"Round 513 to the nearest 100.\" Read the answer line: \"513 is between blank and blank . 513 rounds to blank\". Do not read out numbers that are only in the picture.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-B-2.png",
+       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-B-3.png",
        "step": "g3-round-to-the-nearest-100",
        "step_title": "Round to the nearest 100",
        "role": "critical step",
@@ -1272,39 +1407,6 @@
         "title": "Round to the nearest 100",
         "url": "/lessons/g3-round-to-the-nearest-100/",
         "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_counting-place-value_G3-rung-B-3",
-       "n": 15,
-       "ccss": [
-        "3.NBT.A.1"
-       ],
-       "prompt": "Round 3,462 to the nearest 10.",
-       "form_prompt": "Round 3,462 to the nearest 10. 3,462 → ___",
-       "form": "as on paper",
-       "help": "Say: \"Round 3,462 to the nearest 10.\" Point to the picture. Read the answer line: \"3,462 → blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "3,460",
-       "accept": [
-        "3,460",
-        "3460"
-       ],
-       "paper_answer": "3,460",
-       "read_aloud": "Say: \"Round 3,462 to the nearest 10.\" Point to the picture. Read the answer line: \"3,462 → blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G3-rung-B-3.png",
-       "step": "g3-round-to-the-nearest-10-100-or-1000",
-       "step_title": "Round to the nearest 10, 100 or 1,000",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G3_Round_to_nearest_10_100_or_1000",
-        "title": "Round to the nearest 10, 100 or 1,000",
-        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
-        "problem": "You Do 1"
        }
       }
      ]
@@ -1319,65 +1421,64 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Find 1,276 − 100. Circle the place that changes.",
-       "form_prompt": "Find 1,276 − 100. Circle the place that changes. 1,276 − 100 = ___ thousands hundreds tens ones",
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown?",
        "form": "as on paper",
-       "help": "Say: \"Find 1,276 − 100. Circle the place that changes.\" Read the answer line: \"1,276 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "1,176",
+       "answer": "24,153",
        "accept": [
-        "1,176",
-        "1176"
+        "24,153",
+        "24153"
        ],
-       "paper_answer": "1,176; the hundreds",
-       "read_aloud": "Say: \"Find 1,276 − 100. Circle the place that changes.\" Read the answer line: \"1,276 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "24,153",
+       "read_aloud": "Say: \"What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G4-rung-B-1.png",
-       "step": "g4-numbers-to-10000",
-       "step_title": "Numbers to 10,000",
+       "step": "g4-numbers-to-100000",
+       "step_title": "Numbers to 100,000",
        "role": "critical step",
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G4_Numbers_to_10000",
-        "title": "Numbers to 10,000",
-        "url": "/lessons/g4-numbers-to-10000/",
-        "problem": "Exit ticket 2"
+        "id": "G4_Numbers_to_100000",
+        "title": "Numbers to 100,000",
+        "url": "/lessons/g4-numbers-to-100000/",
+        "problem": "You Do 1"
        }
       },
       {
        "id": "STRAND_counting-place-value_G4-rung-B-2",
        "n": 17,
        "ccss": [
-        "4.NBT.A.1"
+        "4.NBT.A.2"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1,000 less than 30,417 is (a) ___ . (b) ___ is 10 less than 30,417. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Complete.\" Read the answer line: \"1,000 less than 30,417 is blank . blank is 10 less than 30,417.\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Write the number in standard form.",
+       "form_prompt": "Write the number in standard form. 60,000 + 800 + 8 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Write the number in standard form.\" Read the answer line: \"60,000 + 800 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "29,417; 30,407",
+       "answer": "60,808",
        "accept": [
-        "29,417; 30,407",
-        "29417; 30407",
-        "29,417, 30,407"
+        "60,808",
+        "60808"
        ],
-       "paper_answer": "30,407",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1,000 less than 30,417 is blank . blank is 10 less than 30,417.\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "60,808",
+       "read_aloud": "Say: \"Write the number in standard form.\" Read the answer line: \"60,000 + 800 + 8 = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G4-rung-B-2.png",
-       "step": "g4-10-100-1000-10000-100000-more-or-less",
-       "step_title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+       "step": "g4-partition-numbers-to-1000000",
+       "step_title": "Partition numbers to 1,000,000",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G4_10_100_1000_10000_100000_more_or_less",
-        "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
-        "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
-        "problem": "Exit ticket 1"
+        "id": "G4_Partition_numbers_to_1000000",
+        "title": "Partition numbers to 1,000,000",
+        "url": "/lessons/g4-partition-numbers-to-1000000/",
+        "problem": "Exit ticket 2"
        }
       },
       {
@@ -1423,7 +1524,7 @@
        "id": "STRAND_counting-place-value_G5-rung-B-1",
        "n": 19,
        "ccss": [
-        "5.NBT.A.1"
+        "4.NBT.A.2"
        ],
        "prompt": "Write the number with commas.",
        "form_prompt": "Write the number with commas. 1360345 = ___",
@@ -1458,21 +1559,22 @@
        "ccss": [
         "5.NBT.A.1"
        ],
-       "prompt": "Write 3,704,215 in expanded form.",
-       "form_prompt": "Write 3,704,215 in expanded form.",
-       "form": "as on paper",
-       "help": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million.",
+       "form_prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million. Digits: (a) ___ Half a million: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "answer": "2,083,012; 500,000",
        "accept": [
-        "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
-        "3000000 + 700000 + 4000 + 200 + 10 + 5"
+        "2,083,012; 500,000",
+        "2083012; 500000",
+        "2,083,012, 500,000"
        ],
-       "paper_answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
-       "read_aloud": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "paper_answer": "500,000",
+       "read_aloud": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G5-rung-B-2.png",
        "step": "g5-read-and-write-numbers-to-10000000",
        "step_title": "Read and write numbers to 10,000,000",
@@ -1482,7 +1584,7 @@
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "problem": "You Do 5"
+        "problem": "Exit ticket 1"
        }
       },
       {

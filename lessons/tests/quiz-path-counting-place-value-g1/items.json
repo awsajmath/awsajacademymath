@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
      "paper": "quiz-path-counting-place-value-g1/w01.pdf",
      "key": "quiz-path-counting-place-value-g1/w01-key.pdf",
@@ -58,13 +60,13 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W01 1",
+        "where": "quiz-path-counting-place-value-g1 W01 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g1 W01 2",
+        "where": "quiz-path-counting-place-value-g1 W01 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -82,7 +84,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -93,23 +95,22 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Count. Use the full ten frame first.",
-       "form_prompt": "Count. Use the full ten frame first. 10 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Subtract. Write the answer in the column.",
+       "form_prompt": "Subtract. Write the answer in the column.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1; 11",
+       "answer": "10",
        "accept": [
-        "1; 11",
-        "1, 11"
+        "10"
        ],
-       "paper_answer": "10 + 1 = 11",
-       "answer_full": "10 + 1 = 11",
+       "paper_answer": "10",
+       "answer_full": "10 (take away the 5 ones: 1 ten is left)",
        "points": 1,
-       "help": "Count. Use the full ten frame first. What numbers are missing in the number sentence?",
-       "read_aloud": "Count. Use the full ten frame first. What numbers are missing in the number sentence?",
+       "help": "Subtract. Write the answer in the column.",
+       "read_aloud": "Subtract. Write the answer in the column.",
        "model_boxes": false,
-       "answer_line": "10 + ___ = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -123,12 +124,15 @@
         "url": "/lessons/g1-numbers-to-20/",
         "slug": "g1-numbers-to-20",
         "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": "nc"
+        "problem": "You Do 5",
+        "helper": "colsum"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "6": "5",
+        "16": "15"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -142,20 +146,20 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Complete the number track.",
-       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Subtract. Write the answer in the column.",
+       "form_prompt": "Subtract. Write the answer in the column.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "10",
        "accept": [
-        "1"
+        "10"
        ],
-       "paper_answer": "9, 12, 13, 15",
-       "answer_full": "9, 12, 13, 15",
+       "paper_answer": "10",
+       "answer_full": "10 (take away the 7 ones: 1 ten is left)",
        "points": 1,
-       "help": "Complete the number track.",
-       "read_aloud": "Complete the number track.",
+       "help": "Subtract. Write the answer in the column.",
+       "read_aloud": "Subtract. Write the answer in the column.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -171,12 +175,15 @@
         "url": "/lessons/g1-numbers-to-20/",
         "slug": "g1-numbers-to-20",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "trk"
+        "problem": "You Do 5",
+        "helper": "colsum"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "6": "7",
+        "16": "17"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -191,22 +198,23 @@
         "1.NBT.A.1",
         "1.NBT.B.2"
        ],
-       "prompt": "Count the cubes. Write how many.",
-       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Count the straws.",
+       "form_prompt": "Count the straws. (a) ___ groups of 10 and (b) ___ more The number is (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "15",
+       "answer": "5; 4; 54",
        "accept": [
-        "15"
+        "5; 4; 54",
+        "5, 4, 54"
        ],
-       "paper_answer": "15",
-       "answer_full": "15",
+       "paper_answer": "54",
+       "answer_full": "5 groups of 10 and 4 more. 54.",
        "points": 1,
-       "help": "Count the cubes. Write how many. How many cubes?",
-       "read_aloud": "Count the cubes. Write how many. How many cubes?",
+       "help": "Count the straws. What is the number?",
+       "read_aloud": "Count the straws. What is the number?",
        "model_boxes": false,
-       "answer_line": "There are ___ cubes.",
+       "answer_line": "___ groups of 10 and ___ more The number is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -220,14 +228,12 @@
         "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
         "slug": "g1-count-objects-to-100-by-making-10s",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "cube_rows"
+        "problem": "Exit ticket 1",
+        "helper": "straws"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "35": "15"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -242,22 +248,23 @@
         "1.NBT.A.1",
         "1.NBT.B.2"
        ],
-       "prompt": "Count the cubes. Write how many.",
-       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Count the straws.",
+       "form_prompt": "Count the straws. (a) ___ groups of 10 (b) ___ in all Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "65",
+       "answer": "2; 27",
        "accept": [
-        "65"
+        "2; 27",
+        "2, 27"
        ],
-       "paper_answer": "65",
-       "answer_full": "65",
+       "paper_answer": "27",
+       "answer_full": "2 groups of 10 and 7 more. 27.",
        "points": 1,
-       "help": "Count the cubes. Write how many. How many cubes?",
-       "read_aloud": "Count the cubes. Write how many. How many cubes?",
+       "help": "Count the straws. How many in all?",
+       "read_aloud": "Count the straws. How many in all?",
        "model_boxes": false,
-       "answer_line": "There are ___ cubes.",
+       "answer_line": "___ groups of 10 ___ in all",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -271,14 +278,12 @@
         "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
         "slug": "g1-count-objects-to-100-by-making-10s",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "cube_rows"
+        "problem": "You Do 1",
+        "helper": "straws"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "35": "65"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -292,22 +297,22 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Tiny says the number is 14. Is Tiny right? What is the number?",
-       "form_prompt": "Tiny says the number is 14. Is Tiny right? What is the number? Yes No The number is ___ .",
+       "prompt": "Count the straws.",
+       "form_prompt": "Count the straws. The number is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "94",
        "accept": [
-        "6"
+        "94"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 86 (8 tens and 6 ones)",
+       "paper_answer": "9 tens 4 ones",
+       "answer_full": "9 tens 4 ones · 94",
        "points": 1,
-       "help": "Tiny says the number is 14. Is Tiny right? What is the number?",
-       "read_aloud": "Tiny says the number is 14. Is Tiny right? What is the number?",
+       "help": "Count the straws. What is the number?",
+       "read_aloud": "Count the straws. What is the number?",
        "model_boxes": false,
-       "answer_line": "Yes No The number is ___ .",
+       "answer_line": "The number is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -321,8 +326,8 @@
         "url": "/lessons/g1-recognise-tens-and-ones/",
         "slug": "g1-recognise-tens-and-ones",
         "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": "B10"
+        "problem": "You Do 6",
+        "helper": "bundles"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -340,37 +345,34 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Count the straws.",
-       "form_prompt": "Count the straws. The number is ___ .",
-       "form": "as on paper",
+       "prompt": "Draw tens and ones to show 42.",
+       "form_prompt": "Draw tens and ones to show 42. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "60",
+       "answer": "1",
        "accept": [
-        "60"
+        "1"
        ],
-       "paper_answer": "6 tens 0 ones",
-       "answer_full": "6 tens 0 ones · 60",
+       "paper_answer": "4 rods and 2 cubes",
+       "answer_full": "4 rods and 2 cubes",
        "points": 1,
-       "help": "Count the straws. What is the number?",
-       "read_aloud": "Count the straws. What is the number?",
+       "help": "Draw tens and ones to show 42.",
+       "read_aloud": "Draw tens and ones to show 42.",
        "model_boxes": false,
-       "answer_line": "The number is ___ .",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w01.html",
-        "cell": "youdo-5"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G1_Recognise_tens_and_ones",
         "title": "Recognize tens and ones",
         "url": "/lessons/g1-recognise-tens-and-ones/",
         "slug": "g1-recognise-tens-and-ones",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "bundles"
+        "problem": "You Do 7",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -385,6 +387,8 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
      "paper": "quiz-path-counting-place-value-g1/w02.pdf",
      "key": "quiz-path-counting-place-value-g1/w02-key.pdf",
@@ -414,7 +418,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -425,6 +429,18 @@
        {
         "level": "WARN",
         "where": "quiz-path-counting-place-value-g1 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W02 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -442,7 +458,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -551,22 +567,22 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Tiny says the whole is 59. Is Tiny right? Circle.",
-       "form_prompt": "Tiny says the whole is 59. Is Tiny right? Circle. Yes No The whole is ___ .",
-       "form": "as on paper",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "63",
+       "answer": "30",
        "accept": [
-        "63"
+        "30"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 60 + 3 = 63",
+       "paper_answer": "30",
+       "answer_full": "30 · 4",
        "points": 1,
-       "help": "Tiny says the whole is 59. Is Tiny right? Circle. What is the whole?",
-       "read_aloud": "Tiny says the whole is 59. Is Tiny right? Circle. What is the whole?",
+       "help": "Complete the part-whole model.",
+       "read_aloud": "Complete the part-whole model.",
        "model_boxes": false,
-       "answer_line": "Yes No The whole is ___ .",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -580,16 +596,12 @@
         "url": "/lessons/g1-partition-numbers-to-100/",
         "slug": "g1-partition-numbers-to-100",
         "week": "Week 2",
-        "problem": "You Do 8",
-        "helper": "PW"
+        "problem": "You Do 1",
+        "helper": "BPW"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "39": "59",
-        "90": "60",
-        "93": "63"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -603,22 +615,23 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Tiny says the whole is 69. Is Tiny right? Circle.",
-       "form_prompt": "Tiny says the whole is 69. Is Tiny right? Circle. Yes No The whole is ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Count the base 10.",
+       "form_prompt": "Count the base 10. There are (a) ___ tens and (b) ___ ones. The number is (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "83",
+       "answer": "5; 2; 52",
        "accept": [
-        "83"
+        "5; 2; 52",
+        "5, 2, 52"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 80 + 3 = 83",
+       "paper_answer": "52",
+       "answer_full": "5 tens and 2 ones · 52",
        "points": 1,
-       "help": "Tiny says the whole is 69. Is Tiny right? Circle. What is the whole?",
-       "read_aloud": "Tiny says the whole is 69. Is Tiny right? Circle. What is the whole?",
+       "help": "Count the base 10. What is the number?",
+       "read_aloud": "Count the base 10. What is the number?",
        "model_boxes": false,
-       "answer_line": "Yes No The whole is ___ .",
+       "answer_line": "There are ___ tens and ___ ones. The number is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -632,16 +645,12 @@
         "url": "/lessons/g1-partition-numbers-to-100/",
         "slug": "g1-partition-numbers-to-100",
         "week": "Week 2",
-        "problem": "You Do 8",
-        "helper": "PW"
+        "problem": "You Do 4",
+        "helper": "base10"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "39": "69",
-        "90": "80",
-        "93": "83"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -748,6 +757,8 @@
     "w03": {
      "name": "Week 3 quiz",
      "week": 3,
+     "unit_week": 3,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
      "paper": "quiz-path-counting-place-value-g1/w03.pdf",
      "key": "quiz-path-counting-place-value-g1/w03-key.pdf",
@@ -793,7 +804,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1036,8 +1047,8 @@
        "paper_answer": "40",
        "answer_full": "56 < 65 · 71 > 70 · 40 = 40",
        "points": 1,
-       "help": "Write <, > or =. What number is missing in 56 box 65? What number is missing in 71 box 70?",
-       "read_aloud": "Write <, > or =. What number is missing in 56 box 65? What number is missing in 71 box 70?",
+       "help": "Write <, > or =. Which sign goes between 56 and 65: greater than, less than or equal to? Which sign goes between 71 and 70: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 56 and 65: greater than, less than or equal to? Which sign goes between 71 and 70: greater than, less than or equal to?",
        "model_boxes": false,
        "answer_line": "56 ___ 65 71 ___ 70 40 ___ 40",
        "scoring": "auto",
@@ -1070,19 +1081,20 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Write <, > or =. 19 (a) ___ 90 8 tens (b) ___ 9 ones 30 ones (c) ___ 3 tens Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "19; 80; 30",
        "accept": [
-        "1"
+        "19; 80; 30",
+        "19, 80, 30"
        ],
        "paper_answer": "30",
        "answer_full": "19 < 90 · 80 > 9 · 30 = 30",
        "points": 1,
-       "help": "Write <, > or =. What number is missing in 19 box 90?",
-       "read_aloud": "Write <, > or =. What number is missing in 19 box 90?",
+       "help": "Write <, > or =. Which sign goes between 19 and 90: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 19 and 90: greater than, less than or equal to?",
        "model_boxes": false,
        "answer_line": "19 ___ 90 8 tens ___ 9 ones 30 ones ___ 3 tens",
        "scoring": "auto",
@@ -1111,6 +1123,8 @@
     "w04": {
      "name": "Week 4 quiz",
      "week": 4,
+     "unit_week": 4,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
      "paper": "quiz-path-counting-place-value-g1/w04.pdf",
      "key": "quiz-path-counting-place-value-g1/w04-key.pdf",
@@ -1140,7 +1154,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -1153,6 +1167,12 @@
         "where": "quiz-path-counting-place-value-g1 W04 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g1 W04 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1180,7 +1200,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 2
      },
      "items": [
       {
@@ -1191,37 +1211,35 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count on from 96.",
-       "form_prompt": "Count on from 96.",
-       "form": "as on paper",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. one hundred twelve: (a) ___ one hundred twenty: (b) ___ one hundred five: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "98, 99, 100, 101",
+       "answer": "112; 120; 105",
        "accept": [
-        "98, 99, 100, 101"
+        "112; 120; 105",
+        "112, 120, 105"
        ],
-       "paper_answer": "98, 99, 100, 101",
-       "answer_full": "98, 99, 100, 101",
+       "paper_answer": "105",
+       "answer_full": "112 · 120 · 105",
        "points": 1,
-       "help": "Count on from 96.",
-       "read_aloud": "Count on from 96.",
+       "help": "Write the number.",
+       "read_aloud": "Write the number.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "one hundred twelve: ___ one hundred twenty: ___ one hundred five: ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g1/w04.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G1_Count_on_to_120",
         "title": "Count on to 120",
         "url": "/lessons/g1-count-on-to-120/",
         "slug": "g1-count-on-to-120",
         "week": "Week 4",
-        "problem": "Exit ticket 1",
-        "helper": "trk"
+        "problem": "You Do 4",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1239,22 +1257,23 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count the straws. Write the number.",
-       "form_prompt": "Count the straws. Write the number. The number is ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Count on from 96.",
+       "form_prompt": "Count on from 96. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "113",
+       "answer": "98; 99; 100; 101",
        "accept": [
-        "113"
+        "98; 99; 100; 101",
+        "98, 99, 100, 101"
        ],
-       "paper_answer": "113",
-       "answer_full": "113",
+       "paper_answer": "98, 99, 100, 101",
+       "answer_full": "98, 99, 100, 101",
        "points": 1,
-       "help": "Count the straws. Write the number. What is the number?",
-       "read_aloud": "Count the straws. Write the number. What is the number?",
+       "help": "Count on from 96.",
+       "read_aloud": "Count on from 96.",
        "model_boxes": false,
-       "answer_line": "The number is ___ .",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1268,11 +1287,11 @@
         "url": "/lessons/g1-count-on-to-120/",
         "slug": "g1-count-on-to-120",
         "week": "Week 4",
-        "problem": "Exit ticket 2",
-        "helper": "bundles"
+        "problem": "Exit ticket 1",
+        "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1338,11 +1357,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18 (D).; 55",
+       "answer": "18; 55",
        "accept": [
-        "18 (D).; 55",
-        "18 (D)., 55",
-        "18 (d).; 55"
+        "18; 55",
+        "18, 55"
        ],
        "paper_answer": "23, 45, 55, 18",
        "answer_full": "23, 45, 55, 18. Smallest: 18 (D). Greatest: 55 (C).",
@@ -1383,20 +1401,21 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count in 2s. Fill in the missing numbers.",
-       "form_prompt": "Count in 2s. Fill in the missing numbers.",
-       "form": "as on paper",
+       "prompt": "Count the counters in 2s.",
+       "form_prompt": "Count the counters in 2s. Type the 5 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4, 6, 10",
+       "answer": "6; 8; 10; 12; 14",
        "accept": [
-        "4, 6, 10"
+        "6; 8; 10; 12; 14",
+        "6, 8, 10, 12, 14"
        ],
-       "paper_answer": "4, 6, 10",
-       "answer_full": "4, 6, 10",
+       "paper_answer": "6, 8, 10, 12, 14",
+       "answer_full": "6, 8, 10, 12, 14",
        "points": 1,
-       "help": "Count in 2s. Fill in the missing numbers.",
-       "read_aloud": "Count in 2s. Fill in the missing numbers.",
+       "help": "Count the counters in 2s.",
+       "read_aloud": "Count the counters in 2s.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1412,8 +1431,8 @@
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
         "slug": "g1-count-in-2s-5s-and-10s",
         "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "groups"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1431,20 +1450,21 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers.",
-       "form": "as on paper",
+       "prompt": "Count in 2s. Fill in the missing numbers.",
+       "form_prompt": "Count in 2s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30, 35, 45",
+       "answer": "4; 6; 10",
        "accept": [
-        "30, 35, 45"
+        "4; 6; 10",
+        "4, 6, 10"
        ],
-       "paper_answer": "30, 35, 45",
-       "answer_full": "30, 35, 45",
+       "paper_answer": "4, 6, 10",
+       "answer_full": "4, 6, 10",
        "points": 1,
-       "help": "Count in 5s. Fill in the missing numbers.",
-       "read_aloud": "Count in 5s. Fill in the missing numbers.",
+       "help": "Count in 2s. Fill in the missing numbers.",
+       "read_aloud": "Count in 2s. Fill in the missing numbers.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1460,7 +1480,7 @@
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
         "slug": "g1-count-in-2s-5s-and-10s",
         "week": "Week 4",
-        "problem": "You Do 5",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",

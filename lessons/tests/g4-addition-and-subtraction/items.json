@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W10",
+   "test_week": "W05",
    "lessons": [
     {
      "id": "G4_Mental_strategies",
@@ -94,15 +94,6 @@
       "4.NBT.B.4"
      ],
      "tested": true
-    },
-    {
-     "id": "G4_Find_missing_numbers",
-     "title": "Find missing numbers",
-     "week": "W10",
-     "codes": [
-      "4.OA.A.3"
-     ],
-     "tested": true
     }
    ],
    "gate": {
@@ -159,7 +150,7 @@
      "paper": "g4-addition-and-subtraction/standard-pre.pdf",
      "key": "g4-addition-and-subtraction/standard-pre-key.pdf",
      "pages": 5,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G4_NBT_2-standard-pre-1",
@@ -450,60 +441,17 @@
         "1380": "1370",
         "4560": "5560"
        }
-      },
-      {
-       "id": "G4_NBT_2-standard-pre-8",
-       "n": 8,
-       "ccss": [
-        "4.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.A.3",
-       "prompt": "85 − 49 = 86 − □",
-       "form_prompt": "85 − 49 = 86 − □ The missing number is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "50",
-       "accept": [
-        "50"
-       ],
-       "paper_answer": "50",
-       "answer_full": "50",
-       "points": 1,
-       "help": "Say: \"85 − 49 = 86 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"85 − 49 = 86 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The missing number is ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-8.png",
-       "source_lesson": {
-        "id": "G4_Find_missing_numbers",
-        "title": "Find missing numbers",
-        "url": "/lessons/g4-find-missing-numbers/",
-        "week": "W10",
-        "problem": "You Do 3",
-        "helper": "SUB"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "39": "49",
-        "75": "85",
-        "40": "50",
-        "76": "86"
-       }
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 13"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g4-addition-and-subtraction/standard-post.pdf",
      "key": "g4-addition-and-subtraction/standard-post-key.pdf",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G4_NBT_2-standard-post-1",
@@ -794,49 +742,6 @@
         "1380": "2380",
         "4560": "5560"
        }
-      },
-      {
-       "id": "G4_NBT_2-standard-post-8",
-       "n": 8,
-       "ccss": [
-        "4.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.A.3",
-       "prompt": "95 − 49 = 96 − □",
-       "form_prompt": "95 − 49 = 96 − □ The missing number is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "50",
-       "accept": [
-        "50"
-       ],
-       "paper_answer": "50",
-       "answer_full": "50",
-       "points": 1,
-       "help": "Say: \"95 − 49 = 96 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"95 − 49 = 96 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The missing number is ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-8.png",
-       "source_lesson": {
-        "id": "G4_Find_missing_numbers",
-        "title": "Find missing numbers",
-        "url": "/lessons/g4-find-missing-numbers/",
-        "week": "W10",
-        "problem": "You Do 3",
-        "helper": "SUB"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "39": "49",
-        "75": "95",
-        "40": "50",
-        "76": "96"
-       }
       }
      ]
     }
@@ -845,7 +750,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W10",
+   "test_week": "W05",
    "lessons": [
     {
      "id": "G4_Mental_strategies",
@@ -1261,8 +1166,8 @@
        }
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 16"
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 13"
     },
     "post": {
      "name": "Post-assessment",
@@ -1568,7 +1473,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W10",
+   "test_week": "W05",
    "lessons": [
     {
      "id": "G4_Mental_strategies",
@@ -1880,8 +1785,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 14"
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
      "name": "Post-assessment",
@@ -2165,55 +2070,23 @@
       "title": "Estimate answers"
      }
     }
-   },
-   {
-    "n": 3,
-    "key_lesson": "G4_Find_missing_numbers",
-    "key_title": "Find missing numbers",
-    "key_slug": "g4-find-missing-numbers",
-    "ccss": [
-     "4.OA.A.3"
-    ],
-    "rungs": {
-     "G1": {
-      "slug": "g1-missing-number-problems",
-      "lesson": "G1_Missing_number_problems",
-      "title": "Missing number problems"
-     },
-     "G2": {
-      "slug": "g2-inverse-operations",
-      "lesson": "G2_Inverse_operations",
-      "title": "Inverse operations"
-     },
-     "G3": {
-      "slug": "g3-efficient-subtraction",
-      "lesson": "G3_Efficient_subtraction",
-      "title": "Efficient subtraction"
-     }
-    }
    }
   ],
   "gate": {
    "fail": 0,
-   "warn": 3,
+   "warn": 2,
    "findings": [
     {
      "level": "WARN",
      "where": "G4.NBT.2 Part 1 3",
      "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G1_Missing_number_problems as the lesson has it"
+     "msg": "no number to change: You Do 2 of G2_Apply_number_bonds_within_10 as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "G4.NBT.2 Part 1 5",
+     "where": "G4.NBT.2 Part 1 4",
      "rule": "numbers",
      "msg": "no number to change: You Do 1 of G2_Estimate_answers as the lesson has it"
-    },
-    {
-     "level": "WARN",
-     "where": "G4.NBT.2 Part 1 9",
-     "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G3_Efficient_subtraction as the lesson has it"
     }
    ]
   },
@@ -2222,11 +2095,10 @@
     "id": "G4_NBT_2-part1-G1-1",
     "n": 1,
     "ccss": [
-     "1.OA.B.4",
      "1.NBT.C.4"
     ],
     "review": false,
-    "ccss_label": "1.OA.B.4 · 1.NBT.C.4",
+    "ccss_label": "1.NBT.C.4",
     "prompt": "Which fact is related to 3 + 6 = 9? Circle it.",
     "form_prompt": "Which fact is related to 3 + 6 = 9? Circle it.",
     "form": "as on paper",
@@ -2318,70 +2190,29 @@
     "rung": "g1-estimate-numbers-on-a-number-line"
    },
    {
-    "id": "G4_NBT_2-part1-G1-3",
+    "id": "G4_NBT_2-part1-G2-1",
     "n": 3,
     "ccss": [
-     "1.OA.D.8"
+     "2.NBT.B.7"
     ],
     "review": false,
-    "ccss_label": "1.OA.D.8",
-    "prompt": "Find the missing number. Make both sides the same.",
-    "form_prompt": "Find the missing number. Make both sides the same. 10 + 4 = 12 + ___",
+    "ccss_label": "2.NBT.B.7",
+    "prompt": "Count the hundreds. Find 200 + 500.",
+    "form_prompt": "Count the hundreds. Find 200 + 500.",
     "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "2",
+    "answer": "700",
     "accept": [
-     "2"
+     "700"
     ],
-    "paper_answer": "2",
-    "answer_full": "2",
+    "paper_answer": "700",
+    "answer_full": "700 (2 hundreds + 5 hundreds = 7 hundreds)",
     "points": 1,
-    "help": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Count the hundreds. Find 200 + 500.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the hundreds. Find 200 + 500.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "10 + 4 = 12 + ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-part1-G1-3.png",
-    "source_lesson": {
-     "id": "G1_Missing_number_problems",
-     "title": "Missing number problems",
-     "url": "/lessons/g1-missing-number-problems/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "frames"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G1",
-    "skill": 3,
-    "rung": "g1-missing-number-problems"
-   },
-   {
-    "id": "G4_NBT_2-part1-G2-1",
-    "n": 4,
-    "ccss": [
-     "2.OA.B.2"
-    ],
-    "review": false,
-    "ccss_label": "2.OA.B.2",
-    "prompt": "Count the tens. Complete.",
-    "form_prompt": "Count the tens. Complete. 50 + 40 = ___",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "90",
-    "accept": [
-     "90"
-    ],
-    "paper_answer": "90",
-    "answer_full": "90 (5 tens + 4 tens = 9 tens)",
-    "points": 1,
-    "help": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"50 + 40 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"50 + 40 = blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "50 + 40 = ___",
+    "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-part1-G2-1.png",
@@ -2390,25 +2221,18 @@
      "title": "Apply number bonds within 10",
      "url": "/lessons/g2-apply-number-bonds-within-10/",
      "week": "W00",
-     "problem": "You Do 1",
+     "problem": "You Do 2",
      "helper": "join"
     },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "3": "4",
-     "4": "5",
-     "30": "40",
-     "40": "50",
-     "7": "9",
-     "70": "90"
-    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
     "grade": "G2",
     "skill": 1,
     "rung": "g2-apply-number-bonds-within-10"
    },
    {
     "id": "G4_NBT_2-part1-G2-2",
-    "n": 5,
+    "n": 4,
     "ccss": [
      "2.NBT.B.7"
     ],
@@ -2448,53 +2272,8 @@
     "rung": "g2-estimate-answers"
    },
    {
-    "id": "G4_NBT_2-part1-G2-3",
-    "n": 6,
-    "ccss": [
-     "2.NBT.B.7"
-    ],
-    "review": false,
-    "ccss_label": "2.NBT.B.7",
-    "prompt": "Write the fact family.",
-    "form_prompt": "Write the fact family.",
-    "form": "as on paper",
-    "kind": "text",
-    "choices": [],
-    "answer": "8 + 6 = 14",
-    "accept": [
-     "8 + 6 = 14"
-    ],
-    "paper_answer": "8 + 6 = 14",
-    "answer_full": "8 + 6 = 14 · 6 + 8 = 14 · 14 − 8 = 6 · 14 − 6 = 8",
-    "points": 1,
-    "help": "Say: \"Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": null,
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-part1-G2-3.png",
-    "source_lesson": {
-     "id": "G2_Inverse_operations",
-     "title": "Inverse operations",
-     "url": "/lessons/g2-inverse-operations/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "WR"
-    },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "8": "6",
-     "9": "8",
-     "17": "14"
-    },
-    "grade": "G2",
-    "skill": 3,
-    "rung": "g2-inverse-operations"
-   },
-   {
     "id": "G4_NBT_2-part1-G3-1",
-    "n": 7,
+    "n": 5,
     "ccss": [
      "3.NBT.A.2",
      "3.OA.D.8"
@@ -2539,7 +2318,7 @@
    },
    {
     "id": "G4_NBT_2-part1-G3-2",
-    "n": 8,
+    "n": 6,
     "ccss": [
      "3.NBT.A.1",
      "3.NBT.A.2"
@@ -2585,47 +2364,6 @@
     "grade": "G3",
     "skill": 2,
     "rung": "g3-estimate-answers"
-   },
-   {
-    "id": "G4_NBT_2-part1-G3-3",
-    "n": 9,
-    "ccss": [
-     "3.NBT.A.2"
-    ],
-    "review": false,
-    "ccss_label": "3.NBT.A.2",
-    "prompt": "Count on from 897. Find 902 − 897.",
-    "form_prompt": "Count on from 897. Find 902 − 897. 902 − 897 = ___",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "5",
-    "accept": [
-     "5"
-    ],
-    "paper_answer": "+3, +2: 5",
-    "answer_full": "+3, +2: 5",
-    "points": 1,
-    "help": "Say: \"Count on from 897. Find 902 − 897.\" Point to the picture. Read the answer line: \"902 − 897 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Count on from 897. Find 902 − 897.\" Point to the picture. Read the answer line: \"902 − 897 = blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "902 − 897 = ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-part1-G3-3.png",
-    "source_lesson": {
-     "id": "G3_Efficient_subtraction",
-     "title": "Efficient subtraction",
-     "url": "/lessons/g3-efficient-subtraction/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "nline"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G3",
-    "skill": 3,
-    "rung": "g3-efficient-subtraction"
    }
   ]
  }

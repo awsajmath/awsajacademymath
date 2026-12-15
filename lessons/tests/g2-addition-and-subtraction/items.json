@@ -102,7 +102,7 @@
      "codes": [
       "2.NBT.B.7"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Make_connections",
@@ -121,7 +121,7 @@
      "codes": [
       "2.NBT.B.7"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Subtract_two_numbers_no_exchange",
@@ -193,7 +193,7 @@
      "codes": [
       "2.NBT.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Inverse_operations",
@@ -223,20 +223,11 @@
       "2.NBT.B.6"
      ],
      "tested": true
-    },
-    {
-     "id": "G2_Apply_number_bonds_within_10",
-     "title": "Apply number bonds within 10",
-     "week": "W09",
-     "codes": [
-      "2.OA.B.2"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 17,
     "findings": [
      {
       "level": "WARN",
@@ -246,7 +237,7 @@
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.2 Standard pre 7",
+      "where": "G2.NBT.2 Standard pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
      },
@@ -258,7 +249,7 @@
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.2 Standard post 7",
+      "where": "G2.NBT.2 Standard post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
      },
@@ -296,7 +287,7 @@
       "level": "WARN",
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract 10s across a 100\" (G2_Subtract_10s_across_a_100, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two numbers (no exchange)\" (G2_Add_two_numbers_no_exchange, W06) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -333,12 +324,6 @@
       "where": "G2.NBT.2 Standard",
       "rule": "sampled",
       "msg": "\"Subtract a 2-digit number from a 3-digit number\" (G2_Subtract_2digit_from_3digit, W08) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.NBT.2 Standard",
-      "rule": "sampled",
-      "msg": "\"Complements to 100\" (G2_Complements_to_100, W08) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -442,6 +427,50 @@
        "id": "G2_NBT_2-standard-pre-3",
        "n": 3,
        "ccss": [
+        "2.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
+       "prompt": "Use the number line. Work out 715 − 40.",
+       "form_prompt": "Use the number line. Work out 715 − 40.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "−10 to 705",
+       "accept": [
+        "−10 to 705"
+       ],
+       "paper_answer": "−10 to 705",
+       "answer_full": "−10 to 705 · −30 to 675 · 675",
+       "points": 1,
+       "help": "Say: \"Use the number line. Work out 715 − 40.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line. Work out 715 − 40.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Subtract_10s_across_a_100",
+        "title": "Subtract 10s across a 100",
+        "url": "/lessons/g2-subtract-10s-across-a-100/",
+        "week": "W05",
+        "problem": "You Do 4",
+        "helper": "back"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "50": "40",
+        "615": "715",
+        "40": "30",
+        "565": "675",
+        "605": "705"
+       }
+      },
+      {
+       "id": "G2_NBT_2-standard-pre-4",
+       "n": 4,
+       "ccss": [
         "2.NBT.B.5",
         "2.NBT.B.9"
        ],
@@ -465,7 +494,7 @@
        "answer_line": "90 − 70 = ___ 90 − 20 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-3.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
@@ -479,48 +508,6 @@
         "30": "20",
         "40": "70",
         "70": "90"
-       }
-      },
-      {
-       "id": "G2_NBT_2-standard-pre-4",
-       "n": 4,
-       "ccss": [
-        "2.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.B.7",
-       "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "497",
-       "accept": [
-        "497"
-       ],
-       "paper_answer": "497",
-       "answer_full": "497",
-       "points": 1,
-       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-4.png",
-       "source_lesson": {
-        "id": "G2_Add_two_numbers_no_exchange",
-        "title": "Add two numbers (no exchange)",
-        "url": "/lessons/g2-add-two-numbers-no-exchange/",
-        "week": "W06",
-        "problem": "You Do 3",
-        "helper": "cm"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "205": "105",
-        "362": "392",
-        "567": "497"
        }
       },
       {
@@ -569,10 +556,51 @@
        "id": "G2_NBT_2-standard-pre-6",
        "n": 6,
        "ccss": [
-        "2.NBT.B.7"
+        "2.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.7",
+       "ccss_label": "2.NBT.B.5",
+       "prompt": "The whole is 100. One part is 31. Find the other part.",
+       "form_prompt": "The whole is 100. One part is 31. Find the other part. 31 + ___ = 100",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "69",
+       "accept": [
+        "69"
+       ],
+       "paper_answer": "69",
+       "answer_full": "69",
+       "points": 1,
+       "help": "Say: \"The whole is 100. One part is 31. Find the other part.\" Point to the picture. Read the answer line: \"31 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The whole is 100. One part is 31. Find the other part.\" Point to the picture. Read the answer line: \"31 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "31 + ___ = 100",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Complements_to_100",
+        "title": "Complements to 100",
+        "url": "/lessons/g2-complements-to-100/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "41": "31",
+        "59": "69"
+       }
+      },
+      {
+       "id": "G2_NBT_2-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.OA.B.2"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.B.2",
        "prompt": "Write the fact family.",
        "form_prompt": "Write the fact family.",
        "form": "as on paper",
@@ -591,7 +619,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
@@ -608,8 +636,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-standard-pre-7",
-       "n": 7,
+       "id": "G2_NBT_2-standard-pre-8",
+       "n": 8,
        "ccss": [
         "2.NBT.B.6"
        ],
@@ -634,7 +662,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -645,51 +673,6 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G2_NBT_2-standard-pre-8",
-       "n": 8,
-       "ccss": [
-        "2.OA.B.2"
-       ],
-       "review": false,
-       "ccss_label": "2.OA.B.2",
-       "prompt": "Count the tens. Complete.",
-       "form_prompt": "Count the tens. Complete. 50 + 40 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "90",
-       "accept": [
-        "90"
-       ],
-       "paper_answer": "90",
-       "answer_full": "90 (5 tens + 4 tens = 9 tens)",
-       "points": 1,
-       "help": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"50 + 40 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"50 + 40 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "50 + 40 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-8.png",
-       "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "join"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "4": "5",
-        "30": "40",
-        "40": "50",
-        "7": "9",
-        "70": "90"
-       }
       }
      ],
      "part1_items": 9,
@@ -788,6 +771,50 @@
        "id": "G2_NBT_2-standard-post-3",
        "n": 3,
        "ccss": [
+        "2.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
+       "prompt": "Use the number line. Work out 715 − 30.",
+       "form_prompt": "Use the number line. Work out 715 − 30.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "−10 to 705",
+       "accept": [
+        "−10 to 705"
+       ],
+       "paper_answer": "−10 to 705",
+       "answer_full": "−10 to 705 · −20 to 685 · 685",
+       "points": 1,
+       "help": "Say: \"Use the number line. Work out 715 − 30.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line. Work out 715 − 30.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-3.png",
+       "source_lesson": {
+        "id": "G2_Subtract_10s_across_a_100",
+        "title": "Subtract 10s across a 100",
+        "url": "/lessons/g2-subtract-10s-across-a-100/",
+        "week": "W05",
+        "problem": "You Do 4",
+        "helper": "back"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "50": "30",
+        "615": "715",
+        "40": "20",
+        "565": "685",
+        "605": "705"
+       }
+      },
+      {
+       "id": "G2_NBT_2-standard-post-4",
+       "n": 4,
+       "ccss": [
         "2.NBT.B.5",
         "2.NBT.B.9"
        ],
@@ -811,7 +838,7 @@
        "answer_line": "80 − 60 = ___ 80 − 20 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-3.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
@@ -825,48 +852,6 @@
         "30": "20",
         "40": "60",
         "70": "80"
-       }
-      },
-      {
-       "id": "G2_NBT_2-standard-post-4",
-       "n": 4,
-       "ccss": [
-        "2.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.B.7",
-       "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "367",
-       "accept": [
-        "367"
-       ],
-       "paper_answer": "367",
-       "answer_full": "367",
-       "points": 1,
-       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-4.png",
-       "source_lesson": {
-        "id": "G2_Add_two_numbers_no_exchange",
-        "title": "Add two numbers (no exchange)",
-        "url": "/lessons/g2-add-two-numbers-no-exchange/",
-        "week": "W06",
-        "problem": "You Do 3",
-        "helper": "cm"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "205": "105",
-        "362": "262",
-        "567": "367"
        }
       },
       {
@@ -915,10 +900,51 @@
        "id": "G2_NBT_2-standard-post-6",
        "n": 6,
        "ccss": [
-        "2.NBT.B.7"
+        "2.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.7",
+       "ccss_label": "2.NBT.B.5",
+       "prompt": "The whole is 100. One part is 11. Find the other part.",
+       "form_prompt": "The whole is 100. One part is 11. Find the other part. 11 + ___ = 100",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "89",
+       "accept": [
+        "89"
+       ],
+       "paper_answer": "89",
+       "answer_full": "89",
+       "points": 1,
+       "help": "Say: \"The whole is 100. One part is 11. Find the other part.\" Point to the picture. Read the answer line: \"11 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The whole is 100. One part is 11. Find the other part.\" Point to the picture. Read the answer line: \"11 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "11 + ___ = 100",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-6.png",
+       "source_lesson": {
+        "id": "G2_Complements_to_100",
+        "title": "Complements to 100",
+        "url": "/lessons/g2-complements-to-100/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "41": "11",
+        "59": "89"
+       }
+      },
+      {
+       "id": "G2_NBT_2-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "2.OA.B.2"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.B.2",
        "prompt": "Write the fact family.",
        "form_prompt": "Write the fact family.",
        "form": "as on paper",
@@ -937,7 +963,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
@@ -954,8 +980,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-standard-post-7",
-       "n": 7,
+       "id": "G2_NBT_2-standard-post-8",
+       "n": 8,
        "ccss": [
         "2.NBT.B.6"
        ],
@@ -979,7 +1005,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-8.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -990,51 +1016,6 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G2_NBT_2-standard-post-8",
-       "n": 8,
-       "ccss": [
-        "2.OA.B.2"
-       ],
-       "review": false,
-       "ccss_label": "2.OA.B.2",
-       "prompt": "Count the tens. Complete.",
-       "form_prompt": "Count the tens. Complete. 60 + 20 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "80",
-       "accept": [
-        "80"
-       ],
-       "paper_answer": "80",
-       "answer_full": "80 (6 tens + 2 tens = 8 tens)",
-       "points": 1,
-       "help": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"60 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"60 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "60 + 20 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-8.png",
-       "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "join"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "6",
-        "30": "20",
-        "40": "60",
-        "7": "8",
-        "70": "80"
-       }
       }
      ]
     }
@@ -1137,7 +1118,7 @@
      "codes": [
       "2.NBT.B.7"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Subtract_two_numbers_across_a_10",
@@ -1146,7 +1127,7 @@
      "codes": [
       "2.NBT.B.7"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Add_2digit_and_3digit_numbers",
@@ -1173,7 +1154,7 @@
      "codes": [
       "2.NBT.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Inverse_operations",
@@ -1203,20 +1184,11 @@
       "2.NBT.B.6"
      ],
      "tested": true
-    },
-    {
-     "id": "G2_Apply_number_bonds_within_10",
-     "title": "Apply number bonds within 10",
-     "week": "W09",
-     "codes": [
-      "2.OA.B.2"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 13,
     "findings": [
      {
       "level": "WARN",
@@ -1226,7 +1198,7 @@
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.2 Priority pre 7",
+      "where": "G2.NBT.2 Priority pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
      },
@@ -1238,7 +1210,7 @@
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.2 Priority post 7",
+      "where": "G2.NBT.2 Priority post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
      },
@@ -1276,7 +1248,7 @@
       "level": "WARN",
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subtract two numbers (across a 10)\" (G2_Subtract_two_numbers_across_a_10, W07) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1289,12 +1261,6 @@
       "where": "G2.NBT.2 Priority",
       "rule": "sampled",
       "msg": "\"Subtract a 2-digit number from a 3-digit number\" (G2_Subtract_2digit_from_3digit, W08) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.NBT.2 Priority",
-      "rule": "sampled",
-      "msg": "\"Complements to 100\" (G2_Complements_to_100, W08) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1487,48 +1453,89 @@
        ],
        "review": false,
        "ccss_label": "2.NBT.B.7",
-       "prompt": "Ribbon A is 242 cm. Ribbon B is 119 cm. Find the difference.",
-       "form_prompt": "Ribbon A is 242 cm. Ribbon B is 119 cm. Find the difference. Difference: ___ cm",
+       "prompt": "Rice: 726 g. Dates: 139 g. Find the total mass.",
+       "form_prompt": "Rice: 726 g. Dates: 139 g. Find the total mass. Total: ___ g",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "123",
+       "answer": "865",
        "accept": [
-        "123"
+        "865"
        ],
-       "paper_answer": "123 cm",
-       "answer_full": "123 cm (242 − 119)",
+       "paper_answer": "865 g",
+       "answer_full": "865 g (726 + 139)",
        "points": 1,
-       "help": "Say: \"Ribbon A is 242 cm. Ribbon B is 119 cm. Find the difference.\" Point to the picture. Read the answer line: \"Difference: blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Ribbon A is 242 cm. Ribbon B is 119 cm. Find the difference.\" Point to the picture. Read the answer line: \"Difference: blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Rice: 726 g. Dates: 139 g. Find the total mass.\" Point to the picture. Read the answer line: \"Total: blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Rice: 726 g. Dates: 139 g. Find the total mass.\" Point to the picture. Read the answer line: \"Total: blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Difference: ___ cm",
+       "answer_line": "Total: ___ g",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-5.png",
        "source_lesson": {
-        "id": "G2_Subtract_two_numbers_across_a_10",
-        "title": "Subtract two numbers (across a 10)",
-        "url": "/lessons/g2-subtract-two-numbers-across-a-10/",
+        "id": "G2_Add_two_numbers_across_a_10",
+        "title": "Add two numbers (across a 10)",
+        "url": "/lessons/g2-add-two-numbers-across-a-10/",
         "week": "W07",
-        "problem": "You Do 6",
-        "helper": "cmp"
+        "problem": "You Do 2",
+        "helper": "bar_model"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "129": "119",
-        "262": "242",
-        "133": "123"
+        "239": "139",
+        "526": "726",
+        "765": "865"
        }
       },
       {
        "id": "G2_NBT_2-priority-pre-6",
        "n": 6,
        "ccss": [
-        "2.NBT.B.7"
+        "2.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.7",
+       "ccss_label": "2.NBT.B.5",
+       "prompt": "The whole is 100. One part is 31. Find the other part.",
+       "form_prompt": "The whole is 100. One part is 31. Find the other part. 31 + ___ = 100",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "69",
+       "accept": [
+        "69"
+       ],
+       "paper_answer": "69",
+       "answer_full": "69",
+       "points": 1,
+       "help": "Say: \"The whole is 100. One part is 31. Find the other part.\" Point to the picture. Read the answer line: \"31 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The whole is 100. One part is 31. Find the other part.\" Point to the picture. Read the answer line: \"31 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "31 + ___ = 100",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Complements_to_100",
+        "title": "Complements to 100",
+        "url": "/lessons/g2-complements-to-100/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "41": "31",
+        "59": "69"
+       }
+      },
+      {
+       "id": "G2_NBT_2-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.OA.B.2"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.B.2",
        "prompt": "Write the fact family.",
        "form_prompt": "Write the fact family.",
        "form": "as on paper",
@@ -1547,7 +1554,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
@@ -1564,8 +1571,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-priority-pre-7",
-       "n": 7,
+       "id": "G2_NBT_2-priority-pre-8",
+       "n": 8,
        "ccss": [
         "2.NBT.B.6"
        ],
@@ -1590,7 +1597,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -1601,51 +1608,6 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G2_NBT_2-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "2.OA.B.2"
-       ],
-       "review": false,
-       "ccss_label": "2.OA.B.2",
-       "prompt": "Count the tens. Complete.",
-       "form_prompt": "Count the tens. Complete. 50 + 40 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "90",
-       "accept": [
-        "90"
-       ],
-       "paper_answer": "90",
-       "answer_full": "90 (5 tens + 4 tens = 9 tens)",
-       "points": 1,
-       "help": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"50 + 40 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"50 + 40 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "50 + 40 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-8.png",
-       "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "join"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "4": "5",
-        "30": "40",
-        "40": "50",
-        "7": "9",
-        "70": "90"
-       }
       }
      ],
      "part1_items": 9,
@@ -1833,47 +1795,89 @@
        ],
        "review": false,
        "ccss_label": "2.NBT.B.7",
-       "prompt": "Ribbon A is 242 cm. Ribbon B is 109 cm. Find the difference.",
-       "form_prompt": "Ribbon A is 242 cm. Ribbon B is 109 cm. Find the difference. Difference: ___ cm",
+       "prompt": "Rice: 506 g. Dates: 139 g. Find the total mass.",
+       "form_prompt": "Rice: 506 g. Dates: 139 g. Find the total mass. Total: ___ g",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "133",
+       "answer": "645",
        "accept": [
-        "133"
+        "645"
        ],
-       "paper_answer": "133 cm",
-       "answer_full": "133 cm (242 − 109)",
+       "paper_answer": "645 g",
+       "answer_full": "645 g (506 + 139)",
        "points": 1,
-       "help": "Say: \"Ribbon A is 242 cm. Ribbon B is 109 cm. Find the difference.\" Point to the picture. Read the answer line: \"Difference: blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Ribbon A is 242 cm. Ribbon B is 109 cm. Find the difference.\" Point to the picture. Read the answer line: \"Difference: blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Rice: 506 g. Dates: 139 g. Find the total mass.\" Point to the picture. Read the answer line: \"Total: blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Rice: 506 g. Dates: 139 g. Find the total mass.\" Point to the picture. Read the answer line: \"Total: blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Difference: ___ cm",
+       "answer_line": "Total: ___ g",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-5.png",
        "source_lesson": {
-        "id": "G2_Subtract_two_numbers_across_a_10",
-        "title": "Subtract two numbers (across a 10)",
-        "url": "/lessons/g2-subtract-two-numbers-across-a-10/",
+        "id": "G2_Add_two_numbers_across_a_10",
+        "title": "Add two numbers (across a 10)",
+        "url": "/lessons/g2-add-two-numbers-across-a-10/",
         "week": "W07",
-        "problem": "You Do 6",
-        "helper": "cmp"
+        "problem": "You Do 2",
+        "helper": "bar_model"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "129": "109",
-        "262": "242"
+        "239": "139",
+        "526": "506",
+        "765": "645"
        }
       },
       {
        "id": "G2_NBT_2-priority-post-6",
        "n": 6,
        "ccss": [
-        "2.NBT.B.7"
+        "2.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.7",
+       "ccss_label": "2.NBT.B.5",
+       "prompt": "The whole is 100. One part is 11. Find the other part.",
+       "form_prompt": "The whole is 100. One part is 11. Find the other part. 11 + ___ = 100",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "89",
+       "accept": [
+        "89"
+       ],
+       "paper_answer": "89",
+       "answer_full": "89",
+       "points": 1,
+       "help": "Say: \"The whole is 100. One part is 11. Find the other part.\" Point to the picture. Read the answer line: \"11 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The whole is 100. One part is 11. Find the other part.\" Point to the picture. Read the answer line: \"11 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "11 + ___ = 100",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-6.png",
+       "source_lesson": {
+        "id": "G2_Complements_to_100",
+        "title": "Complements to 100",
+        "url": "/lessons/g2-complements-to-100/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "41": "11",
+        "59": "89"
+       }
+      },
+      {
+       "id": "G2_NBT_2-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "2.OA.B.2"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.B.2",
        "prompt": "Write the fact family.",
        "form_prompt": "Write the fact family.",
        "form": "as on paper",
@@ -1892,7 +1896,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-7.png",
        "source_lesson": {
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
@@ -1909,8 +1913,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-priority-post-7",
-       "n": 7,
+       "id": "G2_NBT_2-priority-post-8",
+       "n": 8,
        "ccss": [
         "2.NBT.B.6"
        ],
@@ -1934,7 +1938,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-8.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -1945,51 +1949,6 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G2_NBT_2-priority-post-8",
-       "n": 8,
-       "ccss": [
-        "2.OA.B.2"
-       ],
-       "review": false,
-       "ccss_label": "2.OA.B.2",
-       "prompt": "Count the tens. Complete.",
-       "form_prompt": "Count the tens. Complete. 60 + 20 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "80",
-       "accept": [
-        "80"
-       ],
-       "paper_answer": "80",
-       "answer_full": "80 (6 tens + 2 tens = 8 tens)",
-       "points": 1,
-       "help": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"60 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"60 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "60 + 20 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-8.png",
-       "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "join"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "6",
-        "30": "20",
-        "40": "60",
-        "7": "8",
-        "70": "80"
-       }
       }
      ]
     }
@@ -2007,7 +1966,7 @@
      "codes": [
       "2.NBT.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Add_and_subtract_10s",
@@ -2138,50 +2097,35 @@
       "2.NBT.B.6"
      ],
      "tested": true
-    },
-    {
-     "id": "G2_Apply_number_bonds_within_10",
-     "title": "Apply number bonds within 10",
-     "week": "W09",
-     "codes": [
-      "2.OA.B.2"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 11,
     "findings": [
      {
       "level": "WARN",
-      "where": "G2.NBT.2 Essential pre 1",
+      "where": "G2.NBT.2 Essential pre 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Add_and_subtract_100s as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.2 Essential pre 7",
+      "where": "G2.NBT.2 Essential pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.2 Essential post 1",
+      "where": "G2.NBT.2 Essential post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Add_and_subtract_100s as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.2 Essential post 7",
+      "where": "G2.NBT.2 Essential post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.NBT.2 Essential",
-      "rule": "sampled",
-      "msg": "\"Add and subtract 1s\" (G2_Add_and_subtract_1s, W04) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -2239,6 +2183,48 @@
        "id": "G2_NBT_2-essential-pre-1",
        "n": 1,
        "ccss": [
+        "2.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
+       "prompt": "Subtract. Use the column method.",
+       "form_prompt": "Subtract. Use the column method.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "551",
+       "accept": [
+        "551"
+       ],
+       "paper_answer": "551",
+       "answer_full": "551",
+       "points": 1,
+       "help": "Say: \"Subtract. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g2-add-and-subtract-1s/",
+        "week": "W04",
+        "problem": "You Do 3",
+        "helper": "colsum"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "8",
+        "589": "559",
+        "583": "551"
+       }
+      },
+      {
+       "id": "G2_NBT_2-essential-pre-2",
+       "n": 2,
+       "ccss": [
         "2.NBT.B.7",
         "2.NBT.B.8"
        ],
@@ -2262,7 +2248,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-1.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -2275,8 +2261,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_NBT_2-essential-pre-2",
-       "n": 2,
+       "id": "G2_NBT_2-essential-pre-3",
+       "n": 3,
        "ccss": [
         "2.NBT.B.5"
        ],
@@ -2300,7 +2286,7 @@
        "answer_line": "83 − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-2.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Subtract_1s_across_a_10",
         "title": "Subtract 1s across a 10",
@@ -2317,8 +2303,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-essential-pre-3",
-       "n": 3,
+       "id": "G2_NBT_2-essential-pre-4",
+       "n": 4,
        "ccss": [
         "2.NBT.B.7"
        ],
@@ -2342,7 +2328,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-3.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_no_exchange",
         "title": "Subtract two numbers (no exchange)",
@@ -2359,8 +2345,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-essential-pre-4",
-       "n": 4,
+       "id": "G2_NBT_2-essential-pre-5",
+       "n": 5,
        "ccss": [
         "2.NBT.B.7"
        ],
@@ -2384,7 +2370,7 @@
        "answer_line": "Difference: ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-4.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_across_a_10",
         "title": "Subtract two numbers (across a 10)",
@@ -2401,13 +2387,13 @@
        }
       },
       {
-       "id": "G2_NBT_2-essential-pre-5",
-       "n": 5,
+       "id": "G2_NBT_2-essential-pre-6",
+       "n": 6,
        "ccss": [
-        "2.NBT.B.7"
+        "2.OA.B.2"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.7",
+       "ccss_label": "2.OA.B.2",
        "prompt": "Write the fact family.",
        "form_prompt": "Write the fact family.",
        "form": "as on paper",
@@ -2426,7 +2412,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-5.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
@@ -2443,8 +2429,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-essential-pre-6",
-       "n": 6,
+       "id": "G2_NBT_2-essential-pre-7",
+       "n": 7,
        "ccss": [
         "2.NBT.B.5",
         "2.NBT.B.7"
@@ -2470,7 +2456,7 @@
        "answer_line": "I need to add / subtract 75 ___ 22 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-7.png",
        "source_lesson": {
         "id": "G2_Make_decisions",
         "title": "Make decisions",
@@ -2487,8 +2473,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-essential-pre-7",
-       "n": 7,
+       "id": "G2_NBT_2-essential-pre-8",
+       "n": 8,
        "ccss": [
         "2.NBT.B.6"
        ],
@@ -2513,7 +2499,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -2524,51 +2510,6 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G2_NBT_2-essential-pre-8",
-       "n": 8,
-       "ccss": [
-        "2.OA.B.2"
-       ],
-       "review": false,
-       "ccss_label": "2.OA.B.2",
-       "prompt": "Count the tens. Complete.",
-       "form_prompt": "Count the tens. Complete. 50 + 40 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "90",
-       "accept": [
-        "90"
-       ],
-       "paper_answer": "90",
-       "answer_full": "90 (5 tens + 4 tens = 9 tens)",
-       "points": 1,
-       "help": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"50 + 40 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"50 + 40 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "50 + 40 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-pre-8.png",
-       "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "join"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "4": "5",
-        "30": "40",
-        "40": "50",
-        "7": "9",
-        "70": "90"
-       }
       }
      ],
      "part1_items": 9,
@@ -2584,6 +2525,48 @@
       {
        "id": "G2_NBT_2-essential-post-1",
        "n": 1,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
+       "prompt": "Subtract. Use the column method.",
+       "form_prompt": "Subtract. Use the column method.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "572",
+       "accept": [
+        "572"
+       ],
+       "paper_answer": "572",
+       "answer_full": "572",
+       "points": 1,
+       "help": "Say: \"Subtract. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-1.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g2-add-and-subtract-1s/",
+        "week": "W04",
+        "problem": "You Do 3",
+        "helper": "colsum"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "589": "579",
+        "583": "572"
+       }
+      },
+      {
+       "id": "G2_NBT_2-essential-post-2",
+       "n": 2,
        "ccss": [
         "2.NBT.B.7",
         "2.NBT.B.8"
@@ -2608,7 +2591,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-1.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -2621,8 +2604,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_NBT_2-essential-post-2",
-       "n": 2,
+       "id": "G2_NBT_2-essential-post-3",
+       "n": 3,
        "ccss": [
         "2.NBT.B.5"
        ],
@@ -2646,7 +2629,7 @@
        "answer_line": "73 − 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-2.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Subtract_1s_across_a_10",
         "title": "Subtract 1s across a 10",
@@ -2663,8 +2646,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-essential-post-3",
-       "n": 3,
+       "id": "G2_NBT_2-essential-post-4",
+       "n": 4,
        "ccss": [
         "2.NBT.B.7"
        ],
@@ -2688,7 +2671,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-3.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_no_exchange",
         "title": "Subtract two numbers (no exchange)",
@@ -2705,8 +2688,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-essential-post-4",
-       "n": 4,
+       "id": "G2_NBT_2-essential-post-5",
+       "n": 5,
        "ccss": [
         "2.NBT.B.7"
        ],
@@ -2730,7 +2713,7 @@
        "answer_line": "Difference: ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-4.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_across_a_10",
         "title": "Subtract two numbers (across a 10)",
@@ -2746,13 +2729,13 @@
        }
       },
       {
-       "id": "G2_NBT_2-essential-post-5",
-       "n": 5,
+       "id": "G2_NBT_2-essential-post-6",
+       "n": 6,
        "ccss": [
-        "2.NBT.B.7"
+        "2.OA.B.2"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.7",
+       "ccss_label": "2.OA.B.2",
        "prompt": "Write the fact family.",
        "form_prompt": "Write the fact family.",
        "form": "as on paper",
@@ -2771,7 +2754,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-5.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-6.png",
        "source_lesson": {
         "id": "G2_Inverse_operations",
         "title": "Inverse operations",
@@ -2788,8 +2771,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-essential-post-6",
-       "n": 6,
+       "id": "G2_NBT_2-essential-post-7",
+       "n": 7,
        "ccss": [
         "2.NBT.B.5",
         "2.NBT.B.7"
@@ -2815,7 +2798,7 @@
        "answer_line": "I need to add / subtract 55 ___ 42 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-6.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-7.png",
        "source_lesson": {
         "id": "G2_Make_decisions",
         "title": "Make decisions",
@@ -2832,8 +2815,8 @@
        }
       },
       {
-       "id": "G2_NBT_2-essential-post-7",
-       "n": 7,
+       "id": "G2_NBT_2-essential-post-8",
+       "n": 8,
        "ccss": [
         "2.NBT.B.6"
        ],
@@ -2857,7 +2840,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-8.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -2868,51 +2851,6 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G2_NBT_2-essential-post-8",
-       "n": 8,
-       "ccss": [
-        "2.OA.B.2"
-       ],
-       "review": false,
-       "ccss_label": "2.OA.B.2",
-       "prompt": "Count the tens. Complete.",
-       "form_prompt": "Count the tens. Complete. 60 + 20 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "80",
-       "accept": [
-        "80"
-       ],
-       "paper_answer": "80",
-       "answer_full": "80 (6 tens + 2 tens = 8 tens)",
-       "points": 1,
-       "help": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"60 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"60 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "60 + 20 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-essential-post-8.png",
-       "source_lesson": {
-        "id": "G2_Apply_number_bonds_within_10",
-        "title": "Apply number bonds within 10",
-        "url": "/lessons/g2-apply-number-bonds-within-10/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "join"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "6",
-        "30": "20",
-        "40": "60",
-        "7": "8",
-        "70": "80"
-       }
       }
      ]
     }
@@ -2987,34 +2925,34 @@
    },
    {
     "n": 3,
-    "key_lesson": "G2_Apply_number_bonds_within_10",
-    "key_title": "Apply number bonds within 10",
-    "key_slug": "g2-apply-number-bonds-within-10",
+    "key_lesson": "G2_Add_up_to_four_two_digit_numbers",
+    "key_title": "Add up to four two-digit numbers",
+    "key_slug": "g2-add-up-to-four-two-digit-numbers",
     "ccss": [
-     "2.OA.B.2"
+     "2.NBT.B.6"
     ],
     "rungs": {
      "PK": {
-      "slug": "pk-composition-to-10",
-      "lesson": "PK_Composition_to_10",
-      "title": "Composition to 10"
+      "slug": "pk-bonds-to-10-3-parts",
+      "lesson": "PK_Bonds_to_10_3_parts",
+      "title": "Bonds to 10 (3 parts)"
      },
      "K": {
-      "slug": "k-number-bonds-within-10",
-      "lesson": "K_Number_bonds_within_10",
-      "title": "Number bonds within 10"
+      "slug": "k-addition-add-together",
+      "lesson": "K_Addition_add_together",
+      "title": "Addition - add together"
      },
      "G1": {
-      "slug": "g1-related-facts",
-      "lesson": "G1_Related_facts",
-      "title": "Related facts"
+      "slug": "g1-add-three-1-digit-numbers",
+      "lesson": "G1_Add_three_1digit_numbers",
+      "title": "Add three 1-digit numbers"
      }
     }
    }
   ],
   "gate": {
    "fail": 0,
-   "warn": 5,
+   "warn": 7,
    "findings": [
     {
      "level": "WARN",
@@ -3032,7 +2970,13 @@
      "level": "WARN",
      "where": "G2.NBT.2 Part 1 3",
      "rule": "numbers",
-     "msg": "no number to change: You Do 1 of PK_Composition_to_10 as the lesson has it"
+     "msg": "no number to change: You Do 1 of PK_Bonds_to_10_3_parts as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.NBT.2 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of K_Add_by_counting_on_within_20 as the lesson has it"
     },
     {
      "level": "WARN",
@@ -3045,6 +2989,12 @@
      "where": "G2.NBT.2 Part 1 8",
      "rule": "numbers",
      "msg": "no number to change: You Do 2 of G1_Add_and_subtract_10s as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.NBT.2 Part 1 9",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G1_Add_three_1digit_numbers as the lesson has it"
     }
    ]
   },
@@ -3138,42 +3088,43 @@
     "id": "G2_NBT_2-part1-PK-3",
     "n": 3,
     "ccss": [
-     "K.OA.A.3"
+     "K.OA.A.1",
+     "K.OA.A.4"
     ],
     "review": false,
-    "ccss_label": "K.OA.A.3",
-    "prompt": "Circle 2 plates that make 5.",
-    "form_prompt": "Circle 2 plates that make 5. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
+    "ccss_label": "K.OA.A.1 · K.OA.A.4",
+    "prompt": "Count the ducks in each place. Circle how many in all.",
+    "form_prompt": "Count the ducks in each place. Circle how many in all.",
+    "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "1",
+    "answer": "10",
     "accept": [
-     "1"
+     "10"
     ],
-    "paper_answer": "3 and 2",
-    "answer_full": "3 and 2",
+    "paper_answer": "10",
+    "answer_full": "10",
     "points": 1,
-    "help": "Say: \"Circle 2 plates that make 5.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Circle 2 plates that make 5.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Count the ducks in each place. Circle how many in all.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the ducks in each place. Circle how many in all.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-part1-PK-3.png",
     "source_lesson": {
-     "id": "PK_Composition_to_10",
-     "title": "Composition to 10",
-     "url": "/lessons/pk-composition-to-10/",
+     "id": "PK_Bonds_to_10_3_parts",
+     "title": "Bonds to 10 (3 parts)",
+     "url": "/lessons/pk-bonds-to-10-3-parts/",
      "week": "W00",
      "problem": "You Do 1",
-     "helper": "_w"
+     "helper": "stack"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "PK",
     "skill": 3,
-    "rung": "pk-composition-to-10"
+    "rung": "pk-bonds-to-10-3-parts"
    },
    {
     "id": "G2_NBT_2-part1-K-1",
@@ -3184,22 +3135,22 @@
     ],
     "review": false,
     "ccss_label": "K.OA.A.2 · K.OA.A.1",
-    "prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now?",
-    "form_prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
+    "prompt": "Count on from 7. Find 7 + 3.",
+    "form_prompt": "Count on from 7. Find 7 + 3. 7 + 3 = ___",
+    "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "1",
+    "answer": "10",
     "accept": [
-     "1"
+     "10"
     ],
-    "paper_answer": "5",
-    "answer_full": "5. 3 + 5 = 8.",
+    "paper_answer": "10",
+    "answer_full": "10",
     "points": 1,
-    "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 5 3 + 5 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 5 3 + 5 = blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture. Read the answer line: \"7 + 3 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture. Read the answer line: \"7 + 3 = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "3 5 3 + 5 = ___",
+    "answer_line": "7 + 3 = ___",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-part1-K-1.png",
@@ -3208,14 +3159,11 @@
      "title": "Add by counting on within 10",
      "url": "/lessons/k-add-by-counting-on-within-20/",
      "week": "W00",
-     "problem": "Exit ticket 2",
-     "helper": "first_then"
+     "problem": "Exit ticket 1",
+     "helper": "line"
     },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "2": "3",
-     "6": "5"
-    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
     "grade": "K",
     "skill": 1,
     "rung": "k-add-by-counting-on-within-20"
@@ -3269,45 +3217,45 @@
     "id": "G2_NBT_2-part1-K-3",
     "n": 6,
     "ccss": [
-     "K.OA.A.3"
+     "K.OA.A.1"
     ],
     "review": false,
-    "ccss_label": "K.OA.A.3",
-    "prompt": "The whole is 7. One part is 5. Find the other part.",
-    "form_prompt": "The whole is 7. One part is 5. Find the other part. 5 + ___ = 7",
+    "ccss_label": "K.OA.A.1",
+    "prompt": "6 red. 2 yellow. Find the whole.",
+    "form_prompt": "6 red. 2 yellow. Find the whole. 6 + 2 = ___",
     "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "2",
+    "answer": "8",
     "accept": [
-     "2"
+     "8"
     ],
-    "paper_answer": "2",
-    "answer_full": "2. 5 + 2 = 7",
+    "paper_answer": "8",
+    "answer_full": "8. 6 + 2 = 8",
     "points": 1,
-    "help": "Say: \"The whole is 7. One part is 5. Find the other part.\" Point to the picture. Read the answer line: \"5 + blank = 7\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"The whole is 7. One part is 5. Find the other part.\" Point to the picture. Read the answer line: \"5 + blank = 7\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"6 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"6 + 2 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"6 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"6 + 2 = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "5 + ___ = 7",
+    "answer_line": "6 + 2 = ___",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-part1-K-3.png",
     "source_lesson": {
-     "id": "K_Number_bonds_within_10",
-     "title": "Number bonds within 10",
-     "url": "/lessons/k-number-bonds-within-10/",
+     "id": "K_Addition_add_together",
+     "title": "Addition - add together",
+     "url": "/lessons/k-addition-add-together/",
      "week": "W00",
      "problem": "Exit ticket 1",
-     "helper": "pw"
+     "helper": "tfs"
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "6": "5",
-     "8": "7"
+     "3": "2",
+     "5": "6"
     },
     "grade": "K",
     "skill": 3,
-    "rung": "k-number-bonds-within-10"
+    "rung": "k-addition-add-together"
    },
    {
     "id": "G2_NBT_2-part1-G1-1",
@@ -3398,54 +3346,43 @@
     "id": "G2_NBT_2-part1-G1-3",
     "n": 9,
     "ccss": [
-     "1.OA.B.4",
-     "1.NBT.C.4"
+     "1.OA.A.2",
+     "1.OA.B.3"
     ],
     "review": false,
-    "ccss_label": "1.OA.B.4 · 1.NBT.C.4",
-    "prompt": "Which fact is related to 3 + 6 = 9? Circle it.",
-    "form_prompt": "Which fact is related to 3 + 6 = 9? Circle it.",
+    "ccss_label": "1.OA.A.2 · 1.OA.B.3",
+    "prompt": "Find the total.",
+    "form_prompt": "Find the total. 2 + 5 + 8 = ___",
     "form": "as on paper",
-    "kind": "choice",
-    "choices": [
-     "a) 30 + 60 = 90",
-     "b) 30 + 6 = 90",
-     "c) 3 + 60 = 90"
-    ],
-    "answer": "a) 30 + 60 = 90",
+    "kind": "number",
+    "choices": [],
+    "answer": "15",
     "accept": [
-     "a) 30 + 60 = 90",
-     "a",
-     "30 + 60 = 90"
+     "15"
     ],
-    "paper_answer": "a) 30 + 60 = 90",
-    "answer_full": "a) 30 + 60 = 90",
+    "paper_answer": "15",
+    "answer_full": "15",
     "points": 1,
-    "help": "Say: \"Which fact is related to 3 + 6 = 9? Circle it.\" Read the choices: \"a) 30 + 60 = 90\", \"b) 30 + 6 = 90\", \"c) 3 + 60 = 90\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Which fact is related to 3 + 6 = 9? Circle it.\" Read the choices: \"a) 30 + 60 = 90\", \"b) 30 + 6 = 90\", \"c) 3 + 60 = 90\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "a) 30 + 60 = 90 b) 30 + 6 = 90 c) 3 + 60 = 90",
+    "answer_line": "2 + 5 + 8 = ___",
     "scoring": "auto",
-    "picture": false,
+    "picture": true,
     "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-part1-G1-3.png",
     "source_lesson": {
-     "id": "G1_Related_facts",
-     "title": "Related facts",
-     "url": "/lessons/g1-related-facts/",
+     "id": "G1_Add_three_1digit_numbers",
+     "title": "Add three 1-digit numbers",
+     "url": "/lessons/g1-add-three-1-digit-numbers/",
      "week": "W00",
-     "problem": "You Do 5",
-     "helper": ""
+     "problem": "You Do 1",
+     "helper": "dots3"
     },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "4": "3",
-     "5": "6",
-     "40": "30",
-     "50": "60"
-    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
     "grade": "G1",
     "skill": 3,
-    "rung": "g1-related-facts"
+    "rung": "g1-add-three-1-digit-numbers"
    }
   ]
  }

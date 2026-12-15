@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W07",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "K_Count_within_20",
@@ -56,7 +56,7 @@
      "codes": [
       "K.CC.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Use_a_number_line_to_20",
@@ -74,7 +74,7 @@
      "codes": [
       "K.CC.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Compare_numbers_to_20",
@@ -95,11 +95,57 @@
       "1.NBT.B.3"
      ],
      "tested": true
+    },
+    {
+     "id": "K_Understand_20",
+     "title": "Understand 20",
+     "week": "W10",
+     "codes": [
+      "K.CC.A.3",
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Understand_10",
+     "title": "Understand 10",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "K_Understand_11_12_and_13",
+     "title": "Understand 11, 12 and 13",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Understand_14_15_and_16",
+     "title": "Understand 14, 15 and 16",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "K_Understand_17_18_and_19",
+     "title": "Understand 17, 18 and 19",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
@@ -115,27 +161,33 @@
      },
      {
       "level": "WARN",
-      "where": "K.CC.2 Standard pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_The_number_line_to_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.CC.2 Standard pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Estimate_on_a_number_line_to_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.CC.2 Standard pre 6",
+      "where": "K.CC.2 Standard pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of K_Compare_numbers_to_20 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "K.CC.2 Standard pre 7",
+      "where": "K.CC.2 Standard pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of K_Order_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_11_12_and_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_17_18_and_19 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -151,27 +203,57 @@
      },
      {
       "level": "WARN",
-      "where": "K.CC.2 Standard post 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_The_number_line_to_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.CC.2 Standard post 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Estimate_on_a_number_line_to_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.CC.2 Standard post 6",
+      "where": "K.CC.2 Standard post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of K_Compare_numbers_to_20 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "K.CC.2 Standard post 7",
+      "where": "K.CC.2 Standard post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Order_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Understand_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Understand_11_12_and_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard post 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Understand_17_18_and_19 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard",
+      "rule": "sampled",
+      "msg": "\"The number line to 20\" (K_The_number_line_to_20, W06) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard",
+      "rule": "sampled",
+      "msg": "\"Estimate on a number line to 20\" (K_Estimate_on_a_number_line_to_20, W06) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard",
+      "rule": "sampled",
+      "msg": "\"Understand 10\" (K_Understand_10, W11) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard",
+      "rule": "sampled",
+      "msg": "\"Understand 14, 15 and 16\" (K_Understand_14_15_and_16, W11) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -180,8 +262,8 @@
      "name": "Pre-assessment",
      "paper": "k-place-value-within-20/standard-pre.pdf",
      "key": "k-place-value-within-20/standard-pre-key.pdf",
-     "pages": 5,
-     "minutes": 7,
+     "pages": 6,
+     "minutes": 8,
      "items": [
       {
        "id": "K_CC_2-standard-pre-1",
@@ -269,44 +351,6 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.3",
-       "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "9, 10, 12",
-       "answer_full": "9, 10, 12",
-       "points": 1,
-       "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-3.png",
-       "source_lesson": {
-        "id": "K_The_number_line_to_20",
-        "title": "The number line to 20",
-        "url": "/lessons/k-the-number-line-to-20/",
-        "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "nl"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_CC_2-standard-pre-4",
-       "n": 4,
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.3",
        "prompt": "Count the crayons. Write the number.",
        "form_prompt": "Count the crayons. Write the number. ___ crayons",
        "form": "as on paper",
@@ -325,7 +369,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Use_a_number_line_to_20",
         "title": "Use a number line to 20",
@@ -340,50 +384,8 @@
        }
       },
       {
-       "id": "K_CC_2-standard-pre-5",
-       "n": 5,
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.3",
-       "prompt": "Which arrow shows 14? Circle.",
-       "form_prompt": "Which arrow shows 14? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "A",
-       "accept": [
-        "A",
-        "a"
-       ],
-       "paper_answer": "A",
-       "answer_full": "A",
-       "points": 1,
-       "help": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "A B",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-5.png",
-       "source_lesson": {
-        "id": "K_Estimate_on_a_number_line_to_20",
-        "title": "Estimate on a number line to 20",
-        "url": "/lessons/k-estimate-on-a-number-line-to-20/",
-        "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "kline"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_CC_2-standard-pre-6",
-       "n": 6,
+       "id": "K_CC_2-standard-pre-4",
+       "n": 4,
        "ccss": [
         "K.CC.C.7"
        ],
@@ -408,7 +410,7 @@
        "answer_line": "Ali Noor",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Compare_numbers_to_20",
         "title": "Compare numbers to 20",
@@ -421,20 +423,21 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_CC_2-standard-pre-7",
-       "n": 7,
+       "id": "K_CC_2-standard-pre-5",
+       "n": 5,
        "ccss": [
         "K.CC.C.7"
        ],
        "review": false,
        "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, smallest first: 16, 18, 17.",
-       "form_prompt": "Write in order, smallest first: 16, 18, 17.",
-       "form": "as on paper",
+       "form_prompt": "Write in order, smallest first: 16, 18, 17. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "16, 17, 18",
+       "answer": "16; 17; 18",
        "accept": [
+        "16; 17; 18",
         "16, 17, 18"
        ],
        "paper_answer": "16, 17, 18",
@@ -446,7 +449,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-7.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -457,17 +460,135 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 20 is (a) ___ tens and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 0",
+       "accept": [
+        "2; 0",
+        "2, 0"
+       ],
+       "paper_answer": "0",
+       "answer_full": "2; 0",
+       "points": 1,
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "20 is ___ tens and ___ ones.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-6.png",
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": "frames"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "How many beads?",
+       "form_prompt": "How many beads? 1 ten and (a) ___ ones. There are (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 13",
+       "accept": [
+        "3; 13",
+        "3, 13"
+       ],
+       "paper_answer": "3 ones",
+       "answer_full": "3 ones. There are 13.",
+       "points": 1,
+       "help": "Say: \"How many beads?\" Point to the picture. Read the answer line: \"1 ten and blank ones. There are blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many beads?\" Point to the picture. Read the answer line: \"1 ten and blank ones. There are blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 ten and ___ ones. There are ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-7.png",
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "beadstring"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 19 is (a) ___ ten and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 9",
+       "accept": [
+        "1; 9",
+        "1, 9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "1; 9",
+       "points": 1,
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"19 is blank ten and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"19 is blank ten and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "19 is ___ ten and ___ ones.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-8.png",
+       "source_lesson": {
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "teen_v"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
-     "part1_items": 3,
-     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 10"
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "k-place-value-within-20/standard-post.pdf",
      "key": "k-place-value-within-20/standard-post-key.pdf",
      "pages": 3,
-     "minutes": 7,
+     "minutes": 8,
      "items": [
       {
        "id": "K_CC_2-standard-post-1",
@@ -554,44 +675,6 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.3",
-       "prompt": "Write the 2 numbers before 20.",
-       "form_prompt": "Write the 2 numbers before 20.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "18, 19",
-       "accept": [
-        "18, 19"
-       ],
-       "paper_answer": "18, 19",
-       "answer_full": "18, 19",
-       "points": 1,
-       "help": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-3.png",
-       "source_lesson": {
-        "id": "K_The_number_line_to_20",
-        "title": "The number line to 20",
-        "url": "/lessons/k-the-number-line-to-20/",
-        "week": "W06",
-        "problem": "Exit ticket 2",
-        "helper": "nl"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_CC_2-standard-post-4",
-       "n": 4,
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.3",
        "prompt": "Count the crayons. Write the number.",
        "form_prompt": "Count the crayons. Write the number. ___ crayons",
        "form": "as on paper",
@@ -610,7 +693,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-3.png",
        "source_lesson": {
         "id": "K_Use_a_number_line_to_20",
         "title": "Use a number line to 20",
@@ -625,46 +708,8 @@
        }
       },
       {
-       "id": "K_CC_2-standard-post-5",
-       "n": 5,
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.3",
-       "prompt": "Draw an arrow to estimate 18.",
-       "form_prompt": "Draw an arrow to estimate 18. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "after 15, close to 20",
-       "answer_full": "after 15, close to 20",
-       "points": 1,
-       "help": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-5.png",
-       "source_lesson": {
-        "id": "K_Estimate_on_a_number_line_to_20",
-        "title": "Estimate on a number line to 20",
-        "url": "/lessons/k-estimate-on-a-number-line-to-20/",
-        "week": "W06",
-        "problem": "Exit ticket 2",
-        "helper": "kdraw"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_CC_2-standard-post-6",
-       "n": 6,
+       "id": "K_CC_2-standard-post-4",
+       "n": 4,
        "ccss": [
         "K.CC.C.7"
        ],
@@ -691,7 +736,7 @@
        "answer_line": "16 8",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-4.png",
        "source_lesson": {
         "id": "K_Compare_numbers_to_20",
         "title": "Compare numbers to 20",
@@ -704,20 +749,21 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_CC_2-standard-post-7",
-       "n": 7,
+       "id": "K_CC_2-standard-post-5",
+       "n": 5,
        "ccss": [
         "K.CC.C.7"
        ],
        "review": false,
        "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, greatest first: 9, 20, 19.",
-       "form_prompt": "Write in order, greatest first: 9, 20, 19.",
-       "form": "as on paper",
+       "form_prompt": "Write in order, greatest first: 9, 20, 19. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20, 19, 9",
+       "answer": "20; 19; 9",
        "accept": [
+        "20; 19; 9",
         "20, 19, 9"
        ],
        "paper_answer": "20, 19, 9",
@@ -729,7 +775,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-7.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-5.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -737,6 +783,125 @@
         "week": "W07",
         "problem": "Exit ticket 2",
         "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
+       "prompt": "Circle the ten frames that show 20.",
+       "form_prompt": "Circle the ten frames that show 20.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-6.png",
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "week": "W10",
+        "problem": "Exit ticket 2",
+        "helper": "labeled"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-7.png",
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "week": "W11",
+        "problem": "You Do 4",
+        "helper": "teen"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "18",
+       "answer_full": "18",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-8.png",
+       "source_lesson": {
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "week": "W11",
+        "problem": "Exit ticket 2",
+        "helper": "frames"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -748,7 +913,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W07",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "K_Count_within_20",
@@ -777,7 +942,7 @@
      "codes": [
       "K.CC.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Use_a_number_line_to_20",
@@ -795,7 +960,7 @@
      "codes": [
       "K.CC.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Compare_numbers_to_20",
@@ -816,11 +981,57 @@
       "1.NBT.B.3"
      ],
      "tested": true
+    },
+    {
+     "id": "K_Understand_20",
+     "title": "Understand 20",
+     "week": "W10",
+     "codes": [
+      "K.CC.A.3",
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Understand_10",
+     "title": "Understand 10",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "K_Understand_11_12_and_13",
+     "title": "Understand 11, 12 and 13",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Understand_14_15_and_16",
+     "title": "Understand 14, 15 and 16",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "K_Understand_17_18_and_19",
+     "title": "Understand 17, 18 and 19",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
@@ -836,27 +1047,33 @@
      },
      {
       "level": "WARN",
-      "where": "K.CC.2 Priority pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_The_number_line_to_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.CC.2 Priority pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Estimate_on_a_number_line_to_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.CC.2 Priority pre 6",
+      "where": "K.CC.2 Priority pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of K_Compare_numbers_to_20 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "K.CC.2 Priority pre 7",
+      "where": "K.CC.2 Priority pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of K_Order_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_11_12_and_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_17_18_and_19 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -872,27 +1089,57 @@
      },
      {
       "level": "WARN",
-      "where": "K.CC.2 Priority post 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_The_number_line_to_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.CC.2 Priority post 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Estimate_on_a_number_line_to_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.CC.2 Priority post 6",
+      "where": "K.CC.2 Priority post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of K_Compare_numbers_to_20 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "K.CC.2 Priority post 7",
+      "where": "K.CC.2 Priority post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Order_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Understand_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Understand_11_12_and_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Understand_17_18_and_19 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority",
+      "rule": "sampled",
+      "msg": "\"The number line to 20\" (K_The_number_line_to_20, W06) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority",
+      "rule": "sampled",
+      "msg": "\"Estimate on a number line to 20\" (K_Estimate_on_a_number_line_to_20, W07) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority",
+      "rule": "sampled",
+      "msg": "\"Understand 10\" (K_Understand_10, W11) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority",
+      "rule": "sampled",
+      "msg": "\"Understand 14, 15 and 16\" (K_Understand_14_15_and_16, W11) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -901,8 +1148,8 @@
      "name": "Pre-assessment",
      "paper": "k-place-value-within-20/priority-pre.pdf",
      "key": "k-place-value-within-20/priority-pre-key.pdf",
-     "pages": 5,
-     "minutes": 7,
+     "pages": 6,
+     "minutes": 8,
      "items": [
       {
        "id": "K_CC_2-priority-pre-1",
@@ -990,44 +1237,6 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.3",
-       "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "9, 10, 12",
-       "answer_full": "9, 10, 12",
-       "points": 1,
-       "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-3.png",
-       "source_lesson": {
-        "id": "K_The_number_line_to_20",
-        "title": "The number line to 20",
-        "url": "/lessons/k-the-number-line-to-20/",
-        "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "nl"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_CC_2-priority-pre-4",
-       "n": 4,
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.3",
        "prompt": "Count the crayons. Write the number.",
        "form_prompt": "Count the crayons. Write the number. ___ crayons",
        "form": "as on paper",
@@ -1046,7 +1255,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Use_a_number_line_to_20",
         "title": "Use a number line to 20",
@@ -1061,50 +1270,8 @@
        }
       },
       {
-       "id": "K_CC_2-priority-pre-5",
-       "n": 5,
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.3",
-       "prompt": "Which arrow shows 14? Circle.",
-       "form_prompt": "Which arrow shows 14? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "A",
-       "accept": [
-        "A",
-        "a"
-       ],
-       "paper_answer": "A",
-       "answer_full": "A",
-       "points": 1,
-       "help": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "A B",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-5.png",
-       "source_lesson": {
-        "id": "K_Estimate_on_a_number_line_to_20",
-        "title": "Estimate on a number line to 20",
-        "url": "/lessons/k-estimate-on-a-number-line-to-20/",
-        "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": "kline"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_CC_2-priority-pre-6",
-       "n": 6,
+       "id": "K_CC_2-priority-pre-4",
+       "n": 4,
        "ccss": [
         "K.CC.C.7"
        ],
@@ -1129,7 +1296,7 @@
        "answer_line": "Ali Noor",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Compare_numbers_to_20",
         "title": "Compare numbers to 20",
@@ -1142,20 +1309,21 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_CC_2-priority-pre-7",
-       "n": 7,
+       "id": "K_CC_2-priority-pre-5",
+       "n": 5,
        "ccss": [
         "K.CC.C.7"
        ],
        "review": false,
        "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, smallest first: 16, 18, 17.",
-       "form_prompt": "Write in order, smallest first: 16, 18, 17.",
-       "form": "as on paper",
+       "form_prompt": "Write in order, smallest first: 16, 18, 17. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "16, 17, 18",
+       "answer": "16; 17; 18",
        "accept": [
+        "16; 17; 18",
         "16, 17, 18"
        ],
        "paper_answer": "16, 17, 18",
@@ -1167,7 +1335,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-7.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -1178,17 +1346,135 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 20 is (a) ___ tens and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 0",
+       "accept": [
+        "2; 0",
+        "2, 0"
+       ],
+       "paper_answer": "0",
+       "answer_full": "2; 0",
+       "points": 1,
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "20 is ___ tens and ___ ones.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-6.png",
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": "frames"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "How many beads?",
+       "form_prompt": "How many beads? 1 ten and (a) ___ ones. There are (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 13",
+       "accept": [
+        "3; 13",
+        "3, 13"
+       ],
+       "paper_answer": "3 ones",
+       "answer_full": "3 ones. There are 13.",
+       "points": 1,
+       "help": "Say: \"How many beads?\" Point to the picture. Read the answer line: \"1 ten and blank ones. There are blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many beads?\" Point to the picture. Read the answer line: \"1 ten and blank ones. There are blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 ten and ___ ones. There are ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-7.png",
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "beadstring"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 19 is (a) ___ ten and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 9",
+       "accept": [
+        "1; 9",
+        "1, 9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "1; 9",
+       "points": 1,
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"19 is blank ten and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"19 is blank ten and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "19 is ___ ten and ___ ones.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-8.png",
+       "source_lesson": {
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "teen_v"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
-     "part1_items": 3,
-     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 10"
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "k-place-value-within-20/priority-post.pdf",
      "key": "k-place-value-within-20/priority-post-key.pdf",
      "pages": 3,
-     "minutes": 7,
+     "minutes": 8,
      "items": [
       {
        "id": "K_CC_2-priority-post-1",
@@ -1275,44 +1561,6 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.3",
-       "prompt": "Write the 2 numbers before 20.",
-       "form_prompt": "Write the 2 numbers before 20.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "18, 19",
-       "accept": [
-        "18, 19"
-       ],
-       "paper_answer": "18, 19",
-       "answer_full": "18, 19",
-       "points": 1,
-       "help": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-3.png",
-       "source_lesson": {
-        "id": "K_The_number_line_to_20",
-        "title": "The number line to 20",
-        "url": "/lessons/k-the-number-line-to-20/",
-        "week": "W06",
-        "problem": "Exit ticket 2",
-        "helper": "nl"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_CC_2-priority-post-4",
-       "n": 4,
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.3",
        "prompt": "Count the crayons. Write the number.",
        "form_prompt": "Count the crayons. Write the number. ___ crayons",
        "form": "as on paper",
@@ -1331,7 +1579,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-3.png",
        "source_lesson": {
         "id": "K_Use_a_number_line_to_20",
         "title": "Use a number line to 20",
@@ -1346,46 +1594,8 @@
        }
       },
       {
-       "id": "K_CC_2-priority-post-5",
-       "n": 5,
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.3",
-       "prompt": "Draw an arrow to estimate 18.",
-       "form_prompt": "Draw an arrow to estimate 18. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "after 15, close to 20",
-       "answer_full": "after 15, close to 20",
-       "points": 1,
-       "help": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-5.png",
-       "source_lesson": {
-        "id": "K_Estimate_on_a_number_line_to_20",
-        "title": "Estimate on a number line to 20",
-        "url": "/lessons/k-estimate-on-a-number-line-to-20/",
-        "week": "W07",
-        "problem": "Exit ticket 2",
-        "helper": "kdraw"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_CC_2-priority-post-6",
-       "n": 6,
+       "id": "K_CC_2-priority-post-4",
+       "n": 4,
        "ccss": [
         "K.CC.C.7"
        ],
@@ -1412,7 +1622,7 @@
        "answer_line": "16 8",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-4.png",
        "source_lesson": {
         "id": "K_Compare_numbers_to_20",
         "title": "Compare numbers to 20",
@@ -1425,20 +1635,21 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_CC_2-priority-post-7",
-       "n": 7,
+       "id": "K_CC_2-priority-post-5",
+       "n": 5,
        "ccss": [
         "K.CC.C.7"
        ],
        "review": false,
        "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, greatest first: 9, 20, 19.",
-       "form_prompt": "Write in order, greatest first: 9, 20, 19.",
-       "form": "as on paper",
+       "form_prompt": "Write in order, greatest first: 9, 20, 19. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20, 19, 9",
+       "answer": "20; 19; 9",
        "accept": [
+        "20; 19; 9",
         "20, 19, 9"
        ],
        "paper_answer": "20, 19, 9",
@@ -1450,7 +1661,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-7.png",
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-5.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -1458,6 +1669,125 @@
         "week": "W07",
         "problem": "Exit ticket 2",
         "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
+       "prompt": "Circle the ten frames that show 20.",
+       "form_prompt": "Circle the ten frames that show 20.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-6.png",
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "week": "W10",
+        "problem": "Exit ticket 2",
+        "helper": "labeled"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-7.png",
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "week": "W11",
+        "problem": "You Do 4",
+        "helper": "teen"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "18",
+       "answer_full": "18",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-8.png",
+       "source_lesson": {
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "week": "W11",
+        "problem": "Exit ticket 2",
+        "helper": "frames"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1469,7 +1799,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W07",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "K_Count_within_20",
@@ -1519,11 +1849,48 @@
       "1.NBT.B.3"
      ],
      "tested": true
+    },
+    {
+     "id": "K_Understand_20",
+     "title": "Understand 20",
+     "week": "W10",
+     "codes": [
+      "K.CC.A.3",
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Understand_10",
+     "title": "Understand 10",
+     "week": "W10",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "K_Understand_11_12_and_13",
+     "title": "Understand 11, 12 and 13",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Understand_14_15_and_16",
+     "title": "Understand 14, 15 and 16",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 17,
     "findings": [
      {
       "level": "WARN",
@@ -1557,6 +1924,24 @@
      },
      {
       "level": "WARN",
+      "where": "K.CC.2 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_11_12_and_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_14_15_and_16 as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "K.CC.2 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Count_within_20 as the lesson has it"
@@ -1584,6 +1969,30 @@
       "where": "K.CC.2 Essential post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Order_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Understand_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Understand_11_12_and_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Understand_14_15_and_16 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential",
+      "rule": "sampled",
+      "msg": "\"Understand 10\" (K_Understand_10, W10) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1592,8 +2001,8 @@
      "name": "Pre-assessment",
      "paper": "k-place-value-within-20/essential-pre.pdf",
      "key": "k-place-value-within-20/essential-pre-key.pdf",
-     "pages": 4,
-     "minutes": 5,
+     "pages": 6,
+     "minutes": 8,
      "items": [
       {
        "id": "K_CC_2-essential-pre-1",
@@ -1759,12 +2168,13 @@
        "review": false,
        "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, smallest first: 16, 18, 17.",
-       "form_prompt": "Write in order, smallest first: 16, 18, 17.",
-       "form": "as on paper",
+       "form_prompt": "Write in order, smallest first: 16, 18, 17. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "16, 17, 18",
+       "answer": "16; 17; 18",
        "accept": [
+        "16; 17; 18",
         "16, 17, 18"
        ],
        "paper_answer": "16, 17, 18",
@@ -1787,17 +2197,134 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 20 is (a) ___ tens and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 0",
+       "accept": [
+        "2; 0",
+        "2, 0"
+       ],
+       "paper_answer": "0",
+       "answer_full": "2; 0",
+       "points": 1,
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "20 is ___ tens and ___ ones.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-6.png",
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": "frames"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "How many beads?",
+       "form_prompt": "How many beads? 1 ten and (a) ___ ones. There are (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 13",
+       "accept": [
+        "3; 13",
+        "3, 13"
+       ],
+       "paper_answer": "3 ones",
+       "answer_full": "3 ones. There are 13.",
+       "points": 1,
+       "help": "Say: \"How many beads?\" Point to the picture. Read the answer line: \"1 ten and blank ones. There are blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many beads?\" Point to the picture. Read the answer line: \"1 ten and blank ones. There are blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 ten and ___ ones. There are ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-7.png",
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "beadstring"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-8.png",
+       "source_lesson": {
+        "id": "K_Understand_14_15_and_16",
+        "title": "Understand 14, 15 and 16",
+        "url": "/lessons/k-understand-14-15-and-16/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "teen"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
-     "part1_items": 3,
-     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 8"
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "k-place-value-within-20/essential-post.pdf",
      "key": "k-place-value-within-20/essential-post-key.pdf",
      "pages": 3,
-     "minutes": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "K_CC_2-essential-post-1",
@@ -1885,12 +2412,13 @@
        "review": false,
        "ccss_label": "K.CC.A.3",
        "prompt": "Write the 2 numbers before 20.",
-       "form_prompt": "Write the 2 numbers before 20.",
-       "form": "as on paper",
+       "form_prompt": "Write the 2 numbers before 20. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18, 19",
+       "answer": "18; 19",
        "accept": [
+        "18; 19",
         "18, 19"
        ],
        "paper_answer": "18, 19",
@@ -1964,12 +2492,13 @@
        "review": false,
        "ccss_label": "K.CC.C.7",
        "prompt": "Write in order, greatest first: 9, 20, 19.",
-       "form_prompt": "Write in order, greatest first: 9, 20, 19.",
-       "form": "as on paper",
+       "form_prompt": "Write in order, greatest first: 9, 20, 19. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20, 19, 9",
+       "answer": "20; 19; 9",
        "accept": [
+        "20; 19; 9",
         "20, 19, 9"
        ],
        "paper_answer": "20, 19, 9",
@@ -1989,6 +2518,125 @@
         "week": "W07",
         "problem": "Exit ticket 2",
         "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.3 · K.NBT.A.1",
+       "prompt": "Circle the ten frames that show 20.",
+       "form_prompt": "Circle the ten frames that show 20.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-6.png",
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "week": "W10",
+        "problem": "Exit ticket 2",
+        "helper": "labeled"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-7.png",
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "week": "W11",
+        "problem": "You Do 4",
+        "helper": "teen"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-post-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16",
+       "answer_full": "16",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-8.png",
+       "source_lesson": {
+        "id": "K_Understand_14_15_and_16",
+        "title": "Understand 14, 15 and 16",
+        "url": "/lessons/k-understand-14-15-and-16/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "teen"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2058,11 +2706,27 @@
       "title": "Compare numbers to 10"
      }
     }
+   },
+   {
+    "n": 4,
+    "key_lesson": "K_Understand_10",
+    "key_title": "Understand 10",
+    "key_slug": "k-understand-10",
+    "ccss": [
+     "K.NBT.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-represent-9-and-10",
+      "lesson": "PK_Represent_9_and_10",
+      "title": "Represent 9 and 10"
+     }
+    }
    }
   ],
   "gate": {
    "fail": 0,
-   "warn": 2,
+   "warn": 3,
    "findings": [
     {
      "level": "WARN",
@@ -2075,6 +2739,12 @@
      "where": "K.CC.2 Part 1 2",
      "rule": "numbers",
      "msg": "no number to change: You Do 4 of PK_1_less as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "K.CC.2 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Represent_9_and_10 as the lesson has it"
     }
    ]
   },
@@ -2208,6 +2878,48 @@
     "grade": "PK",
     "skill": 3,
     "rung": "pk-compare-numbers-to-10"
+   },
+   {
+    "id": "K_CC_2-part1-PK-4",
+    "n": 4,
+    "ccss": [
+     "K.CC.A.3",
+     "K.CC.B.5"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.A.3 · K.CC.B.5",
+    "prompt": "Draw 9 counters on the ten frame.",
+    "form_prompt": "Draw 9 counters on the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "9 counters: the top row full",
+    "answer_full": "9 counters: the top row full (5) and 4 below; 1 box is empty. Then with real counters: fill it (10), take 1 off (9)",
+    "points": 1,
+    "help": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-part1-PK-4.png",
+    "source_lesson": {
+     "id": "PK_Represent_9_and_10",
+     "title": "Represent 9 and 10",
+     "url": "/lessons/pk-represent-9-and-10/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "tenframe"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 4,
+    "rung": "pk-represent-9-and-10"
    }
   ]
  }

@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W17",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "G2_Add_and_subtract_on_a_number_line",
      "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-     "week": "W13",
+     "week": "W12",
      "codes": [
       "2.MD.B.6",
       "2.NBT.B.5"
@@ -42,7 +42,7 @@
     {
      "id": "G2_Measure_in_metres_and_centimetres",
      "title": "Measure in meters and centimeters",
-     "week": "W13",
+     "week": "W12",
      "codes": [
       "2.MD.A.1",
       "2.MD.A.2",
@@ -53,16 +53,16 @@
     {
      "id": "G2_Measure_in_millimetres",
      "title": "Measure in millimeters",
-     "week": "W13",
+     "week": "W12",
      "codes": [
       "2.MD.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Measure_in_centimetres_and_millimetres",
      "title": "Measure in centimeters and millimeters",
-     "week": "W13",
+     "week": "W12",
      "codes": [
       "2.MD.A.1",
       "2.MD.A.2",
@@ -78,12 +78,12 @@
       "2.MD.A.1",
       "4.MD.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Compare_lengths",
      "title": "Compare lengths",
-     "week": "W14",
+     "week": "W13",
      "codes": [
       "2.MD.A.4"
      ],
@@ -92,16 +92,16 @@
     {
      "id": "G2_Add_lengths",
      "title": "Add lengths",
-     "week": "W15",
+     "week": "W13",
      "codes": [
       "2.MD.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Subtract_lengths",
      "title": "Subtract lengths",
-     "week": "W15",
+     "week": "W14",
      "codes": [
       "2.MD.B.5"
      ],
@@ -110,7 +110,7 @@
     {
      "id": "G2_Measure_estimate_inches_feet",
      "title": "Measure and estimate in inches and feet",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "2.MD.A.3"
      ],
@@ -119,7 +119,7 @@
     {
      "id": "G2_Compare_units_inches_feet_yards_cm",
      "title": "Compare units: inches, feet, yards and centimeters",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "2.MD.A.2",
       "2.MD.A.3"
@@ -129,7 +129,7 @@
     {
      "id": "G2_Measure_set_of_objects_nearest_unit",
      "title": "Measure lengths of a set of objects to the nearest whole unit",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "2.MD.D.9"
      ],
@@ -138,7 +138,7 @@
     {
      "id": "G2_Record_measurement_data_in_a_table",
      "title": "Record the measurement data in a table",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "2.MD.D.9"
      ],
@@ -147,16 +147,16 @@
     {
      "id": "G2_Show_measurement_data_on_a_line_plot",
      "title": "Show measurement data on a line plot",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "2.MD.D.9"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Solve_longer_by_problems_bar_models",
      "title": "Solve 'longer by' problems using bar models",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "2.MD.B.5"
      ],
@@ -165,7 +165,7 @@
     {
      "id": "G2_Solve_shorter_by_problems_bar_models",
      "title": "Solve 'shorter by' problems using bar models",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "2.MD.B.5"
      ],
@@ -184,27 +184,27 @@
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Standard pre 3",
+      "where": "G2.MD.1 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Metres_centimetres_and_millimetres as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Compare_lengths as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Standard pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Compare_lengths as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.MD.1 Standard pre 6",
+      "where": "G2.MD.1 Standard pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Compare_units_inches_feet_yards_cm as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Standard pre 7",
+      "where": "G2.MD.1 Standard pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G2_Measure_set_of_objects_nearest_unit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.1 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
      },
      {
       "level": "WARN",
@@ -214,69 +214,69 @@
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Standard post 3",
+      "where": "G2.MD.1 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Metres_centimetres_and_millimetres as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Compare_lengths as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Standard post 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Compare_lengths as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.MD.1 Standard post 6",
+      "where": "G2.MD.1 Standard post 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G2_Compare_units_inches_feet_yards_cm as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Standard post 7",
+      "where": "G2.MD.1 Standard post 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Measure_set_of_objects_nearest_unit as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Standard",
-      "rule": "sampled",
-      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W13) has no item: the 8-minute test samples the lessons"
+      "where": "G2.MD.1 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W13) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W12) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Add lengths\" (G2_Add_lengths, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in millimeters\" (G2_Measure_in_millimetres, W12) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W12) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Meters, centimeters and millimeters\" (G2_Metres_centimetres_and_millimetres, W13) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Show measurement data on a line plot\" (G2_Show_measurement_data_on_a_line_plot, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W15) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Standard",
       "rule": "sampled",
-      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W15) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W16) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -285,7 +285,7 @@
      "name": "Pre-assessment",
      "paper": "g2-length-and-perimeter/standard-pre.pdf",
      "key": "g2-length-and-perimeter/standard-pre-key.pdf",
-     "pages": 7,
+     "pages": 8,
      "minutes": 8,
      "items": [
       {
@@ -320,7 +320,7 @@
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
         "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W13",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "half_line"
        },
@@ -331,126 +331,86 @@
        "id": "G2_MD_1-standard-pre-2",
        "n": 2,
        "ccss": [
-        "2.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1",
-       "prompt": "Find the length of the line in millimeters.",
-       "form_prompt": "Find the length of the line in millimeters. ___ mm",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "85",
-       "accept": [
-        "85"
-       ],
-       "paper_answer": "85 mm",
-       "answer_full": "85 mm",
-       "points": 1,
-       "help": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ mm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-2.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_millimetres",
-        "title": "Measure in millimeters",
-        "url": "/lessons/g2-measure-in-millimetres/",
-        "week": "W13",
-        "problem": "Exit ticket 2",
-        "helper": "on_ruler"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7.5": "8.5",
-        "75": "85"
-       }
-      },
-      {
-       "id": "G2_MD_1-standard-pre-3",
-       "n": 3,
-       "ccss": [
-        "2.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1",
-       "prompt": "Circle the best unit to measure the door.",
-       "form_prompt": "Circle the best unit to measure the door.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "mm",
-        "cm",
-        "m"
-       ],
-       "answer": "m",
-       "accept": [
-        "m"
-       ],
-       "paper_answer": "m",
-       "answer_full": "m",
-       "points": 1,
-       "help": "Say: \"Circle the best unit to measure the door.\" Point to the picture. Read the choices: \"mm\", \"cm\", \"m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the best unit to measure the door.\" Point to the picture. Read the choices: \"mm\", \"cm\", \"m\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "mm cm m",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-3.png",
-       "source_lesson": {
-        "id": "G2_Metres_centimetres_and_millimetres",
-        "title": "Meters, centimeters and millimeters",
-        "url": "/lessons/g2-metres-centimetres-and-millimetres/",
-        "week": "W13",
-        "problem": "You Do 1",
-        "helper": "icon"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_MD_1-standard-pre-4",
-       "n": 4,
-       "ccss": [
         "2.MD.A.4"
        ],
        "review": false,
        "ccss_label": "2.MD.A.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 170 cm ___ 2 m",
-       "form": "as on paper",
+       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "Answers vary: length − width",
        "accept": [
-        "<"
+        "Answers vary: length − width",
+        "answers vary: length − width"
        ],
-       "paper_answer": "<",
-       "answer_full": "< (2 m = 200 cm)",
+       "paper_answer": "Answers vary: length − width",
+       "answer_full": "Answers vary: length − width",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"170 cm blank 2 m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"170 cm blank 2 m\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "170 cm ___ 2 m",
+       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
         "url": "/lessons/g2-compare-lengths/",
-        "week": "W14",
-        "problem": "Exit ticket 1",
+        "week": "W13",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-standard-pre-5",
-       "n": 5,
+       "id": "G2_MD_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "93",
+       "accept": [
+        "93"
+       ],
+       "paper_answer": "93 cm",
+       "answer_full": "93 cm",
+       "points": 1,
+       "help": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Add_lengths",
+        "title": "Add lengths",
+        "url": "/lessons/g2-add-lengths/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "colc"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "35": "25",
+        "48": "68",
+        "83": "93"
+       }
+      },
+      {
+       "id": "G2_MD_1-standard-pre-4",
+       "n": 4,
        "ccss": [
         "2.MD.B.5"
        ],
@@ -475,12 +435,12 @@
        "answer_line": "85 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
         "url": "/lessons/g2-subtract-lengths/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -492,8 +452,8 @@
        }
       },
       {
-       "id": "G2_MD_1-standard-pre-6",
-       "n": 6,
+       "id": "G2_MD_1-standard-pre-5",
+       "n": 5,
        "ccss": [
         "2.MD.A.2",
         "2.MD.A.3"
@@ -519,12 +479,12 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
         "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 1",
         "helper": "measure_two"
        },
@@ -532,13 +492,13 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-standard-pre-7",
-       "n": 7,
+       "id": "G2_MD_1-standard-pre-6",
+       "n": 6,
        "ccss": [
-        "2.MD.D.9"
+        "2.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "2.MD.D.9",
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the ribbon to the nearest inch.",
        "form_prompt": "Find the length of the ribbon to the nearest inch. ___ inches",
        "form": "as on paper",
@@ -557,14 +517,52 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "measure"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_1-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "Count the crayons that are 5 inches long.",
+       "form_prompt": "Count the crayons that are 5 inches long. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 crayons",
+       "answer_full": "3 crayons",
+       "points": 1,
+       "help": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "line_plot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -600,7 +598,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W17",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
@@ -654,7 +652,7 @@
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
         "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W13",
+        "week": "W12",
         "problem": "Exit ticket 2",
         "helper": "half_line"
        },
@@ -665,126 +663,86 @@
        "id": "G2_MD_1-standard-post-2",
        "n": 2,
        "ccss": [
-        "2.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1",
-       "prompt": "Find the length of the line in millimeters.",
-       "form_prompt": "Find the length of the line in millimeters. ___ mm",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "65",
-       "accept": [
-        "65"
-       ],
-       "paper_answer": "65 mm",
-       "answer_full": "65 mm",
-       "points": 1,
-       "help": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ mm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-2.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_millimetres",
-        "title": "Measure in millimeters",
-        "url": "/lessons/g2-measure-in-millimetres/",
-        "week": "W13",
-        "problem": "Exit ticket 2",
-        "helper": "on_ruler"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7.5": "6.5",
-        "75": "65"
-       }
-      },
-      {
-       "id": "G2_MD_1-standard-post-3",
-       "n": 3,
-       "ccss": [
-        "2.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1",
-       "prompt": "Circle the best unit to measure the eraser.",
-       "form_prompt": "Circle the best unit to measure the eraser.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "mm",
-        "cm",
-        "m"
-       ],
-       "answer": "cm",
-       "accept": [
-        "cm"
-       ],
-       "paper_answer": "cm",
-       "answer_full": "cm",
-       "points": 1,
-       "help": "Say: \"Circle the best unit to measure the eraser.\" Point to the picture. Read the choices: \"mm\", \"cm\", \"m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the best unit to measure the eraser.\" Point to the picture. Read the choices: \"mm\", \"cm\", \"m\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "mm cm m",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-3.png",
-       "source_lesson": {
-        "id": "G2_Metres_centimetres_and_millimetres",
-        "title": "Meters, centimeters and millimeters",
-        "url": "/lessons/g2-metres-centimetres-and-millimetres/",
-        "week": "W13",
-        "problem": "You Do 2",
-        "helper": "icon"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_MD_1-standard-post-4",
-       "n": 4,
-       "ccss": [
         "2.MD.A.4"
        ],
        "review": false,
        "ccss_label": "2.MD.A.4",
-       "prompt": "Order the lengths. Start with the longest.",
-       "form_prompt": "Order the lengths. Start with the longest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "Answers vary: length − width",
        "accept": [
-        "1"
+        "Answers vary: length − width",
+        "answers vary: length − width"
        ],
-       "paper_answer": "8 cm, 7 cm, 60 mm",
-       "answer_full": "8 cm, 7 cm, 60 mm",
+       "paper_answer": "Answers vary: length − width",
+       "answer_full": "Answers vary: length − width",
        "points": 1,
-       "help": "Say: \"Order the lengths. Start with the longest.\" Read the answer line: \"60 mm · 8 cm · 7 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the lengths. Start with the longest.\" Read the answer line: \"60 mm · 8 cm · 7 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "60 mm · 8 cm · 7 cm ___ , ___ , ___",
+       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
         "url": "/lessons/g2-compare-lengths/",
-        "week": "W14",
-        "problem": "Exit ticket 2",
+        "week": "W13",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-standard-post-5",
-       "n": 5,
+       "id": "G2_MD_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "93",
+       "accept": [
+        "93"
+       ],
+       "paper_answer": "93 cm",
+       "answer_full": "93 cm",
+       "points": 1,
+       "help": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-3.png",
+       "source_lesson": {
+        "id": "G2_Add_lengths",
+        "title": "Add lengths",
+        "url": "/lessons/g2-add-lengths/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "colc"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "35": "15",
+        "48": "78",
+        "83": "93"
+       }
+      },
+      {
+       "id": "G2_MD_1-standard-post-4",
+       "n": 4,
        "ccss": [
         "2.MD.B.5"
        ],
@@ -809,12 +767,12 @@
        "answer_line": "75 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
         "url": "/lessons/g2-subtract-lengths/",
-        "week": "W15",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -826,8 +784,8 @@
        }
       },
       {
-       "id": "G2_MD_1-standard-post-6",
-       "n": 6,
+       "id": "G2_MD_1-standard-post-5",
+       "n": 5,
        "ccss": [
         "2.MD.A.2",
         "2.MD.A.3"
@@ -853,12 +811,12 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
         "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 4",
         "helper": "measure_two"
        },
@@ -866,13 +824,13 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-standard-post-7",
-       "n": 7,
+       "id": "G2_MD_1-standard-post-6",
+       "n": 6,
        "ccss": [
-        "2.MD.D.9"
+        "2.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "2.MD.D.9",
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the crayon to the nearest centimeter.",
        "form_prompt": "Find the length of the crayon to the nearest centimeter. ___ cm",
        "form": "as on paper",
@@ -891,14 +849,53 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "measure"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_1-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
+       "form_prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2: 1 X",
+       "accept": [
+        "2: 1 X",
+        "2: 1 x"
+       ],
+       "paper_answer": "2: 1 X",
+       "answer_full": "2: 1 X · 3: 2 Xs · 4: 1 X",
+       "points": 1,
+       "help": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-7.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W16",
+        "problem": "You Do 2",
+        "helper": "line_plot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -934,7 +931,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W17",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
@@ -951,12 +948,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W18",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "G2_Add_and_subtract_on_a_number_line",
      "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-     "week": "W13",
+     "week": "W10",
      "codes": [
       "2.MD.B.6",
       "2.NBT.B.5"
@@ -966,7 +963,7 @@
     {
      "id": "G2_Measure_in_metres_and_centimetres",
      "title": "Measure in meters and centimeters",
-     "week": "W13",
+     "week": "W11",
      "codes": [
       "2.MD.A.1",
       "2.MD.A.2",
@@ -977,27 +974,27 @@
     {
      "id": "G2_Measure_in_millimetres",
      "title": "Measure in millimeters",
-     "week": "W13",
+     "week": "W12",
      "codes": [
       "2.MD.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Measure_in_centimetres_and_millimetres",
      "title": "Measure in centimeters and millimeters",
-     "week": "W14",
+     "week": "W12",
      "codes": [
       "2.MD.A.1",
       "2.MD.A.2",
       "4.MD.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Compare_lengths",
      "title": "Compare lengths",
-     "week": "W14",
+     "week": "W12",
      "codes": [
       "2.MD.A.4"
      ],
@@ -1006,16 +1003,16 @@
     {
      "id": "G2_Add_lengths",
      "title": "Add lengths",
-     "week": "W15",
+     "week": "W13",
      "codes": [
       "2.MD.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Subtract_lengths",
      "title": "Subtract lengths",
-     "week": "W15",
+     "week": "W13",
      "codes": [
       "2.MD.B.5"
      ],
@@ -1024,7 +1021,7 @@
     {
      "id": "G2_Measure_estimate_inches_feet",
      "title": "Measure and estimate in inches and feet",
-     "week": "W16",
+     "week": "W14",
      "codes": [
       "2.MD.A.3"
      ],
@@ -1033,7 +1030,7 @@
     {
      "id": "G2_Compare_units_inches_feet_yards_cm",
      "title": "Compare units: inches, feet, yards and centimeters",
-     "week": "W16",
+     "week": "W14",
      "codes": [
       "2.MD.A.2",
       "2.MD.A.3"
@@ -1043,7 +1040,7 @@
     {
      "id": "G2_Measure_set_of_objects_nearest_unit",
      "title": "Measure lengths of a set of objects to the nearest whole unit",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "2.MD.D.9"
      ],
@@ -1052,7 +1049,7 @@
     {
      "id": "G2_Record_measurement_data_in_a_table",
      "title": "Record the measurement data in a table",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "2.MD.D.9"
      ],
@@ -1061,16 +1058,16 @@
     {
      "id": "G2_Show_measurement_data_on_a_line_plot",
      "title": "Show measurement data on a line plot",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "2.MD.D.9"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Solve_longer_by_problems_bar_models",
      "title": "Solve 'longer by' problems using bar models",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "2.MD.B.5"
      ],
@@ -1079,7 +1076,7 @@
     {
      "id": "G2_Solve_shorter_by_problems_bar_models",
      "title": "Solve 'shorter by' problems using bar models",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "2.MD.B.5"
      ],
@@ -1098,27 +1095,27 @@
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Priority pre 3",
+      "where": "G2.MD.1 Priority pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Measure_in_centimetres_and_millimetres as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Compare_lengths as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Priority pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Compare_lengths as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.MD.1 Priority pre 6",
+      "where": "G2.MD.1 Priority pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Compare_units_inches_feet_yards_cm as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Priority pre 7",
+      "where": "G2.MD.1 Priority pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G2_Measure_set_of_objects_nearest_unit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.1 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1128,63 +1125,63 @@
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Priority post 3",
+      "where": "G2.MD.1 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Measure_in_centimetres_and_millimetres as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Compare_lengths as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Priority post 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Compare_lengths as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.MD.1 Priority post 6",
+      "where": "G2.MD.1 Priority post 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G2_Compare_units_inches_feet_yards_cm as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Priority post 7",
+      "where": "G2.MD.1 Priority post 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Measure_set_of_objects_nearest_unit as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Priority",
-      "rule": "sampled",
-      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W13) has no item: the 8-minute test samples the lessons"
+      "where": "G2.MD.1 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Add lengths\" (G2_Add_lengths, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W11) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in millimeters\" (G2_Measure_in_millimetres, W12) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W12) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Show measurement data on a line plot\" (G2_Show_measurement_data_on_a_line_plot, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W14) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Priority",
       "rule": "sampled",
-      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W15) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W16) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1193,7 +1190,7 @@
      "name": "Pre-assessment",
      "paper": "g2-length-and-perimeter/priority-pre.pdf",
      "key": "g2-length-and-perimeter/priority-pre-key.pdf",
-     "pages": 7,
+     "pages": 8,
      "minutes": 8,
      "items": [
       {
@@ -1228,7 +1225,7 @@
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
         "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W13",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "half_line"
        },
@@ -1239,124 +1236,86 @@
        "id": "G2_MD_1-priority-pre-2",
        "n": 2,
        "ccss": [
-        "2.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1",
-       "prompt": "Find the length of the line in millimeters.",
-       "form_prompt": "Find the length of the line in millimeters. ___ mm",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "85",
-       "accept": [
-        "85"
-       ],
-       "paper_answer": "85 mm",
-       "answer_full": "85 mm",
-       "points": 1,
-       "help": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ mm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-2.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_millimetres",
-        "title": "Measure in millimeters",
-        "url": "/lessons/g2-measure-in-millimetres/",
-        "week": "W13",
-        "problem": "Exit ticket 2",
-        "helper": "on_ruler"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7.5": "8.5",
-        "75": "85"
-       }
-      },
-      {
-       "id": "G2_MD_1-priority-pre-3",
-       "n": 3,
-       "ccss": [
-        "2.MD.A.1",
-        "2.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
-       "prompt": "Find the length of the straw.",
-       "form_prompt": "Find the length of the straw. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 5",
-       "accept": [
-        "3; 5",
-        "3, 5"
-       ],
-       "paper_answer": "3 cm and 5 mm",
-       "answer_full": "3 cm and 5 mm",
-       "points": 1,
-       "help": "Say: \"Find the length of the straw.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the straw.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ cm and ___ mm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-3.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_centimetres_and_millimetres",
-        "title": "Measure in centimeters and millimeters",
-        "url": "/lessons/g2-measure-in-centimetres-and-millimetres/",
-        "week": "W14",
-        "problem": "Exit ticket 1",
-        "helper": "meas"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_MD_1-priority-pre-4",
-       "n": 4,
-       "ccss": [
         "2.MD.A.4"
        ],
        "review": false,
        "ccss_label": "2.MD.A.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 170 cm ___ 2 m",
-       "form": "as on paper",
+       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "Answers vary: length − width",
        "accept": [
-        "<"
+        "Answers vary: length − width",
+        "answers vary: length − width"
        ],
-       "paper_answer": "<",
-       "answer_full": "< (2 m = 200 cm)",
+       "paper_answer": "Answers vary: length − width",
+       "answer_full": "Answers vary: length − width",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"170 cm blank 2 m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"170 cm blank 2 m\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "170 cm ___ 2 m",
+       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
         "url": "/lessons/g2-compare-lengths/",
-        "week": "W14",
-        "problem": "Exit ticket 1",
+        "week": "W12",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-priority-pre-5",
-       "n": 5,
+       "id": "G2_MD_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "93",
+       "accept": [
+        "93"
+       ],
+       "paper_answer": "93 cm",
+       "answer_full": "93 cm",
+       "points": 1,
+       "help": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Add_lengths",
+        "title": "Add lengths",
+        "url": "/lessons/g2-add-lengths/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "colc"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "35": "25",
+        "48": "68",
+        "83": "93"
+       }
+      },
+      {
+       "id": "G2_MD_1-priority-pre-4",
+       "n": 4,
        "ccss": [
         "2.MD.B.5"
        ],
@@ -1381,12 +1340,12 @@
        "answer_line": "85 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
         "url": "/lessons/g2-subtract-lengths/",
-        "week": "W15",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1398,8 +1357,8 @@
        }
       },
       {
-       "id": "G2_MD_1-priority-pre-6",
-       "n": 6,
+       "id": "G2_MD_1-priority-pre-5",
+       "n": 5,
        "ccss": [
         "2.MD.A.2",
         "2.MD.A.3"
@@ -1425,12 +1384,12 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
         "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
-        "week": "W16",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "measure_two"
        },
@@ -1438,13 +1397,13 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-priority-pre-7",
-       "n": 7,
+       "id": "G2_MD_1-priority-pre-6",
+       "n": 6,
        "ccss": [
-        "2.MD.D.9"
+        "2.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "2.MD.D.9",
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the ribbon to the nearest inch.",
        "form_prompt": "Find the length of the ribbon to the nearest inch. ___ inches",
        "form": "as on paper",
@@ -1463,14 +1422,52 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "measure"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_1-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "Count the crayons that are 5 inches long.",
+       "form_prompt": "Count the crayons that are 5 inches long. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 crayons",
+       "answer_full": "3 crayons",
+       "points": 1,
+       "help": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "line_plot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1506,7 +1503,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
@@ -1560,7 +1557,7 @@
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
         "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W13",
+        "week": "W10",
         "problem": "Exit ticket 2",
         "helper": "half_line"
        },
@@ -1571,124 +1568,86 @@
        "id": "G2_MD_1-priority-post-2",
        "n": 2,
        "ccss": [
-        "2.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1",
-       "prompt": "Find the length of the line in millimeters.",
-       "form_prompt": "Find the length of the line in millimeters. ___ mm",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "65",
-       "accept": [
-        "65"
-       ],
-       "paper_answer": "65 mm",
-       "answer_full": "65 mm",
-       "points": 1,
-       "help": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ mm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-2.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_millimetres",
-        "title": "Measure in millimeters",
-        "url": "/lessons/g2-measure-in-millimetres/",
-        "week": "W13",
-        "problem": "Exit ticket 2",
-        "helper": "on_ruler"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7.5": "6.5",
-        "75": "65"
-       }
-      },
-      {
-       "id": "G2_MD_1-priority-post-3",
-       "n": 3,
-       "ccss": [
-        "2.MD.A.1",
-        "2.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
-       "prompt": "Find the length of the pencil.",
-       "form_prompt": "Find the length of the pencil. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 5",
-       "accept": [
-        "8; 5",
-        "8, 5"
-       ],
-       "paper_answer": "8 cm and 5 mm",
-       "answer_full": "8 cm and 5 mm",
-       "points": 1,
-       "help": "Say: \"Find the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ cm and ___ mm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-3.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_centimetres_and_millimetres",
-        "title": "Measure in centimeters and millimeters",
-        "url": "/lessons/g2-measure-in-centimetres-and-millimetres/",
-        "week": "W14",
-        "problem": "You Do 1",
-        "helper": "meas"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_MD_1-priority-post-4",
-       "n": 4,
-       "ccss": [
         "2.MD.A.4"
        ],
        "review": false,
        "ccss_label": "2.MD.A.4",
-       "prompt": "Order the lengths. Start with the longest.",
-       "form_prompt": "Order the lengths. Start with the longest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "Answers vary: length − width",
        "accept": [
-        "1"
+        "Answers vary: length − width",
+        "answers vary: length − width"
        ],
-       "paper_answer": "8 cm, 7 cm, 60 mm",
-       "answer_full": "8 cm, 7 cm, 60 mm",
+       "paper_answer": "Answers vary: length − width",
+       "answer_full": "Answers vary: length − width",
        "points": 1,
-       "help": "Say: \"Order the lengths. Start with the longest.\" Read the answer line: \"60 mm · 8 cm · 7 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the lengths. Start with the longest.\" Read the answer line: \"60 mm · 8 cm · 7 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "60 mm · 8 cm · 7 cm ___ , ___ , ___",
+       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
         "url": "/lessons/g2-compare-lengths/",
-        "week": "W14",
-        "problem": "Exit ticket 2",
+        "week": "W12",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-priority-post-5",
-       "n": 5,
+       "id": "G2_MD_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "93",
+       "accept": [
+        "93"
+       ],
+       "paper_answer": "93 cm",
+       "answer_full": "93 cm",
+       "points": 1,
+       "help": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-3.png",
+       "source_lesson": {
+        "id": "G2_Add_lengths",
+        "title": "Add lengths",
+        "url": "/lessons/g2-add-lengths/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "colc"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "35": "15",
+        "48": "78",
+        "83": "93"
+       }
+      },
+      {
+       "id": "G2_MD_1-priority-post-4",
+       "n": 4,
        "ccss": [
         "2.MD.B.5"
        ],
@@ -1713,12 +1672,12 @@
        "answer_line": "75 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
         "url": "/lessons/g2-subtract-lengths/",
-        "week": "W15",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1730,8 +1689,8 @@
        }
       },
       {
-       "id": "G2_MD_1-priority-post-6",
-       "n": 6,
+       "id": "G2_MD_1-priority-post-5",
+       "n": 5,
        "ccss": [
         "2.MD.A.2",
         "2.MD.A.3"
@@ -1757,12 +1716,12 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
         "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
-        "week": "W16",
+        "week": "W14",
         "problem": "You Do 4",
         "helper": "measure_two"
        },
@@ -1770,13 +1729,13 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-priority-post-7",
-       "n": 7,
+       "id": "G2_MD_1-priority-post-6",
+       "n": 6,
        "ccss": [
-        "2.MD.D.9"
+        "2.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "2.MD.D.9",
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the crayon to the nearest centimeter.",
        "form_prompt": "Find the length of the crayon to the nearest centimeter. ___ cm",
        "form": "as on paper",
@@ -1795,14 +1754,53 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-6.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "measure"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_1-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
+       "form_prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2: 1 X",
+       "accept": [
+        "2: 1 X",
+        "2: 1 x"
+       ],
+       "paper_answer": "2: 1 X",
+       "answer_full": "2: 1 X · 3: 2 Xs · 4: 1 X",
+       "points": 1,
+       "help": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-7.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "line_plot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1838,7 +1836,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
@@ -1855,12 +1853,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W18",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "G2_Add_and_subtract_on_a_number_line",
      "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-     "week": "W12",
+     "week": "W10",
      "codes": [
       "2.MD.B.6",
       "2.NBT.B.5"
@@ -1870,7 +1868,7 @@
     {
      "id": "G2_Measure_in_metres_and_centimetres",
      "title": "Measure in meters and centimeters",
-     "week": "W13",
+     "week": "W10",
      "codes": [
       "2.MD.A.1",
       "2.MD.A.2",
@@ -1881,27 +1879,27 @@
     {
      "id": "G2_Measure_in_millimetres",
      "title": "Measure in millimeters",
-     "week": "W13",
+     "week": "W11",
      "codes": [
       "2.MD.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Measure_in_centimetres_and_millimetres",
      "title": "Measure in centimeters and millimeters",
-     "week": "W14",
+     "week": "W12",
      "codes": [
       "2.MD.A.1",
       "2.MD.A.2",
       "4.MD.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Compare_lengths",
      "title": "Compare lengths",
-     "week": "W15",
+     "week": "W12",
      "codes": [
       "2.MD.A.4"
      ],
@@ -1910,16 +1908,16 @@
     {
      "id": "G2_Add_lengths",
      "title": "Add lengths",
-     "week": "W15",
+     "week": "W12",
      "codes": [
       "2.MD.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Subtract_lengths",
      "title": "Subtract lengths",
-     "week": "W15",
+     "week": "W13",
      "codes": [
       "2.MD.B.5"
      ],
@@ -1928,7 +1926,7 @@
     {
      "id": "G2_Measure_estimate_inches_feet",
      "title": "Measure and estimate in inches and feet",
-     "week": "W16",
+     "week": "W13",
      "codes": [
       "2.MD.A.3"
      ],
@@ -1937,7 +1935,7 @@
     {
      "id": "G2_Compare_units_inches_feet_yards_cm",
      "title": "Compare units: inches, feet, yards and centimeters",
-     "week": "W16",
+     "week": "W14",
      "codes": [
       "2.MD.A.2",
       "2.MD.A.3"
@@ -1947,7 +1945,7 @@
     {
      "id": "G2_Measure_set_of_objects_nearest_unit",
      "title": "Measure lengths of a set of objects to the nearest whole unit",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "2.MD.D.9"
      ],
@@ -1956,7 +1954,7 @@
     {
      "id": "G2_Record_measurement_data_in_a_table",
      "title": "Record the measurement data in a table",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "2.MD.D.9"
      ],
@@ -1965,16 +1963,16 @@
     {
      "id": "G2_Show_measurement_data_on_a_line_plot",
      "title": "Show measurement data on a line plot",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "2.MD.D.9"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Solve_longer_by_problems_bar_models",
      "title": "Solve 'longer by' problems using bar models",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "2.MD.B.5"
      ],
@@ -1983,7 +1981,7 @@
     {
      "id": "G2_Solve_shorter_by_problems_bar_models",
      "title": "Solve 'shorter by' problems using bar models",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "2.MD.B.5"
      ],
@@ -2002,27 +2000,27 @@
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Essential pre 3",
+      "where": "G2.MD.1 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Measure_in_centimetres_and_millimetres as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Compare_lengths as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Essential pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Compare_lengths as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.MD.1 Essential pre 6",
+      "where": "G2.MD.1 Essential pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Compare_units_inches_feet_yards_cm as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Essential pre 7",
+      "where": "G2.MD.1 Essential pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G2_Measure_set_of_objects_nearest_unit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.1 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
      },
      {
       "level": "WARN",
@@ -2032,63 +2030,63 @@
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Essential post 3",
+      "where": "G2.MD.1 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Measure_in_centimetres_and_millimetres as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Compare_lengths as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Essential post 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Compare_lengths as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.MD.1 Essential post 6",
+      "where": "G2.MD.1 Essential post 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G2_Compare_units_inches_feet_yards_cm as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Essential post 7",
+      "where": "G2.MD.1 Essential post 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Measure_set_of_objects_nearest_unit as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.MD.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W13) has no item: the 8-minute test samples the lessons"
+      "where": "G2.MD.1 Essential post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Add lengths\" (G2_Add_lengths, W15) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W10) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W16) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in millimeters\" (G2_Measure_in_millimetres, W11) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W12) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Show measurement data on a line plot\" (G2_Show_measurement_data_on_a_line_plot, W17) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Measure and estimate in inches and feet\" (G2_Measure_estimate_inches_feet, W13) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.MD.1 Essential",
       "rule": "sampled",
-      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W18) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W15) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.1 Essential",
+      "rule": "sampled",
+      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W16) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -2097,7 +2095,7 @@
      "name": "Pre-assessment",
      "paper": "g2-length-and-perimeter/essential-pre.pdf",
      "key": "g2-length-and-perimeter/essential-pre-key.pdf",
-     "pages": 7,
+     "pages": 8,
      "minutes": 8,
      "items": [
       {
@@ -2132,7 +2130,7 @@
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
         "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W12",
+        "week": "W10",
         "problem": "Exit ticket 1",
         "helper": "half_line"
        },
@@ -2143,124 +2141,86 @@
        "id": "G2_MD_1-essential-pre-2",
        "n": 2,
        "ccss": [
-        "2.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1",
-       "prompt": "Find the length of the line in millimeters.",
-       "form_prompt": "Find the length of the line in millimeters. ___ mm",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "85",
-       "accept": [
-        "85"
-       ],
-       "paper_answer": "85 mm",
-       "answer_full": "85 mm",
-       "points": 1,
-       "help": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ mm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-2.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_millimetres",
-        "title": "Measure in millimeters",
-        "url": "/lessons/g2-measure-in-millimetres/",
-        "week": "W13",
-        "problem": "Exit ticket 2",
-        "helper": "on_ruler"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7.5": "8.5",
-        "75": "85"
-       }
-      },
-      {
-       "id": "G2_MD_1-essential-pre-3",
-       "n": 3,
-       "ccss": [
-        "2.MD.A.1",
-        "2.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
-       "prompt": "Find the length of the straw.",
-       "form_prompt": "Find the length of the straw. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 5",
-       "accept": [
-        "3; 5",
-        "3, 5"
-       ],
-       "paper_answer": "3 cm and 5 mm",
-       "answer_full": "3 cm and 5 mm",
-       "points": 1,
-       "help": "Say: \"Find the length of the straw.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the straw.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ cm and ___ mm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-3.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_centimetres_and_millimetres",
-        "title": "Measure in centimeters and millimeters",
-        "url": "/lessons/g2-measure-in-centimetres-and-millimetres/",
-        "week": "W14",
-        "problem": "Exit ticket 1",
-        "helper": "meas"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_MD_1-essential-pre-4",
-       "n": 4,
-       "ccss": [
         "2.MD.A.4"
        ],
        "review": false,
        "ccss_label": "2.MD.A.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 170 cm ___ 2 m",
-       "form": "as on paper",
+       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "<",
+       "answer": "Answers vary: length − width",
        "accept": [
-        "<"
+        "Answers vary: length − width",
+        "answers vary: length − width"
        ],
-       "paper_answer": "<",
-       "answer_full": "< (2 m = 200 cm)",
+       "paper_answer": "Answers vary: length − width",
+       "answer_full": "Answers vary: length − width",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"170 cm blank 2 m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"170 cm blank 2 m\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "170 cm ___ 2 m",
+       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
         "url": "/lessons/g2-compare-lengths/",
-        "week": "W15",
-        "problem": "Exit ticket 1",
+        "week": "W12",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-essential-pre-5",
-       "n": 5,
+       "id": "G2_MD_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "93",
+       "accept": [
+        "93"
+       ],
+       "paper_answer": "93 cm",
+       "answer_full": "93 cm",
+       "points": 1,
+       "help": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Add_lengths",
+        "title": "Add lengths",
+        "url": "/lessons/g2-add-lengths/",
+        "week": "W12",
+        "problem": "You Do 2",
+        "helper": "colc"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "35": "25",
+        "48": "68",
+        "83": "93"
+       }
+      },
+      {
+       "id": "G2_MD_1-essential-pre-4",
+       "n": 4,
        "ccss": [
         "2.MD.B.5"
        ],
@@ -2285,12 +2245,12 @@
        "answer_line": "85 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
         "url": "/lessons/g2-subtract-lengths/",
-        "week": "W15",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -2302,8 +2262,8 @@
        }
       },
       {
-       "id": "G2_MD_1-essential-pre-6",
-       "n": 6,
+       "id": "G2_MD_1-essential-pre-5",
+       "n": 5,
        "ccss": [
         "2.MD.A.2",
         "2.MD.A.3"
@@ -2329,12 +2289,12 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
         "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
-        "week": "W16",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "measure_two"
        },
@@ -2342,13 +2302,13 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-essential-pre-7",
-       "n": 7,
+       "id": "G2_MD_1-essential-pre-6",
+       "n": 6,
        "ccss": [
-        "2.MD.D.9"
+        "2.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "2.MD.D.9",
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the ribbon to the nearest inch.",
        "form_prompt": "Find the length of the ribbon to the nearest inch. ___ inches",
        "form": "as on paper",
@@ -2367,14 +2327,52 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "measure"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_1-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "Count the crayons that are 5 inches long.",
+       "form_prompt": "Count the crayons that are 5 inches long. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 crayons",
+       "answer_full": "3 crayons",
+       "points": 1,
+       "help": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "line_plot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2410,7 +2408,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
@@ -2464,7 +2462,7 @@
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
         "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W12",
+        "week": "W10",
         "problem": "Exit ticket 2",
         "helper": "half_line"
        },
@@ -2475,124 +2473,86 @@
        "id": "G2_MD_1-essential-post-2",
        "n": 2,
        "ccss": [
-        "2.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1",
-       "prompt": "Find the length of the line in millimeters.",
-       "form_prompt": "Find the length of the line in millimeters. ___ mm",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "65",
-       "accept": [
-        "65"
-       ],
-       "paper_answer": "65 mm",
-       "answer_full": "65 mm",
-       "points": 1,
-       "help": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ mm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-2.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_millimetres",
-        "title": "Measure in millimeters",
-        "url": "/lessons/g2-measure-in-millimetres/",
-        "week": "W13",
-        "problem": "Exit ticket 2",
-        "helper": "on_ruler"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7.5": "6.5",
-        "75": "65"
-       }
-      },
-      {
-       "id": "G2_MD_1-essential-post-3",
-       "n": 3,
-       "ccss": [
-        "2.MD.A.1",
-        "2.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
-       "prompt": "Find the length of the pencil.",
-       "form_prompt": "Find the length of the pencil. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 5",
-       "accept": [
-        "8; 5",
-        "8, 5"
-       ],
-       "paper_answer": "8 cm and 5 mm",
-       "answer_full": "8 cm and 5 mm",
-       "points": 1,
-       "help": "Say: \"Find the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ cm and ___ mm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-3.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_centimetres_and_millimetres",
-        "title": "Measure in centimeters and millimeters",
-        "url": "/lessons/g2-measure-in-centimetres-and-millimetres/",
-        "week": "W14",
-        "problem": "You Do 1",
-        "helper": "meas"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_MD_1-essential-post-4",
-       "n": 4,
-       "ccss": [
         "2.MD.A.4"
        ],
        "review": false,
        "ccss_label": "2.MD.A.4",
-       "prompt": "Order the lengths. Start with the longest.",
-       "form_prompt": "Order the lengths. Start with the longest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "Answers vary: length − width",
        "accept": [
-        "1"
+        "Answers vary: length − width",
+        "answers vary: length − width"
        ],
-       "paper_answer": "8 cm, 7 cm, 60 mm",
-       "answer_full": "8 cm, 7 cm, 60 mm",
+       "paper_answer": "Answers vary: length − width",
+       "answer_full": "Answers vary: length − width",
        "points": 1,
-       "help": "Say: \"Order the lengths. Start with the longest.\" Read the answer line: \"60 mm · 8 cm · 7 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the lengths. Start with the longest.\" Read the answer line: \"60 mm · 8 cm · 7 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "60 mm · 8 cm · 7 cm ___ , ___ , ___",
+       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-4.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
         "url": "/lessons/g2-compare-lengths/",
-        "week": "W15",
-        "problem": "Exit ticket 2",
+        "week": "W12",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-essential-post-5",
-       "n": 5,
+       "id": "G2_MD_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
+       "prompt": "Complete the column addition. The lengths are in cm.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "93",
+       "accept": [
+        "93"
+       ],
+       "paper_answer": "93 cm",
+       "answer_full": "93 cm",
+       "points": 1,
+       "help": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "G2_Add_lengths",
+        "title": "Add lengths",
+        "url": "/lessons/g2-add-lengths/",
+        "week": "W12",
+        "problem": "You Do 2",
+        "helper": "colc"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "35": "15",
+        "48": "78",
+        "83": "93"
+       }
+      },
+      {
+       "id": "G2_MD_1-essential-post-4",
+       "n": 4,
        "ccss": [
         "2.MD.B.5"
        ],
@@ -2617,12 +2577,12 @@
        "answer_line": "75 cm − 13 cm =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-5.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Subtract_lengths",
         "title": "Subtract lengths",
         "url": "/lessons/g2-subtract-lengths/",
-        "week": "W15",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -2634,8 +2594,8 @@
        }
       },
       {
-       "id": "G2_MD_1-essential-post-6",
-       "n": 6,
+       "id": "G2_MD_1-essential-post-5",
+       "n": 5,
        "ccss": [
         "2.MD.A.2",
         "2.MD.A.3"
@@ -2661,12 +2621,12 @@
        "answer_line": "___ inches ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-6.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Compare_units_inches_feet_yards_cm",
         "title": "Compare units: inches, feet, yards and centimeters",
         "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
-        "week": "W16",
+        "week": "W14",
         "problem": "You Do 4",
         "helper": "measure_two"
        },
@@ -2674,13 +2634,13 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_MD_1-essential-post-7",
-       "n": 7,
+       "id": "G2_MD_1-essential-post-6",
+       "n": 6,
        "ccss": [
-        "2.MD.D.9"
+        "2.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "2.MD.D.9",
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the length of the crayon to the nearest centimeter.",
        "form_prompt": "Find the length of the crayon to the nearest centimeter. ___ cm",
        "form": "as on paper",
@@ -2699,14 +2659,53 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-7.png",
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-6.png",
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
         "title": "Measure lengths of a set of objects to the nearest whole unit",
         "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "measure"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_1-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
+       "form_prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2: 1 X",
+       "accept": [
+        "2: 1 X",
+        "2: 1 x"
+       ],
+       "paper_answer": "2: 1 X",
+       "answer_full": "2: 1 X · 3: 2 Xs · 4: 1 X",
+       "points": 1,
+       "help": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-7.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "line_plot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2742,7 +2741,7 @@
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
@@ -2920,7 +2919,7 @@
      "level": "WARN",
      "where": "G2.MD.1 Part 1 10",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 2 of G1_Compare_lengths_and_heights as the lesson has it"
+     "msg": "no number to change: You Do 1 of G1_Compare_lengths_and_heights as the lesson has it"
     },
     {
      "level": "WARN",
@@ -3325,28 +3324,26 @@
     "id": "G2_MD_1-part1-G1-2",
     "n": 10,
     "ccss": [
-     "1.MD.A.1"
+     "1.NBT.B.3"
     ],
     "review": false,
-    "ccss_label": "1.MD.A.1",
-    "prompt": "Order the lengths. Start with the shortest.",
-    "form_prompt": "Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
+    "ccss_label": "1.NBT.B.3",
+    "prompt": "Circle the word.",
+    "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
     "choices": [],
-    "answer": "C; A; B",
+    "answer": "1",
     "accept": [
-     "C; A; B",
-     "C, A, B",
-     "c; a; b"
+     "1"
     ],
-    "paper_answer": "C, A, B",
-    "answer_full": "C, A, B",
+    "paper_answer": "shorter",
+    "answer_full": "shorter",
     "points": 1,
-    "help": "Say: \"Order the lengths. Start with the shortest.\" Point to the picture. Read the answer line: \"blank blank blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Point to the picture. Read the answer line: \"blank blank blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": null,
+    "answer_line": "A is longer shorter than B.",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-part1-G1-2.png",
@@ -3355,7 +3352,7 @@
      "title": "Compare lengths and heights",
      "url": "/lessons/g1-compare-lengths-and-heights/",
      "week": "W00",
-     "problem": "Exit ticket 2",
+     "problem": "You Do 1",
      "helper": "strips"
     },
     "how": "as in the lesson, no number to change",

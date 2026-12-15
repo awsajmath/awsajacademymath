@@ -153,7 +153,7 @@
       "level": "WARN",
       "where": "PK.G.5 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Select_shapes_for_a_purpose as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Select_shapes_for_a_purpose as the lesson has it"
      },
      {
       "level": "WARN",
@@ -498,8 +498,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the blue circle",
-       "answer_full": "the blue circle (the only blue one)",
+       "paper_answer": "the small triangle",
+       "answer_full": "the small triangle (the only small one)",
        "points": 1,
        "help": "Say: \"Circle the shape that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -513,8 +513,8 @@
         "title": "Select shapes for a purpose",
         "url": "/lessons/pk-select-shapes-for-a-purpose/",
         "week": "W30",
-        "problem": "You Do 1",
-        "helper": "opts"
+        "problem": "You Do 2",
+        "helper": "grid2"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -786,7 +786,7 @@
       "level": "WARN",
       "where": "PK.G.5 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Select_shapes_for_a_purpose as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Select_shapes_for_a_purpose as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1117,8 +1117,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the blue circle",
-       "answer_full": "the blue circle (the only blue one)",
+       "paper_answer": "the small triangle",
+       "answer_full": "the small triangle (the only small one)",
        "points": 1,
        "help": "Say: \"Circle the shape that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1132,8 +1132,8 @@
         "title": "Select shapes for a purpose",
         "url": "/lessons/pk-select-shapes-for-a-purpose/",
         "week": "W30",
-        "problem": "You Do 1",
-        "helper": "opts"
+        "problem": "You Do 2",
+        "helper": "grid2"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

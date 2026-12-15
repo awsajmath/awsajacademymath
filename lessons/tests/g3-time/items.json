@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W25",
+   "test_week": "W26",
    "lessons": [
     {
      "id": "G3_Years_months_weeks_and_days",
      "title": "Years, months, weeks and days",
-     "week": "W23",
+     "week": "W24",
      "codes": [
       "3.MD.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G3_Hours_minutes_and_seconds",
      "title": "Hours, minutes and seconds",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "3.MD.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G3_Convert_between_analogue_and_digital_times",
      "title": "Convert between analogue and digital times",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "3.MD.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G3_Convert_to_the_24_hour_clock",
      "title": "Convert to the 24 hour clock",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "3.MD.A.1"
      ],
@@ -68,7 +68,7 @@
     {
      "id": "G3_Convert_from_the_24_hour_clock",
      "title": "Convert from the 24 hour clock",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "3.MD.A.1"
      ],
@@ -77,19 +77,25 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
       "where": "G3.MD.4 Standard pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Hours_minutes_and_seconds as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Standard pre 3",
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
@@ -101,13 +107,19 @@
       "level": "WARN",
       "where": "G3.MD.4 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "msg": "no number to change: You Do 8 of G3_Hours_minutes_and_seconds as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Standard post 3",
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
@@ -122,7 +134,7 @@
      "name": "Pre-assessment",
      "paper": "g3-time/standard-pre.pdf",
      "key": "g3-time/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 5,
      "items": [
       {
@@ -133,22 +145,23 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 5 weeks = ___ days",
+       "prompt": "Write the days.",
+       "form_prompt": "Write the days.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "35",
+       "answer": "31; 30",
        "accept": [
-        "35"
+        "31; 30",
+        "31, 30"
        ],
-       "paper_answer": "35",
-       "answer_full": "35",
+       "paper_answer": "31; 30",
+       "answer_full": "31; 30",
        "points": 1,
-       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "5 weeks = ___ days",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-pre-1.png",
@@ -156,9 +169,9 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W23",
-        "problem": "You Do 1",
-        "helper": "weeks"
+        "week": "W24",
+        "problem": "You Do 2",
+        "helper": "ttable"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -171,22 +184,26 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Convert 4 minutes to seconds.",
-       "form_prompt": "Convert 4 minutes to seconds. 4 minutes = ___ seconds",
+       "prompt": "Circle the time it takes to brush your teeth.",
+       "form_prompt": "Circle the time it takes to brush your teeth.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "240",
-       "accept": [
-        "240"
+       "kind": "choice",
+       "choices": [
+        "2 hours",
+        "2 minutes",
+        "2 seconds"
        ],
-       "paper_answer": "240",
-       "answer_full": "240",
+       "answer": "2 minutes",
+       "accept": [
+        "2 minutes"
+       ],
+       "paper_answer": "2 minutes",
+       "answer_full": "2 minutes",
        "points": 1,
-       "help": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 minutes\", \"2 seconds\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 minutes\", \"2 seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 minutes = ___ seconds",
+       "answer_line": "2 hours 2 minutes 2 seconds",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-pre-2.png",
@@ -194,21 +211,21 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W23",
-        "problem": "Exit ticket 1",
+        "week": "W25",
+        "problem": "You Do 3",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       },
       {
        "id": "G3_MD_4-standard-pre-3",
        "n": 3,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -232,7 +249,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -273,7 +290,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W25",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -313,7 +330,7 @@
         "id": "G3_Convert_from_the_24_hour_clock",
         "title": "Convert from the 24 hour clock",
         "url": "/lessons/g3-convert-from-the-24-hour-clock/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "dclock"
        },
@@ -321,8 +338,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 5,
-     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 10"
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 9"
     },
     "post": {
      "name": "Post-assessment",
@@ -339,33 +356,32 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Write the days.",
-       "form_prompt": "Write the days.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle True or False. A month is always 4 weeks.",
+       "form_prompt": "Circle True or False. A month is always 4 weeks. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "31; 30",
+       "answer": "1",
        "accept": [
-        "31; 30",
-        "31, 30"
+        "1"
        ],
-       "paper_answer": "31; 30",
-       "answer_full": "31; 30",
+       "paper_answer": "False",
+       "answer_full": "False. 4 weeks = 28 days. Most months have 30 or 31 days.",
        "points": 1,
-       "help": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False. A month is always 4 weeks.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. A month is always 4 weeks.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "True False",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W23",
-        "problem": "You Do 2",
-        "helper": "ttable"
+        "week": "W24",
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -378,34 +394,32 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Circle the longer time.",
-       "form_prompt": "Circle the longer time.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "360 seconds",
-        "5 minutes"
-       ],
-       "answer": "360 seconds",
+       "prompt": "Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong.",
+       "form_prompt": "Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong. 2 minutes = (a) ___ seconds. 90 seconds is (b) ___ than 2 minutes. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "120; 120",
        "accept": [
-        "360 seconds"
+        "120; 120",
+        "120, 120"
        ],
-       "paper_answer": "360 seconds",
-       "answer_full": "360 seconds (6 minutes)",
+       "paper_answer": "120; shorter",
+       "answer_full": "120; shorter (90 < 120)",
        "points": 1,
-       "help": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong.\" Read the answer line: \"2 minutes = blank seconds. 90 seconds is blank than 2 minutes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong.\" Read the answer line: \"2 minutes = blank seconds. 90 seconds is blank than 2 minutes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "360 seconds 5 minutes",
-       "scoring": "auto",
+       "answer_line": "2 minutes = ___ seconds. 90 seconds is ___ than 2 minutes.",
+       "scoring": "teacher",
        "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
+        "week": "W25",
+        "problem": "You Do 8",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -415,10 +429,10 @@
        "id": "G3_MD_4-standard-post-3",
        "n": 3,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -442,7 +456,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -483,7 +497,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W25",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -523,7 +537,7 @@
         "id": "G3_Convert_from_the_24_hour_clock",
         "title": "Convert from the 24 hour clock",
         "url": "/lessons/g3-convert-from-the-24-hour-clock/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "dclock"
        },
@@ -537,12 +551,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W25",
+   "test_week": "W27",
    "lessons": [
     {
      "id": "G3_Years_months_weeks_and_days",
      "title": "Years, months, weeks and days",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "3.MD.A.1"
      ],
@@ -551,7 +565,7 @@
     {
      "id": "G3_Hours_minutes_and_seconds",
      "title": "Hours, minutes and seconds",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "3.MD.A.1"
      ],
@@ -560,7 +574,7 @@
     {
      "id": "G3_Convert_between_analogue_and_digital_times",
      "title": "Convert between analogue and digital times",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "3.MD.A.1"
      ],
@@ -569,7 +583,7 @@
     {
      "id": "G3_Convert_to_the_24_hour_clock",
      "title": "Convert to the 24 hour clock",
-     "week": "W25",
+     "week": "W27",
      "codes": [
       "3.MD.A.1"
      ],
@@ -578,55 +592,67 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
       "where": "G3.MD.4 Priority pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Priority pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Hours_minutes_and_seconds as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Priority pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Priority pre 5",
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 7 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 8 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "msg": "no number to change: You Do 8 of G3_Hours_minutes_and_seconds as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Priority post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Priority post 5",
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      }
     ]
    },
@@ -636,49 +662,11 @@
      "paper": "g3-time/priority-pre.pdf",
      "key": "g3-time/priority-pre-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G3_MD_4-priority-pre-1",
        "n": 1,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 5 weeks = ___ days",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "35",
-       "accept": [
-        "35"
-       ],
-       "paper_answer": "35",
-       "answer_full": "35",
-       "points": 1,
-       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "5 weeks = ___ days",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-1.png",
-       "source_lesson": {
-        "id": "G3_Years_months_weeks_and_days",
-        "title": "Years, months, weeks and days",
-        "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W23",
-        "problem": "You Do 1",
-        "helper": "weeks"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_4-priority-pre-2",
-       "n": 2,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -703,14 +691,52 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Years_months_weeks_and_days",
+        "title": "Years, months, weeks and days",
+        "url": "/lessons/g3-years-months-weeks-and-days/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "ttable"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_4-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Circle True or False. A month is always 4 weeks.",
+       "form_prompt": "Circle True or False. A month is always 4 weeks. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. 4 weeks = 28 days. Most months have 30 or 31 days.",
+       "points": 1,
+       "help": "Say: \"Circle True or False. A month is always 4 weeks.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. A month is always 4 weeks.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W23",
-        "problem": "You Do 2",
-        "helper": "ttable"
+        "week": "W25",
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -723,22 +749,26 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Convert 4 minutes to seconds.",
-       "form_prompt": "Convert 4 minutes to seconds. 4 minutes = ___ seconds",
+       "prompt": "Circle the time it takes to brush your teeth.",
+       "form_prompt": "Circle the time it takes to brush your teeth.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "240",
-       "accept": [
-        "240"
+       "kind": "choice",
+       "choices": [
+        "2 hours",
+        "2 minutes",
+        "2 seconds"
        ],
-       "paper_answer": "240",
-       "answer_full": "240",
+       "answer": "2 minutes",
+       "accept": [
+        "2 minutes"
+       ],
+       "paper_answer": "2 minutes",
+       "answer_full": "2 minutes",
        "points": 1,
-       "help": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 minutes\", \"2 seconds\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 minutes\", \"2 seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 minutes = ___ seconds",
+       "answer_line": "2 hours 2 minutes 2 seconds",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-3.png",
@@ -746,62 +776,21 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W24",
-        "problem": "Exit ticket 1",
+        "week": "W25",
+        "problem": "You Do 3",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       },
       {
        "id": "G3_MD_4-priority-pre-4",
        "n": 4,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Circle the longer time.",
-       "form_prompt": "Circle the longer time.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "360 seconds",
-        "5 minutes"
-       ],
-       "answer": "360 seconds",
-       "accept": [
-        "360 seconds"
-       ],
-       "paper_answer": "360 seconds",
-       "answer_full": "360 seconds (6 minutes)",
-       "points": 1,
-       "help": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "360 seconds 5 minutes",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-4.png",
-       "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W24",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_4-priority-pre-5",
-       "n": 5,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -820,12 +809,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-5.png",
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -836,13 +825,13 @@
        }
       },
       {
-       "id": "G3_MD_4-priority-pre-6",
-       "n": 6,
+       "id": "G3_MD_4-priority-pre-5",
+       "n": 5,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
        "prompt": "It is morning. Write the digital time.",
        "form_prompt": "It is morning. Write the digital time. ___ a.m.",
        "form": "as on paper",
@@ -861,12 +850,12 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-6.png",
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -876,8 +865,8 @@
        }
       },
       {
-       "id": "G3_MD_4-priority-pre-7",
-       "n": 7,
+       "id": "G3_MD_4-priority-pre-6",
+       "n": 6,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -906,7 +895,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W25",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -916,8 +905,8 @@
        }
       },
       {
-       "id": "G3_MD_4-priority-pre-8",
-       "n": 8,
+       "id": "G3_MD_4-priority-pre-7",
+       "n": 7,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -946,7 +935,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W25",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "Constant"
        },
@@ -956,15 +945,15 @@
        }
       }
      ],
-     "part1_items": 5,
-     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 13"
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 11"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g3-time/priority-post.pdf",
      "key": "g3-time/priority-post-key.pdf",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G3_MD_4-priority-post-1",
@@ -974,32 +963,32 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 6 weeks = (a) ___ days 60 months = (b) ___ years Type the answers in order, with a ; between them.",
+       "prompt": "2020 was a leap year. Is 2032 a leap year? Explain.",
+       "form_prompt": "2020 was a leap year. Is 2032 a leap year? Explain. Yes No 2032 − 2020 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "42; 5",
+       "answer": "12; 12; 3",
        "accept": [
-        "42; 5",
-        "42, 5"
+        "12; 12; 3",
+        "12, 12, 3"
        ],
-       "paper_answer": "5",
-       "answer_full": "42; 5",
+       "paper_answer": "Yes",
+       "answer_full": "Yes. 2032 − 2020 = 12. 12 ÷ 4 = 3, so it is 3 jumps of 4.",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"6 weeks = blank days 60 months = blank years\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"6 weeks = blank days 60 months = blank years\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"2020 was a leap year. Is 2032 a leap year? Explain.\" Read the answer line: \"Yes No 2032 − 2020 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"2020 was a leap year. Is 2032 a leap year? Explain.\" Read the answer line: \"Yes No 2032 − 2020 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6 weeks = ___ days 60 months = ___ years",
-       "scoring": "auto",
+       "answer_line": "Yes No 2032 − 2020 = ___ ___ ÷ 4 = ___",
+       "scoring": "teacher",
        "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W23",
-        "problem": "Exit ticket 1",
+        "week": "W25",
+        "problem": "You Do 7",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1013,32 +1002,38 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.",
+       "form_prompt": "Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) always true",
+        "b) sometimes true",
+        "c) never true"
        ],
-       "paper_answer": "14, 28, 42",
-       "answer_full": "14, 28, 42",
+       "answer": "b) sometimes true",
+       "accept": [
+        "b) sometimes true",
+        "b",
+        "sometimes true"
+       ],
+       "paper_answer": "b) sometimes true",
+       "answer_full": "b) sometimes true. March + April: 31 + 30 = 61 (July + August is 62).",
        "points": 1,
-       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a) always true b) sometimes true c) never true Example: ___ days + ___ days = 61 days",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W23",
-        "problem": "You Do 4",
-        "helper": "ttable"
+        "week": "W25",
+        "problem": "You Do 8",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1051,31 +1046,32 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Convert 2 minutes to seconds.",
-       "form_prompt": "Convert 2 minutes to seconds. 2 minutes = ___ seconds",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong.",
+       "form_prompt": "Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong. 2 minutes = (a) ___ seconds. 90 seconds is (b) ___ than 2 minutes. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "120",
+       "answer": "120; 120",
        "accept": [
-        "120"
+        "120; 120",
+        "120, 120"
        ],
-       "paper_answer": "120",
-       "answer_full": "120",
+       "paper_answer": "120; shorter",
+       "answer_full": "120; shorter (90 < 120)",
        "points": 1,
-       "help": "Say: \"Convert 2 minutes to seconds.\" Read the answer line: \"2 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 2 minutes to seconds.\" Read the answer line: \"2 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong.\" Read the answer line: \"2 minutes = blank seconds. 90 seconds is blank than 2 minutes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong.\" Read the answer line: \"2 minutes = blank seconds. 90 seconds is blank than 2 minutes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 minutes = ___ seconds",
-       "scoring": "auto",
+       "answer_line": "2 minutes = ___ seconds. 90 seconds is ___ than 2 minutes.",
+       "scoring": "teacher",
        "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W24",
-        "problem": "You Do 1",
+        "week": "W25",
+        "problem": "You Do 8",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -1085,48 +1081,10 @@
        "id": "G3_MD_4-priority-post-4",
        "n": 4,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Convert 3 days to hours.",
-       "form_prompt": "Convert 3 days to hours. 3 days = ___ hours",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "72",
-       "accept": [
-        "72"
-       ],
-       "paper_answer": "72",
-       "answer_full": "72",
-       "points": 1,
-       "help": "Say: \"Convert 3 days to hours.\" Read the answer line: \"3 days = blank hours\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 3 days to hours.\" Read the answer line: \"3 days = blank hours\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 days = ___ hours",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-4.png",
-       "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W24",
-        "problem": "You Do 2",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_4-priority-post-5",
-       "n": 5,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -1145,12 +1103,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-5.png",
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -1161,13 +1119,13 @@
        }
       },
       {
-       "id": "G3_MD_4-priority-post-6",
-       "n": 6,
+       "id": "G3_MD_4-priority-post-5",
+       "n": 5,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
        "prompt": "It is morning. Write the digital time.",
        "form_prompt": "It is morning. Write the digital time. ___ a.m.",
        "form": "as on paper",
@@ -1186,12 +1144,12 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-6.png",
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -1201,8 +1159,8 @@
        }
       },
       {
-       "id": "G3_MD_4-priority-post-7",
-       "n": 7,
+       "id": "G3_MD_4-priority-post-6",
+       "n": 6,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -1231,7 +1189,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W25",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -1241,8 +1199,8 @@
        }
       },
       {
-       "id": "G3_MD_4-priority-post-8",
-       "n": 8,
+       "id": "G3_MD_4-priority-post-7",
+       "n": 7,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -1271,7 +1229,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W25",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "Constant"
        },
@@ -1287,12 +1245,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W26",
+   "test_week": "W27",
    "lessons": [
     {
      "id": "G3_Years_months_weeks_and_days",
      "title": "Years, months, weeks and days",
-     "week": "W24",
+     "week": "W26",
      "codes": [
       "3.MD.A.1"
      ],
@@ -1301,7 +1259,7 @@
     {
      "id": "G3_Hours_minutes_and_seconds",
      "title": "Hours, minutes and seconds",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "3.MD.A.1"
      ],
@@ -1310,7 +1268,7 @@
     {
      "id": "G3_Convert_between_analogue_and_digital_times",
      "title": "Convert between analogue and digital times",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "3.MD.A.1"
      ],
@@ -1319,7 +1277,7 @@
     {
      "id": "G3_Convert_to_the_24_hour_clock",
      "title": "Convert to the 24 hour clock",
-     "week": "W26",
+     "week": "W27",
      "codes": [
       "3.MD.A.1"
      ],
@@ -1328,55 +1286,67 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
       "where": "G3.MD.4 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Hours_minutes_and_seconds as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Essential pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Essential pre 5",
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 7 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 8 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "msg": "no number to change: You Do 8 of G3_Hours_minutes_and_seconds as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.4 Essential post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Essential post 5",
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      }
     ]
    },
@@ -1386,49 +1356,11 @@
      "paper": "g3-time/essential-pre.pdf",
      "key": "g3-time/essential-pre-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G3_MD_4-essential-pre-1",
        "n": 1,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 5 weeks = ___ days",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "35",
-       "accept": [
-        "35"
-       ],
-       "paper_answer": "35",
-       "answer_full": "35",
-       "points": 1,
-       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "5 weeks = ___ days",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-1.png",
-       "source_lesson": {
-        "id": "G3_Years_months_weeks_and_days",
-        "title": "Years, months, weeks and days",
-        "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W24",
-        "problem": "You Do 1",
-        "helper": "weeks"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_4-essential-pre-2",
-       "n": 2,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -1453,14 +1385,52 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Years_months_weeks_and_days",
+        "title": "Years, months, weeks and days",
+        "url": "/lessons/g3-years-months-weeks-and-days/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "ttable"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_4-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "Circle True or False. A month is always 4 weeks.",
+       "form_prompt": "Circle True or False. A month is always 4 weeks. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. 4 weeks = 28 days. Most months have 30 or 31 days.",
+       "points": 1,
+       "help": "Say: \"Circle True or False. A month is always 4 weeks.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. A month is always 4 weeks.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W24",
-        "problem": "You Do 2",
-        "helper": "ttable"
+        "week": "W26",
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1473,22 +1443,26 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Convert 4 minutes to seconds.",
-       "form_prompt": "Convert 4 minutes to seconds. 4 minutes = ___ seconds",
+       "prompt": "Circle the time it takes to brush your teeth.",
+       "form_prompt": "Circle the time it takes to brush your teeth.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "240",
-       "accept": [
-        "240"
+       "kind": "choice",
+       "choices": [
+        "2 hours",
+        "2 minutes",
+        "2 seconds"
        ],
-       "paper_answer": "240",
-       "answer_full": "240",
+       "answer": "2 minutes",
+       "accept": [
+        "2 minutes"
+       ],
+       "paper_answer": "2 minutes",
+       "answer_full": "2 minutes",
        "points": 1,
-       "help": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 minutes\", \"2 seconds\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 minutes\", \"2 seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 minutes = ___ seconds",
+       "answer_line": "2 hours 2 minutes 2 seconds",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-3.png",
@@ -1496,62 +1470,21 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W25",
-        "problem": "Exit ticket 1",
+        "week": "W26",
+        "problem": "You Do 3",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       },
       {
        "id": "G3_MD_4-essential-pre-4",
        "n": 4,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Circle the longer time.",
-       "form_prompt": "Circle the longer time.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "360 seconds",
-        "5 minutes"
-       ],
-       "answer": "360 seconds",
-       "accept": [
-        "360 seconds"
-       ],
-       "paper_answer": "360 seconds",
-       "answer_full": "360 seconds (6 minutes)",
-       "points": 1,
-       "help": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "360 seconds 5 minutes",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W25",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_4-essential-pre-5",
-       "n": 5,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -1570,12 +1503,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-5.png",
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -1586,13 +1519,13 @@
        }
       },
       {
-       "id": "G3_MD_4-essential-pre-6",
-       "n": 6,
+       "id": "G3_MD_4-essential-pre-5",
+       "n": 5,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
        "prompt": "It is morning. Write the digital time.",
        "form_prompt": "It is morning. Write the digital time. ___ a.m.",
        "form": "as on paper",
@@ -1611,12 +1544,12 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-6.png",
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -1626,8 +1559,8 @@
        }
       },
       {
-       "id": "G3_MD_4-essential-pre-7",
-       "n": 7,
+       "id": "G3_MD_4-essential-pre-6",
+       "n": 6,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -1656,7 +1589,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W26",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -1666,8 +1599,8 @@
        }
       },
       {
-       "id": "G3_MD_4-essential-pre-8",
-       "n": 8,
+       "id": "G3_MD_4-essential-pre-7",
+       "n": 7,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -1696,7 +1629,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W26",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "Constant"
        },
@@ -1706,15 +1639,15 @@
        }
       }
      ],
-     "part1_items": 5,
-     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 13"
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 11"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g3-time/essential-post.pdf",
      "key": "g3-time/essential-post-key.pdf",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G3_MD_4-essential-post-1",
@@ -1724,32 +1657,32 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 6 weeks = (a) ___ days 60 months = (b) ___ years Type the answers in order, with a ; between them.",
+       "prompt": "2020 was a leap year. Is 2032 a leap year? Explain.",
+       "form_prompt": "2020 was a leap year. Is 2032 a leap year? Explain. Yes No 2032 − 2020 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "42; 5",
+       "answer": "12; 12; 3",
        "accept": [
-        "42; 5",
-        "42, 5"
+        "12; 12; 3",
+        "12, 12, 3"
        ],
-       "paper_answer": "5",
-       "answer_full": "42; 5",
+       "paper_answer": "Yes",
+       "answer_full": "Yes. 2032 − 2020 = 12. 12 ÷ 4 = 3, so it is 3 jumps of 4.",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"6 weeks = blank days 60 months = blank years\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"6 weeks = blank days 60 months = blank years\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"2020 was a leap year. Is 2032 a leap year? Explain.\" Read the answer line: \"Yes No 2032 − 2020 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"2020 was a leap year. Is 2032 a leap year? Explain.\" Read the answer line: \"Yes No 2032 − 2020 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6 weeks = ___ days 60 months = ___ years",
-       "scoring": "auto",
+       "answer_line": "Yes No 2032 − 2020 = ___ ___ ÷ 4 = ___",
+       "scoring": "teacher",
        "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W24",
-        "problem": "Exit ticket 1",
+        "week": "W26",
+        "problem": "You Do 7",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1763,32 +1696,38 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.",
+       "form_prompt": "Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) always true",
+        "b) sometimes true",
+        "c) never true"
        ],
-       "paper_answer": "14, 28, 42",
-       "answer_full": "14, 28, 42",
+       "answer": "b) sometimes true",
+       "accept": [
+        "b) sometimes true",
+        "b",
+        "sometimes true"
+       ],
+       "paper_answer": "b) sometimes true",
+       "answer_full": "b) sometimes true. March + April: 31 + 30 = 61 (July + August is 62).",
        "points": 1,
-       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “2 months is the same as 61 days.” Circle your answer. Explain.\" Read the choices: \"a) always true\", \"b) sometimes true\", \"c) never true\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a) always true b) sometimes true c) never true Example: ___ days + ___ days = 61 days",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W24",
-        "problem": "You Do 4",
-        "helper": "ttable"
+        "week": "W26",
+        "problem": "You Do 8",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1801,31 +1740,32 @@
        ],
        "review": false,
        "ccss_label": "3.MD.A.1",
-       "prompt": "Convert 2 minutes to seconds.",
-       "form_prompt": "Convert 2 minutes to seconds. 2 minutes = ___ seconds",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong.",
+       "form_prompt": "Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong. 2 minutes = (a) ___ seconds. 90 seconds is (b) ___ than 2 minutes. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "120",
+       "answer": "120; 120",
        "accept": [
-        "120"
+        "120; 120",
+        "120, 120"
        ],
-       "paper_answer": "120",
-       "answer_full": "120",
+       "paper_answer": "120; shorter",
+       "answer_full": "120; shorter (90 < 120)",
        "points": 1,
-       "help": "Say: \"Convert 2 minutes to seconds.\" Read the answer line: \"2 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 2 minutes to seconds.\" Read the answer line: \"2 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong.\" Read the answer line: \"2 minutes = blank seconds. 90 seconds is blank than 2 minutes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Mo says: “90 seconds is longer than 2 minutes.” Explain why Mo is wrong.\" Read the answer line: \"2 minutes = blank seconds. 90 seconds is blank than 2 minutes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 minutes = ___ seconds",
-       "scoring": "auto",
+       "answer_line": "2 minutes = ___ seconds. 90 seconds is ___ than 2 minutes.",
+       "scoring": "teacher",
        "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W25",
-        "problem": "You Do 1",
+        "week": "W26",
+        "problem": "You Do 8",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -1835,48 +1775,10 @@
        "id": "G3_MD_4-essential-post-4",
        "n": 4,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Convert 3 days to hours.",
-       "form_prompt": "Convert 3 days to hours. 3 days = ___ hours",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "72",
-       "accept": [
-        "72"
-       ],
-       "paper_answer": "72",
-       "answer_full": "72",
-       "points": 1,
-       "help": "Say: \"Convert 3 days to hours.\" Read the answer line: \"3 days = blank hours\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 3 days to hours.\" Read the answer line: \"3 days = blank hours\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 days = ___ hours",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-4.png",
-       "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W25",
-        "problem": "You Do 2",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_MD_4-essential-post-5",
-       "n": 5,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
        "prompt": "Write the digital time.",
        "form_prompt": "Write the digital time.",
        "form": "as on paper",
@@ -1895,12 +1797,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-5.png",
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -1911,13 +1813,13 @@
        }
       },
       {
-       "id": "G3_MD_4-essential-post-6",
-       "n": 6,
+       "id": "G3_MD_4-essential-post-5",
+       "n": 5,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
        "prompt": "It is morning. Write the digital time.",
        "form_prompt": "It is morning. Write the digital time. ___ a.m.",
        "form": "as on paper",
@@ -1936,12 +1838,12 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-6.png",
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -1951,8 +1853,8 @@
        }
       },
       {
-       "id": "G3_MD_4-essential-post-7",
-       "n": 7,
+       "id": "G3_MD_4-essential-post-6",
+       "n": 6,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -1981,7 +1883,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W26",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -1991,8 +1893,8 @@
        }
       },
       {
-       "id": "G3_MD_4-essential-post-8",
-       "n": 8,
+       "id": "G3_MD_4-essential-post-7",
+       "n": 7,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -2021,7 +1923,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W26",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "Constant"
        },
@@ -2046,7 +1948,8 @@
   "stop_rule": "Stop rule: start at Section A (Kindergarten) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Kindergarten; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": true,
   "notes": [
-   "Skill 2 (Hours, minutes and seconds): no K item of a K CCSS standard on its ladder, so K is skipped for it"
+   "Skill 2 (Hours, minutes and seconds): no K item of a K CCSS standard on its ladder, so K is skipped for it",
+   "Skill 2 (Hours, minutes and seconds): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
   ],
   "none_why": null,
   "skills": [
@@ -2065,9 +1968,9 @@
       "title": "Equal parts"
      },
      "G1": {
-      "slug": "g1-hours-in-a-day",
-      "lesson": "G1_Hours_in_a_day",
-      "title": "Hours in a day"
+      "slug": "g1-o-clock-and-half-past",
+      "lesson": "G1_Oclock_and_half_past",
+      "title": "O'clock and half past"
      },
      "G2": {
       "slug": "g2-years-months-and-days",
@@ -2086,11 +1989,7 @@
     ],
     "rungs": {
      "K": null,
-     "G1": {
-      "slug": "g1-minutes-in-an-hour",
-      "lesson": "G1_Minutes_in_an_hour",
-      "title": "Minutes in an hour"
-     },
+     "G1": null,
      "G2": {
       "slug": "g2-minutes-and-seconds",
       "lesson": "G2_Minutes_and_seconds",
@@ -2101,7 +2000,7 @@
   ],
   "gate": {
    "fail": 0,
-   "warn": 6,
+   "warn": 5,
    "findings": [
     {
      "level": "WARN",
@@ -2111,33 +2010,27 @@
     },
     {
      "level": "WARN",
-     "where": "G3.MD.4 Part 1 2",
-     "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G1_Hours_in_a_day as the lesson has it"
-    },
-    {
-     "level": "WARN",
      "where": "G3.MD.4 Part 1 3",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 2 of G1_Minutes_in_an_hour as the lesson has it"
+     "msg": "no number to change: You Do 5 of G2_Years_months_and_days as the lesson has it"
     },
     {
      "level": "WARN",
      "where": "G3.MD.4 Part 1 4",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G2_Years_months_and_days as the lesson has it"
-    },
-    {
-     "level": "WARN",
-     "where": "G3.MD.4 Part 1 5",
-     "rule": "numbers",
-     "msg": "no number to change: You Do 2 of G2_Minutes_and_seconds as the lesson has it"
+     "msg": "no number to change: Exit ticket 2 of G2_Minutes_and_seconds as the lesson has it"
     },
     {
      "level": "WARN",
      "where": "G3.MD.4 Part 1",
      "rule": "thin",
      "msg": "Skill 2 (Hours, minutes and seconds): no K item of a K CCSS standard on its ladder, so K is skipped for it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.MD.4 Part 1",
+     "rule": "thin",
+     "msg": "Skill 2 (Hours, minutes and seconds): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
     }
    ]
   },
@@ -2146,10 +2039,10 @@
     "id": "G3_MD_4-part1-K-1",
     "n": 1,
     "ccss": [
-     "K.G.B.6"
+     "K.CC.C.6"
     ],
     "review": false,
-    "ccss_label": "K.G.B.6",
+    "ccss_label": "K.CC.C.6",
     "prompt": "Are the groups equal? Circle.",
     "form_prompt": "Are the groups equal? Circle.",
     "form": "as on paper",
@@ -2195,115 +2088,77 @@
     ],
     "review": false,
     "ccss_label": "1.MD.B.3",
-    "prompt": "How many hours in 1 day?",
-    "form_prompt": "How many hours in 1 day? ___ hours",
-    "form": "as on paper",
-    "kind": "number",
+    "prompt": "Write the time.",
+    "form_prompt": "Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
     "choices": [],
-    "answer": "24",
+    "answer": "half past 7; 7:30",
     "accept": [
-     "24"
+     "half past 7; 7:30",
+     "half past 7, 7:30"
     ],
-    "paper_answer": "24 hours",
-    "answer_full": "24 hours",
+    "paper_answer": "half past 7; 7:30",
+    "answer_full": "half past 7; 7:30",
     "points": 1,
-    "help": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "___ hours",
-    "scoring": "auto",
-    "picture": false,
+    "answer_line": "It is half past ___ . ___ : ___",
+    "scoring": "teacher",
+    "picture": true,
     "image": "/lessons/tests/g3-time/img/G3_MD_4-part1-G1-1.png",
     "source_lesson": {
-     "id": "G1_Hours_in_a_day",
-     "title": "Hours in a day",
-     "url": "/lessons/g1-hours-in-a-day/",
-     "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "Constant"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G1",
-    "skill": 1,
-    "rung": "g1-hours-in-a-day"
-   },
-   {
-    "id": "G3_MD_4-part1-G1-2",
-    "n": 3,
-    "ccss": [
-     "1.MD.B.3"
-    ],
-    "review": false,
-    "ccss_label": "1.MD.B.3",
-    "prompt": "1 hour and 15 minutes. How many minutes?",
-    "form_prompt": "1 hour and 15 minutes. How many minutes? ___ minutes",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "75",
-    "accept": [
-     "75"
-    ],
-    "paper_answer": "75",
-    "answer_full": "75",
-    "points": 1,
-    "help": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "___ minutes",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g3-time/img/G3_MD_4-part1-G1-2.png",
-    "source_lesson": {
-     "id": "G1_Minutes_in_an_hour",
-     "title": "Minutes in an hour",
-     "url": "/lessons/g1-minutes-in-an-hour/",
+     "id": "G1_Oclock_and_half_past",
+     "title": "O'clock and half past",
+     "url": "/lessons/g1-o-clock-and-half-past/",
      "week": "W00",
      "problem": "Exit ticket 2",
-     "helper": "min_bar"
+     "helper": "clk"
     },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
+    "how": "numbers changed",
+    "numbers_changed": {
+     "8": "7"
+    },
     "grade": "G1",
-    "skill": 2,
-    "rung": "g1-minutes-in-an-hour"
+    "skill": 1,
+    "rung": "g1-o-clock-and-half-past"
    },
    {
     "id": "G3_MD_4-part1-G2-1",
-    "n": 4,
+    "n": 3,
     "ccss": [
      "2.MD.C.7"
     ],
     "review": false,
     "ccss_label": "2.MD.C.7",
-    "prompt": "Complete.",
-    "form_prompt": "Complete. A year has (a) ___ days. A leap year has (b) ___ days. Type the answers in order, with a ; between them.",
-    "form": "rephrased",
+    "prompt": "Use the calendar. Write the day for June 15.",
+    "form_prompt": "Use the calendar. Write the day for June 15. June 15 is a ___ .",
+    "form": "as on paper",
     "kind": "text",
     "choices": [],
-    "answer": "365; 366",
+    "answer": "Tuesday",
     "accept": [
-     "365; 366",
-     "365, 366"
+     "Tuesday",
+     "tuesday"
     ],
-    "paper_answer": "366",
-    "answer_full": "365; 366",
+    "paper_answer": "Tuesday",
+    "answer_full": "Tuesday",
     "points": 1,
-    "help": "Say: \"Complete.\" Read the answer line: \"A year has blank days. A leap year has blank days.\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Complete.\" Read the answer line: \"A year has blank days. A leap year has blank days.\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Use the calendar. Write the day for June 15.\" Point to the picture. Read the answer line: \"June 15 is a blank .\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Use the calendar. Write the day for June 15.\" Point to the picture. Read the answer line: \"June 15 is a blank .\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "A year has ___ days. A leap year has ___ days.",
+    "answer_line": "June 15 is a ___ .",
     "scoring": "auto",
-    "picture": false,
+    "picture": true,
     "image": "/lessons/tests/g3-time/img/G3_MD_4-part1-G2-1.png",
     "source_lesson": {
      "id": "G2_Years_months_and_days",
      "title": "Years, months and days",
      "url": "/lessons/g2-years-months-and-days/",
      "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "Constant"
+     "problem": "You Do 5",
+     "helper": "calendar"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
@@ -2313,39 +2168,42 @@
    },
    {
     "id": "G3_MD_4-part1-G2-2",
-    "n": 5,
+    "n": 4,
     "ccss": [
      "2.MD.C.7"
     ],
     "review": false,
     "ccss_label": "2.MD.C.7",
-    "prompt": "Read the stopwatch. Write the time.",
-    "form_prompt": "Read the stopwatch. Write the time. (a) ___ minutes and (b) ___ seconds Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
-    "choices": [],
-    "answer": "3; 25",
-    "accept": [
-     "3; 25",
-     "3, 25"
+    "prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
+    "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "Yes",
+     "No"
     ],
-    "paper_answer": "3 minutes and 25 seconds",
-    "answer_full": "3 minutes and 25 seconds",
+    "answer": "No: 5 minutes and 27 seconds",
+    "accept": [
+     "No: 5 minutes and 27 seconds",
+     "no: 5 minutes and 27 seconds"
+    ],
+    "paper_answer": "No: 5 minutes and 27 seconds",
+    "answer_full": "No: 5 minutes and 27 seconds",
     "points": 1,
-    "help": "Say: \"Read the stopwatch. Write the time.\" Point to the picture. Read the answer line: \"blank minutes and blank seconds\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Read the stopwatch. Write the time.\" Point to the picture. Read the answer line: \"blank minutes and blank seconds\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.\" Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.\" Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "___ minutes and ___ seconds",
+    "answer_line": "Yes No 327 seconds = ___ minutes and ___ seconds",
     "scoring": "auto",
-    "picture": true,
+    "picture": false,
     "image": "/lessons/tests/g3-time/img/G3_MD_4-part1-G2-2.png",
     "source_lesson": {
      "id": "G2_Minutes_and_seconds",
      "title": "Minutes and seconds",
      "url": "/lessons/g2-minutes-and-seconds/",
      "week": "W00",
-     "problem": "You Do 2",
-     "helper": "stopwatch"
+     "problem": "Exit ticket 2",
+     "helper": "Constant"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},

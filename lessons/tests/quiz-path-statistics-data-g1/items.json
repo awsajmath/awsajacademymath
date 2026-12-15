@@ -25,12 +25,14 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Statistics and data pathway · review day",
      "paper": "quiz-path-statistics-data-g1/w01.pdf",
      "key": "quiz-path-statistics-data-g1/w01-key.pdf",
      "html": "quiz-path-statistics-data-g1/w01.html",
      "key_html": "quiz-path-statistics-data-g1/w01-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
@@ -82,7 +84,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {

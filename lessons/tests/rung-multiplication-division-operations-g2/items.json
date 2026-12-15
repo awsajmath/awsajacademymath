@@ -39,11 +39,20 @@
      "tested": true
     },
     {
-     "id": "G2_Multiples_of_2",
-     "title": "Multiples of 2",
+     "id": "G2_Use_arrays",
+     "title": "Use arrays",
      "week": "W00",
      "codes": [
-      "2.OA.C.3",
+      "2.OA.C.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Multiples_of_5_and_10",
+     "title": "Multiples of 5 and 10",
+     "week": "W00",
+     "codes": [
+      "2.NBT.A.2",
       "2.OA.C.4"
      ],
      "tested": true
@@ -60,7 +69,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 15,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
@@ -70,25 +79,31 @@
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G2 Step pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Multiples_of_2 as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G2 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Multiples_of_2 as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Use_arrays as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G2 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Odd_and_even_numbers as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Multiples_of_5_and_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G2 Step pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Multiples_of_5_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.G2 Step pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Odd_and_even_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.G2 Step pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Odd_and_even_numbers as the lesson has it"
      },
@@ -100,25 +115,31 @@
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G2 Step post 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Multiples_of_2 as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G2 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Multiples_of_2 as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Use_arrays as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G2 Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Odd_and_even_numbers as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Multiples_of_5_and_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G2 Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Multiples_of_5_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.G2 Step post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Odd_and_even_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.G2 Step post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Odd_and_even_numbers as the lesson has it"
      },
@@ -130,25 +151,31 @@
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G2 Step postb 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Multiples_of_2 as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G2 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G2_Multiples_of_2 as the lesson has it"
+      "msg": "no number to change: You Do 4 of G2_Use_arrays as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G2 Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G2_Odd_and_even_numbers as the lesson has it"
+      "msg": "no number to change: You Do 4 of G2_Multiples_of_5_and_10 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G2 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G2_Multiples_of_5_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.G2 Step postb 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G2_Odd_and_even_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.G2 Step postb 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G2_Odd_and_even_numbers as the lesson has it"
      }
@@ -159,8 +186,8 @@
      "name": "Before",
      "paper": "rung-multiplication-division-operations-g2/rung-pre.pdf",
      "key": "rung-multiplication-division-operations-g2/rung-pre-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 3,
+     "minutes": 8,
      "items": [
       {
        "id": "RUNG_multiplication-division-operations_G2-rung-pre-1",
@@ -251,87 +278,175 @@
        "id": "RUNG_multiplication-division-operations_G2-rung-pre-3",
        "n": 3,
        "ccss": [
-        "2.OA.C.3",
         "2.OA.C.4"
        ],
        "review": false,
-       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
-       "prompt": "Count in 2s. Fill in the missing numbers.",
-       "form_prompt": "Count in 2s. Fill in the missing numbers.",
-       "form": "as on paper",
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Write the multiplication for the columns.",
+       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8, 10, 14, 16",
+       "answer": "5 columns of 4. 5; 4; 20",
        "accept": [
-        "8, 10, 14, 16"
+        "5 columns of 4. 5; 4; 20",
+        "5 columns of 4. 5, 4, 20"
        ],
-       "paper_answer": "8, 10, 14, 16",
-       "answer_full": "8, 10, 14, 16",
+       "paper_answer": "20",
+       "answer_full": "5 columns of 4. 5 × 4 = 20",
        "points": 1,
-       "help": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-3.png",
        "source_lesson": {
-        "id": "G2_Multiples_of_2",
-        "title": "Multiples of 2",
-        "url": "/lessons/g2-multiples-of-2/",
+        "id": "G2_Use_arrays",
+        "title": "Use arrays",
+        "url": "/lessons/g2-use-arrays/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "track4"
+        "problem": "You Do 2",
+        "helper": "arr"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
        "skill": 2,
-       "step": "g2-multiples-of-2"
+       "step": "g2-use-arrays"
       },
       {
        "id": "RUNG_multiplication-division-operations_G2-rung-pre-4",
        "n": 4,
        "ccss": [
-        "2.OA.C.3",
         "2.OA.C.4"
        ],
        "review": false,
-       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
-       "prompt": "Count back in 2s. Fill in the missing numbers.",
-       "form_prompt": "Count back in 2s. Fill in the missing numbers.",
-       "form": "as on paper",
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Write the multiplication for the rows.",
+       "form_prompt": "Write the multiplication for the rows. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "14, 10, 8, 4",
+       "answer": "4 rows of 6. 4; 6; 24",
        "accept": [
-        "14, 10, 8, 4"
+        "4 rows of 6. 4; 6; 24",
+        "4 rows of 6. 4, 6, 24"
        ],
-       "paper_answer": "14, 10, 8, 4",
-       "answer_full": "14, 10, 8, 4",
+       "paper_answer": "24",
+       "answer_full": "4 rows of 6. 4 × 6 = 24",
        "points": 1,
-       "help": "Say: \"Count back in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count back in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the multiplication for the rows.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the multiplication for the rows.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-4.png",
        "source_lesson": {
-        "id": "G2_Multiples_of_2",
-        "title": "Multiples of 2",
-        "url": "/lessons/g2-multiples-of-2/",
+        "id": "G2_Use_arrays",
+        "title": "Use arrays",
+        "url": "/lessons/g2-use-arrays/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "arr"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-use-arrays"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G2-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.NBT.A.2",
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
+       "prompt": "Count in 5s. Fill in the missing numbers.",
+       "form_prompt": "Count in 5s. Fill in the missing numbers. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "20; 25; 35; 40",
+       "accept": [
+        "20; 25; 35; 40",
+        "20, 25, 35, 40"
+       ],
+       "paper_answer": "20, 25, 35, 40",
+       "answer_full": "20, 25, 35, 40",
+       "points": 1,
+       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Multiples_of_5_and_10",
+        "title": "Multiples of 5 and 10",
+        "url": "/lessons/g2-multiples-of-5-and-10/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "track4"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-multiples-of-5-and-10"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G2-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.NBT.A.2",
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
+       "prompt": "Count in 10s. Fill in the missing numbers.",
+       "form_prompt": "Count in 10s. Fill in the missing numbers. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "30; 50; 60; 80",
+       "accept": [
+        "30; 50; 60; 80",
+        "30, 50, 60, 80"
+       ],
+       "paper_answer": "30, 50, 60, 80",
+       "answer_full": "30, 50, 60, 80",
+       "points": 1,
+       "help": "Say: \"Count in 10s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 10s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Multiples_of_5_and_10",
+        "title": "Multiples of 5 and 10",
+        "url": "/lessons/g2-multiples-of-5-and-10/",
         "week": "W00",
         "problem": "You Do 2",
         "helper": "track4"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-multiples-of-2"
+       "skill": 3,
+       "step": "g2-multiples-of-5-and-10"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G2-rung-pre-5",
-       "n": 5,
+       "id": "RUNG_multiplication-division-operations_G2-rung-pre-7",
+       "n": 7,
        "ccss": [
         "2.OA.C.3"
        ],
@@ -356,7 +471,7 @@
        "answer_line": "___ pairs. ___ left over. 15 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-7.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -367,12 +482,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g2-odd-and-even-numbers"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G2-rung-pre-6",
-       "n": 6,
+       "id": "RUNG_multiplication-division-operations_G2-rung-pre-8",
+       "n": 8,
        "ccss": [
         "2.OA.C.3"
        ],
@@ -397,7 +512,7 @@
        "answer_line": "___ pairs. ___ left over. 7 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -408,7 +523,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g2-odd-and-even-numbers"
       }
      ]
@@ -417,8 +532,8 @@
      "name": "After · Form A",
      "paper": "rung-multiplication-division-operations-g2/rung-post.pdf",
      "key": "rung-multiplication-division-operations-g2/rung-post-key.pdf",
-     "pages": 3,
-     "minutes": 6,
+     "pages": 4,
+     "minutes": 8,
      "items": [
       {
        "id": "RUNG_multiplication-division-operations_G2-rung-post-1",
@@ -509,89 +624,180 @@
        "id": "RUNG_multiplication-division-operations_G2-rung-post-3",
        "n": 3,
        "ccss": [
-        "2.OA.C.3",
         "2.OA.C.4"
        ],
        "review": false,
-       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
-       "prompt": "How many groups of 2?",
-       "form_prompt": "How many groups of 2? (a) ___ × 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Write the multiplication for the columns.",
+       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 12",
+       "answer": "6 columns of 5. 6; 5; 30",
        "accept": [
-        "6; 12",
-        "6, 12"
+        "6 columns of 5. 6; 5; 30",
+        "6 columns of 5. 6, 5, 30"
        ],
-       "paper_answer": "6 × 2 = 12",
-       "answer_full": "6 × 2 = 12",
+       "paper_answer": "30",
+       "answer_full": "6 columns of 5. 6 × 5 = 30",
        "points": 1,
-       "help": "Say: \"How many groups of 2?\" Point to the picture. Read the answer line: \"blank × 2 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many groups of 2?\" Point to the picture. Read the answer line: \"blank × 2 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ × 2 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-3.png",
        "source_lesson": {
-        "id": "G2_Multiples_of_2",
-        "title": "Multiples of 2",
-        "url": "/lessons/g2-multiples-of-2/",
+        "id": "G2_Use_arrays",
+        "title": "Use arrays",
+        "url": "/lessons/g2-use-arrays/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "groups"
+        "problem": "You Do 2",
+        "helper": "arr"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "12": "30"
+       },
        "skill": 2,
-       "step": "g2-multiples-of-2"
+       "step": "g2-use-arrays"
       },
       {
        "id": "RUNG_multiplication-division-operations_G2-rung-post-4",
        "n": 4,
        "ccss": [
-        "2.OA.C.3",
         "2.OA.C.4"
        ],
        "review": false,
-       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
-       "prompt": "Write the next multiple of 2 after 30, and the one before 30.",
-       "form_prompt": "Write the next multiple of 2 after 30, and the one before 30. Next: (a) ___ Before: (b) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Write two multiplications for the array.",
+       "form_prompt": "Write two multiplications for the array. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "32; 28",
+       "answer": "2; 4; 8; and 4; 2; 8",
        "accept": [
-        "32; 28",
-        "32, 28"
+        "2; 4; 8; and 4; 2; 8",
+        "2, 4, 8, and 4, 2, 8"
        ],
-       "paper_answer": "28",
-       "answer_full": "32 · 28",
+       "paper_answer": "2 × 4 = 8 and 4 × 2 = 8",
+       "answer_full": "2 × 4 = 8 and 4 × 2 = 8",
        "points": 1,
-       "help": "Say: \"Write the next multiple of 2 after 30, and the one before 30.\" Point to the picture. Read the answer line: \"Next: blank Before: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the next multiple of 2 after 30, and the one before 30.\" Point to the picture. Read the answer line: \"Next: blank Before: blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write two multiplications for the array.\" Point to the picture. Read the answer line: \"blank × blank = blank blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write two multiplications for the array.\" Point to the picture. Read the answer line: \"blank × blank = blank blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Next: ___ Before: ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-4.png",
        "source_lesson": {
-        "id": "G2_Multiples_of_2",
-        "title": "Multiples of 2",
-        "url": "/lessons/g2-multiples-of-2/",
+        "id": "G2_Use_arrays",
+        "title": "Use arrays",
+        "url": "/lessons/g2-use-arrays/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "arr"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-use-arrays"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G2-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "2.NBT.A.2",
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
+       "prompt": "Is 90 a multiple of 5? Is it a multiple of 10? How do you know?",
+       "form_prompt": "Is 90 a multiple of 5? Is it a multiple of 10? How do you know?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No",
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes and yes",
+       "accept": [
+        "Yes and yes",
+        "yes and yes"
+       ],
+       "paper_answer": "Yes and yes",
+       "answer_full": "Yes and yes. The ones digit is 0.",
+       "points": 1,
+       "help": "Say: \"Is 90 a multiple of 5? Is it a multiple of 10? How do you know?\" Read the choices: \"Yes\", \"No\", \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 90 a multiple of 5? Is it a multiple of 10? How do you know?\" Read the choices: \"Yes\", \"No\", \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Multiple of 5? Yes No Multiple of 10? Yes No The ones digit is ___ .",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-5.png",
+       "source_lesson": {
+        "id": "G2_Multiples_of_5_and_10",
+        "title": "Multiples of 5 and 10",
+        "url": "/lessons/g2-multiples-of-5-and-10/",
         "week": "W00",
         "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-multiples-of-2"
+       "skill": 3,
+       "step": "g2-multiples-of-5-and-10"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G2-rung-post-5",
-       "n": 5,
+       "id": "RUNG_multiplication-division-operations_G2-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "2.NBT.A.2",
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
+       "prompt": "Circle the multiples of 5: 45, 52, 70, 63.",
+       "form_prompt": "Circle the multiples of 5: 45, 52, 70, 63. (a) ___ and (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "45; 70",
+       "accept": [
+        "45; 70",
+        "45, 70"
+       ],
+       "paper_answer": "45 and 70",
+       "answer_full": "45 and 70",
+       "points": 1,
+       "help": "Say: \"Circle the multiples of 5: 45, 52, 70, 63.\" Point to the picture. Read the answer line: \"blank and blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the multiples of 5: 45, 52, 70, 63.\" Point to the picture. Read the answer line: \"blank and blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ and ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-6.png",
+       "source_lesson": {
+        "id": "G2_Multiples_of_5_and_10",
+        "title": "Multiples of 5 and 10",
+        "url": "/lessons/g2-multiples-of-5-and-10/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-multiples-of-5-and-10"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G2-rung-post-7",
+       "n": 7,
        "ccss": [
         "2.OA.C.3"
        ],
@@ -616,7 +822,7 @@
        "answer_line": "8 is odd even 8 = ___ + ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-7.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -627,12 +833,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g2-odd-and-even-numbers"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G2-rung-post-6",
-       "n": 6,
+       "id": "RUNG_multiplication-division-operations_G2-rung-post-8",
+       "n": 8,
        "ccss": [
         "2.OA.C.3"
        ],
@@ -657,7 +863,7 @@
        "answer_line": "18 = ___ + ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -668,7 +874,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g2-odd-and-even-numbers"
       }
      ]
@@ -677,8 +883,8 @@
      "name": "After · Form B",
      "paper": "rung-multiplication-division-operations-g2/rung-postb.pdf",
      "key": "rung-multiplication-division-operations-g2/rung-postb-key.pdf",
-     "pages": 3,
-     "minutes": 6,
+     "pages": 4,
+     "minutes": 8,
      "items": [
       {
        "id": "RUNG_multiplication-division-operations_G2-rung-postb-1",
@@ -768,87 +974,173 @@
        "id": "RUNG_multiplication-division-operations_G2-rung-postb-3",
        "n": 3,
        "ccss": [
-        "2.OA.C.3",
         "2.OA.C.4"
        ],
        "review": false,
-       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
-       "prompt": "Is 354 a multiple of 2? How do you know?",
-       "form_prompt": "Is 354 a multiple of 2? How do you know? The ones digit is ___ . Yes No",
-       "form": "as on paper",
-       "kind": "number",
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Write the multiplication for the columns.",
+       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "5 columns of 2. 5; 2; 10",
        "accept": [
-        "4"
+        "5 columns of 2. 5; 2; 10",
+        "5 columns of 2. 5, 2, 10"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. The ones digit is 4, so it is even",
+       "paper_answer": "10",
+       "answer_full": "5 columns of 2. 5 × 2 = 10",
        "points": 1,
-       "help": "Say: \"Is 354 a multiple of 2? How do you know?\" Point to the picture. Read the answer line: \"The ones digit is blank . Yes No\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is 354 a multiple of 2? How do you know?\" Point to the picture. Read the answer line: \"The ones digit is blank . Yes No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The ones digit is ___ . Yes No",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-postb-3.png",
        "source_lesson": {
-        "id": "G2_Multiples_of_2",
-        "title": "Multiples of 2",
-        "url": "/lessons/g2-multiples-of-2/",
+        "id": "G2_Use_arrays",
+        "title": "Use arrays",
+        "url": "/lessons/g2-use-arrays/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "arr"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "4": "5",
+        "12": "10"
+       },
        "skill": 2,
-       "step": "g2-multiples-of-2"
+       "step": "g2-use-arrays"
       },
       {
        "id": "RUNG_multiplication-division-operations_G2-rung-postb-4",
        "n": 4,
        "ccss": [
-        "2.OA.C.3",
         "2.OA.C.4"
        ],
        "review": false,
-       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
-       "prompt": "Circle the multiples of 2.",
-       "form_prompt": "Circle the multiples of 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Draw an array for 3 + 3 + 3 + 3 + 3 = 15.",
+       "form_prompt": "Draw an array for 3 + 3 + 3 + 3 + 3 = 15. ___ × 3 = 15",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "5 rows of 3. 5",
        "accept": [
-        "1"
+        "5 rows of 3. 5"
        ],
-       "paper_answer": "38, 102, 636",
-       "answer_full": "38, 102, 636",
+       "paper_answer": "5 rows of 3",
+       "answer_full": "5 rows of 3. 5 × 3 = 15",
        "points": 1,
-       "help": "Say: \"Circle the multiples of 2.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the multiples of 2.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw an array for 3 + 3 + 3 + 3 + 3 = 15.\" Point to the picture. Read the answer line: \"blank × 3 = 15\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an array for 3 + 3 + 3 + 3 + 3 = 15.\" Point to the picture. Read the answer line: \"blank × 3 = 15\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ × 3 = 15",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-postb-4.png",
        "source_lesson": {
-        "id": "G2_Multiples_of_2",
-        "title": "Multiples of 2",
-        "url": "/lessons/g2-multiples-of-2/",
+        "id": "G2_Use_arrays",
+        "title": "Use arrays",
+        "url": "/lessons/g2-use-arrays/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "WR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-use-arrays"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G2-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "2.NBT.A.2",
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
+       "prompt": "Circle the multiples of 5.",
+       "form_prompt": "Circle the multiples of 5. Which are also multiples of 10? (a) ___ (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "15,; 40",
+       "accept": [
+        "15,; 40",
+        "15,, 40"
+       ],
+       "paper_answer": "15, 40, 65, 90",
+       "answer_full": "15, 40, 65, 90 · 40 and 90",
+       "points": 1,
+       "help": "Say: \"Circle the multiples of 5.\" Point to the picture. Read the answer line: \"Which are also multiples of 10? blank blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the multiples of 5.\" Point to the picture. Read the answer line: \"Which are also multiples of 10? blank blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Which are also multiples of 10? ___ ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G2_Multiples_of_5_and_10",
+        "title": "Multiples of 5 and 10",
+        "url": "/lessons/g2-multiples-of-5-and-10/",
         "week": "W00",
         "problem": "You Do 4",
         "helper": "cards"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
-       "step": "g2-multiples-of-2"
+       "skill": 3,
+       "step": "g2-multiples-of-5-and-10"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G2-rung-postb-5",
-       "n": 5,
+       "id": "RUNG_multiplication-division-operations_G2-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "2.NBT.A.2",
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
+       "prompt": "Aisha counts in 5s. Circle Aisha's mistake.",
+       "form_prompt": "Aisha counts in 5s. Circle Aisha's mistake. It should be ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "469",
+       "accept": [
+        "469"
+       ],
+       "paper_answer": "469 should be 470",
+       "answer_full": "469 should be 470",
+       "points": 1,
+       "help": "Say: \"Aisha counts in 5s. Circle Aisha's mistake.\" Point to the picture. Read the answer line: \"It should be blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Aisha counts in 5s. Circle Aisha's mistake.\" Point to the picture. Read the answer line: \"It should be blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It should be ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G2_Multiples_of_5_and_10",
+        "title": "Multiples of 5 and 10",
+        "url": "/lessons/g2-multiples-of-5-and-10/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-multiples-of-5-and-10"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G2-rung-postb-7",
+       "n": 7,
        "ccss": [
         "2.OA.C.3"
        ],
@@ -873,7 +1165,7 @@
        "answer_line": "10 = ___ + ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-postb-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-postb-7.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -884,12 +1176,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g2-odd-and-even-numbers"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G2-rung-postb-6",
-       "n": 6,
+       "id": "RUNG_multiplication-division-operations_G2-rung-postb-8",
+       "n": 8,
        "ccss": [
         "2.OA.C.3"
        ],
@@ -900,10 +1192,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 2 ·; 3; 3 ·; 10; 10",
+       "answer": "2; 2; 3; 3; 10; 10",
        "accept": [
-        "2; 2 ·; 3; 3 ·; 10; 10",
-        "2, 2 ·, 3, 3 ·, 10, 10"
+        "2; 2; 3; 3; 10; 10",
+        "2, 2, 3, 3, 10, 10"
        ],
        "paper_answer": "4 = 2 + 2",
        "answer_full": "4 = 2 + 2 · 6 = 3 + 3 · 20 = 10 + 10",
@@ -914,7 +1206,7 @@
        "answer_line": "4 = ___ + ___ 6 = ___ + ___ 20 = ___ + ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-postb-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-postb-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -925,7 +1217,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g2-odd-and-even-numbers"
       }
      ]
@@ -947,23 +1239,33 @@
    "step": "g2-multiplication-equal-groups",
    "title": "Multiplication - equal groups",
    "ccss": "2.OA.C.4, 3.OA.A.1",
-   "role": "prerequisite",
+   "role": "key skill",
    "lessons": [
     "G2_Multiplication_equal_groups"
    ]
   },
   {
    "skill": 2,
-   "step": "g2-multiples-of-2",
-   "title": "Multiples of 2",
-   "ccss": "2.OA.C.3, 2.OA.C.4",
+   "step": "g2-use-arrays",
+   "title": "Use arrays",
+   "ccss": "2.OA.C.4",
    "role": "key skill",
    "lessons": [
-    "G2_Multiples_of_2"
+    "G2_Use_arrays"
    ]
   },
   {
    "skill": 3,
+   "step": "g2-multiples-of-5-and-10",
+   "title": "Multiples of 5 and 10",
+   "ccss": "2.NBT.A.2, 2.OA.C.4",
+   "role": "key skill",
+   "lessons": [
+    "G2_Multiples_of_5_and_10"
+   ]
+  },
+  {
+   "skill": 4,
    "step": "g2-odd-and-even-numbers",
    "title": "Odd and even numbers",
    "ccss": "2.OA.C.3",

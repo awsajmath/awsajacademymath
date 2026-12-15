@@ -82,6 +82,10 @@ KEY_DGT_CSS = """.dstrip.dgt .dc::after { content: attr(data-d); display: block;
 CSS3 = """
 /* QC 15 Dec: a working grid never runs past its card (wide calc grids in half-width cells) */
 .row > .cell.hasgrid { overflow: hidden; }
+/* a calc question in a half-width card: the big sum line fits the card (126 × 5 = [ ] pushed G5.NBT post past the page) */
+.row > .cell.calcA:not(:only-child) { min-width: 0; }
+.row > .cell.calcA:not(:only-child) .cq { font-size: 6.8mm !important; }
+.row > .cell.calcA:not(:only-child) .cband { min-width: 0; }
 /* audit 05 fixed choice items: option 5 (DESIGN_RULES 2): a blue letter circle, then the bare choice, one per line at the
    bottom of the card; picture letters print as the circles alone, in one row */
 p.chl5 { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6mm; margin: 2.5mm 0 1mm 3mm; flex: none; }
@@ -210,6 +214,10 @@ def ccss_label(codes, g):
 
 _ISTD = None
 STRICT_GRADE = False      # render_domain_exam.py sets True: a lower grade's task is left out, not used last
+
+
+STRAND_DOMS = {'counting-place-value': ('CC', 'NBT'), 'addition-subtraction': ('OA', 'NBT'), 'multiplication-division-operations': ('OA', 'NBT'),
+               'fractions': ('NF',), 'measurement': ('MD',), 'statistics-data': ('MD',), 'geometry': ('G',)}
 
 
 def item_std(l, label):
@@ -838,8 +846,16 @@ def gate(uid, tr, forms, by, tw, untested):
         miss = sorted(need - got)
         _dom = (re.findall(r'(?:^|\.)(CC|OA|NBT|NF|MD|G)(?:\.|$)', uid) or [None])[0]
         out_dom = [c for c in miss if _dom and c.split('.')[1] != _dom]     # QC 15 Dec: real chips can sit in a neighbour domain
+        _sd = next((v for k, v in STRAND_DOMS.items() if uid.startswith('RUNG.' + k + '.')), None)
+        if _sd: out_dom = [c for c in miss if c.split('.')[1] not in _sd]   # a step check: a chip outside its strand's domains
         miss = [c for c in miss if c not in out_dom]
         if out_dom: add('WARN', f'{name} {form}', 'coverage', f'{", ".join(out_dom)} (another domain, taught by these lessons) has no item')
+        if _sd and form == 'post':      # a step check's Form B: the same lessons as Form A, a sibling problem chipped another way
+            _pg = {RT.base_code(c) for it in forms['pre'] for c in it['ccss']}
+            _soft = [c for c in miss if c in _pg]; miss = [c for c in miss if c not in _pg]
+            if _soft: add('WARN', f'{name} {form}', 'coverage', f'{", ".join(_soft)}: the other form tests it; this form tests the same lessons')
+        if miss and uid.startswith('STRAND.'):     # a placement check samples 3 questions a grade (Tim 15 Dec: selective, but broad)
+            add('WARN', f'{name} {form}', 'coverage', f'{", ".join(miss)}: not sampled in this grade\'s 3 questions'); miss = []
         if miss: add('FAIL', f'{name} {form}', 'coverage', f'misses {", ".join(miss)} (taught by this version\'s lessons)')
     pre, post = forms['pre'], forms['post']
     pre = [it for it in pre if not (it.get('split') and it['split'][2])]      # a split problem counts once
@@ -2417,7 +2433,8 @@ def main(argv):
     want, gs = [], []
     while '--grade' in args:
         i = args.index('--grade'); g = args[i + 1]; gs.append(g)
-        want += [u['unit'] for u in current_units() if u['grade'] == g]
+        want += [u['unit'] for u in current_units() if u['grade'] == g
+                 and (T.unit_map().get(u['unit']) or {}).get('weeks')]     # folded units (no weeks in the pacing) have no test
         del args[i:i + 2]
     want += [a for a in args if not a.startswith('--')]
     if not want: print(__doc__); return 2

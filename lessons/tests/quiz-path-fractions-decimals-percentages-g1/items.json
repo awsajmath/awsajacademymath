@@ -25,12 +25,14 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Fractions pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g1/w01.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g1/w01-key.pdf",
      "html": "quiz-path-fractions-decimals-percentages-g1/w01.html",
      "key_html": "quiz-path-fractions-decimals-percentages-g1/w01-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
@@ -54,7 +56,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -76,9 +78,21 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g1 W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g1 W01 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g1 W01 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -94,7 +108,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 4
      },
      "items": [
       {
@@ -105,40 +119,44 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False.",
+       "prompt": "The house is the whole. Circle the parts.",
+       "form_prompt": "The house is the whole. Circle the parts.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "True",
-        "False"
+        "roof",
+        "ball",
+        "door",
+        "window"
        ],
-       "answer": "True",
+       "answer": "roof, door, window",
        "accept": [
-        "True",
-        "true"
+        "roof, door, window"
        ],
-       "paper_answer": "True",
-       "answer_full": "True",
+       "paper_answer": "roof, door, window",
+       "answer_full": "roof, door, window",
        "points": 1,
-       "help": "Circle True or False. Is it True or False?",
-       "read_aloud": "Circle True or False. Is it True or False?",
+       "help": "The house is the whole. Circle the parts. Is it roof, ball, door or window?",
+       "read_aloud": "The house is the whole. Circle the parts. Is it roof, ball, door or window?",
        "model_boxes": false,
-       "answer_line": "The whole is all of it. True False",
+       "answer_line": "roof ball door window",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g1/w01.html",
+        "cell": "youdo-0"
+       },
        "source_lesson": {
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
         "slug": "g1-introduction-to-parts-and-whole",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "house"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -204,22 +222,22 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Count the equal parts.",
-       "form_prompt": "Count the equal parts. ___ parts",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Draw 1 line. Split the square into 2 equal parts.",
+       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "middle",
        "accept": [
-        "2"
+        "middle"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "A line down the middle, across the middle or corner to corner",
+       "answer_full": "A line down the middle, across the middle or corner to corner.",
        "points": 1,
-       "help": "Count the equal parts. How many parts?",
-       "read_aloud": "Count the equal parts. How many parts?",
+       "help": "Draw 1 line. Split the square into 2 equal parts.",
+       "read_aloud": "Draw 1 line. Split the square into 2 equal parts.",
        "model_boxes": false,
-       "answer_line": "___ parts",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -233,11 +251,11 @@
         "url": "/lessons/g1-equal-and-unequal-parts/",
         "slug": "g1-equal-and-unequal-parts",
         "week": "Week 1",
-        "problem": "You Do 2",
-        "helper": "rect_parts"
+        "problem": "Exit ticket 1",
+        "helper": "blank"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -252,24 +270,23 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "1. Count the groups. 2. Count the candies in each group.",
-       "form_prompt": "1. Count the groups. 2. Count the candies in each group. (a) ___ groups (b) ___ in each Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle equal or unequal.",
+       "form_prompt": "Circle equal or unequal. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 2",
+       "answer": "1",
        "accept": [
-        "3; 2",
-        "3, 2"
+        "1"
        ],
-       "paper_answer": "3 equal groups",
-       "answer_full": "3 equal groups. Each group has 2.",
+       "paper_answer": "Unequal",
+       "answer_full": "Unequal. The parts are different sizes.",
        "points": 1,
-       "help": "1. Count the groups. 2. Count the candies in each group. How many groups? How many in each?",
-       "read_aloud": "1. Count the groups. 2. Count the candies in each group. How many groups? How many in each?",
+       "help": "Circle equal or unequal.",
+       "read_aloud": "Circle equal or unequal.",
        "model_boxes": false,
-       "answer_line": "___ groups ___ in each",
-       "scoring": "teacher",
+       "answer_line": "equal unequal",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -282,11 +299,11 @@
         "url": "/lessons/g1-equal-and-unequal-parts/",
         "slug": "g1-equal-and-unequal-parts",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "plates"
+        "problem": "Exit ticket 2",
+        "helper": "rect_parts"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -301,22 +318,26 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Write the fraction that is shaded.",
-       "form_prompt": "Write the fraction that is shaded.",
+       "prompt": "Is one half shaded? Explain.",
+       "form_prompt": "Is one half shaded? Explain.",
        "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "1/2",
-       "accept": [
-        "1/2"
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "1/2",
-       "answer_full": "1/2",
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The parts are not equal (unequal).",
        "points": 1,
-       "help": "Write the fraction that is shaded.",
-       "read_aloud": "Write the fraction that is shaded.",
+       "help": "Is one half shaded? Explain. Is it Yes or No?",
+       "read_aloud": "Is one half shaded? Explain. Is it Yes or No?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No The parts are ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -330,7 +351,7 @@
         "url": "/lessons/g1-recognise-a-half/",
         "slug": "g1-recognise-a-half",
         "week": "Week 1",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 2",
         "helper": "rect_parts"
        },
        "how": "as in the lesson, no number to change",
@@ -387,7 +408,7 @@
         "helper": "circle_parts"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -399,14 +420,18 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Fractions pathway · review day",
      "paper": "quiz-path-fractions-decimals-percentages-g1/w02.pdf",
      "key": "quiz-path-fractions-decimals-percentages-g1/w02-key.pdf",
      "html": "quiz-path-fractions-decimals-percentages-g1/w02.html",
      "key_html": "quiz-path-fractions-decimals-percentages-g1/w02-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
+     "pages": 3,
+     "minutes": 10,
+     "merged_weeks": [
+      3
+     ],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
@@ -424,23 +449,28 @@
        "slug": "g1-find-a-quarter",
        "id": "G1_Find_a_quarter",
        "title": "Find a quarter"
+      },
+      {
+       "slug": "g1-recognise-three-quarters",
+       "id": "G1_Recognise_three_quarters",
+       "title": "Recognize three quarters"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 10,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g1 W02",
+        "rule": "count",
+        "msg": "7 questions (pathway: 6)"
+       },
        {
         "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g1 W02 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g1 W02 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -474,7 +504,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g1 W02 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g1 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g1 W02 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -490,6 +532,54 @@
        "review_of": null,
        "ccss": [
         "1.G.A.3"
+       ],
+       "prompt": "Circle all the shapes with half shaded.",
+       "form_prompt": "Circle all the shapes with half shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
+       "points": 1,
+       "help": "Circle all the shapes with half shaded.",
+       "read_aloud": "Circle all the shapes with half shaded.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g1/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Find_a_half",
+        "title": "Find a half",
+        "url": "/lessons/g1-find-a-half/",
+        "slug": "g1-find-a-half",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": "labeled"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g1-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.C.6"
        ],
        "prompt": "Find half of 16. Draw or share if it helps.",
        "form_prompt": "Find half of 16. Draw or share if it helps. 1/2 of 16 = ___",
@@ -512,7 +602,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-fractions-decimals-percentages-g1/w02.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G1_Find_a_half",
@@ -532,54 +622,6 @@
        }
       },
       {
-       "id": "quiz-path-fractions-decimals-percentages-g1-w02-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "prompt": "Half of a number is 6. Find the number.",
-       "form_prompt": "Half of a number is 6. Find the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12",
-       "answer_full": "12",
-       "points": 1,
-       "help": "Half of a number is 6. Find the number. What number is missing in box?",
-       "read_aloud": "Half of a number is 6. Find the number. What number is missing in box?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g1/w02.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
-        "slug": "g1-find-a-half",
-        "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": "numbar"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-path-fractions-decimals-percentages-g1-w02-3",
        "n": 3,
        "section": "week",
@@ -587,22 +629,28 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Color 1 quarter of the circle.",
-       "form_prompt": "Color 1 quarter of the circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "How much is shaded? Circle.",
+       "form_prompt": "How much is shaded? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A. one quarter",
+        "B. two quarters",
+        "C. one half",
+        "D. one whole"
        ],
-       "paper_answer": "Color any 1 of the 4 parts",
-       "answer_full": "Color any 1 of the 4 parts.",
+       "answer": "D. one whole",
+       "accept": [
+        "D. one whole",
+        "d. one whole"
+       ],
+       "paper_answer": "D. one whole",
+       "answer_full": "D. one whole",
        "points": 1,
-       "help": "Color 1 quarter of the circle.",
-       "read_aloud": "Color 1 quarter of the circle.",
+       "help": "How much is shaded? Circle. Is it A. one quarter, B. two quarters, C. one half or D. one whole?",
+       "read_aloud": "How much is shaded? Circle. Is it A. one quarter, B. two quarters, C. one half or D. one whole?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "A. one quarter B. two quarters C. one half D. one whole",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -616,8 +664,8 @@
         "url": "/lessons/g1-recognise-a-quarter/",
         "slug": "g1-recognise-a-quarter",
         "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "pie"
+        "problem": "You Do 5",
+        "helper": "bar_parts"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -635,22 +683,22 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Is 1 quarter shaded? Circle.",
-       "form_prompt": "Is 1 quarter shaded? Circle.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Draw lines. Make 4 equal parts. Color 1 quarter.",
+       "form_prompt": "Draw lines. Make 4 equal parts. Color 1 quarter. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "yes",
+       "answer": "2",
        "accept": [
-        "yes"
+        "2"
        ],
-       "paper_answer": "yes",
-       "answer_full": "yes",
+       "paper_answer": "2 lines",
+       "answer_full": "2 lines (or 3 lines down): 4 equal parts, 1 colored.",
        "points": 1,
-       "help": "Is 1 quarter shaded? Circle.",
-       "read_aloud": "Is 1 quarter shaded? Circle.",
+       "help": "Draw lines. Make 4 equal parts. Color 1 quarter.",
+       "read_aloud": "Draw lines. Make 4 equal parts. Color 1 quarter.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -664,8 +712,8 @@
         "url": "/lessons/g1-recognise-a-quarter/",
         "slug": "g1-recognise-a-quarter",
         "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "rect_parts"
+        "problem": "You Do 6",
+        "helper": "blank"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -678,54 +726,6 @@
       {
        "id": "quiz-path-fractions-decimals-percentages-g1-w02-5",
        "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "8: half 4, quarter 2",
-       "answer_full": "8: half 4, quarter 2. 16: half 8, quarter 4.",
-       "points": 1,
-       "help": "Complete the table.",
-       "read_aloud": "Complete the table.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g1/w02.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G1_Find_a_quarter",
-        "title": "Find a quarter",
-        "url": "/lessons/g1-find-a-quarter/",
-        "slug": "g1-find-a-quarter",
-        "week": "Week 2",
-        "problem": "You Do 5",
-        "helper": "dtable"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g1-w02-6",
-       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -758,7 +758,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-fractions-decimals-percentages-g1/w02.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_Find_a_quarter",
@@ -770,234 +770,6 @@
         "helper": "bar_parts"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w03": {
-     "name": "Week 3 quiz",
-     "week": 3,
-     "subtitle": "Fractions pathway · review day",
-     "paper": "quiz-path-fractions-decimals-percentages-g1/w03.pdf",
-     "key": "quiz-path-fractions-decimals-percentages-g1/w03-key.pdf",
-     "html": "quiz-path-fractions-decimals-percentages-g1/w03.html",
-     "key_html": "quiz-path-fractions-decimals-percentages-g1/w03-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g1-find-the-whole",
-       "id": "G1_Find_the_whole",
-       "title": "Find the whole"
-      },
-      {
-       "slug": "g1-recognise-three-quarters",
-       "id": "G1_Recognise_three_quarters",
-       "title": "Recognize three quarters"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 8,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g1 W03 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g1 W03 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g1 W03 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g1 W03 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g1 W03 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g1 W03 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g1 W03 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g1 W03 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 0
-     },
-     "items": [
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g1-w03-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 1/3 of ___ = 6",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "18",
-       "accept": [
-        "18"
-       ],
-       "paper_answer": "18",
-       "answer_full": "18",
-       "points": 1,
-       "help": "Find the whole.",
-       "read_aloud": "Find the whole.",
-       "model_boxes": false,
-       "answer_line": "1/3 of ___ = 6",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g1/w03.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G1_Find_the_whole",
-        "title": "Find the whole",
-        "url": "/lessons/g1-find-the-whole/",
-        "slug": "g1-find-the-whole",
-        "week": "Week 3",
-        "problem": "You Do 5",
-        "helper": "cbar"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g1-w03-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 1/4 of ___ = 3",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12",
-       "answer_full": "12",
-       "points": 1,
-       "help": "Find the whole.",
-       "read_aloud": "Find the whole.",
-       "model_boxes": false,
-       "answer_line": "1/4 of ___ = 3",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g1/w03.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G1_Find_the_whole",
-        "title": "Find the whole",
-        "url": "/lessons/g1-find-the-whole/",
-        "slug": "g1-find-the-whole",
-        "week": "Week 3",
-        "problem": "You Do 6",
-        "helper": "cbar"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g1-w03-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 1/3 of ___ = 5",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "15",
-       "accept": [
-        "15"
-       ],
-       "paper_answer": "15",
-       "answer_full": "15",
-       "points": 1,
-       "help": "Find the whole.",
-       "read_aloud": "Find the whole.",
-       "model_boxes": false,
-       "answer_line": "1/3 of ___ = 5",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g1/w03.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G1_Find_the_whole",
-        "title": "Find the whole",
-        "url": "/lessons/g1-find-the-whole/",
-        "slug": "g1-find-the-whole",
-        "week": "Week 3",
-        "problem": "Exit ticket 1",
-        "helper": "cbar"
-       },
-       "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
@@ -1006,8 +778,56 @@
        }
       },
       {
-       "id": "quiz-path-fractions-decimals-percentages-g1-w03-4",
-       "n": 4,
+       "id": "quiz-path-fractions-decimals-percentages-g1-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "prompt": "Color three quarters of the square.",
+       "form_prompt": "Color three quarters of the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any 3 of the 4 parts colored",
+       "answer_full": "any 3 of the 4 parts colored",
+       "points": 1,
+       "help": "Color three quarters of the square.",
+       "read_aloud": "Color three quarters of the square.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g1/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G1_Recognise_three_quarters",
+        "title": "Recognize three quarters",
+        "url": "/lessons/g1-recognise-three-quarters/",
+        "slug": "g1-recognise-three-quarters",
+        "week": "Week 2",
+        "problem": "You Do 2",
+        "helper": "W"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g1-w02-7",
+       "n": 7,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1023,14 +843,14 @@
         "c) three quarters",
         "d) one whole"
        ],
-       "answer": "c) three quarters",
+       "answer": "d) one whole",
        "accept": [
-        "c) three quarters",
-        "c",
-        "three quarters"
+        "d) one whole",
+        "d",
+        "one whole"
        ],
-       "paper_answer": "c) three quarters",
-       "answer_full": "c) three quarters",
+       "paper_answer": "d) one whole",
+       "answer_full": "d) one whole",
        "points": 1,
        "help": "How much is shaded? Circle it.",
        "read_aloud": "How much is shaded? Circle it.",
@@ -1040,116 +860,20 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g1/w03.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-fractions-decimals-percentages-g1/w02.html",
+        "cell": "youdo-6"
        },
        "source_lesson": {
         "id": "G1_Recognise_three_quarters",
         "title": "Recognize three quarters",
         "url": "/lessons/g1-recognise-three-quarters/",
         "slug": "g1-recognise-three-quarters",
-        "week": "Week 3",
-        "problem": "You Do 5",
-        "helper": "tri4"
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "bar4"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g1-w03-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "prompt": "Write the fraction that is shaded.",
-       "form_prompt": "Write the fraction that is shaded. (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3/4",
-       "accept": [
-        "3/4"
-       ],
-       "paper_answer": "3/4",
-       "answer_full": "3/4",
-       "points": 1,
-       "help": "Write the fraction that is shaded. What number is missing in box /?",
-       "read_aloud": "Write the fraction that is shaded. What number is missing in box /?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g1/w03.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G1_Recognise_three_quarters",
-        "title": "Recognize three quarters",
-        "url": "/lessons/g1-recognise-three-quarters/",
-        "slug": "g1-recognise-three-quarters",
-        "week": "Week 3",
-        "problem": "You Do 6",
-        "helper": "square_grid"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g1-w03-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "prompt": "1. Color three quarters of the circle. 2. Write the fraction.",
-       "form_prompt": "1. Color three quarters of the circle. 2. Write the fraction. (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3/4",
-       "accept": [
-        "3/4"
-       ],
-       "paper_answer": "3/4",
-       "answer_full": "any 3 parts colored; 3/4",
-       "points": 1,
-       "help": "1. Color three quarters of the circle. 2. Write the fraction. What number is missing in box /?",
-       "read_aloud": "1. Color three quarters of the circle. 2. Write the fraction. What number is missing in box /?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g1/w03.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "G1_Recognise_three_quarters",
-        "title": "Recognize three quarters",
-        "url": "/lessons/g1-recognise-three-quarters/",
-        "slug": "g1-recognise-three-quarters",
-        "week": "Week 3",
-        "problem": "Exit ticket 1",
-        "helper": "W"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1167,5 +891,10 @@
  "skipped_optional": [
   "g1-unit-fractions"
  ],
- "left_out": []
+ "left_out": [
+  {
+   "lesson": "g1-find-the-whole",
+   "why": "no problem that makes a quiz item"
+  }
+ ]
 }

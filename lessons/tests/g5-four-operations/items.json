@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W10",
+   "test_week": "W07",
    "lessons": [
     {
      "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
@@ -36,7 +36,7 @@
      "codes": [
       "5.NBT.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Solve_problems_with_multiplication",
@@ -46,7 +46,7 @@
       "5.NBT.B.5",
       "4.OA.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Short_division",
@@ -55,26 +55,26 @@
      "codes": [
       "5.NBT.B.6"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Division_using_factors",
      "title": "Division using factors",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "5.NBT.B.6",
       "3.OA.B.5"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
      "title": "Divide by a 2-digit number with an area model",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "5.NBT.B.6"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Introduction_to_long_division",
@@ -97,7 +97,7 @@
     {
      "id": "G5_Solve_problems_with_division",
      "title": "Solve problems with division",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6",
       "4.OA.A.3"
@@ -107,7 +107,7 @@
     {
      "id": "G5_Reason_from_known_facts",
      "title": "Reason from known facts",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "5.NBT.B.5",
       "3.OA.B.5"
@@ -132,93 +132,113 @@
       "5.NBT.B.7"
      ],
      "tested": true
-    },
-    {
-     "id": "G5_Mental_calculations_and_estimation",
-     "title": "Mental calculations and estimation",
-     "week": "W09",
-     "codes": [
-      "5.OA.A.2",
-      "4.NBT.A.3"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 17,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Standard pre 2",
+      "rule": "ccss",
+      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
+     },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Division_using_factors as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Short_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Introduction_to_long_division as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Divide_by_a_2digit_number_with_an_area_model as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Long_division_with_remainders as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Introduction_to_long_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Reason_from_known_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Long_division_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Reason_from_known_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Standard post 2",
+      "rule": "ccss",
+      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Division_using_factors as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Short_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Introduction_to_long_division as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Divide_by_a_2digit_number_with_an_area_model as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Long_division_with_remainders as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Introduction_to_long_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Reason_from_known_facts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Long_division_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Reason_from_known_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Multiply up to a 4-digit number by a 2-digit number\" (G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve problems with multiplication\" (G5_Solve_problems_with_multiplication, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Short division\" (G5_Short_division, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Division using factors\" (G5_Division_using_factors, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Standard",
       "rule": "sampled",
-      "msg": "\"Divide by a 2-digit number with an area model\" (G5_Divide_by_a_2digit_number_with_an_area_model, W04) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.2 Standard",
-      "rule": "sampled",
-      "msg": "\"Solve problems with division\" (G5_Solve_problems_with_division, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve problems with division\" (G5_Solve_problems_with_division, W04) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -227,7 +247,7 @@
      "name": "Pre-assessment",
      "paper": "g5-four-operations/standard-pre.pdf",
      "key": "g5-four-operations/standard-pre-key.pdf",
-     "pages": 7,
+     "pages": 6,
      "minutes": 8,
      "items": [
       {
@@ -238,75 +258,73 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.B.5",
-       "prompt": "Find 83 × 99. Use 83 × 100, then adjust.",
-       "form_prompt": "Find 83 × 99. Use 83 × 100, then adjust. 83 × 100 = (a) ___ (b) ___ − 83 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8,217",
+       "answer": "936; 6,240; 7,176",
        "accept": [
-        "8,217",
-        "8217"
+        "936; 6,240; 7,176",
+        "936; 6240; 7176",
+        "936, 6,240, 7,176"
        ],
-       "paper_answer": "8,217",
-       "answer_full": "8,300; 8,217",
+       "paper_answer": "936; 6,240; 7,176",
+       "answer_full": "936; 6,240; 7,176",
        "points": 1,
-       "help": "Say: \"Find 83 × 99. Use 83 × 100, then adjust.\" Point to the picture. Read the answer line: \"83 × 100 = blank blank − 83 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 83 × 99. Use 83 × 100, then adjust.\" Point to the picture. Read the answer line: \"83 × 100 = blank blank − 83 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 312 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 312 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "83 × 100 = ___ ___ − 83 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-1.png",
        "source_lesson": {
-        "id": "G5_Solve_problems_with_multiplication",
-        "title": "Solve problems with multiplication",
-        "url": "/lessons/g5-solve-problems-with-multiplication/",
+        "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+        "title": "Multiply up to a 4-digit number by a 2-digit number",
+        "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
         "week": "W03",
         "problem": "Exit ticket 1",
-        "helper": "ADJ"
+        "helper": "G"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "53": "83",
-        "5300": "8300",
-        "5247": "8217"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_2-standard-pre-2",
        "n": 2,
        "ccss": [
-        "5.NBT.B.6"
+        "4.NBT.B.6"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
-       "prompt": "Complete. 30 = 10 × 3.",
-       "form_prompt": "Complete. 30 = 10 × 3. 360 ÷ 30 = ___",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.B.6",
+       "prompt": "Find 6,252 ÷ 4. Use short division.",
+       "form_prompt": "Find 6,252 ÷ 4. Use short division.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "1,563",
        "accept": [
-        "12"
+        "1,563",
+        "1563"
        ],
-       "paper_answer": "36, 12",
-       "answer_full": "36, 12. 360 ÷ 30 = 12",
+       "paper_answer": "1,563",
+       "answer_full": "1,563",
        "points": 1,
-       "help": "Say: \"Complete. 30 = 10 × 3.\" Point to the picture. Read the answer line: \"360 ÷ 30 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete. 30 = 10 × 3.\" Point to the picture. Read the answer line: \"360 ÷ 30 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 6,252 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 6,252 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "360 ÷ 30 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-2.png",
        "source_lesson": {
-        "id": "G5_Division_using_factors",
-        "title": "Division using factors",
-        "url": "/lessons/g5-division-using-factors/",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "chain"
+        "id": "G5_Short_division",
+        "title": "Short division",
+        "url": "/lessons/g5-short-division/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "B"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -314,6 +332,44 @@
       {
        "id": "G5_NBT_2-standard-pre-3",
        "n": 3,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Find 1,656 ÷ 36. Use the area model.",
+       "form_prompt": "Find 1,656 ÷ 36. Use the area model. 1,656 ÷ 36 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "46",
+       "accept": [
+        "46"
+       ],
+       "paper_answer": "46",
+       "answer_full": "46 (40 + 6)",
+       "points": 1,
+       "help": "Say: \"Find 1,656 ÷ 36. Use the area model.\" Point to the picture. Read the answer line: \"1,656 ÷ 36 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1,656 ÷ 36. Use the area model.\" Point to the picture. Read the answer line: \"1,656 ÷ 36 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1,656 ÷ 36 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
+        "title": "Divide by a 2-digit number with an area model",
+        "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_2-standard-pre-4",
+       "n": 4,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -337,7 +393,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-3.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Introduction_to_long_division",
         "title": "Introduction to long division",
@@ -350,8 +406,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-standard-pre-4",
-       "n": 4,
+       "id": "G5_NBT_2-standard-pre-5",
+       "n": 5,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -375,7 +431,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-4.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Long_division_with_remainders",
         "title": "Long division with remainders",
@@ -388,46 +444,48 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-standard-pre-5",
-       "n": 5,
+       "id": "G5_NBT_2-standard-pre-6",
+       "n": 6,
        "ccss": [
         "5.NBT.B.5"
        ],
        "review": false,
        "ccss_label": "5.NBT.B.5",
-       "prompt": "The bar shows 85 × 5 = 425. Work out 85 × 6.",
-       "form_prompt": "The bar shows 85 × 5 = 425. Work out 85 × 6. 85 × 6 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Use 7 × 6 = 42.",
+       "form_prompt": "Use 7 × 6 = 42. I know: 7 × 6 = 42 70 × 6 = (a) ___ 7 × 600 = (b) ___ 0.7 × 6 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "510",
+       "answer": "420; 4,200; 4.2",
        "accept": [
-        "510"
+        "420; 4,200; 4.2",
+        "420; 4200; 4.2",
+        "420, 4,200, 4.2"
        ],
-       "paper_answer": "510",
-       "answer_full": "510",
+       "paper_answer": "4.2",
+       "answer_full": "420; 4,200; 4.2",
        "points": 1,
-       "help": "Say: \"The bar shows 85 × 5 = 425. Work out 85 × 6.\" Point to the picture. Read the answer line: \"85 × 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The bar shows 85 × 5 = 425. Work out 85 × 6.\" Point to the picture. Read the answer line: \"85 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use 7 × 6 = 42.\" Read the answer line: \"I know: 7 × 6 = 42 70 × 6 = blank 7 × 600 = blank 0.7 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use 7 × 6 = 42.\" Read the answer line: \"I know: 7 × 6 = 42 70 × 6 = blank 7 × 600 = blank 0.7 × 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "85 × 6 = ___",
+       "answer_line": "I know: 7 × 6 = 42 70 × 6 = ___ 7 × 600 = ___ 0.7 × 6 = ___",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-5.png",
+       "picture": false,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
         "url": "/lessons/g5-reason-from-known-facts/",
-        "week": "W05",
-        "problem": "Exit ticket 2",
-        "helper": "bar_more"
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-standard-pre-6",
-       "n": 6,
+       "id": "G5_NBT_2-standard-pre-7",
+       "n": 7,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -451,7 +509,7 @@
        "answer_line": "6.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-6.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -467,8 +525,8 @@
        }
       },
       {
-       "id": "G5_NBT_2-standard-pre-7",
-       "n": 7,
+       "id": "G5_NBT_2-standard-pre-8",
+       "n": 8,
        "ccss": [
         "5.NBT.A.2",
         "5.NBT.B.7"
@@ -493,7 +551,7 @@
        "answer_line": "54 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-7.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -507,54 +565,10 @@
         "64": "54",
         "6.4": "5.4"
        }
-      },
-      {
-       "id": "G5_NBT_2-standard-pre-8",
-       "n": 8,
-       "ccss": [
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.2",
-       "prompt": "Work out QR 10 − QR 6.99. Count on.",
-       "form_prompt": "Work out QR 10 − QR 6.99. Count on. QR 6.99 → QR 7 is (a) ___ QR 7 → QR 10 is (b) ___ QR 10 − QR 6.99 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0.01; 3; 3.01",
-       "accept": [
-        "0.01; 3; 3.01",
-        "0.01, 3, 3.01"
-       ],
-       "paper_answer": "QR 0.01 + QR 3 = QR 3.01",
-       "answer_full": "QR 0.01 + QR 3 = QR 3.01",
-       "points": 1,
-       "help": "Say: \"Work out QR 10 − QR 6.99. Count on.\" Read the answer line: \"QR 6.99 → QR 7 is blank QR 7 → QR 10 is blank QR 10 − QR 6.99 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out QR 10 − QR 6.99. Count on.\" Read the answer line: \"QR 6.99 → QR 7 is blank QR 7 → QR 10 is blank QR 10 − QR 6.99 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "QR 6.99 → QR 7 is ___ QR 7 → QR 10 is ___ QR 10 − QR 6.99 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-8.png",
-       "source_lesson": {
-        "id": "G5_Mental_calculations_and_estimation",
-        "title": "Mental calculations and estimation",
-        "url": "/lessons/g5-mental-calculations-and-estimation/",
-        "week": "W09",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.99": "6.99",
-        "6": "7",
-        "4.01": "3.01",
-        "4": "3"
-       }
       }
      ],
-     "part1_items": 12,
-     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
+     "part1_items": 9,
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
      "name": "Post-assessment",
@@ -571,75 +585,73 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.B.5",
-       "prompt": "Find 73 × 99. Use 73 × 100, then adjust.",
-       "form_prompt": "Find 73 × 99. Use 73 × 100, then adjust. 73 × 100 = (a) ___ (b) ___ − 73 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "7,227",
+       "answer": "16,144; 80,720; 96,864",
        "accept": [
-        "7,227",
-        "7227"
+        "16,144; 80,720; 96,864",
+        "16144; 80720; 96864",
+        "16,144, 80,720, 96,864"
        ],
-       "paper_answer": "7,227",
-       "answer_full": "7,300; 7,227",
+       "paper_answer": "16,144; 80,720; 96,864",
+       "answer_full": "16,144; 80,720; 96,864",
        "points": 1,
-       "help": "Say: \"Find 73 × 99. Use 73 × 100, then adjust.\" Point to the picture. Read the answer line: \"73 × 100 = blank blank − 73 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 73 × 99. Use 73 × 100, then adjust.\" Point to the picture. Read the answer line: \"73 × 100 = blank blank − 73 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 4,036 × 24. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 4,036 × 24. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "73 × 100 = ___ ___ − 73 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-1.png",
        "source_lesson": {
-        "id": "G5_Solve_problems_with_multiplication",
-        "title": "Solve problems with multiplication",
-        "url": "/lessons/g5-solve-problems-with-multiplication/",
+        "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+        "title": "Multiply up to a 4-digit number by a 2-digit number",
+        "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
         "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": "ADJ"
+        "problem": "You Do 1",
+        "helper": "G"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "53": "73",
-        "5300": "7300",
-        "5247": "7227"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_2-standard-post-2",
        "n": 2,
        "ccss": [
-        "5.NBT.B.6"
+        "4.NBT.B.6"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
-       "prompt": "Complete. 24 = 4 × 6.",
-       "form_prompt": "Complete. 24 = 4 × 6. 480 ÷ 24 = ___",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.B.6",
+       "prompt": "Find 8,564 ÷ 4. Use short division.",
+       "form_prompt": "Find 8,564 ÷ 4. Use short division.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "20",
+       "answer": "2,141",
        "accept": [
-        "20"
+        "2,141",
+        "2141"
        ],
-       "paper_answer": "120, 20",
-       "answer_full": "120, 20. 480 ÷ 24 = 20",
+       "paper_answer": "2,141",
+       "answer_full": "2,141",
        "points": 1,
-       "help": "Say: \"Complete. 24 = 4 × 6.\" Point to the picture. Read the answer line: \"480 ÷ 24 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete. 24 = 4 × 6.\" Point to the picture. Read the answer line: \"480 ÷ 24 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 8,564 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 8,564 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "480 ÷ 24 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-2.png",
        "source_lesson": {
-        "id": "G5_Division_using_factors",
-        "title": "Division using factors",
-        "url": "/lessons/g5-division-using-factors/",
-        "week": "W04",
-        "problem": "You Do 2",
-        "helper": "chain"
+        "id": "G5_Short_division",
+        "title": "Short division",
+        "url": "/lessons/g5-short-division/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "B"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -647,6 +659,44 @@
       {
        "id": "G5_NBT_2-standard-post-3",
        "n": 3,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Find 896 ÷ 28. Use the area model.",
+       "form_prompt": "Find 896 ÷ 28. Use the area model. 896 ÷ 28 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "32",
+       "accept": [
+        "32"
+       ],
+       "paper_answer": "32",
+       "answer_full": "32 (30 + 2)",
+       "points": 1,
+       "help": "Say: \"Find 896 ÷ 28. Use the area model.\" Point to the picture. Read the answer line: \"896 ÷ 28 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 896 ÷ 28. Use the area model.\" Point to the picture. Read the answer line: \"896 ÷ 28 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "896 ÷ 28 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-3.png",
+       "source_lesson": {
+        "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
+        "title": "Divide by a 2-digit number with an area model",
+        "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
+        "week": "W03",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_2-standard-post-4",
+       "n": 4,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -670,7 +720,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-3.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Introduction_to_long_division",
         "title": "Introduction to long division",
@@ -683,8 +733,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-standard-post-4",
-       "n": 4,
+       "id": "G5_NBT_2-standard-post-5",
+       "n": 5,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -708,7 +758,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-4.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Long_division_with_remainders",
         "title": "Long division with remainders",
@@ -721,46 +771,53 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-standard-post-5",
-       "n": 5,
+       "id": "G5_NBT_2-standard-post-6",
+       "n": 6,
        "ccss": [
         "5.NBT.B.5"
        ],
        "review": false,
        "ccss_label": "5.NBT.B.5",
-       "prompt": "The bar shows 25 × 4 = 100. Work out 25 × 5.",
-       "form_prompt": "The bar shows 25 × 4 = 100. Work out 25 × 5. 25 × 5 = ___",
+       "prompt": "Circle all that are equal to 4,000.",
+       "form_prompt": "Circle all that are equal to 4,000.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "125",
-       "accept": [
-        "125"
+       "kind": "choice",
+       "choices": [
+        "a) 6,000 − 2,000",
+        "b) 5,999 − 1,999",
+        "c) 6,001 − 2,001",
+        "d) 6,000 − 1,999"
        ],
-       "paper_answer": "125",
-       "answer_full": "125",
+       "answer": "a), b) and c)",
+       "accept": [
+        "a), b) and c)",
+        "a",
+        ", b) and c)"
+       ],
+       "paper_answer": "a), b) and c)",
+       "answer_full": "a), b) and c). 6,000 − 1,999 = 4,001.",
        "points": 1,
-       "help": "Say: \"The bar shows 25 × 4 = 100. Work out 25 × 5.\" Point to the picture. Read the answer line: \"25 × 5 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The bar shows 25 × 4 = 100. Work out 25 × 5.\" Point to the picture. Read the answer line: \"25 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all that are equal to 4,000.\" Read the choices: \"a) 6,000 − 2,000\", \"b) 5,999 − 1,999\", \"c) 6,001 − 2,001\", \"d) 6,000 − 1,999\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all that are equal to 4,000.\" Read the choices: \"a) 6,000 − 2,000\", \"b) 5,999 − 1,999\", \"c) 6,001 − 2,001\", \"d) 6,000 − 1,999\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "25 × 5 = ___",
+       "answer_line": "a) 6,000 − 2,000 b) 5,999 − 1,999 c) 6,001 − 2,001 d) 6,000 − 1,999",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-5.png",
+       "picture": false,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
         "url": "/lessons/g5-reason-from-known-facts/",
-        "week": "W05",
-        "problem": "You Do 3",
-        "helper": "bar_more"
+        "week": "W04",
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-standard-post-6",
-       "n": 6,
+       "id": "G5_NBT_2-standard-post-7",
+       "n": 7,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -784,7 +841,7 @@
        "answer_line": "8.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-6.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -800,8 +857,8 @@
        }
       },
       {
-       "id": "G5_NBT_2-standard-post-7",
-       "n": 7,
+       "id": "G5_NBT_2-standard-post-8",
+       "n": 8,
        "ccss": [
         "5.NBT.A.2",
         "5.NBT.B.7"
@@ -826,7 +883,7 @@
        "answer_line": "74 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-7.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-8.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -840,50 +897,6 @@
         "64": "74",
         "6.4": "7.4"
        }
-      },
-      {
-       "id": "G5_NBT_2-standard-post-8",
-       "n": 8,
-       "ccss": [
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.2",
-       "prompt": "Work out QR 10 − QR 7.99. Count on.",
-       "form_prompt": "Work out QR 10 − QR 7.99. Count on. QR 7.99 → QR 8 is (a) ___ QR 8 → QR 10 is (b) ___ QR 10 − QR 7.99 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0.01; 2; 2.01",
-       "accept": [
-        "0.01; 2; 2.01",
-        "0.01, 2, 2.01"
-       ],
-       "paper_answer": "QR 0.01 + QR 2 = QR 2.01",
-       "answer_full": "QR 0.01 + QR 2 = QR 2.01",
-       "points": 1,
-       "help": "Say: \"Work out QR 10 − QR 7.99. Count on.\" Read the answer line: \"QR 7.99 → QR 8 is blank QR 8 → QR 10 is blank QR 10 − QR 7.99 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out QR 10 − QR 7.99. Count on.\" Read the answer line: \"QR 7.99 → QR 8 is blank QR 8 → QR 10 is blank QR 10 − QR 7.99 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "QR 7.99 → QR 8 is ___ QR 8 → QR 10 is ___ QR 10 − QR 7.99 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-8.png",
-       "source_lesson": {
-        "id": "G5_Mental_calculations_and_estimation",
-        "title": "Mental calculations and estimation",
-        "url": "/lessons/g5-mental-calculations-and-estimation/",
-        "week": "W09",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.99": "7.99",
-        "6": "8",
-        "4.01": "2.01",
-        "4": "2"
-       }
       }
      ]
     }
@@ -892,26 +905,26 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W10",
+   "test_week": "W07",
    "lessons": [
     {
      "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
      "title": "Multiply up to a 4-digit number by a 2-digit number",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "5.NBT.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Solve_problems_with_multiplication",
      "title": "Solve problems with multiplication",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "5.NBT.B.5",
       "4.OA.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Short_division",
@@ -920,26 +933,26 @@
      "codes": [
       "5.NBT.B.6"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Division_using_factors",
      "title": "Division using factors",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "5.NBT.B.6",
       "3.OA.B.5"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
      "title": "Divide by a 2-digit number with an area model",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "5.NBT.B.6"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Introduction_to_long_division",
@@ -962,7 +975,7 @@
     {
      "id": "G5_Solve_problems_with_division",
      "title": "Solve problems with division",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6",
       "4.OA.A.3"
@@ -972,7 +985,7 @@
     {
      "id": "G5_Reason_from_known_facts",
      "title": "Reason from known facts",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "5.NBT.B.5",
       "3.OA.B.5"
@@ -982,7 +995,7 @@
     {
      "id": "G5_Multiply_by_10_100_and_1000",
      "title": "Multiply by 10, 100 and 1,000",
-     "week": "W08",
+     "week": "W07",
      "codes": [
       "5.NBT.A.2"
      ],
@@ -991,99 +1004,119 @@
     {
      "id": "G5_Divide_by_10_100_and_1000",
      "title": "Divide by 10, 100 and 1,000",
-     "week": "W08",
+     "week": "W07",
      "codes": [
       "5.NBT.A.2",
       "5.NBT.B.7"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Mental_calculations_and_estimation",
-     "title": "Mental calculations and estimation",
-     "week": "W10",
-     "codes": [
-      "5.OA.A.2",
-      "4.NBT.A.3"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 17,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Priority pre 2",
+      "rule": "ccss",
+      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
+     },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Priority pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Division_using_factors as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Short_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Introduction_to_long_division as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Divide_by_a_2digit_number_with_an_area_model as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Priority pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Long_division_with_remainders as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Introduction_to_long_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Priority pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Reason_from_known_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Long_division_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Reason_from_known_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Priority post 2",
+      "rule": "ccss",
+      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Division_using_factors as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Short_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Introduction_to_long_division as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Divide_by_a_2digit_number_with_an_area_model as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Long_division_with_remainders as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Introduction_to_long_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Reason_from_known_facts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Long_division_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Reason_from_known_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Multiply up to a 4-digit number by a 2-digit number\" (G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve problems with multiplication\" (G5_Solve_problems_with_multiplication, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Short division\" (G5_Short_division, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Division using factors\" (G5_Division_using_factors, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.2 Priority",
       "rule": "sampled",
-      "msg": "\"Divide by a 2-digit number with an area model\" (G5_Divide_by_a_2digit_number_with_an_area_model, W04) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.2 Priority",
-      "rule": "sampled",
-      "msg": "\"Solve problems with division\" (G5_Solve_problems_with_division, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Solve problems with division\" (G5_Solve_problems_with_division, W04) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1092,7 +1125,7 @@
      "name": "Pre-assessment",
      "paper": "g5-four-operations/priority-pre.pdf",
      "key": "g5-four-operations/priority-pre-key.pdf",
-     "pages": 7,
+     "pages": 6,
      "minutes": 8,
      "items": [
       {
@@ -1103,75 +1136,73 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.B.5",
-       "prompt": "Find 83 × 99. Use 83 × 100, then adjust.",
-       "form_prompt": "Find 83 × 99. Use 83 × 100, then adjust. 83 × 100 = (a) ___ (b) ___ − 83 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8,217",
+       "answer": "936; 6,240; 7,176",
        "accept": [
-        "8,217",
-        "8217"
+        "936; 6,240; 7,176",
+        "936; 6240; 7176",
+        "936, 6,240, 7,176"
        ],
-       "paper_answer": "8,217",
-       "answer_full": "8,300; 8,217",
+       "paper_answer": "936; 6,240; 7,176",
+       "answer_full": "936; 6,240; 7,176",
        "points": 1,
-       "help": "Say: \"Find 83 × 99. Use 83 × 100, then adjust.\" Point to the picture. Read the answer line: \"83 × 100 = blank blank − 83 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 83 × 99. Use 83 × 100, then adjust.\" Point to the picture. Read the answer line: \"83 × 100 = blank blank − 83 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 312 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 312 × 23. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "83 × 100 = ___ ___ − 83 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-1.png",
        "source_lesson": {
-        "id": "G5_Solve_problems_with_multiplication",
-        "title": "Solve problems with multiplication",
-        "url": "/lessons/g5-solve-problems-with-multiplication/",
-        "week": "W03",
+        "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+        "title": "Multiply up to a 4-digit number by a 2-digit number",
+        "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
+        "week": "W02",
         "problem": "Exit ticket 1",
-        "helper": "ADJ"
+        "helper": "G"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "53": "83",
-        "5300": "8300",
-        "5247": "8217"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_2-priority-pre-2",
        "n": 2,
        "ccss": [
-        "5.NBT.B.6"
+        "4.NBT.B.6"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
-       "prompt": "Complete. 30 = 10 × 3.",
-       "form_prompt": "Complete. 30 = 10 × 3. 360 ÷ 30 = ___",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.B.6",
+       "prompt": "Find 6,252 ÷ 4. Use short division.",
+       "form_prompt": "Find 6,252 ÷ 4. Use short division.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "1,563",
        "accept": [
-        "12"
+        "1,563",
+        "1563"
        ],
-       "paper_answer": "36, 12",
-       "answer_full": "36, 12. 360 ÷ 30 = 12",
+       "paper_answer": "1,563",
+       "answer_full": "1,563",
        "points": 1,
-       "help": "Say: \"Complete. 30 = 10 × 3.\" Point to the picture. Read the answer line: \"360 ÷ 30 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete. 30 = 10 × 3.\" Point to the picture. Read the answer line: \"360 ÷ 30 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 6,252 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 6,252 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "360 ÷ 30 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-2.png",
        "source_lesson": {
-        "id": "G5_Division_using_factors",
-        "title": "Division using factors",
-        "url": "/lessons/g5-division-using-factors/",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "chain"
+        "id": "G5_Short_division",
+        "title": "Short division",
+        "url": "/lessons/g5-short-division/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "B"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1179,6 +1210,44 @@
       {
        "id": "G5_NBT_2-priority-pre-3",
        "n": 3,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Find 1,656 ÷ 36. Use the area model.",
+       "form_prompt": "Find 1,656 ÷ 36. Use the area model. 1,656 ÷ 36 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "46",
+       "accept": [
+        "46"
+       ],
+       "paper_answer": "46",
+       "answer_full": "46 (40 + 6)",
+       "points": 1,
+       "help": "Say: \"Find 1,656 ÷ 36. Use the area model.\" Point to the picture. Read the answer line: \"1,656 ÷ 36 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1,656 ÷ 36. Use the area model.\" Point to the picture. Read the answer line: \"1,656 ÷ 36 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1,656 ÷ 36 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
+        "title": "Divide by a 2-digit number with an area model",
+        "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_2-priority-pre-4",
+       "n": 4,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -1202,7 +1271,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-3.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Introduction_to_long_division",
         "title": "Introduction to long division",
@@ -1215,8 +1284,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-priority-pre-4",
-       "n": 4,
+       "id": "G5_NBT_2-priority-pre-5",
+       "n": 5,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -1240,7 +1309,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-4.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Long_division_with_remainders",
         "title": "Long division with remainders",
@@ -1253,46 +1322,48 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-priority-pre-5",
-       "n": 5,
+       "id": "G5_NBT_2-priority-pre-6",
+       "n": 6,
        "ccss": [
         "5.NBT.B.5"
        ],
        "review": false,
        "ccss_label": "5.NBT.B.5",
-       "prompt": "The bar shows 85 × 5 = 425. Work out 85 × 6.",
-       "form_prompt": "The bar shows 85 × 5 = 425. Work out 85 × 6. 85 × 6 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Use 7 × 6 = 42.",
+       "form_prompt": "Use 7 × 6 = 42. I know: 7 × 6 = 42 70 × 6 = (a) ___ 7 × 600 = (b) ___ 0.7 × 6 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "510",
+       "answer": "420; 4,200; 4.2",
        "accept": [
-        "510"
+        "420; 4,200; 4.2",
+        "420; 4200; 4.2",
+        "420, 4,200, 4.2"
        ],
-       "paper_answer": "510",
-       "answer_full": "510",
+       "paper_answer": "4.2",
+       "answer_full": "420; 4,200; 4.2",
        "points": 1,
-       "help": "Say: \"The bar shows 85 × 5 = 425. Work out 85 × 6.\" Point to the picture. Read the answer line: \"85 × 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The bar shows 85 × 5 = 425. Work out 85 × 6.\" Point to the picture. Read the answer line: \"85 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use 7 × 6 = 42.\" Read the answer line: \"I know: 7 × 6 = 42 70 × 6 = blank 7 × 600 = blank 0.7 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use 7 × 6 = 42.\" Read the answer line: \"I know: 7 × 6 = 42 70 × 6 = blank 7 × 600 = blank 0.7 × 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "85 × 6 = ___",
+       "answer_line": "I know: 7 × 6 = 42 70 × 6 = ___ 7 × 600 = ___ 0.7 × 6 = ___",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-5.png",
+       "picture": false,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
         "url": "/lessons/g5-reason-from-known-facts/",
-        "week": "W05",
-        "problem": "Exit ticket 2",
-        "helper": "bar_more"
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-priority-pre-6",
-       "n": 6,
+       "id": "G5_NBT_2-priority-pre-7",
+       "n": 7,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1316,12 +1387,12 @@
        "answer_line": "6.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-6.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W08",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -1332,8 +1403,8 @@
        }
       },
       {
-       "id": "G5_NBT_2-priority-pre-7",
-       "n": 7,
+       "id": "G5_NBT_2-priority-pre-8",
+       "n": 8,
        "ccss": [
         "5.NBT.A.2",
         "5.NBT.B.7"
@@ -1358,12 +1429,12 @@
        "answer_line": "54 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-7.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W08",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -1372,54 +1443,10 @@
         "64": "54",
         "6.4": "5.4"
        }
-      },
-      {
-       "id": "G5_NBT_2-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.2",
-       "prompt": "Work out QR 10 − QR 6.99. Count on.",
-       "form_prompt": "Work out QR 10 − QR 6.99. Count on. QR 6.99 → QR 7 is (a) ___ QR 7 → QR 10 is (b) ___ QR 10 − QR 6.99 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0.01; 3; 3.01",
-       "accept": [
-        "0.01; 3; 3.01",
-        "0.01, 3, 3.01"
-       ],
-       "paper_answer": "QR 0.01 + QR 3 = QR 3.01",
-       "answer_full": "QR 0.01 + QR 3 = QR 3.01",
-       "points": 1,
-       "help": "Say: \"Work out QR 10 − QR 6.99. Count on.\" Read the answer line: \"QR 6.99 → QR 7 is blank QR 7 → QR 10 is blank QR 10 − QR 6.99 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out QR 10 − QR 6.99. Count on.\" Read the answer line: \"QR 6.99 → QR 7 is blank QR 7 → QR 10 is blank QR 10 − QR 6.99 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "QR 6.99 → QR 7 is ___ QR 7 → QR 10 is ___ QR 10 − QR 6.99 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-8.png",
-       "source_lesson": {
-        "id": "G5_Mental_calculations_and_estimation",
-        "title": "Mental calculations and estimation",
-        "url": "/lessons/g5-mental-calculations-and-estimation/",
-        "week": "W10",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.99": "6.99",
-        "6": "7",
-        "4.01": "3.01",
-        "4": "3"
-       }
       }
      ],
-     "part1_items": 12,
-     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
+     "part1_items": 9,
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
      "name": "Post-assessment",
@@ -1436,75 +1463,73 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.B.5",
-       "prompt": "Find 73 × 99. Use 73 × 100, then adjust.",
-       "form_prompt": "Find 73 × 99. Use 73 × 100, then adjust. 73 × 100 = (a) ___ (b) ___ − 73 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Find 4,036 × 24. Complete the column method.",
+       "form_prompt": "Find 4,036 × 24. Complete the column method.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "7,227",
+       "answer": "16,144; 80,720; 96,864",
        "accept": [
-        "7,227",
-        "7227"
+        "16,144; 80,720; 96,864",
+        "16144; 80720; 96864",
+        "16,144, 80,720, 96,864"
        ],
-       "paper_answer": "7,227",
-       "answer_full": "7,300; 7,227",
+       "paper_answer": "16,144; 80,720; 96,864",
+       "answer_full": "16,144; 80,720; 96,864",
        "points": 1,
-       "help": "Say: \"Find 73 × 99. Use 73 × 100, then adjust.\" Point to the picture. Read the answer line: \"73 × 100 = blank blank − 73 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 73 × 99. Use 73 × 100, then adjust.\" Point to the picture. Read the answer line: \"73 × 100 = blank blank − 73 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 4,036 × 24. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 4,036 × 24. Complete the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "73 × 100 = ___ ___ − 73 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-1.png",
        "source_lesson": {
-        "id": "G5_Solve_problems_with_multiplication",
-        "title": "Solve problems with multiplication",
-        "url": "/lessons/g5-solve-problems-with-multiplication/",
-        "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": "ADJ"
+        "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+        "title": "Multiply up to a 4-digit number by a 2-digit number",
+        "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
+        "week": "W02",
+        "problem": "You Do 1",
+        "helper": "G"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "53": "73",
-        "5300": "7300",
-        "5247": "7227"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_2-priority-post-2",
        "n": 2,
        "ccss": [
-        "5.NBT.B.6"
+        "4.NBT.B.6"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
-       "prompt": "Complete. 24 = 4 × 6.",
-       "form_prompt": "Complete. 24 = 4 × 6. 480 ÷ 24 = ___",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.B.6",
+       "prompt": "Find 8,564 ÷ 4. Use short division.",
+       "form_prompt": "Find 8,564 ÷ 4. Use short division.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "20",
+       "answer": "2,141",
        "accept": [
-        "20"
+        "2,141",
+        "2141"
        ],
-       "paper_answer": "120, 20",
-       "answer_full": "120, 20. 480 ÷ 24 = 20",
+       "paper_answer": "2,141",
+       "answer_full": "2,141",
        "points": 1,
-       "help": "Say: \"Complete. 24 = 4 × 6.\" Point to the picture. Read the answer line: \"480 ÷ 24 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete. 24 = 4 × 6.\" Point to the picture. Read the answer line: \"480 ÷ 24 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 8,564 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 8,564 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "480 ÷ 24 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-2.png",
        "source_lesson": {
-        "id": "G5_Division_using_factors",
-        "title": "Division using factors",
-        "url": "/lessons/g5-division-using-factors/",
-        "week": "W04",
-        "problem": "You Do 2",
-        "helper": "chain"
+        "id": "G5_Short_division",
+        "title": "Short division",
+        "url": "/lessons/g5-short-division/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "B"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1512,6 +1537,44 @@
       {
        "id": "G5_NBT_2-priority-post-3",
        "n": 3,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.6",
+       "prompt": "Find 896 ÷ 28. Use the area model.",
+       "form_prompt": "Find 896 ÷ 28. Use the area model. 896 ÷ 28 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "32",
+       "accept": [
+        "32"
+       ],
+       "paper_answer": "32",
+       "answer_full": "32 (30 + 2)",
+       "points": 1,
+       "help": "Say: \"Find 896 ÷ 28. Use the area model.\" Point to the picture. Read the answer line: \"896 ÷ 28 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 896 ÷ 28. Use the area model.\" Point to the picture. Read the answer line: \"896 ÷ 28 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "896 ÷ 28 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-3.png",
+       "source_lesson": {
+        "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
+        "title": "Divide by a 2-digit number with an area model",
+        "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
+        "week": "W03",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_2-priority-post-4",
+       "n": 4,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -1535,7 +1598,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-3.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Introduction_to_long_division",
         "title": "Introduction to long division",
@@ -1548,8 +1611,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-priority-post-4",
-       "n": 4,
+       "id": "G5_NBT_2-priority-post-5",
+       "n": 5,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -1573,7 +1636,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-4.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Long_division_with_remainders",
         "title": "Long division with remainders",
@@ -1586,46 +1649,53 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-priority-post-5",
-       "n": 5,
+       "id": "G5_NBT_2-priority-post-6",
+       "n": 6,
        "ccss": [
         "5.NBT.B.5"
        ],
        "review": false,
        "ccss_label": "5.NBT.B.5",
-       "prompt": "The bar shows 25 × 4 = 100. Work out 25 × 5.",
-       "form_prompt": "The bar shows 25 × 4 = 100. Work out 25 × 5. 25 × 5 = ___",
+       "prompt": "Circle all that are equal to 4,000.",
+       "form_prompt": "Circle all that are equal to 4,000.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "125",
-       "accept": [
-        "125"
+       "kind": "choice",
+       "choices": [
+        "a) 6,000 − 2,000",
+        "b) 5,999 − 1,999",
+        "c) 6,001 − 2,001",
+        "d) 6,000 − 1,999"
        ],
-       "paper_answer": "125",
-       "answer_full": "125",
+       "answer": "a), b) and c)",
+       "accept": [
+        "a), b) and c)",
+        "a",
+        ", b) and c)"
+       ],
+       "paper_answer": "a), b) and c)",
+       "answer_full": "a), b) and c). 6,000 − 1,999 = 4,001.",
        "points": 1,
-       "help": "Say: \"The bar shows 25 × 4 = 100. Work out 25 × 5.\" Point to the picture. Read the answer line: \"25 × 5 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The bar shows 25 × 4 = 100. Work out 25 × 5.\" Point to the picture. Read the answer line: \"25 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all that are equal to 4,000.\" Read the choices: \"a) 6,000 − 2,000\", \"b) 5,999 − 1,999\", \"c) 6,001 − 2,001\", \"d) 6,000 − 1,999\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all that are equal to 4,000.\" Read the choices: \"a) 6,000 − 2,000\", \"b) 5,999 − 1,999\", \"c) 6,001 − 2,001\", \"d) 6,000 − 1,999\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "25 × 5 = ___",
+       "answer_line": "a) 6,000 − 2,000 b) 5,999 − 1,999 c) 6,001 − 2,001 d) 6,000 − 1,999",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-5.png",
+       "picture": false,
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
         "url": "/lessons/g5-reason-from-known-facts/",
-        "week": "W05",
-        "problem": "You Do 3",
-        "helper": "bar_more"
+        "week": "W04",
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_2-priority-post-6",
-       "n": 6,
+       "id": "G5_NBT_2-priority-post-7",
+       "n": 7,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1649,12 +1719,12 @@
        "answer_line": "8.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-6.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-7.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W08",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -1665,8 +1735,8 @@
        }
       },
       {
-       "id": "G5_NBT_2-priority-post-7",
-       "n": 7,
+       "id": "G5_NBT_2-priority-post-8",
+       "n": 8,
        "ccss": [
         "5.NBT.A.2",
         "5.NBT.B.7"
@@ -1691,12 +1761,12 @@
        "answer_line": "74 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-7.png",
+       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-8.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W08",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -1704,50 +1774,6 @@
        "numbers_changed": {
         "64": "74",
         "6.4": "7.4"
-       }
-      },
-      {
-       "id": "G5_NBT_2-priority-post-8",
-       "n": 8,
-       "ccss": [
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.2",
-       "prompt": "Work out QR 10 − QR 7.99. Count on.",
-       "form_prompt": "Work out QR 10 − QR 7.99. Count on. QR 7.99 → QR 8 is (a) ___ QR 8 → QR 10 is (b) ___ QR 10 − QR 7.99 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0.01; 2; 2.01",
-       "accept": [
-        "0.01; 2; 2.01",
-        "0.01, 2, 2.01"
-       ],
-       "paper_answer": "QR 0.01 + QR 2 = QR 2.01",
-       "answer_full": "QR 0.01 + QR 2 = QR 2.01",
-       "points": 1,
-       "help": "Say: \"Work out QR 10 − QR 7.99. Count on.\" Read the answer line: \"QR 7.99 → QR 8 is blank QR 8 → QR 10 is blank QR 10 − QR 7.99 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out QR 10 − QR 7.99. Count on.\" Read the answer line: \"QR 7.99 → QR 8 is blank QR 8 → QR 10 is blank QR 10 − QR 7.99 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "QR 7.99 → QR 8 is ___ QR 8 → QR 10 is ___ QR 10 − QR 7.99 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-8.png",
-       "source_lesson": {
-        "id": "G5_Mental_calculations_and_estimation",
-        "title": "Mental calculations and estimation",
-        "url": "/lessons/g5-mental-calculations-and-estimation/",
-        "week": "W10",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.99": "7.99",
-        "6": "8",
-        "4.01": "2.01",
-        "4": "2"
        }
       }
      ]
@@ -1757,12 +1783,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W10",
+   "test_week": "W07",
    "lessons": [
     {
      "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
      "title": "Multiply up to a 4-digit number by a 2-digit number",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "5.NBT.B.5"
      ],
@@ -1771,7 +1797,7 @@
     {
      "id": "G5_Solve_problems_with_multiplication",
      "title": "Solve problems with multiplication",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "5.NBT.B.5",
       "4.OA.A.3"
@@ -1781,7 +1807,7 @@
     {
      "id": "G5_Short_division",
      "title": "Short division",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "5.NBT.B.6"
      ],
@@ -1808,7 +1834,7 @@
     {
      "id": "G5_Long_division_with_remainders",
      "title": "Long division with remainders",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6"
      ],
@@ -1817,7 +1843,7 @@
     {
      "id": "G5_Solve_problems_with_division",
      "title": "Solve problems with division",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "5.NBT.B.6",
       "4.OA.A.3"
@@ -1827,7 +1853,7 @@
     {
      "id": "G5_Multiply_by_10_100_and_1000",
      "title": "Multiply by 10, 100 and 1,000",
-     "week": "W08",
+     "week": "W07",
      "codes": [
       "5.NBT.A.2"
      ],
@@ -1836,7 +1862,7 @@
     {
      "id": "G5_Divide_by_10_100_and_1000",
      "title": "Divide by 10, 100 and 1,000",
-     "week": "W08",
+     "week": "W07",
      "codes": [
       "5.NBT.A.2",
       "5.NBT.B.7"
@@ -1846,13 +1872,25 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 11,
+    "warn": 17,
     "findings": [
      {
       "level": "WARN",
       "where": "G5.NBT.2 Essential pre 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Solve_problems_with_multiplication as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Essential pre 3",
+      "rule": "ccss",
+      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
@@ -1875,6 +1913,12 @@
      {
       "level": "WARN",
       "where": "G5.NBT.2 Essential pre 6",
+      "rule": "ccss",
+      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Essential pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Solve_problems_with_division as the lesson has it"
      },
@@ -1883,6 +1927,18 @@
       "where": "G5.NBT.2 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Solve_problems_with_multiplication as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Essential post 3",
+      "rule": "ccss",
+      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
@@ -1905,6 +1961,12 @@
      {
       "level": "WARN",
       "where": "G5.NBT.2 Essential post 6",
+      "rule": "ccss",
+      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.2 Essential post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Solve_problems_with_division as the lesson has it"
      },
@@ -1921,7 +1983,7 @@
      "name": "Pre-assessment",
      "paper": "g5-four-operations/essential-pre.pdf",
      "key": "g5-four-operations/essential-pre-key.pdf",
-     "pages": 7,
+     "pages": 6,
      "minutes": 8,
      "items": [
       {
@@ -1957,7 +2019,7 @@
         "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
         "title": "Multiply up to a 4-digit number by a 2-digit number",
         "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
-        "week": "W03",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": "G"
        },
@@ -1972,23 +2034,24 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.B.5",
-       "prompt": "Find 83 × 99. Use 83 × 100, then adjust.",
-       "form_prompt": "Find 83 × 99. Use 83 × 100, then adjust. 83 × 100 = (a) ___ (b) ___ − 83 = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Find 514 × 21. Use the bar model.",
+       "form_prompt": "Find 514 × 21. Use the bar model. 514 × 10 = (a) ___ (b) ___ + (c) ___ + 514 = (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8,217",
+       "answer": "5,140; 5,140; 5,140; 10,794",
        "accept": [
-        "8,217",
-        "8217"
+        "5,140; 5,140; 5,140; 10,794",
+        "5140; 5140; 5140; 10794",
+        "5,140, 5,140, 5,140, 10,794"
        ],
-       "paper_answer": "8,217",
-       "answer_full": "8,300; 8,217",
+       "paper_answer": "10,794",
+       "answer_full": "5,140; 5,140 + 5,140 + 514 = 10,794",
        "points": 1,
-       "help": "Say: \"Find 83 × 99. Use 83 × 100, then adjust.\" Point to the picture. Read the answer line: \"83 × 100 = blank blank − 83 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 83 × 99. Use 83 × 100, then adjust.\" Point to the picture. Read the answer line: \"83 × 100 = blank blank − 83 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 514 × 21. Use the bar model.\" Point to the picture. Read the answer line: \"514 × 10 = blank blank + blank + 514 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 514 × 21. Use the bar model.\" Point to the picture. Read the answer line: \"514 × 10 = blank blank + blank + 514 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "83 × 100 = ___ ___ − 83 = ___",
+       "answer_line": "514 × 10 = ___ ___ + ___ + 514 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-2.png",
@@ -1996,25 +2059,21 @@
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
         "url": "/lessons/g5-solve-problems-with-multiplication/",
-        "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": "ADJ"
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "pbar"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "53": "83",
-        "5300": "8300",
-        "5247": "8217"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_2-essential-pre-3",
        "n": 3,
        "ccss": [
-        "5.NBT.B.6"
+        "4.NBT.B.6"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.B.6",
        "prompt": "Find 6,252 ÷ 4. Use short division.",
        "form_prompt": "Find 6,252 ÷ 4. Use short division.",
        "form": "as on paper",
@@ -2039,7 +2098,7 @@
         "id": "G5_Short_division",
         "title": "Short division",
         "url": "/lessons/g5-short-division/",
-        "week": "W04",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "B"
        },
@@ -2115,7 +2174,7 @@
         "id": "G5_Long_division_with_remainders",
         "title": "Long division with remainders",
         "url": "/lessons/g5-long-division-with-remainders/",
-        "week": "W05",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "big_pic"
        },
@@ -2126,10 +2185,10 @@
        "id": "G5_NBT_2-essential-pre-6",
        "n": 6,
        "ccss": [
-        "5.NBT.B.6"
+        "4.NBT.B.6"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.B.6",
        "prompt": "Use a part-whole model: 868 ÷ 4.",
        "form_prompt": "Use a part-whole model: 868 ÷ 4. 800 ÷ 4 = (a) ___ 68 ÷ 4 = (b) ___ 868 ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2154,7 +2213,7 @@
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
         "url": "/lessons/g5-solve-problems-with-division/",
-        "week": "W05",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -2192,7 +2251,7 @@
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W08",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -2234,7 +2293,7 @@
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W08",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -2245,8 +2304,8 @@
        }
       }
      ],
-     "part1_items": 12,
-     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
+     "part1_items": 9,
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
      "name": "Post-assessment",
@@ -2288,7 +2347,7 @@
         "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
         "title": "Multiply up to a 4-digit number by a 2-digit number",
         "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
-        "week": "W03",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "G"
        },
@@ -2303,49 +2362,44 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.B.5",
-       "prompt": "Find 73 × 99. Use 73 × 100, then adjust.",
-       "form_prompt": "Find 73 × 99. Use 73 × 100, then adjust. 73 × 100 = (a) ___ (b) ___ − 73 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "7,227",
+       "answer": "630",
        "accept": [
-        "7,227",
-        "7227"
+        "630"
        ],
-       "paper_answer": "7,227",
-       "answer_full": "7,300; 7,227",
+       "paper_answer": "630",
+       "answer_full": "630",
        "points": 1,
-       "help": "Say: \"Find 73 × 99. Use 73 × 100, then adjust.\" Point to the picture. Read the answer line: \"73 × 100 = blank blank − 73 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 73 × 99. Use 73 × 100, then adjust.\" Point to the picture. Read the answer line: \"73 × 100 = blank blank − 73 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the answer.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answer.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "73 × 100 = ___ ___ − 73 = ___",
+       "answer_line": "126 × 5 =",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
         "url": "/lessons/g5-solve-problems-with-multiplication/",
-        "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": "ADJ"
+        "week": "W03",
+        "problem": "You Do 3",
+        "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "53": "73",
-        "5300": "7300",
-        "5247": "7227"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_2-essential-post-3",
        "n": 3,
        "ccss": [
-        "5.NBT.B.6"
+        "4.NBT.B.6"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.B.6",
        "prompt": "Find 8,564 ÷ 4. Use short division.",
        "form_prompt": "Find 8,564 ÷ 4. Use short division.",
        "form": "as on paper",
@@ -2370,7 +2424,7 @@
         "id": "G5_Short_division",
         "title": "Short division",
         "url": "/lessons/g5-short-division/",
-        "week": "W04",
+        "week": "W03",
         "problem": "You Do 1",
         "helper": "B"
        },
@@ -2446,7 +2500,7 @@
         "id": "G5_Long_division_with_remainders",
         "title": "Long division with remainders",
         "url": "/lessons/g5-long-division-with-remainders/",
-        "week": "W05",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "ldiv"
        },
@@ -2457,10 +2511,10 @@
        "id": "G5_NBT_2-essential-post-6",
        "n": 6,
        "ccss": [
-        "5.NBT.B.6"
+        "4.NBT.B.6"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.B.6",
        "prompt": "Use a part-whole model: 636 ÷ 6.",
        "form_prompt": "Use a part-whole model: 636 ÷ 6. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2485,7 +2539,7 @@
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
         "url": "/lessons/g5-solve-problems-with-division/",
-        "week": "W05",
+        "week": "W04",
         "problem": "You Do 2",
         "helper": "pw"
        },
@@ -2523,7 +2577,7 @@
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W08",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -2565,7 +2619,7 @@
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
         "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W08",
+        "week": "W07",
         "problem": "You Do 1",
         "helper": "pv_shift"
        },
@@ -2621,9 +2675,9 @@
    },
    {
     "n": 2,
-    "key_lesson": "G5_Short_division",
-    "key_title": "Short division",
-    "key_slug": "g5-short-division",
+    "key_lesson": "G5_Divide_by_a_2digit_number_with_an_area_model",
+    "key_title": "Divide by a 2-digit number with an area model",
+    "key_slug": "g5-divide-by-a-2-digit-number-with-an-area-model",
     "ccss": [
      "5.NBT.B.6"
     ],
@@ -2639,9 +2693,9 @@
       "title": "Divide a 2-digit number by a 1-digit number (1)"
      },
      "G4": {
-      "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
-      "lesson": "G4_Divide_4digit_by_1digit",
-      "title": "Divide a 4-digit number by a 1-digit number"
+      "slug": "g4-divide-with-an-area-model",
+      "lesson": "G4_Divide_with_an_area_model",
+      "title": "Divide with an area model"
      }
     }
    },
@@ -2670,37 +2724,11 @@
       "title": "Multiply by 10, 100 and 1,000"
      }
     }
-   },
-   {
-    "n": 4,
-    "key_lesson": "G5_Mental_calculations_and_estimation",
-    "key_title": "Mental calculations and estimation",
-    "key_slug": "g5-mental-calculations-and-estimation",
-    "ccss": [
-     "5.OA.A.2"
-    ],
-    "rungs": {
-     "G2": {
-      "slug": "g2-estimate-answers",
-      "lesson": "G2_Estimate_answers",
-      "title": "Estimate answers"
-     },
-     "G3": {
-      "slug": "g3-estimate-answers",
-      "lesson": "G3_Estimate_answers",
-      "title": "Estimate answers"
-     },
-     "G4": {
-      "slug": "g4-mental-strategies",
-      "lesson": "G4_Mental_strategies",
-      "title": "Mental strategies"
-     }
-    }
    }
   ],
   "gate": {
    "fail": 0,
-   "warn": 6,
+   "warn": 5,
    "findings": [
     {
      "level": "WARN",
@@ -2710,33 +2738,27 @@
     },
     {
      "level": "WARN",
-     "where": "G5.NBT.2 Part 1 4",
-     "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G2_Estimate_answers as the lesson has it"
-    },
-    {
-     "level": "WARN",
-     "where": "G5.NBT.2 Part 1 6",
+     "where": "G5.NBT.2 Part 1 5",
      "rule": "numbers",
      "msg": "no number to change: Exit ticket 1 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "G5.NBT.2 Part 1 7",
+     "where": "G5.NBT.2 Part 1 6",
      "rule": "numbers",
      "msg": "no number to change: You Do 1 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "G5.NBT.2 Part 1 9",
+     "where": "G5.NBT.2 Part 1 7",
      "rule": "numbers",
      "msg": "no number to change: Exit ticket 1 of G4_Multiply_2digit_by_2digit as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "G5.NBT.2 Part 1 10",
+     "where": "G5.NBT.2 Part 1 8",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G4_Divide_4digit_by_1digit as the lesson has it"
+     "msg": "no number to change: Exit ticket 1 of G4_Divide_with_an_area_model as the lesson has it"
     }
    ]
   },
@@ -2750,12 +2772,13 @@
     "review": false,
     "ccss_label": "2.NBT.A.2",
     "prompt": "Count in 10s. Fill the track.",
-    "form_prompt": "Count in 10s. Fill the track.",
-    "form": "as on paper",
+    "form_prompt": "Count in 10s. Fill the track. Type the 3 answers in order, with a ; between them.",
+    "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "220, 240, 250",
+    "answer": "220; 240; 250",
     "accept": [
+     "220; 240; 250",
      "220, 240, 250"
     ],
     "paper_answer": "220, 240, 250",
@@ -2872,49 +2895,8 @@
     "rung": "g2-hundreds"
    },
    {
-    "id": "G5_NBT_2-part1-G2-4",
-    "n": 4,
-    "ccss": [
-     "2.NBT.B.7"
-    ],
-    "review": false,
-    "ccss_label": "2.NBT.B.7",
-    "prompt": "Estimate 195 + 308.",
-    "form_prompt": "Estimate 195 + 308. 195 is close to (a) ___ . 308 is close to (b) ___ . Estimate: (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
-    "choices": [],
-    "answer": "200 + 300 = 500",
-    "accept": [
-     "200 + 300 = 500"
-    ],
-    "paper_answer": "200 + 300 = 500",
-    "answer_full": "200 + 300 = 500",
-    "points": 1,
-    "help": "Say: \"Estimate 195 + 308.\" Point to the picture. Read the answer line: \"195 is close to blank . 308 is close to blank . Estimate: blank + blank = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Estimate 195 + 308.\" Point to the picture. Read the answer line: \"195 is close to blank . 308 is close to blank . Estimate: blank + blank = blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "195 is close to ___ . 308 is close to ___ . Estimate: ___ + ___ = ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-part1-G2-4.png",
-    "source_lesson": {
-     "id": "G2_Estimate_answers",
-     "title": "Estimate answers",
-     "url": "/lessons/g2-estimate-answers/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "side"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G2",
-    "skill": 4,
-    "rung": "g2-estimate-answers"
-   },
-   {
     "id": "G5_NBT_2-part1-G3-1",
-    "n": 5,
+    "n": 4,
     "ccss": [
      "3.NBT.A.3"
     ],
@@ -2959,7 +2941,7 @@
    },
    {
     "id": "G5_NBT_2-part1-G3-2",
-    "n": 6,
+    "n": 5,
     "ccss": [
      "3.OA.B.5"
     ],
@@ -3000,7 +2982,7 @@
    },
    {
     "id": "G5_NBT_2-part1-G3-3",
-    "n": 7,
+    "n": 6,
     "ccss": [
      "3.OA.D.8"
     ],
@@ -3041,57 +3023,8 @@
     "rung": "g3-two-step-word-problems-with-the-four-operations"
    },
    {
-    "id": "G5_NBT_2-part1-G3-4",
-    "n": 8,
-    "ccss": [
-     "3.NBT.A.1",
-     "3.NBT.A.2"
-    ],
-    "review": false,
-    "ccss_label": "3.NBT.A.1 · 3.NBT.A.2",
-    "prompt": "Round 582 to the nearest 100. Circle it.",
-    "form_prompt": "Round 582 to the nearest 100. Circle it.",
-    "form": "as on paper",
-    "kind": "choice",
-    "choices": [
-     "500",
-     "600"
-    ],
-    "answer": "600",
-    "accept": [
-     "600"
-    ],
-    "paper_answer": "600",
-    "answer_full": "600",
-    "points": 1,
-    "help": "Say: \"Round 582 to the nearest 100. Circle it.\" Read the choices: \"500\", \"600\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Round 582 to the nearest 100. Circle it.\" Read the choices: \"500\", \"600\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "500 600",
-    "scoring": "auto",
-    "picture": false,
-    "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-part1-G3-4.png",
-    "source_lesson": {
-     "id": "G3_Estimate_answers",
-     "title": "Estimate answers",
-     "url": "/lessons/g3-estimate-answers/",
-     "week": "W00",
-     "problem": "You Do 2",
-     "helper": ""
-    },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "600": "500",
-     "682": "582",
-     "700": "600"
-    },
-    "grade": "G3",
-    "skill": 4,
-    "rung": "g3-estimate-answers"
-   },
-   {
     "id": "G5_NBT_2-part1-G4-1",
-    "n": 9,
+    "n": 7,
     "ccss": [
      "4.NBT.B.5"
     ],
@@ -3132,48 +3065,48 @@
    },
    {
     "id": "G5_NBT_2-part1-G4-2",
-    "n": 10,
+    "n": 8,
     "ccss": [
      "4.NBT.B.6"
     ],
     "review": false,
     "ccss_label": "4.NBT.B.6",
-    "prompt": "Work out 6,115 ÷ 5. Use short division.",
-    "form_prompt": "Work out 6,115 ÷ 5. Use short division.",
+    "prompt": "Find 72 ÷ 3. Use the area model.",
+    "form_prompt": "Find 72 ÷ 3. Use the area model. 72 ÷ 3 = ___",
     "form": "as on paper",
-    "kind": "text",
+    "kind": "number",
     "choices": [],
-    "answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
+    "answer": "24",
     "accept": [
-     "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3"
+     "24"
     ],
-    "paper_answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
-    "answer_full": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3. 6,115 ÷ 5 = 1,223",
+    "paper_answer": "24",
+    "answer_full": "24 (20 + 4)",
     "points": 1,
-    "help": "Say: \"Work out 6,115 ÷ 5. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Work out 6,115 ÷ 5. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find 72 ÷ 3. Use the area model.\" Point to the picture. Read the answer line: \"72 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find 72 ÷ 3. Use the area model.\" Point to the picture. Read the answer line: \"72 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": null,
+    "answer_line": "72 ÷ 3 = ___",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-part1-G4-2.png",
     "source_lesson": {
-     "id": "G4_Divide_4digit_by_1digit",
-     "title": "Divide a 4-digit number by a 1-digit number",
-     "url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
+     "id": "G4_Divide_with_an_area_model",
+     "title": "Divide with an area model",
+     "url": "/lessons/g4-divide-with-an-area-model/",
      "week": "W00",
      "problem": "Exit ticket 1",
-     "helper": "bus"
+     "helper": ""
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G4",
     "skill": 2,
-    "rung": "g4-divide-a-4-digit-number-by-a-1-digit-number"
+    "rung": "g4-divide-with-an-area-model"
    },
    {
     "id": "G5_NBT_2-part1-G4-3",
-    "n": 11,
+    "n": 9,
     "ccss": [
      "4.NBT.A.1"
     ],
@@ -3214,52 +3147,6 @@
     "grade": "G4",
     "skill": 3,
     "rung": "g4-multiply-by-10-100-and-1000"
-   },
-   {
-    "id": "G5_NBT_2-part1-G4-4",
-    "n": 12,
-    "ccss": [
-     "4.NBT.B.4"
-    ],
-    "review": false,
-    "ccss_label": "4.NBT.B.4",
-    "prompt": "Find 3,435 + 2,326. Use the column method.",
-    "form_prompt": "Find 3,435 + 2,326. Use the column method.",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "5,761",
-    "accept": [
-     "5,761",
-     "5761"
-    ],
-    "paper_answer": "5,761",
-    "answer_full": "5,761",
-    "points": 1,
-    "help": "Say: \"Find 3,435 + 2,326. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find 3,435 + 2,326. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": null,
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-part1-G4-4.png",
-    "source_lesson": {
-     "id": "G4_Mental_strategies",
-     "title": "Mental strategies",
-     "url": "/lessons/g4-mental-strategies/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "vcol"
-    },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "2316": "2326",
-     "3425": "3435",
-     "5741": "5761"
-    },
-    "grade": "G4",
-    "skill": 4,
-    "rung": "g4-mental-strategies"
    }
   ]
  }

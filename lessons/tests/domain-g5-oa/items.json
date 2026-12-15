@@ -31,52 +31,10 @@
     {
      "id": "G5_Mental_calculations_and_estimation",
      "title": "Mental calculations and estimation",
-     "week": "W09",
+     "week": "W26",
      "codes": [
       "5.OA.A.2",
       "4.NBT.A.3"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P"
-     ]
-    },
-    {
-     "id": "G4_Read_and_plot_coordinates",
-     "title": "Read and plot coordinates",
-     "week": "W09",
-     "codes": [
-      "5.G.A.1"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G5_The_first_quadrant",
-     "title": "The first quadrant",
-     "week": "W10",
-     "codes": [
-      "5.G.A.1",
-      "5.G.A.2"
-     ],
-     "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G4_Problem_solving_with_coordinates",
-     "title": "Problem solving with coordinates",
-     "week": "W11",
-     "codes": [
-      "5.G.A.2"
      ],
      "tested": true,
      "pacings": [
@@ -87,7 +45,7 @@
     {
      "id": "G5_Order_of_operations",
      "title": "Order of operations",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "5.OA.A.1"
      ],
@@ -101,7 +59,7 @@
     {
      "id": "G5_Evaluate_expressions_with_brackets",
      "title": "Evaluate expressions with parentheses, brackets and braces",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "5.OA.A.1"
      ],
@@ -115,11 +73,11 @@
     {
      "id": "G5_Write_and_interpret_numerical_expressions",
      "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "5.OA.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -127,22 +85,9 @@
      ]
     },
     {
-     "id": "G5_Add_or_multiply",
-     "title": "Add or multiply?",
-     "week": "W29",
-     "codes": [
-      "5.NF.B.5",
-      "4.OA.A.2"
-     ],
-     "tested": true,
-     "pacings": [
-      "S"
-     ]
-    },
-    {
      "id": "G5_1_step_function_machines",
      "title": "1-step function machines",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "5.OA.A.2"
      ],
@@ -156,7 +101,7 @@
     {
      "id": "G5_2_step_function_machines",
      "title": "2-step function machines",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "5.OA.A.2"
      ],
@@ -170,7 +115,7 @@
     {
      "id": "G5_Form_ordered_pairs",
      "title": "Form ordered pairs from corresponding terms",
-     "week": "W30",
+     "week": "W28",
      "codes": [
       "5.OA.B.3"
      ],
@@ -184,7 +129,7 @@
     {
      "id": "G5_Generate_two_sequences",
      "title": "Generate two sequences using two different rules",
-     "week": "W30",
+     "week": "W29",
      "codes": [
       "5.OA.B.3"
      ],
@@ -198,103 +143,43 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain pre 1",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain pre 4",
-      "rule": "alignment",
-      "msg": "G4_Problem_solving_with_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Problem_solving_with_coordinates as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain pre 5",
+      "where": "DOMAIN.G5.OA Domain pre 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Order_of_operations as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Add_or_multiply as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain pre 11",
+      "where": "DOMAIN.G5.OA Domain pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Form_ordered_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain pre 12",
+      "where": "DOMAIN.G5.OA Domain pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Generate_two_sequences as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain post 1",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain post 4",
-      "rule": "alignment",
-      "msg": "G4_Problem_solving_with_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain post 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Problem_solving_with_coordinates as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain post 5",
+      "where": "DOMAIN.G5.OA Domain post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Order_of_operations as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Add_or_multiply as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain post 11",
+      "where": "DOMAIN.G5.OA Domain post 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Form_ordered_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain post 12",
+      "where": "DOMAIN.G5.OA Domain post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Generate_two_sequences as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain",
-      "rule": "sampled",
-      "msg": "\"Mental calculations and estimation\" (G5_Mental_calculations_and_estimation, W09) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.OA Domain",
-      "rule": "sampled",
-      "msg": "\"Write and interpret numerical expressions (words to expressions, expressions to words)\" (G5_Write_and_interpret_numerical_expressions, W29) has no item: the exam samples the lessons"
+      "msg": "no number to change: You Do 2 of G5_Generate_two_sequences as the lesson has it"
      }
     ]
    },
@@ -303,219 +188,53 @@
      "name": "Pre-assessment",
      "paper": "domain-g5-oa/domain-pre.pdf",
      "key": "domain-g5-oa/domain-pre-key.pdf",
-     "pages": 3,
-     "minutes": 24,
+     "pages": 2,
+     "minutes": 16,
      "items": [
       {
        "id": "DOMAIN_G5_OA-domain-pre-1",
        "n": 1,
        "ccss": [
-        "5.G.A.1"
+        "5.NBT.B.7"
        ],
        "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Plot (0, 5). Label it B.",
-       "form_prompt": "Plot (0, 5). Label it B. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B on the y-axis at 5",
-       "answer_full": "B on the y-axis at 5.",
-       "points": 1,
-       "help": "Say: \"Plot (0, 5). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot (0, 5). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-1.png",
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W09",
-        "problem": "Exit ticket 2",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "5"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_OA-domain-pre-2",
-       "n": 2,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1 · 5.G.A.2",
-       "prompt": "Write the coordinates of a point 5 across and 6 up.",
-       "form_prompt": "Write the coordinates of a point 5 across and 6 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "(5, 6)",
-       "answer_full": "(5, 6)",
-       "points": 1,
-       "help": "Say: \"Write the coordinates of a point 5 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the coordinates of a point 5 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": "",
-        "slug": "g5-the-first-quadrant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5",
-        "5": "6"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_OA-domain-pre-3",
-       "n": 3,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1 · 5.G.A.2",
-       "prompt": "A point is on the y-axis, 8 up. Write its coordinates.",
-       "form_prompt": "A point is on the y-axis, 8 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Work out QR 10 − QR 6.99. Count on.",
+       "form_prompt": "Work out QR 10 − QR 6.99. Count on. QR 6.99 → QR 7 is (a) ___ QR 7 → QR 10 is (b) ___ QR 10 − QR 6.99 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0; 8",
+       "answer": "0.01; 3; 3.01",
        "accept": [
-        "0; 8",
-        "0, 8"
+        "0.01; 3; 3.01",
+        "0.01, 3, 3.01"
        ],
-       "paper_answer": "(0, 8)",
-       "answer_full": "(0, 8)",
+       "paper_answer": "QR 0.01 + QR 3 = QR 3.01",
+       "answer_full": "QR 0.01 + QR 3 = QR 3.01",
        "points": 1,
-       "help": "Say: \"A point is on the y-axis, 8 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A point is on the y-axis, 8 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work out QR 10 − QR 6.99. Count on.\" Read the answer line: \"QR 6.99 → QR 7 is blank QR 7 → QR 10 is blank QR 10 − QR 6.99 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out QR 10 − QR 6.99. Count on.\" Read the answer line: \"QR 6.99 → QR 7 is blank QR 7 → QR 10 is blank QR 10 − QR 6.99 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "QR 6.99 → QR 7 is ___ QR 7 → QR 10 is ___ QR 10 − QR 6.99 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-1.png",
        "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W10",
-        "problem": "Exit ticket 2",
+        "id": "G5_Mental_calculations_and_estimation",
+        "title": "Mental calculations and estimation",
+        "url": "/lessons/g5-mental-calculations-and-estimation/",
+        "week": "W26",
+        "problem": "You Do 4",
         "helper": "",
-        "slug": "g5-the-first-quadrant"
+        "slug": "g5-mental-calculations-and-estimation"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "6": "8"
+        "5.99": "6.99",
+        "6": "7",
+        "4.01": "3.01",
+        "4": "3"
        },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_OA-domain-pre-4",
-       "n": 4,
-       "ccss": [
-        "5.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.2",
-       "prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
-       "form_prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(1, 5)",
-       "accept": [
-        "(1, 5)"
-       ],
-       "paper_answer": "(1, 5)",
-       "answer_full": "(1, 5)",
-       "points": 1,
-       "help": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-4.png",
-       "source_lesson": {
-        "id": "G4_Problem_solving_with_coordinates",
-        "title": "Problem solving with coordinates",
-        "url": "/lessons/g4-problem-solving-with-coordinates/",
-        "week": "W11",
-        "problem": "Exit ticket 1",
-        "helper": "hstack",
-        "slug": "g4-problem-solving-with-coordinates"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
        "pacings": [
         "S",
         "P"
@@ -523,17 +242,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-pre-5",
-       "n": 5,
+       "id": "DOMAIN_G5_OA-domain-pre-2",
+       "n": 2,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -557,12 +272,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-5.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-2.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "Q",
         "slug": "g5-order-of-operations"
@@ -577,17 +292,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-pre-6",
-       "n": 6,
+       "id": "DOMAIN_G5_OA-domain-pre-3",
+       "n": 3,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -613,12 +324,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-6.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-3.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "LAD",
         "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
@@ -637,164 +348,51 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-pre-7",
-       "n": 7,
-       "ccss": [
-        "5.NF.B.5"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.5",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. B is ___ times the size of A.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5",
-       "points": 1,
-       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "B is ___ times the size of A.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-7.png",
-       "source_lesson": {
-        "id": "G5_Add_or_multiply",
-        "title": "Add or multiply?",
-        "url": "/lessons/g5-add-or-multiply/",
-        "week": "W29",
-        "problem": "You Do 3",
-        "helper": "cbars",
-        "slug": "g5-add-or-multiply"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "4": "5",
-        "12": "20"
-       },
-       "pacings": [
-        "S"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_OA-domain-pre-8",
-       "n": 8,
-       "ccss": [
-        "5.NF.B.5"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.5",
-       "prompt": "Link 3 and 9 in 2 ways.",
-       "form_prompt": "Link 3 and 9 in 2 ways. 9 is (a) ___ more than 3. 9 is (b) ___ times the size of 3. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 3",
-       "accept": [
-        "6; 3",
-        "6, 3"
-       ],
-       "paper_answer": "6 and 3",
-       "answer_full": "6 and 3",
-       "points": 1,
-       "help": "Say: \"Link 3 and 9 in 2 ways.\" Point to the picture. Read the answer line: \"9 is blank more than 3. 9 is blank times the size of 3.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Link 3 and 9 in 2 ways.\" Point to the picture. Read the answer line: \"9 is blank more than 3. 9 is blank times the size of 3.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "9 is ___ more than 3. 9 is ___ times the size of 3.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-8.png",
-       "source_lesson": {
-        "id": "G5_Add_or_multiply",
-        "title": "Add or multiply?",
-        "url": "/lessons/g5-add-or-multiply/",
-        "week": "W29",
-        "problem": "Exit ticket 1",
-        "helper": "arrows2",
-        "slug": "g5-add-or-multiply"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_OA-domain-pre-9",
-       "n": 9,
+       "id": "DOMAIN_G5_OA-domain-pre-4",
+       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
        "review": false,
        "ccss_label": "5.OA.A.2",
-       "prompt": "Find the input. Rule + 8, output 55.",
-       "form_prompt": "Find the input. Rule + 8, output 55. The input is ___",
+       "prompt": "Write an expression: add 8 and 7, then multiply by 3.",
+       "form_prompt": "Write an expression: add 8 and 7, then multiply by 3. Expression: ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "47",
+       "answer": "3",
        "accept": [
-        "47"
+        "3"
        ],
-       "paper_answer": "47",
-       "answer_full": "47 (55 − 8)",
+       "paper_answer": "3 ×",
+       "answer_full": "3 × (8 + 7)",
        "points": 1,
-       "help": "Say: \"Find the input. Rule + 8, output 55.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the input. Rule + 8, output 55.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write an expression: add 8 and 7, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The input is ___",
+       "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-9.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-4.png",
        "source_lesson": {
-        "id": "G5_1_step_function_machines",
-        "title": "1-step function machines",
-        "url": "/lessons/g5-1-step-function-machines/",
-        "week": "W29",
-        "problem": "Exit ticket 2",
-        "helper": "machine",
-        "slug": "g5-1-step-function-machines"
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "chunks_v",
+        "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "9": "8",
-        "45": "55",
-        "36": "47"
+        "5": "3",
+        "6": "7",
+        "9": "8"
        },
        "pacings": [
         "S",
@@ -804,17 +402,67 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-pre-10",
-       "n": 10,
+       "id": "DOMAIN_G5_OA-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Find the output.",
+       "form_prompt": "Find the output. 40 − 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "34",
+       "accept": [
+        "34"
+       ],
+       "paper_answer": "34",
+       "answer_full": "34",
+       "points": 1,
+       "help": "Say: \"Find the output.\" Point to the picture. Read the answer line: \"40 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the output.\" Point to the picture. Read the answer line: \"40 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "40 − 6 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G5_1_step_function_machines",
+        "title": "1-step function machines",
+        "url": "/lessons/g5-1-step-function-machines/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "machine",
+        "slug": "g5-1-step-function-machines"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6",
+        "50": "40",
+        "43": "34"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W26-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_OA-domain-pre-6",
+       "n": 6,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -838,12 +486,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-10.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-6.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
         "url": "/lessons/g5-2-step-function-machines/",
-        "week": "W29",
+        "week": "W28",
         "problem": "You Do 5",
         "helper": "machine",
         "slug": "g5-2-step-function-machines"
@@ -863,17 +511,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-pre-11",
-       "n": 11,
+       "id": "DOMAIN_G5_OA-domain-pre-7",
+       "n": 7,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -884,11 +528,12 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "(0, 0),",
+       "answer": "(0, 0); (2, 6); (4, 12); (6, 18)",
        "accept": [
-        "(0, 0),"
+        "(0, 0); (2, 6); (4, 12); (6, 18)",
+        "(0, 0), (2, 6), (4, 12), (6, 18)"
        ],
-       "paper_answer": "(0, 0),",
+       "paper_answer": "(0, 0); (2, 6); (4, 12); (6, 18)",
        "answer_full": "(0, 0), (2, 6), (4, 12), (6, 18)",
        "points": 1,
        "help": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -897,12 +542,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-11.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-7.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W30",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "big",
         "slug": "g5-form-ordered-pairs-from-corresponding-terms"
@@ -917,17 +562,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-pre-12",
-       "n": 12,
+       "id": "DOMAIN_G5_OA-domain-pre-8",
+       "n": 8,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -952,12 +593,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-12.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-8.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
         "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "T",
         "slug": "g5-generate-two-sequences-using-two-different-rules"
@@ -972,234 +613,64 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       }
      ],
-     "week": "W09"
+     "week": "W26"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "domain-g5-oa/domain-post.pdf",
      "key": "domain-g5-oa/domain-post-key.pdf",
-     "pages": 3,
-     "minutes": 24,
+     "pages": 2,
+     "minutes": 16,
      "items": [
       {
        "id": "DOMAIN_G5_OA-domain-post-1",
        "n": 1,
        "ccss": [
-        "5.G.A.1"
+        "5.NBT.B.7"
        ],
        "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Plot (0, 6). Label it B.",
-       "form_prompt": "Plot (0, 6). Label it B. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B on the y-axis at 6",
-       "answer_full": "B on the y-axis at 6.",
-       "points": 1,
-       "help": "Say: \"Plot (0, 6). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot (0, 6). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-1.png",
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W09",
-        "problem": "Exit ticket 2",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "6"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_OA-domain-post-2",
-       "n": 2,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1 · 5.G.A.2",
-       "prompt": "Write the coordinates of a point 2 across and 4 up.",
-       "form_prompt": "Write the coordinates of a point 2 across and 4 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "(2, 4)",
-       "answer_full": "(2, 4)",
-       "points": 1,
-       "help": "Say: \"Write the coordinates of a point 2 across and 4 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the coordinates of a point 2 across and 4 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": "",
-        "slug": "g5-the-first-quadrant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "5": "4"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_OA-domain-post-3",
-       "n": 3,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1 · 5.G.A.2",
-       "prompt": "A point is on the y-axis, 5 up. Write its coordinates.",
-       "form_prompt": "A point is on the y-axis, 5 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Work out QR 10 − QR 7.99. Count on.",
+       "form_prompt": "Work out QR 10 − QR 7.99. Count on. QR 7.99 → QR 8 is (a) ___ QR 8 → QR 10 is (b) ___ QR 10 − QR 7.99 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0; 5",
+       "answer": "0.01; 2; 2.01",
        "accept": [
-        "0; 5",
-        "0, 5"
+        "0.01; 2; 2.01",
+        "0.01, 2, 2.01"
        ],
-       "paper_answer": "(0, 5)",
-       "answer_full": "(0, 5)",
+       "paper_answer": "QR 0.01 + QR 2 = QR 2.01",
+       "answer_full": "QR 0.01 + QR 2 = QR 2.01",
        "points": 1,
-       "help": "Say: \"A point is on the y-axis, 5 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A point is on the y-axis, 5 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work out QR 10 − QR 7.99. Count on.\" Read the answer line: \"QR 7.99 → QR 8 is blank QR 8 → QR 10 is blank QR 10 − QR 7.99 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out QR 10 − QR 7.99. Count on.\" Read the answer line: \"QR 7.99 → QR 8 is blank QR 8 → QR 10 is blank QR 10 − QR 7.99 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "QR 7.99 → QR 8 is ___ QR 8 → QR 10 is ___ QR 10 − QR 7.99 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-1.png",
        "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W10",
-        "problem": "Exit ticket 2",
+        "id": "G5_Mental_calculations_and_estimation",
+        "title": "Mental calculations and estimation",
+        "url": "/lessons/g5-mental-calculations-and-estimation/",
+        "week": "W26",
+        "problem": "You Do 4",
         "helper": "",
-        "slug": "g5-the-first-quadrant"
+        "slug": "g5-mental-calculations-and-estimation"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "6": "5"
+        "5.99": "7.99",
+        "6": "8",
+        "4.01": "2.01",
+        "4": "2"
        },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_OA-domain-post-4",
-       "n": 4,
-       "ccss": [
-        "5.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.2",
-       "prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
-       "form_prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(6, 6)",
-       "accept": [
-        "(6, 6)"
-       ],
-       "paper_answer": "(6, 6)",
-       "answer_full": "(6, 6)",
-       "points": 1,
-       "help": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-4.png",
-       "source_lesson": {
-        "id": "G4_Problem_solving_with_coordinates",
-        "title": "Problem solving with coordinates",
-        "url": "/lessons/g4-problem-solving-with-coordinates/",
-        "week": "W11",
-        "problem": "Exit ticket 2",
-        "helper": "hstack",
-        "slug": "g4-problem-solving-with-coordinates"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
        "pacings": [
         "S",
         "P"
@@ -1207,17 +678,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-post-5",
-       "n": 5,
+       "id": "DOMAIN_G5_OA-domain-post-2",
+       "n": 2,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -1241,12 +708,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-5.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-2.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "Q",
         "slug": "g5-order-of-operations"
@@ -1261,17 +728,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-post-6",
-       "n": 6,
+       "id": "DOMAIN_G5_OA-domain-post-3",
+       "n": 3,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -1297,12 +760,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-6.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-3.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "LAD",
         "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
@@ -1321,163 +784,51 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-post-7",
-       "n": 7,
-       "ccss": [
-        "5.NF.B.5"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.5",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. B is ___ times the size of A.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5",
-       "points": 1,
-       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "B is ___ times the size of A.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-7.png",
-       "source_lesson": {
-        "id": "G5_Add_or_multiply",
-        "title": "Add or multiply?",
-        "url": "/lessons/g5-add-or-multiply/",
-        "week": "W29",
-        "problem": "You Do 3",
-        "helper": "cbars",
-        "slug": "g5-add-or-multiply"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "5",
-        "12": "10"
-       },
-       "pacings": [
-        "S"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_OA-domain-post-8",
-       "n": 8,
-       "ccss": [
-        "5.NF.B.5"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.5",
-       "prompt": "Link 5 and 15 by adding. Fill the boxes.",
-       "form_prompt": "Link 5 and 15 by adding. Fill the boxes.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "+ 10 and − 10",
-       "accept": [
-        "+ 10 and − 10"
-       ],
-       "paper_answer": "+ 10 and − 10",
-       "answer_full": "+ 10 and − 10",
-       "points": 1,
-       "help": "Say: \"Link 5 and 15 by adding. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Link 5 and 15 by adding. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-8.png",
-       "source_lesson": {
-        "id": "G5_Add_or_multiply",
-        "title": "Add or multiply?",
-        "url": "/lessons/g5-add-or-multiply/",
-        "week": "W29",
-        "problem": "You Do 1",
-        "helper": "arrows2",
-        "slug": "g5-add-or-multiply"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_OA-domain-post-9",
-       "n": 9,
+       "id": "DOMAIN_G5_OA-domain-post-4",
+       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
        "review": false,
        "ccss_label": "5.OA.A.2",
-       "prompt": "Find the input. Rule + 8, output 35.",
-       "form_prompt": "Find the input. Rule + 8, output 35. The input is ___",
+       "prompt": "Write an expression: add 7 and 4, then multiply by 3.",
+       "form_prompt": "Write an expression: add 7 and 4, then multiply by 3. Expression: ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "27",
+       "answer": "3",
        "accept": [
-        "27"
+        "3"
        ],
-       "paper_answer": "27",
-       "answer_full": "27 (35 − 8)",
+       "paper_answer": "3 ×",
+       "answer_full": "3 × (7 + 4)",
        "points": 1,
-       "help": "Say: \"Find the input. Rule + 8, output 35.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the input. Rule + 8, output 35.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write an expression: add 7 and 4, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write an expression: add 7 and 4, then multiply by 3.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The input is ___",
+       "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-9.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-4.png",
        "source_lesson": {
-        "id": "G5_1_step_function_machines",
-        "title": "1-step function machines",
-        "url": "/lessons/g5-1-step-function-machines/",
-        "week": "W29",
-        "problem": "Exit ticket 2",
-        "helper": "machine",
-        "slug": "g5-1-step-function-machines"
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "chunks_v",
+        "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "9": "8",
-        "45": "35",
-        "36": "27"
+        "5": "3",
+        "6": "4",
+        "9": "7"
        },
        "pacings": [
         "S",
@@ -1487,17 +838,67 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-post-10",
-       "n": 10,
+       "id": "DOMAIN_G5_OA-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Find the output.",
+       "form_prompt": "Find the output. 20 − 9 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"Find the output.\" Point to the picture. Read the answer line: \"20 − 9 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the output.\" Point to the picture. Read the answer line: \"20 − 9 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "20 − 9 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-5.png",
+       "source_lesson": {
+        "id": "G5_1_step_function_machines",
+        "title": "1-step function machines",
+        "url": "/lessons/g5-1-step-function-machines/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "machine",
+        "slug": "g5-1-step-function-machines"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9",
+        "50": "20",
+        "43": "11"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W26-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_OA-domain-post-6",
+       "n": 6,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -1521,12 +922,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-10.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-6.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
         "url": "/lessons/g5-2-step-function-machines/",
-        "week": "W29",
+        "week": "W28",
         "problem": "You Do 5",
         "helper": "machine",
         "slug": "g5-2-step-function-machines"
@@ -1546,17 +947,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-post-11",
-       "n": 11,
+       "id": "DOMAIN_G5_OA-domain-post-7",
+       "n": 7,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -1580,12 +977,12 @@
        "answer_line": "Each y is ___ times x.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-11.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-7.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W30",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "big",
         "slug": "g5-form-ordered-pairs-from-corresponding-terms"
@@ -1600,47 +997,43 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       },
       {
-       "id": "DOMAIN_G5_OA-domain-post-12",
-       "n": 12,
+       "id": "DOMAIN_G5_OA-domain-post-8",
+       "n": 8,
        "ccss": [
         "5.OA.B.3"
        ],
        "review": false,
        "ccss_label": "5.OA.B.3",
-       "prompt": "Start at 0. The rule is Add 5. Write the next terms.",
-       "form_prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "prompt": "Both start at 0. Fill in both patterns.",
+       "form_prompt": "Both start at 0. Fill in both patterns. Each B term is ___ times the A term.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "15, 20",
+       "answer": "3",
        "accept": [
-        "15, 20"
+        "3"
        ],
-       "paper_answer": "15, 20",
-       "answer_full": "15, 20",
+       "paper_answer": "0, 4, 8, 12, 16; 0, 12, 24, 36, 48; 3 times",
+       "answer_full": "0, 4, 8, 12, 16; 0, 12, 24, 36, 48; 3 times",
        "points": 1,
-       "help": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Both start at 0. Fill in both patterns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Both start at 0. Fill in both patterns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Each B term is ___ times the A term.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-12.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-8.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
         "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
-        "week": "W30",
-        "problem": "You Do 1",
+        "week": "W29",
+        "problem": "You Do 2",
         "helper": "T",
         "slug": "g5-generate-two-sequences-using-two-different-rules"
        },
@@ -1654,16 +1047,12 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W09-W11"
-        },
-        {
-         "id": "6",
-         "weeks": "W28-W30"
+         "weeks": "W26-W29"
         }
        ]
       }
      ],
-     "week": "W30"
+     "week": "W29"
     }
    }
   }
@@ -1674,27 +1063,18 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W09-W11"
-  },
-  {
-   "id": "6",
-   "weeks": "W28-W30"
+   "weeks": "W26-W29"
   }
  ],
- "pre_week": "W09",
- "post_week": "W30",
+ "pre_week": "W26",
+ "post_week": "W29",
  "standards_taught": [
-  "5.G.A.1",
-  "5.G.A.2",
-  "5.NF.B.5",
   "5.OA.A.1",
   "5.OA.A.2",
   "5.OA.B.3"
  ],
  "standards_covered": [
-  "5.G.A.1",
-  "5.G.A.2",
-  "5.NF.B.5",
+  "5.NBT.B.7",
   "5.OA.A.1",
   "5.OA.A.2",
   "5.OA.B.3"

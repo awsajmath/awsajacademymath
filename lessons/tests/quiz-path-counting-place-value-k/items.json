@@ -25,12 +25,14 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
      "paper": "quiz-path-counting-place-value-k/w01.pdf",
      "key": "quiz-path-counting-place-value-k/w01-key.pdf",
      "html": "quiz-path-counting-place-value-k/w01.html",
      "key_html": "quiz-path-counting-place-value-k/w01-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
@@ -57,7 +59,7 @@
       "warn": 0,
       "findings": [],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -369,6 +371,8 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
      "paper": "quiz-path-counting-place-value-k/w02.pdf",
      "key": "quiz-path-counting-place-value-k/w02-key.pdf",
@@ -389,16 +393,11 @@
        "slug": "k-1-more",
        "id": "K_1_more",
        "title": "1 more"
-      },
-      {
-       "slug": "k-1-less",
-       "id": "K_1_less",
-       "title": "1 less"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 2,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
@@ -411,10 +410,16 @@
         "where": "quiz-path-counting-place-value-k W02 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -519,6 +524,54 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "8, 9, 10",
+       "answer_full": "8, 9, 10",
+       "points": 1,
+       "help": "Complete the number track.",
+       "read_aloud": "Complete the number track.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Count_on_from_any_number",
+        "title": "Count on from any number",
+        "url": "/lessons/k-count-on-from-any-number/",
+        "slug": "k-count-on-from-any-number",
+        "week": "Week 2",
+        "problem": "You Do 2",
+        "helper": "TRK"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
         "K.CC.B.4"
        ],
        "prompt": "1 more ball comes. How many now?",
@@ -542,7 +595,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-k/w02.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_1_more",
@@ -565,8 +618,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w02-4",
-       "n": 4,
+       "id": "quiz-path-counting-place-value-k-w02-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -597,7 +650,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-k/w02.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "K_1_more",
@@ -622,8 +675,126 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w02-5",
-       "n": 5,
+       "id": "quiz-path-counting-place-value-k-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "1 more ball comes. How many now?",
+       "form_prompt": "1 more ball comes. How many now? 1 more than 4 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "1 more ball comes. How many now? What is 1 more than 4?",
+       "read_aloud": "1 more ball comes. How many now? What is 1 more than 4?",
+       "model_boxes": false,
+       "answer_line": "1 more than 4 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "K_1_more",
+        "title": "1 more",
+        "url": "/lessons/k-1-more/",
+        "slug": "k-1-more",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": "nc"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "4",
+        "6": "5"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-k/w03.pdf",
+     "key": "quiz-path-counting-place-value-k/w03-key.pdf",
+     "html": "quiz-path-counting-place-value-k/w03.html",
+     "key_html": "quiz-path-counting-place-value-k/w03-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-1-less",
+       "id": "K_1_less",
+       "title": "1 less"
+      },
+      {
+       "slug": "k-compare-groups-by-matching",
+       "id": "K_Compare_groups_by_matching",
+       "title": "Compare groups by matching"
+      },
+      {
+       "slug": "k-less-than-greater-than-equal-to",
+       "id": "K_Less_than_greater_than_equal_to",
+       "title": "Less than, greater than, equal to"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W03 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W03 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-k-w03-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -649,15 +820,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w02.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-counting-place-value-k/w03.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "K_1_less",
         "title": "1 less",
         "url": "/lessons/k-1-less/",
         "slug": "k-1-less",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 1",
         "helper": "tower_off"
        },
@@ -673,8 +844,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w02-6",
-       "n": 6,
+       "id": "quiz-path-counting-place-value-k-w03-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -705,7 +876,7 @@
         "title": "1 less",
         "url": "/lessons/k-1-less/",
         "slug": "k-1-less",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -719,75 +890,10 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
-      }
-     ]
-    },
-    "w03": {
-     "name": "Week 3 quiz",
-     "week": 3,
-     "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-k/w03.pdf",
-     "key": "quiz-path-counting-place-value-k/w03-key.pdf",
-     "html": "quiz-path-counting-place-value-k/w03.html",
-     "key_html": "quiz-path-counting-place-value-k/w03-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "k-compare-groups-by-matching",
-       "id": "K_Compare_groups_by_matching",
-       "title": "Compare groups by matching"
       },
       {
-       "slug": "k-compare-numbers",
-       "id": "K_Compare_numbers",
-       "title": "Compare numbers"
-      },
-      {
-       "slug": "k-count-within-20",
-       "id": "K_Count_within_20",
-       "title": "Count within 20"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 4,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W03 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W03 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W03 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W03 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 0
-     },
-     "items": [
-      {
-       "id": "quiz-path-counting-place-value-k-w03-1",
-       "n": 1,
+       "id": "quiz-path-counting-place-value-k-w03-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -814,7 +920,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-k/w03.html",
-        "cell": "youdo-0"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "K_Compare_groups_by_matching",
@@ -834,8 +940,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w03-2",
-       "n": 2,
+       "id": "quiz-path-counting-place-value-k-w03-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -862,7 +968,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-k/w03.html",
-        "cell": "youdo-1"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Compare_groups_by_matching",
@@ -882,8 +988,194 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w03-3",
-       "n": 3,
+       "id": "quiz-path-counting-place-value-k-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Circle the words.",
+       "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 is less than 3",
+       "answer_full": "1 is less than 3.",
+       "points": 1,
+       "help": "Circle the words.",
+       "read_aloud": "Circle the words.",
+       "model_boxes": false,
+       "answer_line": "1 is less than greater than equal to 3.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w03.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Less_than_greater_than_equal_to",
+        "title": "Less than, greater than, equal to",
+        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "slug": "k-less-than-greater-than-equal-to",
+        "week": "Week 3",
+        "problem": "You Do 4",
+        "helper": "towers_sym"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "4": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Circle the words.",
+       "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 is less than 2",
+       "answer_full": "1 is less than 2.",
+       "points": 1,
+       "help": "Circle the words.",
+       "read_aloud": "Circle the words.",
+       "model_boxes": false,
+       "answer_line": "1 is less than greater than equal to 2.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w03.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "K_Less_than_greater_than_equal_to",
+        "title": "Less than, greater than, equal to",
+        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "slug": "k-less-than-greater-than-equal-to",
+        "week": "Week 3",
+        "problem": "You Do 4",
+        "helper": "towers_sym"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "4": "2"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w04": {
+     "name": "Week 4 quiz",
+     "week": 4,
+     "unit_week": 4,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-k/w04.pdf",
+     "key": "quiz-path-counting-place-value-k/w04-key.pdf",
+     "html": "quiz-path-counting-place-value-k/w04.html",
+     "key_html": "quiz-path-counting-place-value-k/w04-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-compare-numbers",
+       "id": "K_Compare_numbers",
+       "title": "Compare numbers"
+      },
+      {
+       "slug": "k-count-within-20",
+       "id": "K_Count_within_20",
+       "title": "Count within 20"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W04 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W04 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W04 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W04 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-k-w04-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -909,20 +1201,20 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w03.html",
-        "cell": "youdo-2"
+        "html": "quiz-path-counting-place-value-k/w04.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "K_Compare_numbers",
         "title": "Compare numbers",
         "url": "/lessons/k-compare-numbers/",
         "slug": "k-compare-numbers",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "You Do 4",
         "helper": "towers"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "4": "2",
         "5": "4"
@@ -933,50 +1225,50 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w03-4",
-       "n": 4,
+       "id": "quiz-path-counting-place-value-k-w04-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
         "K.CC.C.7"
        ],
-       "prompt": "Count. Write <, > or =.",
-       "form_prompt": "Count. Write <, > or =. 6 ___ 7",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "<",
+       "answer": "1",
        "accept": [
-        "<"
+        "1"
        ],
-       "paper_answer": "6 < 7",
-       "answer_full": "6 < 7",
+       "paper_answer": "3 is less than 4",
+       "answer_full": "3 is less than 4.",
        "points": 1,
-       "help": "Count. Write <, > or =. What number is missing in 6 box 7?",
-       "read_aloud": "Count. Write <, > or =. What number is missing in 6 box 7?",
+       "help": "Circle the words that fit.",
+       "read_aloud": "Circle the words that fit.",
        "model_boxes": false,
-       "answer_line": "6 ___ 7",
+       "answer_line": "3 is greater than less than 4.",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w03.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-counting-place-value-k/w04.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Compare_numbers",
         "title": "Compare numbers",
         "url": "/lessons/k-compare-numbers/",
         "slug": "k-compare-numbers",
-        "week": "Week 3",
-        "problem": "You Do 1",
-        "helper": "towers_sym"
+        "week": "Week 4",
+        "problem": "You Do 4",
+        "helper": "towers"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "5": "6",
-        "9": "7"
+        "4": "3",
+        "5": "4"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -984,8 +1276,58 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w03-5",
-       "n": 5,
+       "id": "quiz-path-counting-place-value-k-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "8 is greater than my number. Circle the numbers it could be.",
+       "form_prompt": "8 is greater than my number. Circle the numbers it could be.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "9",
+        "7",
+        "8",
+        "2"
+       ],
+       "answer": "7 and 2",
+       "accept": [
+        "7 and 2"
+       ],
+       "paper_answer": "7 and 2",
+       "answer_full": "7 and 2",
+       "points": 1,
+       "help": "8 is greater than my number. Circle the numbers it could be. Is it 9, 7, 8 or 2?",
+       "read_aloud": "8 is greater than my number. Circle the numbers it could be. Is it 9, 7, 8 or 2?",
+       "model_boxes": false,
+       "answer_line": "9 7 8 2",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "slug": "k-compare-numbers",
+        "week": "Week 4",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w04-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1012,15 +1354,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w03.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-counting-place-value-k/w04.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
         "url": "/lessons/k-count-within-20/",
         "slug": "k-count-within-20",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "You Do 4",
         "helper": "stack_svgs"
        },
@@ -1033,8 +1375,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w03-6",
-       "n": 6,
+       "id": "quiz-path-counting-place-value-k-w04-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1061,15 +1403,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w03.html",
-        "cell": "youdo-5"
+        "html": "quiz-path-counting-place-value-k/w04.html",
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
         "url": "/lessons/k-count-within-20/",
         "slug": "k-count-within-20",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "You Do 5",
         "helper": "scat_pics"
        },
@@ -1080,17 +1422,68 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Fill in the track.",
+       "form_prompt": "Fill in the track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "18 and 19",
+       "answer_full": "18 and 19",
+       "points": 1,
+       "help": "Fill in the track.",
+       "read_aloud": "Fill in the track.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w04.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "slug": "k-count-within-20",
+        "week": "Week 4",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
       }
      ]
     },
-    "w04": {
-     "name": "Week 4 quiz",
-     "week": 4,
+    "w05": {
+     "name": "Week 5 quiz",
+     "week": 5,
+     "unit_week": 5,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-k/w04.pdf",
-     "key": "quiz-path-counting-place-value-k/w04-key.pdf",
-     "html": "quiz-path-counting-place-value-k/w04.html",
-     "key_html": "quiz-path-counting-place-value-k/w04-key.html",
+     "paper": "quiz-path-counting-place-value-k/w05.pdf",
+     "key": "quiz-path-counting-place-value-k/w05-key.pdf",
+     "html": "quiz-path-counting-place-value-k/w05.html",
+     "key_html": "quiz-path-counting-place-value-k/w05-key.html",
      "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
@@ -1111,368 +1504,6 @@
        "slug": "k-compare-numbers-to-20",
        "id": "K_Compare_numbers_to_20",
        "title": "Compare numbers to 20"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 6,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W04 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W04 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W04 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W04 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W04 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W04 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 3
-     },
-     "items": [
-      {
-       "id": "quiz-path-counting-place-value-k-w04-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.4"
-       ],
-       "prompt": "Color 1 more than 14 on the track.",
-       "form_prompt": "Color 1 more than 14 on the track. 1 more than 14 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "15",
-       "accept": [
-        "15"
-       ],
-       "paper_answer": "Color 15",
-       "answer_full": "Color 15. 1 more than 14 is 15.",
-       "points": 1,
-       "help": "Color 1 more than 14 on the track. What is 1 more than 14?",
-       "read_aloud": "Color 1 more than 14 on the track. What is 1 more than 14?",
-       "model_boxes": false,
-       "answer_line": "1 more than 14 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w04.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "K_1_more_and_1_less",
-        "title": "1 more and 1 less",
-        "url": "/lessons/k-1-more-and-1-less/",
-        "slug": "k-1-more-and-1-less",
-        "week": "Week 4",
-        "problem": "You Do 5",
-        "helper": "T"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w04-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.4"
-       ],
-       "prompt": "Say it both ways. Fill in the numbers.",
-       "form_prompt": "Say it both ways. Fill in the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "12",
-       "answer_full": "12 · 13",
-       "points": 1,
-       "help": "Say it both ways. Fill in the numbers.",
-       "read_aloud": "Say it both ways. Fill in the numbers.",
-       "model_boxes": false,
-       "answer_line": "13 is 1 more than ___ . 12 is 1 less than ___ .",
-       "scoring": "teacher",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "K_1_more_and_1_less",
-        "title": "1 more and 1 less",
-        "url": "/lessons/k-1-more-and-1-less/",
-        "slug": "k-1-more-and-1-less",
-        "week": "Week 4",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w04-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "3, 6, 9",
-       "answer_full": "3, 6, 9",
-       "points": 1,
-       "help": "Complete the number line.",
-       "read_aloud": "Complete the number line.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w04.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_The_number_line_to_20",
-        "title": "The number line to 20",
-        "url": "/lessons/k-the-number-line-to-20/",
-        "slug": "k-the-number-line-to-20",
-        "week": "Week 4",
-        "problem": "You Do 1",
-        "helper": "ones"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w04-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "12, 15, 18",
-       "answer_full": "12, 15, 18",
-       "points": 1,
-       "help": "Complete the number line.",
-       "read_aloud": "Complete the number line.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w04.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_The_number_line_to_20",
-        "title": "The number line to 20",
-        "url": "/lessons/k-the-number-line-to-20/",
-        "slug": "k-the-number-line-to-20",
-        "week": "Week 4",
-        "problem": "You Do 2",
-        "helper": "ones"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w04-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.C.7"
-       ],
-       "prompt": "Circle the greater number. Use the number line.",
-       "form_prompt": "Circle the greater number. Use the number line.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "12",
-        "19"
-       ],
-       "answer": "19",
-       "accept": [
-        "19"
-       ],
-       "paper_answer": "19",
-       "answer_full": "19",
-       "points": 1,
-       "help": "Circle the greater number. Use the number line. Is it 12 or 19?",
-       "read_aloud": "Circle the greater number. Use the number line. Is it 12 or 19?",
-       "model_boxes": false,
-       "answer_line": "12 19",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w04.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "K_Compare_numbers_to_20",
-        "title": "Compare numbers to 20",
-        "url": "/lessons/k-compare-numbers-to-20/",
-        "slug": "k-compare-numbers-to-20",
-        "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": "line20"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w04-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.C.7"
-       ],
-       "prompt": "Write < or >.",
-       "form_prompt": "Write < or >. 15 ___ 13",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": ">",
-       "accept": [
-        ">"
-       ],
-       "paper_answer": "15 > 13",
-       "answer_full": "15 > 13",
-       "points": 1,
-       "help": "Write < or >. What number is missing in 15 box 13?",
-       "read_aloud": "Write < or >. What number is missing in 15 box 13?",
-       "model_boxes": false,
-       "answer_line": "15 ___ 13",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "K_Compare_numbers_to_20",
-        "title": "Compare numbers to 20",
-        "url": "/lessons/k-compare-numbers-to-20/",
-        "slug": "k-compare-numbers-to-20",
-        "week": "Week 4",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w05": {
-     "name": "Week 5 quiz",
-     "week": 5,
-     "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-k/w05.pdf",
-     "key": "quiz-path-counting-place-value-k/w05-key.pdf",
-     "html": "quiz-path-counting-place-value-k/w05.html",
-     "key_html": "quiz-path-counting-place-value-k/w05-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "k-order-numbers-to-20",
-       "id": "K_Order_numbers_to_20",
-       "title": "Order numbers to 20"
-      },
-      {
-       "slug": "k-count-from-20-to-50",
-       "id": "K_Count_from_20_to_50",
-       "title": "Count from 20 to 50"
-      },
-      {
-       "slug": "k-20-30-40-and-50",
-       "id": "K_20_30_40_and_50",
-       "title": "20, 30, 40 and 50"
       }
      ],
      "gate": {
@@ -1517,7 +1548,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1526,24 +1557,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.C.7"
+        "K.CC.B.4"
        ],
-       "prompt": "Write the numbers in order. Start with the smallest.",
-       "form_prompt": "Write the numbers in order. Start with the smallest.",
+       "prompt": "Use the track. Find 1 less than 20.",
+       "form_prompt": "Use the track. Find 1 less than 20. 1 less than 20 is ___ .",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "8, 12, 15",
+       "answer": "19",
        "accept": [
-        "8, 12, 15"
+        "19"
        ],
-       "paper_answer": "8, 12, 15",
-       "answer_full": "8, 12, 15",
+       "paper_answer": "1 less than 20 is 19",
+       "answer_full": "1 less than 20 is 19.",
        "points": 1,
-       "help": "Write the numbers in order. Start with the smallest.",
-       "read_aloud": "Write the numbers in order. Start with the smallest.",
+       "help": "Use the track. Find 1 less than 20. What is 1 less than 20?",
+       "read_aloud": "Use the track. Find 1 less than 20. What is 1 less than 20?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1 less than 20 is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1552,13 +1583,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "K_Order_numbers_to_20",
-        "title": "Order numbers to 20",
-        "url": "/lessons/k-order-numbers-to-20/",
-        "slug": "k-order-numbers-to-20",
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "slug": "k-1-more-and-1-less",
         "week": "Week 5",
-        "problem": "You Do 1",
-        "helper": "cards"
+        "problem": "You Do 7",
+        "helper": "T"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1574,22 +1605,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.C.7"
+        "K.CC.B.4"
        ],
-       "prompt": "Write the numbers in order. Start with the smallest.",
-       "form_prompt": "Write the numbers in order. Start with the smallest.",
-       "form": "as on paper",
+       "prompt": "Write 1 less and 1 more than 15.",
+       "form_prompt": "Write 1 less and 1 more than 15. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9, 13, 20",
+       "answer": "14; 16",
        "accept": [
-        "9, 13, 20"
+        "14; 16",
+        "14, 16"
        ],
-       "paper_answer": "9, 13, 20",
-       "answer_full": "9, 13, 20",
+       "paper_answer": "14 and 16",
+       "answer_full": "14 and 16",
        "points": 1,
-       "help": "Write the numbers in order. Start with the smallest.",
-       "read_aloud": "Write the numbers in order. Start with the smallest.",
+       "help": "Write 1 less and 1 more than 15.",
+       "read_aloud": "Write 1 less and 1 more than 15.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1600,13 +1632,13 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "K_Order_numbers_to_20",
-        "title": "Order numbers to 20",
-        "url": "/lessons/k-order-numbers-to-20/",
-        "slug": "k-order-numbers-to-20",
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "slug": "k-1-more-and-1-less",
         "week": "Week 5",
-        "problem": "You Do 2",
-        "helper": "cards"
+        "problem": "You Do 8",
+        "helper": "ml3"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1622,22 +1654,22 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.A.1"
+        "K.CC.A.3"
        ],
-       "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "28, 29, 30, 31",
+       "answer": "1",
        "accept": [
-        "28, 29, 30, 31"
+        "1"
        ],
-       "paper_answer": "28, 29, 30, 31",
-       "answer_full": "28, 29, 30, 31",
+       "paper_answer": "3, 6, 9",
+       "answer_full": "3, 6, 9",
        "points": 1,
-       "help": "Count forwards. Complete the number track.",
-       "read_aloud": "Count forwards. Complete the number track.",
+       "help": "Complete the number line.",
+       "read_aloud": "Complete the number line.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1648,13 +1680,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Count_from_20_to_50",
-        "title": "Count from 20 to 50",
-        "url": "/lessons/k-count-from-20-to-50/",
-        "slug": "k-count-from-20-to-50",
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "slug": "k-the-number-line-to-20",
         "week": "Week 5",
         "problem": "You Do 1",
-        "helper": "trk"
+        "helper": "ones"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1670,15 +1702,386 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "12, 15, 18",
+       "answer_full": "12, 15, 18",
+       "points": 1,
+       "help": "Complete the number line.",
+       "read_aloud": "Complete the number line.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w05.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "slug": "k-the-number-line-to-20",
+        "week": "Week 5",
+        "problem": "You Do 2",
+        "helper": "ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w05-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the greater number. Use the number line.",
+       "form_prompt": "Circle the greater number. Use the number line.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "12",
+        "19"
+       ],
+       "answer": "19",
+       "accept": [
+        "19"
+       ],
+       "paper_answer": "19",
+       "answer_full": "19",
+       "points": 1,
+       "help": "Circle the greater number. Use the number line. Is it 12 or 19?",
+       "read_aloud": "Circle the greater number. Use the number line. Is it 12 or 19?",
+       "model_boxes": false,
+       "answer_line": "12 19",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w05.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "slug": "k-compare-numbers-to-20",
+        "week": "Week 5",
+        "problem": "You Do 4",
+        "helper": "line20"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w05-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "12 is less than 15",
+       "answer_full": "12 is less than 15.",
+       "points": 1,
+       "help": "Circle the words that fit.",
+       "read_aloud": "Circle the words that fit.",
+       "model_boxes": false,
+       "answer_line": "12 is greater than less than 15.",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "slug": "k-compare-numbers-to-20",
+        "week": "Week 5",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w06": {
+     "name": "Week 6 quiz",
+     "week": 6,
+     "unit_week": 6,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-k/w06.pdf",
+     "key": "quiz-path-counting-place-value-k/w06-key.pdf",
+     "html": "quiz-path-counting-place-value-k/w06.html",
+     "key_html": "quiz-path-counting-place-value-k/w06-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-order-numbers-to-20",
+       "id": "K_Order_numbers_to_20",
+       "title": "Order numbers to 20"
+      },
+      {
+       "slug": "k-count-from-20-to-50",
+       "id": "K_Count_from_20_to_50",
+       "title": "Count from 20 to 50"
+      },
+      {
+       "slug": "k-20-30-40-and-50",
+       "id": "K_20_30_40_and_50",
+       "title": "20, 30, 40 and 50"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W06 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W06 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W06 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W06 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W06 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W06 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-k-w06-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write the numbers in order. Start with the smallest.",
+       "form_prompt": "Write the numbers in order. Start with the smallest. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 12; 15",
+       "accept": [
+        "8; 12; 15",
+        "8, 12, 15"
+       ],
+       "paper_answer": "8, 12, 15",
+       "answer_full": "8, 12, 15",
+       "points": 1,
+       "help": "Write the numbers in order. Start with the smallest.",
+       "read_aloud": "Write the numbers in order. Start with the smallest.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w06.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Order_numbers_to_20",
+        "title": "Order numbers to 20",
+        "url": "/lessons/k-order-numbers-to-20/",
+        "slug": "k-order-numbers-to-20",
+        "week": "Week 6",
+        "problem": "You Do 1",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w06-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write the numbers in order. Start with the smallest.",
+       "form_prompt": "Write the numbers in order. Start with the smallest. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "9; 13; 20",
+       "accept": [
+        "9; 13; 20",
+        "9, 13, 20"
+       ],
+       "paper_answer": "9, 13, 20",
+       "answer_full": "9, 13, 20",
+       "points": 1,
+       "help": "Write the numbers in order. Start with the smallest.",
+       "read_aloud": "Write the numbers in order. Start with the smallest.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w06.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Order_numbers_to_20",
+        "title": "Order numbers to 20",
+        "url": "/lessons/k-order-numbers-to-20/",
+        "slug": "k-order-numbers-to-20",
+        "week": "Week 6",
+        "problem": "You Do 2",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w06-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
         "K.CC.A.1"
        ],
        "prompt": "Count forwards. Complete the number track.",
-       "form_prompt": "Count forwards. Complete the number track.",
-       "form": "as on paper",
+       "form_prompt": "Count forwards. Complete the number track. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "47, 48, 49",
+       "answer": "28; 29; 30; 31",
        "accept": [
+        "28; 29; 30; 31",
+        "28, 29, 30, 31"
+       ],
+       "paper_answer": "28, 29, 30, 31",
+       "answer_full": "28, 29, 30, 31",
+       "points": 1,
+       "help": "Count forwards. Complete the number track.",
+       "read_aloud": "Count forwards. Complete the number track.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w06.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Count_from_20_to_50",
+        "title": "Count from 20 to 50",
+        "url": "/lessons/k-count-from-20-to-50/",
+        "slug": "k-count-from-20-to-50",
+        "week": "Week 6",
+        "problem": "You Do 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w06-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count forwards. Complete the number track.",
+       "form_prompt": "Count forwards. Complete the number track. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "47; 48; 49",
+       "accept": [
+        "47; 48; 49",
         "47, 48, 49"
        ],
        "paper_answer": "47, 48, 49",
@@ -1692,7 +2095,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w05.html",
+        "html": "quiz-path-counting-place-value-k/w06.html",
         "cell": "youdo-3"
        },
        "source_lesson": {
@@ -1700,7 +2103,7 @@
         "title": "Count from 20 to 50",
         "url": "/lessons/k-count-from-20-to-50/",
         "slug": "k-count-from-20-to-50",
-        "week": "Week 5",
+        "week": "Week 6",
         "problem": "You Do 2",
         "helper": "trk"
        },
@@ -1713,7 +2116,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w05-5",
+       "id": "quiz-path-counting-place-value-k-w06-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -1741,7 +2144,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w05.html",
+        "html": "quiz-path-counting-place-value-k/w06.html",
         "cell": "youdo-4"
        },
        "source_lesson": {
@@ -1749,7 +2152,7 @@
         "title": "20, 30, 40 and 50",
         "url": "/lessons/k-20-30-40-and-50/",
         "slug": "k-20-30-40-and-50",
-        "week": "Week 5",
+        "week": "Week 6",
         "problem": "You Do 5",
         "helper": "tfn"
        },
@@ -1762,7 +2165,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w05-6",
+       "id": "quiz-path-counting-place-value-k-w06-6",
        "n": 6,
        "section": "week",
        "review_of": null,
@@ -1790,7 +2193,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w05.html",
+        "html": "quiz-path-counting-place-value-k/w06.html",
         "cell": "youdo-5"
        },
        "source_lesson": {
@@ -1798,7 +2201,7 @@
         "title": "20, 30, 40 and 50",
         "url": "/lessons/k-20-30-40-and-50/",
         "slug": "k-20-30-40-and-50",
-        "week": "Week 5",
+        "week": "Week 6",
         "problem": "You Do 3",
         "helper": "rods"
        },
@@ -1812,14 +2215,16 @@
       }
      ]
     },
-    "w06": {
-     "name": "Week 6 quiz",
-     "week": 6,
+    "w07": {
+     "name": "Week 7 quiz",
+     "week": 7,
+     "unit_week": 7,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-k/w06.pdf",
-     "key": "quiz-path-counting-place-value-k/w06-key.pdf",
-     "html": "quiz-path-counting-place-value-k/w06.html",
-     "key_html": "quiz-path-counting-place-value-k/w06-key.html",
+     "paper": "quiz-path-counting-place-value-k/w07.pdf",
+     "key": "quiz-path-counting-place-value-k/w07-key.pdf",
+     "html": "quiz-path-counting-place-value-k/w07.html",
+     "key_html": "quiz-path-counting-place-value-k/w07-key.html",
      "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
@@ -1848,23 +2253,23 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W06 3",
+        "where": "quiz-path-counting-place-value-k W07 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W06 4",
+        "where": "quiz-path-counting-place-value-k W07 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 2
      },
      "items": [
       {
-       "id": "quiz-path-counting-place-value-k-w06-1",
+       "id": "quiz-path-counting-place-value-k-w07-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -1891,7 +2296,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w06.html",
+        "html": "quiz-path-counting-place-value-k/w07.html",
         "cell": "youdo-0"
        },
        "source_lesson": {
@@ -1899,7 +2304,7 @@
         "title": "1 more, 1 less",
         "url": "/lessons/k-1-more-1-less/",
         "slug": "k-1-more-1-less",
-        "week": "Week 6",
+        "week": "Week 7",
         "problem": "You Do 7",
         "helper": "ml3"
        },
@@ -1916,7 +2321,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w06-2",
+       "id": "quiz-path-counting-place-value-k-w07-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -1949,7 +2354,7 @@
         "title": "1 more, 1 less",
         "url": "/lessons/k-1-more-1-less/",
         "slug": "k-1-more-1-less",
-        "week": "Week 6",
+        "week": "Week 7",
         "problem": "You Do 8",
         "helper": ""
        },
@@ -1967,34 +2372,35 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w06-3",
+       "id": "quiz-path-counting-place-value-k-w07-3",
        "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Complete the number track.",
-       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Aisha counts backwards from 85. Fill the 3 empty boxes.",
+       "form_prompt": "Aisha counts backwards from 85. Fill the 3 empty boxes. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "82; 81; 80",
        "accept": [
-        "1"
+        "82; 81; 80",
+        "82, 81, 80"
        ],
-       "paper_answer": "59, 60, 61, 62, 63",
-       "answer_full": "59, 60, 61, 62, 63",
+       "paper_answer": "82, 81, 80",
+       "answer_full": "82, 81, 80",
        "points": 1,
-       "help": "Complete the number track.",
-       "read_aloud": "Complete the number track.",
+       "help": "Aisha counts backwards from 85. Fill the 3 empty boxes.",
+       "read_aloud": "Aisha counts backwards from 85. Fill the 3 empty boxes.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w06.html",
+        "html": "quiz-path-counting-place-value-k/w07.html",
         "cell": "youdo-2"
        },
        "source_lesson": {
@@ -2002,8 +2408,8 @@
         "title": "Count from 50 to 100",
         "url": "/lessons/k-count-from-50-to-100/",
         "slug": "k-count-from-50-to-100",
-        "week": "Week 6",
-        "problem": "Exit ticket 1",
+        "week": "Week 7",
+        "problem": "You Do 2",
         "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
@@ -2015,34 +2421,35 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w06-4",
+       "id": "quiz-path-counting-place-value-k-w07-4",
        "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Noor says: “After 79 comes 90.” Circle True or False.",
-       "form_prompt": "Noor says: “After 79 comes 90.” Circle True or False. True False After 79 comes ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Count backwards. Complete the track.",
+       "form_prompt": "Count backwards. Complete the track. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "80",
+       "answer": "92; 91; 90",
        "accept": [
-        "80"
+        "92; 91; 90",
+        "92, 91, 90"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. After 79 comes 80.",
+       "paper_answer": "92, 91, 90",
+       "answer_full": "92, 91, 90",
        "points": 1,
-       "help": "Noor says: “After 79 comes 90.” Circle True or False.",
-       "read_aloud": "Noor says: “After 79 comes 90.” Circle True or False.",
+       "help": "Count backwards. Complete the track.",
+       "read_aloud": "Count backwards. Complete the track.",
        "model_boxes": false,
-       "answer_line": "True False After 79 comes ___ .",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w06.html",
+        "html": "quiz-path-counting-place-value-k/w07.html",
         "cell": "youdo-3"
        },
        "source_lesson": {
@@ -2050,8 +2457,8 @@
         "title": "Count from 50 to 100",
         "url": "/lessons/k-count-from-50-to-100/",
         "slug": "k-count-from-50-to-100",
-        "week": "Week 6",
-        "problem": "Exit ticket 2",
+        "week": "Week 7",
+        "problem": "You Do 5",
         "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
@@ -2063,7 +2470,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w06-5",
+       "id": "quiz-path-counting-place-value-k-w07-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -2090,7 +2497,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w06.html",
+        "html": "quiz-path-counting-place-value-k/w07.html",
         "cell": "youdo-4"
        },
        "source_lesson": {
@@ -2098,7 +2505,7 @@
         "title": "Tens to 100",
         "url": "/lessons/k-tens-to-100/",
         "slug": "k-tens-to-100",
-        "week": "Week 6",
+        "week": "Week 7",
         "problem": "You Do 7",
         "helper": "packs10"
        },
@@ -2114,7 +2521,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w06-6",
+       "id": "quiz-path-counting-place-value-k-w07-6",
        "n": 6,
        "section": "week",
        "review_of": null,
@@ -2141,7 +2548,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w06.html",
+        "html": "quiz-path-counting-place-value-k/w07.html",
         "cell": "youdo-5"
        },
        "source_lesson": {
@@ -2149,7 +2556,7 @@
         "title": "Tens to 100",
         "url": "/lessons/k-tens-to-100/",
         "slug": "k-tens-to-100",
-        "week": "Week 6",
+        "week": "Week 7",
         "problem": "You Do 7",
         "helper": "packs10"
        },
@@ -2166,14 +2573,16 @@
       }
      ]
     },
-    "w07": {
-     "name": "Week 7 quiz",
-     "week": 7,
+    "w08": {
+     "name": "Week 8 quiz",
+     "week": 8,
+     "unit_week": 8,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-k/w07.pdf",
-     "key": "quiz-path-counting-place-value-k/w07-key.pdf",
-     "html": "quiz-path-counting-place-value-k/w07.html",
-     "key_html": "quiz-path-counting-place-value-k/w07-key.html",
+     "paper": "quiz-path-counting-place-value-k/w08.pdf",
+     "key": "quiz-path-counting-place-value-k/w08-key.pdf",
+     "html": "quiz-path-counting-place-value-k/w08.html",
+     "key_html": "quiz-path-counting-place-value-k/w08-key.html",
      "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
@@ -2202,65 +2611,62 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W07 3",
+        "where": "quiz-path-counting-place-value-k W08 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W07 4",
+        "where": "quiz-path-counting-place-value-k W08 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W07 5",
+        "where": "quiz-path-counting-place-value-k W08 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W07 6",
+        "where": "quiz-path-counting-place-value-k W08 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
-       "id": "quiz-path-counting-place-value-k-w07-1",
+       "id": "quiz-path-counting-place-value-k-w08-1",
        "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Does the ten frame show 10? Circle yes or no.",
-       "form_prompt": "Does the ten frame show 10? Circle yes or no.",
+       "prompt": "Draw counters to fill the ten frame.",
+       "form_prompt": "Draw counters to fill the ten frame. 6 and ___ make 10.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "yes",
-        "no"
-       ],
-       "answer": "yes",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "yes"
+        "4"
        ],
-       "paper_answer": "yes",
-       "answer_full": "yes. 4 and 6 fill it.",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Does the ten frame show 10? Circle yes or no. Is it yes or no?",
-       "read_aloud": "Does the ten frame show 10? Circle yes or no. Is it yes or no?",
+       "help": "Draw counters to fill the ten frame.",
+       "read_aloud": "Draw counters to fill the ten frame.",
        "model_boxes": false,
-       "answer_line": "yes no",
+       "answer_line": "6 and ___ make 10.",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w07.html",
+        "html": "quiz-path-counting-place-value-k/w08.html",
         "cell": "youdo-0"
        },
        "source_lesson": {
@@ -2268,15 +2674,15 @@
         "title": "Understand 10",
         "url": "/lessons/k-understand-10/",
         "slug": "k-understand-10",
-        "week": "Week 7",
-        "problem": "Exit ticket 1",
+        "week": "Week 8",
+        "problem": "You Do 7",
         "helper": "tf1"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "2": "4",
-        "8": "6"
+        "7": "6",
+        "3": "4"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2284,37 +2690,34 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w07-2",
+       "id": "quiz-path-counting-place-value-k-w08-2",
        "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Is the ten frame full? Circle yes or no.",
-       "form_prompt": "Is the ten frame full? Circle yes or no.",
+       "prompt": "Draw counters to fill the ten frame.",
+       "form_prompt": "Draw counters to fill the ten frame. 8 and ___ make 10.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "yes",
-        "no"
-       ],
-       "answer": "no",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
        "accept": [
-        "no"
+        "2"
        ],
-       "paper_answer": "no",
-       "answer_full": "no (6)",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Is the ten frame full? Circle yes or no. Is it yes or no?",
-       "read_aloud": "Is the ten frame full? Circle yes or no. Is it yes or no?",
+       "help": "Draw counters to fill the ten frame.",
+       "read_aloud": "Draw counters to fill the ten frame.",
        "model_boxes": false,
-       "answer_line": "yes no",
+       "answer_line": "8 and ___ make 10.",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w07.html",
+        "html": "quiz-path-counting-place-value-k/w08.html",
         "cell": "youdo-1"
        },
        "source_lesson": {
@@ -2322,14 +2725,15 @@
         "title": "Understand 10",
         "url": "/lessons/k-understand-10/",
         "slug": "k-understand-10",
-        "week": "Week 7",
-        "problem": "You Do 1",
+        "week": "Week 8",
+        "problem": "You Do 7",
         "helper": "tf1"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "8": "6"
+        "7": "8",
+        "3": "2"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2337,7 +2741,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w07-3",
+       "id": "quiz-path-counting-place-value-k-w08-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -2365,7 +2769,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w07.html",
+        "html": "quiz-path-counting-place-value-k/w08.html",
         "cell": "youdo-2"
        },
        "source_lesson": {
@@ -2373,7 +2777,7 @@
         "title": "Understand 11, 12 and 13",
         "url": "/lessons/k-understand-11-12-and-13/",
         "slug": "k-understand-11-12-and-13",
-        "week": "Week 7",
+        "week": "Week 8",
         "problem": "You Do 1",
         "helper": "teen"
        },
@@ -2386,7 +2790,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w07-4",
+       "id": "quiz-path-counting-place-value-k-w08-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -2414,7 +2818,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w07.html",
+        "html": "quiz-path-counting-place-value-k/w08.html",
         "cell": "youdo-3"
        },
        "source_lesson": {
@@ -2422,7 +2826,7 @@
         "title": "Understand 11, 12 and 13",
         "url": "/lessons/k-understand-11-12-and-13/",
         "slug": "k-understand-11-12-and-13",
-        "week": "Week 7",
+        "week": "Week 8",
         "problem": "You Do 5",
         "helper": "rod_cubes"
        },
@@ -2435,7 +2839,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w07-5",
+       "id": "quiz-path-counting-place-value-k-w08-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -2463,7 +2867,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w07.html",
+        "html": "quiz-path-counting-place-value-k/w08.html",
         "cell": "youdo-4"
        },
        "source_lesson": {
@@ -2471,7 +2875,7 @@
         "title": "Understand 14, 15 and 16",
         "url": "/lessons/k-understand-14-15-and-16/",
         "slug": "k-understand-14-15-and-16",
-        "week": "Week 7",
+        "week": "Week 8",
         "problem": "You Do 4",
         "helper": "rod_cubes"
        },
@@ -2484,7 +2888,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w07-6",
+       "id": "quiz-path-counting-place-value-k-w08-6",
        "n": 6,
        "section": "week",
        "review_of": null,
@@ -2516,7 +2920,7 @@
         "title": "Understand 14, 15 and 16",
         "url": "/lessons/k-understand-14-15-and-16/",
         "slug": "k-understand-14-15-and-16",
-        "week": "Week 7",
+        "week": "Week 8",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -2530,14 +2934,16 @@
       }
      ]
     },
-    "w08": {
-     "name": "Week 8 quiz",
-     "week": 8,
+    "w09": {
+     "name": "Week 9 quiz",
+     "week": 9,
+     "unit_week": 9,
+     "block": null,
      "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-k/w08.pdf",
-     "key": "quiz-path-counting-place-value-k/w08-key.pdf",
-     "html": "quiz-path-counting-place-value-k/w08.html",
-     "key_html": "quiz-path-counting-place-value-k/w08-key.html",
+     "paper": "quiz-path-counting-place-value-k/w09.pdf",
+     "key": "quiz-path-counting-place-value-k/w09-key.pdf",
+     "html": "quiz-path-counting-place-value-k/w09.html",
+     "key_html": "quiz-path-counting-place-value-k/w09-key.html",
      "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
@@ -2562,368 +2968,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W08 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W08 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W08 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W08 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 2
-     },
-     "items": [
-      {
-       "id": "quiz-path-counting-place-value-k-w08-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.NBT.A.1"
-       ],
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "17",
-       "accept": [
-        "17"
-       ],
-       "paper_answer": "17",
-       "answer_full": "17",
-       "points": 1,
-       "help": "Write the number. What number is missing in box?",
-       "read_aloud": "Write the number. What number is missing in box?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w08.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "K_Understand_17_18_and_19",
-        "title": "Understand 17, 18 and 19",
-        "url": "/lessons/k-understand-17-18-and-19/",
-        "slug": "k-understand-17-18-and-19",
-        "week": "Week 8",
-        "problem": "You Do 4",
-        "helper": "teen_v"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w08-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.NBT.A.1"
-       ],
-       "prompt": "Count the empty spaces.",
-       "form_prompt": "Count the empty spaces. Empty spaces: ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1",
-       "answer_full": "1",
-       "points": 1,
-       "help": "Count the empty spaces.",
-       "read_aloud": "Count the empty spaces.",
-       "model_boxes": false,
-       "answer_line": "Empty spaces: ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w08.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "K_Understand_17_18_and_19",
-        "title": "Understand 17, 18 and 19",
-        "url": "/lessons/k-understand-17-18-and-19/",
-        "slug": "k-understand-17-18-and-19",
-        "week": "Week 8",
-        "problem": "You Do 5",
-        "helper": "teen_v"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w08-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3",
-        "K.NBT.A.1"
-       ],
-       "prompt": "How many tens?",
-       "form_prompt": "How many tens? ___ tens",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "How many tens?",
-       "read_aloud": "How many tens?",
-       "model_boxes": false,
-       "answer_line": "___ tens",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w08.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Understand_20",
-        "title": "Understand 20",
-        "url": "/lessons/k-understand-20/",
-        "slug": "k-understand-20",
-        "week": "Week 8",
-        "problem": "You Do 1",
-        "helper": "pencil_packs"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w08-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3",
-        "K.NBT.A.1"
-       ],
-       "prompt": "Draw 10 more counters. Make 20.",
-       "form_prompt": "Draw 10 more counters. Make 20. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "10 counters in the second frame",
-       "answer_full": "10 counters in the second frame",
-       "points": 1,
-       "help": "Draw 10 more counters. Make 20.",
-       "read_aloud": "Draw 10 more counters. Make 20.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w08.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_Understand_20",
-        "title": "Understand 20",
-        "url": "/lessons/k-understand-20/",
-        "slug": "k-understand-20",
-        "week": "Week 8",
-        "problem": "You Do 6",
-        "helper": "teen_v"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w08-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.NBT.A.1"
-       ],
-       "prompt": "Circle groups of ten. Count.",
-       "form_prompt": "Circle groups of ten. Count. ___ in all",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "22",
-       "accept": [
-        "22"
-       ],
-       "paper_answer": "22",
-       "answer_full": "22",
-       "points": 1,
-       "help": "Circle groups of ten. Count. How many in all?",
-       "read_aloud": "Circle groups of ten. Count. How many in all?",
-       "model_boxes": false,
-       "answer_line": "___ in all",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w08.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
-        "week": "Week 8",
-        "problem": "You Do 5",
-        "helper": "rows10"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "32": "22"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w08-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.NBT.A.1"
-       ],
-       "prompt": "Circle groups of ten. Count.",
-       "form_prompt": "Circle groups of ten. Count. ___ in all",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12",
-       "answer_full": "12",
-       "points": 1,
-       "help": "Circle groups of ten. Count. How many in all?",
-       "read_aloud": "Circle groups of ten. Count. How many in all?",
-       "model_boxes": false,
-       "answer_line": "___ in all",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w08.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
-        "week": "Week 8",
-        "problem": "You Do 5",
-        "helper": "rows10"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "32": "12"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w09": {
-     "name": "Week 9 quiz",
-     "week": 9,
-     "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-k/w09.pdf",
-     "key": "quiz-path-counting-place-value-k/w09-key.pdf",
-     "html": "quiz-path-counting-place-value-k/w09.html",
-     "key_html": "quiz-path-counting-place-value-k/w09-key.html",
-     "pages": 2,
-     "minutes": 8,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "k-groups-of-tens-and-ones",
-       "id": "K_Groups_of_tens_and_ones",
-       "title": "Groups of tens and ones"
-      },
-      {
-       "slug": "k-partition-into-tens-and-ones",
-       "id": "K_Partition_into_tens_and_ones",
-       "title": "Partition into tens and ones"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 8,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W09",
-        "rule": "count",
-        "msg": "5 questions (pathway: 6)"
-       },
        {
         "level": "WARN",
         "where": "quiz-path-counting-place-value-k W09 1",
@@ -2950,29 +2996,399 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W09 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-counting-place-value-k W09 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-k W09 5",
+        "where": "quiz-path-counting-place-value-k W09 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-k-w09-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Circle the number.",
+       "form_prompt": "Circle the number.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 71",
+        "b) 17",
+        "c) 107"
+       ],
+       "answer": "b) 17",
+       "accept": [
+        "b) 17",
+        "b",
+        "17"
+       ],
+       "paper_answer": "b) 17",
+       "answer_full": "b) 17",
+       "points": 1,
+       "help": "Circle the number. Is it a) 71, b) 17 or c) 107?",
+       "read_aloud": "Circle the number. Is it a) 71, b) 17 or c) 107?",
+       "model_boxes": false,
+       "answer_line": "a) 71 b) 17 c) 107",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w09.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "slug": "k-understand-17-18-and-19",
+        "week": "Week 9",
+        "problem": "You Do 7",
+        "helper": "rod_cubes"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w09-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
+       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "first",
+       "accept": [
+        "first"
+       ],
+       "paper_answer": "10 counters in the first frame and 8 in the second frame",
+       "answer_full": "10 counters in the first frame and 8 in the second frame",
+       "points": 1,
+       "help": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
+       "read_aloud": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w09.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "slug": "k-understand-17-18-and-19",
+        "week": "Week 9",
+        "problem": "You Do 8",
+        "helper": "teen_v"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w09-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20",
+       "points": 1,
+       "help": "Write the number. What number is missing in box?",
+       "read_aloud": "Write the number. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w09.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "slug": "k-understand-20",
+        "week": "Week 9",
+        "problem": "You Do 4",
+        "helper": "frames_v"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w09-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the beads. Write the number.",
+       "form_prompt": "Count the beads. Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20",
+       "points": 1,
+       "help": "Count the beads. Write the number. What number is missing in box?",
+       "read_aloud": "Count the beads. Write the number. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w09.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "slug": "k-understand-20",
+        "week": "Week 9",
+        "problem": "You Do 5",
+        "helper": "beadstring"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w09-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Circle groups of ten. Circle the number.",
+       "form_prompt": "Circle groups of ten. Circle the number.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 207",
+        "b) 27",
+        "c) 72"
+       ],
+       "answer": "b) 27",
+       "accept": [
+        "b) 27",
+        "b",
+        "27"
+       ],
+       "paper_answer": "b) 27",
+       "answer_full": "b) 27",
+       "points": 1,
+       "help": "Circle groups of ten. Circle the number. Is it a) 207, b) 27 or c) 72?",
+       "read_aloud": "Circle groups of ten. Circle the number. Is it a) 207, b) 27 or c) 72?",
+       "model_boxes": false,
+       "answer_line": "a) 207 b) 27 c) 72",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w09.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "slug": "k-count-by-making-groups-of-tens",
+        "week": "Week 9",
+        "problem": "You Do 6",
+        "helper": "rows10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w09-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Each rod is 10 cubes. Count the cubes.",
+       "form_prompt": "Each rod is 10 cubes. Count the cubes. ___ in all",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "35",
+       "accept": [
+        "35"
+       ],
+       "paper_answer": "35",
+       "answer_full": "35",
+       "points": 1,
+       "help": "Each rod is 10 cubes. Count the cubes. How many in all?",
+       "read_aloud": "Each rod is 10 cubes. Count the cubes. How many in all?",
+       "model_boxes": false,
+       "answer_line": "___ in all",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w09.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "slug": "k-count-by-making-groups-of-tens",
+        "week": "Week 9",
+        "problem": "You Do 7",
+        "helper": "rods"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w10": {
+     "name": "Week 10 quiz",
+     "week": 10,
+     "unit_week": 10,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-k/w10.pdf",
+     "key": "quiz-path-counting-place-value-k/w10-key.pdf",
+     "html": "quiz-path-counting-place-value-k/w10.html",
+     "key_html": "quiz-path-counting-place-value-k/w10-key.html",
+     "pages": 1,
+     "minutes": 3,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-groups-of-tens-and-ones",
+       "id": "K_Groups_of_tens_and_ones",
+       "title": "Groups of tens and ones"
+      },
+      {
+       "slug": "k-partition-into-tens-and-ones",
+       "id": "K_Partition_into_tens_and_ones",
+       "title": "Partition into tens and ones"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W10",
+        "rule": "count",
+        "msg": "only 2 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W10",
+        "rule": "count",
+        "msg": "2 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W10 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W10 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W10 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-k W10 2",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 0
      },
      "items": [
       {
-       "id": "quiz-path-counting-place-value-k-w09-1",
+       "id": "quiz-path-counting-place-value-k-w10-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -3000,7 +3416,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w09.html",
+        "html": "quiz-path-counting-place-value-k/w10.html",
         "cell": "youdo-0"
        },
        "source_lesson": {
@@ -3008,12 +3424,12 @@
         "title": "Groups of tens and ones",
         "url": "/lessons/k-groups-of-tens-and-ones/",
         "slug": "k-groups-of-tens-and-ones",
-        "week": "Week 9",
+        "week": "Week 10",
         "problem": "You Do 3",
         "helper": "tens_ones"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3021,98 +3437,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-k-w09-2",
+       "id": "quiz-path-counting-place-value-k-w10-2",
        "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.NBT.A.1"
-       ],
-       "prompt": "Complete. The ones come first.",
-       "form_prompt": "Complete. The ones come first. 4 ones and 2 tens = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "24",
-       "accept": [
-        "24"
-       ],
-       "paper_answer": "24",
-       "answer_full": "24",
-       "points": 1,
-       "help": "Complete. The ones come first.",
-       "read_aloud": "Complete. The ones come first.",
-       "model_boxes": false,
-       "answer_line": "4 ones and 2 tens = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "K_Groups_of_tens_and_ones",
-        "title": "Groups of tens and ones",
-        "url": "/lessons/k-groups-of-tens-and-ones/",
-        "slug": "k-groups-of-tens-and-ones",
-        "week": "Week 9",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w09-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.NBT.A.1"
-       ],
-       "prompt": "Complete. The ones come first.",
-       "form_prompt": "Complete. The ones come first. 3 ones and 4 tens = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "43",
-       "accept": [
-        "43"
-       ],
-       "paper_answer": "43",
-       "answer_full": "43",
-       "points": 1,
-       "help": "Complete. The ones come first.",
-       "read_aloud": "Complete. The ones come first.",
-       "model_boxes": false,
-       "answer_line": "3 ones and 4 tens = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "K_Groups_of_tens_and_ones",
-        "title": "Groups of tens and ones",
-        "url": "/lessons/k-groups-of-tens-and-ones/",
-        "slug": "k-groups-of-tens-and-ones",
-        "week": "Week 9",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w09-4",
-       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3139,68 +3465,17 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w09.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-counting-place-value-k/w10.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "slug": "k-partition-into-tens-and-ones",
-        "week": "Week 9",
+        "week": "Week 10",
         "problem": "You Do 4",
         "helper": "TO"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w09-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.NBT.A.1"
-       ],
-       "prompt": "Circle the parts of 36.",
-       "form_prompt": "Circle the parts of 36.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 3 and 6",
-        "b) 30 and 6",
-        "c) 60 and 3"
-       ],
-       "answer": "b) 30 and 6",
-       "accept": [
-        "b) 30 and 6",
-        "b",
-        "30 and 6"
-       ],
-       "paper_answer": "b) 30 and 6",
-       "answer_full": "b) 30 and 6",
-       "points": 1,
-       "help": "Circle the parts of 36. Is it a) 3 and 6, b) 30 and 6 or c) 60 and 3?",
-       "read_aloud": "Circle the parts of 36. Is it a) 3 and 6, b) 30 and 6 or c) 60 and 3?",
-       "model_boxes": false,
-       "answer_line": "a) 3 and 6 b) 30 and 6 c) 60 and 3",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "K_Partition_into_tens_and_ones",
-        "title": "Partition into tens and ones",
-        "url": "/lessons/k-partition-into-tens-and-ones/",
-        "slug": "k-partition-into-tens-and-ones",
-        "week": "Week 9",
-        "problem": "You Do 6",
-        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -3232,10 +3507,6 @@
  "left_out": [
   {
    "lesson": "k-count-backwards-within-10",
-   "why": "no problem that makes a quiz item"
-  },
-  {
-   "lesson": "k-less-than-greater-than-equal-to",
    "why": "no problem that makes a quiz item"
   },
   {

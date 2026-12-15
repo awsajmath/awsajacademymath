@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Addition and subtraction pathway · review day",
      "paper": "quiz-path-addition-subtraction-g4/w01.pdf",
      "key": "quiz-path-addition-subtraction-g4/w01-key.pdf",
@@ -54,7 +56,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -88,18 +90,83 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g4 W01 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-addition-subtraction-g4 W01 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g4 W01 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-path-addition-subtraction-g4-w01-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Find 6,264 − 1,138. Use the column method.",
+       "form_prompt": "Find 6,264 − 1,138. Use the column method.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5,126",
+       "accept": [
+        "5,126",
+        "5126"
+       ],
+       "paper_answer": "5,126",
+       "answer_full": "5,126",
+       "points": 1,
+       "help": "Find 6,264 − 1,138. Use the column method.",
+       "read_aloud": "Find 6,264 − 1,138. Use the column method.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g4/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Mental_strategies",
+        "title": "Mental strategies",
+        "url": "/lessons/g4-mental-strategies/",
+        "slug": "g4-mental-strategies",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "vcol"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2138": "1138",
+        "6254": "6264",
+        "4116": "5126"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g4-w01-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -142,57 +209,6 @@
         "4150": "2150",
         "4050": "2050",
         "4250": "2250"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-g4-w01-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "prompt": "Find the answers. Jump 100.",
-       "form_prompt": "Find the answers. Jump 100. 4,170 + 100 = (a) ___ 4,170 − 100 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4,270; 4,070",
-       "accept": [
-        "4,270; 4,070",
-        "4270; 4070",
-        "4,270, 4,070"
-       ],
-       "paper_answer": "4,070",
-       "answer_full": "4,270. 4,070.",
-       "points": 1,
-       "help": "Find the answers. Jump 100. What is 4,170 plus 100? What is 4,170 minus 100?",
-       "read_aloud": "Find the answers. Jump 100. What is 4,170 plus 100? What is 4,170 minus 100?",
-       "model_boxes": false,
-       "answer_line": "4,170 + 100 = ___ 4,170 − 100 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G4_Mental_strategies",
-        "title": "Mental strategies",
-        "url": "/lessons/g4-mental-strategies/",
-        "slug": "g4-mental-strategies",
-        "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "4150": "4170",
-        "4050": "4070",
-        "4250": "4270"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -305,21 +321,21 @@
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Subtract. Is there an exchange?",
-       "form_prompt": "Subtract. Is there an exchange?",
+       "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "27,808",
+       "answer": "34,148",
        "accept": [
-        "27,808",
-        "27808"
+        "34,148",
+        "34148"
        ],
-       "paper_answer": "27,808",
-       "answer_full": "27,808",
+       "paper_answer": "34,148",
+       "answer_full": "34,148",
        "points": 1,
-       "help": "Subtract. Is there an exchange?",
-       "read_aloud": "Subtract. Is there an exchange?",
+       "help": "Subtract. Use the columns.",
+       "read_aloud": "Subtract. Use the columns.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -335,11 +351,11 @@
         "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
         "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
         "week": "Week 1",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": "S"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -359,13 +375,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "117,215",
+       "answer": "35,211",
        "accept": [
-        "117,215",
-        "117215"
+        "35,211",
+        "35211"
        ],
-       "paper_answer": "117,215",
-       "answer_full": "117,215",
+       "paper_answer": "35,211",
+       "answer_full": "35,211",
        "points": 1,
        "help": "Subtract. Use the columns.",
        "read_aloud": "Subtract. Use the columns.",
@@ -384,11 +400,11 @@
         "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
         "slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
         "week": "Week 1",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "S"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -400,6 +416,8 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Addition and subtraction pathway · review day",
      "paper": "quiz-path-addition-subtraction-g4/w02.pdf",
      "key": "quiz-path-addition-subtraction-g4/w02-key.pdf",

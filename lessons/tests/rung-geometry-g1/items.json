@@ -38,33 +38,31 @@
      "tested": true
     },
     {
-     "id": "G1_Draw_2D_shapes",
-     "title": "Draw 2D shapes",
+     "id": "G1_Count_vertices_on_2D_shapes",
+     "title": "Count vertices on 2D shapes",
      "week": "W00",
      "codes": [
-      "1.G.A.1",
-      "2.G.A.1",
-      "K.G.B.5"
+      "1.G.A.1"
      ],
      "tested": true
     },
     {
-     "id": "G1_Count_faces_on_3D_shapes",
-     "title": "Count faces on 3D shapes",
+     "id": "G1_Sort_2D_shapes",
+     "title": "Sort 2D shapes",
      "week": "W00",
      "codes": [
       "1.G.A.1",
-      "2.G.A.1"
+      "K.G.B.4"
      ],
      "tested": true
     },
     {
-     "id": "G1_Count_vertices_on_3D_shapes",
-     "title": "Count vertices on 3D shapes",
+     "id": "G1_Sort_3D_shapes",
+     "title": "Sort 3D shapes",
      "week": "W00",
      "codes": [
       "1.G.A.1",
-      "2.G.A.1"
+      "K.G.B.4"
      ],
      "tested": true
     },
@@ -76,20 +74,11 @@
       "1.G.A.2"
      ],
      "tested": true
-    },
-    {
-     "id": "G1_Shape_patterns_with_turns",
-     "title": "Shape patterns with turns",
-     "week": "W00",
-     "codes": [
-      "1.G.A.1"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 33,
+    "warn": 30,
     "findings": [
      {
       "level": "WARN",
@@ -107,55 +96,49 @@
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Draw_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Count_vertices_on_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Draw_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Count_vertices_on_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Count_faces_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Count_faces_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Count_vertices_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Sort_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Count_vertices_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Sort_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G1 Step pre 9",
+      "rule": "ccss",
+      "msg": "K.CC.B.5 is below G1 (the lesson has no G1 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step pre 10",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Compose_and_recompose_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G1 Step pre 11",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Shape_patterns_with_turns as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G1 Step pre 12",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Shape_patterns_with_turns as the lesson has it"
      },
      {
       "level": "WARN",
@@ -173,55 +156,49 @@
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Draw_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Count_vertices_on_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Draw_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Count_vertices_on_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Count_faces_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Count_faces_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Count_vertices_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Sort_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Count_vertices_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_Sort_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G1 Step post 9",
+      "rule": "ccss",
+      "msg": "K.CC.B.5 is below G1 (the lesson has no G1 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step post 10",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Compose_and_recompose_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G1 Step post 11",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Shape_patterns_with_turns as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G1 Step post 12",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Shape_patterns_with_turns as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Compose_and_recompose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -239,55 +216,49 @@
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Draw_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_Count_vertices_on_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Draw_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Count_vertices_on_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Count_faces_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Count_faces_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Sort_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step postb 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Count_vertices_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Sort_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step postb 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Count_vertices_on_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 5 of G1_Sort_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G1 Step postb 9",
+      "rule": "ccss",
+      "msg": "K.CC.B.5 is below G1 (the lesson has no G1 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G1 Step postb 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Compose_and_recompose_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G1 Step postb 11",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Shape_patterns_with_turns as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G1 Step postb 12",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Shape_patterns_with_turns as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Compose_and_recompose_shapes as the lesson has it"
      }
     ]
    },
@@ -296,8 +267,8 @@
      "name": "Before",
      "paper": "rung-geometry-g1/rung-pre.pdf",
      "key": "rung-geometry-g1/rung-pre-key.pdf",
-     "pages": 6,
-     "minutes": 12,
+     "pages": 5,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_geometry_G1-rung-pre-1",
@@ -387,37 +358,38 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Draw a shape with 5 straight sides. Name it.",
-       "form_prompt": "Draw a shape with 5 straight sides. Name it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Count the vertices.",
+       "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "5; 6",
        "accept": [
-        "1"
+        "5; 6",
+        "5, 6"
        ],
-       "paper_answer": "pentagon",
-       "answer_full": "pentagon (5 sides and 5 vertices)",
+       "paper_answer": "A pentagon has 5 vertices",
+       "answer_full": "A pentagon has 5 vertices. A hexagon has 6 vertices.",
        "points": 1,
-       "help": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Read the answer line: \"It is a blankblank__\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Read the answer line: \"It is a blankblank__\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "It is a ________",
-       "scoring": "auto",
+       "answer_line": "A pentagon has ___ vertices. A hexagon has ___ vertices.",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-3.png",
        "source_lesson": {
-        "id": "G1_Draw_2D_shapes",
-        "title": "Draw 2D shapes",
-        "url": "/lessons/g1-draw-2d-shapes/",
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
         "week": "W00",
         "problem": "Exit ticket 1",
-        "helper": "paper"
+        "helper": "replace"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-draw-2d-shapes"
+       "step": "g1-count-vertices-on-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-pre-4",
@@ -427,38 +399,37 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Can you draw 2 rectangles that are the same?",
-       "form_prompt": "Can you draw 2 rectangles that are the same?",
+       "prompt": "Circle each vertex. Count.",
+       "form_prompt": "Circle each vertex. Count. This shape has ___ vertices.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "Yes",
+       "answer": "7",
        "accept": [
-        "Yes",
-        "yes"
+        "7"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes (true): draw the same rectangle twice.",
+       "paper_answer": "7 vertices",
+       "answer_full": "7 vertices",
        "points": 1,
-       "help": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "This shape has ___ vertices.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-4.png",
        "source_lesson": {
-        "id": "G1_Draw_2D_shapes",
-        "title": "Draw 2D shapes",
-        "url": "/lessons/g1-draw-2d-shapes/",
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
         "week": "W00",
         "problem": "Exit ticket 2",
-        "helper": "paper"
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-draw-2d-shapes"
+       "step": "g1-count-vertices-on-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-pre-5",
@@ -468,37 +439,38 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "How many faces on each?",
-       "form_prompt": "How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form_prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "rectangular prism 6 faces",
+       "answer": "Yes",
        "accept": [
-        "rectangular prism 6 faces"
+        "Yes",
+        "yes"
        ],
-       "paper_answer": "rectangular prism 6 faces",
-       "answer_full": "rectangular prism 6 faces · cylinder 2 faces (and 1 curved surface)",
+       "paper_answer": "Yes",
+       "answer_full": "Yes. The triangles have 3 sides. The hexagons have 6 sides.",
        "points": 1,
-       "help": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A ___ faces B ___ faces",
-       "scoring": "teacher",
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-5.png",
        "source_lesson": {
-        "id": "G1_Count_faces_on_3D_shapes",
-        "title": "Count faces on 3D shapes",
-        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "solids"
+        "problem": "Exit ticket 2",
+        "helper": "hp"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g1-count-faces-on-3d-shapes"
+       "step": "g1-sort-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-pre-6",
@@ -508,41 +480,43 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "True or false? A square-based pyramid has 4 faces.",
-       "form_prompt": "True or false? A square-based pyramid has 4 faces.",
+       "prompt": "Circle the word that names this shape.",
+       "form_prompt": "Circle the word that names this shape.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "False",
-        "True"
+        "a) triangle",
+        "b) trapezoid",
+        "c) square"
        ],
-       "answer": "False",
+       "answer": "a) triangle",
        "accept": [
-        "False",
-        "false"
+        "a) triangle",
+        "a",
+        "triangle"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. It has 5 faces: 1 square and 4 triangles.",
+       "paper_answer": "a) triangle",
+       "answer_full": "a) triangle (3 sides)",
        "points": 1,
-       "help": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "False True",
+       "answer_line": "a) triangle b) trapezoid c) square",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-6.png",
        "source_lesson": {
-        "id": "G1_Count_faces_on_3D_shapes",
-        "title": "Count faces on 3D shapes",
-        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "solid"
+        "problem": "Exit ticket 1",
+        "helper": "pic"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g1-count-faces-on-3d-shapes"
+       "step": "g1-sort-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-pre-7",
@@ -552,38 +526,45 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "How many vertices?",
-       "form_prompt": "How many vertices? ___ vertices",
+       "prompt": "Circle the shape that rolls.",
+       "form_prompt": "Circle the shape that rolls.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "A square-based pyramid has 5",
-       "accept": [
-        "A square-based pyramid has 5",
-        "a square-based pyramid has 5"
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
        ],
-       "paper_answer": "A square-based pyramid has 5 vertices",
-       "answer_full": "A square-based pyramid has 5 vertices.",
+       "answer": "B",
+       "accept": [
+        "B"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B (A = a rectangular prism has only flat faces: it slides, it does not roll; C = a pyramid has flat faces and a point: it does not roll)",
        "points": 1,
-       "help": "Say: \"How many vertices?\" Point to the picture. Read the answer line: \"blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many vertices?\" Point to the picture. Read the answer line: \"blank vertices\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ vertices",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-7.png",
        "source_lesson": {
-        "id": "G1_Count_vertices_on_3D_shapes",
-        "title": "Count vertices on 3D shapes",
-        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "mh"
+        "problem": "Exit ticket 2",
+        "helper": "vsolids"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
+       "mistakes": {
+        "A": "a rectangular prism has only flat faces: it slides, it does not roll",
+        "C": "a pyramid has flat faces and a point: it does not roll"
+       },
        "skill": 4,
-       "step": "g1-count-vertices-on-3d-shapes"
+       "step": "g1-sort-3d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-pre-8",
@@ -593,52 +574,52 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Choose a word. Complete the sentence.",
-       "form_prompt": "Choose a word. Complete the sentence.",
+       "prompt": "Circle the odd one out.",
+       "form_prompt": "Circle the odd one out.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "more",
-        "fewer"
+        "A",
+        "B",
+        "C",
+        "D"
        ],
-       "answer": "fewer",
+       "answer": "D, the cone",
        "accept": [
-        "fewer"
+        "D, the cone",
+        "d, the cone"
        ],
-       "paper_answer": "fewer",
-       "answer_full": "fewer (more = counted the curved edges as corners)",
+       "paper_answer": "D, the cone",
+       "answer_full": "D, the cone",
        "points": 1,
-       "help": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A more B fewer A cylinder has ________ vertices than a cube.",
+       "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-8.png",
        "source_lesson": {
-        "id": "G1_Count_vertices_on_3D_shapes",
-        "title": "Count vertices on 3D shapes",
-        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
         "week": "W00",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 1",
         "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "mistakes": {
-        "more": "counted the curved edges as corners"
-       },
        "skill": 4,
-       "step": "g1-count-vertices-on-3d-shapes"
+       "step": "g1-sort-3d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-pre-9",
        "n": 9,
        "ccss": [
-        "1.G.A.2"
+        "K.CC.B.5"
        ],
-       "review": false,
-       "ccss_label": "1.G.A.2",
+       "review": true,
+       "ccss_label": "Review · K.CC.B.5",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -715,86 +696,6 @@
        "numbers_changed": {},
        "skill": 5,
        "step": "g1-compose-and-recompose-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G1-rung-pre-11",
-       "n": 11,
-       "ccss": [
-        "1.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.1",
-       "prompt": "Draw the next shape. Complete the sentence.",
-       "form_prompt": "Draw the next shape. Complete the sentence. The shape makes a ___ turn counterclockwise each time.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "quarter; the next half circle turned once more",
-       "answer_full": "quarter; the next half circle turned once more (like the 2nd turned upside down)",
-       "points": 1,
-       "help": "Say: \"Draw the next shape. Complete the sentence.\" Point to the picture. Read the answer line: \"The shape makes a blank turn counterclockwise each time.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the next shape. Complete the sentence.\" Point to the picture. Read the answer line: \"The shape makes a blank turn counterclockwise each time.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The shape makes a ___ turn counterclockwise each time.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-11.png",
-       "source_lesson": {
-        "id": "G1_Shape_patterns_with_turns",
-        "title": "Shape patterns with turns",
-        "url": "/lessons/g1-shape-patterns-with-turns/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "tpat"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-shape-patterns-with-turns"
-      },
-      {
-       "id": "RUNG_geometry_G1-rung-pre-12",
-       "n": 12,
-       "ccss": [
-        "1.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.1",
-       "prompt": "Draw the next shape.",
-       "form_prompt": "Draw the next shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "an arrow pointing up",
-       "answer_full": "an arrow pointing up",
-       "points": 1,
-       "help": "Say: \"Draw the next shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the next shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-12.png",
-       "source_lesson": {
-        "id": "G1_Shape_patterns_with_turns",
-        "title": "Shape patterns with turns",
-        "url": "/lessons/g1-shape-patterns-with-turns/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "tpat"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-shape-patterns-with-turns"
       }
      ]
     },
@@ -802,8 +703,8 @@
      "name": "After · Form A",
      "paper": "rung-geometry-g1/rung-post.pdf",
      "key": "rung-geometry-g1/rung-post-key.pdf",
-     "pages": 5,
-     "minutes": 12,
+     "pages": 4,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_geometry_G1-rung-post-1",
@@ -894,39 +795,38 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Draw a square.",
-       "form_prompt": "Draw a square. (a) ___ sides and (b) ___ vertices Type the answers in order, with a ; between them.",
+       "prompt": "Count the vertices.",
+       "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A triangle has (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "e.g. 3 by 3 squares. A square has 4; 4",
+       "answer": "5; 3",
        "accept": [
-        "e.g. 3 by 3 squares. A square has 4; 4",
-        "e.g. 3 by 3 squares. A square has 4, 4",
-        "e.g. 3 by 3 squares. a square has 4; 4"
+        "5; 3",
+        "5, 3"
        ],
-       "paper_answer": "e.g",
-       "answer_full": "e.g. 3 by 3 squares. A square has 4 sides and 4 vertices.",
+       "paper_answer": "A pentagon has 5 vertices",
+       "answer_full": "A pentagon has 5 vertices. A triangle has 3 vertices.",
        "points": 1,
-       "help": "Say: \"Draw a square.\" Point to the picture. Read the answer line: \"blank sides and blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a square.\" Point to the picture. Read the answer line: \"blank sides and blank vertices\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A triangle has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A triangle has blank vertices.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ sides and ___ vertices",
+       "answer_line": "A pentagon has ___ vertices. A triangle has ___ vertices.",
        "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-3.png",
        "source_lesson": {
-        "id": "G1_Draw_2D_shapes",
-        "title": "Draw 2D shapes",
-        "url": "/lessons/g1-draw-2d-shapes/",
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
         "week": "W00",
         "problem": "You Do 1",
-        "helper": "paper"
+        "helper": "replace"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-draw-2d-shapes"
+       "step": "g1-count-vertices-on-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-post-4",
@@ -936,39 +836,37 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares.",
-       "form_prompt": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares. (a) ___ sides and (b) ___ vertices Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Count the vertices. Write the name.",
+       "form_prompt": "Count the vertices. Write the name. A ________ has ___ vertices.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a 6 by 2 rectangle. A rectangle has 4; 4",
+       "answer": "4",
        "accept": [
-        "a 6 by 2 rectangle. A rectangle has 4; 4",
-        "a 6 by 2 rectangle. A rectangle has 4, 4",
-        "a 6 by 2 rectangle. a rectangle has 4; 4"
+        "4"
        ],
-       "paper_answer": "a 6 by 2 rectangle",
-       "answer_full": "a 6 by 2 rectangle. A rectangle has 4 sides and 4 vertices.",
+       "paper_answer": "A square has 4 vertices",
+       "answer_full": "A square has 4 vertices.",
        "points": 1,
-       "help": "Say: \"Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares.\" Point to the picture. Read the answer line: \"blank sides and blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares.\" Point to the picture. Read the answer line: \"blank sides and blank vertices\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the vertices. Write the name.\" Point to the picture. Read the answer line: \"A blankblank__ has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the vertices. Write the name.\" Point to the picture. Read the answer line: \"A blankblank__ has blank vertices.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ sides and ___ vertices",
-       "scoring": "teacher",
+       "answer_line": "A ________ has ___ vertices.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-4.png",
        "source_lesson": {
-        "id": "G1_Draw_2D_shapes",
-        "title": "Draw 2D shapes",
-        "url": "/lessons/g1-draw-2d-shapes/",
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
         "week": "W00",
         "problem": "You Do 2",
-        "helper": "paper"
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-draw-2d-shapes"
+       "step": "g1-count-vertices-on-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-post-5",
@@ -978,38 +876,37 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "How many faces?",
-       "form_prompt": "How many faces? ___ faces",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Sort: triangles and pentagons.",
+       "form_prompt": "Sort: triangles and pentagons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "A cube has 6",
+       "answer": "1",
        "accept": [
-        "A cube has 6",
-        "a cube has 6"
+        "1"
        ],
-       "paper_answer": "A cube has 6 faces",
-       "answer_full": "A cube has 6 faces.",
+       "paper_answer": "triangles: A, D, F",
+       "answer_full": "triangles: A, D, F · pentagons: B, C, E",
        "points": 1,
-       "help": "Say: \"How many faces?\" Point to the picture. Read the answer line: \"blank faces\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many faces?\" Point to the picture. Read the answer line: \"blank faces\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Sort: triangles and pentagons.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Sort: triangles and pentagons.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ faces",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-5.png",
        "source_lesson": {
-        "id": "G1_Count_faces_on_3D_shapes",
-        "title": "Count faces on 3D shapes",
-        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
         "week": "W00",
         "problem": "You Do 1",
-        "helper": "mh"
+        "helper": "sortpic"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g1-count-faces-on-3d-shapes"
+       "step": "g1-sort-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-post-6",
@@ -1019,38 +916,37 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "How many faces?",
-       "form_prompt": "How many faces? ___ faces",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Sort: 4 sides or not 4 sides.",
+       "form_prompt": "Sort: 4 sides or not 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "A rectangular prism has 6",
+       "answer": "1",
        "accept": [
-        "A rectangular prism has 6",
-        "a rectangular prism has 6"
+        "1"
        ],
-       "paper_answer": "A rectangular prism has 6 faces",
-       "answer_full": "A rectangular prism has 6 faces.",
+       "paper_answer": "4 sides: A, C, E",
+       "answer_full": "4 sides: A, C, E · not 4 sides: B, D, F",
        "points": 1,
-       "help": "Say: \"How many faces?\" Point to the picture. Read the answer line: \"blank faces\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many faces?\" Point to the picture. Read the answer line: \"blank faces\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Sort: 4 sides or not 4 sides.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Sort: 4 sides or not 4 sides.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ faces",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-6.png",
        "source_lesson": {
-        "id": "G1_Count_faces_on_3D_shapes",
-        "title": "Count faces on 3D shapes",
-        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
         "week": "W00",
         "problem": "You Do 2",
-        "helper": "mh"
+        "helper": "sortpic"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g1-count-faces-on-3d-shapes"
+       "step": "g1-sort-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-post-7",
@@ -1060,38 +956,42 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "How many vertices?",
-       "form_prompt": "How many vertices? ___ vertices",
+       "prompt": "Circle the odd one out.",
+       "form_prompt": "Circle the odd one out.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "A triangle-based pyramid has 4",
-       "accept": [
-        "A triangle-based pyramid has 4",
-        "a triangle-based pyramid has 4"
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
        ],
-       "paper_answer": "A triangle-based pyramid has 4 vertices",
-       "answer_full": "A triangle-based pyramid has 4 vertices.",
+       "answer": "C, the sphere",
+       "accept": [
+        "C, the sphere",
+        "c, the sphere"
+       ],
+       "paper_answer": "C, the sphere",
+       "answer_full": "C, the sphere",
        "points": 1,
-       "help": "Say: \"How many vertices?\" Point to the picture. Read the answer line: \"blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many vertices?\" Point to the picture. Read the answer line: \"blank vertices\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ vertices",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-7.png",
        "source_lesson": {
-        "id": "G1_Count_vertices_on_3D_shapes",
-        "title": "Count vertices on 3D shapes",
-        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "g1-count-vertices-on-3d-shapes"
+       "step": "g1-sort-3d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-post-8",
@@ -1101,46 +1001,52 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Count the vertices. Write the number in the box.",
-       "form_prompt": "Count the vertices. Write the number in the box.",
+       "prompt": "Circle the shapes with a curved surface.",
+       "form_prompt": "Circle the shapes with a curved surface.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "cuboid 8",
-       "accept": [
-        "cuboid 8"
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
        ],
-       "paper_answer": "cuboid 8",
-       "answer_full": "cuboid 8 · cylinder 0",
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A (cylinder) and C (cone)",
        "points": 1,
-       "help": "Say: \"Count the vertices. Write the number in the box.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the vertices. Write the number in the box.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shapes with a curved surface.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shapes with a curved surface.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-8.png",
        "source_lesson": {
-        "id": "G1_Count_vertices_on_3D_shapes",
-        "title": "Count vertices on 3D shapes",
-        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "mh"
+        "problem": "You Do 3",
+        "helper": "vsolids"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "g1-count-vertices-on-3d-shapes"
+       "step": "g1-sort-3d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-post-9",
        "n": 9,
        "ccss": [
-        "1.G.A.2"
+        "K.CC.B.5"
        ],
-       "review": false,
-       "ccss_label": "1.G.A.2",
+       "review": true,
+       "ccss_label": "Review · K.CC.B.5",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -1183,22 +1089,25 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.2",
-       "prompt": "Count the cubes.",
-       "form_prompt": "Count the cubes.",
+       "prompt": "Circle the shape the 2 squares make.",
+       "form_prompt": "Circle the shape the 2 squares make.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
+       "kind": "choice",
+       "choices": [
+        "circle",
+        "rectangle"
        ],
-       "paper_answer": "4 cubes",
-       "answer_full": "4 cubes",
+       "answer": "rectangle",
+       "accept": [
+        "rectangle"
+       ],
+       "paper_answer": "rectangle",
+       "answer_full": "rectangle",
        "points": 1,
-       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the shape the 2 squares make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape the 2 squares make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-10.png",
@@ -1207,98 +1116,13 @@
         "title": "Compose and recompose shapes",
         "url": "/lessons/g1-compose-and-recompose-shapes/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "cubes"
+        "problem": "You Do 1",
+        "helper": "join"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 5,
        "step": "g1-compose-and-recompose-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G1-rung-post-11",
-       "n": 11,
-       "ccss": [
-        "1.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.1",
-       "prompt": "Circle the shape that comes next.",
-       "form_prompt": "Circle the shape that comes next.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C"
-       ],
-       "answer": "A",
-       "accept": [
-        "A",
-        "a"
-       ],
-       "paper_answer": "A",
-       "answer_full": "A",
-       "points": 1,
-       "help": "Say: \"Circle the shape that comes next.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the shape that comes next.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "A B C",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-11.png",
-       "source_lesson": {
-        "id": "G1_Shape_patterns_with_turns",
-        "title": "Shape patterns with turns",
-        "url": "/lessons/g1-shape-patterns-with-turns/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "side_by_side"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-shape-patterns-with-turns"
-      },
-      {
-       "id": "RUNG_geometry_G1-rung-post-12",
-       "n": 12,
-       "ccss": [
-        "1.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.1",
-       "prompt": "Circle the turn.",
-       "form_prompt": "Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "half turn",
-       "answer_full": "half turn",
-       "points": 1,
-       "help": "Say: \"Circle the turn.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "quarter turn half turn",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-12.png",
-       "source_lesson": {
-        "id": "G1_Shape_patterns_with_turns",
-        "title": "Shape patterns with turns",
-        "url": "/lessons/g1-shape-patterns-with-turns/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "tpat"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-shape-patterns-with-turns"
       }
      ]
     },
@@ -1306,8 +1130,8 @@
      "name": "After · Form B",
      "paper": "rung-geometry-g1/rung-postb.pdf",
      "key": "rung-geometry-g1/rung-postb-key.pdf",
-     "pages": 6,
-     "minutes": 12,
+     "pages": 5,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_geometry_G1-rung-postb-1",
@@ -1397,39 +1221,37 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Draw a tall, thin triangle.",
-       "form_prompt": "Draw a tall, thin triangle. (a) ___ sides and (b) ___ vertices Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Count the vertices. Write the name.",
+       "form_prompt": "Count the vertices. Write the name. A ________ has ___ vertices.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "any tall, thin triangle. A triangle has 3; 3",
+       "answer": "6",
        "accept": [
-        "any tall, thin triangle. A triangle has 3; 3",
-        "any tall, thin triangle. A triangle has 3, 3",
-        "any tall, thin triangle. a triangle has 3; 3"
+        "6"
        ],
-       "paper_answer": "any tall, thin triangle",
-       "answer_full": "any tall, thin triangle. A triangle has 3 sides and 3 vertices.",
+       "paper_answer": "A hexagon has 6 vertices",
+       "answer_full": "A hexagon has 6 vertices.",
        "points": 1,
-       "help": "Say: \"Draw a tall, thin triangle.\" Point to the picture. Read the answer line: \"blank sides and blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a tall, thin triangle.\" Point to the picture. Read the answer line: \"blank sides and blank vertices\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the vertices. Write the name.\" Point to the picture. Read the answer line: \"A blankblank__ has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the vertices. Write the name.\" Point to the picture. Read the answer line: \"A blankblank__ has blank vertices.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ sides and ___ vertices",
-       "scoring": "teacher",
+       "answer_line": "A ________ has ___ vertices.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-postb-3.png",
        "source_lesson": {
-        "id": "G1_Draw_2D_shapes",
-        "title": "Draw 2D shapes",
-        "url": "/lessons/g1-draw-2d-shapes/",
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
         "week": "W00",
         "problem": "You Do 3",
-        "helper": "paper"
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-draw-2d-shapes"
+       "step": "g1-count-vertices-on-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-postb-4",
@@ -1439,37 +1261,37 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Draw 2 different squares.",
-       "form_prompt": "Draw 2 different squares. Each square has ___ sides.",
+       "prompt": "Mark each vertex. Count the vertices.",
+       "form_prompt": "Mark each vertex. Count the vertices. It has ___ vertices.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "8",
        "accept": [
-        "4"
+        "8"
        ],
-       "paper_answer": "e.g. a 2 by 2 and a 4 by 4 square",
-       "answer_full": "e.g. a 2 by 2 and a 4 by 4 square. Each has 4 sides.",
+       "paper_answer": "8 vertices",
+       "answer_full": "8 vertices",
        "points": 1,
-       "help": "Say: \"Draw 2 different squares.\" Point to the picture. Read the answer line: \"Each square has blank sides.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw 2 different squares.\" Point to the picture. Read the answer line: \"Each square has blank sides.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Mark each vertex. Count the vertices.\" Point to the picture. Read the answer line: \"It has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Mark each vertex. Count the vertices.\" Point to the picture. Read the answer line: \"It has blank vertices.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Each square has ___ sides.",
+       "answer_line": "It has ___ vertices.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-postb-4.png",
        "source_lesson": {
-        "id": "G1_Draw_2D_shapes",
-        "title": "Draw 2D shapes",
-        "url": "/lessons/g1-draw-2d-shapes/",
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
         "week": "W00",
         "problem": "You Do 4",
-        "helper": "paper"
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g1-draw-2d-shapes"
+       "step": "g1-count-vertices-on-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-postb-5",
@@ -1479,38 +1301,37 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "How many faces?",
-       "form_prompt": "How many faces? ___ faces",
+       "prompt": "Write the sorting rule.",
+       "form_prompt": "Write the sorting rule.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A triangular pyramid has 4",
+       "answer": "squares and circles",
        "accept": [
-        "A triangular pyramid has 4",
-        "a triangular pyramid has 4"
+        "squares and circles"
        ],
-       "paper_answer": "A triangular pyramid has 4 faces",
-       "answer_full": "A triangular pyramid has 4 faces.",
+       "paper_answer": "squares and circles",
+       "answer_full": "squares and circles",
        "points": 1,
-       "help": "Say: \"How many faces?\" Point to the picture. Read the answer line: \"blank faces\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many faces?\" Point to the picture. Read the answer line: \"blank faces\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the sorting rule.\" Point to the picture. Read the answer line: \"blankblank__ and blankblank__\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the sorting rule.\" Point to the picture. Read the answer line: \"blankblank__ and blankblank__\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ faces",
+       "answer_line": "________ and ________",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-postb-5.png",
        "source_lesson": {
-        "id": "G1_Count_faces_on_3D_shapes",
-        "title": "Count faces on 3D shapes",
-        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
         "week": "W00",
         "problem": "You Do 3",
-        "helper": "mh"
+        "helper": "hp"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g1-count-faces-on-3d-shapes"
+       "step": "g1-sort-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-postb-6",
@@ -1520,38 +1341,37 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Tiny says a cube is the only shape with 6 faces. Agree?",
-       "form_prompt": "Tiny says a cube is the only shape with 6 faces. Agree?",
+       "prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form_prompt": "Kay sorted these. Is Kay right? Circle. Yes No One shape has ___ sides.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "No",
+       "answer": "3",
        "accept": [
-        "No",
-        "no"
+        "3"
        ],
        "paper_answer": "No",
-       "answer_full": "No. A rectangular prism has 6 faces too.",
+       "answer_full": "No. The kite has 4 sides, so it is not in the 3 sides group.",
        "points": 1,
-       "help": "Say: \"Tiny says a cube is the only shape with 6 faces. Agree?\" Point to the picture. Read the answer line: \"Yes No A blankblank__ has 6 faces too.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says a cube is the only shape with 6 faces. Agree?\" Point to the picture. Read the answer line: \"Yes No A blankblank__ has 6 faces too.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Read the answer line: \"Yes No One shape has blank sides.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Read the answer line: \"Yes No One shape has blank sides.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No A ________ has 6 faces too.",
+       "answer_line": "Yes No One shape has ___ sides.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-postb-6.png",
        "source_lesson": {
-        "id": "G1_Count_faces_on_3D_shapes",
-        "title": "Count faces on 3D shapes",
-        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
         "week": "W00",
         "problem": "You Do 4",
-        "helper": "solid"
+        "helper": "hp"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g1-count-faces-on-3d-shapes"
+       "step": "g1-sort-2d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-postb-7",
@@ -1561,42 +1381,41 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "A cylinder has 0 vertices. Circle another shape with 0 vertices.",
-       "form_prompt": "A cylinder has 0 vertices. Circle another shape with 0 vertices.",
+       "prompt": "How have the shapes been sorted? Circle the rule.",
+       "form_prompt": "How have the shapes been sorted? Circle the rule.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "A",
-        "B",
-        "C"
+        "curved surface",
+        "6 faces",
+        "8 vertices"
        ],
-       "answer": "B, the sphere",
+       "answer": "curved surface",
        "accept": [
-        "B, the sphere",
-        "b, the sphere"
+        "curved surface"
        ],
-       "paper_answer": "B, the sphere",
-       "answer_full": "B, the sphere",
+       "paper_answer": "curved surface",
+       "answer_full": "curved surface",
        "points": 1,
-       "help": "Say: \"A cylinder has 0 vertices. Circle another shape with 0 vertices.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A cylinder has 0 vertices. Circle another shape with 0 vertices.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How have the shapes been sorted? Circle the rule.\" Point to the picture. Read the choices: \"curved surface\", \"6 faces\", \"8 vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How have the shapes been sorted? Circle the rule.\" Point to the picture. Read the choices: \"curved surface\", \"6 faces\", \"8 vertices\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A B C",
+       "answer_line": "curved surface 6 faces 8 vertices",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-postb-7.png",
        "source_lesson": {
-        "id": "G1_Count_vertices_on_3D_shapes",
-        "title": "Count vertices on 3D shapes",
-        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "mh"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 4,
-       "step": "g1-count-vertices-on-3d-shapes"
+       "step": "g1-sort-3d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-postb-8",
@@ -1606,47 +1425,47 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.1",
-       "prompt": "Order the shapes by vertices. Write the letters. Start with the fewest.",
-       "form_prompt": "Order the shapes by vertices. Write the letters. Start with the fewest. fewest (a) ___ (b) ___ (c) ___ (d) ___ most Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Kay sorted these. Is Kay right?",
+       "form_prompt": "Kay sorted these. Is Kay right?",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4; 6; 8; 10",
+       "answer": "No",
        "accept": [
-        "4; 6; 8; 10",
-        "4, 6, 8, 10"
+        "No",
+        "no"
        ],
-       "paper_answer": "D",
-       "answer_full": "D (4), C (6), A (8), B (10)",
+       "paper_answer": "No",
+       "answer_full": "No. The cube does not roll.",
        "points": 1,
-       "help": "Say: \"Order the shapes by vertices. Write the letters. Start with the fewest.\" Point to the picture. Read the answer line: \"fewest blank blank blank blank most\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the shapes by vertices. Write the letters. Start with the fewest.\" Point to the picture. Read the answer line: \"fewest blank blank blank blank most\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Kay sorted these. Is Kay right?\" Point to the picture. Read the answer line: \"Yes No The blankblank__ is in the wrong group.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kay sorted these. Is Kay right?\" Point to the picture. Read the answer line: \"Yes No The blankblank__ is in the wrong group.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "fewest ___ ___ ___ ___ most",
+       "answer_line": "Yes No The ________ is in the wrong group.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-postb-8.png",
        "source_lesson": {
-        "id": "G1_Count_vertices_on_3D_shapes",
-        "title": "Count vertices on 3D shapes",
-        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
         "week": "W00",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "g1-count-vertices-on-3d-shapes"
+       "step": "g1-sort-3d-shapes"
       },
       {
        "id": "RUNG_geometry_G1-rung-postb-9",
        "n": 9,
        "ccss": [
-        "1.G.A.2"
+        "K.CC.B.5"
        ],
-       "review": false,
-       "ccss_label": "1.G.A.2",
+       "review": true,
+       "ccss_label": "Review · K.CC.B.5",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -1689,25 +1508,22 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.2",
-       "prompt": "Circle the shape the 2 squares make.",
-       "form_prompt": "Circle the shape the 2 squares make.",
+       "prompt": "Count the triangles in the square.",
+       "form_prompt": "Count the triangles in the square.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "circle",
-        "rectangle"
-       ],
-       "answer": "rectangle",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "rectangle"
+        "4"
        ],
-       "paper_answer": "rectangle",
-       "answer_full": "rectangle",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Circle the shape the 2 squares make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the shape the 2 squares make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the triangles in the square.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the triangles in the square.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "circle rectangle",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-postb-10.png",
@@ -1716,100 +1532,13 @@
         "title": "Compose and recompose shapes",
         "url": "/lessons/g1-compose-and-recompose-shapes/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "join"
+        "problem": "You Do 2",
+        "helper": "tiles"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
        "step": "g1-compose-and-recompose-shapes"
-      },
-      {
-       "id": "RUNG_geometry_G1-rung-postb-11",
-       "n": 11,
-       "ccss": [
-        "1.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.1",
-       "prompt": "Circle the turn that is the same as a quarter turn counterclockwise.",
-       "form_prompt": "Circle the turn that is the same as a quarter turn counterclockwise.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) a half turn",
-        "b) a three-quarter turn clockwise",
-        "c) a full turn"
-       ],
-       "answer": "b) a three-quarter turn clockwise",
-       "accept": [
-        "b) a three-quarter turn clockwise",
-        "b",
-        "a three-quarter turn clockwise"
-       ],
-       "paper_answer": "b) a three-quarter turn clockwise",
-       "answer_full": "b) a three-quarter turn clockwise",
-       "points": 1,
-       "help": "Say: \"Circle the turn that is the same as a quarter turn counterclockwise.\" Read the choices: \"a) a half turn\", \"b) a three-quarter turn clockwise\", \"c) a full turn\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the turn that is the same as a quarter turn counterclockwise.\" Read the choices: \"a) a half turn\", \"b) a three-quarter turn clockwise\", \"c) a full turn\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) a half turn b) a three-quarter turn clockwise c) a full turn",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-postb-11.png",
-       "source_lesson": {
-        "id": "G1_Shape_patterns_with_turns",
-        "title": "Shape patterns with turns",
-        "url": "/lessons/g1-shape-patterns-with-turns/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-shape-patterns-with-turns"
-      },
-      {
-       "id": "RUNG_geometry_G1-rung-postb-12",
-       "n": 12,
-       "ccss": [
-        "1.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.1",
-       "prompt": "Complete the sentence.",
-       "form_prompt": "Complete the sentence. The triangle makes a (a) ___ turn (b) ___ each time. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "quarter; clockwise",
-       "accept": [
-        "quarter; clockwise",
-        "quarter, clockwise"
-       ],
-       "paper_answer": "quarter; clockwise",
-       "answer_full": "quarter; clockwise",
-       "points": 1,
-       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"The triangle makes a blank turn blank each time.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"The triangle makes a blank turn blank each time.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The triangle makes a ___ turn ___ each time.",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-postb-12.png",
-       "source_lesson": {
-        "id": "G1_Shape_patterns_with_turns",
-        "title": "Shape patterns with turns",
-        "url": "/lessons/g1-shape-patterns-with-turns/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "tpat"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g1-shape-patterns-with-turns"
       }
      ]
     }
@@ -1837,32 +1566,32 @@
   },
   {
    "skill": 2,
-   "step": "g1-draw-2d-shapes",
-   "title": "Draw 2D shapes",
-   "ccss": "1.G.A.1, 2.G.A.1, K.G.B.5",
+   "step": "g1-count-vertices-on-2d-shapes",
+   "title": "Count vertices on 2D shapes",
+   "ccss": "1.G.A.1",
    "role": "key skill",
    "lessons": [
-    "G1_Draw_2D_shapes"
+    "G1_Count_vertices_on_2D_shapes"
    ]
   },
   {
    "skill": 3,
-   "step": "g1-count-faces-on-3d-shapes",
-   "title": "Count faces on 3D shapes",
-   "ccss": "1.G.A.1, 2.G.A.1",
+   "step": "g1-sort-2d-shapes",
+   "title": "Sort 2D shapes",
+   "ccss": "1.G.A.1, K.G.B.4",
    "role": "key skill",
    "lessons": [
-    "G1_Count_faces_on_3D_shapes"
+    "G1_Sort_2D_shapes"
    ]
   },
   {
    "skill": 4,
-   "step": "g1-count-vertices-on-3d-shapes",
-   "title": "Count vertices on 3D shapes",
-   "ccss": "1.G.A.1, 2.G.A.1",
+   "step": "g1-sort-3d-shapes",
+   "title": "Sort 3D shapes",
+   "ccss": "1.G.A.1, K.G.B.4",
    "role": "key skill",
    "lessons": [
-    "G1_Count_vertices_on_3D_shapes"
+    "G1_Sort_3D_shapes"
    ]
   },
   {
@@ -1874,24 +1603,8 @@
    "lessons": [
     "G1_Compose_and_recompose_shapes"
    ]
-  },
-  {
-   "skill": 6,
-   "step": "g1-shape-patterns-with-turns",
-   "title": "Shape patterns with turns",
-   "ccss": "1.G.A.1",
-   "role": "key skill",
-   "lessons": [
-    "G1_Shape_patterns_with_turns"
-   ]
   }
  ],
- "not_used": [
-  {
-   "step": "g1-recognise-2d-and-3d-shapes",
-   "role": "key skill",
-   "why": "G1_Recognise_2D_and_3D_shapes: no problem makes a parallel item"
-  }
- ],
+ "not_used": [],
  "dropped": {}
 }

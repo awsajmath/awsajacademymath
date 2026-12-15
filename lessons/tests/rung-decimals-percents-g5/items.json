@@ -29,8 +29,8 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G5_Place_value_within_1",
-     "title": "Place value within 1",
+     "id": "G5_Place_value_integers_and_decimals",
+     "title": "Place value - integers and decimals",
      "week": "W00",
      "codes": [
       "5.NBT.A.1",
@@ -39,11 +39,20 @@
      "tested": true
     },
     {
-     "id": "G5_Compare_digit_values",
-     "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+     "id": "G5_Read_write_decimals_thousandths",
+     "title": "Read and write decimals to thousandths in word form and expanded form",
      "week": "W00",
      "codes": [
-      "5.NBT.A.1"
+      "5.NBT.A.3.A"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Round_decimals",
+     "title": "Round decimals",
+     "week": "W00",
+     "codes": [
+      "5.NBT.A.4"
      ],
      "tested": true
     },
@@ -66,8 +75,8 @@
      "tested": true
     },
     {
-     "id": "G5_Multiply_decimals_by_decimals",
-     "title": "Multiply decimals by decimals",
+     "id": "G5_Multiply_decimals_by_integers",
+     "title": "Multiply decimals by integers",
      "week": "W00",
      "codes": [
       "5.NBT.B.7"
@@ -82,16 +91,6 @@
       "5.NBT.B.7"
      ],
      "tested": true
-    },
-    {
-     "id": "G5_Decimal_and_fraction_equivalents",
-     "title": "Decimal and fraction equivalents",
-     "week": "W00",
-     "codes": [
-      "5.NF.B.3",
-      "4.NF.C.6"
-     ],
-     "tested": true
     }
    ],
    "gate": {
@@ -100,129 +99,129 @@
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step pre 2",
+      "where": "RUNG.decimals-percents.G5 Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Place_value_within_1 as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Place_value_integers_and_decimals as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step pre 3",
+      "where": "RUNG.decimals-percents.G5 Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Compare_digit_values as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Place_value_integers_and_decimals as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.decimals-percents.G5 Step pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Compare_digit_values as the lesson has it"
+      "rule": "ccss",
+      "msg": "4.NF.C.6 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.decimals-percents.G5 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Powers_of_10_with_exponents as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Round_decimals as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.decimals-percents.G5 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Powers_of_10_with_exponents as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Round_decimals as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step pre 9",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Multiply_decimals_by_decimals as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step pre 10",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Multiply_decimals_by_decimals as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Place_value_within_1 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step post 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Compare_digit_values as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Compare_digit_values as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Powers_of_10_with_exponents as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Powers_of_10_with_exponents as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step post 9",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Multiply_decimals_by_decimals as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step post 10",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Multiply_decimals_by_decimals as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step postb 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Place_value_within_1 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step postb 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Compare_digit_values as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step postb 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Compare_digit_values as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step postb 5",
+      "where": "RUNG.decimals-percents.G5 Step pre 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Powers_of_10_with_exponents as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step postb 6",
+      "where": "RUNG.decimals-percents.G5 Step pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G5_Powers_of_10_with_exponents as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step postb 9",
+      "where": "RUNG.decimals-percents.G5 Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Multiply_decimals_by_decimals as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Place_value_integers_and_decimals as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.decimals-percents.G5 Step postb 10",
+      "where": "RUNG.decimals-percents.G5 Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Multiply_decimals_by_decimals as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Place_value_integers_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step post 4",
+      "rule": "ccss",
+      "msg": "4.NF.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Round_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Round_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G5_Powers_of_10_with_exponents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G5_Powers_of_10_with_exponents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Place_value_integers_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G5_Place_value_integers_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step postb 4",
+      "rule": "ccss",
+      "msg": "4.NF.C.6 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Round_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G5_Round_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step postb 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Powers_of_10_with_exponents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.decimals-percents.G5 Step postb 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Powers_of_10_with_exponents as the lesson has it"
      }
     ]
    },
@@ -231,7 +230,7 @@
      "name": "Before",
      "paper": "rung-decimals-percents-g5/rung-pre.pdf",
      "key": "rung-decimals-percents-g5/rung-pre-key.pdf",
-     "pages": 5,
+     "pages": 4,
      "minutes": 14,
      "items": [
       {
@@ -243,40 +242,38 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. Tens: (a) ___ Ones: (b) ___ Tenths: (c) ___ Hundredths: (d) ___ Thousandths: (e) ___ The number is (f) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "1; 4; 0; 6; 2; 14.062",
        "accept": [
-        "1"
+        "1; 4; 0; 6; 2; 14.062",
+        "1, 4, 0, 6, 2, 14.062"
        ],
-       "paper_answer": "False",
-       "answer_full": "False (5 hundredths). True. True.",
+       "paper_answer": "14.062",
+       "answer_full": "1 ten, 4 ones, 0 tenths, 6 hundredths, 2 thousandths; 14.062",
        "points": 1,
-       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"Tens: blank Ones: blank Tenths: blank Hundredths: blank Thousandths: blank The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"Tens: blank Ones: blank Tenths: blank Hundredths: blank Thousandths: blank The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "0.05 = 5 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "answer_line": "Tens: ___ Ones: ___ Tenths: ___ Hundredths: ___ Thousandths: ___ The number is ___ .",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-1.png",
        "source_lesson": {
-        "id": "G5_Place_value_within_1",
-        "title": "Place value within 1",
-        "url": "/lessons/g5-place-value-within-1/",
+        "id": "G5_Place_value_integers_and_decimals",
+        "title": "Place value - integers and decimals",
+        "url": "/lessons/g5-place-value-integers-and-decimals/",
         "week": "W00",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "ch"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.07": "0.05",
-        "7": "5"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 1,
-       "step": "g5-place-value-within-1"
+       "step": "g5-place-value-integers-and-decimals"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-pre-2",
@@ -287,122 +284,213 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number. The number is ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the value of the 3 in each number.",
+       "form_prompt": "Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "0.463",
+       "answer": "3; 0.3; 0.003",
        "accept": [
-        "0.463"
+        "3; 0.3; 0.003",
+        "3, 0.3, 0.003"
        ],
-       "paper_answer": "0.463",
-       "answer_full": "0.463",
+       "paper_answer": "3; 0.3; 0.003",
+       "answer_full": "3; 0.3; 0.003",
        "points": 1,
-       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The number is ___ .",
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "3.041: ___ 70.36: ___ 0.003: ___",
+       "scoring": "teacher",
+       "picture": false,
        "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-2.png",
        "source_lesson": {
-        "id": "G5_Place_value_within_1",
-        "title": "Place value within 1",
-        "url": "/lessons/g5-place-value-within-1/",
+        "id": "G5_Place_value_integers_and_decimals",
+        "title": "Place value - integers and decimals",
+        "url": "/lessons/g5-place-value-integers-and-decimals/",
         "week": "W00",
         "problem": "Exit ticket 1",
-        "helper": "ch"
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g5-place-value-within-1"
+       "step": "g5-place-value-integers-and-decimals"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-pre-3",
        "n": 3,
        "ccss": [
-        "5.NBT.A.1"
+        "5.NBT.A.3.A"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Compare the 4 in the ones place and the 4 in the tenths place.",
-       "form_prompt": "Compare the 4 in the ones place and the 4 in the tenths place. 4 = ___ × 0.4",
+       "ccss_label": "5.NBT.A.3.A",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. 5 + 0.3 + 0.07 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "10",
+       "answer": "5.37",
        "accept": [
-        "10"
+        "5.37"
        ],
-       "paper_answer": "10",
-       "answer_full": "10 (4 is 10 times 0.4)",
+       "paper_answer": "5.37",
+       "answer_full": "5.37",
        "points": 1,
-       "help": "Say: \"Compare the 4 in the ones place and the 4 in the tenths place.\" Point to the picture. Read the answer line: \"4 = blank × 0.4\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Compare the 4 in the ones place and the 4 in the tenths place.\" Point to the picture. Read the answer line: \"4 = blank × 0.4\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number.\" Read the answer line: \"5 + 0.3 + 0.07 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Read the answer line: \"5 + 0.3 + 0.07 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 = ___ × 0.4",
+       "answer_line": "5 + 0.3 + 0.07 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-3.png",
        "source_lesson": {
-        "id": "G5_Compare_digit_values",
-        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
+        "id": "G5_Read_write_decimals_thousandths",
+        "title": "Read and write decimals to thousandths in word form and expanded form",
+        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "pv"
+        "problem": "You Do 3",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.06": "0.07",
+        "0.4": "0.3",
+        "3": "5",
+        "3.46": "5.37"
+       },
        "skill": 2,
-       "step": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
+       "step": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-pre-4",
        "n": 4,
        "ccss": [
-        "5.NBT.A.1"
+        "4.NF.C.6"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the value of each 5.",
-       "form_prompt": "Write the value of each 5. tens: (a) ___ ones: (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "50; 5",
+       "review": true,
+       "ccss_label": "Review · 4.NF.C.6",
+       "prompt": "Circle the word form of 0.9.",
+       "form_prompt": "Circle the word form of 0.9.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "9 tenths",
+        "9 hundredths"
+       ],
+       "answer": "9 tenths",
        "accept": [
-        "50; 5",
-        "50, 5"
+        "9 tenths"
        ],
-       "paper_answer": "50; 5",
-       "answer_full": "50; 5",
+       "paper_answer": "9 tenths",
+       "answer_full": "9 tenths",
        "points": 1,
-       "help": "Say: \"Write the value of each 5.\" Point to the picture. Read the answer line: \"tens: blank ones: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the value of each 5.\" Point to the picture. Read the answer line: \"tens: blank ones: blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the word form of 0.9.\" Point to the picture. Read the choices: \"9 tenths\", \"9 hundredths\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word form of 0.9.\" Point to the picture. Read the choices: \"9 tenths\", \"9 hundredths\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "tens: ___ ones: ___",
-       "scoring": "teacher",
+       "answer_line": "9 tenths 9 hundredths",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-4.png",
        "source_lesson": {
-        "id": "G5_Compare_digit_values",
-        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
+        "id": "G5_Read_write_decimals_thousandths",
+        "title": "Read and write decimals to thousandths in word form and expanded form",
+        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
         "week": "W00",
         "problem": "You Do 1",
-        "helper": "WR"
+        "helper": "pv"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.7": "0.9",
+        "7": "9"
+       },
        "skill": 2,
-       "step": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
+       "step": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-pre-5",
        "n": 5,
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.4",
+       "prompt": "Round 3.3 to the nearest whole number.",
+       "form_prompt": "Round 3.3 to the nearest whole number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Round 3.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G5_Round_decimals",
+        "title": "Round decimals",
+        "url": "/lessons/g5-round-decimals/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "line"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-round-decimals"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.4",
+       "prompt": "Round 5.63 to the nearest tenth.",
+       "form_prompt": "Round 5.63 to the nearest tenth.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5.6",
+       "accept": [
+        "5.6"
+       ],
+       "paper_answer": "5.6",
+       "answer_full": "5.6",
+       "points": 1,
+       "help": "Say: \"Round 5.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 5.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G5_Round_decimals",
+        "title": "Round decimals",
+        "url": "/lessons/g5-round-decimals/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "line"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-round-decimals"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-pre-7",
+       "n": 7,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -426,7 +514,7 @@
        "answer_line": "3.4 × 10² = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-5.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-7.png",
        "source_lesson": {
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
@@ -437,12 +525,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-pre-6",
-       "n": 6,
+       "id": "RUNG_decimals-percents_G5-rung-pre-8",
+       "n": 8,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -466,7 +554,7 @@
        "answer_line": "68 ÷ 10¹ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-6.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-8.png",
        "source_lesson": {
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
@@ -477,12 +565,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-pre-7",
-       "n": 7,
+       "id": "RUNG_decimals-percents_G5-rung-pre-9",
+       "n": 9,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -506,7 +594,7 @@
        "answer_line": "11.35 + 3.12 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-7.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-9.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -521,12 +609,12 @@
         "12.35": "11.35",
         "16.47": "14.47"
        },
-       "skill": 4,
+       "skill": 5,
        "step": "g5-add-and-subtract-decimals"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-pre-8",
-       "n": 8,
+       "id": "RUNG_decimals-percents_G5-rung-pre-10",
+       "n": 10,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -550,7 +638,7 @@
        "answer_line": "15.62 − 4.51 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-8.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-10.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -565,93 +653,100 @@
         "18.62": "15.62",
         "14.31": "11.11"
        },
-       "skill": 4,
+       "skill": 5,
        "step": "g5-add-and-subtract-decimals"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-pre-9",
-       "n": 9,
-       "ccss": [
-        "5.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.7",
-       "prompt": "Use the grid. 0.2 × 0.3 = ?",
-       "form_prompt": "Use the grid. 0.2 × 0.3 = ? 0.2 × 0.3 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "0.06",
-       "accept": [
-        "0.06"
-       ],
-       "paper_answer": "0.06",
-       "answer_full": "0.06",
-       "points": 1,
-       "help": "Say: \"Use the grid. 0.2 × 0.3 = ?\" Point to the picture. Read the answer line: \"0.2 × 0.3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the grid. 0.2 × 0.3 = ?\" Point to the picture. Read the answer line: \"0.2 × 0.3 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "0.2 × 0.3 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-9.png",
-       "source_lesson": {
-        "id": "G5_Multiply_decimals_by_decimals",
-        "title": "Multiply decimals by decimals",
-        "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "hgrid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g5-multiply-decimals-by-decimals"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-pre-10",
-       "n": 10,
-       "ccss": [
-        "5.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.7",
-       "prompt": "Work out 1.4 × 0.2.",
-       "form_prompt": "Work out 1.4 × 0.2. 14 × 2 = (a) ___ 1.4 × 0.2 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "28; 0.28",
-       "accept": [
-        "28; 0.28",
-        "28, 0.28"
-       ],
-       "paper_answer": "0.28",
-       "answer_full": "28. 0.28.",
-       "points": 1,
-       "help": "Say: \"Work out 1.4 × 0.2.\" Read the answer line: \"14 × 2 = blank 1.4 × 0.2 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out 1.4 × 0.2.\" Read the answer line: \"14 × 2 = blank 1.4 × 0.2 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "14 × 2 = ___ 1.4 × 0.2 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-10.png",
-       "source_lesson": {
-        "id": "G5_Multiply_decimals_by_decimals",
-        "title": "Multiply decimals by decimals",
-        "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g5-multiply-decimals-by-decimals"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-pre-11",
        "n": 11,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Use the column method. Work out 3.09 × 7.",
+       "form_prompt": "Use the column method. Work out 3.09 × 7. 3.09 × 7 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "21.63",
+       "accept": [
+        "21.63"
+       ],
+       "paper_answer": "21.63",
+       "answer_full": "21.63",
+       "points": 1,
+       "help": "Say: \"Use the column method. Work out 3.09 × 7.\" Point to the picture. Read the answer line: \"3.09 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 3.09 × 7.\" Point to the picture. Read the answer line: \"3.09 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3.09 × 7 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-11.png",
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_integers",
+        "title": "Multiply decimals by integers",
+        "url": "/lessons/g5-multiply-decimals-by-integers/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "colmul"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.09": "3.09",
+        "6": "7",
+        "12.54": "21.63"
+       },
+       "skill": 6,
+       "step": "g5-multiply-decimals-by-integers"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-pre-12",
+       "n": 12,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Use the column method. Work out 2.19 × 8.",
+       "form_prompt": "Use the column method. Work out 2.19 × 8. 2.19 × 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "17.52",
+       "accept": [
+        "17.52"
+       ],
+       "paper_answer": "17.52",
+       "answer_full": "17.52",
+       "points": 1,
+       "help": "Say: \"Use the column method. Work out 2.19 × 8.\" Point to the picture. Read the answer line: \"2.19 × 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 2.19 × 8.\" Point to the picture. Read the answer line: \"2.19 × 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2.19 × 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-12.png",
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_integers",
+        "title": "Multiply decimals by integers",
+        "url": "/lessons/g5-multiply-decimals-by-integers/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "colmul"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.09": "2.19",
+        "6": "8",
+        "12.54": "17.52"
+       },
+       "skill": 6,
+       "step": "g5-multiply-decimals-by-integers"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-pre-13",
+       "n": 13,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -675,7 +770,7 @@
        "answer_line": "11.2 ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-11.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-13.png",
        "source_lesson": {
         "id": "G5_Divide_decimals_by_integers",
         "title": "Divide decimals by integers",
@@ -690,12 +785,12 @@
         "13.2": "11.2",
         "2.2": "2.8"
        },
-       "skill": 6,
+       "skill": 7,
        "step": "g5-divide-decimals-by-integers"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-pre-12",
-       "n": 12,
+       "id": "RUNG_decimals-percents_G5-rung-pre-14",
+       "n": 14,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -719,7 +814,7 @@
        "answer_line": "27.6 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-12.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-14.png",
        "source_lesson": {
         "id": "G5_Divide_decimals_by_integers",
         "title": "Divide decimals by integers",
@@ -734,95 +829,8 @@
         "25.6": "27.6",
         "3.2": "4.6"
        },
-       "skill": 6,
+       "skill": 7,
        "step": "g5-divide-decimals-by-integers"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-pre-13",
-       "n": 13,
-       "ccss": [
-        "5.NF.B.3"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.3",
-       "prompt": "Write each decimal as a fraction.",
-       "form_prompt": "Write each decimal as a fraction. 0.9 = (a) ___ / 0.09 = (b) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "9/10",
-       "accept": [
-        "9/10"
-       ],
-       "paper_answer": "9/10",
-       "answer_full": "9/10. 9/100.",
-       "points": 1,
-       "help": "Say: \"Write each decimal as a fraction.\" Read the answer line: \"0.9 = blank / 0.09 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write each decimal as a fraction.\" Read the answer line: \"0.9 = blank / 0.09 = blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "0.9 = ___ / 0.09 = ___ /",
-       "scoring": "teacher",
-       "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-13.png",
-       "source_lesson": {
-        "id": "G5_Decimal_and_fraction_equivalents",
-        "title": "Decimal and fraction equivalents",
-        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.07": "0.09",
-        "0.7": "0.9",
-        "7": "9"
-       },
-       "skill": 7,
-       "step": "g5-decimal-and-fraction-equivalents"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-pre-14",
-       "n": 14,
-       "ccss": [
-        "5.NF.B.3"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.3",
-       "prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.",
-       "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "33/100 = 0.33",
-       "accept": [
-        "33/100 = 0.33"
-       ],
-       "paper_answer": "33/100 = 0.33",
-       "answer_full": "33/100 = 0.33",
-       "points": 1,
-       "help": "Say: \"Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.\" Point to the picture. Read the answer line: \"blank / = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.\" Point to the picture. Read the answer line: \"blank / = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-pre-14.png",
-       "source_lesson": {
-        "id": "G5_Decimal_and_fraction_equivalents",
-        "title": "Decimal and fraction equivalents",
-        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "W"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "23": "33",
-        "0.23": "0.33"
-       },
-       "skill": 7,
-       "step": "g5-decimal-and-fraction-equivalents"
       }
      ]
     },
@@ -830,7 +838,7 @@
      "name": "After · Form A",
      "paper": "rung-decimals-percents-g5/rung-post.pdf",
      "key": "rung-decimals-percents-g5/rung-post-key.pdf",
-     "pages": 5,
+     "pages": 4,
      "minutes": 14,
      "items": [
       {
@@ -842,40 +850,37 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Write the number: 6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths.",
+       "form_prompt": "Write the number: 6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "61.059",
        "accept": [
-        "1"
+        "61.059"
        ],
-       "paper_answer": "False",
-       "answer_full": "False (9 hundredths). True. True.",
+       "paper_answer": "61.059",
+       "answer_full": "61.059",
        "points": 1,
-       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number: 6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number: 6 tens, 1 one, 0 tenths, 5 hundredths, 9 thousandths.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "0.09 = 9 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-1.png",
+       "image": null,
        "source_lesson": {
-        "id": "G5_Place_value_within_1",
-        "title": "Place value within 1",
-        "url": "/lessons/g5-place-value-within-1/",
+        "id": "G5_Place_value_integers_and_decimals",
+        "title": "Place value - integers and decimals",
+        "url": "/lessons/g5-place-value-integers-and-decimals/",
         "week": "W00",
-        "problem": "You Do 6",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.07": "0.09",
-        "7": "9"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 1,
-       "step": "g5-place-value-within-1"
+       "step": "g5-place-value-integers-and-decimals"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-post-2",
@@ -886,125 +891,213 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number. The number is ___ .",
+       "prompt": "Write the number: 5 tens, 0 ones, 3 tenths, 8 hundredths.",
+       "form_prompt": "Write the number: 5 tens, 0 ones, 3 tenths, 8 hundredths.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "0.257",
+       "answer": "50.38",
        "accept": [
-        "0.257"
+        "50.38"
        ],
-       "paper_answer": "0.257",
-       "answer_full": "0.257",
+       "paper_answer": "50.38",
+       "answer_full": "50.38",
        "points": 1,
-       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number: 5 tens, 0 ones, 3 tenths, 8 hundredths.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number: 5 tens, 0 ones, 3 tenths, 8 hundredths.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The number is ___ .",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-2.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
-        "id": "G5_Place_value_within_1",
-        "title": "Place value within 1",
-        "url": "/lessons/g5-place-value-within-1/",
+        "id": "G5_Place_value_integers_and_decimals",
+        "title": "Place value - integers and decimals",
+        "url": "/lessons/g5-place-value-integers-and-decimals/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "ch"
+        "problem": "You Do 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g5-place-value-within-1"
+       "step": "g5-place-value-integers-and-decimals"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-post-3",
        "n": 3,
        "ccss": [
-        "5.NBT.A.1"
+        "5.NBT.A.3.A"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Compare the two 8s in 880.",
-       "form_prompt": "Compare the two 8s in 880.",
+       "ccss_label": "5.NBT.A.3.A",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. 4 + 0.3 + 0.08 = ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "800 is 1/10 of 80.",
-        "800 is 10 times 80."
-       ],
-       "answer": "10 times 80",
+       "kind": "number",
+       "choices": [],
+       "answer": "4.38",
        "accept": [
-        "10 times 80"
+        "4.38"
        ],
-       "paper_answer": "10 times 80",
-       "answer_full": "10 times 80",
+       "paper_answer": "4.38",
+       "answer_full": "4.38",
        "points": 1,
-       "help": "Say: \"Compare the two 8s in 880.\" Point to the picture. Read the choices: \"800 is 1/10 of 80.\", \"800 is 10 times 80.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Compare the two 8s in 880.\" Point to the picture. Read the choices: \"800 is 1/10 of 80.\", \"800 is 10 times 80.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number.\" Read the answer line: \"4 + 0.3 + 0.08 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Read the answer line: \"4 + 0.3 + 0.08 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "800 is 1/10 of 80. 800 is 10 times 80.",
+       "answer_line": "4 + 0.3 + 0.08 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-3.png",
        "source_lesson": {
-        "id": "G5_Compare_digit_values",
-        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
+        "id": "G5_Read_write_decimals_thousandths",
+        "title": "Read and write decimals to thousandths in word form and expanded form",
+        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
         "week": "W00",
         "problem": "You Do 3",
-        "helper": "pv"
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.06": "0.08",
+        "0.4": "0.3",
+        "3": "4",
+        "3.46": "4.38"
+       },
        "skill": 2,
-       "step": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
+       "step": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-post-4",
        "n": 4,
        "ccss": [
-        "5.NBT.A.1"
+        "4.NF.C.6"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the value of each 3.",
-       "form_prompt": "Write the value of each 3. tenths: (a) ___ hundredths: (b) ___ 0.3 is (c) ___ times 0.03. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0.3; 0.03; 10",
+       "review": true,
+       "ccss_label": "Review · 4.NF.C.6",
+       "prompt": "Circle the word form of 0.5.",
+       "form_prompt": "Circle the word form of 0.5.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "5 tenths",
+        "5 hundredths"
+       ],
+       "answer": "5 tenths",
        "accept": [
-        "0.3; 0.03; 10",
-        "0.3, 0.03, 10"
+        "5 tenths"
        ],
-       "paper_answer": "0.3; 0.03; 10",
-       "answer_full": "0.3; 0.03; 10",
+       "paper_answer": "5 tenths",
+       "answer_full": "5 tenths",
        "points": 1,
-       "help": "Say: \"Write the value of each 3.\" Point to the picture. Read the answer line: \"tenths: blank hundredths: blank 0.3 is blank times 0.03.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the value of each 3.\" Point to the picture. Read the answer line: \"tenths: blank hundredths: blank 0.3 is blank times 0.03.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the word form of 0.5.\" Point to the picture. Read the choices: \"5 tenths\", \"5 hundredths\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word form of 0.5.\" Point to the picture. Read the choices: \"5 tenths\", \"5 hundredths\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "tenths: ___ hundredths: ___ 0.3 is ___ times 0.03.",
-       "scoring": "teacher",
+       "answer_line": "5 tenths 5 hundredths",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-4.png",
        "source_lesson": {
-        "id": "G5_Compare_digit_values",
-        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
+        "id": "G5_Read_write_decimals_thousandths",
+        "title": "Read and write decimals to thousandths in word form and expanded form",
+        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "WR"
+        "problem": "You Do 1",
+        "helper": "pv"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.7": "0.5",
+        "7": "5"
+       },
        "skill": 2,
-       "step": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
+       "step": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-post-5",
        "n": 5,
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.4",
+       "prompt": "Round 6.84.",
+       "form_prompt": "Round 6.84. nearest whole number: (a) ___ nearest tenth: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 6.8",
+       "accept": [
+        "7; 6.8",
+        "7, 6.8"
+       ],
+       "paper_answer": "6.8",
+       "answer_full": "7; 6.8",
+       "points": 1,
+       "help": "Say: \"Round 6.84.\" Read the answer line: \"nearest whole number: blank nearest tenth: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 6.84.\" Read the answer line: \"nearest whole number: blank nearest tenth: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "nearest whole number: ___ nearest tenth: ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-5.png",
+       "source_lesson": {
+        "id": "G5_Round_decimals",
+        "title": "Round decimals",
+        "url": "/lessons/g5-round-decimals/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-round-decimals"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.4",
+       "prompt": "Round 22.745 to the nearest hundredth.",
+       "form_prompt": "Round 22.745 to the nearest hundredth. 22.745 rounds to ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "22.75",
+       "accept": [
+        "22.75"
+       ],
+       "paper_answer": "22.75",
+       "answer_full": "22.75",
+       "points": 1,
+       "help": "Say: \"Round 22.745 to the nearest hundredth.\" Read the answer line: \"22.745 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 22.745 to the nearest hundredth.\" Read the answer line: \"22.745 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "22.745 rounds to ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-6.png",
+       "source_lesson": {
+        "id": "G5_Round_decimals",
+        "title": "Round decimals",
+        "url": "/lessons/g5-round-decimals/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-round-decimals"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-post-7",
+       "n": 7,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1028,7 +1121,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-5.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-7.png",
        "source_lesson": {
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
@@ -1039,12 +1132,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-post-6",
-       "n": 6,
+       "id": "RUNG_decimals-percents_G5-rung-post-8",
+       "n": 8,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1068,7 +1161,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-6.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-8.png",
        "source_lesson": {
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
@@ -1079,12 +1172,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-post-7",
-       "n": 7,
+       "id": "RUNG_decimals-percents_G5-rung-post-9",
+       "n": 9,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -1108,7 +1201,7 @@
        "answer_line": "12.25 + 6.12 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-7.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-9.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -1123,12 +1216,12 @@
         "12.35": "12.25",
         "16.47": "18.37"
        },
-       "skill": 4,
+       "skill": 5,
        "step": "g5-add-and-subtract-decimals"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-post-8",
-       "n": 8,
+       "id": "RUNG_decimals-percents_G5-rung-post-10",
+       "n": 10,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -1152,7 +1245,7 @@
        "answer_line": "38.62 − 3.31 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-8.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-10.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -1167,93 +1260,100 @@
         "18.62": "38.62",
         "14.31": "35.31"
        },
-       "skill": 4,
+       "skill": 5,
        "step": "g5-add-and-subtract-decimals"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-post-9",
-       "n": 9,
-       "ccss": [
-        "5.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.7",
-       "prompt": "Work out 1.3 × 0.2.",
-       "form_prompt": "Work out 1.3 × 0.2. 13 × 2 = (a) ___ 1.3 × 0.2 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "26; 0.26",
-       "accept": [
-        "26; 0.26",
-        "26, 0.26"
-       ],
-       "paper_answer": "0.26",
-       "answer_full": "26. 0.26.",
-       "points": 1,
-       "help": "Say: \"Work out 1.3 × 0.2.\" Read the answer line: \"13 × 2 = blank 1.3 × 0.2 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out 1.3 × 0.2.\" Read the answer line: \"13 × 2 = blank 1.3 × 0.2 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "13 × 2 = ___ 1.3 × 0.2 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-9.png",
-       "source_lesson": {
-        "id": "G5_Multiply_decimals_by_decimals",
-        "title": "Multiply decimals by decimals",
-        "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g5-multiply-decimals-by-decimals"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-post-10",
-       "n": 10,
-       "ccss": [
-        "5.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.7",
-       "prompt": "Use the grid. 0.2 × 0.3 = ?",
-       "form_prompt": "Use the grid. 0.2 × 0.3 = ? 0.2 × 0.3 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "0.06",
-       "accept": [
-        "0.06"
-       ],
-       "paper_answer": "0.06",
-       "answer_full": "0.06",
-       "points": 1,
-       "help": "Say: \"Use the grid. 0.2 × 0.3 = ?\" Point to the picture. Read the answer line: \"0.2 × 0.3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the grid. 0.2 × 0.3 = ?\" Point to the picture. Read the answer line: \"0.2 × 0.3 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "0.2 × 0.3 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-10.png",
-       "source_lesson": {
-        "id": "G5_Multiply_decimals_by_decimals",
-        "title": "Multiply decimals by decimals",
-        "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "hgrid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g5-multiply-decimals-by-decimals"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-post-11",
        "n": 11,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Use the column method. Work out 3.09 × 8.",
+       "form_prompt": "Use the column method. Work out 3.09 × 8. 3.09 × 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24.72",
+       "accept": [
+        "24.72"
+       ],
+       "paper_answer": "24.72",
+       "answer_full": "24.72",
+       "points": 1,
+       "help": "Say: \"Use the column method. Work out 3.09 × 8.\" Point to the picture. Read the answer line: \"3.09 × 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 3.09 × 8.\" Point to the picture. Read the answer line: \"3.09 × 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3.09 × 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-11.png",
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_integers",
+        "title": "Multiply decimals by integers",
+        "url": "/lessons/g5-multiply-decimals-by-integers/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "colmul"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.09": "3.09",
+        "6": "8",
+        "12.54": "24.72"
+       },
+       "skill": 6,
+       "step": "g5-multiply-decimals-by-integers"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-post-12",
+       "n": 12,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Use the column method. Work out 2.29 × 7.",
+       "form_prompt": "Use the column method. Work out 2.29 × 7. 2.29 × 7 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16.03",
+       "accept": [
+        "16.03"
+       ],
+       "paper_answer": "16.03",
+       "answer_full": "16.03",
+       "points": 1,
+       "help": "Say: \"Use the column method. Work out 2.29 × 7.\" Point to the picture. Read the answer line: \"2.29 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 2.29 × 7.\" Point to the picture. Read the answer line: \"2.29 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2.29 × 7 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-12.png",
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_integers",
+        "title": "Multiply decimals by integers",
+        "url": "/lessons/g5-multiply-decimals-by-integers/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "colmul"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.09": "2.29",
+        "6": "7",
+        "12.54": "16.03"
+       },
+       "skill": 6,
+       "step": "g5-multiply-decimals-by-integers"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-post-13",
+       "n": 13,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -1277,7 +1377,7 @@
        "answer_line": "43.2 ÷ 8 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-11.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-13.png",
        "source_lesson": {
         "id": "G5_Divide_decimals_by_integers",
         "title": "Divide decimals by integers",
@@ -1292,12 +1392,12 @@
         "13.2": "43.2",
         "2.2": "5.4"
        },
-       "skill": 6,
+       "skill": 7,
        "step": "g5-divide-decimals-by-integers"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-post-12",
-       "n": 12,
+       "id": "RUNG_decimals-percents_G5-rung-post-14",
+       "n": 14,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -1321,7 +1421,7 @@
        "answer_line": "15.6 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-12.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-14.png",
        "source_lesson": {
         "id": "G5_Divide_decimals_by_integers",
         "title": "Divide decimals by integers",
@@ -1336,95 +1436,8 @@
         "25.6": "15.6",
         "3.2": "2.6"
        },
-       "skill": 6,
+       "skill": 7,
        "step": "g5-divide-decimals-by-integers"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-post-13",
-       "n": 13,
-       "ccss": [
-        "5.NF.B.3"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.3",
-       "prompt": "Write each decimal as a fraction.",
-       "form_prompt": "Write each decimal as a fraction. 0.5 = (a) ___ / 0.05 = (b) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5/10",
-       "accept": [
-        "5/10"
-       ],
-       "paper_answer": "5/10",
-       "answer_full": "5/10. 5/100.",
-       "points": 1,
-       "help": "Say: \"Write each decimal as a fraction.\" Read the answer line: \"0.5 = blank / 0.05 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write each decimal as a fraction.\" Read the answer line: \"0.5 = blank / 0.05 = blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "0.5 = ___ / 0.05 = ___ /",
-       "scoring": "teacher",
-       "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-13.png",
-       "source_lesson": {
-        "id": "G5_Decimal_and_fraction_equivalents",
-        "title": "Decimal and fraction equivalents",
-        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.07": "0.05",
-        "0.7": "0.5",
-        "7": "5"
-       },
-       "skill": 7,
-       "step": "g5-decimal-and-fraction-equivalents"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-post-14",
-       "n": 14,
-       "ccss": [
-        "5.NF.B.3"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.3",
-       "prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.",
-       "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "43/100 = 0.43",
-       "accept": [
-        "43/100 = 0.43"
-       ],
-       "paper_answer": "43/100 = 0.43",
-       "answer_full": "43/100 = 0.43",
-       "points": 1,
-       "help": "Say: \"Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.\" Point to the picture. Read the answer line: \"blank / = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.\" Point to the picture. Read the answer line: \"blank / = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-post-14.png",
-       "source_lesson": {
-        "id": "G5_Decimal_and_fraction_equivalents",
-        "title": "Decimal and fraction equivalents",
-        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "W"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "23": "43",
-        "0.23": "0.43"
-       },
-       "skill": 7,
-       "step": "g5-decimal-and-fraction-equivalents"
       }
      ]
     },
@@ -1444,40 +1457,37 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Write the value of the 8.",
+       "form_prompt": "Write the value of the 8. 2.381 The 8 is worth ___ .",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "0.08",
        "accept": [
-        "1"
+        "0.08"
        ],
-       "paper_answer": "False",
-       "answer_full": "False (8 hundredths). True. True.",
+       "paper_answer": "0.08",
+       "answer_full": "0.08",
        "points": 1,
-       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the value of the 8.\" Read the answer line: \"2.381 The 8 is worth blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the value of the 8.\" Read the answer line: \"2.381 The 8 is worth blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "0.08 = 8 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "answer_line": "2.381 The 8 is worth ___ .",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-1.png",
        "source_lesson": {
-        "id": "G5_Place_value_within_1",
-        "title": "Place value within 1",
-        "url": "/lessons/g5-place-value-within-1/",
+        "id": "G5_Place_value_integers_and_decimals",
+        "title": "Place value - integers and decimals",
+        "url": "/lessons/g5-place-value-integers-and-decimals/",
         "week": "W00",
-        "problem": "You Do 6",
+        "problem": "You Do 3",
         "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.07": "0.08",
-        "7": "8"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 1,
-       "step": "g5-place-value-within-1"
+       "step": "g5-place-value-integers-and-decimals"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-postb-2",
@@ -1488,121 +1498,220 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.A.1 · 5.NBT.A.3",
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number. The number is ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 36.205 = 30 + 6 + (a) ___ + 0.005 8.47 = 8 + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "0.704",
+       "answer": "0.2; 0.4; 0.07",
        "accept": [
-        "0.704"
+        "0.2; 0.4; 0.07",
+        "0.2, 0.4, 0.07"
        ],
-       "paper_answer": "0.704",
-       "answer_full": "0.704",
+       "paper_answer": "0.2; 0.4 + 0.07",
+       "answer_full": "0.2; 0.4 + 0.07",
        "points": 1,
-       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"36.205 = 30 + 6 + blank + 0.005 8.47 = 8 + blank + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"36.205 = 30 + 6 + blank + 0.005 8.47 = 8 + blank + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The number is ___ .",
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "36.205 = 30 + 6 + ___ + 0.005 8.47 = 8 + ___ + ___",
+       "scoring": "teacher",
+       "picture": false,
        "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-2.png",
        "source_lesson": {
-        "id": "G5_Place_value_within_1",
-        "title": "Place value within 1",
-        "url": "/lessons/g5-place-value-within-1/",
+        "id": "G5_Place_value_integers_and_decimals",
+        "title": "Place value - integers and decimals",
+        "url": "/lessons/g5-place-value-integers-and-decimals/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "ch"
+        "problem": "You Do 4",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g5-place-value-within-1"
+       "step": "g5-place-value-integers-and-decimals"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-postb-3",
        "n": 3,
        "ccss": [
-        "5.NBT.A.1"
+        "5.NBT.A.3.A"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 10 × 40 = ___",
+       "ccss_label": "5.NBT.A.3.A",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. 5 + 0.3 + 0.05 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "400",
+       "answer": "5.35",
        "accept": [
-        "400"
+        "5.35"
        ],
-       "paper_answer": "400",
-       "answer_full": "400",
+       "paper_answer": "5.35",
+       "answer_full": "5.35",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"10 × 40 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"10 × 40 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number.\" Read the answer line: \"5 + 0.3 + 0.05 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Read the answer line: \"5 + 0.3 + 0.05 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "10 × 40 = ___",
+       "answer_line": "5 + 0.3 + 0.05 = ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-3.png",
        "source_lesson": {
-        "id": "G5_Compare_digit_values",
-        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
+        "id": "G5_Read_write_decimals_thousandths",
+        "title": "Read and write decimals to thousandths in word form and expanded form",
+        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.06": "0.05",
+        "0.4": "0.3",
+        "3": "5",
+        "3.46": "5.35"
+       },
        "skill": 2,
-       "step": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
+       "step": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-postb-4",
        "n": 4,
        "ccss": [
-        "5.NBT.A.1"
+        "4.NF.C.6"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1/10 of 600 = ___",
+       "review": true,
+       "ccss_label": "Review · 4.NF.C.6",
+       "prompt": "Circle the word form of 0.6.",
+       "form_prompt": "Circle the word form of 0.6.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "60",
-       "accept": [
-        "60"
+       "kind": "choice",
+       "choices": [
+        "6 tenths",
+        "6 hundredths"
        ],
-       "paper_answer": "60",
-       "answer_full": "60",
+       "answer": "6 tenths",
+       "accept": [
+        "6 tenths"
+       ],
+       "paper_answer": "6 tenths",
+       "answer_full": "6 tenths",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1/10 of 600 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1/10 of 600 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the word form of 0.6.\" Point to the picture. Read the choices: \"6 tenths\", \"6 hundredths\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word form of 0.6.\" Point to the picture. Read the choices: \"6 tenths\", \"6 hundredths\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/10 of 600 = ___",
+       "answer_line": "6 tenths 6 hundredths",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-4.png",
        "source_lesson": {
-        "id": "G5_Compare_digit_values",
-        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
+        "id": "G5_Read_write_decimals_thousandths",
+        "title": "Read and write decimals to thousandths in word form and expanded form",
+        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
         "week": "W00",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "pv"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.7": "0.6",
+        "7": "6"
+       },
        "skill": 2,
-       "step": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left"
+       "step": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-postb-5",
        "n": 5,
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.4",
+       "prompt": "Which numbers round to 8? Round to the nearest whole number. Circle all that apply.",
+       "form_prompt": "Which numbers round to 8? Round to the nearest whole number. Circle all that apply.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 7.5",
+        "b) 8.49",
+        "c) 8.5",
+        "d) 7.09"
+       ],
+       "answer": "a) 7.5 and b) 8.49",
+       "accept": [
+        "a) 7.5 and b) 8.49",
+        "a",
+        "7.5 and b) 8.49"
+       ],
+       "paper_answer": "a) 7.5 and b) 8.49",
+       "answer_full": "a) 7.5 and b) 8.49",
+       "points": 1,
+       "help": "Say: \"Which numbers round to 8? Round to the nearest whole number. Circle all that apply.\" Read the choices: \"a) 7.5\", \"b) 8.49\", \"c) 8.5\", \"d) 7.09\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which numbers round to 8? Round to the nearest whole number. Circle all that apply.\" Read the choices: \"a) 7.5\", \"b) 8.49\", \"c) 8.5\", \"d) 7.09\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 7.5 b) 8.49 c) 8.5 d) 7.09",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G5_Round_decimals",
+        "title": "Round decimals",
+        "url": "/lessons/g5-round-decimals/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-round-decimals"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.4",
+       "prompt": "Round 0.89 to the nearest tenth.",
+       "form_prompt": "Round 0.89 to the nearest tenth. 0.89 rounds to ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.9",
+       "accept": [
+        "0.9"
+       ],
+       "paper_answer": "0.9",
+       "answer_full": "0.9",
+       "points": 1,
+       "help": "Say: \"Round 0.89 to the nearest tenth.\" Read the answer line: \"0.89 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 0.89 to the nearest tenth.\" Read the answer line: \"0.89 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "0.89 rounds to ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G5_Round_decimals",
+        "title": "Round decimals",
+        "url": "/lessons/g5-round-decimals/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-round-decimals"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-postb-7",
+       "n": 7,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1626,7 +1735,7 @@
        "answer_line": "3.4 × 10² = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-5.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-7.png",
        "source_lesson": {
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
@@ -1637,12 +1746,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-postb-6",
-       "n": 6,
+       "id": "RUNG_decimals-percents_G5-rung-postb-8",
+       "n": 8,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1666,7 +1775,7 @@
        "answer_line": "68 ÷ 10¹ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-6.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-8.png",
        "source_lesson": {
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
@@ -1677,12 +1786,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 4,
        "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-postb-7",
-       "n": 7,
+       "id": "RUNG_decimals-percents_G5-rung-postb-9",
+       "n": 9,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -1706,7 +1815,7 @@
        "answer_line": "13.35 + 1.12 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-7.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-9.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -1721,12 +1830,12 @@
         "12.35": "13.35",
         "16.47": "14.47"
        },
-       "skill": 4,
+       "skill": 5,
        "step": "g5-add-and-subtract-decimals"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-postb-8",
-       "n": 8,
+       "id": "RUNG_decimals-percents_G5-rung-postb-10",
+       "n": 10,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -1750,7 +1859,7 @@
        "answer_line": "16.62 − 3.31 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-8.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-10.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -1765,94 +1874,100 @@
         "18.62": "16.62",
         "14.31": "13.31"
        },
-       "skill": 4,
+       "skill": 5,
        "step": "g5-add-and-subtract-decimals"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-postb-9",
-       "n": 9,
-       "ccss": [
-        "5.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.7",
-       "prompt": "Work out 1.4 × 0.2.",
-       "form_prompt": "Work out 1.4 × 0.2. 14 × 2 = (a) ___ 1.4 × 0.2 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "28; 0.28",
-       "accept": [
-        "28; 0.28",
-        "28, 0.28"
-       ],
-       "paper_answer": "0.28",
-       "answer_full": "28. 0.28.",
-       "points": 1,
-       "help": "Say: \"Work out 1.4 × 0.2.\" Read the answer line: \"14 × 2 = blank 1.4 × 0.2 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out 1.4 × 0.2.\" Read the answer line: \"14 × 2 = blank 1.4 × 0.2 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "14 × 2 = ___ 1.4 × 0.2 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-9.png",
-       "source_lesson": {
-        "id": "G5_Multiply_decimals_by_decimals",
-        "title": "Multiply decimals by decimals",
-        "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g5-multiply-decimals-by-decimals"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-postb-10",
-       "n": 10,
-       "ccss": [
-        "5.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.7",
-       "prompt": "Work out 1.3 × 0.2.",
-       "form_prompt": "Work out 1.3 × 0.2. 13 × 2 = (a) ___ 1.3 × 0.2 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "26; 0.26",
-       "accept": [
-        "26; 0.26",
-        "26, 0.26"
-       ],
-       "paper_answer": "0.26",
-       "answer_full": "26. 0.26.",
-       "points": 1,
-       "help": "Say: \"Work out 1.3 × 0.2.\" Read the answer line: \"13 × 2 = blank 1.3 × 0.2 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out 1.3 × 0.2.\" Read the answer line: \"13 × 2 = blank 1.3 × 0.2 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "13 × 2 = ___ 1.3 × 0.2 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-10.png",
-       "source_lesson": {
-        "id": "G5_Multiply_decimals_by_decimals",
-        "title": "Multiply decimals by decimals",
-        "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 5,
-       "step": "g5-multiply-decimals-by-decimals"
       },
       {
        "id": "RUNG_decimals-percents_G5-rung-postb-11",
        "n": 11,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Use the column method. Work out 5.09 × 7.",
+       "form_prompt": "Use the column method. Work out 5.09 × 7. 5.09 × 7 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "35.63",
+       "accept": [
+        "35.63"
+       ],
+       "paper_answer": "35.63",
+       "answer_full": "35.63",
+       "points": 1,
+       "help": "Say: \"Use the column method. Work out 5.09 × 7.\" Point to the picture. Read the answer line: \"5.09 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 5.09 × 7.\" Point to the picture. Read the answer line: \"5.09 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5.09 × 7 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-11.png",
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_integers",
+        "title": "Multiply decimals by integers",
+        "url": "/lessons/g5-multiply-decimals-by-integers/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "colmul"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.09": "5.09",
+        "6": "7",
+        "12.54": "35.63"
+       },
+       "skill": 6,
+       "step": "g5-multiply-decimals-by-integers"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-postb-12",
+       "n": 12,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Use the column method. Work out 1.99 × 8.",
+       "form_prompt": "Use the column method. Work out 1.99 × 8. 1.99 × 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15.92",
+       "accept": [
+        "15.92"
+       ],
+       "paper_answer": "15.92",
+       "answer_full": "15.92",
+       "points": 1,
+       "help": "Say: \"Use the column method. Work out 1.99 × 8.\" Point to the picture. Read the answer line: \"1.99 × 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 1.99 × 8.\" Point to the picture. Read the answer line: \"1.99 × 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1.99 × 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-12.png",
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_integers",
+        "title": "Multiply decimals by integers",
+        "url": "/lessons/g5-multiply-decimals-by-integers/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "colmul"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.09": "1.99",
+        "6": "8",
+        "12.54": "15.92"
+       },
+       "skill": 6,
+       "step": "g5-multiply-decimals-by-integers"
+      },
+      {
+       "id": "RUNG_decimals-percents_G5-rung-postb-13",
+       "n": 13,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -1876,7 +1991,7 @@
        "answer_line": "23.2 ÷ 8 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-11.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-13.png",
        "source_lesson": {
         "id": "G5_Divide_decimals_by_integers",
         "title": "Divide decimals by integers",
@@ -1891,12 +2006,12 @@
         "13.2": "23.2",
         "2.2": "2.9"
        },
-       "skill": 6,
+       "skill": 7,
        "step": "g5-divide-decimals-by-integers"
       },
       {
-       "id": "RUNG_decimals-percents_G5-rung-postb-12",
-       "n": 12,
+       "id": "RUNG_decimals-percents_G5-rung-postb-14",
+       "n": 14,
        "ccss": [
         "5.NBT.B.7"
        ],
@@ -1920,7 +2035,7 @@
        "answer_line": "24.6 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-12.png",
+       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-14.png",
        "source_lesson": {
         "id": "G5_Divide_decimals_by_integers",
         "title": "Divide decimals by integers",
@@ -1935,95 +2050,8 @@
         "25.6": "24.6",
         "3.2": "4.1"
        },
-       "skill": 6,
+       "skill": 7,
        "step": "g5-divide-decimals-by-integers"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-postb-13",
-       "n": 13,
-       "ccss": [
-        "5.NF.B.3"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.3",
-       "prompt": "Write each decimal as a fraction.",
-       "form_prompt": "Write each decimal as a fraction. 0.6 = (a) ___ / 0.06 = (b) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6/10",
-       "accept": [
-        "6/10"
-       ],
-       "paper_answer": "6/10",
-       "answer_full": "6/10. 6/100.",
-       "points": 1,
-       "help": "Say: \"Write each decimal as a fraction.\" Read the answer line: \"0.6 = blank / 0.06 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write each decimal as a fraction.\" Read the answer line: \"0.6 = blank / 0.06 = blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "0.6 = ___ / 0.06 = ___ /",
-       "scoring": "teacher",
-       "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-13.png",
-       "source_lesson": {
-        "id": "G5_Decimal_and_fraction_equivalents",
-        "title": "Decimal and fraction equivalents",
-        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.07": "0.06",
-        "0.7": "0.6",
-        "7": "6"
-       },
-       "skill": 7,
-       "step": "g5-decimal-and-fraction-equivalents"
-      },
-      {
-       "id": "RUNG_decimals-percents_G5-rung-postb-14",
-       "n": 14,
-       "ccss": [
-        "5.NF.B.3"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.3",
-       "prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.",
-       "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "53/100 = 0.53",
-       "accept": [
-        "53/100 = 0.53"
-       ],
-       "paper_answer": "53/100 = 0.53",
-       "answer_full": "53/100 = 0.53",
-       "points": 1,
-       "help": "Say: \"Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.\" Point to the picture. Read the answer line: \"blank / = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.\" Point to the picture. Read the answer line: \"blank / = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g5/img/RUNG_decimals-percents_G5-rung-postb-14.png",
-       "source_lesson": {
-        "id": "G5_Decimal_and_fraction_equivalents",
-        "title": "Decimal and fraction equivalents",
-        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "W"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "23": "53",
-        "0.23": "0.53"
-       },
-       "skill": 7,
-       "step": "g5-decimal-and-fraction-equivalents"
       }
      ]
     }
@@ -2041,26 +2069,36 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g5-place-value-within-1",
-   "title": "Place value within 1",
+   "step": "g5-place-value-integers-and-decimals",
+   "title": "Place value - integers and decimals",
    "ccss": "5.NBT.A.1, 5.NBT.A.3",
    "role": "key skill",
    "lessons": [
-    "G5_Place_value_within_1"
+    "G5_Place_value_integers_and_decimals"
    ]
   },
   {
    "skill": 2,
-   "step": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
-   "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-   "ccss": "5.NBT.A.1",
+   "step": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+   "title": "Read and write decimals to thousandths in word form and expanded form",
+   "ccss": "5.NBT.A.3.A",
    "role": "key skill",
    "lessons": [
-    "G5_Compare_digit_values"
+    "G5_Read_write_decimals_thousandths"
    ]
   },
   {
    "skill": 3,
+   "step": "g5-round-decimals",
+   "title": "Round decimals",
+   "ccss": "5.NBT.A.4",
+   "role": "key skill",
+   "lessons": [
+    "G5_Round_decimals"
+   ]
+  },
+  {
+   "skill": 4,
    "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
    "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
    "ccss": "5.NBT.A.2",
@@ -2070,7 +2108,7 @@
    ]
   },
   {
-   "skill": 4,
+   "skill": 5,
    "step": "g5-add-and-subtract-decimals",
    "title": "Add and subtract decimals",
    "ccss": "5.NBT.B.7",
@@ -2080,33 +2118,23 @@
    ]
   },
   {
-   "skill": 5,
-   "step": "g5-multiply-decimals-by-decimals",
-   "title": "Multiply decimals by decimals",
+   "skill": 6,
+   "step": "g5-multiply-decimals-by-integers",
+   "title": "Multiply decimals by integers",
    "ccss": "5.NBT.B.7",
    "role": "key skill",
    "lessons": [
-    "G5_Multiply_decimals_by_decimals"
+    "G5_Multiply_decimals_by_integers"
    ]
   },
   {
-   "skill": 6,
+   "skill": 7,
    "step": "g5-divide-decimals-by-integers",
    "title": "Divide decimals by integers",
    "ccss": "5.NBT.B.7",
    "role": "key skill",
    "lessons": [
     "G5_Divide_decimals_by_integers"
-   ]
-  },
-  {
-   "skill": 7,
-   "step": "g5-decimal-and-fraction-equivalents",
-   "title": "Decimal and fraction equivalents",
-   "ccss": "5.NF.B.3, 4.NF.C.6",
-   "role": "key skill",
-   "lessons": [
-    "G5_Decimal_and_fraction_equivalents"
    ]
   }
  ],

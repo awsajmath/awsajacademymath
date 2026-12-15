@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W21",
+   "test_week": "W14",
    "lessons": [
     {
      "id": "K_Sort_count_find_total",
      "title": "Sort into categories, count each group and find the total",
-     "week": "W21",
+     "week": "W14",
      "codes": [
       "K.MD.B.3",
       "K.CC.B.5"
@@ -42,7 +42,7 @@
     {
      "id": "K_Compare_lengths_and_heights",
      "title": "Compare lengths and heights",
-     "week": "W21",
+     "week": "W14",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2",
@@ -121,7 +121,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "MT"
        },
@@ -164,7 +164,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "HT"
        },
@@ -206,7 +206,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -248,7 +248,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "lens"
        },
@@ -256,8 +256,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 1,
-     "paper_numbers": "Part 1: 1 to 1; Part 2 (these items): 2 to 5"
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 6"
     },
     "post": {
      "name": "Post-assessment",
@@ -298,7 +298,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "MT"
        },
@@ -340,7 +340,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "HT"
        },
@@ -387,7 +387,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W21",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "tall"
        },
@@ -430,7 +430,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W21",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "tall"
        },
@@ -444,12 +444,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W22",
+   "test_week": "W15",
    "lessons": [
     {
      "id": "K_Sort_count_find_total",
      "title": "Sort into categories, count each group and find the total",
-     "week": "W21",
+     "week": "W14",
      "codes": [
       "K.MD.B.3",
       "K.CC.B.5"
@@ -459,7 +459,7 @@
     {
      "id": "K_Compare_lengths_and_heights",
      "title": "Compare lengths and heights",
-     "week": "W22",
+     "week": "W15",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2",
@@ -538,7 +538,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "MT"
        },
@@ -581,7 +581,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "HT"
        },
@@ -623,7 +623,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W22",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -665,7 +665,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W22",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "lens"
        },
@@ -673,8 +673,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 1,
-     "paper_numbers": "Part 1: 1 to 1; Part 2 (these items): 2 to 5"
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 6"
     },
     "post": {
      "name": "Post-assessment",
@@ -715,7 +715,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "MT"
        },
@@ -757,7 +757,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "HT"
        },
@@ -804,7 +804,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W22",
+        "week": "W15",
         "problem": "You Do 1",
         "helper": "tall"
        },
@@ -847,7 +847,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W22",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": "tall"
        },
@@ -861,12 +861,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W22",
+   "test_week": "W15",
    "lessons": [
     {
      "id": "K_Sort_count_find_total",
      "title": "Sort into categories, count each group and find the total",
-     "week": "W21",
+     "week": "W14",
      "codes": [
       "K.MD.B.3",
       "K.CC.B.5"
@@ -876,7 +876,7 @@
     {
      "id": "K_Compare_lengths_and_heights",
      "title": "Compare lengths and heights",
-     "week": "W22",
+     "week": "W15",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2",
@@ -955,7 +955,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "MT"
        },
@@ -998,7 +998,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "HT"
        },
@@ -1040,7 +1040,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W22",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -1082,7 +1082,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W22",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "lens"
        },
@@ -1090,8 +1090,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 1,
-     "paper_numbers": "Part 1: 1 to 1; Part 2 (these items): 2 to 5"
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 6"
     },
     "post": {
      "name": "Post-assessment",
@@ -1132,7 +1132,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "MT"
        },
@@ -1174,7 +1174,7 @@
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
         "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
-        "week": "W21",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "HT"
        },
@@ -1221,7 +1221,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W22",
+        "week": "W15",
         "problem": "You Do 1",
         "helper": "tall"
        },
@@ -1264,7 +1264,7 @@
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
-        "week": "W22",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": "tall"
        },
@@ -1289,6 +1289,23 @@
   "skills": [
    {
     "n": 1,
+    "key_lesson": "K_Sort_count_find_total",
+    "key_title": "Sort into categories, count each group and find the total",
+    "key_slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+    "ccss": [
+     "K.MD.B.3",
+     "K.CC.B.5"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-sort-objects-to-a-type",
+      "lesson": "PK_Sort_objects_to_a_type",
+      "title": "Sort objects to a type"
+     }
+    }
+   },
+   {
+    "n": 2,
     "key_lesson": "K_Compare_lengths_and_heights",
     "key_title": "Compare lengths and heights",
     "key_slug": "k-compare-lengths-and-heights",
@@ -1313,13 +1330,13 @@
      "level": "WARN",
      "where": "K.MD.1 Part 1 1",
      "rule": "numbers",
-     "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
+     "msg": "no number to change: Exit ticket 1 of PK_Sort_objects_to_a_type as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "K.MD.1 Part 1",
-     "rule": "thin",
-     "msg": "1 key skill(s) with a rung below the unit's grade"
+     "where": "K.MD.1 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
     }
    ]
   },
@@ -1327,6 +1344,47 @@
    {
     "id": "K_MD_1-part1-PK-1",
     "n": 1,
+    "ccss": [
+     "K.MD.B.3"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.B.3",
+    "prompt": "Circle the cars.",
+    "form_prompt": "Circle the cars. How many do you circle? Type the number.",
+    "form": "rephrased",
+    "kind": "number",
+    "choices": [],
+    "answer": "3",
+    "accept": [
+     "3"
+    ],
+    "paper_answer": "the 3 cars",
+    "answer_full": "the 3 cars. Then: “These are cars. These are not cars.”",
+    "points": 1,
+    "help": "Say: \"Circle the cars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Circle the cars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-length-and-height/img/K_MD_1-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Sort_objects_to_a_type",
+     "title": "Sort objects to a type",
+     "url": "/lessons/pk-sort-objects-to-a-type/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "mixed"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-sort-objects-to-a-type"
+   },
+   {
+    "id": "K_MD_1-part1-PK-2",
+    "n": 2,
     "ccss": [
      "K.MD.A.2"
     ],
@@ -1350,7 +1408,7 @@
     "answer_line": null,
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/k-length-and-height/img/K_MD_1-part1-PK-1.png",
+    "image": "/lessons/tests/k-length-and-height/img/K_MD_1-part1-PK-2.png",
     "source_lesson": {
      "id": "PK_Compare_height",
      "title": "Compare height",
@@ -1362,7 +1420,7 @@
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "PK",
-    "skill": 1,
+    "skill": 2,
     "rung": "pk-compare-height"
    }
   ]

@@ -136,7 +136,7 @@
       "level": "WARN",
       "where": "PK.G.1 Standard pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Create_simple_patterns as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Create_simple_patterns as the lesson has it"
      },
      {
       "level": "WARN",
@@ -166,7 +166,7 @@
       "level": "WARN",
       "where": "PK.G.1 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Explore_simple_patterns as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Explore_simple_patterns as the lesson has it"
      },
      {
       "level": "WARN",
@@ -190,7 +190,7 @@
       "level": "WARN",
       "where": "PK.G.1 Standard post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Create_simple_patterns as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Create_simple_patterns as the lesson has it"
      }
     ]
    },
@@ -401,8 +401,8 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Color a pattern. Use these 2 colors.",
-       "form_prompt": "Color a pattern. Use these 2 colors. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Color a pattern. Use 2 colors.",
+       "form_prompt": "Color a pattern. Use 2 colors. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -410,11 +410,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any AB pattern: red, yellow, red, yellow ... “I have used red and yellow to make my pattern.”",
-       "answer_full": "any AB pattern: red, yellow, red, yellow ... “I have used red and yellow to make my pattern.”",
+       "paper_answer": "any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue",
+       "answer_full": "any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue",
        "points": 1,
-       "help": "Say: \"Color a pattern. Use these 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color a pattern. Use these 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Color a pattern. Use 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color a pattern. Use 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -425,8 +425,8 @@
         "title": "Create simple patterns",
         "url": "/lessons/pk-create-simple-patterns/",
         "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": "stack"
+        "problem": "You Do 1",
+        "helper": "train"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -562,8 +562,8 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the spotted T-shirt.",
-       "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Match the same patterns. Draw a line.",
+       "form_prompt": "Match the same patterns. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -571,11 +571,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the spotted T-shirt",
-       "answer_full": "the spotted T-shirt (middle)",
+       "paper_answer": "striped to striped, spotted to spotted, star to star",
+       "answer_full": "striped to striped, spotted to spotted, star to star",
        "points": 1,
-       "help": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -586,8 +586,8 @@
         "title": "Explore simple patterns",
         "url": "/lessons/pk-explore-simple-patterns/",
         "week": "W03",
-        "problem": "You Do 1",
-        "helper": "_w"
+        "problem": "You Do 2",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -638,20 +638,20 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Color a pattern. Use 2 colors.",
-       "form_prompt": "Color a pattern. Use 2 colors. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Circle the mistake.",
+       "form_prompt": "Circle the mistake. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "second",
        "accept": [
-        "1"
+        "second"
        ],
-       "paper_answer": "any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue",
-       "answer_full": "any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue",
+       "paper_answer": "the second banana in a row",
+       "answer_full": "the second banana in a row (the 5th picture)",
        "points": 1,
-       "help": "Say: \"Color a pattern. Use 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color a pattern. Use 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the mistake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the mistake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -662,8 +662,8 @@
         "title": "Create simple patterns",
         "url": "/lessons/pk-create-simple-patterns/",
         "week": "W04",
-        "problem": "You Do 1",
-        "helper": "train"
+        "problem": "You Do 2",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -798,7 +798,7 @@
       "level": "WARN",
       "where": "PK.G.1 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Explore_simple_patterns as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Explore_simple_patterns as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1220,8 +1220,8 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the spotted T-shirt.",
-       "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Match the same patterns. Draw a line.",
+       "form_prompt": "Match the same patterns. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1229,11 +1229,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the spotted T-shirt",
-       "answer_full": "the spotted T-shirt (middle)",
+       "paper_answer": "striped to striped, spotted to spotted, star to star",
+       "answer_full": "striped to striped, spotted to spotted, star to star",
        "points": 1,
-       "help": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1244,8 +1244,8 @@
         "title": "Explore simple patterns",
         "url": "/lessons/pk-explore-simple-patterns/",
         "week": "W04",
-        "problem": "You Do 1",
-        "helper": "_w"
+        "problem": "You Do 2",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1325,7 +1325,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 20,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
@@ -1350,12 +1350,6 @@
       "where": "PK.G.1 Essential pre 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of PK_Explore_simple_patterns as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "PK.G.1 Essential pre 4",
-      "rule": "ccss",
-      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
@@ -1410,12 +1404,6 @@
       "where": "PK.G.1 Essential post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of PK_Explore_simple_patterns as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "PK.G.1 Essential post 4",
-      "rule": "ccss",
-      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
@@ -1575,10 +1563,10 @@
        "id": "PK_G_1-essential-pre-4",
        "n": 4,
        "ccss": [
-        "K.MD.A.2"
+        "K.MD.B.3"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.2",
+       "ccss_label": "K.MD.B.3",
        "prompt": "Circle the spotted T-shirt.",
        "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1692,7 +1680,7 @@
      "name": "Post-assessment",
      "paper": "pk-compare-size-mass-capacity-patterns/essential-post.pdf",
      "key": "pk-compare-size-mass-capacity-patterns/essential-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -1813,10 +1801,10 @@
        "id": "PK_G_1-essential-post-4",
        "n": 4,
        "ccss": [
-        "K.MD.A.2"
+        "K.MD.B.3"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.2",
+       "ccss_label": "K.MD.B.3",
        "prompt": "Circle the check pattern.",
        "form_prompt": "Circle the check pattern. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",

@@ -8,7 +8,7 @@
  "K.CC.1 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "K.CC.1 priority-pre": {
@@ -20,7 +20,7 @@
  "K.CC.1 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "K.CC.1 essential-pre": {
@@ -36,7 +36,7 @@
   "findings": []
  },
  "K.CC.2 standard-pre": {
-  "pages": 5,
+  "pages": 6,
   "fail": 0,
   "warn": 9,
   "findings": []
@@ -44,11 +44,11 @@
  "K.CC.2 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "K.CC.2 priority-pre": {
-  "pages": 5,
+  "pages": 6,
   "fail": 0,
   "warn": 9,
   "findings": []
@@ -56,13 +56,13 @@
  "K.CC.2 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "K.CC.2 essential-pre": {
-  "pages": 4,
+  "pages": 6,
   "fail": 0,
-  "warn": 8,
+  "warn": 11,
   "findings": []
  },
  "K.CC.2 essential-post": {
@@ -74,11 +74,11 @@
  "K.OA.3 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 5,
+  "warn": 4,
   "findings": []
  },
  "K.OA.3 standard-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
   "warn": 2,
   "findings": []
@@ -86,11 +86,11 @@
  "K.OA.3 priority-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 5,
+  "warn": 4,
   "findings": []
  },
  "K.OA.3 priority-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
   "warn": 2,
   "findings": []
@@ -102,21 +102,21 @@
   "findings": []
  },
  "K.OA.3 essential-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "K.OA.1 standard-pre": {
   "pages": 6,
   "fail": 0,
-  "warn": 5,
+  "warn": 4,
   "findings": []
  },
  "K.OA.1 standard-post": {
   "pages": 4,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "K.OA.1 priority-pre": {
@@ -126,27 +126,27 @@
   "findings": []
  },
  "K.OA.1 priority-post": {
-  "pages": 4,
-  "fail": 0,
-  "warn": 2,
-  "findings": []
- },
- "K.OA.1 essential-pre": {
-  "pages": 6,
-  "fail": 0,
-  "warn": 6,
-  "findings": []
- },
- "K.OA.1 essential-post": {
   "pages": 3,
   "fail": 0,
   "warn": 0,
   "findings": []
  },
+ "K.OA.1 essential-pre": {
+  "pages": 6,
+  "fail": 0,
+  "warn": 4,
+  "findings": []
+ },
+ "K.OA.1 essential-post": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
  "K.OA.2 standard-pre": {
   "pages": 4,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "K.OA.2 standard-post": {
@@ -158,25 +158,25 @@
  "K.OA.2 priority-pre": {
   "pages": 4,
   "fail": 0,
-  "warn": 2,
+  "warn": 4,
   "findings": []
  },
  "K.OA.2 priority-post": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 0,
+  "warn": 1,
   "findings": []
  },
  "K.OA.2 essential-pre": {
   "pages": 4,
   "fail": 0,
-  "warn": 2,
+  "warn": 4,
   "findings": []
  },
  "K.OA.2 essential-post": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 0,
+  "warn": 1,
   "findings": []
  },
  "K.NBT.1 standard-pre": {
@@ -188,7 +188,7 @@
  "K.NBT.1 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "K.NBT.1 priority-pre": {
@@ -200,13 +200,13 @@
  "K.NBT.1 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "K.NBT.1 essential-pre": {
   "pages": 5,
   "fail": 0,
-  "warn": 6,
+  "warn": 7,
   "findings": []
  },
  "K.NBT.1 essential-post": {
@@ -242,19 +242,19 @@
  "K.NBT.2 essential-pre": {
   "pages": 4,
   "fail": 0,
-  "warn": 5,
+  "warn": 6,
   "findings": []
  },
  "K.NBT.2 essential-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 3,
+  "warn": 2,
   "findings": []
  },
  "K.MD.1 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "K.MD.1 standard-post": {
@@ -266,7 +266,7 @@
  "K.MD.1 priority-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "K.MD.1 priority-post": {
@@ -278,7 +278,7 @@
  "K.MD.1 essential-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "K.MD.1 essential-post": {
@@ -290,43 +290,43 @@
  "K.MD.2 standard-pre": {
   "pages": 5,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "K.MD.2 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 0,
   "findings": []
  },
  "K.MD.2 priority-pre": {
   "pages": 4,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "K.MD.2 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "K.MD.2 essential-pre": {
   "pages": 4,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "K.MD.2 essential-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "K.G.3 standard-pre": {
-  "pages": 3,
+  "pages": 5,
   "fail": 0,
-  "warn": 4,
+  "warn": 5,
   "findings": []
  },
  "K.G.3 standard-post": {
@@ -336,9 +336,9 @@
   "findings": []
  },
  "K.G.3 priority-pre": {
-  "pages": 3,
+  "pages": 5,
   "fail": 0,
-  "warn": 4,
+  "warn": 5,
   "findings": []
  },
  "K.G.3 priority-post": {
@@ -350,7 +350,7 @@
  "K.G.3 essential-pre": {
   "pages": 5,
   "fail": 0,
-  "warn": 4,
+  "warn": 5,
   "findings": []
  },
  "K.G.3 essential-post": {
@@ -362,25 +362,25 @@
  "K.G.1 standard-pre": {
   "pages": 5,
   "fail": 0,
-  "warn": 5,
+  "warn": 6,
   "findings": []
  },
  "K.G.1 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 0,
+  "warn": 2,
   "findings": []
  },
  "K.G.1 priority-pre": {
   "pages": 5,
   "fail": 0,
-  "warn": 5,
+  "warn": 6,
   "findings": []
  },
  "K.G.1 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 0,
+  "warn": 2,
   "findings": []
  },
  "K.G.1 essential-pre": {
@@ -392,7 +392,7 @@
  "K.G.1 essential-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  }
 }

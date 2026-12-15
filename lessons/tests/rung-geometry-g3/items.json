@@ -58,7 +58,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 19,
     "findings": [
      {
       "level": "WARN",
@@ -70,19 +70,19 @@
       "level": "WARN",
       "where": "RUNG.geometry.G3 Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Polygons as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G3 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Triangles as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_Triangles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G3 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Triangles as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_Triangles as the lesson has it"
      },
      {
       "level": "WARN",
@@ -100,25 +100,31 @@
       "level": "WARN",
       "where": "RUNG.geometry.G3 Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Polygons as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G3 Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Polygons as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G3 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Triangles as the lesson has it"
+      "msg": "no number to change: You Do 6 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G3 Step post 4",
+      "rule": "ccss",
+      "msg": "K.G.A.2 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G3 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Triangles as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Triangles as the lesson has it"
      },
      {
       "level": "WARN",
@@ -136,25 +142,25 @@
       "level": "WARN",
       "where": "RUNG.geometry.G3 Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Polygons as the lesson has it"
+      "msg": "no number to change: You Do 5 of G3_Polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G3 Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Polygons as the lesson has it"
+      "msg": "no number to change: You Do 6 of G3_Polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G3 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Triangles as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_Triangles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G3 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Triangles as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_Triangles as the lesson has it"
      },
      {
       "level": "WARN",
@@ -175,7 +181,7 @@
      "name": "Before",
      "paper": "rung-geometry-g3/rung-pre.pdf",
      "key": "rung-geometry-g3/rung-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 6,
      "items": [
       {
@@ -227,22 +233,22 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
-       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
+       "prompt": "Count the sides. Write the name.",
+       "form_prompt": "Count the sides. Write the name. It is a ___ .",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "pentagon",
        "accept": [
-        "25"
+        "pentagon"
        ],
-       "paper_answer": "25",
-       "answer_full": "25",
+       "paper_answer": "pentagon",
+       "answer_full": "pentagon",
        "points": 1,
-       "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ cm",
+       "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-pre-2.png",
@@ -251,7 +257,7 @@
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
         "week": "W00",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 1",
         "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
@@ -267,34 +273,33 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Circle all the triangles.",
-       "form_prompt": "Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form_prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A; C; E",
+       "answer": "False",
        "accept": [
-        "A; C; E",
-        "A, C, E",
-        "a; c; e"
+        "False",
+        "false"
        ],
-       "paper_answer": "A, C, E",
-       "answer_full": "A, C, E",
+       "paper_answer": "False",
+       "answer_full": "False. Sides must be straight.",
        "points": 1,
-       "help": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "True False",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "row"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -309,22 +314,23 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Name the triangle.",
-       "form_prompt": "Name the triangle. It is ___",
+       "prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "form_prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "equilateral",
+       "answer": "False",
        "accept": [
-        "equilateral"
+        "False",
+        "false"
        ],
-       "paper_answer": "equilateral",
-       "answer_full": "equilateral",
+       "paper_answer": "False",
+       "answer_full": "False. One side is curved. Triangle sides are straight.",
        "points": 1,
-       "help": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? This shape has 3 sides, so it is a triangle. Explain why.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? This shape has 3 sides, so it is a triangle. Explain why.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "It is ___",
+       "answer_line": "True False because",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-pre-4.png",
@@ -333,8 +339,8 @@
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "tri"
+        "problem": "You Do 4",
+        "helper": "curvy"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -438,46 +444,6 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Count the sides. Write the name.",
-       "form_prompt": "Count the sides. Write the name. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "pentagon",
-       "accept": [
-        "pentagon"
-       ],
-       "paper_answer": "pentagon",
-       "answer_full": "pentagon",
-       "points": 1,
-       "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-post-1.png",
-       "source_lesson": {
-        "id": "G3_Polygons",
-        "title": "Polygons",
-        "url": "/lessons/g3-polygons/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "pshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-polygons"
-      },
-      {
-       "id": "RUNG_geometry_G3-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "3.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.G.A.1",
        "prompt": "Is this shape a polygon? Circle.",
        "form_prompt": "Is this shape a polygon? Circle.",
        "form": "as on paper",
@@ -497,13 +463,53 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-post-2.png",
+       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
         "week": "W00",
         "problem": "You Do 2",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-polygons"
+      },
+      {
+       "id": "RUNG_geometry_G3-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Count the sides. Write the name.",
+       "form_prompt": "Count the sides. Write the name. It is a ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "hexagon",
+       "answer_full": "hexagon (6 straight sides)",
+       "points": 1,
+       "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-post-2.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W00",
+        "problem": "You Do 3",
         "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
@@ -519,38 +525,33 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
-       "form_prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
+       "prompt": "Explain why this is not a triangle.",
+       "form_prompt": "Explain why this is not a triangle.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) equilateral",
-        "b) isosceles",
-        "c) scalene"
-       ],
-       "answer": "c) scalene",
+       "kind": "text",
+       "choices": [],
+       "answer": "It is not closed",
        "accept": [
-        "c) scalene",
-        "c",
-        "scalene"
+        "It is not closed",
+        "it is not closed"
        ],
-       "paper_answer": "c) scalene",
-       "answer_full": "c) scalene",
+       "paper_answer": "It is not closed",
+       "answer_full": "It is not closed.",
        "points": 1,
-       "help": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Explain why this is not a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Explain why this is not a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) equilateral b) isosceles c) scalene",
+       "answer_line": "It is not a triangle because",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 6",
+        "helper": "opened"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -561,37 +562,38 @@
        "id": "RUNG_geometry_G3-rung-post-4",
        "n": 4,
        "ccss": [
-        "3.G.A.1"
+        "K.G.A.2"
        ],
-       "review": false,
-       "ccss_label": "3.G.A.1",
-       "prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
-       "form_prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
-       "form": "as on paper",
+       "review": true,
+       "ccss_label": "Review · K.G.A.2",
+       "prompt": "Circle all the triangles.",
+       "form_prompt": "Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "False",
+       "answer": "A; C; E",
        "accept": [
-        "False",
-        "false"
+        "A; C; E",
+        "A, C, E",
+        "a; c; e"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. Sides must be straight.",
+       "paper_answer": "A, C, E",
+       "answer_full": "A, C, E",
        "points": 1,
-       "help": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -695,46 +697,6 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Count the sides. Write the name.",
-       "form_prompt": "Count the sides. Write the name. It is a ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "hexagon",
-       "answer_full": "hexagon (6 straight sides)",
-       "points": 1,
-       "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-postb-1.png",
-       "source_lesson": {
-        "id": "G3_Polygons",
-        "title": "Polygons",
-        "url": "/lessons/g3-polygons/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "pshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-polygons"
-      },
-      {
-       "id": "RUNG_geometry_G3-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "3.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.G.A.1",
        "prompt": "Is this rectangle regular? Circle.",
        "form_prompt": "Is this rectangle regular? Circle.",
        "form": "as on paper",
@@ -753,7 +715,7 @@
        "answer_line": "regular irregular",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-postb-2.png",
+       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-postb-1.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -768,6 +730,46 @@
        "step": "g3-polygons"
       },
       {
+       "id": "RUNG_geometry_G3-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Draw 2 different quadrilaterals.",
+       "form_prompt": "Draw 2 different quadrilaterals. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Any 2 closed shapes with 4 straight sides that are different",
+       "answer_full": "Any 2 closed shapes with 4 straight sides that are different (for example a square and a kite).",
+       "points": 1,
+       "help": "Say: \"Draw 2 different quadrilaterals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw 2 different quadrilaterals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-postb-2.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-polygons"
+      },
+      {
        "id": "RUNG_geometry_G3-rung-postb-3",
        "n": 3,
        "ccss": [
@@ -775,33 +777,33 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Circle all the isosceles triangles.",
-       "form_prompt": "Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form_prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A and C",
+       "answer": "False",
        "accept": [
-        "A and C",
-        "a and c"
+        "False",
+        "false"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C (B and D have no equal sides)",
+       "paper_answer": "False",
+       "answer_full": "False. Sides must be straight.",
        "points": 1,
-       "help": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "True False",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-postb-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "row"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -816,38 +818,33 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?",
-       "form_prompt": "A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?",
+       "prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "form_prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) equilateral",
-        "b) isosceles",
-        "c) scalene"
-       ],
-       "answer": "b) isosceles",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
        "accept": [
-        "b) isosceles",
-        "b",
-        "isosceles"
+        "False",
+        "false"
        ],
-       "paper_answer": "b) isosceles",
-       "answer_full": "b) isosceles",
+       "paper_answer": "False",
+       "answer_full": "False. One side is curved. Triangle sides are straight.",
        "points": 1,
-       "help": "Say: \"A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? This shape has 3 sides, so it is a triangle. Explain why.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? This shape has 3 sides, so it is a triangle. Explain why.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) equilateral b) isosceles c) scalene",
+       "answer_line": "True False because",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-postb-4.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
         "url": "/lessons/g3-triangles/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "curvy"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},

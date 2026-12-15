@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Operations and algebra pathway · review day",
      "paper": "quiz-path-operations-algebra-g2/w01.pdf",
      "key": "quiz-path-operations-algebra-g2/w01-key.pdf",
@@ -89,7 +91,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 4
      },
      "items": [
       {

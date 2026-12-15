@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Measurement pathway · review day",
      "paper": "quiz-path-measurement-g1/w01.pdf",
      "key": "quiz-path-measurement-g1/w01-key.pdf",
@@ -54,7 +56,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -70,19 +72,37 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-measurement-g1 W01 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-measurement-g1 W01 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
+        "where": "quiz-path-measurement-g1 W01 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-measurement-g1 W01 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g1 W01 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -197,52 +217,7 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.MD.A.1"
-       ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 52 m ___ 25 m",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": ">",
-       "accept": [
-        ">"
-       ],
-       "paper_answer": ">",
-       "answer_full": ">",
-       "points": 1,
-       "help": "Write <, > or =.",
-       "read_aloud": "Write <, > or =.",
-       "model_boxes": false,
-       "answer_line": "52 m ___ 25 m",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
-        "slug": "g1-compare-lengths-and-heights",
-        "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-g1-w01-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.MD.A.1"
+        "1.NBT.B.3"
        ],
        "prompt": "Circle all the lengths longer than 10 cm.",
        "form_prompt": "Circle all the lengths longer than 10 cm.",
@@ -287,6 +262,54 @@
        }
       },
       {
+       "id": "quiz-path-measurement-g1-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Circle the word.",
+       "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "shorter",
+       "answer_full": "shorter",
+       "points": 1,
+       "help": "Circle the word.",
+       "read_aloud": "Circle the word.",
+       "model_boxes": false,
+       "answer_line": "A is longer shorter than B.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g1/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "slug": "g1-compare-lengths-and-heights",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "strips"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-path-measurement-g1-w01-5",
        "n": 5,
        "section": "week",
@@ -294,27 +317,24 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "prompt": "Circle the tallest tower.",
-       "form_prompt": "Circle the tallest tower.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C"
-       ],
-       "answer": "B",
+       "prompt": "Order the lines from longest to shortest. Write the letters.",
+       "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "B; A; C",
        "accept": [
-        "B",
-        "b"
+        "B; A; C",
+        "B, A, C",
+        "b; a; c"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "B, A, C",
+       "answer_full": "B, A, C",
        "points": 1,
-       "help": "Circle the tallest tower. Is it A, B or C?",
-       "read_aloud": "Circle the tallest tower. Is it A, B or C?",
+       "help": "Order the lines from longest to shortest. Write the letters. What numbers are missing in the number sentence?",
+       "read_aloud": "Order the lines from longest to shortest. Write the letters. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "A B C",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -328,11 +348,11 @@
         "url": "/lessons/g1-order-lengths-and-heights/",
         "slug": "g1-order-lengths-and-heights",
         "week": "Week 1",
-        "problem": "You Do 2",
-        "helper": "towers"
+        "problem": "Exit ticket 1",
+        "helper": "lines_abc"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -347,22 +367,22 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "prompt": "Order the bars from longest to shortest. Write the letters.",
-       "form_prompt": "Order the bars from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Order the lines from shortest to longest. Write the letters.",
+       "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "C; A; B",
+       "answer": "A; C; B",
        "accept": [
-        "C; A; B",
-        "C, A, B",
-        "c; a; b"
+        "A; C; B",
+        "A, C, B",
+        "a; c; b"
        ],
-       "paper_answer": "C, A, B",
-       "answer_full": "C, A, B",
+       "paper_answer": "A, C, B",
+       "answer_full": "A, C, B",
        "points": 1,
-       "help": "Order the bars from longest to shortest. Write the letters. What numbers are missing in the number sentence?",
-       "read_aloud": "Order the bars from longest to shortest. Write the letters. What numbers are missing in the number sentence?",
+       "help": "Order the lines from shortest to longest. Write the letters. What numbers are missing in the number sentence?",
+       "read_aloud": "Order the lines from shortest to longest. Write the letters. What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -378,11 +398,11 @@
         "url": "/lessons/g1-order-lengths-and-heights/",
         "slug": "g1-order-lengths-and-heights",
         "week": "Week 1",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "lines_abc"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -394,6 +414,8 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Measurement pathway · review day",
      "paper": "quiz-path-measurement-g1/w02.pdf",
      "key": "quiz-path-measurement-g1/w02-key.pdf",
@@ -460,7 +482,7 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.MD.A.2"
+        "1.MD.A.2"
        ],
        "prompt": "The apple balances 5 cubes. The melon balances 6 cubes. Circle the heavier.",
        "form_prompt": "The apple balances 5 cubes. The melon balances 6 cubes. Circle the heavier.",
@@ -495,7 +517,7 @@
         "helper": "Constant"
        },
        "how": "numbers changed",
-       "reuse": "same lesson problem as another assessment, new numbers",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
         "3": "5",
         "5": "6"
@@ -511,7 +533,7 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.MD.A.2"
+        "1.MD.A.2"
        ],
        "prompt": "The apple balances 2 cubes. The melon balances 6 cubes. Circle the heavier.",
        "form_prompt": "The apple balances 2 cubes. The melon balances 6 cubes. Circle the heavier.",
@@ -546,7 +568,7 @@
         "helper": "Constant"
        },
        "how": "numbers changed",
-       "reuse": "same lesson problem as another assessment, new numbers",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
         "3": "2",
         "5": "6"
@@ -564,26 +586,22 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "prompt": "Circle the one with the greater capacity.",
-       "form_prompt": "Circle the one with the greater capacity.",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. A ___ B",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "A",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
        "accept": [
-        "A",
-        "a"
+        "<"
        ],
-       "paper_answer": "A",
-       "answer_full": "A (the bath)",
+       "paper_answer": "A < B",
+       "answer_full": "A < B",
        "points": 1,
-       "help": "Circle the one with the greater capacity. Is it A or B?",
-       "read_aloud": "Circle the one with the greater capacity. Is it A or B?",
+       "help": "Write <, > or =.",
+       "read_aloud": "Write <, > or =.",
        "model_boxes": false,
-       "answer_line": "A B",
+       "answer_line": "A ___ B",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -597,7 +615,7 @@
         "url": "/lessons/g1-compare-volume-and-capacity/",
         "slug": "g1-compare-volume-and-capacity",
         "week": "Week 2",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 1",
         "helper": "glasses"
        },
        "how": "as in the lesson, no number to change",
@@ -616,22 +634,27 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. A ___ B",
+       "prompt": "Circle the empty glass.",
+       "form_prompt": "Circle the empty glass.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "=",
-       "accept": [
-        "="
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
        ],
-       "paper_answer": "A = B",
-       "answer_full": "A = B",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Write <, > or =.",
-       "read_aloud": "Write <, > or =.",
+       "help": "Circle the empty glass. Is it A, B or C?",
+       "read_aloud": "Circle the empty glass. Is it A, B or C?",
        "model_boxes": false,
-       "answer_line": "A ___ B",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -645,7 +668,7 @@
         "url": "/lessons/g1-compare-volume-and-capacity/",
         "slug": "g1-compare-volume-and-capacity",
         "week": "Week 2",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "glasses"
        },
        "how": "as in the lesson, no number to change",
@@ -659,55 +682,6 @@
       {
        "id": "quiz-path-measurement-g1-w02-5",
        "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "prompt": "Write the time.",
-       "form_prompt": "Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 00",
-       "accept": [
-        "2; 00",
-        "2, 00"
-       ],
-       "paper_answer": "2:00",
-       "answer_full": "2:00",
-       "points": 1,
-       "help": "Write the time.",
-       "read_aloud": "Write the time.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-g1/w02.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G1_Oclock_and_half_past",
-        "title": "O'clock and half past",
-        "url": "/lessons/g1-o-clock-and-half-past/",
-        "slug": "g1-o-clock-and-half-past",
-        "week": "Week 2",
-        "problem": "You Do 3",
-        "helper": "clk"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-g1-w02-6",
-       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -734,7 +708,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g1/w02.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
@@ -744,6 +718,60 @@
         "week": "Week 2",
         "problem": "You Do 4",
         "helper": "clock_digi"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g1-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.MD.B.3"
+       ],
+       "prompt": "Circle all the clocks that show half past.",
+       "form_prompt": "Circle all the clocks that show half past.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": "A and C",
+       "accept": [
+        "A and C",
+        "a and c"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
+       "points": 1,
+       "help": "Circle all the clocks that show half past. Is it A, B, C or D?",
+       "read_aloud": "Circle all the clocks that show half past. Is it A, B, C or D?",
+       "model_boxes": false,
+       "answer_line": "A B C D",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g1/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "slug": "g1-o-clock-and-half-past",
+        "week": "Week 2",
+        "problem": "You Do 5",
+        "helper": "clocks"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

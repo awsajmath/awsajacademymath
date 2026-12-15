@@ -1,6 +1,6 @@
 {
  "about": "CCSS domain exams (pre + post), one per grade-level domain block K-G5, all pacings. Built by lessons/_kit/render_domain_exam.py.",
- "generated": "2026-12-13",
+ "generated": "2026-12-15",
  "exams": [
   {
    "grade": "K",
@@ -27,8 +27,8 @@
    "items": 10,
    "minutes": 15,
    "pages": {
-    "pre": 3,
-    "post": 3
+    "pre": 4,
+    "post": 4
    },
    "standards_taught": [
     "K.CC.A.1",
@@ -37,7 +37,8 @@
     "K.CC.B.4",
     "K.CC.B.5",
     "K.CC.C.6",
-    "K.CC.C.7"
+    "K.CC.C.7",
+    "K.NBT.A.1"
    ],
    "standards_covered": [
     "K.CC.A.1",
@@ -46,62 +47,14 @@
     "K.CC.B.4",
     "K.CC.B.5",
     "K.CC.C.6",
-    "K.CC.C.7"
+    "K.CC.C.7",
+    "K.NBT.A.1"
    ],
    "standards_uncovered": [],
-   "lessons": 31,
+   "lessons": 32,
    "gate": {
     "fail": 0,
-    "warn": 23
-   }
-  },
-  {
-   "grade": "K",
-   "domain": "OA",
-   "name": "Operations and Algebraic Thinking",
-   "slug": "domain-k-oa",
-   "blocks": [
-    {
-     "id": "2",
-     "weeks": "W10-W18"
-    }
-   ],
-   "pre_week": "W10",
-   "post_week": "W18",
-   "files": {
-    "pre": "domain-k-oa/pre.pdf",
-    "post": "domain-k-oa/post.pdf",
-    "pre_key": "domain-k-oa/pre-key.pdf",
-    "post_key": "domain-k-oa/post-key.pdf",
-    "pre_html": "domain-k-oa/pre.html",
-    "post_html": "domain-k-oa/post.html",
-    "items": "domain-k-oa/items.json"
-   },
-   "items": 10,
-   "minutes": 15,
-   "pages": {
-    "pre": 5,
-    "post": 5
-   },
-   "standards_taught": [
-    "K.OA.A.1",
-    "K.OA.A.2",
-    "K.OA.A.3",
-    "K.OA.A.4",
-    "K.OA.A.5"
-   ],
-   "standards_covered": [
-    "K.OA.A.1",
-    "K.OA.A.2",
-    "K.OA.A.3",
-    "K.OA.A.4",
-    "K.OA.A.5"
-   ],
-   "standards_uncovered": [],
-   "lessons": 24,
-   "gate": {
-    "fail": 0,
-    "warn": 15
+    "warn": 24
    }
   },
   {
@@ -112,11 +65,11 @@
    "blocks": [
     {
      "id": "3",
-     "weeks": "W18-W21"
+     "weeks": "W11-W13"
     }
    ],
-   "pre_week": "W18",
-   "post_week": "W21",
+   "pre_week": "W11",
+   "post_week": "W13",
    "files": {
     "pre": "domain-k-nbt/pre.pdf",
     "post": "domain-k-nbt/post.pdf",
@@ -130,21 +83,19 @@
    "minutes": 12,
    "pages": {
     "pre": 3,
-    "post": 2
+    "post": 3
    },
    "standards_taught": [
-    "K.CC.A.3",
     "K.NBT.A.1"
    ],
    "standards_covered": [
-    "K.CC.A.3",
     "K.NBT.A.1"
    ],
    "standards_uncovered": [],
-   "lessons": 8,
+   "lessons": 7,
    "gate": {
     "fail": 0,
-    "warn": 15
+    "warn": 12
    }
   },
   {
@@ -155,11 +106,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W21-W25"
+     "weeks": "W13-W17"
     }
    ],
-   "pre_week": "W21",
-   "post_week": "W25",
+   "pre_week": "W13",
+   "post_week": "W17",
    "files": {
     "pre": "domain-k-md/pre.pdf",
     "post": "domain-k-md/post.pdf",
@@ -202,11 +153,11 @@
    "blocks": [
     {
      "id": "5",
-     "weeks": "W25-W30"
+     "weeks": "W17-W21"
     }
    ],
-   "pre_week": "W25",
-   "post_week": "W30",
+   "pre_week": "W17",
+   "post_week": "W21",
    "files": {
     "pre": "domain-k-g/pre.pdf",
     "post": "domain-k-g/post.pdf",
@@ -216,10 +167,10 @@
     "post_html": "domain-k-g/post.html",
     "items": "domain-k-g/items.json"
    },
-   "items": 10,
-   "minutes": 15,
+   "items": 12,
+   "minutes": 18,
    "pages": {
-    "pre": 3,
+    "pre": 4,
     "post": 3
    },
    "standards_taught": [
@@ -239,10 +190,212 @@
     "K.G.B.6"
    ],
    "standards_uncovered": [],
-   "lessons": 11,
+   "lessons": 13,
    "gate": {
     "fail": 0,
-    "warn": 23
+    "warn": 28
+   }
+  },
+  {
+   "grade": "K",
+   "domain": "OA",
+   "name": "Operations and Algebraic Thinking",
+   "slug": "domain-k-oa",
+   "blocks": [
+    {
+     "id": "2",
+     "weeks": "W21-W30"
+    }
+   ],
+   "pre_week": "W21",
+   "post_week": "W30",
+   "files": {
+    "pre": "domain-k-oa/pre.pdf",
+    "post": "domain-k-oa/post.pdf",
+    "pre_key": "domain-k-oa/pre-key.pdf",
+    "post_key": "domain-k-oa/post-key.pdf",
+    "pre_html": "domain-k-oa/pre.html",
+    "post_html": "domain-k-oa/post.html",
+    "items": "domain-k-oa/items.json"
+   },
+   "items": 10,
+   "minutes": 15,
+   "pages": {
+    "pre": 3,
+    "post": 4
+   },
+   "standards_taught": [
+    "K.OA.A.1",
+    "K.OA.A.2",
+    "K.OA.A.3",
+    "K.OA.A.4",
+    "K.OA.A.5"
+   ],
+   "standards_covered": [
+    "K.OA.A.1",
+    "K.OA.A.2",
+    "K.OA.A.3",
+    "K.OA.A.4",
+    "K.OA.A.5"
+   ],
+   "standards_uncovered": [],
+   "lessons": 24,
+   "gate": {
+    "fail": 0,
+    "warn": 15
+   }
+  },
+  {
+   "grade": "G1",
+   "domain": "NBT",
+   "name": "Number and Operations in Base Ten",
+   "slug": "domain-g1-nbt",
+   "blocks": [
+    {
+     "id": "2",
+     "weeks": "W01-W08"
+    }
+   ],
+   "pre_week": "W01",
+   "post_week": "W08",
+   "files": {
+    "pre": "domain-g1-nbt/pre.pdf",
+    "post": "domain-g1-nbt/post.pdf",
+    "pre_key": "domain-g1-nbt/pre-key.pdf",
+    "post_key": "domain-g1-nbt/post-key.pdf",
+    "pre_html": "domain-g1-nbt/pre.html",
+    "post_html": "domain-g1-nbt/post.html",
+    "items": "domain-g1-nbt/items.json"
+   },
+   "items": 12,
+   "minutes": 20,
+   "pages": {
+    "pre": 5,
+    "post": 5
+   },
+   "standards_taught": [
+    "1.G.A.1",
+    "1.NBT.A.1",
+    "1.NBT.B.2",
+    "1.NBT.B.3",
+    "1.NBT.C.4",
+    "1.NBT.C.5",
+    "1.NBT.C.6",
+    "1.OA.A.1",
+    "1.OA.C.6"
+   ],
+   "standards_covered": [
+    "1.G.A.1",
+    "1.NBT.A.1",
+    "1.NBT.B.2",
+    "1.NBT.B.3",
+    "1.NBT.C.4",
+    "1.NBT.C.5",
+    "1.NBT.C.6",
+    "1.OA.A.1",
+    "1.OA.C.6"
+   ],
+   "standards_uncovered": [],
+   "lessons": 28,
+   "gate": {
+    "fail": 0,
+    "warn": 29
+   }
+  },
+  {
+   "grade": "G1",
+   "domain": "G",
+   "name": "Geometry",
+   "slug": "domain-g1-g",
+   "blocks": [
+    {
+     "id": "3",
+     "weeks": "W09-W14"
+    }
+   ],
+   "pre_week": "W09",
+   "post_week": "W14",
+   "files": {
+    "pre": "domain-g1-g/pre.pdf",
+    "post": "domain-g1-g/post.pdf",
+    "pre_key": "domain-g1-g/pre-key.pdf",
+    "post_key": "domain-g1-g/post-key.pdf",
+    "pre_html": "domain-g1-g/pre.html",
+    "post_html": "domain-g1-g/post.html",
+    "items": "domain-g1-g/items.json"
+   },
+   "items": 10,
+   "minutes": 17,
+   "pages": {
+    "pre": 4,
+    "post": 4
+   },
+   "standards_taught": [
+    "1.G.A.1",
+    "1.G.A.2",
+    "1.G.A.3",
+    "1.MD.A.2"
+   ],
+   "standards_covered": [
+    "1.G.A.1",
+    "1.G.A.2",
+    "1.G.A.3",
+    "1.MD.A.2",
+    "1.OA.C.6"
+   ],
+   "standards_uncovered": [],
+   "lessons": 21,
+   "gate": {
+    "fail": 0,
+    "warn": 38
+   }
+  },
+  {
+   "grade": "G1",
+   "domain": "MD",
+   "name": "Measurement and Data",
+   "slug": "domain-g1-md",
+   "blocks": [
+    {
+     "id": "4",
+     "weeks": "W15-W18"
+    }
+   ],
+   "pre_week": "W15",
+   "post_week": "W18",
+   "files": {
+    "pre": "domain-g1-md/pre.pdf",
+    "post": "domain-g1-md/post.pdf",
+    "pre_key": "domain-g1-md/pre-key.pdf",
+    "post_key": "domain-g1-md/post-key.pdf",
+    "pre_html": "domain-g1-md/pre.html",
+    "post_html": "domain-g1-md/post.html",
+    "items": "domain-g1-md/items.json"
+   },
+   "items": 10,
+   "minutes": 17,
+   "pages": {
+    "pre": 4,
+    "post": 4
+   },
+   "standards_taught": [
+    "1.MD.A.1",
+    "1.MD.A.2",
+    "1.MD.B.3",
+    "1.MD.C.4"
+   ],
+   "standards_covered": [
+    "1.MD.A.1",
+    "1.MD.A.2",
+    "1.MD.B.3",
+    "1.MD.C.4",
+    "1.NBT.B.3"
+   ],
+   "standards_uncovered": [],
+   "lessons": 12,
+   "gate": {
+    "fail": 0,
+    "warn": 19
    }
   },
   {
@@ -253,11 +406,11 @@
    "blocks": [
     {
      "id": "1",
-     "weeks": "W01-W04"
+     "weeks": "W19-W25"
     }
    ],
-   "pre_week": "W01",
-   "post_week": "W04",
+   "pre_week": "W19",
+   "post_week": "W25",
    "files": {
     "pre": "domain-g1-oa/pre.pdf",
     "post": "domain-g1-oa/post.pdf",
@@ -274,6 +427,7 @@
     "post": 4
    },
    "standards_taught": [
+    "1.MD.C.4",
     "1.OA.A.1",
     "1.OA.A.2",
     "1.OA.B.3",
@@ -284,6 +438,8 @@
     "1.OA.D.8"
    ],
    "standards_covered": [
+    "1.MD.C.4",
+    "1.NBT.C.4",
     "1.OA.A.1",
     "1.OA.A.2",
     "1.OA.B.3",
@@ -294,157 +450,10 @@
     "1.OA.D.8"
    ],
    "standards_uncovered": [],
-   "lessons": 12,
+   "lessons": 14,
    "gate": {
     "fail": 0,
-    "warn": 17
-   }
-  },
-  {
-   "grade": "G1",
-   "domain": "NBT",
-   "name": "Number and Operations in Base Ten",
-   "slug": "domain-g1-nbt",
-   "blocks": [
-    {
-     "id": "2",
-     "weeks": "W04-W12"
-    }
-   ],
-   "pre_week": "W04",
-   "post_week": "W12",
-   "files": {
-    "pre": "domain-g1-nbt/pre.pdf",
-    "post": "domain-g1-nbt/post.pdf",
-    "pre_key": "domain-g1-nbt/pre-key.pdf",
-    "post_key": "domain-g1-nbt/post-key.pdf",
-    "pre_html": "domain-g1-nbt/pre.html",
-    "post_html": "domain-g1-nbt/post.html",
-    "items": "domain-g1-nbt/items.json"
-   },
-   "items": 12,
-   "minutes": 20,
-   "pages": {
-    "pre": 4,
-    "post": 5
-   },
-   "standards_taught": [
-    "1.NBT.A.1",
-    "1.NBT.B.2",
-    "1.NBT.B.3",
-    "1.NBT.C.4",
-    "1.NBT.C.5",
-    "1.NBT.C.6",
-    "1.OA.A.1",
-    "1.OA.C.6"
-   ],
-   "standards_covered": [
-    "1.NBT.A.1",
-    "1.NBT.B.2",
-    "1.NBT.B.3",
-    "1.NBT.C.4",
-    "1.NBT.C.5",
-    "1.NBT.C.6",
-    "1.OA.A.1",
-    "1.OA.C.6"
-   ],
-   "standards_uncovered": [],
-   "lessons": 25,
-   "gate": {
-    "fail": 0,
-    "warn": 25
-   }
-  },
-  {
-   "grade": "G1",
-   "domain": "G",
-   "name": "Geometry",
-   "slug": "domain-g1-g",
-   "blocks": [
-    {
-     "id": "3",
-     "weeks": "W12-W20"
-    }
-   ],
-   "pre_week": "W12",
-   "post_week": "W20",
-   "files": {
-    "pre": "domain-g1-g/pre.pdf",
-    "post": "domain-g1-g/post.pdf",
-    "pre_key": "domain-g1-g/pre-key.pdf",
-    "post_key": "domain-g1-g/post-key.pdf",
-    "pre_html": "domain-g1-g/pre.html",
-    "post_html": "domain-g1-g/post.html",
-    "items": "domain-g1-g/items.json"
-   },
-   "items": 8,
-   "minutes": 14,
-   "pages": {
-    "pre": 3,
-    "post": 3
-   },
-   "standards_taught": [
-    "1.G.A.1",
-    "1.G.A.2",
-    "1.G.A.3"
-   ],
-   "standards_covered": [
-    "1.G.A.1",
-    "1.G.A.2",
-    "1.G.A.3"
-   ],
-   "standards_uncovered": [],
-   "lessons": 20,
-   "gate": {
-    "fail": 0,
-    "warn": 25
-   }
-  },
-  {
-   "grade": "G1",
-   "domain": "MD",
-   "name": "Measurement and Data",
-   "slug": "domain-g1-md",
-   "blocks": [
-    {
-     "id": "4",
-     "weeks": "W20-W25"
-    }
-   ],
-   "pre_week": "W20",
-   "post_week": "W25",
-   "files": {
-    "pre": "domain-g1-md/pre.pdf",
-    "post": "domain-g1-md/post.pdf",
-    "pre_key": "domain-g1-md/pre-key.pdf",
-    "post_key": "domain-g1-md/post-key.pdf",
-    "pre_html": "domain-g1-md/pre.html",
-    "post_html": "domain-g1-md/post.html",
-    "items": "domain-g1-md/items.json"
-   },
-   "items": 8,
-   "minutes": 14,
-   "pages": {
-    "pre": 3,
-    "post": 3
-   },
-   "standards_taught": [
-    "1.MD.A.1",
-    "1.MD.A.2",
-    "1.MD.B.3",
-    "1.MD.C.4"
-   ],
-   "standards_covered": [
-    "1.MD.A.1",
-    "1.MD.A.2",
-    "1.MD.B.3",
-    "1.MD.C.4"
-   ],
-   "standards_uncovered": [],
-   "lessons": 12,
-   "gate": {
-    "fail": 0,
-    "warn": 12
+    "warn": 13
    }
   },
   {
@@ -455,11 +464,11 @@
    "blocks": [
     {
      "id": "1",
-     "weeks": "W01-W09"
+     "weeks": "W01-W10"
     }
    ],
    "pre_week": "W01",
-   "post_week": "W09",
+   "post_week": "W10",
    "files": {
     "pre": "domain-g2-nbt/pre.pdf",
     "post": "domain-g2-nbt/post.pdf",
@@ -473,9 +482,12 @@
    "minutes": 25,
    "pages": {
     "pre": 4,
-    "post": 5
+    "post": 4
    },
    "standards_taught": [
+    "2.MD.A.1",
+    "2.MD.A.2",
+    "2.MD.B.6",
     "2.NBT.A.1",
     "2.NBT.A.2",
     "2.NBT.A.3",
@@ -487,6 +499,9 @@
     "2.NBT.B.9"
    ],
    "standards_covered": [
+    "2.MD.A.1",
+    "2.MD.A.2",
+    "2.MD.B.6",
     "2.NBT.A.1",
     "2.NBT.A.2",
     "2.NBT.A.3",
@@ -495,64 +510,14 @@
     "2.NBT.B.6",
     "2.NBT.B.7",
     "2.NBT.B.8",
-    "2.NBT.B.9"
+    "2.NBT.B.9",
+    "2.OA.B.2"
    ],
    "standards_uncovered": [],
-   "lessons": 36,
+   "lessons": 41,
    "gate": {
     "fail": 0,
-    "warn": 40
-   }
-  },
-  {
-   "grade": "G2",
-   "domain": "OA",
-   "name": "Operations and Algebraic Thinking",
-   "slug": "domain-g2-oa",
-   "blocks": [
-    {
-     "id": "2",
-     "weeks": "W09-W12"
-    },
-    {
-     "id": "5",
-     "weeks": "W29-W30"
-    }
-   ],
-   "pre_week": "W09",
-   "post_week": "W30",
-   "files": {
-    "pre": "domain-g2-oa/pre.pdf",
-    "post": "domain-g2-oa/post.pdf",
-    "pre_key": "domain-g2-oa/pre-key.pdf",
-    "post_key": "domain-g2-oa/post-key.pdf",
-    "pre_html": "domain-g2-oa/pre.html",
-    "post_html": "domain-g2-oa/post.html",
-    "items": "domain-g2-oa/items.json"
-   },
-   "items": 8,
-   "minutes": 14,
-   "pages": {
-    "pre": 3,
-    "post": 3
-   },
-   "standards_taught": [
-    "2.OA.A.1",
-    "2.OA.B.2",
-    "2.OA.C.3",
-    "2.OA.C.4"
-   ],
-   "standards_covered": [
-    "2.OA.A.1",
-    "2.OA.B.2",
-    "2.OA.C.3",
-    "2.OA.C.4"
-   ],
-   "standards_uncovered": [],
-   "lessons": 8,
-   "gate": {
-    "fail": 0,
-    "warn": 14
+    "warn": 34
    }
   },
   {
@@ -563,11 +528,11 @@
    "blocks": [
     {
      "id": "3",
-     "weeks": "W12-W24"
+     "weeks": "W10-W22"
     }
    ],
-   "pre_week": "W12",
-   "post_week": "W24",
+   "pre_week": "W10",
+   "post_week": "W22",
    "files": {
     "pre": "domain-g2-md/pre.pdf",
     "post": "domain-g2-md/post.pdf",
@@ -580,8 +545,8 @@
    "items": 14,
    "minutes": 25,
    "pages": {
-    "pre": 4,
-    "post": 4
+    "pre": 5,
+    "post": 5
    },
    "standards_taught": [
     "2.MD.A.1",
@@ -615,7 +580,7 @@
    "lessons": 38,
    "gate": {
     "fail": 0,
-    "warn": 35
+    "warn": 39
    }
   },
   {
@@ -626,11 +591,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W25-W29"
+     "weeks": "W22-W26"
     }
    ],
-   "pre_week": "W25",
-   "post_week": "W29",
+   "pre_week": "W22",
+   "post_week": "W26",
    "files": {
     "pre": "domain-g2-g/pre.pdf",
     "post": "domain-g2-g/post.pdf",
@@ -664,108 +629,49 @@
    }
   },
   {
-   "grade": "G3",
+   "grade": "G2",
    "domain": "OA",
    "name": "Operations and Algebraic Thinking",
-   "slug": "domain-g3-oa",
-   "blocks": [
-    {
-     "id": "1",
-     "weeks": "W01-W07"
-    },
-    {
-     "id": "6",
-     "weeks": "W29-W30"
-    }
-   ],
-   "pre_week": "W01",
-   "post_week": "W30",
-   "files": {
-    "pre": "domain-g3-oa/pre.pdf",
-    "post": "domain-g3-oa/post.pdf",
-    "pre_key": "domain-g3-oa/pre-key.pdf",
-    "post_key": "domain-g3-oa/post-key.pdf",
-    "pre_html": "domain-g3-oa/pre.html",
-    "post_html": "domain-g3-oa/post.html",
-    "items": "domain-g3-oa/items.json"
-   },
-   "items": 16,
-   "minutes": 30,
-   "pages": {
-    "pre": 5,
-    "post": 5
-   },
-   "standards_taught": [
-    "3.OA.A.1",
-    "3.OA.A.2",
-    "3.OA.A.3",
-    "3.OA.A.4",
-    "3.OA.B.5",
-    "3.OA.B.6",
-    "3.OA.C.7",
-    "3.OA.D.8",
-    "3.OA.D.9"
-   ],
-   "standards_covered": [
-    "3.OA.A.1",
-    "3.OA.A.2",
-    "3.OA.A.3",
-    "3.OA.A.4",
-    "3.OA.B.5",
-    "3.OA.B.6",
-    "3.OA.C.7",
-    "3.OA.D.8",
-    "3.OA.D.9"
-   ],
-   "standards_uncovered": [],
-   "lessons": 36,
-   "gate": {
-    "fail": 0,
-    "warn": 49
-   }
-  },
-  {
-   "grade": "G3",
-   "domain": "NF",
-   "name": "Number and Operations: Fractions",
-   "slug": "domain-g3-nf",
+   "slug": "domain-g2-oa",
    "blocks": [
     {
      "id": "2",
-     "weeks": "W08-W10"
+     "weeks": "W27-W30"
     }
    ],
-   "pre_week": "W08",
-   "post_week": "W10",
+   "pre_week": "W27",
+   "post_week": "W30",
    "files": {
-    "pre": "domain-g3-nf/pre.pdf",
-    "post": "domain-g3-nf/post.pdf",
-    "pre_key": "domain-g3-nf/pre-key.pdf",
-    "post_key": "domain-g3-nf/post-key.pdf",
-    "pre_html": "domain-g3-nf/pre.html",
-    "post_html": "domain-g3-nf/post.html",
-    "items": "domain-g3-nf/items.json"
+    "pre": "domain-g2-oa/pre.pdf",
+    "post": "domain-g2-oa/post.pdf",
+    "pre_key": "domain-g2-oa/pre-key.pdf",
+    "post_key": "domain-g2-oa/post-key.pdf",
+    "pre_html": "domain-g2-oa/pre.html",
+    "post_html": "domain-g2-oa/post.html",
+    "items": "domain-g2-oa/items.json"
    },
    "items": 8,
-   "minutes": 15,
+   "minutes": 14,
    "pages": {
     "pre": 3,
-    "post": 2
+    "post": 3
    },
    "standards_taught": [
-    "3.G.A.2",
-    "3.NF.A.1",
-    "3.NF.A.2",
-    "3.NF.A.3"
+    "2.OA.A.1",
+    "2.OA.B.2",
+    "2.OA.C.3",
+    "2.OA.C.4"
    ],
    "standards_covered": [
-    "3.G.A.2",
-    "3.NF.A.1",
-    "3.NF.A.2",
-    "3.NF.A.3"
+    "2.NBT.B.7",
+    "2.OA.A.1",
+    "2.OA.C.3",
+    "2.OA.C.4"
    ],
-   "standards_uncovered": [],
-   "lessons": 11,
+   "standards_uncovered": [
+    "2.OA.B.2"
+   ],
+   "lessons": 8,
    "gate": {
     "fail": 0,
     "warn": 17
@@ -779,11 +685,11 @@
    "blocks": [
     {
      "id": "3",
-     "weeks": "W10-W18"
+     "weeks": "W01-W03"
     }
    ],
-   "pre_week": "W10",
-   "post_week": "W18",
+   "pre_week": "W01",
+   "post_week": "W03",
    "files": {
     "pre": "domain-g3-nbt/pre.pdf",
     "post": "domain-g3-nbt/post.pdf",
@@ -793,17 +699,18 @@
     "post_html": "domain-g3-nbt/post.html",
     "items": "domain-g3-nbt/items.json"
    },
-   "items": 12,
-   "minutes": 23,
+   "items": 14,
+   "minutes": 27,
    "pages": {
-    "pre": 3,
-    "post": 3
+    "pre": 4,
+    "post": 4
    },
    "standards_taught": [
     "3.NBT.A.1",
     "3.NBT.A.2",
     "3.NBT.A.3",
-    "3.OA.B.5",
+    "3.OA.A.1",
+    "3.OA.A.2",
     "3.OA.B.6",
     "3.OA.D.8"
    ],
@@ -811,15 +718,122 @@
     "3.NBT.A.1",
     "3.NBT.A.2",
     "3.NBT.A.3",
-    "3.OA.B.5",
+    "3.OA.A.1",
+    "3.OA.A.2",
     "3.OA.B.6",
     "3.OA.D.8"
    ],
    "standards_uncovered": [],
-   "lessons": 11,
+   "lessons": 14,
    "gate": {
     "fail": 0,
-    "warn": 14
+    "warn": 21
+   }
+  },
+  {
+   "grade": "G3",
+   "domain": "OA",
+   "name": "Operations and Algebraic Thinking",
+   "slug": "domain-g3-oa",
+   "blocks": [
+    {
+     "id": "1",
+     "weeks": "W03-W14"
+    }
+   ],
+   "pre_week": "W03",
+   "post_week": "W14",
+   "files": {
+    "pre": "domain-g3-oa/pre.pdf",
+    "post": "domain-g3-oa/post.pdf",
+    "pre_key": "domain-g3-oa/pre-key.pdf",
+    "post_key": "domain-g3-oa/post-key.pdf",
+    "pre_html": "domain-g3-oa/pre.html",
+    "post_html": "domain-g3-oa/post.html",
+    "items": "domain-g3-oa/items.json"
+   },
+   "items": 16,
+   "minutes": 30,
+   "pages": {
+    "pre": 4,
+    "post": 4
+   },
+   "standards_taught": [
+    "3.OA.A.1",
+    "3.OA.A.2",
+    "3.OA.A.3",
+    "3.OA.A.4",
+    "3.OA.B.5",
+    "3.OA.B.6",
+    "3.OA.C.7",
+    "3.OA.D.8",
+    "3.OA.D.9"
+   ],
+   "standards_covered": [
+    "3.OA.A.1",
+    "3.OA.A.2",
+    "3.OA.A.3",
+    "3.OA.A.4",
+    "3.OA.B.5",
+    "3.OA.B.6",
+    "3.OA.C.7",
+    "3.OA.D.8",
+    "3.OA.D.9"
+   ],
+   "standards_uncovered": [],
+   "lessons": 39,
+   "gate": {
+    "fail": 0,
+    "warn": 55
+   }
+  },
+  {
+   "grade": "G3",
+   "domain": "NF",
+   "name": "Number and Operations: Fractions",
+   "slug": "domain-g3-nf",
+   "blocks": [
+    {
+     "id": "2",
+     "weeks": "W15-W19"
+    }
+   ],
+   "pre_week": "W15",
+   "post_week": "W19",
+   "files": {
+    "pre": "domain-g3-nf/pre.pdf",
+    "post": "domain-g3-nf/post.pdf",
+    "pre_key": "domain-g3-nf/pre-key.pdf",
+    "post_key": "domain-g3-nf/post-key.pdf",
+    "pre_html": "domain-g3-nf/pre.html",
+    "post_html": "domain-g3-nf/post.html",
+    "items": "domain-g3-nf/items.json"
+   },
+   "items": 10,
+   "minutes": 19,
+   "pages": {
+    "pre": 4,
+    "post": 3
+   },
+   "standards_taught": [
+    "3.NF.A.1",
+    "3.NF.A.2",
+    "3.NF.A.3",
+    "3.OA.B.5",
+    "3.OA.D.8"
+   ],
+   "standards_covered": [
+    "3.NF.A.1",
+    "3.NF.A.2",
+    "3.NF.A.3",
+    "3.OA.B.5",
+    "3.OA.D.8"
+   ],
+   "standards_uncovered": [],
+   "lessons": 12,
+   "gate": {
+    "fail": 0,
+    "warn": 16
    }
   },
   {
@@ -830,11 +844,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W18-W27"
+     "weeks": "W19-W29"
     }
    ],
-   "pre_week": "W18",
-   "post_week": "W27",
+   "pre_week": "W19",
+   "post_week": "W29",
    "files": {
     "pre": "domain-g3-md/pre.pdf",
     "post": "domain-g3-md/post.pdf",
@@ -847,7 +861,7 @@
    "items": 16,
    "minutes": 30,
    "pages": {
-    "pre": 4,
+    "pre": 5,
     "post": 4
    },
    "standards_taught": [
@@ -858,9 +872,7 @@
     "3.MD.C.5",
     "3.MD.C.6",
     "3.MD.C.7",
-    "3.MD.D.8",
-    "3.NBT.A.1",
-    "3.OA.D.8"
+    "3.MD.D.8"
    ],
    "standards_covered": [
     "3.MD.A.1",
@@ -870,15 +882,13 @@
     "3.MD.C.5",
     "3.MD.C.6",
     "3.MD.C.7",
-    "3.MD.D.8",
-    "3.NBT.A.1",
-    "3.OA.D.8"
+    "3.MD.D.8"
    ],
    "standards_uncovered": [],
-   "lessons": 38,
+   "lessons": 36,
    "gate": {
     "fail": 0,
-    "warn": 43
+    "warn": 41
    }
   },
   {
@@ -889,11 +899,11 @@
    "blocks": [
     {
      "id": "5",
-     "weeks": "W27-W29"
+     "weeks": "W29-W30"
     }
    ],
-   "pre_week": "W27",
-   "post_week": "W29",
+   "pre_week": "W29",
+   "post_week": "W30",
    "files": {
     "pre": "domain-g3-g/pre.pdf",
     "post": "domain-g3-g/post.pdf",
@@ -906,7 +916,7 @@
    "items": 8,
    "minutes": 15,
    "pages": {
-    "pre": 2,
+    "pre": 3,
     "post": 2
    },
    "standards_taught": [
@@ -921,7 +931,7 @@
    "lessons": 4,
    "gate": {
     "fail": 0,
-    "warn": 16
+    "warn": 15
    }
   },
   {
@@ -932,11 +942,11 @@
    "blocks": [
     {
      "id": "1",
-     "weeks": "W01-W08"
+     "weeks": "W01-W09"
     }
    ],
    "pre_week": "W01",
-   "post_week": "W08",
+   "post_week": "W09",
    "files": {
     "pre": "domain-g4-nbt/pre.pdf",
     "post": "domain-g4-nbt/post.pdf",
@@ -979,70 +989,17 @@
   },
   {
    "grade": "G4",
-   "domain": "OA",
-   "name": "Operations and Algebraic Thinking",
-   "slug": "domain-g4-oa",
-   "blocks": [
-    {
-     "id": "2",
-     "weeks": "W08-W10"
-    },
-    {
-     "id": "6",
-     "weeks": "W31-W32"
-    }
-   ],
-   "pre_week": "W08",
-   "post_week": "W32",
-   "files": {
-    "pre": "domain-g4-oa/pre.pdf",
-    "post": "domain-g4-oa/post.pdf",
-    "pre_key": "domain-g4-oa/pre-key.pdf",
-    "post_key": "domain-g4-oa/post-key.pdf",
-    "pre_html": "domain-g4-oa/pre.html",
-    "post_html": "domain-g4-oa/post.html",
-    "items": "domain-g4-oa/items.json"
-   },
-   "items": 10,
-   "minutes": 20,
-   "pages": {
-    "pre": 3,
-    "post": 3
-   },
-   "standards_taught": [
-    "4.OA.A.1",
-    "4.OA.A.2",
-    "4.OA.A.3",
-    "4.OA.B.4",
-    "4.OA.C.5"
-   ],
-   "standards_covered": [
-    "4.OA.A.1",
-    "4.OA.A.2",
-    "4.OA.A.3",
-    "4.OA.B.4",
-    "4.OA.C.5"
-   ],
-   "standards_uncovered": [],
-   "lessons": 13,
-   "gate": {
-    "fail": 0,
-    "warn": 16
-   }
-  },
-  {
-   "grade": "G4",
    "domain": "NF",
    "name": "Number and Operations: Fractions",
    "slug": "domain-g4-nf",
    "blocks": [
     {
      "id": "3",
-     "weeks": "W11-W20"
+     "weeks": "W09-W18"
     }
    ],
-   "pre_week": "W11",
-   "post_week": "W20",
+   "pre_week": "W09",
+   "post_week": "W18",
    "files": {
     "pre": "domain-g4-nf/pre.pdf",
     "post": "domain-g4-nf/post.pdf",
@@ -1052,14 +1009,13 @@
     "post_html": "domain-g4-nf/post.html",
     "items": "domain-g4-nf/items.json"
    },
-   "items": 16,
-   "minutes": 32,
+   "items": 14,
+   "minutes": 28,
    "pages": {
-    "pre": 5,
-    "post": 5
+    "pre": 4,
+    "post": 4
    },
    "standards_taught": [
-    "4.MD.A.2",
     "4.NF.A.1",
     "4.NF.A.2",
     "4.NF.B.3",
@@ -1069,7 +1025,6 @@
     "4.NF.C.7"
    ],
    "standards_covered": [
-    "4.MD.A.2",
     "4.NF.A.1",
     "4.NF.A.2",
     "4.NF.B.3",
@@ -1079,10 +1034,10 @@
     "4.NF.C.7"
    ],
    "standards_uncovered": [],
-   "lessons": 43,
+   "lessons": 42,
    "gate": {
     "fail": 0,
-    "warn": 60
+    "warn": 52
    }
   },
   {
@@ -1093,11 +1048,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W20-W24"
+     "weeks": "W18-W20"
     }
    ],
-   "pre_week": "W20",
-   "post_week": "W24",
+   "pre_week": "W18",
+   "post_week": "W20",
    "files": {
     "pre": "domain-g4-g/pre.pdf",
     "post": "domain-g4-g/post.pdf",
@@ -1117,21 +1072,22 @@
     "4.G.A.1",
     "4.G.A.2",
     "4.G.A.3",
-    "4.MD.C.5",
-    "4.MD.C.6"
+    "4.MD.C.6",
+    "4.MD.C.7"
    ],
    "standards_covered": [
     "4.G.A.1",
     "4.G.A.2",
     "4.G.A.3",
-    "4.MD.C.5",
-    "4.MD.C.6"
+    "4.MD.A.3",
+    "4.MD.C.6",
+    "4.MD.C.7"
    ],
    "standards_uncovered": [],
-   "lessons": 10,
+   "lessons": 7,
    "gate": {
     "fail": 0,
-    "warn": 22
+    "warn": 18
    }
   },
   {
@@ -1142,11 +1098,11 @@
    "blocks": [
     {
      "id": "5",
-     "weeks": "W25-W31"
+     "weeks": "W21-W28"
     }
    ],
-   "pre_week": "W25",
-   "post_week": "W31",
+   "pre_week": "W21",
+   "post_week": "W28",
    "files": {
     "pre": "domain-g4-md/pre.pdf",
     "post": "domain-g4-md/post.pdf",
@@ -1171,10 +1127,10 @@
     "4.MD.C.5",
     "4.MD.C.6",
     "4.MD.C.7",
-    "4.OA.A.3"
+    "4.NF.C.6"
    ],
    "standards_covered": [
-    "4.G.A.2",
+    "4.G.A.1",
     "4.MD.A.1",
     "4.MD.A.2",
     "4.MD.A.3",
@@ -1182,13 +1138,66 @@
     "4.MD.C.5",
     "4.MD.C.6",
     "4.MD.C.7",
-    "4.OA.A.3"
+    "4.NF.C.6"
    ],
-   "standards_uncovered": [],
-   "lessons": 23,
+   "standards_uncovered": [
+    "4.G.A.2"
+   ],
+   "lessons": 25,
    "gate": {
     "fail": 0,
-    "warn": 44
+    "warn": 42
+   }
+  },
+  {
+   "grade": "G4",
+   "domain": "OA",
+   "name": "Operations and Algebraic Thinking",
+   "slug": "domain-g4-oa",
+   "blocks": [
+    {
+     "id": "2",
+     "weeks": "W28-W32"
+    }
+   ],
+   "pre_week": "W28",
+   "post_week": "W32",
+   "files": {
+    "pre": "domain-g4-oa/pre.pdf",
+    "post": "domain-g4-oa/post.pdf",
+    "pre_key": "domain-g4-oa/pre-key.pdf",
+    "post_key": "domain-g4-oa/post-key.pdf",
+    "pre_html": "domain-g4-oa/pre.html",
+    "post_html": "domain-g4-oa/post.html",
+    "items": "domain-g4-oa/items.json"
+   },
+   "items": 15,
+   "minutes": 30,
+   "pages": {
+    "pre": 4,
+    "post": 4
+   },
+   "standards_taught": [
+    "4.OA.A.1",
+    "4.OA.A.2",
+    "4.OA.A.3",
+    "4.OA.B.4",
+    "4.OA.C.5"
+   ],
+   "standards_covered": [
+    "4.NBT.B.4",
+    "4.NBT.B.5",
+    "4.OA.A.1",
+    "4.OA.A.2",
+    "4.OA.A.3",
+    "4.OA.B.4",
+    "4.OA.C.5"
+   ],
+   "standards_uncovered": [],
+   "lessons": 15,
+   "gate": {
+    "fail": 0,
+    "warn": 20
    }
   },
   {
@@ -1241,62 +1250,7 @@
    "lessons": 33,
    "gate": {
     "fail": 0,
-    "warn": 36
-   }
-  },
-  {
-   "grade": "G5",
-   "domain": "OA",
-   "name": "Operations and Algebraic Thinking",
-   "slug": "domain-g5-oa",
-   "blocks": [
-    {
-     "id": "2",
-     "weeks": "W09-W11"
-    },
-    {
-     "id": "6",
-     "weeks": "W28-W30"
-    }
-   ],
-   "pre_week": "W09",
-   "post_week": "W30",
-   "files": {
-    "pre": "domain-g5-oa/pre.pdf",
-    "post": "domain-g5-oa/post.pdf",
-    "pre_key": "domain-g5-oa/pre-key.pdf",
-    "post_key": "domain-g5-oa/post-key.pdf",
-    "pre_html": "domain-g5-oa/pre.html",
-    "post_html": "domain-g5-oa/post.html",
-    "items": "domain-g5-oa/items.json"
-   },
-   "items": 12,
-   "minutes": 24,
-   "pages": {
-    "pre": 3,
-    "post": 3
-   },
-   "standards_taught": [
-    "5.G.A.1",
-    "5.G.A.2",
-    "5.NF.B.5",
-    "5.OA.A.1",
-    "5.OA.A.2",
-    "5.OA.B.3"
-   ],
-   "standards_covered": [
-    "5.G.A.1",
-    "5.G.A.2",
-    "5.NF.B.5",
-    "5.OA.A.1",
-    "5.OA.A.2",
-    "5.OA.B.3"
-   ],
-   "standards_uncovered": [],
-   "lessons": 12,
-   "gate": {
-    "fail": 0,
-    "warn": 16
+    "warn": 40
    }
   },
   {
@@ -1307,11 +1261,11 @@
    "blocks": [
     {
      "id": "3",
-     "weeks": "W12-W17"
+     "weeks": "W09-W16"
     }
    ],
-   "pre_week": "W12",
-   "post_week": "W17",
+   "pre_week": "W09",
+   "post_week": "W16",
    "files": {
     "pre": "domain-g5-nf/pre.pdf",
     "post": "domain-g5-nf/post.pdf",
@@ -1346,10 +1300,10 @@
     "5.NF.B.7"
    ],
    "standards_uncovered": [],
-   "lessons": 17,
+   "lessons": 18,
    "gate": {
     "fail": 0,
-    "warn": 23
+    "warn": 28
    }
   },
   {
@@ -1360,11 +1314,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W18-W26"
+     "weeks": "W16-W22"
     }
    ],
-   "pre_week": "W18",
-   "post_week": "W26",
+   "pre_week": "W16",
+   "post_week": "W22",
    "files": {
     "pre": "domain-g5-md/pre.pdf",
     "post": "domain-g5-md/post.pdf",
@@ -1374,13 +1328,14 @@
     "post_html": "domain-g5-md/post.html",
     "items": "domain-g5-md/items.json"
    },
-   "items": 10,
-   "minutes": 20,
+   "items": 12,
+   "minutes": 24,
    "pages": {
     "pre": 3,
     "post": 3
    },
    "standards_taught": [
+    "5.G.A.1",
     "5.MD.A.1",
     "5.MD.B.2",
     "5.MD.C.3",
@@ -1388,6 +1343,7 @@
     "5.MD.C.5"
    ],
    "standards_covered": [
+    "5.G.A.1",
     "5.MD.A.1",
     "5.MD.B.2",
     "5.MD.C.3",
@@ -1395,10 +1351,10 @@
     "5.MD.C.5"
    ],
    "standards_uncovered": [],
-   "lessons": 12,
+   "lessons": 13,
    "gate": {
     "fail": 0,
-    "warn": 23
+    "warn": 34
    }
   },
   {
@@ -1409,11 +1365,11 @@
    "blocks": [
     {
      "id": "5",
-     "weeks": "W26-W28"
+     "weeks": "W23-W26"
     }
    ],
-   "pre_week": "W26",
-   "post_week": "W28",
+   "pre_week": "W23",
+   "post_week": "W26",
    "files": {
     "pre": "domain-g5-g/pre.pdf",
     "post": "domain-g5-g/post.pdf",
@@ -1442,10 +1398,56 @@
     "5.G.B.4"
    ],
    "standards_uncovered": [],
-   "lessons": 4,
+   "lessons": 6,
    "gate": {
     "fail": 0,
-    "warn": 22
+    "warn": 20
+   }
+  },
+  {
+   "grade": "G5",
+   "domain": "OA",
+   "name": "Operations and Algebraic Thinking",
+   "slug": "domain-g5-oa",
+   "blocks": [
+    {
+     "id": "2",
+     "weeks": "W26-W29"
+    }
+   ],
+   "pre_week": "W26",
+   "post_week": "W29",
+   "files": {
+    "pre": "domain-g5-oa/pre.pdf",
+    "post": "domain-g5-oa/post.pdf",
+    "pre_key": "domain-g5-oa/pre-key.pdf",
+    "post_key": "domain-g5-oa/post-key.pdf",
+    "pre_html": "domain-g5-oa/pre.html",
+    "post_html": "domain-g5-oa/post.html",
+    "items": "domain-g5-oa/items.json"
+   },
+   "items": 8,
+   "minutes": 16,
+   "pages": {
+    "pre": 2,
+    "post": 2
+   },
+   "standards_taught": [
+    "5.OA.A.1",
+    "5.OA.A.2",
+    "5.OA.B.3"
+   ],
+   "standards_covered": [
+    "5.NBT.B.7",
+    "5.OA.A.1",
+    "5.OA.A.2",
+    "5.OA.B.3"
+   ],
+   "standards_uncovered": [],
+   "lessons": 8,
+   "gate": {
+    "fail": 0,
+    "warn": 6
    }
   }
  ]

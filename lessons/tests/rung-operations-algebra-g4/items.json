@@ -267,12 +267,13 @@
        "review": false,
        "ccss_label": "4.OA.C.5",
        "prompt": "Start at 9. Add 6 each time.",
-       "form_prompt": "Start at 9. Add 6 each time.",
-       "form": "as on paper",
+       "form_prompt": "Start at 9. Add 6 each time. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "15, 21, 27, 33",
+       "answer": "15; 21; 27; 33",
        "accept": [
+        "15; 21; 27; 33",
         "15, 21, 27, 33"
        ],
        "paper_answer": "15, 21, 27, 33",
@@ -307,12 +308,13 @@
        "review": false,
        "ccss_label": "4.OA.C.5",
        "prompt": "Start at 5. Add 5 each time.",
-       "form_prompt": "Start at 5. Add 5 each time.",
-       "form": "as on paper",
+       "form_prompt": "Start at 5. Add 5 each time. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "15, 20, 25",
+       "answer": "15; 20; 25",
        "accept": [
+        "15; 20; 25",
         "15, 20, 25"
        ],
        "paper_answer": "15, 20, 25",
@@ -556,12 +558,13 @@
        "review": false,
        "ccss_label": "4.OA.C.5",
        "prompt": "Start at 77. Subtract 7 each time.",
-       "form_prompt": "Start at 77. Subtract 7 each time.",
-       "form": "as on paper",
+       "form_prompt": "Start at 77. Subtract 7 each time. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "63, 56, 49",
+       "answer": "63; 56; 49",
        "accept": [
+        "63; 56; 49",
         "63, 56, 49"
        ],
        "paper_answer": "63, 56, 49",
@@ -806,12 +809,13 @@
        "review": false,
        "ccss_label": "4.OA.C.5",
        "prompt": "Start at 9. Add 6 each time.",
-       "form_prompt": "Start at 9. Add 6 each time.",
-       "form": "as on paper",
+       "form_prompt": "Start at 9. Add 6 each time. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "15, 21, 27, 33",
+       "answer": "15; 21; 27; 33",
        "accept": [
+        "15; 21; 27; 33",
         "15, 21, 27, 33"
        ],
        "paper_answer": "15, 21, 27, 33",
@@ -936,7 +940,7 @@
    "step": "g4-extend-growing-shape-patterns",
    "title": "Extend growing shape patterns",
    "ccss": "4.OA.C.5",
-   "role": "core step",
+   "role": "key skill",
    "lessons": [
     "G4_Extend_growing_shape_patterns"
    ]
@@ -946,7 +950,7 @@
    "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
    "title": "Follow a given rule to extend a number pattern",
    "ccss": "4.OA.C.5",
-   "role": "prerequisite",
+   "role": "key skill",
    "lessons": [
     "G4_Follow_a_given_rule_to_extend_a_number_pattern"
    ]

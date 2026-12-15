@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W10",
+   "test_week": "W30",
    "lessons": [
     {
      "id": "G4_Multiply_by_10_100_and_1000",
@@ -52,7 +52,7 @@
     {
      "id": "G4_Multiples",
      "title": "Multiples",
-     "week": "W09",
+     "week": "W28",
      "codes": [
       "4.OA.B.4"
      ],
@@ -61,7 +61,7 @@
     {
      "id": "G4_Factors",
      "title": "Factors",
-     "week": "W09",
+     "week": "W29",
      "codes": [
       "4.OA.B.4"
      ],
@@ -70,7 +70,7 @@
     {
      "id": "G4_Prime_numbers",
      "title": "Prime numbers",
-     "week": "W09",
+     "week": "W29",
      "codes": [
       "4.OA.B.4"
      ],
@@ -79,7 +79,7 @@
     {
      "id": "G4_Multiples_of_10_100_and_1000",
      "title": "Multiples of 10, 100 and 1,000",
-     "week": "W09",
+     "week": "W29",
      "codes": [
       "4.OA.B.4"
      ],
@@ -88,7 +88,7 @@
     {
      "id": "G4_Multiplicative_comparison_times_as_many",
      "title": "Multiplicative comparison: times as many",
-     "week": "W09",
+     "week": "W29",
      "codes": [
       "4.OA.A.1"
      ],
@@ -97,7 +97,7 @@
     {
      "id": "G4_Multiplicative_comparison_word_problems",
      "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-     "week": "W10",
+     "week": "W30",
      "codes": [
       "4.OA.A.2"
      ],
@@ -106,7 +106,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
@@ -128,6 +128,12 @@
      },
      {
       "level": "WARN",
+      "where": "G4.OA.1 Standard",
+      "rule": "coverage",
+      "msg": "4.OA.A.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
       "where": "G4.OA.1 Standard post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Factors as the lesson has it"
@@ -142,13 +148,13 @@
       "level": "WARN",
       "where": "G4.OA.1 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Multiples_of_10_100_and_1000 as the lesson has it"
+      "msg": "no number to change: You Do 4 of G4_Multiples_of_10_100_and_1000 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Multiples\" (G4_Multiples, W09) has no problem that makes an assessment item"
+      "msg": "\"Multiples\" (G4_Multiples, W28) has no problem that makes an assessment item"
      }
     ]
    },
@@ -275,7 +281,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "arrays"
        },
@@ -314,7 +320,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -325,10 +331,10 @@
        "id": "G4_OA_1-standard-pre-5",
        "n": 5,
        "ccss": [
-        "4.OA.B.4"
+        "4.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "4.OA.B.4",
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Show the 2 steps for 13 × 300.",
        "form_prompt": "Show the 2 steps for 13 × 300. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -354,7 +360,7 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W09",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "C"
        },
@@ -393,7 +399,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -408,19 +414,19 @@
        "id": "G4_OA_1-standard-pre-7",
        "n": 7,
        "ccss": [
-        "4.OA.A.2"
+        "4.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "4.OA.A.2",
+       "ccss_label": "4.OA.A.1",
        "prompt": "How many times as many?",
        "form_prompt": "How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7.; 7",
+       "answer": "7; 7",
        "accept": [
-        "7.; 7",
-        "7., 7"
+        "7; 7",
+        "7, 7"
        ],
        "paper_answer": "21 ÷ 3 = 7",
        "answer_full": "21 ÷ 3 = 7. 21 is 7 times as many as 3.",
@@ -436,7 +442,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W10",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -455,7 +461,7 @@
      "name": "Post-assessment",
      "paper": "g4-multiplication-and-division-a/standard-post.pdf",
      "key": "g4-multiplication-and-division-a/standard-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -572,7 +578,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "factor_bug"
        },
@@ -610,7 +616,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -621,12 +627,12 @@
        "id": "G4_OA_1-standard-post-5",
        "n": 5,
        "ccss": [
-        "4.OA.B.4"
+        "4.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "4.OA.B.4",
-       "prompt": "Show the 2 steps for 4,200 ÷ 70.",
-       "form_prompt": "Show the 2 steps for 4,200 ÷ 70. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "4.NBT.B.5",
+       "prompt": "Show the steps.",
+       "form_prompt": "Show the steps. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -634,11 +640,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "420, then 60",
-       "answer_full": "420, then 60",
+       "paper_answer": "6,000 × 8 = 48,000",
+       "answer_full": "6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000",
        "points": 1,
-       "help": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Show the steps.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the steps.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -648,9 +654,9 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W09",
-        "problem": "Exit ticket 2",
-        "helper": "C"
+        "week": "W29",
+        "problem": "You Do 4",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -687,7 +693,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -702,19 +708,19 @@
        "id": "G4_OA_1-standard-post-7",
        "n": 7,
        "ccss": [
-        "4.OA.A.2"
+        "4.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "4.OA.A.2",
+       "ccss_label": "4.OA.A.1",
        "prompt": "How many times as many?",
        "form_prompt": "How many times as many? 30 ÷ 5 = (a) ___ 30 is (b) ___ times as many as 5. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6.; 6",
+       "answer": "6; 6",
        "accept": [
-        "6.; 6",
-        "6., 6"
+        "6; 6",
+        "6, 6"
        ],
        "paper_answer": "30 ÷ 5 = 6",
        "answer_full": "30 ÷ 5 = 6. 30 is 6 times as many as 5.",
@@ -730,7 +736,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W10",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -748,7 +754,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W10",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G4_Multiply_by_10_100_and_1000",
@@ -773,7 +779,7 @@
     {
      "id": "G4_Multiples",
      "title": "Multiples",
-     "week": "W09",
+     "week": "W29",
      "codes": [
       "4.OA.B.4"
      ],
@@ -782,7 +788,7 @@
     {
      "id": "G4_Factors",
      "title": "Factors",
-     "week": "W09",
+     "week": "W29",
      "codes": [
       "4.OA.B.4"
      ],
@@ -791,7 +797,7 @@
     {
      "id": "G4_Prime_numbers",
      "title": "Prime numbers",
-     "week": "W09",
+     "week": "W30",
      "codes": [
       "4.OA.B.4"
      ],
@@ -800,7 +806,7 @@
     {
      "id": "G4_Multiples_of_10_100_and_1000",
      "title": "Multiples of 10, 100 and 1,000",
-     "week": "W09",
+     "week": "W30",
      "codes": [
       "4.OA.B.4"
      ],
@@ -809,7 +815,7 @@
     {
      "id": "G4_Multiplicative_comparison_times_as_many",
      "title": "Multiplicative comparison: times as many",
-     "week": "W09",
+     "week": "W30",
      "codes": [
       "4.OA.A.1"
      ],
@@ -818,7 +824,7 @@
     {
      "id": "G4_Multiplicative_comparison_word_problems",
      "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-     "week": "W10",
+     "week": "W31",
      "codes": [
       "4.OA.A.2"
      ],
@@ -827,7 +833,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
@@ -849,6 +855,12 @@
      },
      {
       "level": "WARN",
+      "where": "G4.OA.1 Priority",
+      "rule": "coverage",
+      "msg": "4.OA.A.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
       "where": "G4.OA.1 Priority post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Factors as the lesson has it"
@@ -863,13 +875,13 @@
       "level": "WARN",
       "where": "G4.OA.1 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Multiples_of_10_100_and_1000 as the lesson has it"
+      "msg": "no number to change: You Do 4 of G4_Multiples_of_10_100_and_1000 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Multiples\" (G4_Multiples, W09) has no problem that makes an assessment item"
+      "msg": "\"Multiples\" (G4_Multiples, W29) has no problem that makes an assessment item"
      }
     ]
    },
@@ -996,7 +1008,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "arrays"
        },
@@ -1035,7 +1047,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W09",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -1046,10 +1058,10 @@
        "id": "G4_OA_1-priority-pre-5",
        "n": 5,
        "ccss": [
-        "4.OA.B.4"
+        "4.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "4.OA.B.4",
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Show the 2 steps for 13 × 300.",
        "form_prompt": "Show the 2 steps for 13 × 300. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1075,7 +1087,7 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W09",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": "C"
        },
@@ -1114,7 +1126,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W09",
+        "week": "W30",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1129,19 +1141,19 @@
        "id": "G4_OA_1-priority-pre-7",
        "n": 7,
        "ccss": [
-        "4.OA.A.2"
+        "4.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "4.OA.A.2",
+       "ccss_label": "4.OA.A.1",
        "prompt": "How many times as many?",
        "form_prompt": "How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7.; 7",
+       "answer": "7; 7",
        "accept": [
-        "7.; 7",
-        "7., 7"
+        "7; 7",
+        "7, 7"
        ],
        "paper_answer": "21 ÷ 3 = 7",
        "answer_full": "21 ÷ 3 = 7. 21 is 7 times as many as 3.",
@@ -1157,7 +1169,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W10",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -1176,7 +1188,7 @@
      "name": "Post-assessment",
      "paper": "g4-multiplication-and-division-a/priority-post.pdf",
      "key": "g4-multiplication-and-division-a/priority-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -1293,7 +1305,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "factor_bug"
        },
@@ -1331,7 +1343,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W09",
+        "week": "W30",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -1342,12 +1354,12 @@
        "id": "G4_OA_1-priority-post-5",
        "n": 5,
        "ccss": [
-        "4.OA.B.4"
+        "4.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "4.OA.B.4",
-       "prompt": "Show the 2 steps for 4,200 ÷ 70.",
-       "form_prompt": "Show the 2 steps for 4,200 ÷ 70. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "4.NBT.B.5",
+       "prompt": "Show the steps.",
+       "form_prompt": "Show the steps. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1355,11 +1367,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "420, then 60",
-       "answer_full": "420, then 60",
+       "paper_answer": "6,000 × 8 = 48,000",
+       "answer_full": "6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000",
        "points": 1,
-       "help": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Show the steps.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the steps.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1369,9 +1381,9 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W09",
-        "problem": "Exit ticket 2",
-        "helper": "C"
+        "week": "W30",
+        "problem": "You Do 4",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1408,7 +1420,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W09",
+        "week": "W30",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1423,19 +1435,19 @@
        "id": "G4_OA_1-priority-post-7",
        "n": 7,
        "ccss": [
-        "4.OA.A.2"
+        "4.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "4.OA.A.2",
+       "ccss_label": "4.OA.A.1",
        "prompt": "How many times as many?",
        "form_prompt": "How many times as many? 30 ÷ 5 = (a) ___ 30 is (b) ___ times as many as 5. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6.; 6",
+       "answer": "6; 6",
        "accept": [
-        "6.; 6",
-        "6., 6"
+        "6; 6",
+        "6, 6"
        ],
        "paper_answer": "30 ÷ 5 = 6",
        "answer_full": "30 ÷ 5 = 6. 30 is 6 times as many as 5.",
@@ -1451,7 +1463,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W10",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -1469,7 +1481,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W10",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G4_Multiply_by_10_100_and_1000",
@@ -1494,7 +1506,7 @@
     {
      "id": "G4_Multiples",
      "title": "Multiples",
-     "week": "W09",
+     "week": "W28",
      "codes": [
       "4.OA.B.4"
      ],
@@ -1503,7 +1515,7 @@
     {
      "id": "G4_Factors",
      "title": "Factors",
-     "week": "W09",
+     "week": "W29",
      "codes": [
       "4.OA.B.4"
      ],
@@ -1512,7 +1524,7 @@
     {
      "id": "G4_Prime_numbers",
      "title": "Prime numbers",
-     "week": "W09",
+     "week": "W29",
      "codes": [
       "4.OA.B.4"
      ],
@@ -1521,7 +1533,7 @@
     {
      "id": "G4_Multiples_of_10_100_and_1000",
      "title": "Multiples of 10, 100 and 1,000",
-     "week": "W09",
+     "week": "W30",
      "codes": [
       "4.OA.B.4"
      ],
@@ -1530,7 +1542,7 @@
     {
      "id": "G4_Multiplicative_comparison_times_as_many",
      "title": "Multiplicative comparison: times as many",
-     "week": "W09",
+     "week": "W30",
      "codes": [
       "4.OA.A.1"
      ],
@@ -1539,7 +1551,7 @@
     {
      "id": "G4_Multiplicative_comparison_word_problems",
      "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-     "week": "W10",
+     "week": "W31",
      "codes": [
       "4.OA.A.2"
      ],
@@ -1548,7 +1560,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
@@ -1570,6 +1582,12 @@
      },
      {
       "level": "WARN",
+      "where": "G4.OA.1 Essential",
+      "rule": "coverage",
+      "msg": "4.OA.A.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
       "where": "G4.OA.1 Essential post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Factors as the lesson has it"
@@ -1584,13 +1602,13 @@
       "level": "WARN",
       "where": "G4.OA.1 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Multiples_of_10_100_and_1000 as the lesson has it"
+      "msg": "no number to change: You Do 4 of G4_Multiples_of_10_100_and_1000 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Multiples\" (G4_Multiples, W09) has no problem that makes an assessment item"
+      "msg": "\"Multiples\" (G4_Multiples, W28) has no problem that makes an assessment item"
      }
     ]
    },
@@ -1717,7 +1735,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "arrays"
        },
@@ -1756,7 +1774,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -1767,10 +1785,10 @@
        "id": "G4_OA_1-essential-pre-5",
        "n": 5,
        "ccss": [
-        "4.OA.B.4"
+        "4.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "4.OA.B.4",
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Show the 2 steps for 13 × 300.",
        "form_prompt": "Show the 2 steps for 13 × 300. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1796,7 +1814,7 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W09",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": "C"
        },
@@ -1835,7 +1853,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W09",
+        "week": "W30",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1850,19 +1868,19 @@
        "id": "G4_OA_1-essential-pre-7",
        "n": 7,
        "ccss": [
-        "4.OA.A.2"
+        "4.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "4.OA.A.2",
+       "ccss_label": "4.OA.A.1",
        "prompt": "How many times as many?",
        "form_prompt": "How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7.; 7",
+       "answer": "7; 7",
        "accept": [
-        "7.; 7",
-        "7., 7"
+        "7; 7",
+        "7, 7"
        ],
        "paper_answer": "21 ÷ 3 = 7",
        "answer_full": "21 ÷ 3 = 7. 21 is 7 times as many as 3.",
@@ -1878,7 +1896,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W10",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -1897,7 +1915,7 @@
      "name": "Post-assessment",
      "paper": "g4-multiplication-and-division-a/essential-post.pdf",
      "key": "g4-multiplication-and-division-a/essential-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -2014,7 +2032,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "factor_bug"
        },
@@ -2052,7 +2070,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W09",
+        "week": "W29",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -2063,12 +2081,12 @@
        "id": "G4_OA_1-essential-post-5",
        "n": 5,
        "ccss": [
-        "4.OA.B.4"
+        "4.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "4.OA.B.4",
-       "prompt": "Show the 2 steps for 4,200 ÷ 70.",
-       "form_prompt": "Show the 2 steps for 4,200 ÷ 70. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "4.NBT.B.5",
+       "prompt": "Show the steps.",
+       "form_prompt": "Show the steps. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -2076,11 +2094,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "420, then 60",
-       "answer_full": "420, then 60",
+       "paper_answer": "6,000 × 8 = 48,000",
+       "answer_full": "6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000",
        "points": 1,
-       "help": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Show the steps.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the steps.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2090,9 +2108,9 @@
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
         "url": "/lessons/g4-multiples-of-10-100-and-1000/",
-        "week": "W09",
-        "problem": "Exit ticket 2",
-        "helper": "C"
+        "week": "W30",
+        "problem": "You Do 4",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2129,7 +2147,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W09",
+        "week": "W30",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2144,19 +2162,19 @@
        "id": "G4_OA_1-essential-post-7",
        "n": 7,
        "ccss": [
-        "4.OA.A.2"
+        "4.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "4.OA.A.2",
+       "ccss_label": "4.OA.A.1",
        "prompt": "How many times as many?",
        "form_prompt": "How many times as many? 30 ÷ 5 = (a) ___ 30 is (b) ___ times as many as 5. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6.; 6",
+       "answer": "6; 6",
        "accept": [
-        "6.; 6",
-        "6., 6"
+        "6; 6",
+        "6, 6"
        ],
        "paper_answer": "30 ÷ 5 = 6",
        "answer_full": "30 ÷ 5 = 6. 30 is 6 times as many as 5.",
@@ -2172,7 +2190,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W10",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "U"
        },
@@ -2237,9 +2255,9 @@
     ],
     "rungs": {
      "G1": {
-      "slug": "g1-count-objects-to-100-by-making-10s",
-      "lesson": "G1_Count_objects_to_100_by_making_10s",
-      "title": "Count objects to 100 by making 10s"
+      "slug": "g1-doubling-and-halving",
+      "lesson": "G1_Doubling_and_halving",
+      "title": "Doubling and halving"
      },
      "G2": {
       "slug": "g2-multiples-of-5-and-10",
@@ -2263,9 +2281,9 @@
     ],
     "rungs": {
      "G1": {
-      "slug": "g1-flexibly-partition-numbers-to-100",
-      "lesson": "G1_Flexibly_partition_numbers_to_100",
-      "title": "Flexibly partition numbers to 100"
+      "slug": "g1-count-objects-to-100-by-making-10s",
+      "lesson": "G1_Count_objects_to_100_by_making_10s",
+      "title": "Count objects to 100 by making 10s"
      },
      "G2": {
       "slug": "g2-use-arrays",
@@ -2289,9 +2307,9 @@
     ],
     "rungs": {
      "G1": {
-      "slug": "g1-use-a-place-value-chart",
-      "lesson": "G1_Use_a_place_value_chart",
-      "title": "Use a place value chart"
+      "slug": "g1-flexibly-partition-numbers-to-100",
+      "lesson": "G1_Flexibly_partition_numbers_to_100",
+      "title": "Flexibly partition numbers to 100"
      },
      "G2": {
       "slug": "g2-reasoning-about-multiplication",
@@ -2338,7 +2356,7 @@
      "level": "WARN",
      "where": "G4.OA.1 Part 1 11",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G3_Factor_pairs as the lesson has it"
+     "msg": "no number to change: You Do 3 of G3_Factor_pairs as the lesson has it"
     },
     {
      "level": "WARN",
@@ -2395,6 +2413,50 @@
     "id": "G4_OA_1-part1-G1-2",
     "n": 2,
     "ccss": [
+     "1.OA.C.6"
+    ],
+    "review": false,
+    "ccss_label": "1.OA.C.6",
+    "prompt": "Draw the double. Complete.",
+    "form_prompt": "Draw the double. Complete. 2 + 2 = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "4",
+    "accept": [
+     "4"
+    ],
+    "paper_answer": "Draw 2 more cubes",
+    "answer_full": "Draw 2 more cubes (4 in all). 2 + 2 = 4",
+    "points": 1,
+    "help": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "2 + 2 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Doubling_and_halving",
+     "title": "Doubling and halving",
+     "url": "/lessons/g1-doubling-and-halving/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "pair"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "4": "2",
+     "8": "4"
+    },
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-doubling-and-halving"
+   },
+   {
+    "id": "G4_OA_1-part1-G1-3",
+    "n": 3,
+    "ccss": [
      "1.NBT.A.1",
      "1.NBT.B.2"
     ],
@@ -2418,7 +2480,7 @@
     "answer_line": "There are ___ cubes.",
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-part1-G1-2.png",
+    "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-part1-G1-3.png",
     "source_lesson": {
      "id": "G1_Count_objects_to_100_by_making_10s",
      "title": "Count objects to 100 by making 10s",
@@ -2432,12 +2494,12 @@
      "46": "56"
     },
     "grade": "G1",
-    "skill": 2,
+    "skill": 3,
     "rung": "g1-count-objects-to-100-by-making-10s"
    },
    {
-    "id": "G4_OA_1-part1-G1-3",
-    "n": 3,
+    "id": "G4_OA_1-part1-G1-4",
+    "n": 4,
     "ccss": [
      "1.NBT.B.2"
     ],
@@ -2462,7 +2524,7 @@
     "answer_line": "True False",
     "scoring": "auto",
     "picture": false,
-    "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-part1-G1-3.png",
+    "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-part1-G1-4.png",
     "source_lesson": {
      "id": "G1_Flexibly_partition_numbers_to_100",
      "title": "Flexibly partition numbers to 100",
@@ -2479,52 +2541,8 @@
      "70": "80"
     },
     "grade": "G1",
-    "skill": 3,
-    "rung": "g1-flexibly-partition-numbers-to-100"
-   },
-   {
-    "id": "G4_OA_1-part1-G1-4",
-    "n": 4,
-    "ccss": [
-     "1.NBT.B.2"
-    ],
-    "review": false,
-    "ccss_label": "1.NBT.B.2",
-    "prompt": "Complete the sentences.",
-    "form_prompt": "Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
-    "choices": [],
-    "answer": "0; 7; 7",
-    "accept": [
-     "0; 7; 7",
-     "0, 7, 7"
-    ],
-    "paper_answer": "7",
-    "answer_full": "0 tens and 7 ones. 7.",
-    "points": 1,
-    "help": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens and blank ones The number is blank .\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens and blank ones The number is blank .\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "___ tens and ___ ones The number is ___ .",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-part1-G1-4.png",
-    "source_lesson": {
-     "id": "G1_Use_a_place_value_chart",
-     "title": "Use a place value chart",
-     "url": "/lessons/g1-use-a-place-value-chart/",
-     "week": "W00",
-     "problem": "You Do 5",
-     "helper": "digits"
-    },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "9": "7"
-    },
-    "grade": "G1",
     "skill": 4,
-    "rung": "g1-use-a-place-value-chart"
+    "rung": "g1-flexibly-partition-numbers-to-100"
    },
    {
     "id": "G4_OA_1-part1-G2-1",
@@ -2535,12 +2553,13 @@
     "review": false,
     "ccss_label": "2.NBT.A.2",
     "prompt": "Count in 10s. Fill the track.",
-    "form_prompt": "Count in 10s. Fill the track.",
-    "form": "as on paper",
+    "form_prompt": "Count in 10s. Fill the track. Type the 3 answers in order, with a ; between them.",
+    "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "220, 240, 250",
+    "answer": "220; 240; 250",
     "accept": [
+     "220; 240; 250",
      "220, 240, 250"
     ],
     "paper_answer": "220, 240, 250",
@@ -2577,12 +2596,13 @@
     "review": false,
     "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
     "prompt": "Count in 5s. Fill in the missing numbers.",
-    "form_prompt": "Count in 5s. Fill in the missing numbers.",
-    "form": "as on paper",
+    "form_prompt": "Count in 5s. Fill in the missing numbers. Type the 4 answers in order, with a ; between them.",
+    "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "20, 25, 35, 40",
+    "answer": "20; 25; 35; 40",
     "accept": [
+     "20; 25; 35; 40",
      "20, 25, 35, 40"
     ],
     "paper_answer": "20, 25, 35, 40",
@@ -2753,13 +2773,14 @@
     "review": false,
     "ccss_label": "3.OA.C.7",
     "prompt": "Count in 3s. Complete.",
-    "form_prompt": "Count in 3s. Complete.",
-    "form": "as on paper",
+    "form_prompt": "Count in 3s. Complete. Type the 2 answers in order, with a ; between them.",
+    "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "27 and 33",
+    "answer": "27; 33",
     "accept": [
-     "27 and 33"
+     "27; 33",
+     "27, 33"
     ],
     "paper_answer": "27 and 33",
     "answer_full": "27 and 33",
@@ -2793,23 +2814,22 @@
     ],
     "review": false,
     "ccss_label": "3.OA.A.4",
-    "prompt": "Find the missing numbers.",
-    "form_prompt": "Find the missing numbers. 5 × (a) ___ = 35 (b) ___ ÷ 4 = 8 Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
+    "prompt": "Find the missing number.",
+    "form_prompt": "Find the missing number. 3 × ___ = 18",
+    "form": "as on paper",
+    "kind": "number",
     "choices": [],
-    "answer": "7; 32",
+    "answer": "6",
     "accept": [
-     "7; 32",
-     "7, 32"
+     "6"
     ],
-    "paper_answer": "32",
-    "answer_full": "7 · 32",
+    "paper_answer": "6",
+    "answer_full": "6",
     "points": 1,
-    "help": "Say: \"Find the missing numbers.\" Read the answer line: \"5 × blank = 35 blank ÷ 4 = 8\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find the missing numbers.\" Read the answer line: \"5 × blank = 35 blank ÷ 4 = 8\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "5 × ___ = 35 ___ ÷ 4 = 8",
+    "answer_line": "3 × ___ = 18",
     "scoring": "auto",
     "picture": false,
     "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-part1-G3-3.png",
@@ -2818,7 +2838,7 @@
      "title": "Factor pairs",
      "url": "/lessons/g3-factor-pairs/",
      "week": "W00",
-     "problem": "Exit ticket 1",
+     "problem": "You Do 3",
      "helper": ""
     },
     "how": "as in the lesson, no number to change",

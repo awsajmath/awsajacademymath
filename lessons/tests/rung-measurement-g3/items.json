@@ -29,15 +29,6 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G3_Partition_shapes_into_equal_areas",
-     "title": "Partition shapes into equal areas",
-     "week": "W00",
-     "codes": [
-      "3.G.A.2"
-     ],
-     "tested": true
-    },
-    {
      "id": "G3_What_is_area",
      "title": "What is area?",
      "week": "W00",
@@ -47,26 +38,37 @@
      "tested": true
     },
     {
-     "id": "G3_Years_months_weeks_and_days",
-     "title": "Years, months, weeks and days",
+     "id": "G3_Area_as_multiplication",
+     "title": "Area as multiplication",
      "week": "W00",
      "codes": [
-      "3.MD.A.1"
+      "3.MD.C.7",
+      "3.MD.C.7.A",
+      "3.MD.C.7.B"
      ],
      "tested": true
     },
     {
-     "id": "G3_Hours_minutes_and_seconds",
-     "title": "Hours, minutes and seconds",
+     "id": "G3_Perimeter_of_a_rectangle",
+     "title": "Perimeter of a rectangle",
      "week": "W00",
      "codes": [
-      "3.MD.A.1"
+      "3.MD.D.8"
      ],
      "tested": true
     },
     {
-     "id": "G3_Convert_to_the_24_hour_clock",
-     "title": "Convert to the 24 hour clock",
+     "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+     "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+     "week": "W00",
+     "codes": [
+      "3.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Convert_between_analogue_and_digital_times",
+     "title": "Convert between analogue and digital times",
      "week": "W00",
      "codes": [
       "3.MD.A.1"
@@ -94,67 +96,49 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 39,
+    "warn": 31,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Partition_shapes_into_equal_areas as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Partition_shapes_into_equal_areas as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_What_is_area as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_What_is_area as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Area_as_multiplication as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Years_months_weeks_and_days as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Hours_minutes_and_seconds as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 9",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Convert_to_the_24_hour_clock as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step pre 10",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Convert_to_the_24_hour_clock as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
@@ -176,63 +160,51 @@
      },
      {
       "level": "WARN",
+      "where": "RUNG.measurement.G3 Step",
+      "rule": "coverage",
+      "msg": "3.MD.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Partition_shapes_into_equal_areas as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Partition_shapes_into_equal_areas as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G3 Step post 4",
+      "where": "RUNG.measurement.G3 Step post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
+      "where": "RUNG.measurement.G3 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Area_as_multiplication as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Years_months_weeks_and_days as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step post 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Hours_minutes_and_seconds as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 9",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Convert_to_the_24_hour_clock as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step post 10",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Convert_to_the_24_hour_clock as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
@@ -256,61 +228,43 @@
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Partition_shapes_into_equal_areas as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G3_Partition_shapes_into_equal_areas as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step postb 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_What_is_area as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_What_is_area as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_What_is_area as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Area_as_multiplication as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Years_months_weeks_and_days as the lesson has it"
+      "msg": "no number to change: You Do 5 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Years_months_weeks_and_days as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step postb 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Hours_minutes_and_seconds as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G3 Step postb 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Hours_minutes_and_seconds as the lesson has it"
+      "msg": "no number to change: You Do 6 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 9",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Convert_to_the_24_hour_clock as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G3 Step postb 10",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G3_Convert_to_the_24_hour_clock as the lesson has it"
+      "rule": "ccss",
+      "msg": "2.MD.C.7 is below G3 (the lesson has no G3 code)"
      },
      {
       "level": "WARN",
@@ -344,86 +298,6 @@
        "id": "RUNG_measurement_G3-rung-pre-1",
        "n": 1,
        "ccss": [
-        "3.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "3.G.A.2",
-       "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "6 equal parts",
-       "accept": [
-        "6 equal parts"
-       ],
-       "paper_answer": "6 equal parts",
-       "answer_full": "6 equal parts. The shaded part is 1/6 of the area.",
-       "points": 1,
-       "help": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-1.png",
-       "source_lesson": {
-        "id": "G3_Partition_shapes_into_equal_areas",
-        "title": "Partition shapes into equal areas",
-        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "rparts"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-partition-shapes-into-equal-areas"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "3.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "3.G.A.2",
-       "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "8 equal parts",
-       "accept": [
-        "8 equal parts"
-       ],
-       "paper_answer": "8 equal parts",
-       "answer_full": "8 equal parts. The shaded part is 1/8 of the area.",
-       "points": 1,
-       "help": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-2.png",
-       "source_lesson": {
-        "id": "G3_Partition_shapes_into_equal_areas",
-        "title": "Partition shapes into equal areas",
-        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "cparts"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-partition-shapes-into-equal-areas"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-pre-3",
-       "n": 3,
-       "ccss": [
         "3.MD.C.5"
        ],
        "review": false,
@@ -446,7 +320,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -457,12 +331,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-what-is-area"
       },
       {
-       "id": "RUNG_measurement_G3-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_measurement_G3-rung-pre-2",
+       "n": 2,
        "ccss": [
         "3.MD.C.5"
        ],
@@ -486,7 +360,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -497,252 +371,345 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-what-is-area"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.7",
+        "3.MD.C.7.A"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. Area = ___ square units",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "42",
+       "accept": [
+        "42"
+       ],
+       "paper_answer": "42 square units",
+       "answer_full": "42 square units (6 × 7)",
+       "points": 1,
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Area = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "area"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "6": "7",
+        "30": "42"
+       },
+       "skill": 2,
+       "step": "g3-area-as-multiplication"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.C.7",
+        "3.MD.C.7.A"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. (a) ___ rows of (b) ___ squares (c) ___ × (d) ___ = (e) ___ square units Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5; 2; 5; 10",
+       "accept": [
+        "2; 5; 2; 5; 10",
+        "2, 5, 2, 5, 10"
+       ],
+       "paper_answer": "10 square units",
+       "answer_full": "2 rows of 5. 2 × 5 = 10 square units.",
+       "points": 1,
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ rows of ___ squares ___ × ___ = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g3-area-as-multiplication"
       },
       {
        "id": "RUNG_measurement_G3-rung-pre-5",
        "n": 5,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.D.8"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 5 weeks = ___ days",
+       "ccss_label": "3.MD.D.8",
+       "prompt": "The perimeter is 30 cm. Find the width.",
+       "form_prompt": "The perimeter is 30 cm. Find the width. The width is ___ cm.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35",
+       "answer": "4",
        "accept": [
-        "35"
+        "4"
        ],
-       "paper_answer": "35",
-       "answer_full": "35",
+       "paper_answer": "4 cm",
+       "answer_full": "4 cm",
        "points": 1,
-       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "5 weeks = ___ days",
+       "answer_line": "The width is ___ cm.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-5.png",
        "source_lesson": {
-        "id": "G3_Years_months_weeks_and_days",
-        "title": "Years, months, weeks and days",
-        "url": "/lessons/g3-years-months-weeks-and-days/",
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "weeks"
+        "problem": "Exit ticket 2",
+        "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g3-years-months-weeks-and-days"
+       "step": "g3-perimeter-of-a-rectangle"
       },
       {
        "id": "RUNG_measurement_G3-rung-pre-6",
        "n": 6,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.D.8"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Write the days.",
-       "form_prompt": "Write the days.",
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. 6 + 2 + 6 + 2 = ___ cm",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "31; 30",
+       "answer": "16",
        "accept": [
-        "31; 30",
-        "31, 30"
+        "16"
        ],
-       "paper_answer": "31; 30",
-       "answer_full": "31; 30",
+       "paper_answer": "16 cm",
+       "answer_full": "16 cm",
        "points": 1,
-       "help": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 2 + 6 + 2 = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 2 + 6 + 2 = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "6 + 2 + 6 + 2 = ___ cm",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-6.png",
        "source_lesson": {
-        "id": "G3_Years_months_weeks_and_days",
-        "title": "Years, months, weeks and days",
-        "url": "/lessons/g3-years-months-weeks-and-days/",
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "ttable"
+        "problem": "You Do 1",
+        "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g3-years-months-weeks-and-days"
+       "step": "g3-perimeter-of-a-rectangle"
       },
       {
        "id": "RUNG_measurement_G3-rung-pre-7",
        "n": 7,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Convert 4 minutes to seconds.",
-       "form_prompt": "Convert 4 minutes to seconds. 4 minutes = ___ seconds",
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "240",
+       "answer": "150",
        "accept": [
-        "240"
+        "150"
        ],
-       "paper_answer": "240",
-       "answer_full": "240",
+       "paper_answer": "150 g",
+       "answer_full": "150 g",
        "points": 1,
-       "help": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 minutes = ___ seconds",
+       "answer_line": "___ g",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-7.png",
        "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W00",
         "problem": "Exit ticket 1",
-        "helper": "Constant"
+        "helper": "dial"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "450": "150",
+        "500": "200"
+       },
        "skill": 4,
-       "step": "g3-hours-minutes-and-seconds"
+       "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
       },
       {
        "id": "RUNG_measurement_G3-rung-pre-8",
        "n": 8,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Circle the longer time.",
-       "form_prompt": "Circle the longer time.",
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "360 seconds",
-        "5 minutes"
-       ],
-       "answer": "360 seconds",
+       "kind": "number",
+       "choices": [],
+       "answer": "400",
        "accept": [
-        "360 seconds"
+        "400"
        ],
-       "paper_answer": "360 seconds",
-       "answer_full": "360 seconds (6 minutes)",
+       "paper_answer": "400 g",
+       "answer_full": "400 g",
        "points": 1,
-       "help": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "360 seconds 5 minutes",
+       "answer_line": "___ g",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-8.png",
        "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "dial"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "200": "400"
+       },
        "skill": 4,
-       "step": "g3-hours-minutes-and-seconds"
+       "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
       },
       {
        "id": "RUNG_measurement_G3-rung-pre-9",
        "n": 9,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "It is evening. Write the time on the 24-hour clock.",
-       "form_prompt": "It is evening. Write the time on the 24-hour clock.",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
+       "prompt": "Write the digital time.",
+       "form_prompt": "Write the digital time.",
        "form": "as on paper",
        "kind": "time",
        "choices": [],
-       "answer": "18:20",
+       "answer": "5:10",
        "accept": [
-        "18:20"
+        "5:10"
        ],
-       "paper_answer": "18:20",
-       "answer_full": "18:20",
+       "paper_answer": "5:10",
+       "answer_full": "5:10",
        "points": 1,
-       "help": "Say: \"It is evening. Write the time on the 24-hour clock.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"It is evening. Write the time on the 24-hour clock.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-9.png",
        "source_lesson": {
-        "id": "G3_Convert_to_the_24_hour_clock",
-        "title": "Convert to the 24 hour clock",
-        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
+        "id": "G3_Convert_between_analogue_and_digital_times",
+        "title": "Convert between analogue and digital times",
+        "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "hstack"
+        "problem": "You Do 1",
+        "helper": "clock"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "20": "10"
+       },
        "skill": 5,
-       "step": "g3-convert-to-the-24-hour-clock"
+       "step": "g3-convert-between-analogue-and-digital-times"
       },
       {
        "id": "RUNG_measurement_G3-rung-pre-10",
        "n": 10,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Write 5:50 p.m. on the 24-hour clock.",
-       "form_prompt": "Write 5:50 p.m. on the 24-hour clock.",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
+       "prompt": "It is morning. Write the digital time.",
+       "form_prompt": "It is morning. Write the digital time. ___ a.m.",
        "form": "as on paper",
        "kind": "time",
        "choices": [],
-       "answer": "17:50",
+       "answer": "9:45",
        "accept": [
-        "17:50"
+        "9:45"
        ],
-       "paper_answer": "17:50",
-       "answer_full": "17:50",
+       "paper_answer": "9:45 a.m",
+       "answer_full": "9:45 a.m.",
        "points": 1,
-       "help": "Say: \"Write 5:50 p.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 5:50 p.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ a.m.",
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-10.png",
        "source_lesson": {
-        "id": "G3_Convert_to_the_24_hour_clock",
-        "title": "Convert to the 24 hour clock",
-        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
+        "id": "G3_Convert_between_analogue_and_digital_times",
+        "title": "Convert between analogue and digital times",
+        "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
+        "problem": "You Do 2",
+        "helper": "clock"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "9"
+       },
        "skill": 5,
-       "step": "g3-convert-to-the-24-hour-clock"
+       "step": "g3-convert-between-analogue-and-digital-times"
       },
       {
        "id": "RUNG_measurement_G3-rung-pre-11",
@@ -913,99 +880,12 @@
      "name": "After · Form A",
      "paper": "rung-measurement-g3/rung-post.pdf",
      "key": "rung-measurement-g3/rung-post-key.pdf",
-     "pages": 4,
+     "pages": 5,
      "minutes": 14,
      "items": [
       {
        "id": "RUNG_measurement_G3-rung-post-1",
        "n": 1,
-       "ccss": [
-        "3.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "3.G.A.2",
-       "prompt": "Which shapes are split into equal parts?",
-       "form_prompt": "Which shapes are split into equal parts?",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-       ],
-       "answer": "A and C",
-       "accept": [
-        "A and C",
-        "a and c"
-       ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
-       "points": 1,
-       "help": "Say: \"Which shapes are split into equal parts?\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which shapes are split into equal parts?\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "A B C D",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-1.png",
-       "source_lesson": {
-        "id": "G3_Partition_shapes_into_equal_areas",
-        "title": "Partition shapes into equal areas",
-        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "row"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-partition-shapes-into-equal-areas"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "3.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "3.G.A.2",
-       "prompt": "Split the rectangle into 4 equal parts. Shade 1/4.",
-       "form_prompt": "Split the rectangle into 4 equal parts. Shade 1/4.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Each part has 4 squares",
-       "accept": [
-        "Each part has 4 squares",
-        "each part has 4 squares"
-       ],
-       "paper_answer": "Each part has 4 squares",
-       "answer_full": "Each part has 4 squares (e.g. 4 squares of 2 by 2). Shade 1 part.",
-       "points": 1,
-       "help": "Say: \"Split the rectangle into 4 equal parts. Shade 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Split the rectangle into 4 equal parts. Shade 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-2.png",
-       "source_lesson": {
-        "id": "G3_Partition_shapes_into_equal_areas",
-        "title": "Partition shapes into equal areas",
-        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "gshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-partition-shapes-into-equal-areas"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-post-3",
-       "n": 3,
        "ccss": [
         "3.MD.C.5"
        ],
@@ -1029,7 +909,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-3.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -1040,12 +920,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-what-is-area"
       },
       {
-       "id": "RUNG_measurement_G3-rung-post-4",
-       "n": 4,
+       "id": "RUNG_measurement_G3-rung-post-2",
+       "n": 2,
        "ccss": [
         "3.MD.C.5"
        ],
@@ -1069,7 +949,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-4.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -1080,256 +960,345 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-what-is-area"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.7",
+        "3.MD.C.7.A"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. Area = ___ square units",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20 square units",
+       "answer_full": "20 square units (4 × 5)",
+       "points": 1,
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Area = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-3.png",
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "area"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "6": "5",
+        "30": "20"
+       },
+       "skill": 2,
+       "step": "g3-area-as-multiplication"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.C.7",
+        "3.MD.C.7.A"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. (a) ___ × (b) ___ = (c) ___ square cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 4; 12",
+       "accept": [
+        "3; 4; 12",
+        "3, 4, 12"
+       ],
+       "paper_answer": "3 × 4 = 12 square cm",
+       "answer_full": "3 × 4 = 12 square cm",
+       "points": 1,
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank × blank = blank square cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"blank × blank = blank square cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = ___ square cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-4.png",
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g3-area-as-multiplication"
       },
       {
        "id": "RUNG_measurement_G3-rung-post-5",
        "n": 5,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.D.8"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 6 weeks = (a) ___ days 60 months = (b) ___ years Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. 2 × 9 + 2 × 4 = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "42; 5",
+       "answer": "26",
        "accept": [
-        "42; 5",
-        "42, 5"
+        "26"
        ],
-       "paper_answer": "5",
-       "answer_full": "42; 5",
+       "paper_answer": "26 cm",
+       "answer_full": "26 cm",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"6 weeks = blank days 60 months = blank years\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"6 weeks = blank days 60 months = blank years\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"2 × 9 + 2 × 4 = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"2 × 9 + 2 × 4 = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6 weeks = ___ days 60 months = ___ years",
+       "answer_line": "2 × 9 + 2 × 4 = ___ cm",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-5.png",
        "source_lesson": {
-        "id": "G3_Years_months_weeks_and_days",
-        "title": "Years, months, weeks and days",
-        "url": "/lessons/g3-years-months-weeks-and-days/",
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g3-years-months-weeks-and-days"
+       "step": "g3-perimeter-of-a-rectangle"
       },
       {
        "id": "RUNG_measurement_G3-rung-post-6",
        "n": 6,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.D.8"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "2016 was a leap year. Is 2040 a leap year? Circle Yes or No.",
-       "form_prompt": "2016 was a leap year. Is 2040 a leap year? Circle Yes or No. Yes No Gap: ___ years",
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. The perimeter is ___ cm.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "30",
        "accept": [
-        "6"
+        "30"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. 2040 − 2016 = 24 and 24 ÷ 4 = 6.",
+       "paper_answer": "30 cm",
+       "answer_full": "30 cm",
        "points": 1,
-       "help": "Say: \"2016 was a leap year. Is 2040 a leap year? Circle Yes or No.\" Read the answer line: \"Yes No Gap: blank years\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"2016 was a leap year. Is 2040 a leap year? Circle Yes or No.\" Read the answer line: \"Yes No Gap: blank years\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No Gap: ___ years",
+       "answer_line": "The perimeter is ___ cm.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-6.png",
        "source_lesson": {
-        "id": "G3_Years_months_weeks_and_days",
-        "title": "Years, months, weeks and days",
-        "url": "/lessons/g3-years-months-weeks-and-days/",
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g3-years-months-weeks-and-days"
+       "step": "g3-perimeter-of-a-rectangle"
       },
       {
        "id": "RUNG_measurement_G3-rung-post-7",
        "n": 7,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Convert 2 minutes to seconds.",
-       "form_prompt": "Convert 2 minutes to seconds. 2 minutes = ___ seconds",
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "120",
+       "answer": "350",
        "accept": [
-        "120"
+        "350"
        ],
-       "paper_answer": "120",
-       "answer_full": "120",
+       "paper_answer": "350 g",
+       "answer_full": "350 g",
        "points": 1,
-       "help": "Say: \"Convert 2 minutes to seconds.\" Read the answer line: \"2 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 2 minutes to seconds.\" Read the answer line: \"2 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 minutes = ___ seconds",
+       "answer_line": "___ g",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-7.png",
        "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "Constant"
+        "problem": "Exit ticket 1",
+        "helper": "dial"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "450": "350",
+        "500": "400"
+       },
        "skill": 4,
-       "step": "g3-hours-minutes-and-seconds"
+       "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
       },
       {
        "id": "RUNG_measurement_G3-rung-post-8",
        "n": 8,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Convert 3 days to hours.",
-       "form_prompt": "Convert 3 days to hours. 3 days = ___ hours",
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "72",
+       "answer": "300",
        "accept": [
-        "72"
+        "300"
        ],
-       "paper_answer": "72",
-       "answer_full": "72",
+       "paper_answer": "300 g",
+       "answer_full": "300 g",
        "points": 1,
-       "help": "Say: \"Convert 3 days to hours.\" Read the answer line: \"3 days = blank hours\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 3 days to hours.\" Read the answer line: \"3 days = blank hours\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 days = ___ hours",
+       "answer_line": "___ g",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-8.png",
        "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "dial"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "200": "300"
+       },
        "skill": 4,
-       "step": "g3-hours-minutes-and-seconds"
+       "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
       },
       {
        "id": "RUNG_measurement_G3-rung-post-9",
        "n": 9,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Write 4:00 p.m. on the 24-hour clock.",
-       "form_prompt": "Write 4:00 p.m. on the 24-hour clock.",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
+       "prompt": "Write the digital time.",
+       "form_prompt": "Write the digital time.",
        "form": "as on paper",
        "kind": "time",
        "choices": [],
-       "answer": "16:00",
+       "answer": "5:30",
        "accept": [
-        "16:00"
+        "5:30"
        ],
-       "paper_answer": "16:00",
-       "answer_full": "16:00",
+       "paper_answer": "5:30",
+       "answer_full": "5:30",
        "points": 1,
-       "help": "Say: \"Write 4:00 p.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 4:00 p.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-9.png",
        "source_lesson": {
-        "id": "G3_Convert_to_the_24_hour_clock",
-        "title": "Convert to the 24 hour clock",
-        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
+        "id": "G3_Convert_between_analogue_and_digital_times",
+        "title": "Convert between analogue and digital times",
+        "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
         "week": "W00",
         "problem": "You Do 1",
-        "helper": "Constant"
+        "helper": "clock"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "20": "30"
+       },
        "skill": 5,
-       "step": "g3-convert-to-the-24-hour-clock"
+       "step": "g3-convert-between-analogue-and-digital-times"
       },
       {
        "id": "RUNG_measurement_G3-rung-post-10",
        "n": 10,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Which is 2:35 p.m.? Circle one.",
-       "form_prompt": "Which is 2:35 p.m.? Circle one.",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
+       "prompt": "It is morning. Write the digital time.",
+       "form_prompt": "It is morning. Write the digital time. ___ a.m.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 02:35",
-        "b) 12:35",
-        "c) 14:35",
-        "d) 20:35"
-       ],
-       "answer": "c) 14:35",
+       "kind": "time",
+       "choices": [],
+       "answer": "7:45",
        "accept": [
-        "c) 14:35",
-        "c",
-        "14:35"
+        "7:45"
        ],
-       "paper_answer": "c) 14:35",
-       "answer_full": "c) 14:35",
+       "paper_answer": "7:45 a.m",
+       "answer_full": "7:45 a.m.",
        "points": 1,
-       "help": "Say: \"Which is 2:35 p.m.? Circle one.\" Read the choices: \"a) 02:35\", \"b) 12:35\", \"c) 14:35\", \"d) 20:35\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which is 2:35 p.m.? Circle one.\" Read the choices: \"a) 02:35\", \"b) 12:35\", \"c) 14:35\", \"d) 20:35\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 02:35 b) 12:35 c) 14:35 d) 20:35",
+       "answer_line": "___ a.m.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-10.png",
        "source_lesson": {
-        "id": "G3_Convert_to_the_24_hour_clock",
-        "title": "Convert to the 24 hour clock",
-        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
+        "id": "G3_Convert_between_analogue_and_digital_times",
+        "title": "Convert between analogue and digital times",
+        "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "problem": "You Do 2",
+        "helper": "clock"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "7"
+       },
        "skill": 5,
-       "step": "g3-convert-to-the-24-hour-clock"
+       "step": "g3-convert-between-analogue-and-digital-times"
       },
       {
        "id": "RUNG_measurement_G3-rung-post-11",
@@ -1500,100 +1469,12 @@
      "name": "After · Form B",
      "paper": "rung-measurement-g3/rung-postb.pdf",
      "key": "rung-measurement-g3/rung-postb-key.pdf",
-     "pages": 4,
+     "pages": 5,
      "minutes": 14,
      "items": [
       {
        "id": "RUNG_measurement_G3-rung-postb-1",
        "n": 1,
-       "ccss": [
-        "3.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "3.G.A.2",
-       "prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
-       "form_prompt": "Count the squares. Are the parts equal? What fraction of the area is each part?",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "not equal",
-        "equal"
-       ],
-       "answer": "Equal: 4 squares each",
-       "accept": [
-        "Equal: 4 squares each",
-        "equal: 4 squares each"
-       ],
-       "paper_answer": "Equal: 4 squares each",
-       "answer_full": "Equal: 4 squares each. 3 equal parts: each is 1/3 of the area.",
-       "points": 1,
-       "help": "Say: \"Count the squares. Are the parts equal? What fraction of the area is each part?\" Point to the picture. Read the choices: \"not equal\", \"equal\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the squares. Are the parts equal? What fraction of the area is each part?\" Point to the picture. Read the choices: \"not equal\", \"equal\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "not equal equal",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-1.png",
-       "source_lesson": {
-        "id": "G3_Partition_shapes_into_equal_areas",
-        "title": "Partition shapes into equal areas",
-        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "G"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-partition-shapes-into-equal-areas"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "3.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "3.G.A.2",
-       "prompt": "Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right?",
-       "form_prompt": "Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right?",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "No",
-        "Yes"
-       ],
-       "answer": "No",
-       "accept": [
-        "No",
-        "no"
-       ],
-       "paper_answer": "No",
-       "answer_full": "No. The parts have 2, 2 and 4 squares. They are not equal.",
-       "points": 1,
-       "help": "Say: \"Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right?\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right?\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "No Yes",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-2.png",
-       "source_lesson": {
-        "id": "G3_Partition_shapes_into_equal_areas",
-        "title": "Partition shapes into equal areas",
-        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "G"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-partition-shapes-into-equal-areas"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-postb-3",
-       "n": 3,
        "ccss": [
         "3.MD.C.5"
        ],
@@ -1617,7 +1498,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-3.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -1628,12 +1509,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-what-is-area"
       },
       {
-       "id": "RUNG_measurement_G3-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_measurement_G3-rung-postb-2",
+       "n": 2,
        "ccss": [
         "3.MD.C.5"
        ],
@@ -1657,7 +1538,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-4.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -1668,253 +1549,353 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-what-is-area"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.7",
+        "3.MD.C.7.A"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. Area = ___ square units",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "21",
+       "accept": [
+        "21"
+       ],
+       "paper_answer": "21 square units",
+       "answer_full": "21 square units (3 × 7)",
+       "points": 1,
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Area = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "area"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "7",
+        "30": "21"
+       },
+       "skill": 2,
+       "step": "g3-area-as-multiplication"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.C.7",
+        "3.MD.C.7.A"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
+       "prompt": "Find the area of the square.",
+       "form_prompt": "Find the area of the square. (a) ___ rows of (b) ___ squares (c) ___ × (d) ___ = (e) ___ square units Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 4; 4; 4; 16",
+       "accept": [
+        "4; 4; 4; 4; 16",
+        "4, 4, 4, 4, 16"
+       ],
+       "paper_answer": "16 square units",
+       "answer_full": "4 rows of 4. 4 × 4 = 16 square units.",
+       "points": 1,
+       "help": "Say: \"Find the area of the square.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of the square.\" Point to the picture. Read the answer line: \"blank rows of blank squares blank × blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ rows of ___ squares ___ × ___ = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g3-area-as-multiplication"
       },
       {
        "id": "RUNG_measurement_G3-rung-postb-5",
        "n": 5,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.D.8"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "ccss_label": "3.MD.D.8",
+       "prompt": "A rectangle is 7 cm long and 3 cm wide. Circle True or False.",
+       "form_prompt": "A rectangle is 7 cm long and 3 cm wide. Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "False, True, True",
        "accept": [
-        "1"
+        "False, True, True",
+        "false, true, true"
        ],
-       "paper_answer": "14, 28, 42",
-       "answer_full": "14, 28, 42",
+       "paper_answer": "False, True, True",
+       "answer_full": "False, True, True",
        "points": 1,
-       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A rectangle is 7 cm long and 3 cm wide. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rectangle is 7 cm long and 3 cm wide. Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-5.png",
-       "source_lesson": {
-        "id": "G3_Years_months_weeks_and_days",
-        "title": "Years, months, weeks and days",
-        "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "ttable"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g3-years-months-weeks-and-days"
-      },
-      {
-       "id": "RUNG_measurement_G3-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "3.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Circle True or False. A month is always 4 weeks.",
-       "form_prompt": "Circle True or False. A month is always 4 weeks. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "False",
-       "answer_full": "False. 4 weeks = 28 days. Most months have 30 or 31 days.",
-       "points": 1,
-       "help": "Say: \"Circle True or False. A month is always 4 weeks.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle True or False. A month is always 4 weeks.\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "Perimeter = 7 + 3 True False Perimeter = 2 × (7 + 3) True False Perimeter = 20 cm True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-6.png",
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-5.png",
        "source_lesson": {
-        "id": "G3_Years_months_weeks_and_days",
-        "title": "Years, months, weeks and days",
-        "url": "/lessons/g3-years-months-weeks-and-days/",
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "g3-years-months-weeks-and-days"
+       "step": "g3-perimeter-of-a-rectangle"
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Circle all the rectangles with a perimeter of 20 cm.",
+       "form_prompt": "Circle all the rectangles with a perimeter of 20 cm.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 6 cm by 4 cm",
+        "b) 8 cm by 2 cm",
+        "c) 7 cm by 4 cm",
+        "d) 9 cm by 1 cm"
+       ],
+       "answer": "a), b) and d)",
+       "accept": [
+        "a), b) and d)",
+        "a",
+        ", b) and d)"
+       ],
+       "paper_answer": "a), b) and d)",
+       "answer_full": "a), b) and d)",
+       "points": 1,
+       "help": "Say: \"Circle all the rectangles with a perimeter of 20 cm.\" Read the choices: \"a) 6 cm by 4 cm\", \"b) 8 cm by 2 cm\", \"c) 7 cm by 4 cm\", \"d) 9 cm by 1 cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the rectangles with a perimeter of 20 cm.\" Read the choices: \"a) 6 cm by 4 cm\", \"b) 8 cm by 2 cm\", \"c) 7 cm by 4 cm\", \"d) 9 cm by 1 cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 6 cm by 4 cm b) 8 cm by 2 cm c) 7 cm by 4 cm d) 9 cm by 1 cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-perimeter-of-a-rectangle"
       },
       {
        "id": "RUNG_measurement_G3-rung-postb-7",
        "n": 7,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Circle the time it takes to brush your teeth.",
-       "form_prompt": "Circle the time it takes to brush your teeth.",
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "2 hours",
-        "2 seconds",
-        "2 minutes"
-       ],
-       "answer": "2 minutes",
+       "kind": "number",
+       "choices": [],
+       "answer": "250",
        "accept": [
-        "2 minutes"
+        "250"
        ],
-       "paper_answer": "2 minutes",
-       "answer_full": "2 minutes",
+       "paper_answer": "250 g",
+       "answer_full": "250 g",
        "points": 1,
-       "help": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 seconds\", \"2 minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 seconds\", \"2 minutes\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 hours 2 seconds 2 minutes",
+       "answer_line": "___ g",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-7.png",
        "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "Constant"
+        "problem": "Exit ticket 1",
+        "helper": "dial"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "450": "250",
+        "500": "300"
+       },
        "skill": 4,
-       "step": "g3-hours-minutes-and-seconds"
+       "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
       },
       {
        "id": "RUNG_measurement_G3-rung-postb-8",
        "n": 8,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Convert 300 seconds to minutes.",
-       "form_prompt": "Convert 300 seconds to minutes. 300 seconds = ___ minutes",
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "100",
        "accept": [
-        "5"
+        "100"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "paper_answer": "100 g",
+       "answer_full": "100 g",
        "points": 1,
-       "help": "Say: \"Convert 300 seconds to minutes.\" Read the answer line: \"300 seconds = blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 300 seconds to minutes.\" Read the answer line: \"300 seconds = blank minutes\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "300 seconds = ___ minutes",
+       "answer_line": "___ g",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-8.png",
        "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "dial"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "200": "100"
+       },
        "skill": 4,
-       "step": "g3-hours-minutes-and-seconds"
+       "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
       },
       {
        "id": "RUNG_measurement_G3-rung-postb-9",
        "n": 9,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Write 12:15 p.m. on the 24-hour clock.",
-       "form_prompt": "Write 12:15 p.m. on the 24-hour clock.",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
+       "prompt": "Write the digital time.",
+       "form_prompt": "Write the digital time.",
        "form": "as on paper",
        "kind": "time",
        "choices": [],
-       "answer": "12:15",
+       "answer": "2:50",
        "accept": [
-        "12:15"
+        "2:50"
        ],
-       "paper_answer": "12:15",
-       "answer_full": "12:15 (just after noon)",
+       "paper_answer": "2:50",
+       "answer_full": "2:50",
        "points": 1,
-       "help": "Say: \"Write 12:15 p.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 12:15 p.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-9.png",
        "source_lesson": {
-        "id": "G3_Convert_to_the_24_hour_clock",
-        "title": "Convert to the 24 hour clock",
-        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
+        "id": "G3_Convert_between_analogue_and_digital_times",
+        "title": "Convert between analogue and digital times",
+        "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "clock"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "20": "50"
+       },
        "skill": 5,
-       "step": "g3-convert-to-the-24-hour-clock"
+       "step": "g3-convert-between-analogue-and-digital-times"
       },
       {
        "id": "RUNG_measurement_G3-rung-postb-10",
        "n": 10,
        "ccss": [
-        "3.MD.A.1"
+        "2.MD.C.7"
        ],
-       "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Mo says: “Midnight is 24:00.” Circle True or False.",
-       "form_prompt": "Mo says: “Midnight is 24:00.” Circle True or False.",
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.7",
+       "prompt": "It is morning. Write the digital time.",
+       "form_prompt": "It is morning. Write the digital time. ___ a.m.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "time",
        "choices": [],
-       "answer": "False",
+       "answer": "6:45",
        "accept": [
-        "False",
-        "false"
+        "6:45"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. Midnight is 00:00.",
+       "paper_answer": "6:45 a.m",
+       "answer_full": "6:45 a.m.",
        "points": 1,
-       "help": "Say: \"Mo says: “Midnight is 24:00.” Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Mo says: “Midnight is 24:00.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "___ a.m.",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-postb-10.png",
        "source_lesson": {
-        "id": "G3_Convert_to_the_24_hour_clock",
-        "title": "Convert to the 24 hour clock",
-        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
+        "id": "G3_Convert_between_analogue_and_digital_times",
+        "title": "Convert between analogue and digital times",
+        "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
         "week": "W00",
-        "problem": "You Do 6",
-        "helper": "Constant"
+        "problem": "You Do 2",
+        "helper": "clock"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "6"
+       },
        "skill": 5,
-       "step": "g3-convert-to-the-24-hour-clock"
+       "step": "g3-convert-between-analogue-and-digital-times"
       },
       {
        "id": "RUNG_measurement_G3-rung-postb-11",
@@ -2095,16 +2076,6 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g3-partition-shapes-into-equal-areas",
-   "title": "Partition shapes into equal areas",
-   "ccss": "3.G.A.2",
-   "role": "key skill",
-   "lessons": [
-    "G3_Partition_shapes_into_equal_areas"
-   ]
-  },
-  {
-   "skill": 2,
    "step": "g3-what-is-area",
    "title": "What is area?",
    "ccss": "3.MD.C.5",
@@ -2114,33 +2085,43 @@
    ]
   },
   {
-   "skill": 3,
-   "step": "g3-years-months-weeks-and-days",
-   "title": "Years, months, weeks and days",
-   "ccss": "3.MD.A.1",
+   "skill": 2,
+   "step": "g3-area-as-multiplication",
+   "title": "Area as multiplication",
+   "ccss": "3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B",
    "role": "key skill",
    "lessons": [
-    "G3_Years_months_weeks_and_days"
+    "G3_Area_as_multiplication"
+   ]
+  },
+  {
+   "skill": 3,
+   "step": "g3-perimeter-of-a-rectangle",
+   "title": "Perimeter of a rectangle",
+   "ccss": "3.MD.D.8",
+   "role": "key skill",
+   "lessons": [
+    "G3_Perimeter_of_a_rectangle"
    ]
   },
   {
    "skill": 4,
-   "step": "g3-hours-minutes-and-seconds",
-   "title": "Hours, minutes and seconds",
-   "ccss": "3.MD.A.1",
+   "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+   "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+   "ccss": "3.MD.A.2",
    "role": "key skill",
    "lessons": [
-    "G3_Hours_minutes_and_seconds"
+    "G3_Measure_and_estimate_mass_and_liquid_volume"
    ]
   },
   {
    "skill": 5,
-   "step": "g3-convert-to-the-24-hour-clock",
-   "title": "Convert to the 24 hour clock",
+   "step": "g3-convert-between-analogue-and-digital-times",
+   "title": "Convert between analogue and digital times",
    "ccss": "3.MD.A.1",
    "role": "key skill",
    "lessons": [
-    "G3_Convert_to_the_24_hour_clock"
+    "G3_Convert_between_analogue_and_digital_times"
    ]
   },
   {

@@ -29,6 +29,16 @@
    "lessons_per_week": 2,
    "lessons": [
     {
+     "id": "K_Sort_count_find_total",
+     "title": "Sort into categories, count each group and find the total",
+     "week": "W00",
+     "codes": [
+      "K.MD.B.3",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
      "id": "K_Compare_lengths_and_heights",
      "title": "Compare lengths and heights",
      "week": "W00",
@@ -39,32 +49,19 @@
      "tested": true
     },
     {
-     "id": "K_Measure_mass",
-     "title": "Measure mass",
+     "id": "K_Compare_mass",
+     "title": "Compare mass",
      "week": "W00",
      "codes": [
-      "K.MD.A.1",
-      "K.MD.A.2 (readiness)",
       "K.MD.A.2"
      ],
      "tested": true
     },
     {
-     "id": "K_Full_and_empty",
-     "title": "Full and empty",
+     "id": "K_Compare_capacity",
+     "title": "Compare capacity",
      "week": "W00",
      "codes": [
-      "K.MD.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "K_Measure_capacity",
-     "title": "Measure capacity",
-     "week": "W00",
-     "codes": [
-      "K.MD.A.1",
-      "K.MD.A.2 (readiness)",
       "K.MD.A.2"
      ],
      "tested": true
@@ -72,163 +69,115 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 26,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.measurement.K Step pre 1",
+      "where": "RUNG.measurement.K Step pre 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.K Step pre 2",
+      "where": "RUNG.measurement.K Step pre 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.K Step pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Measure_mass as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.K Step pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Measure_mass as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.measurement.K Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Full_and_empty as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Compare_mass as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Full_and_empty as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Compare_mass as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Measure_capacity as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Compare_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Measure_capacity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.K Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Compare_lengths_and_heights as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.K Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Compare_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Measure_mass as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Measure_mass as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Full_and_empty as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Compare_mass as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Full_and_empty as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Compare_mass as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Measure_capacity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.K Step post 8",
-      "rule": "language",
-      "msg": "prompt has 17 words (the lesson's own wording)"
+      "msg": "no number to change: You Do 2 of K_Compare_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Measure_capacity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.K Step postb 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Compare_lengths_and_heights as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.K Step postb 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Compare_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of K_Measure_mass as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Measure_mass as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Full_and_empty as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Compare_mass as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Full_and_empty as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.K Step postb 7",
-      "rule": "language",
-      "msg": "prompt has 17 words (the lesson's own wording)"
+      "msg": "no number to change: Exit ticket 1 of K_Compare_mass as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Measure_capacity as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Compare_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Measure_capacity as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Compare_capacity as the lesson has it"
      }
     ]
    },
@@ -243,6 +192,98 @@
       {
        "id": "RUNG_measurement_K-rung-pre-1",
        "n": 1,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
+       "prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "frogs 3, cats 2, total 5",
+       "accept": [
+        "frogs 3, cats 2, total 5"
+       ],
+       "paper_answer": "frogs 3, cats 2, total 5",
+       "answer_full": "frogs 3, cats 2, total 5",
+       "points": 1,
+       "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-1.png",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "HT"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "3",
+        "8": "5"
+       },
+       "skill": 1,
+       "step": "k-sort-into-categories-count-each-group-and-find-the-total"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
+       "prompt": "Count each group. Circle the group with more.",
+       "form_prompt": "Count each group. Circle the group with more.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "balloons",
+        "bananas"
+       ],
+       "answer": "bananas",
+       "accept": [
+        "bananas"
+       ],
+       "paper_answer": "bananas",
+       "answer_full": "bananas (6 is more than 3)",
+       "points": 1,
+       "help": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "balloons bananas",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-2.png",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "hoops"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "6"
+       },
+       "skill": 1,
+       "step": "k-sort-into-categories-count-each-group-and-find-the-total"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-3",
+       "n": 3,
        "ccss": [
         "K.MD.A.1",
         "K.MD.A.2"
@@ -267,7 +308,7 @@
        "answer_line": "short long heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -278,12 +319,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "k-compare-lengths-and-heights"
       },
       {
-       "id": "RUNG_measurement_K-rung-pre-2",
-       "n": 2,
+       "id": "RUNG_measurement_K-rung-pre-4",
+       "n": 4,
        "ccss": [
         "K.MD.A.1",
         "K.MD.A.2"
@@ -311,7 +352,7 @@
        "answer_line": "shorter longer",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-4.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -322,105 +363,149 @@
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "k-compare-lengths-and-heights"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-pre-3",
-       "n": 3,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "The ball side is down. Is the mass of the ball 4 cubes?",
-       "form_prompt": "The ball side is down. Is the mass of the ball 4 cubes?",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "No",
-       "accept": [
-        "No",
-        "no"
-       ],
-       "paper_answer": "No",
-       "answer_full": "No. The ball is heavier than 4 cubes.",
-       "points": 1,
-       "help": "Say: \"The ball side is down. Is the mass of the ball 4 cubes?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The ball side is down. Is the mass of the ball 4 cubes?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-3.png",
-       "source_lesson": {
-        "id": "K_Measure_mass",
-        "title": "Measure mass",
-        "url": "/lessons/k-measure-mass/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "balance"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "k-measure-mass"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Count the cubes.",
-       "form_prompt": "Count the cubes. ___ cubes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "___ cubes",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-4.png",
-       "source_lesson": {
-        "id": "K_Measure_mass",
-        "title": "Measure mass",
-        "url": "/lessons/k-measure-mass/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "lv"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "k-measure-mass"
       },
       {
        "id": "RUNG_measurement_K-rung-pre-5",
        "n": 5,
        "ccss": [
-        "K.MD.A.1"
+        "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Which can hold the most water? Circle.",
-       "form_prompt": "Which can hold the most water? Circle.",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "The ball is ___ than the book. Circle the word.",
+       "form_prompt": "The ball is ___ than the book. Circle the word.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "heavier",
+        "lighter"
+       ],
+       "answer": "lighter",
+       "accept": [
+        "lighter"
+       ],
+       "paper_answer": "lighter",
+       "answer_full": "lighter",
+       "points": 1,
+       "help": "Say: \"The ball is ___ than the book. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The ball is ___ than the book. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "heavier lighter",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-5.png",
+       "source_lesson": {
+        "id": "K_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/k-compare-mass/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "scales_ab"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-compare-mass"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "pear",
+        "apple"
+       ],
+       "answer": "the apple",
+       "accept": [
+        "the apple"
+       ],
+       "paper_answer": "the apple",
+       "answer_full": "the apple",
+       "points": 1,
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"pear\", \"apple\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"pear\", \"apple\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "pear apple",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-6.png",
+       "source_lesson": {
+        "id": "K_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/k-compare-mass/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "scales_ab"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-compare-mass"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
+       "points": 1,
+       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-7.png",
+       "source_lesson": {
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "holds_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "k-compare-capacity"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -433,154 +518,27 @@
         "b"
        ],
        "paper_answer": "B",
-       "answer_full": "B (the bucket)",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Which can hold the most water? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Which can hold the most water? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-5.png",
-       "source_lesson": {
-        "id": "K_Full_and_empty",
-        "title": "Full and empty",
-        "url": "/lessons/k-full-and-empty/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "glasses_ab"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "k-full-and-empty"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Circle the glass that is nearly full.",
-       "form_prompt": "Circle the glass that is nearly full.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C"
-       ],
-       "answer": "B",
-       "accept": [
-        "B",
-        "b"
-       ],
-       "paper_answer": "B",
-       "answer_full": "B",
-       "points": 1,
-       "help": "Say: \"Circle the glass that is nearly full.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the glass that is nearly full.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "A B C",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-6.png",
-       "source_lesson": {
-        "id": "K_Full_and_empty",
-        "title": "Full and empty",
-        "url": "/lessons/k-full-and-empty/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "glasses_ab"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "k-full-and-empty"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-pre-7",
-       "n": 7,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "2 cups fill 1 glass. How many cups fill 2 glasses?",
-       "form_prompt": "2 cups fill 1 glass. How many cups fill 2 glasses? ___ cups",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"2 cups fill 1 glass. How many cups fill 2 glasses?\" Point to the picture. Read the answer line: \"blank cups\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 cups fill 1 glass. How many cups fill 2 glasses?\" Point to the picture. Read the answer line: \"blank cups\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "___ cups",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-7.png",
-       "source_lesson": {
-        "id": "K_Measure_capacity",
-        "title": "Measure capacity",
-        "url": "/lessons/k-measure-capacity/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "cups_fill"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "k-measure-capacity"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-pre-8",
-       "n": 8,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Count the full cups.",
-       "form_prompt": "Count the full cups. The capacity is ___ cups.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "The capacity is ___ cups.",
-       "scoring": "auto",
-       "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-8.png",
        "source_lesson": {
-        "id": "K_Measure_capacity",
-        "title": "Measure capacity",
-        "url": "/lessons/k-measure-capacity/",
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "cups_fill"
+        "problem": "You Do 1",
+        "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "k-measure-capacity"
+       "step": "k-compare-capacity"
       }
      ]
     },
@@ -594,6 +552,98 @@
       {
        "id": "RUNG_measurement_K-rung-post-1",
        "n": 1,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
+       "prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "frogs 4, cats 2, total 6",
+       "accept": [
+        "frogs 4, cats 2, total 6"
+       ],
+       "paper_answer": "frogs 4, cats 2, total 6",
+       "answer_full": "frogs 4, cats 2, total 6",
+       "points": 1,
+       "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-1.png",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "HT"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "4",
+        "8": "6"
+       },
+       "skill": 1,
+       "step": "k-sort-into-categories-count-each-group-and-find-the-total"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
+       "prompt": "Count each group. Circle the group with more.",
+       "form_prompt": "Count each group. Circle the group with more.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "balloons",
+        "bananas"
+       ],
+       "answer": "bananas",
+       "accept": [
+        "bananas"
+       ],
+       "paper_answer": "bananas",
+       "answer_full": "bananas (5 is more than 3)",
+       "points": 1,
+       "help": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "balloons bananas",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-2.png",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "hoops"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "5"
+       },
+       "skill": 1,
+       "step": "k-sort-into-categories-count-each-group-and-find-the-total"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-3",
+       "n": 3,
        "ccss": [
         "K.MD.A.1",
         "K.MD.A.2"
@@ -622,7 +672,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -633,12 +683,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "k-compare-lengths-and-heights"
       },
       {
-       "id": "RUNG_measurement_K-rung-post-2",
-       "n": 2,
+       "id": "RUNG_measurement_K-rung-post-4",
+       "n": 4,
        "ccss": [
         "K.MD.A.1",
         "K.MD.A.2"
@@ -667,7 +717,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-4.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -678,103 +728,105 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "k-compare-lengths-and-heights"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "The mass of the pencil is 3 cubes. Draw 3 cubes on the scale.",
-       "form_prompt": "The mass of the pencil is 3 cubes. Draw 3 cubes on the scale.",
-       "form": "as on paper",
-       "kind": "measure",
-       "choices": [],
-       "answer": "3 cubes drawn on the empty side",
-       "accept": [
-        "3 cubes drawn on the empty side",
-        "3"
-       ],
-       "paper_answer": "3 cubes drawn on the empty side",
-       "answer_full": "3 cubes drawn on the empty side.",
-       "points": 1,
-       "help": "Say: \"The mass of the pencil is 3 cubes. Draw 3 cubes on the scale.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The mass of the pencil is 3 cubes. Draw 3 cubes on the scale.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-3.png",
-       "source_lesson": {
-        "id": "K_Measure_mass",
-        "title": "Measure mass",
-        "url": "/lessons/k-measure-mass/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "W"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "k-measure-mass"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-post-4",
-       "n": 4,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Tiny says: “The mass of the bag is 5 cubes.” Circle True or False.",
-       "form_prompt": "Tiny says: “The mass of the bag is 5 cubes.” Circle True or False.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "False",
-       "accept": [
-        "False",
-        "false"
-       ],
-       "paper_answer": "False",
-       "answer_full": "False. The bag side is down: the bag is heavier.",
-       "points": 1,
-       "help": "Say: \"Tiny says: “The mass of the bag is 5 cubes.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Tiny says: “The mass of the bag is 5 cubes.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "True False",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-4.png",
-       "source_lesson": {
-        "id": "K_Measure_mass",
-        "title": "Measure mass",
-        "url": "/lessons/k-measure-mass/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "balance"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "k-measure-mass"
       },
       {
        "id": "RUNG_measurement_K-rung-post-5",
        "n": 5,
        "ccss": [
-        "K.MD.A.1"
+        "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Which can hold more? Circle.",
-       "form_prompt": "Which can hold more? Circle.",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the lighter one.",
+       "form_prompt": "Circle the lighter one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "crayon",
+        "book"
+       ],
+       "answer": "the crayon",
+       "accept": [
+        "the crayon"
+       ],
+       "paper_answer": "the crayon",
+       "answer_full": "the crayon",
+       "points": 1,
+       "help": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"crayon\", \"book\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"crayon\", \"book\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "crayon book",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-5.png",
+       "source_lesson": {
+        "id": "K_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/k-compare-mass/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "scales_ab"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-compare-mass"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "The can is ___ than the bottle. Circle the word.",
+       "form_prompt": "The can is ___ than the bottle. Circle the word.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "heavier",
+        "lighter"
+       ],
+       "answer": "lighter",
+       "accept": [
+        "lighter"
+       ],
+       "paper_answer": "lighter",
+       "answer_full": "lighter",
+       "points": 1,
+       "help": "Say: \"The can is ___ than the bottle. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The can is ___ than the bottle. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "heavier lighter",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-6.png",
+       "source_lesson": {
+        "id": "K_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/k-compare-mass/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "scales_ab"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-compare-mass"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -787,156 +839,71 @@
         "a"
        ],
        "paper_answer": "A",
-       "answer_full": "A (the bucket)",
+       "answer_full": "A",
        "points": 1,
-       "help": "Say: \"Which can hold more? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Which can hold more? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-5.png",
-       "source_lesson": {
-        "id": "K_Full_and_empty",
-        "title": "Full and empty",
-        "url": "/lessons/k-full-and-empty/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "glasses_ab"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "k-full-and-empty"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Circle the word.",
-       "form_prompt": "Circle the word.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "full",
-        "empty"
-       ],
-       "answer": "empty",
-       "accept": [
-        "empty"
-       ],
-       "paper_answer": "empty",
-       "answer_full": "empty",
-       "points": 1,
-       "help": "Say: \"Circle the word.\" Point to the picture. Read the choices: \"full\", \"empty\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the word.\" Point to the picture. Read the choices: \"full\", \"empty\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "full empty",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-6.png",
-       "source_lesson": {
-        "id": "K_Full_and_empty",
-        "title": "Full and empty",
-        "url": "/lessons/k-full-and-empty/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "glass"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "k-full-and-empty"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-post-7",
-       "n": 7,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "3 cups fill 1 bottle. How many cups fill 2 bottles?",
-       "form_prompt": "3 cups fill 1 bottle. How many cups fill 2 bottles? ___ cups",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Say: \"3 cups fill 1 bottle. How many cups fill 2 bottles?\" Point to the picture. Read the answer line: \"blank cups\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"3 cups fill 1 bottle. How many cups fill 2 bottles?\" Point to the picture. Read the answer line: \"blank cups\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "___ cups",
-       "scoring": "auto",
-       "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-7.png",
        "source_lesson": {
-        "id": "K_Measure_capacity",
-        "title": "Measure capacity",
-        "url": "/lessons/k-measure-capacity/",
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "cups_fill"
+        "problem": "You Do 2",
+        "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "k-measure-capacity"
+       "step": "k-compare-capacity"
       },
       {
        "id": "RUNG_measurement_K-rung-post-8",
        "n": 8,
        "ccss": [
-        "K.MD.A.1",
         "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?",
-       "form_prompt": "Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the container with the smaller capacity.",
+       "form_prompt": "Circle the container with the smaller capacity.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "Yes",
-        "No"
+        "A",
+        "B"
        ],
-       "answer": "No",
+       "answer": "B",
        "accept": [
-        "No",
-        "no"
+        "B",
+        "b"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. Each cup must be full.",
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the container with the smaller capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the container with the smaller capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-8.png",
        "source_lesson": {
-        "id": "K_Measure_capacity",
-        "title": "Measure capacity",
-        "url": "/lessons/k-measure-capacity/",
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "cups_fill"
+        "problem": "You Do 3",
+        "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "k-measure-capacity"
+       "step": "k-compare-capacity"
       }
      ]
     },
@@ -950,6 +917,97 @@
       {
        "id": "RUNG_measurement_K-rung-postb-1",
        "n": 1,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
+       "prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "frogs 6, cats 2, total 8",
+       "accept": [
+        "frogs 6, cats 2, total 8"
+       ],
+       "paper_answer": "frogs 6, cats 2, total 8",
+       "answer_full": "frogs 6, cats 2, total 8",
+       "points": 1,
+       "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-1.png",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "HT"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "6"
+       },
+       "skill": 1,
+       "step": "k-sort-into-categories-count-each-group-and-find-the-total"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
+       "prompt": "Count each group. Circle the group with more.",
+       "form_prompt": "Count each group. Circle the group with more.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "balloons",
+        "bananas"
+       ],
+       "answer": "bananas",
+       "accept": [
+        "bananas"
+       ],
+       "paper_answer": "bananas",
+       "answer_full": "bananas (5 is more than 4)",
+       "points": 1,
+       "help": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "balloons bananas",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-2.png",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "hoops"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "7": "5"
+       },
+       "skill": 1,
+       "step": "k-sort-into-categories-count-each-group-and-find-the-total"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-postb-3",
+       "n": 3,
        "ccss": [
         "K.MD.A.1",
         "K.MD.A.2"
@@ -978,7 +1036,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-1.png",
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-3.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -989,12 +1047,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "k-compare-lengths-and-heights"
       },
       {
-       "id": "RUNG_measurement_K-rung-postb-2",
-       "n": 2,
+       "id": "RUNG_measurement_K-rung-postb-4",
+       "n": 4,
        "ccss": [
         "K.MD.A.1",
         "K.MD.A.2"
@@ -1019,7 +1077,7 @@
        "answer_line": "short long heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-2.png",
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-4.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -1030,270 +1088,171 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "k-compare-lengths-and-heights"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-postb-3",
-       "n": 3,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle the heavier one.",
-       "form_prompt": "Circle the heavier one.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "can",
-        "apple"
-       ],
-       "answer": "the can",
-       "accept": [
-        "the can"
-       ],
-       "paper_answer": "the can",
-       "answer_full": "the can (6 cubes)",
-       "points": 1,
-       "help": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"can\", \"apple\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"can\", \"apple\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "can apple",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-3.png",
-       "source_lesson": {
-        "id": "K_Measure_mass",
-        "title": "Measure mass",
-        "url": "/lessons/k-measure-mass/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "labeled"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "k-measure-mass"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "The ball side is down. Is the mass of the ball 4 cubes?",
-       "form_prompt": "The ball side is down. Is the mass of the ball 4 cubes?",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "No",
-       "accept": [
-        "No",
-        "no"
-       ],
-       "paper_answer": "No",
-       "answer_full": "No. The ball is heavier than 4 cubes.",
-       "points": 1,
-       "help": "Say: \"The ball side is down. Is the mass of the ball 4 cubes?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The ball side is down. Is the mass of the ball 4 cubes?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-4.png",
-       "source_lesson": {
-        "id": "K_Measure_mass",
-        "title": "Measure mass",
-        "url": "/lessons/k-measure-mass/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "balance"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "k-measure-mass"
       },
       {
        "id": "RUNG_measurement_K-rung-postb-5",
        "n": 5,
        "ccss": [
-        "K.MD.A.1"
+        "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Circle the word.",
-       "form_prompt": "Circle the word.",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "How much heavier is the melon?",
+       "form_prompt": "How much heavier is the melon? 7 − 2 = ___ cubes",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "empty",
-        "nearly empty",
-        "nearly full",
-        "full"
-       ],
-       "answer": "full",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
        "accept": [
-        "full"
+        "5"
        ],
-       "paper_answer": "full",
-       "answer_full": "full",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"Circle the word.\" Point to the picture. Read the choices: \"empty\", \"nearly empty\", \"nearly full\", \"full\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the word.\" Point to the picture. Read the choices: \"empty\", \"nearly empty\", \"nearly full\", \"full\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How much heavier is the melon?\" Point to the picture. Read the answer line: \"7 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How much heavier is the melon?\" Point to the picture. Read the answer line: \"7 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "empty nearly empty nearly full full",
+       "answer_line": "7 − 2 = ___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-5.png",
        "source_lesson": {
-        "id": "K_Full_and_empty",
-        "title": "Full and empty",
-        "url": "/lessons/k-full-and-empty/",
+        "id": "K_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/k-compare-mass/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "glass"
+        "problem": "You Do 5",
+        "helper": "scales_ab"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "k-full-and-empty"
+       "step": "k-compare-mass"
       },
       {
        "id": "RUNG_measurement_K-rung-postb-6",
        "n": 6,
        "ccss": [
-        "K.MD.A.1"
+        "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Circle the words.",
-       "form_prompt": "Circle the words.",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "The ball is ___ than the book. Circle the word.",
+       "form_prompt": "The ball is ___ than the book. Circle the word.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "empty",
-        "nearly empty",
-        "nearly full",
-        "full"
+        "heavier",
+        "lighter"
        ],
-       "answer": "nearly full",
+       "answer": "lighter",
        "accept": [
-        "nearly full"
+        "lighter"
        ],
-       "paper_answer": "nearly full",
-       "answer_full": "nearly full",
+       "paper_answer": "lighter",
+       "answer_full": "lighter",
        "points": 1,
-       "help": "Say: \"Circle the words.\" Point to the picture. Read the choices: \"empty\", \"nearly empty\", \"nearly full\", \"full\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the words.\" Point to the picture. Read the choices: \"empty\", \"nearly empty\", \"nearly full\", \"full\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The ball is ___ than the book. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The ball is ___ than the book. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "empty nearly empty nearly full full",
+       "answer_line": "heavier lighter",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-6.png",
        "source_lesson": {
-        "id": "K_Full_and_empty",
-        "title": "Full and empty",
-        "url": "/lessons/k-full-and-empty/",
+        "id": "K_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/k-compare-mass/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "glass"
+        "problem": "Exit ticket 1",
+        "helper": "scales_ab"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "k-full-and-empty"
+       "step": "k-compare-mass"
       },
       {
        "id": "RUNG_measurement_K-rung-postb-7",
        "n": 7,
        "ccss": [
-        "K.MD.A.1",
         "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Tiny says: “The capacity of the bottle is 6 cups.” Look at the cups. Circle True or False.",
-       "form_prompt": "Tiny says: “The capacity of the bottle is 6 cups.” Look at the cups. Circle True or False.",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 7 cups ___ 2 cups",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "False",
+       "answer": ">",
        "accept": [
-        "False",
-        "false"
+        ">"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. The cups are not full.",
+       "paper_answer": ">",
+       "answer_full": ">",
        "points": 1,
-       "help": "Say: \"Tiny says: “The capacity of the bottle is 6 cups.” Look at the cups. Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Tiny says: “The capacity of the bottle is 6 cups.” Look at the cups. Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"7 cups blank 2 cups\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"7 cups blank 2 cups\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "7 cups ___ 2 cups",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-7.png",
        "source_lesson": {
-        "id": "K_Measure_capacity",
-        "title": "Measure capacity",
-        "url": "/lessons/k-measure-capacity/",
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "cups_fill"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "k-measure-capacity"
+       "step": "k-compare-capacity"
       },
       {
        "id": "RUNG_measurement_K-rung-postb-8",
        "n": 8,
        "ccss": [
-        "K.MD.A.1",
         "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "2 cups fill 1 glass. How many cups fill 2 glasses?",
-       "form_prompt": "2 cups fill 1 glass. How many cups fill 2 glasses? ___ cups",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Count the cups. Write <, > or =.",
+       "form_prompt": "Count the cups. Write <, > or =. 3 ___ 6",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "<",
        "accept": [
-        "4"
+        "<"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "<",
+       "answer_full": "<",
        "points": 1,
-       "help": "Say: \"2 cups fill 1 glass. How many cups fill 2 glasses?\" Point to the picture. Read the answer line: \"blank cups\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 cups fill 1 glass. How many cups fill 2 glasses?\" Point to the picture. Read the answer line: \"blank cups\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 6\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 6\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ cups",
+       "answer_line": "3 ___ 6",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-8.png",
        "source_lesson": {
-        "id": "K_Measure_capacity",
-        "title": "Measure capacity",
-        "url": "/lessons/k-measure-capacity/",
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "cups_fill"
+        "problem": "You Do 5",
+        "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "k-measure-capacity"
+       "step": "k-compare-capacity"
       }
      ]
     }
@@ -1311,6 +1270,16 @@
  "key_skills": [
   {
    "skill": 1,
+   "step": "k-sort-into-categories-count-each-group-and-find-the-total",
+   "title": "Sort into categories, count each group and find the total",
+   "ccss": "K.MD.B.3, K.CC.B.5",
+   "role": "key skill",
+   "lessons": [
+    "K_Sort_count_find_total"
+   ]
+  },
+  {
+   "skill": 2,
    "step": "k-compare-lengths-and-heights",
    "title": "Compare lengths and heights",
    "ccss": "K.MD.A.1, K.MD.A.2",
@@ -1320,33 +1289,23 @@
    ]
   },
   {
-   "skill": 2,
-   "step": "k-measure-mass",
-   "title": "Measure mass",
-   "ccss": "K.MD.A.1, K.MD.A.2",
-   "role": "key skill",
-   "lessons": [
-    "K_Measure_mass"
-   ]
-  },
-  {
    "skill": 3,
-   "step": "k-full-and-empty",
-   "title": "Full and empty",
-   "ccss": "K.MD.A.1",
+   "step": "k-compare-mass",
+   "title": "Compare mass",
+   "ccss": "K.MD.A.2",
    "role": "key skill",
    "lessons": [
-    "K_Full_and_empty"
+    "K_Compare_mass"
    ]
   },
   {
    "skill": 4,
-   "step": "k-measure-capacity",
-   "title": "Measure capacity",
-   "ccss": "K.MD.A.1, K.MD.A.2",
+   "step": "k-compare-capacity",
+   "title": "Compare capacity",
+   "ccss": "K.MD.A.2",
    "role": "key skill",
    "lessons": [
-    "K_Measure_capacity"
+    "K_Compare_capacity"
    ]
   }
  ],

@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W14",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G5_Add_and_subtract_simple_fractions",
      "title": "Add and subtract simple fractions",
-     "week": "W12",
+     "week": "W09",
      "codes": [
       "5.NF.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G5_Add_and_subtract_any_two_fractions",
      "title": "Add and subtract any two fractions",
-     "week": "W13",
+     "week": "W10",
      "codes": [
       "5.NF.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G5_Add_mixed_numbers",
      "title": "Add mixed numbers",
-     "week": "W13",
+     "week": "W10",
      "codes": [
       "5.NF.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G5_Subtract_mixed_numbers",
      "title": "Subtract mixed numbers",
-     "week": "W13",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -68,7 +68,7 @@
     {
      "id": "G5_Multi_step_problems",
      "title": "Multi-step problems",
-     "week": "W14",
+     "week": "W11",
      "codes": [
       "5.NF.A.2"
      ],
@@ -180,7 +180,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W12",
+        "week": "W09",
         "problem": "You Do 7",
         "helper": "col"
        },
@@ -222,7 +222,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -264,7 +264,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -306,7 +306,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W13",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -344,7 +344,7 @@
         "id": "G5_Multi_step_problems",
         "title": "Multi-step problems",
         "url": "/lessons/g5-multi-step-problems/",
-        "week": "W14",
+        "week": "W11",
         "problem": "Exit ticket 2",
         "helper": "story"
        },
@@ -393,7 +393,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W12",
+        "week": "W09",
         "problem": "You Do 7 (post)",
         "helper": "col"
        },
@@ -435,7 +435,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 3 (post)",
         "helper": "E"
        },
@@ -473,7 +473,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 8",
         "helper": "E"
        },
@@ -507,7 +507,7 @@
        "help": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "False True It is not, because ___",
+       "answer_line": "False True because ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-4.png",
@@ -515,7 +515,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W13",
+        "week": "W11",
         "problem": "You Do 8",
         "helper": "E"
        },
@@ -553,7 +553,7 @@
         "id": "G5_Multi_step_problems",
         "title": "Multi-step problems",
         "url": "/lessons/g5-multi-step-problems/",
-        "week": "W14",
+        "week": "W11",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -567,12 +567,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W14",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G5_Add_and_subtract_simple_fractions",
      "title": "Add and subtract simple fractions",
-     "week": "W12",
+     "week": "W10",
      "codes": [
       "5.NF.A.1"
      ],
@@ -581,7 +581,7 @@
     {
      "id": "G5_Add_and_subtract_any_two_fractions",
      "title": "Add and subtract any two fractions",
-     "week": "W13",
+     "week": "W10",
      "codes": [
       "5.NF.A.1"
      ],
@@ -590,7 +590,7 @@
     {
      "id": "G5_Add_mixed_numbers",
      "title": "Add mixed numbers",
-     "week": "W13",
+     "week": "W10",
      "codes": [
       "5.NF.A.1"
      ],
@@ -599,7 +599,7 @@
     {
      "id": "G5_Subtract_mixed_numbers",
      "title": "Subtract mixed numbers",
-     "week": "W14",
+     "week": "W10",
      "codes": [
       "5.NF.A.1"
      ],
@@ -677,7 +677,7 @@
      "name": "Pre-assessment",
      "paper": "g5-fractions-a/priority-pre.pdf",
      "key": "g5-fractions-a/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 5,
      "items": [
       {
@@ -711,7 +711,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W12",
+        "week": "W10",
         "problem": "You Do 7",
         "helper": "col"
        },
@@ -749,7 +749,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W12",
+        "week": "W10",
         "problem": "You Do 8",
         "helper": "stack"
        },
@@ -791,7 +791,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -833,7 +833,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -875,7 +875,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W14",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -924,7 +924,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W12",
+        "week": "W10",
         "problem": "You Do 7 (post)",
         "helper": "col"
        },
@@ -962,7 +962,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W12",
+        "week": "W10",
         "problem": "You Do 8 (post)",
         "helper": "stack"
        },
@@ -1004,7 +1004,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 3 (post)",
         "helper": "E"
        },
@@ -1042,7 +1042,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 8",
         "helper": "E"
        },
@@ -1076,7 +1076,7 @@
        "help": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "False True It is not, because ___",
+       "answer_line": "False True because ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-5.png",
@@ -1084,7 +1084,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W14",
+        "week": "W10",
         "problem": "You Do 8",
         "helper": "E"
        },
@@ -1098,12 +1098,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W14",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G5_Add_and_subtract_simple_fractions",
      "title": "Add and subtract simple fractions",
-     "week": "W12",
+     "week": "W09",
      "codes": [
       "5.NF.A.1"
      ],
@@ -1112,7 +1112,7 @@
     {
      "id": "G5_Add_and_subtract_any_two_fractions",
      "title": "Add and subtract any two fractions",
-     "week": "W13",
+     "week": "W10",
      "codes": [
       "5.NF.A.1"
      ],
@@ -1121,7 +1121,7 @@
     {
      "id": "G5_Add_mixed_numbers",
      "title": "Add mixed numbers",
-     "week": "W13",
+     "week": "W10",
      "codes": [
       "5.NF.A.1"
      ],
@@ -1130,7 +1130,7 @@
     {
      "id": "G5_Subtract_mixed_numbers",
      "title": "Subtract mixed numbers",
-     "week": "W14",
+     "week": "W10",
      "codes": [
       "5.NF.A.1"
      ],
@@ -1208,7 +1208,7 @@
      "name": "Pre-assessment",
      "paper": "g5-fractions-a/essential-pre.pdf",
      "key": "g5-fractions-a/essential-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 5,
      "items": [
       {
@@ -1242,7 +1242,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W12",
+        "week": "W09",
         "problem": "You Do 7",
         "helper": "col"
        },
@@ -1280,7 +1280,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W12",
+        "week": "W09",
         "problem": "You Do 8",
         "helper": "stack"
        },
@@ -1322,7 +1322,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -1364,7 +1364,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -1406,7 +1406,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W14",
+        "week": "W10",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -1455,7 +1455,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W12",
+        "week": "W09",
         "problem": "You Do 7 (post)",
         "helper": "col"
        },
@@ -1493,7 +1493,7 @@
         "id": "G5_Add_and_subtract_simple_fractions",
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "week": "W12",
+        "week": "W09",
         "problem": "You Do 8 (post)",
         "helper": "stack"
        },
@@ -1535,7 +1535,7 @@
         "id": "G5_Add_and_subtract_any_two_fractions",
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 3 (post)",
         "helper": "E"
        },
@@ -1573,7 +1573,7 @@
         "id": "G5_Add_mixed_numbers",
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
-        "week": "W13",
+        "week": "W10",
         "problem": "You Do 8",
         "helper": "E"
        },
@@ -1607,7 +1607,7 @@
        "help": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "False True It is not, because ___",
+       "answer_line": "False True because ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-5.png",
@@ -1615,7 +1615,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W14",
+        "week": "W10",
         "problem": "You Do 8",
         "helper": "E"
        },
@@ -1642,9 +1642,9 @@
   "skills": [
    {
     "n": 1,
-    "key_lesson": "G5_Add_and_subtract_any_two_fractions",
-    "key_title": "Add and subtract any two fractions",
-    "key_slug": "g5-add-and-subtract-any-two-fractions",
+    "key_lesson": "G5_Add_and_subtract_simple_fractions",
+    "key_title": "Add and subtract simple fractions",
+    "key_slug": "g5-add-and-subtract-simple-fractions",
     "ccss": [
      "5.NF.A.1"
     ],
@@ -1676,9 +1676,9 @@
     ],
     "rungs": {
      "G2": {
-      "slug": "g2-understand-the-numerators-of-non-unit-fractions",
-      "lesson": "G2_Understand_the_numerators_of_non_unit_fractions",
-      "title": "Understand the numerators of non-unit fractions"
+      "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+      "lesson": "G2_Partition_rectangle_rows_columns_squares",
+      "title": "Partition a rectangle into rows and columns of squares"
      },
      "G3": {
       "slug": "g3-understand-improper-fractions",
@@ -1707,7 +1707,7 @@
      "level": "WARN",
      "where": "G5.NF.1 Part 1 2",
      "rule": "numbers",
-     "msg": "no number to change: You Do 6 of G2_Understand_the_numerators_of_non_unit_fractions as the lesson has it"
+     "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
     },
     {
      "level": "WARN",
@@ -1775,42 +1775,43 @@
     "id": "G5_NF_1-part1-G2-2",
     "n": 2,
     "ccss": [
-     "2.G.A.3"
+     "2.G.A.2"
     ],
     "review": false,
-    "ccss_label": "2.G.A.3",
-    "prompt": "Complete.",
-    "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
-    "kind": "number",
+    "ccss_label": "2.G.A.2",
+    "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+    "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
     "choices": [],
-    "answer": "1",
+    "answer": "2; 5; 10",
     "accept": [
-     "1"
+     "2; 5; 10",
+     "2, 5, 10"
     ],
-    "paper_answer": "4 and 3",
-    "answer_full": "4 and 3",
+    "paper_answer": "2 rows of 5",
+    "answer_full": "2 rows of 5 · 10 squares",
     "points": 1,
-    "help": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": null,
-    "scoring": "auto",
+    "answer_line": "___ rows ___ in each row ___ squares",
+    "scoring": "teacher",
     "picture": true,
     "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-part1-G2-2.png",
     "source_lesson": {
-     "id": "G2_Understand_the_numerators_of_non_unit_fractions",
-     "title": "Understand the numerators of non-unit fractions",
-     "url": "/lessons/g2-understand-the-numerators-of-non-unit-fractions/",
+     "id": "G2_Partition_rectangle_rows_columns_squares",
+     "title": "Partition a rectangle into rows and columns of squares",
+     "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
      "week": "W00",
-     "problem": "You Do 6",
-     "helper": "Constant"
+     "problem": "You Do 1",
+     "helper": "rect_grid"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G2",
     "skill": 2,
-    "rung": "g2-understand-the-numerators-of-non-unit-fractions"
+    "rung": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
    },
    {
     "id": "G5_NF_1-part1-G3-1",
@@ -1949,13 +1950,14 @@
     "review": false,
     "ccss_label": "4.NF.B.3",
     "prompt": "Find the missing mixed number.",
-    "form_prompt": "Find the missing mixed number.",
-    "form": "as on paper",
-    "kind": "fraction",
+    "form_prompt": "Find the missing mixed number. Type the 2 answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
     "choices": [],
-    "answer": "3 2/5",
+    "answer": "4; 4/5",
     "accept": [
-     "3 2/5"
+     "4; 4/5",
+     "4, 4/5"
     ],
     "paper_answer": "3 2/5",
     "answer_full": "3 2/5 (1 + 3 = 4; 2/5 + 2/5 = 4/5)",

@@ -38,10 +38,12 @@
      "tested": true
     },
     {
-     "id": "PK_My_day_and_night",
-     "title": "My day and night",
+     "id": "PK_Compare_mass_spring",
+     "title": "Compare mass",
      "week": "W00",
-     "codes": [],
+     "codes": [
+      "K.MD.A.2"
+     ],
      "tested": true
     },
     {
@@ -54,8 +56,8 @@
      "tested": true
     },
     {
-     "id": "PK_Compare_length",
-     "title": "Compare length",
+     "id": "PK_Compare_height",
+     "title": "Compare height",
      "week": "W00",
      "codes": [
       "K.MD.A.2"
@@ -65,7 +67,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 36,
+    "warn": 24,
     "findings": [
      {
       "level": "WARN",
@@ -82,38 +84,14 @@
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step pre 3",
-      "rule": "ccss",
-      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step pre 3",
-      "rule": "ccss",
-      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_My_day_and_night as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step pre 4",
-      "rule": "ccss",
-      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step pre 4",
-      "rule": "ccss",
-      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_My_day_and_night as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
@@ -131,13 +109,13 @@
       "level": "WARN",
       "where": "RUNG.measurement.PK Step pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Compare_length as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Compare_length as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compare_height as the lesson has it"
      },
      {
       "level": "WARN",
@@ -154,38 +132,14 @@
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 3",
-      "rule": "ccss",
-      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step post 3",
-      "rule": "ccss",
-      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_My_day_and_night as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step post 4",
-      "rule": "ccss",
-      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step post 4",
-      "rule": "ccss",
-      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+      "msg": "no number to change: You Do 2 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_My_day_and_night as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
@@ -203,13 +157,13 @@
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Compare_length as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Compare_height as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Compare_length as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_height as the lesson has it"
      },
      {
       "level": "WARN",
@@ -226,38 +180,14 @@
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 3",
-      "rule": "ccss",
-      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step postb 3",
-      "rule": "ccss",
-      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_My_day_and_night as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step postb 4",
-      "rule": "ccss",
-      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step postb 4",
-      "rule": "ccss",
-      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_My_day_and_night as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
@@ -275,13 +205,13 @@
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Compare_length as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Compare_length as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compare_height as the lesson has it"
      }
     ]
    },
@@ -290,7 +220,7 @@
      "name": "Before",
      "paper": "rung-measurement-pk/rung-pre.pdf",
      "key": "rung-measurement-pk/rung-pre-key.pdf",
-     "pages": 4,
+     "pages": 3,
      "minutes": 10,
      "items": [
       {
@@ -377,54 +307,12 @@
        "id": "RUNG_measurement_PK-rung-pre-3",
        "n": 3,
        "ccss": [
-        "K.MD.A.1",
         "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "first",
-       "accept": [
-        "first"
-       ],
-       "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
-       "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
-       "points": 1,
-       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-3.png",
-       "source_lesson": {
-        "id": "PK_My_day_and_night",
-        "title": "My day and night",
-        "url": "/lessons/pk-my-day-and-night/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "opts"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-my-day-and-night"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the heavier object.",
+       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -432,28 +320,68 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the pajamas",
-       "answer_full": "the pajamas (on the right)",
+       "paper_answer": "the brick; “It went down",
+       "answer_full": "the brick; “It went down. It is lower.”",
        "points": 1,
-       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-compare-mass-spring"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the heavier object.",
+       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the bucket",
+       "answer_full": "the bucket (its side is lower)",
+       "points": 1,
+       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-4.png",
        "source_lesson": {
-        "id": "PK_My_day_and_night",
-        "title": "My day and night",
-        "url": "/lessons/pk-my-day-and-night/",
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
         "week": "W00",
         "problem": "You Do 1",
-        "helper": "opts"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "pk-my-day-and-night"
+       "step": "pk-compare-mass-spring"
       },
       {
        "id": "RUNG_measurement_PK-rung-pre-5",
@@ -543,38 +471,37 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Compare the ends. Circle the longer one.",
-       "form_prompt": "Compare the ends. Circle the longer one.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the taller one.",
+       "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "answer": "1",
        "accept": [
-        "the purple ribbon. “The ribbon is longer than the pencil.”",
-        "the purple ribbon. “the ribbon is longer than the pencil.”"
+        "1"
        ],
-       "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
-       "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "paper_answer": "the tree",
+       "answer_full": "the tree",
        "points": 1,
-       "help": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-7.png",
        "source_lesson": {
-        "id": "PK_Compare_length",
-        "title": "Compare length",
-        "url": "/lessons/pk-compare-length/",
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "lengths"
+        "problem": "You Do 1",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "pk-compare-length"
+       "step": "pk-compare-height"
       },
       {
        "id": "RUNG_measurement_PK-rung-pre-8",
@@ -584,8 +511,8 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the longer worm.",
-       "form_prompt": "Circle the longer worm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the shorter tower.",
+       "form_prompt": "Circle the shorter tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -593,28 +520,28 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the pink worm",
-       "answer_full": "the pink worm (top)",
+       "paper_answer": "the blue tower",
+       "answer_full": "the blue tower",
        "points": 1,
-       "help": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-8.png",
        "source_lesson": {
-        "id": "PK_Compare_length",
-        "title": "Compare length",
-        "url": "/lessons/pk-compare-length/",
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "pk-compare-length"
+       "step": "pk-compare-height"
       }
      ]
     },
@@ -622,7 +549,7 @@
      "name": "After · Form A",
      "paper": "rung-measurement-pk/rung-post.pdf",
      "key": "rung-measurement-pk/rung-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 10,
      "items": [
       {
@@ -709,13 +636,12 @@
        "id": "RUNG_measurement_PK-rung-post-3",
        "n": 3,
        "ccss": [
-        "K.MD.A.1",
         "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle what we do in the day.",
-       "form_prompt": "Circle what we do in the day. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the lighter object.",
+       "form_prompt": "Circle the lighter object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -723,40 +649,39 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the breakfast bowl",
-       "answer_full": "the breakfast bowl (on the right)",
+       "paper_answer": "the teddy",
+       "answer_full": "the teddy (its side is higher)",
        "points": 1,
-       "help": "Say: \"Circle what we do in the day.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle what we do in the day.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the lighter object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the lighter object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-3.png",
        "source_lesson": {
-        "id": "PK_My_day_and_night",
-        "title": "My day and night",
-        "url": "/lessons/pk-my-day-and-night/",
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
         "week": "W00",
         "problem": "You Do 2",
-        "helper": "opts"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "pk-my-day-and-night"
+       "step": "pk-compare-mass-spring"
       },
       {
        "id": "RUNG_measurement_PK-rung-post-4",
        "n": 4,
        "ccss": [
-        "K.MD.A.1",
         "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Match each picture to day or night.",
-       "form_prompt": "Match each picture to day or night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the heavier object.",
+       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -764,28 +689,28 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the bed to night",
-       "answer_full": "the bed to night (moon); the school to day (sun)",
+       "paper_answer": "the shell",
+       "answer_full": "the shell (its side is lower)",
        "points": 1,
-       "help": "Say: \"Match each picture to day or night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Match each picture to day or night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-4.png",
        "source_lesson": {
-        "id": "PK_My_day_and_night",
-        "title": "My day and night",
-        "url": "/lessons/pk-my-day-and-night/",
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
         "week": "W00",
         "problem": "You Do 3",
-        "helper": "match"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "pk-my-day-and-night"
+       "step": "pk-compare-mass-spring"
       },
       {
        "id": "RUNG_measurement_PK-rung-post-5",
@@ -875,8 +800,8 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the shorter pencil.",
-       "form_prompt": "Circle the shorter pencil. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the tallest flower.",
+       "form_prompt": "Circle the tallest flower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -884,28 +809,28 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the purple pencil",
-       "answer_full": "the purple pencil (bottom)",
+       "paper_answer": "the yellow flower",
+       "answer_full": "the yellow flower (middle)",
        "points": 1,
-       "help": "Say: \"Circle the shorter pencil.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the shorter pencil.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the tallest flower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the tallest flower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-7.png",
        "source_lesson": {
-        "id": "PK_Compare_length",
-        "title": "Compare length",
-        "url": "/lessons/pk-compare-length/",
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "pk-compare-length"
+       "step": "pk-compare-height"
       },
       {
        "id": "RUNG_measurement_PK-rung-post-8",
@@ -915,37 +840,38 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the 2 ribbons that are the same length.",
-       "form_prompt": "Circle the 2 ribbons that are the same length. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Find the taller one. Explain: “The ___ is taller.”",
+       "form_prompt": "Find the taller one. Explain: “The ___ is taller.”",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the child in green. “The girl is taller than the boy.”",
        "accept": [
-        "1"
+        "the child in green. “The girl is taller than the boy.”",
+        "the child in green. “the girl is taller than the boy.”"
        ],
-       "paper_answer": "the red ribbon and the green ribbon",
-       "answer_full": "the red ribbon and the green ribbon (top and bottom)",
+       "paper_answer": "the child in green. “The girl is taller than the boy.”",
+       "answer_full": "the child in green. “The girl is taller than the boy.”",
        "points": 1,
-       "help": "Say: \"Circle the 2 ribbons that are the same length.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the 2 ribbons that are the same length.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Find the taller one. Explain: “The ___ is taller.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the taller one. Explain: “The ___ is taller.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-8.png",
        "source_lesson": {
-        "id": "PK_Compare_length",
-        "title": "Compare length",
-        "url": "/lessons/pk-compare-length/",
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "_w"
+        "problem": "Exit ticket 1",
+        "helper": "heights"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "pk-compare-length"
+       "step": "pk-compare-height"
       }
      ]
     },
@@ -953,7 +879,7 @@
      "name": "After · Form B",
      "paper": "rung-measurement-pk/rung-postb.pdf",
      "key": "rung-measurement-pk/rung-postb-key.pdf",
-     "pages": 4,
+     "pages": 3,
      "minutes": 10,
      "items": [
       {
@@ -1040,54 +966,12 @@
        "id": "RUNG_measurement_PK-rung-postb-3",
        "n": 3,
        "ccss": [
-        "K.MD.A.1",
         "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "first",
-       "accept": [
-        "first"
-       ],
-       "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
-       "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
-       "points": 1,
-       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-3.png",
-       "source_lesson": {
-        "id": "PK_My_day_and_night",
-        "title": "My day and night",
-        "url": "/lessons/pk-my-day-and-night/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "opts"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-my-day-and-night"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the heavier object.",
+       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1095,28 +979,68 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the pajamas",
-       "answer_full": "the pajamas (on the right)",
+       "paper_answer": "the brick; “It went down",
+       "answer_full": "the brick; “It went down. It is lower.”",
        "points": 1,
-       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-compare-mass-spring"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the heavier object.",
+       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the bucket",
+       "answer_full": "the bucket (its side is lower)",
+       "points": 1,
+       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-4.png",
        "source_lesson": {
-        "id": "PK_My_day_and_night",
-        "title": "My day and night",
-        "url": "/lessons/pk-my-day-and-night/",
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
         "week": "W00",
         "problem": "You Do 1",
-        "helper": "opts"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "pk-my-day-and-night"
+       "step": "pk-compare-mass-spring"
       },
       {
        "id": "RUNG_measurement_PK-rung-postb-5",
@@ -1206,38 +1130,37 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Compare the ends. Circle the longer one.",
-       "form_prompt": "Compare the ends. Circle the longer one.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the taller one.",
+       "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "answer": "1",
        "accept": [
-        "the purple ribbon. “The ribbon is longer than the pencil.”",
-        "the purple ribbon. “the ribbon is longer than the pencil.”"
+        "1"
        ],
-       "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
-       "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "paper_answer": "the tree",
+       "answer_full": "the tree",
        "points": 1,
-       "help": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-7.png",
        "source_lesson": {
-        "id": "PK_Compare_length",
-        "title": "Compare length",
-        "url": "/lessons/pk-compare-length/",
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "lengths"
+        "problem": "You Do 1",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "pk-compare-length"
+       "step": "pk-compare-height"
       },
       {
        "id": "RUNG_measurement_PK-rung-postb-8",
@@ -1247,8 +1170,8 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the longer worm.",
-       "form_prompt": "Circle the longer worm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the shorter tower.",
+       "form_prompt": "Circle the shorter tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1256,28 +1179,28 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the pink worm",
-       "answer_full": "the pink worm (top)",
+       "paper_answer": "the blue tower",
+       "answer_full": "the blue tower",
        "points": 1,
-       "help": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-8.png",
        "source_lesson": {
-        "id": "PK_Compare_length",
-        "title": "Compare length",
-        "url": "/lessons/pk-compare-length/",
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "pk-compare-length"
+       "step": "pk-compare-height"
       }
      ]
     }
@@ -1305,12 +1228,12 @@
   },
   {
    "skill": 2,
-   "step": "pk-my-day-and-night",
-   "title": "My day and night",
-   "ccss": "",
+   "step": "pk-compare-mass-spring",
+   "title": "Compare mass",
+   "ccss": "K.MD.A.2",
    "role": "key skill",
    "lessons": [
-    "PK_My_day_and_night"
+    "PK_Compare_mass_spring"
    ]
   },
   {
@@ -1325,12 +1248,12 @@
   },
   {
    "skill": 4,
-   "step": "pk-compare-length",
-   "title": "Compare length",
+   "step": "pk-compare-height",
+   "title": "Compare height",
    "ccss": "K.MD.A.2",
    "role": "key skill",
    "lessons": [
-    "PK_Compare_length"
+    "PK_Compare_height"
    ]
   }
  ],

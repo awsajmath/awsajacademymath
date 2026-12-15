@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Geometry pathway · review day",
      "paper": "quiz-path-geometry-k/w01.pdf",
      "key": "quiz-path-geometry-k/w01-key.pdf",
@@ -54,7 +56,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 9,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -103,12 +105,6 @@
         "where": "quiz-path-geometry-k W01 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-k W01 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -219,22 +215,22 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "The bus moves 3 squares backwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 3 squares backwards. Draw a dot where it stops.",
+       "prompt": "The car moves forwards to the dot. How many squares?",
+       "form_prompt": "The car moves forwards to the dot. How many squares? ___ squares",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a dot in the 6th square",
+       "answer": "3",
        "accept": [
-        "a dot in the 6th square"
+        "3"
        ],
-       "paper_answer": "a dot in the 6th square",
-       "answer_full": "a dot in the 6th square",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "The bus moves 3 squares backwards. Draw a dot where it stops.",
-       "read_aloud": "The bus moves 3 squares backwards. Draw a dot where it stops.",
+       "help": "The car moves forwards to the dot. How many squares?",
+       "read_aloud": "The car moves forwards to the dot. How many squares?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -248,7 +244,7 @@
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
         "slug": "k-describe-position-forwards-and-backwards",
         "week": "Week 1",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": "track"
        },
        "how": "as in the lesson, no number to change",
@@ -267,28 +263,22 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "The car moves 4 squares backwards. Which square does it stop on?",
-       "form_prompt": "The car moves 4 squares backwards. Which square does it stop on?",
+       "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 1",
-        "b) 2",
-        "c) 3"
-       ],
-       "answer": "b) 2",
+       "kind": "text",
+       "choices": [],
+       "answer": "a dot in the 4th square",
        "accept": [
-        "b) 2",
-        "b",
-        "2"
+        "a dot in the 4th square"
        ],
-       "paper_answer": "b) 2",
-       "answer_full": "b) 2",
+       "paper_answer": "a dot in the 4th square",
+       "answer_full": "a dot in the 4th square",
        "points": 1,
-       "help": "The car moves 4 squares backwards. Which square does it stop on? Is it a) 1, b) 2 or c) 3?",
-       "read_aloud": "The car moves 4 squares backwards. Which square does it stop on? Is it a) 1, b) 2 or c) 3?",
+       "help": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "read_aloud": "The bus moves 2 squares forwards. Draw a dot where it stops.",
        "model_boxes": false,
-       "answer_line": "a) 1 b) 2 c) 3",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -302,7 +292,7 @@
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
         "slug": "k-describe-position-forwards-and-backwards",
         "week": "Week 1",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": "track"
        },
        "how": "as in the lesson, no number to change",
@@ -321,8 +311,8 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "Look at the heart. Circle the word. The heart is ___ the square.",
-       "form_prompt": "Look at the heart. Circle the word. The heart is ___ the square.",
+       "prompt": "The yellow cube is ___ the green cube. Circle the word.",
+       "form_prompt": "The yellow cube is ___ the green cube. Circle the word.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -333,10 +323,10 @@
        "paper_answer": "above",
        "answer_full": "above",
        "points": 1,
-       "help": "Look at the heart. Circle the word. The heart is the square.",
-       "read_aloud": "Look at the heart. Circle the word. The heart is the square.",
+       "help": "The yellow cube is the green cube. Circle the word.",
+       "read_aloud": "The yellow cube is the green cube. Circle the word.",
        "model_boxes": false,
-       "answer_line": "above behind",
+       "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -350,8 +340,8 @@
         "url": "/lessons/k-describe-position-above-and-below/",
         "slug": "k-describe-position-above-and-below",
         "week": "Week 1",
-        "problem": "You Do 6",
-        "helper": "stack_v"
+        "problem": "You Do 3",
+        "helper": "tower"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -369,22 +359,22 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "The heart is ___ the star. Circle the word.",
-       "form_prompt": "The heart is ___ the star. Circle the word.",
-       "form": "as on paper",
+       "prompt": "Color the top cube red. Color the bottom cube blue.",
+       "form_prompt": "Color the top cube red. Color the bottom cube blue. Which one? Type top or bottom.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "above",
+       "answer": "top",
        "accept": [
-        "above"
+        "top"
        ],
-       "paper_answer": "above",
-       "answer_full": "above",
+       "paper_answer": "top cube red, bottom cube blue",
+       "answer_full": "top cube red, bottom cube blue",
        "points": 1,
-       "help": "The heart is the star. Circle the word.",
-       "read_aloud": "The heart is the star. Circle the word.",
+       "help": "Color the top cube red. Color the bottom cube blue.",
+       "read_aloud": "Color the top cube red. Color the bottom cube blue.",
        "model_boxes": false,
-       "answer_line": "above below",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -398,11 +388,11 @@
         "url": "/lessons/k-describe-position-above-and-below/",
         "slug": "k-describe-position-above-and-below",
         "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": "stack_v"
+        "problem": "You Do 4",
+        "helper": "tower"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -414,12 +404,14 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Geometry pathway · review day",
      "paper": "quiz-path-geometry-k/w02.pdf",
      "key": "quiz-path-geometry-k/w02-key.pdf",
      "html": "quiz-path-geometry-k/w02.html",
      "key_html": "quiz-path-geometry-k/w02-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 12,
      "merged_weeks": [
       3
@@ -450,7 +442,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 9,
+      "warn": 11,
       "findings": [
        {
         "level": "WARN",
@@ -466,9 +458,21 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-geometry-k W02 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-geometry-k W02 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-k W02 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -508,7 +512,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -520,8 +524,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
-       "prompt": "Circle the cone.",
-       "form_prompt": "Circle the cone. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the cylinder.",
+       "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -532,8 +536,8 @@
        "paper_answer": "B",
        "answer_full": "B",
        "points": 1,
-       "help": "Circle the cone.",
-       "read_aloud": "Circle the cone.",
+       "help": "Circle the cylinder.",
+       "read_aloud": "Circle the cylinder.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -549,11 +553,11 @@
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
         "slug": "k-recognise-and-name-3d-shapes",
         "week": "Week 2",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": "row3"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -569,8 +573,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
-       "prompt": "Color the flat shapes blue. Color the solid shapes red.",
-       "form_prompt": "Color the flat shapes blue. Color the solid shapes red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the cubes.",
+       "form_prompt": "Circle the cubes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -578,11 +582,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "blue: A, C, E",
-       "answer_full": "blue: A, C, E (flat) · red: B, D, F (solid)",
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
        "points": 1,
-       "help": "Color the flat shapes blue. Color the solid shapes red.",
-       "read_aloud": "Color the flat shapes blue. Color the solid shapes red.",
+       "help": "Circle the cubes.",
+       "read_aloud": "Circle the cubes.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -598,11 +602,11 @@
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
         "slug": "k-recognise-and-name-3d-shapes",
         "week": "Week 2",
-        "problem": "You Do 4",
-        "helper": "mixrow"
+        "problem": "You Do 1",
+        "helper": "row3"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -618,22 +622,25 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
-       "prompt": "Circle the triangles.",
-       "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "1. Count the sides. 2. Circle the name.",
+       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "rectangle",
+        "triangle"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "answer": "3 sides",
+       "accept": [
+        "3 sides"
+       ],
+       "paper_answer": "3 sides",
+       "answer_full": "3 sides · triangle",
        "points": 1,
-       "help": "Circle the triangles.",
-       "read_aloud": "Circle the triangles.",
+       "help": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
+       "read_aloud": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ sides rectangle triangle",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -647,10 +654,10 @@
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
         "slug": "k-recognise-and-name-2d-shapes",
         "week": "Week 2",
-        "problem": "You Do 3",
-        "helper": "row"
+        "problem": "You Do 7",
+        "helper": "one"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -667,22 +674,25 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
-       "prompt": "Circle the squares.",
-       "form_prompt": "Circle the squares. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "1. Count the sides. 2. Circle the name.",
+       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "triangle",
+        "square"
        ],
-       "paper_answer": "B and C",
-       "answer_full": "B and C",
+       "answer": "4 sides",
+       "accept": [
+        "4 sides"
+       ],
+       "paper_answer": "4 sides",
+       "answer_full": "4 sides · square",
        "points": 1,
-       "help": "Circle the squares.",
-       "read_aloud": "Circle the squares.",
+       "help": "1. Count the sides. 2. Circle the name. Is it triangle or square?",
+       "read_aloud": "1. Count the sides. 2. Circle the name. Is it triangle or square?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ sides triangle square",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -696,11 +706,11 @@
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
         "slug": "k-recognise-and-name-2d-shapes",
         "week": "Week 2",
-        "problem": "You Do 5",
-        "helper": "row"
+        "problem": "Exit ticket 1",
+        "helper": "one"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -766,22 +776,22 @@
        "ccss": [
         "K.G.B.5"
        ],
-       "prompt": "Draw a triangle. Use the dots.",
-       "form_prompt": "Draw a triangle. Use the dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Draw over the dashed lines. Count the sides.",
+       "form_prompt": "Draw over the dashed lines. Count the sides. ___ sides",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a rectangle · 4",
        "accept": [
-        "1"
+        "a rectangle · 4"
        ],
-       "paper_answer": "any triangle: 3 straight sides, 3 corners",
-       "answer_full": "any triangle: 3 straight sides, 3 corners",
+       "paper_answer": "a rectangle",
+       "answer_full": "a rectangle · 4 sides",
        "points": 1,
-       "help": "Draw a triangle. Use the dots.",
-       "read_aloud": "Draw a triangle. Use the dots.",
+       "help": "Draw over the dashed lines. Count the sides. How many sides?",
+       "read_aloud": "Draw over the dashed lines. Count the sides. How many sides?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -795,7 +805,7 @@
         "url": "/lessons/k-build-and-draw-shapes/",
         "slug": "k-build-and-draw-shapes",
         "week": "Week 2",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": "dotgrid"
        },
        "how": "as in the lesson, no number to change",
@@ -814,25 +824,22 @@
        "ccss": [
         "K.G.B.6"
        ],
-       "prompt": "Circle the shape the 2 rectangles make.",
-       "form_prompt": "Circle the shape the 2 rectangles make.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "square",
-        "circle"
-       ],
-       "answer": "square",
+       "prompt": "Draw 1 line. Make 2 rectangles.",
+       "form_prompt": "Draw 1 line. Make 2 rectangles. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "middle",
        "accept": [
-        "square"
+        "middle"
        ],
-       "paper_answer": "square",
-       "answer_full": "square (one rectangle on top of the other)",
+       "paper_answer": "a line across the middle",
+       "answer_full": "a line across the middle (or down the middle)",
        "points": 1,
-       "help": "Circle the shape the 2 rectangles make. Is it square or circle?",
-       "read_aloud": "Circle the shape the 2 rectangles make. Is it square or circle?",
+       "help": "Draw 1 line. Make 2 rectangles.",
+       "read_aloud": "Draw 1 line. Make 2 rectangles.",
        "model_boxes": false,
-       "answer_line": "square circle",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -846,8 +853,8 @@
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
         "slug": "k-compose-shapes-from-smaller-shapes",
         "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "stacked_q"
+        "problem": "You Do 5",
+        "helper": "tiles"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -865,20 +872,20 @@
        "ccss": [
         "K.G.B.6"
        ],
-       "prompt": "Count the triangles in the square.",
-       "form_prompt": "Count the triangles in the square.",
+       "prompt": "Count the squares.",
+       "form_prompt": "Count the squares.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "4",
        "accept": [
-        "2"
+        "4"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Count the triangles in the square. What number is missing in box?",
-       "read_aloud": "Count the triangles in the square. What number is missing in box?",
+       "help": "Count the squares. What number is missing in box?",
+       "read_aloud": "Count the squares. What number is missing in box?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -894,7 +901,7 @@
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
         "slug": "k-compose-shapes-from-smaller-shapes",
         "week": "Week 2",
-        "problem": "You Do 2",
+        "problem": "You Do 6",
         "helper": "tiles"
        },
        "how": "as in the lesson, no number to change",

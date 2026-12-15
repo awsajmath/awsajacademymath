@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Operations and algebra pathway · review day",
      "paper": "quiz-path-operations-algebra-g5/w01.pdf",
      "key": "quiz-path-operations-algebra-g5/w01-key.pdf",
@@ -54,7 +56,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -76,6 +78,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-operations-algebra-g5 W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-operations-algebra-g5 W01 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -88,7 +96,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -199,54 +207,6 @@
        "ccss": [
         "5.OA.A.1"
        ],
-       "prompt": "Number the steps. Then work it out.",
-       "form_prompt": "Number the steps. Then work it out.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "4 + 3 = 7, 7 × 5 = 35",
-       "accept": [
-        "4 + 3 = 7, 7 × 5 = 35"
-       ],
-       "paper_answer": "4 + 3 = 7, 7 × 5 = 35",
-       "answer_full": "4 + 3 = 7, 7 × 5 = 35",
-       "points": 1,
-       "help": "Number the steps. Then work it out.",
-       "read_aloud": "Number the steps. Then work it out.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-operations-algebra-g5/w01.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G5_Order_of_operations",
-        "title": "Order of operations",
-        "url": "/lessons/g5-order-of-operations/",
-        "slug": "g5-order-of-operations",
-        "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "Q"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-operations-algebra-g5-w01-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.OA.A.1"
-       ],
        "prompt": "Work it out: 25 + 9 × 13",
        "form_prompt": "Work it out: 25 + 9 × 13",
        "form": "as on paper",
@@ -268,7 +228,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-operations-algebra-g5/w01.html",
-        "cell": "youdo-3"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G5_Order_of_operations",
@@ -277,6 +237,54 @@
         "slug": "g5-order-of-operations",
         "week": "Week 1",
         "problem": "Exit ticket 1",
+        "helper": "Q"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Number the steps. Then work it out.",
+       "form_prompt": "Number the steps. Then work it out.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 × 5 = 15, 4 + 15 = 19",
+       "accept": [
+        "3 × 5 = 15, 4 + 15 = 19"
+       ],
+       "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
+       "answer_full": "3 × 5 = 15, 4 + 15 = 19",
+       "points": 1,
+       "help": "Number the steps. Then work it out.",
+       "read_aloud": "Number the steps. Then work it out.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Order_of_operations",
+        "title": "Order of operations",
+        "url": "/lessons/g5-order-of-operations/",
+        "slug": "g5-order-of-operations",
+        "week": "Week 1",
+        "problem": "You Do 1",
         "helper": "Q"
        },
        "how": "as in the lesson, no number to change",
@@ -396,6 +404,8 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": null,
      "subtitle": "Operations and algebra pathway · review day",
      "paper": "quiz-path-operations-algebra-g5/w02.pdf",
      "key": "quiz-path-operations-algebra-g5/w02-key.pdf",
@@ -453,7 +463,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -464,22 +474,22 @@
        "ccss": [
         "5.OA.A.2"
        ],
-       "prompt": "Find the output.",
-       "form_prompt": "Find the output. 40 − 8 = ___",
+       "prompt": "Find the input. Work backwards.",
+       "form_prompt": "Find the input. Work backwards. The input is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "32",
+       "answer": "34",
        "accept": [
-        "32"
+        "34"
        ],
-       "paper_answer": "32",
-       "answer_full": "32",
+       "paper_answer": "340 ÷ 10 = 34",
+       "answer_full": "340 ÷ 10 = 34",
        "points": 1,
-       "help": "Find the output. What is 40 minus 8?",
-       "read_aloud": "Find the output. What is 40 minus 8?",
+       "help": "Find the input. Work backwards. What is the input?",
+       "read_aloud": "Find the input. Work backwards. What is the input?",
        "model_boxes": false,
-       "answer_line": "40 − 8 = ___",
+       "answer_line": "The input is ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -493,15 +503,14 @@
         "url": "/lessons/g5-1-step-function-machines/",
         "slug": "g5-1-step-function-machines",
         "week": "Week 2",
-        "problem": "You Do 1",
+        "problem": "You Do 5",
         "helper": "machine"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "7": "8",
-        "50": "40",
-        "43": "32"
+        "350": "340",
+        "35": "34"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -514,22 +523,22 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "5.OA.A.2"
+        "2.OA.A.1"
        ],
-       "prompt": "Find the input. Work backwards.",
-       "form_prompt": "Find the input. Work backwards. The input is ___",
+       "prompt": "Find the input. Rule + 8, output 55.",
+       "form_prompt": "Find the input. Rule + 8, output 55. The input is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "47",
        "accept": [
-        "14"
+        "47"
        ],
-       "paper_answer": "11 + 3 = 14",
-       "answer_full": "11 + 3 = 14",
+       "paper_answer": "47",
+       "answer_full": "47 (55 − 8)",
        "points": 1,
-       "help": "Find the input. Work backwards. What is the input?",
-       "read_aloud": "Find the input. Work backwards. What is the input?",
+       "help": "Find the input. Rule + 8, output 55. What is the input?",
+       "read_aloud": "Find the input. Rule + 8, output 55. What is the input?",
        "model_boxes": false,
        "answer_line": "The input is ___",
        "scoring": "auto",
@@ -545,15 +554,15 @@
         "url": "/lessons/g5-1-step-function-machines/",
         "slug": "g5-1-step-function-machines",
         "week": "Week 2",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 2",
         "helper": "machine"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "2": "3",
-        "21": "11",
-        "23": "14"
+        "9": "8",
+        "45": "55",
+        "36": "47"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -621,15 +630,16 @@
         "5.OA.B.3"
        ],
        "prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals).",
-       "form_prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals). Each y is ___ times x.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
        "accept": [
-        "1"
+        "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
+        "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20)"
        ],
-       "paper_answer": "(0, 0),",
+       "paper_answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
        "answer_full": "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20). Each y is 5 times x.",
        "points": 1,
        "help": "Ana saves QR 5 each week. Write the pairs (week, riyals).",
@@ -668,54 +678,6 @@
        "ccss": [
         "5.OA.B.3"
        ],
-       "prompt": "Each car has 4 wheels. Fill in the table.",
-       "form_prompt": "Each car has 4 wheels. Fill in the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Wheels = 4 × cars",
-       "answer_full": "Wheels = 4 × cars. Cars: 0, 1, 2, 3, 4; Wheels: 0, 4, 8, 12, 16",
-       "points": 1,
-       "help": "Each car has 4 wheels. Fill in the table.",
-       "read_aloud": "Each car has 4 wheels. Fill in the table.",
-       "model_boxes": false,
-       "answer_line": "Wheels = ___ × cars",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-operations-algebra-g5/w02.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G5_Generate_two_sequences",
-        "title": "Generate two sequences using two different rules",
-        "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
-        "slug": "g5-generate-two-sequences-using-two-different-rules",
-        "week": "Week 2",
-        "problem": "You Do 6",
-        "helper": "T"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-operations-algebra-g5-w02-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.OA.B.3"
-       ],
        "prompt": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
        "form_prompt": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
        "form": "as on paper",
@@ -741,7 +703,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-operations-algebra-g5/w02.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
@@ -753,6 +715,55 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g5-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "form_prompt": "Start at 0. The rule is Add 5. Write the next terms. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "15; 20",
+       "accept": [
+        "15; 20",
+        "15, 20"
+       ],
+       "paper_answer": "15, 20",
+       "answer_full": "15, 20",
+       "points": 1,
+       "help": "Start at 0. The rule is Add 5. Write the next terms.",
+       "read_aloud": "Start at 0. The rule is Add 5. Write the next terms.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g5/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G5_Generate_two_sequences",
+        "title": "Generate two sequences using two different rules",
+        "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
+        "slug": "g5-generate-two-sequences-using-two-different-rules",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {

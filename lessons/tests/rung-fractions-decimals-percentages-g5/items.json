@@ -29,8 +29,35 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G5_Divide_any_fraction_by_an_integer",
-     "title": "Divide any fraction by an integer",
+     "id": "G5_Add_and_subtract_simple_fractions",
+     "title": "Add and subtract simple fractions",
+     "week": "W00",
+     "codes": [
+      "5.NF.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Multiply_fractions_by_integers",
+     "title": "Multiply fractions by integers",
+     "week": "W00",
+     "codes": [
+      "5.NF.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Multiply_fractions_by_fractions",
+     "title": "Multiply fractions by fractions",
+     "week": "W00",
+     "codes": [
+      "5.NF.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Divide_a_fraction_by_an_integer",
+     "title": "Divide a fraction by an integer",
      "week": "W00",
      "codes": [
       "5.NF.B.7"
@@ -38,11 +65,13 @@
      "tested": true
     },
     {
-     "id": "G5_Mixed_questions_with_fractions",
-     "title": "Mixed questions with fractions",
+     "id": "G5_Divide_whole_by_unit_fraction",
+     "title": "Divide a whole number by a unit fraction",
      "week": "W00",
      "codes": [
-      "5.NF.B.6"
+      "5.NF.B.7",
+      "5.NF.B.7.B",
+      "5.NF.B.7.C"
      ],
      "tested": true
     },
@@ -58,59 +87,221 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 36,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of G5_Add_and_subtract_simple_fractions as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Divide_any_fraction_by_an_integer as the lesson has it"
+      "msg": "no number to change: You Do 8 of G5_Add_and_subtract_simple_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G5_Multiply_fractions_by_integers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Mixed_questions_with_fractions as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Multiply_fractions_by_integers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Multiply_fractions_by_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Step pre 6",
       "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Multiply_fractions_by_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Divide_whole_by_unit_fraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Divide_whole_by_unit_fraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step pre 12",
+      "rule": "numbers",
       "msg": "no number to change: You Do 3 of G5_Fractions_as_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of G5_Add_and_subtract_simple_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Divide_any_fraction_by_an_integer as the lesson has it"
+      "msg": "no number to change: You Do 8 of G5_Add_and_subtract_simple_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Multiply_fractions_by_integers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step post 4",
+      "rule": "ccss",
+      "msg": "4.NF.B.4 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Mixed_questions_with_fractions as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Multiply_fractions_by_integers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Multiply_fractions_by_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Step post 6",
       "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Multiply_fractions_by_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step post 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Divide_whole_by_unit_fraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step post 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Divide_whole_by_unit_fraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step post 12",
+      "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Fractions_as_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of G5_Add_and_subtract_simple_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Divide_any_fraction_by_an_integer as the lesson has it"
+      "msg": "no number to change: You Do 8 of G5_Add_and_subtract_simple_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step postb 3",
+      "rule": "ccss",
+      "msg": "4.NF.B.4 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Multiply_fractions_by_integers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step postb 4",
+      "rule": "ccss",
+      "msg": "4.NF.B.4 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Mixed_questions_with_fractions as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Multiply_fractions_by_integers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G5_Multiply_fractions_by_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.fractions-decimals-percentages.G5 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Multiply_fractions_by_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step postb 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step postb 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step postb 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G5_Divide_whole_by_unit_fraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step postb 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Divide_whole_by_unit_fraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G5 Step postb 12",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Fractions_as_division as the lesson has it"
      }
@@ -121,180 +312,422 @@
      "name": "Before",
      "paper": "rung-fractions-decimals-percentages-g5/rung-pre.pdf",
      "key": "rung-fractions-decimals-percentages-g5/rung-pre-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 5,
+     "minutes": 12,
      "items": [
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-1",
        "n": 1,
        "ccss": [
-        "5.NF.B.7"
+        "5.NF.A.1"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.7",
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 4/6 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "5.NF.A.1",
+       "prompt": "Find 1/2 − 3/16 − 1/4.",
+       "form_prompt": "Find 1/2 − 3/16 − 1/4.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4/30",
+       "answer": "8/16 − 3/16 − 4/16 = 1/16",
        "accept": [
-        "4/30"
+        "8/16 − 3/16 − 4/16 = 1/16"
        ],
-       "paper_answer": "4/30",
-       "answer_full": "4/30",
+       "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer_full": "8/16 − 3/16 − 4/16 = 1/16",
        "points": 1,
-       "help": "Say: \"Find the answer.\" Read the answer line: \"4/6 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"4/6 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4/6 ÷ 5 = ___ /",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-1.png",
        "source_lesson": {
-        "id": "G5_Divide_any_fraction_by_an_integer",
-        "title": "Divide any fraction by an integer",
-        "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
+        "id": "G5_Add_and_subtract_simple_fractions",
+        "title": "Add and subtract simple fractions",
+        "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": ""
+        "problem": "You Do 7",
+        "helper": "col"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4",
-        "7": "6",
-        "3": "5",
-        "21": "30"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 1,
-       "step": "g5-divide-any-fraction-by-an-integer"
+       "step": "g5-add-and-subtract-simple-fractions"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-2",
        "n": 2,
        "ccss": [
-        "5.NF.B.7"
+        "5.NF.A.1"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.7",
-       "prompt": "Split every part into 3.",
-       "form_prompt": "Split every part into 3. 1/2 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "5.NF.A.1",
+       "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/6",
+       "answer": "9/10 − 4/10 = 5/10 = 1/2",
        "accept": [
-        "1/6"
+        "9/10 − 4/10 = 5/10 = 1/2"
        ],
-       "paper_answer": "1/6",
-       "answer_full": "1/6",
+       "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer_full": "9/10 − 4/10 = 5/10 = 1/2",
        "points": 1,
-       "help": "Say: \"Split every part into 3.\" Point to the picture. Read the answer line: \"1/2 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Split every part into 3.\" Point to the picture. Read the answer line: \"1/2 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/2 ÷ 3 = ___ /",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-2.png",
        "source_lesson": {
-        "id": "G5_Divide_any_fraction_by_an_integer",
-        "title": "Divide any fraction by an integer",
-        "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
+        "id": "G5_Add_and_subtract_simple_fractions",
+        "title": "Add and subtract simple fractions",
+        "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "split_bar"
+        "problem": "You Do 8",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g5-divide-any-fraction-by-an-integer"
+       "step": "g5-add-and-subtract-simple-fractions"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-3",
        "n": 3,
        "ccss": [
-        "5.NF.B.6"
+        "5.NF.B.4"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.6",
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 4/5 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "1/5",
-       "accept": [
-        "1/5"
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Circle the answer.",
+       "form_prompt": "Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 4 1/2",
+        "b) 3/24",
+        "c) 18/24",
+        "d) 3 1/4"
        ],
-       "paper_answer": "1/5",
-       "answer_full": "1/5",
+       "answer": "a) 4 1/2",
+       "accept": [
+        "a) 4 1/2",
+        "a",
+        "4 1/2"
+       ],
+       "paper_answer": "a) 4 1/2",
+       "answer_full": "a) 4 1/2 (18/4 = 4 2/4 = 4 1/2)",
        "points": 1,
-       "help": "Say: \"Find the answer.\" Read the answer line: \"4/5 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"4/5 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 4 1/2\", \"b) 3/24\", \"c) 18/24\", \"d) 3 1/4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 4 1/2\", \"b) 3/24\", \"c) 18/24\", \"d) 3 1/4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4/5 ÷ 4 = ___ /",
+       "answer_line": "a) 4 1/2 b) 3/24 c) 18/24 d) 3 1/4",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-3.png",
        "source_lesson": {
-        "id": "G5_Mixed_questions_with_fractions",
-        "title": "Mixed questions with fractions",
-        "url": "/lessons/g5-mixed-questions-with-fractions/",
+        "id": "G5_Multiply_fractions_by_integers",
+        "title": "Multiply fractions by integers",
+        "url": "/lessons/g5-multiply-fractions-by-integers/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "E"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "4": "5"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 2,
-       "step": "g5-mixed-questions-with-fractions"
+       "step": "g5-multiply-fractions-by-integers"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-4",
        "n": 4,
        "ccss": [
-        "5.NF.B.6"
+        "5.NF.B.4"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.6",
-       "prompt": "A rectangle is 1 1/2 m long and 3/4 m wide. Find the perimeter.",
-       "form_prompt": "A rectangle is 1 1/2 m long and 3/4 m wide. Find the perimeter. Perimeter = ___ m",
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Partition the mixed number. Multiply each part.",
+       "form_prompt": "Partition the mixed number. Multiply each part.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4 1/2 m",
+       "answer": "2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5; 7 1/5",
        "accept": [
-        "4 1/2 m"
+        "2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5; 7 1/5",
+        "2 × 3 = 6, 2/5 × 3 = 6/5 = 1 1/5, 7 1/5"
        ],
-       "paper_answer": "4 1/2 m",
-       "answer_full": "4 1/2 m (1 1/2 + 3/4 = 2 1/4; 2 1/4 × 2)",
+       "paper_answer": "2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5; 7 1/5",
+       "answer_full": "2 × 3 = 6; 2/5 × 3 = 6/5 = 1 1/5; 7 1/5",
        "points": 1,
-       "help": "Say: \"A rectangle is 1 1/2 m long and 3/4 m wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A rectangle is 1 1/2 m long and 3/4 m wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank m\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Partition the mixed number. Multiply each part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition the mixed number. Multiply each part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ m",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-4.png",
        "source_lesson": {
-        "id": "G5_Mixed_questions_with_fractions",
-        "title": "Mixed questions with fractions",
-        "url": "/lessons/g5-mixed-questions-with-fractions/",
+        "id": "G5_Multiply_fractions_by_integers",
+        "title": "Multiply fractions by integers",
+        "url": "/lessons/g5-multiply-fractions-by-integers/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 5",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g5-mixed-questions-with-fractions"
+       "step": "g5-multiply-fractions-by-integers"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-5",
        "n": 5,
+       "ccss": [
+        "5.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Use the grid. Find the product.",
+       "form_prompt": "Use the grid. Find the product.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1/8",
+       "accept": [
+        "1/8"
+       ],
+       "paper_answer": "1/8",
+       "answer_full": "1/8",
+       "points": 1,
+       "help": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G5_Multiply_fractions_by_fractions",
+        "title": "Multiply fractions by fractions",
+        "url": "/lessons/g5-multiply-fractions-by-fractions/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "AR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-multiply-fractions-by-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Use the grid. Find the product.",
+       "form_prompt": "Use the grid. Find the product.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "2/6",
+       "accept": [
+        "2/6"
+       ],
+       "paper_answer": "2/6",
+       "answer_full": "2/6",
+       "points": 1,
+       "help": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G5_Multiply_fractions_by_fractions",
+        "title": "Multiply fractions by fractions",
+        "url": "/lessons/g5-multiply-fractions-by-fractions/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "AR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-multiply-fractions-by-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 1/9 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/27",
+       "accept": [
+        "1/27"
+       ],
+       "paper_answer": "1/27",
+       "answer_full": "1/27",
+       "points": 1,
+       "help": "Say: \"Find the answer.\" Read the answer line: \"1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1/9 ÷ 3 = ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-7.png",
+       "source_lesson": {
+        "id": "G5_Divide_a_fraction_by_an_integer",
+        "title": "Divide a fraction by an integer",
+        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g5-divide-a-fraction-by-an-integer"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "Split every part. Find the answers.",
+       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ / 1/9 ÷ 3 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/27",
+       "accept": [
+        "1/27"
+       ],
+       "paper_answer": "1/27",
+       "answer_full": "1/10. 1/27.",
+       "points": 1,
+       "help": "Say: \"Split every part. Find the answers.\" Point to the picture. Read the answer line: \"1/5 ÷ 2 = blank / 1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split every part. Find the answers.\" Point to the picture. Read the answer line: \"1/5 ÷ 2 = blank / 1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1/5 ÷ 2 = ___ / 1/9 ÷ 3 = ___ /",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-8.png",
+       "source_lesson": {
+        "id": "G5_Divide_a_fraction_by_an_integer",
+        "title": "Divide a fraction by an integer",
+        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "split_bar"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g5-divide-a-fraction-by-an-integer"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-9",
+       "n": 9,
+       "ccss": [
+        "5.NF.B.7",
+        "5.NF.B.7.B"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Find how many fifths are in 3.",
+       "form_prompt": "Find how many fifths are in 3. 3 ÷ 1/5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"Find how many fifths are in 3.\" Point to the picture. Read the answer line: \"3 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many fifths are in 3.\" Point to the picture. Read the answer line: \"3 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 ÷ 1/5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-9.png",
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "whole_bars"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g5-divide-a-whole-number-by-a-unit-fraction"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-10",
+       "n": 10,
+       "ccss": [
+        "5.NF.B.7",
+        "5.NF.B.7.B"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Find how many fifths are in 1.",
+       "form_prompt": "Find how many fifths are in 1. 1 ÷ 1/5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Find how many fifths are in 1.\" Point to the picture. Read the answer line: \"1 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many fifths are in 1.\" Point to the picture. Read the answer line: \"1 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1 ÷ 1/5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-10.png",
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "whole_bars"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g5-divide-a-whole-number-by-a-unit-fraction"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-11",
+       "n": 11,
        "ccss": [
         "5.NF.B.3"
        ],
@@ -318,7 +751,7 @@
        "answer_line": "3 ÷ 8 = ___ / 5 ÷ 10 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-5.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-11.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -333,12 +766,12 @@
         "7": "5",
         "9": "8"
        },
-       "skill": 3,
+       "skill": 6,
        "step": "g5-fractions-as-division"
       },
       {
-       "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-6",
-       "n": 6,
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-pre-12",
+       "n": 12,
        "ccss": [
         "5.NF.B.3"
        ],
@@ -362,7 +795,7 @@
        "answer_line": "1/4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-6.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-12.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -373,7 +806,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 6,
        "step": "g5-fractions-as-division"
       }
      ]
@@ -382,180 +815,414 @@
      "name": "After · Form A",
      "paper": "rung-fractions-decimals-percentages-g5/rung-post.pdf",
      "key": "rung-fractions-decimals-percentages-g5/rung-post-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 4,
+     "minutes": 12,
      "items": [
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-post-1",
        "n": 1,
        "ccss": [
-        "5.NF.B.7"
+        "5.NF.A.1"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.7",
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 4/8 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "5.NF.A.1",
+       "prompt": "Find 1/2 − 3/16 − 1/4.",
+       "form_prompt": "Find 1/2 − 3/16 − 1/4.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4/40",
+       "answer": "8/16 − 3/16 − 4/16 = 1/16",
        "accept": [
-        "4/40"
+        "8/16 − 3/16 − 4/16 = 1/16"
        ],
-       "paper_answer": "4/40",
-       "answer_full": "4/40",
+       "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer_full": "8/16 − 3/16 − 4/16 = 1/16",
        "points": 1,
-       "help": "Say: \"Find the answer.\" Read the answer line: \"4/8 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"4/8 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4/8 ÷ 5 = ___ /",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-1.png",
        "source_lesson": {
-        "id": "G5_Divide_any_fraction_by_an_integer",
-        "title": "Divide any fraction by an integer",
-        "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
+        "id": "G5_Add_and_subtract_simple_fractions",
+        "title": "Add and subtract simple fractions",
+        "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": ""
+        "problem": "You Do 7",
+        "helper": "col"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4",
-        "7": "8",
-        "3": "5",
-        "21": "40"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 1,
-       "step": "g5-divide-any-fraction-by-an-integer"
+       "step": "g5-add-and-subtract-simple-fractions"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-post-2",
        "n": 2,
        "ccss": [
-        "5.NF.B.7"
+        "5.NF.A.1"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.7",
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 4/5 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "5.NF.A.1",
+       "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4/15",
+       "answer": "9/10 − 4/10 = 5/10 = 1/2",
        "accept": [
-        "4/15"
+        "9/10 − 4/10 = 5/10 = 1/2"
        ],
-       "paper_answer": "4/15",
-       "answer_full": "4/15",
+       "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer_full": "9/10 − 4/10 = 5/10 = 1/2",
        "points": 1,
-       "help": "Say: \"Find the answer.\" Read the answer line: \"4/5 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"4/5 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4/5 ÷ 3 = ___ /",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-2.png",
        "source_lesson": {
-        "id": "G5_Divide_any_fraction_by_an_integer",
-        "title": "Divide any fraction by an integer",
-        "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
+        "id": "G5_Add_and_subtract_simple_fractions",
+        "title": "Add and subtract simple fractions",
+        "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 8",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g5-divide-any-fraction-by-an-integer"
+       "step": "g5-add-and-subtract-simple-fractions"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-post-3",
        "n": 3,
        "ccss": [
-        "5.NF.B.6"
+        "5.NF.B.4"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.6",
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 2/3 ÷ 2 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Write the answer in simplest form.",
+       "form_prompt": "Write the answer in simplest form.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/3",
+       "answer": "6/9 = 2/3",
        "accept": [
-        "1/3"
+        "6/9 = 2/3"
        ],
-       "paper_answer": "1/3",
-       "answer_full": "1/3",
+       "paper_answer": "6/9 = 2/3",
+       "answer_full": "6/9 = 2/3",
        "points": 1,
-       "help": "Say: \"Find the answer.\" Read the answer line: \"2/3 ÷ 2 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"2/3 ÷ 2 = blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the answer in simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the answer in simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2/3 ÷ 2 = ___ /",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-3.png",
        "source_lesson": {
-        "id": "G5_Mixed_questions_with_fractions",
-        "title": "Mixed questions with fractions",
-        "url": "/lessons/g5-mixed-questions-with-fractions/",
+        "id": "G5_Multiply_fractions_by_integers",
+        "title": "Multiply fractions by integers",
+        "url": "/lessons/g5-multiply-fractions-by-integers/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": ""
+        "problem": "You Do 6",
+        "helper": "Constant"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "3"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 2,
-       "step": "g5-mixed-questions-with-fractions"
+       "step": "g5-multiply-fractions-by-integers"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-post-4",
        "n": 4,
        "ccss": [
-        "5.NF.B.6"
+        "4.NF.B.4"
+       ],
+       "review": true,
+       "ccss_label": "Review · 4.NF.B.4",
+       "prompt": "Write the answer 2 ways.",
+       "form_prompt": "Write the answer 2 ways.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "12/7 = 1 5/7",
+       "accept": [
+        "12/7 = 1 5/7"
+       ],
+       "paper_answer": "12/7 = 1 5/7",
+       "answer_full": "12/7 = 1 5/7",
+       "points": 1,
+       "help": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-4.png",
+       "source_lesson": {
+        "id": "G5_Multiply_fractions_by_integers",
+        "title": "Multiply fractions by integers",
+        "url": "/lessons/g5-multiply-fractions-by-integers/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g5-multiply-fractions-by-integers"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "5.NF.B.4"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.6",
-       "prompt": "Find the answer. Do × before +.",
-       "form_prompt": "Find the answer. Do × before +. 2/3 + 2/3 × 3 = ___",
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
        "form": "as on paper",
        "kind": "fraction",
        "choices": [],
-       "answer": "2 2/3",
+       "answer": "1/10",
        "accept": [
-        "2 2/3"
+        "1/10"
        ],
-       "paper_answer": "2 2/3",
-       "answer_full": "2 2/3",
+       "paper_answer": "1/10",
+       "answer_full": "1/10",
        "points": 1,
-       "help": "Say: \"Find the answer. Do × before +.\" Read the answer line: \"2/3 + 2/3 × 3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answer. Do × before +.\" Read the answer line: \"2/3 + 2/3 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2/3 + 2/3 × 3 = ___",
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-5.png",
+       "source_lesson": {
+        "id": "G5_Multiply_fractions_by_fractions",
+        "title": "Multiply fractions by fractions",
+        "url": "/lessons/g5-multiply-fractions-by-fractions/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-multiply-fractions-by-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "5.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Find the product in simplest form.",
+       "form_prompt": "Find the product in simplest form.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6/36 = 1/6",
+       "accept": [
+        "6/36 = 1/6"
+       ],
+       "paper_answer": "6/36 = 1/6",
+       "answer_full": "6/36 = 1/6",
+       "points": 1,
+       "help": "Say: \"Find the product in simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the product in simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-6.png",
+       "source_lesson": {
+        "id": "G5_Multiply_fractions_by_fractions",
+        "title": "Multiply fractions by fractions",
+        "url": "/lessons/g5-multiply-fractions-by-fractions/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-multiply-fractions-by-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 1/9 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/27",
+       "accept": [
+        "1/27"
+       ],
+       "paper_answer": "1/27",
+       "answer_full": "1/27",
+       "points": 1,
+       "help": "Say: \"Find the answer.\" Read the answer line: \"1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1/9 ÷ 3 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-4.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-7.png",
        "source_lesson": {
-        "id": "G5_Mixed_questions_with_fractions",
-        "title": "Mixed questions with fractions",
-        "url": "/lessons/g5-mixed-questions-with-fractions/",
+        "id": "G5_Divide_a_fraction_by_an_integer",
+        "title": "Divide a fraction by an integer",
+        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
         "week": "W00",
         "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
-       "step": "g5-mixed-questions-with-fractions"
+       "skill": 4,
+       "step": "g5-divide-a-fraction-by-an-integer"
       },
       {
-       "id": "RUNG_fractions-decimals-percentages_G5-rung-post-5",
-       "n": 5,
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "Split every part. Find the answers.",
+       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ / 1/9 ÷ 3 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/27",
+       "accept": [
+        "1/27"
+       ],
+       "paper_answer": "1/27",
+       "answer_full": "1/10. 1/27.",
+       "points": 1,
+       "help": "Say: \"Split every part. Find the answers.\" Point to the picture. Read the answer line: \"1/5 ÷ 2 = blank / 1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split every part. Find the answers.\" Point to the picture. Read the answer line: \"1/5 ÷ 2 = blank / 1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1/5 ÷ 2 = ___ / 1/9 ÷ 3 = ___ /",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-8.png",
+       "source_lesson": {
+        "id": "G5_Divide_a_fraction_by_an_integer",
+        "title": "Divide a fraction by an integer",
+        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "split_bar"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g5-divide-a-fraction-by-an-integer"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-post-9",
+       "n": 9,
+       "ccss": [
+        "5.NF.B.7",
+        "5.NF.B.7.B"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Find how many quarters are in 2.",
+       "form_prompt": "Find how many quarters are in 2. 2 ÷ 1/4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Find how many quarters are in 2.\" Point to the picture. Read the answer line: \"2 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many quarters are in 2.\" Point to the picture. Read the answer line: \"2 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 ÷ 1/4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-9.png",
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "whole_bars"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g5-divide-a-whole-number-by-a-unit-fraction"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-post-10",
+       "n": 10,
+       "ccss": [
+        "5.NF.B.7",
+        "5.NF.B.7.B"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Find how many halves are in 3.",
+       "form_prompt": "Find how many halves are in 3. 3 ÷ 1/2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Find how many halves are in 3.\" Point to the picture. Read the answer line: \"3 ÷ 1/2 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many halves are in 3.\" Point to the picture. Read the answer line: \"3 ÷ 1/2 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 ÷ 1/2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-10.png",
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "whole_bars"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g5-divide-a-whole-number-by-a-unit-fraction"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-post-11",
+       "n": 11,
        "ccss": [
         "5.NF.B.3"
        ],
@@ -579,7 +1246,7 @@
        "answer_line": "4 ÷ 9 = ___ / 5 ÷ 10 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-5.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-11.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -593,12 +1260,12 @@
         "2": "4",
         "7": "5"
        },
-       "skill": 3,
+       "skill": 6,
        "step": "g5-fractions-as-division"
       },
       {
-       "id": "RUNG_fractions-decimals-percentages_G5-rung-post-6",
-       "n": 6,
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-post-12",
+       "n": 12,
        "ccss": [
         "5.NF.B.3"
        ],
@@ -623,7 +1290,7 @@
        "answer_line": "1/8 = ___ ÷ ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-6.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-12.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -634,7 +1301,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 6,
        "step": "g5-fractions-as-division"
       }
      ]
@@ -643,180 +1310,421 @@
      "name": "After · Form B",
      "paper": "rung-fractions-decimals-percentages-g5/rung-postb.pdf",
      "key": "rung-fractions-decimals-percentages-g5/rung-postb-key.pdf",
-     "pages": 3,
-     "minutes": 6,
+     "pages": 4,
+     "minutes": 12,
      "items": [
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-1",
        "n": 1,
        "ccss": [
-        "5.NF.B.7"
+        "5.NF.A.1"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.7",
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 3/5 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "5.NF.A.1",
+       "prompt": "Find 1/2 − 3/16 − 1/4.",
+       "form_prompt": "Find 1/2 − 3/16 − 1/4.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3/20",
+       "answer": "8/16 − 3/16 − 4/16 = 1/16",
        "accept": [
-        "3/20"
+        "8/16 − 3/16 − 4/16 = 1/16"
        ],
-       "paper_answer": "3/20",
-       "answer_full": "3/20",
+       "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer_full": "8/16 − 3/16 − 4/16 = 1/16",
        "points": 1,
-       "help": "Say: \"Find the answer.\" Read the answer line: \"3/5 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"3/5 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3/5 ÷ 4 = ___ /",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-1.png",
        "source_lesson": {
-        "id": "G5_Divide_any_fraction_by_an_integer",
-        "title": "Divide any fraction by an integer",
-        "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
+        "id": "G5_Add_and_subtract_simple_fractions",
+        "title": "Add and subtract simple fractions",
+        "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": ""
+        "problem": "You Do 7",
+        "helper": "col"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "7": "5",
-        "3": "4",
-        "21": "20"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 1,
-       "step": "g5-divide-any-fraction-by-an-integer"
+       "step": "g5-add-and-subtract-simple-fractions"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-2",
        "n": 2,
        "ccss": [
-        "5.NF.B.7"
+        "5.NF.A.1"
        ],
        "review": false,
-       "ccss_label": "5.NF.B.7",
-       "prompt": "Find the answers.",
-       "form_prompt": "Find the answers. 1/6 ÷ 2 = (a) ___ / 5/8 ÷ 2 = (b) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "5.NF.A.1",
+       "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/16",
+       "answer": "9/10 − 4/10 = 5/10 = 1/2",
        "accept": [
-        "5/16"
+        "9/10 − 4/10 = 5/10 = 1/2"
        ],
-       "paper_answer": "5/16",
-       "answer_full": "1/12. 5/16.",
+       "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer_full": "9/10 − 4/10 = 5/10 = 1/2",
        "points": 1,
-       "help": "Say: \"Find the answers.\" Read the answer line: \"1/6 ÷ 2 = blank / 5/8 ÷ 2 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"1/6 ÷ 2 = blank / 5/8 ÷ 2 = blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/6 ÷ 2 = ___ / 5/8 ÷ 2 = ___ /",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-2.png",
        "source_lesson": {
-        "id": "G5_Divide_any_fraction_by_an_integer",
-        "title": "Divide any fraction by an integer",
-        "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
+        "id": "G5_Add_and_subtract_simple_fractions",
+        "title": "Add and subtract simple fractions",
+        "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 8",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
-       "step": "g5-divide-any-fraction-by-an-integer"
+       "step": "g5-add-and-subtract-simple-fractions"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-3",
        "n": 3,
        "ccss": [
-        "5.NF.B.6"
+        "4.NF.B.4"
        ],
-       "review": false,
-       "ccss_label": "5.NF.B.6",
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 5/6 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "review": true,
+       "ccss_label": "Review · 4.NF.B.4",
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
+       "form": "as on paper",
+       "kind": "fraction",
        "choices": [],
-       "answer": "1/6",
+       "answer": "5 1/4",
        "accept": [
-        "1/6"
+        "5 1/4"
        ],
-       "paper_answer": "1/6",
-       "answer_full": "1/6",
+       "paper_answer": "5 1/4",
+       "answer_full": "5 1/4",
        "points": 1,
-       "help": "Say: \"Find the answer.\" Read the answer line: \"5/6 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"5/6 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "5/6 ÷ 5 = ___ /",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-3.png",
        "source_lesson": {
-        "id": "G5_Mixed_questions_with_fractions",
-        "title": "Mixed questions with fractions",
-        "url": "/lessons/g5-mixed-questions-with-fractions/",
+        "id": "G5_Multiply_fractions_by_integers",
+        "title": "Multiply fractions by integers",
+        "url": "/lessons/g5-multiply-fractions-by-integers/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5",
-        "4": "6"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 2,
-       "step": "g5-mixed-questions-with-fractions"
+       "step": "g5-multiply-fractions-by-integers"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-4",
        "n": 4,
        "ccss": [
-        "5.NF.B.6"
+        "4.NF.B.4"
        ],
-       "review": false,
-       "ccss_label": "5.NF.B.6",
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 2/5 × 3 = ___",
+       "review": true,
+       "ccss_label": "Review · 4.NF.B.4",
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6/5 = 1 1/5",
+       "answer": "6/7",
        "accept": [
-        "6/5 = 1 1/5"
+        "6/7"
        ],
-       "paper_answer": "6/5 = 1 1/5",
-       "answer_full": "6/5 = 1 1/5",
+       "paper_answer": "6/7",
+       "answer_full": "6/7",
        "points": 1,
-       "help": "Say: \"Find the answer.\" Read the answer line: \"2/5 × 3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"2/5 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2/5 × 3 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-4.png",
        "source_lesson": {
-        "id": "G5_Mixed_questions_with_fractions",
-        "title": "Mixed questions with fractions",
-        "url": "/lessons/g5-mixed-questions-with-fractions/",
+        "id": "G5_Multiply_fractions_by_integers",
+        "title": "Multiply fractions by integers",
+        "url": "/lessons/g5-multiply-fractions-by-integers/",
         "week": "W00",
         "problem": "You Do 1",
-        "helper": ""
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g5-mixed-questions-with-fractions"
+       "step": "g5-multiply-fractions-by-integers"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-5",
        "n": 5,
+       "ccss": [
+        "5.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Circle the answer.",
+       "form_prompt": "Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 8/15",
+        "b) 6/8",
+        "c) 8/5",
+        "d) 6/15"
+       ],
+       "answer": "a) 8/15",
+       "accept": [
+        "a) 8/15",
+        "a",
+        "8/15"
+       ],
+       "paper_answer": "a) 8/15",
+       "answer_full": "a) 8/15",
+       "points": 1,
+       "help": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 8/15\", \"b) 6/8\", \"c) 8/5\", \"d) 6/15\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 8/15\", \"b) 6/8\", \"c) 8/5\", \"d) 6/15\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 8/15 b) 6/8 c) 8/5 d) 6/15",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G5_Multiply_fractions_by_fractions",
+        "title": "Multiply fractions by fractions",
+        "url": "/lessons/g5-multiply-fractions-by-fractions/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "E"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-multiply-fractions-by-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "5.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1/15",
+       "accept": [
+        "1/15"
+       ],
+       "paper_answer": "1/15",
+       "answer_full": "1/15",
+       "points": 1,
+       "help": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G5_Multiply_fractions_by_fractions",
+        "title": "Multiply fractions by fractions",
+        "url": "/lessons/g5-multiply-fractions-by-fractions/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g5-multiply-fractions-by-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-7",
+       "n": 7,
+       "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 1/9 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/27",
+       "accept": [
+        "1/27"
+       ],
+       "paper_answer": "1/27",
+       "answer_full": "1/27",
+       "points": 1,
+       "help": "Say: \"Find the answer.\" Read the answer line: \"1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1/9 ÷ 3 = ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-7.png",
+       "source_lesson": {
+        "id": "G5_Divide_a_fraction_by_an_integer",
+        "title": "Divide a fraction by an integer",
+        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g5-divide-a-fraction-by-an-integer"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-8",
+       "n": 8,
+       "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "Split every part. Find the answers.",
+       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ / 1/9 ÷ 3 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/27",
+       "accept": [
+        "1/27"
+       ],
+       "paper_answer": "1/27",
+       "answer_full": "1/10. 1/27.",
+       "points": 1,
+       "help": "Say: \"Split every part. Find the answers.\" Point to the picture. Read the answer line: \"1/5 ÷ 2 = blank / 1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split every part. Find the answers.\" Point to the picture. Read the answer line: \"1/5 ÷ 2 = blank / 1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1/5 ÷ 2 = ___ / 1/9 ÷ 3 = ___ /",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-8.png",
+       "source_lesson": {
+        "id": "G5_Divide_a_fraction_by_an_integer",
+        "title": "Divide a fraction by an integer",
+        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "split_bar"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g5-divide-a-fraction-by-an-integer"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-9",
+       "n": 9,
+       "ccss": [
+        "5.NF.B.7",
+        "5.NF.B.7.B"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 6 ÷ 1/2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"6 ÷ 1/2 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"6 ÷ 1/2 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 ÷ 1/2 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-9.png",
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g5-divide-a-whole-number-by-a-unit-fraction"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-10",
+       "n": 10,
+       "ccss": [
+        "5.NF.B.7",
+        "5.NF.B.7.B"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "A ribbon is 3 m long. Each piece is 1/5 m long. Find the number of pieces.",
+       "form_prompt": "A ribbon is 3 m long. Each piece is 1/5 m long. Find the number of pieces. ___ pieces",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15 pieces",
+       "answer_full": "15 pieces (3 ÷ 1/5 = 15)",
+       "points": 1,
+       "help": "Say: \"A ribbon is 3 m long. Each piece is 1/5 m long. Find the number of pieces.\" Read the answer line: \"blank pieces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A ribbon is 3 m long. Each piece is 1/5 m long. Find the number of pieces.\" Read the answer line: \"blank pieces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ pieces",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-10.png",
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g5-divide-a-whole-number-by-a-unit-fraction"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-11",
+       "n": 11,
        "ccss": [
         "5.NF.B.3"
        ],
@@ -840,7 +1748,7 @@
        "answer_line": "3 ÷ 9 = ___ / 6 ÷ 10 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-5.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-11.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -854,12 +1762,12 @@
         "2": "3",
         "7": "6"
        },
-       "skill": 3,
+       "skill": 6,
        "step": "g5-fractions-as-division"
       },
       {
-       "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-6",
-       "n": 6,
+       "id": "RUNG_fractions-decimals-percentages_G5-rung-postb-12",
+       "n": 12,
        "ccss": [
         "5.NF.B.3"
        ],
@@ -883,7 +1791,7 @@
        "answer_line": "___ ___ / dates",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-6.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-postb-12.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -894,7 +1802,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 6,
        "step": "g5-fractions-as-division"
       }
      ]
@@ -913,26 +1821,56 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g5-divide-any-fraction-by-an-integer",
-   "title": "Divide any fraction by an integer",
-   "ccss": "5.NF.B.7",
-   "role": "prerequisite",
+   "step": "g5-add-and-subtract-simple-fractions",
+   "title": "Add and subtract simple fractions",
+   "ccss": "5.NF.A.1",
+   "role": "key skill",
    "lessons": [
-    "G5_Divide_any_fraction_by_an_integer"
+    "G5_Add_and_subtract_simple_fractions"
    ]
   },
   {
    "skill": 2,
-   "step": "g5-mixed-questions-with-fractions",
-   "title": "Mixed questions with fractions",
-   "ccss": "5.NF.B.6",
+   "step": "g5-multiply-fractions-by-integers",
+   "title": "Multiply fractions by integers",
+   "ccss": "5.NF.B.4",
    "role": "key skill",
    "lessons": [
-    "G5_Mixed_questions_with_fractions"
+    "G5_Multiply_fractions_by_integers"
    ]
   },
   {
    "skill": 3,
+   "step": "g5-multiply-fractions-by-fractions",
+   "title": "Multiply fractions by fractions",
+   "ccss": "5.NF.B.4",
+   "role": "key skill",
+   "lessons": [
+    "G5_Multiply_fractions_by_fractions"
+   ]
+  },
+  {
+   "skill": 4,
+   "step": "g5-divide-a-fraction-by-an-integer",
+   "title": "Divide a fraction by an integer",
+   "ccss": "5.NF.B.7",
+   "role": "key skill",
+   "lessons": [
+    "G5_Divide_a_fraction_by_an_integer"
+   ]
+  },
+  {
+   "skill": 5,
+   "step": "g5-divide-a-whole-number-by-a-unit-fraction",
+   "title": "Divide a whole number by a unit fraction",
+   "ccss": "5.NF.B.7, 5.NF.B.7.B, 5.NF.B.7.C",
+   "role": "key skill",
+   "lessons": [
+    "G5_Divide_whole_by_unit_fraction"
+   ]
+  },
+  {
+   "skill": 6,
    "step": "g5-fractions-as-division",
    "title": "Fractions as division",
    "ccss": "5.NF.B.3",
@@ -942,6 +1880,12 @@
    ]
   }
  ],
- "not_used": [],
+ "not_used": [
+  {
+   "step": "g5-add-and-subtract-any-two-fractions",
+   "role": "key skill",
+   "why": "only one problem makes an item"
+  }
+ ],
  "dropped": {}
 }

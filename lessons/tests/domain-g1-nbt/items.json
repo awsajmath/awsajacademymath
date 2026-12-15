@@ -31,7 +31,7 @@
     {
      "id": "G1_Numbers_to_20",
      "title": "Numbers to 20",
-     "week": "W04",
+     "week": "W01",
      "codes": [
       "1.NBT.B.2"
      ],
@@ -45,7 +45,7 @@
     {
      "id": "G1_Count_objects_to_100_by_making_10s",
      "title": "Count objects to 100 by making 10s",
-     "week": "W04",
+     "week": "W01",
      "codes": [
       "1.NBT.A.1",
       "1.NBT.B.2"
@@ -60,7 +60,7 @@
     {
      "id": "G1_Recognise_tens_and_ones",
      "title": "Recognize tens and ones",
-     "week": "W05",
+     "week": "W01",
      "codes": [
       "1.NBT.B.2"
      ],
@@ -74,7 +74,7 @@
     {
      "id": "G1_Use_a_place_value_chart",
      "title": "Use a place value chart",
-     "week": "W05",
+     "week": "W01",
      "codes": [
       "1.NBT.B.2"
      ],
@@ -88,7 +88,7 @@
     {
      "id": "G1_Partition_numbers_to_100",
      "title": "Partition numbers to 100",
-     "week": "W05",
+     "week": "W02",
      "codes": [
       "1.NBT.B.2"
      ],
@@ -102,7 +102,7 @@
     {
      "id": "G1_Write_numbers_to_100_in_words",
      "title": "Write numbers to 100 in words",
-     "week": "W06",
+     "week": "W02",
      "codes": [
       "1.NBT.A.1",
       "2.NBT.A.3"
@@ -117,7 +117,7 @@
     {
      "id": "G1_Flexibly_partition_numbers_to_100",
      "title": "Flexibly partition numbers to 100",
-     "week": "W06",
+     "week": "W02",
      "codes": [
       "1.NBT.B.2"
      ],
@@ -131,7 +131,7 @@
     {
      "id": "G1_Write_numbers_to_100_in_expanded_form",
      "title": "Write numbers to 100 in expanded form",
-     "week": "W06",
+     "week": "W02",
      "codes": [
       "1.NBT.B.2",
       "2.NBT.A.3"
@@ -145,7 +145,7 @@
     {
      "id": "G1_10s_on_the_number_line_to_100",
      "title": "10s on the number line to 100",
-     "week": "W06",
+     "week": "W03",
      "codes": [
       "1.NBT.A.1",
       "2.MD.B.6"
@@ -160,7 +160,7 @@
     {
      "id": "G1_10s_and_1s_on_the_number_line_to_100",
      "title": "10s and 1s on the number line to 100",
-     "week": "W07",
+     "week": "W03",
      "codes": [
       "1.NBT.A.1",
       "2.MD.B.6"
@@ -175,7 +175,7 @@
     {
      "id": "G1_Estimate_numbers_on_a_number_line",
      "title": "Estimate numbers on a number line",
-     "week": "W07",
+     "week": "W03",
      "codes": [
       "1.NBT.A.1",
       "2.MD.B.6"
@@ -187,9 +187,21 @@
      ]
     },
     {
+     "id": "G1_Compare_objects",
+     "title": "Compare objects",
+     "week": "W03",
+     "codes": [
+      "1.NBT.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
      "id": "G1_Compare_numbers",
      "title": "Compare numbers",
-     "week": "W07",
+     "week": "W04",
      "codes": [
       "1.NBT.B.3"
      ],
@@ -201,21 +213,9 @@
      ]
     },
     {
-     "id": "G1_Compare_objects",
-     "title": "Compare objects",
-     "week": "W07",
-     "codes": [
-      "1.NBT.B.3"
-     ],
-     "tested": false,
-     "pacings": [
-      "S"
-     ]
-    },
-    {
      "id": "G1_Order_objects_and_numbers",
      "title": "Order objects and numbers",
-     "week": "W08",
+     "week": "W04",
      "codes": [
       "1.NBT.B.3"
      ],
@@ -229,7 +229,7 @@
     {
      "id": "G1_Count_in_2s_5s_and_10s",
      "title": "Count in 2s, 5s and 10s",
-     "week": "W08",
+     "week": "W04",
      "codes": [
       "1.NBT.A.1",
       "2.NBT.A.2"
@@ -242,22 +242,9 @@
      ]
     },
     {
-     "id": "G1_Count_in_3s",
-     "title": "Count in 3s",
-     "week": "W08",
-     "codes": [
-      "1.NBT.A.1"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P"
-     ]
-    },
-    {
      "id": "G1_Count_on_to_120",
      "title": "Count on to 120",
-     "week": "W08",
+     "week": "W04",
      "codes": [
       "1.NBT.A.1"
      ],
@@ -269,9 +256,22 @@
      ]
     },
     {
+     "id": "G1_Count_in_3s",
+     "title": "Count in 3s",
+     "week": "W05",
+     "codes": [
+      "1.NBT.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
      "id": "G1_Bonds_to_100_tens",
      "title": "Bonds to 100 (tens)",
-     "week": "W09",
+     "week": "W05",
      "codes": [
       "1.NBT.B.2",
       "1.NBT.C.4",
@@ -287,7 +287,7 @@
     {
      "id": "G1_Add_across_a_10",
      "title": "Add across a 10",
-     "week": "W09",
+     "week": "W05",
      "codes": [
       "1.NBT.C.4",
       "1.OA.C.6"
@@ -300,23 +300,9 @@
      ]
     },
     {
-     "id": "G1_Add_to_the_next_10",
-     "title": "Add to the next 10",
-     "week": "W09",
-     "codes": [
-      "1.NBT.C.4",
-      "1.OA.C.6"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P"
-     ]
-    },
-    {
      "id": "G1_10_more_10_less",
      "title": "10 more, 10 less",
-     "week": "W10",
+     "week": "W05",
      "codes": [
       "1.NBT.C.5"
      ],
@@ -328,9 +314,23 @@
      ]
     },
     {
+     "id": "G1_Add_to_the_next_10",
+     "title": "Add to the next 10",
+     "week": "W06",
+     "codes": [
+      "1.NBT.C.4",
+      "1.OA.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
      "id": "G1_Add_and_subtract_10s",
      "title": "Add and subtract 10s",
-     "week": "W10",
+     "week": "W06",
      "codes": [
       "1.NBT.C.4",
       "1.NBT.C.6"
@@ -345,7 +345,7 @@
     {
      "id": "G1_Add_two_2digit_not_across_10",
      "title": "Add two 2-digit numbers (not across a 10)",
-     "week": "W10",
+     "week": "W06",
      "codes": [
       "1.NBT.C.4"
      ],
@@ -359,7 +359,7 @@
     {
      "id": "G1_Add_two_2digit_across_10",
      "title": "Add two 2-digit numbers (across a 10)",
-     "week": "W11",
+     "week": "W06",
      "codes": [
       "1.NBT.C.4"
      ],
@@ -373,7 +373,7 @@
     {
      "id": "G1_Mixed_addition_and_subtraction",
      "title": "Mixed addition and subtraction",
-     "week": "W12",
+     "week": "W07",
      "codes": [
       "1.NBT.C.4",
       "1.OA.A.1"
@@ -384,11 +384,50 @@
       "P",
       "E"
      ]
+    },
+    {
+     "id": "G1_Count_sides_on_2D_shapes",
+     "title": "Count sides on 2D shapes",
+     "week": "W08",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Count_vertices_on_2D_shapes",
+     "title": "Count vertices on 2D shapes",
+     "week": "W08",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Draw_2D_shapes",
+     "title": "Draw 2D shapes",
+     "week": "W08",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1",
+      "K.G.B.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "E"
+     ]
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 25,
+    "warn": 29,
     "findings": [
      {
       "level": "WARN",
@@ -412,13 +451,19 @@
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain pre 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_10_more_10_less as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Add_and_subtract_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain pre 11",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Add_and_subtract_10s as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Mixed_addition_and_subtraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.NBT Domain pre 12",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Draw_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -442,103 +487,121 @@
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain post 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_10_more_10_less as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Add_and_subtract_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain post 11",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Add_and_subtract_10s as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Mixed_addition_and_subtraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.NBT Domain post 12",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Draw_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Numbers to 20\" (G1_Numbers_to_20, W04) has no item: the exam samples the lessons"
+      "msg": "\"Numbers to 20\" (G1_Numbers_to_20, W01) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Count objects to 100 by making 10s\" (G1_Count_objects_to_100_by_making_10s, W04) has no item: the exam samples the lessons"
+      "msg": "\"Count objects to 100 by making 10s\" (G1_Count_objects_to_100_by_making_10s, W01) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W05) has no item: the exam samples the lessons"
+      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W01) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Use a place value chart\" (G1_Use_a_place_value_chart, W05) has no item: the exam samples the lessons"
+      "msg": "\"Use a place value chart\" (G1_Use_a_place_value_chart, W01) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 100\" (G1_Partition_numbers_to_100, W05) has no item: the exam samples the lessons"
+      "msg": "\"Partition numbers to 100\" (G1_Partition_numbers_to_100, W02) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Write numbers to 100 in words\" (G1_Write_numbers_to_100_in_words, W06) has no item: the exam samples the lessons"
+      "msg": "\"Write numbers to 100 in words\" (G1_Write_numbers_to_100_in_words, W02) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Write numbers to 100 in expanded form\" (G1_Write_numbers_to_100_in_expanded_form, W06) has no item: the exam samples the lessons"
+      "msg": "\"Write numbers to 100 in expanded form\" (G1_Write_numbers_to_100_in_expanded_form, W02) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"10s on the number line to 100\" (G1_10s_on_the_number_line_to_100, W06) has no item: the exam samples the lessons"
+      "msg": "\"10s on the number line to 100\" (G1_10s_on_the_number_line_to_100, W03) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Estimate numbers on a number line\" (G1_Estimate_numbers_on_a_number_line, W07) has no item: the exam samples the lessons"
+      "msg": "\"Estimate numbers on a number line\" (G1_Estimate_numbers_on_a_number_line, W03) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Compare objects\" (G1_Compare_objects, W07) has no item: the exam samples the lessons"
+      "msg": "\"Compare objects\" (G1_Compare_objects, W03) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Count in 3s\" (G1_Count_in_3s, W08) has no item: the exam samples the lessons"
+      "msg": "\"Count on to 120\" (G1_Count_on_to_120, W04) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Count on to 120\" (G1_Count_on_to_120, W08) has no item: the exam samples the lessons"
+      "msg": "\"Count in 3s\" (G1_Count_in_3s, W05) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Add to the next 10\" (G1_Add_to_the_next_10, W09) has no item: the exam samples the lessons"
+      "msg": "\"Add to the next 10\" (G1_Add_to_the_next_10, W06) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Add two 2-digit numbers (not across a 10)\" (G1_Add_two_2digit_not_across_10, W10) has no item: the exam samples the lessons"
+      "msg": "\"Add two 2-digit numbers (not across a 10)\" (G1_Add_two_2digit_not_across_10, W06) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Add two 2-digit numbers (across a 10)\" (G1_Add_two_2digit_across_10, W11) has no item: the exam samples the lessons"
+      "msg": "\"Add two 2-digit numbers (across a 10)\" (G1_Add_two_2digit_across_10, W06) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Count sides on 2D shapes\" (G1_Count_sides_on_2D_shapes, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Count vertices on 2D shapes\" (G1_Count_vertices_on_2D_shapes, W08) has no item: the exam samples the lessons"
      }
     ]
    },
@@ -547,7 +610,7 @@
      "name": "Pre-assessment",
      "paper": "domain-g1-nbt/domain-pre.pdf",
      "key": "domain-g1-nbt/domain-pre-key.pdf",
-     "pages": 4,
+     "pages": 5,
      "minutes": 20,
      "items": [
       {
@@ -582,7 +645,7 @@
         "id": "G1_Flexibly_partition_numbers_to_100",
         "title": "Flexibly partition numbers to 100",
         "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
-        "week": "W06",
+        "week": "W02",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g1-flexibly-partition-numbers-to-100"
@@ -602,7 +665,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -637,7 +700,7 @@
         "id": "G1_10s_and_1s_on_the_number_line_to_100",
         "title": "10s and 1s on the number line to 100",
         "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
-        "week": "W07",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "nl",
         "slug": "g1-10s-and-1s-on-the-number-line-to-100"
@@ -656,7 +719,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -669,13 +732,13 @@
        "review": false,
        "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 63 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "63 > 49",
+       "answer": "1",
        "accept": [
-        "63 > 49"
+        "1"
        ],
        "paper_answer": "63 > 49",
        "answer_full": "63 > 49 · 52 < 59",
@@ -691,7 +754,7 @@
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
         "url": "/lessons/g1-compare-numbers/",
-        "week": "W07",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-compare-numbers"
@@ -711,7 +774,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -747,7 +810,7 @@
         "id": "G1_Order_objects_and_numbers",
         "title": "Order objects and numbers",
         "url": "/lessons/g1-order-objects-and-numbers/",
-        "week": "W08",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-order-objects-and-numbers"
@@ -766,7 +829,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -802,7 +865,7 @@
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W08",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-count-in-2s-5s-and-10s"
@@ -824,7 +887,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -860,7 +923,7 @@
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
         "url": "/lessons/g1-bonds-to-100-tens/",
-        "week": "W09",
+        "week": "W05",
         "problem": "Exit ticket 1",
         "helper": "rek",
         "slug": "g1-bonds-to-100-tens"
@@ -880,7 +943,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -917,7 +980,7 @@
         "id": "G1_Add_across_a_10",
         "title": "Add across a 10",
         "url": "/lessons/g1-add-across-a-10/",
-        "week": "W09",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "bridge_line",
         "slug": "g1-add-across-a-10"
@@ -932,7 +995,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -969,7 +1032,7 @@
         "id": "G1_Add_across_a_10",
         "title": "Add across a 10",
         "url": "/lessons/g1-add-across-a-10/",
-        "week": "W09",
+        "week": "W05",
         "problem": "You Do 6",
         "helper": "",
         "slug": "g1-add-across-a-10"
@@ -984,7 +1047,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -1019,7 +1082,7 @@
         "id": "G1_10_more_10_less",
         "title": "10 more, 10 less",
         "url": "/lessons/g1-10-more-10-less/",
-        "week": "W10",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "ml_table",
         "slug": "g1-10-more-10-less"
@@ -1034,63 +1097,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
       {
        "id": "DOMAIN_G1_NBT-domain-pre-10",
        "n": 10,
-       "ccss": [
-        "1.NBT.C.5"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.C.5",
-       "prompt": "Write 10 less and 10 more than 47.",
-       "form_prompt": "Write 10 less and 10 more than 47. 10 less: (a) ___ 10 more: (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "57",
-       "accept": [
-        "57"
-       ],
-       "paper_answer": "57",
-       "answer_full": "37 · 57",
-       "points": 1,
-       "help": "Say: \"Write 10 less and 10 more than 47.\" Point to the picture. Read the answer line: \"10 less: blank 10 more: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 10 less and 10 more than 47.\" Point to the picture. Read the answer line: \"10 less: blank 10 more: blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "10 less: ___ 10 more: ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-10.png",
-       "source_lesson": {
-        "id": "G1_10_more_10_less",
-        "title": "10 more, 10 less",
-        "url": "/lessons/g1-10-more-10-less/",
-        "week": "W10",
-        "problem": "You Do 3",
-        "helper": "hwin",
-        "slug": "g1-10-more-10-less"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W04-W12"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_NBT-domain-pre-11",
-       "n": 11,
        "ccss": [
         "1.NBT.C.4",
         "1.NBT.C.6"
@@ -1116,12 +1129,12 @@
        "answer_line": "24 + 20 = ___ 57 − 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-11.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-10.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W10",
+        "week": "W06",
         "problem": "Exit ticket 1",
         "helper": "to_chart",
         "slug": "g1-add-and-subtract-10s"
@@ -1136,54 +1149,50 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
       {
-       "id": "DOMAIN_G1_NBT-domain-pre-12",
-       "n": 12,
+       "id": "DOMAIN_G1_NBT-domain-pre-11",
+       "n": 11,
        "ccss": [
         "1.NBT.C.4",
         "1.OA.A.1"
        ],
        "review": false,
        "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
-       "prompt": "Complete the bar model. Write + or −.",
-       "form_prompt": "Complete the bar model. Write + or −. 36 (a) ___ 13 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Use the number line.",
+       "form_prompt": "Use the number line. 37 + 2 = (a) ___ 44 − 3 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "−; 23",
+       "answer": "39; 41",
        "accept": [
-        "−; 23",
-        "−, 23"
+        "39; 41",
+        "39, 41"
        ],
-       "paper_answer": "36 − 13 = 23",
-       "answer_full": "36 − 13 = 23",
+       "paper_answer": "41",
+       "answer_full": "39 · 41",
        "points": 1,
-       "help": "Say: \"Complete the bar model. Write + or −.\" Point to the picture. Read the answer line: \"36 blank 13 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the bar model. Write + or −.\" Point to the picture. Read the answer line: \"36 blank 13 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"37 + 2 = blank 44 − 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"37 + 2 = blank 44 − 3 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "36 ___ 13 = ___",
+       "answer_line": "37 + 2 = ___ 44 − 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-12.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-11.png",
        "source_lesson": {
         "id": "G1_Mixed_addition_and_subtraction",
         "title": "Mixed addition and subtraction",
         "url": "/lessons/g1-mixed-addition-and-subtraction/",
-        "week": "W12",
-        "problem": "You Do 4",
-        "helper": "bar",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "Name",
         "slug": "g1-mixed-addition-and-subtraction"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "23": "13",
-        "56": "36",
-        "33": "23"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1192,12 +1201,60 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_NBT-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "Draw a shape with 5 straight sides. Name it.",
+       "form_prompt": "Draw a shape with 5 straight sides. Name it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "pentagon",
+       "answer_full": "pentagon (5 sides and 5 vertices)",
+       "points": 1,
+       "help": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Read the answer line: \"It is a blankblank__\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Read the answer line: \"It is a blankblank__\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ________",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-12.png",
+       "source_lesson": {
+        "id": "G1_Draw_2D_shapes",
+        "title": "Draw 2D shapes",
+        "url": "/lessons/g1-draw-2d-shapes/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "paper",
+        "slug": "g1-draw-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W01-W08"
         }
        ]
       }
      ],
-     "week": "W04"
+     "week": "W01"
     },
     "post": {
      "name": "Post-assessment",
@@ -1238,7 +1295,7 @@
         "id": "G1_Flexibly_partition_numbers_to_100",
         "title": "Flexibly partition numbers to 100",
         "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
-        "week": "W06",
+        "week": "W02",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g1-flexibly-partition-numbers-to-100"
@@ -1258,7 +1315,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -1293,7 +1350,7 @@
         "id": "G1_10s_and_1s_on_the_number_line_to_100",
         "title": "10s and 1s on the number line to 100",
         "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
-        "week": "W07",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "nl",
         "slug": "g1-10s-and-1s-on-the-number-line-to-100"
@@ -1312,7 +1369,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -1325,13 +1382,13 @@
        "review": false,
        "ccss_label": "1.NBT.B.3",
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 83 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "83 > 49",
+       "answer": "1",
        "accept": [
-        "83 > 49"
+        "1"
        ],
        "paper_answer": "83 > 49",
        "answer_full": "83 > 49 · 52 < 59",
@@ -1347,7 +1404,7 @@
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
         "url": "/lessons/g1-compare-numbers/",
-        "week": "W07",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-compare-numbers"
@@ -1367,7 +1424,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -1403,7 +1460,7 @@
         "id": "G1_Order_objects_and_numbers",
         "title": "Order objects and numbers",
         "url": "/lessons/g1-order-objects-and-numbers/",
-        "week": "W08",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-order-objects-and-numbers"
@@ -1422,7 +1479,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -1458,7 +1515,7 @@
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W08",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-count-in-2s-5s-and-10s"
@@ -1480,7 +1537,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -1516,7 +1573,7 @@
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
         "url": "/lessons/g1-bonds-to-100-tens/",
-        "week": "W09",
+        "week": "W05",
         "problem": "Exit ticket 1",
         "helper": "rek",
         "slug": "g1-bonds-to-100-tens"
@@ -1536,7 +1593,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -1573,7 +1630,7 @@
         "id": "G1_Add_across_a_10",
         "title": "Add across a 10",
         "url": "/lessons/g1-add-across-a-10/",
-        "week": "W09",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "bridge_line",
         "slug": "g1-add-across-a-10"
@@ -1588,7 +1645,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -1625,7 +1682,7 @@
         "id": "G1_Add_across_a_10",
         "title": "Add across a 10",
         "url": "/lessons/g1-add-across-a-10/",
-        "week": "W09",
+        "week": "W05",
         "problem": "You Do 6",
         "helper": "",
         "slug": "g1-add-across-a-10"
@@ -1640,7 +1697,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
@@ -1675,7 +1732,7 @@
         "id": "G1_10_more_10_less",
         "title": "10 more, 10 less",
         "url": "/lessons/g1-10-more-10-less/",
-        "week": "W10",
+        "week": "W05",
         "problem": "You Do 6",
         "helper": "ml_table",
         "slug": "g1-10-more-10-less"
@@ -1690,63 +1747,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
       {
        "id": "DOMAIN_G1_NBT-domain-post-10",
        "n": 10,
-       "ccss": [
-        "1.NBT.C.5"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.C.5",
-       "prompt": "Complete the column. Look at the ones digit.",
-       "form_prompt": "Complete the column. Look at the ones digit. The ones digit is always ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "26",
-       "accept": [
-        "26"
-       ],
-       "paper_answer": "26",
-       "answer_full": "26 · 46 · the ones digit is always 6",
-       "points": 1,
-       "help": "Say: \"Complete the column. Look at the ones digit.\" Point to the picture. Read the answer line: \"The ones digit is always blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the column. Look at the ones digit.\" Point to the picture. Read the answer line: \"The ones digit is always blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The ones digit is always ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-10.png",
-       "source_lesson": {
-        "id": "G1_10_more_10_less",
-        "title": "10 more, 10 less",
-        "url": "/lessons/g1-10-more-10-less/",
-        "week": "W10",
-        "problem": "You Do 5",
-        "helper": "hwin",
-        "slug": "g1-10-more-10-less"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W04-W12"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_NBT-domain-post-11",
-       "n": 11,
        "ccss": [
         "1.NBT.C.4",
         "1.NBT.C.6"
@@ -1772,12 +1779,12 @@
        "answer_line": "40 + 30 = ___ Kim has ___ marbles.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-11.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-10.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W10",
+        "week": "W06",
         "problem": "You Do 2",
         "helper": "packs",
         "slug": "g1-add-and-subtract-10s"
@@ -1792,53 +1799,50 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
         }
        ]
       },
       {
-       "id": "DOMAIN_G1_NBT-domain-post-12",
-       "n": 12,
+       "id": "DOMAIN_G1_NBT-domain-post-11",
+       "n": 11,
        "ccss": [
         "1.NBT.C.4",
         "1.OA.A.1"
        ],
        "review": false,
        "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
-       "prompt": "Complete the bar model. Write + or −.",
-       "form_prompt": "Complete the bar model. Write + or −. 46 (a) ___ 13 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Use base 10.",
+       "form_prompt": "Use base 10. 36 + 21 = (a) ___ 36 − 21 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "−; 33",
+       "answer": "57; 15",
        "accept": [
-        "−; 33",
-        "−, 33"
+        "57; 15",
+        "57, 15"
        ],
-       "paper_answer": "46 − 13 = 33",
-       "answer_full": "46 − 13 = 33",
+       "paper_answer": "15",
+       "answer_full": "57 · 15",
        "points": 1,
-       "help": "Say: \"Complete the bar model. Write + or −.\" Point to the picture. Read the answer line: \"46 blank 13 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the bar model. Write + or −.\" Point to the picture. Read the answer line: \"46 blank 13 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use base 10.\" Point to the picture. Read the answer line: \"36 + 21 = blank 36 − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use base 10.\" Point to the picture. Read the answer line: \"36 + 21 = blank 36 − 21 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "46 ___ 13 = ___",
+       "answer_line": "36 + 21 = ___ 36 − 21 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-12.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-11.png",
        "source_lesson": {
         "id": "G1_Mixed_addition_and_subtraction",
         "title": "Mixed addition and subtraction",
         "url": "/lessons/g1-mixed-addition-and-subtraction/",
-        "week": "W12",
-        "problem": "You Do 4",
-        "helper": "bar",
+        "week": "W07",
+        "problem": "You Do 2",
+        "helper": "base10",
         "slug": "g1-mixed-addition-and-subtraction"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "23": "13",
-        "56": "46"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1847,12 +1851,61 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W04-W12"
+         "weeks": "W01-W08"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_NBT-domain-post-12",
+       "n": 12,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "Can you draw 2 rectangles that are the same?",
+       "form_prompt": "Can you draw 2 rectangles that are the same?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes (true): draw the same rectangle twice.",
+       "points": 1,
+       "help": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-12.png",
+       "source_lesson": {
+        "id": "G1_Draw_2D_shapes",
+        "title": "Draw 2D shapes",
+        "url": "/lessons/g1-draw-2d-shapes/",
+        "week": "W08",
+        "problem": "Exit ticket 2",
+        "helper": "paper",
+        "slug": "g1-draw-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W01-W08"
         }
        ]
       }
      ],
-     "week": "W12"
+     "week": "W08"
     }
    }
   }
@@ -1863,12 +1916,13 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W04-W12"
+   "weeks": "W01-W08"
   }
  ],
- "pre_week": "W04",
- "post_week": "W12",
+ "pre_week": "W01",
+ "post_week": "W08",
  "standards_taught": [
+  "1.G.A.1",
   "1.NBT.A.1",
   "1.NBT.B.2",
   "1.NBT.B.3",
@@ -1879,6 +1933,7 @@
   "1.OA.C.6"
  ],
  "standards_covered": [
+  "1.G.A.1",
   "1.NBT.A.1",
   "1.NBT.B.2",
   "1.NBT.B.3",

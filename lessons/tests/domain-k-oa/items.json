@@ -31,7 +31,7 @@
     {
      "id": "K_Introduce_parts_and_wholes",
      "title": "Introduce parts and wholes",
-     "week": "W10",
+     "week": "W21",
      "codes": [
       "K.OA.A.1"
      ],
@@ -44,7 +44,7 @@
     {
      "id": "K_Part_whole_model",
      "title": "Part-whole model",
-     "week": "W10",
+     "week": "W21",
      "codes": [
       "K.OA.A.3"
      ],
@@ -58,7 +58,7 @@
     {
      "id": "K_Write_number_sentences",
      "title": "Write number sentences",
-     "week": "W10",
+     "week": "W21",
      "codes": [
       "K.OA.A.1"
      ],
@@ -72,7 +72,7 @@
     {
      "id": "K_Fact_families_addition_facts",
      "title": "Fact families - addition facts",
-     "week": "W11",
+     "week": "W22",
      "codes": [
       "K.OA.A.1",
       "K.OA.A.3",
@@ -88,7 +88,7 @@
     {
      "id": "K_Number_bonds_within_10",
      "title": "Number bonds within 10",
-     "week": "W11",
+     "week": "W22",
      "codes": [
       "K.OA.A.3"
      ],
@@ -102,7 +102,7 @@
     {
      "id": "K_Systematic_number_bonds_within_10",
      "title": "Systematic number bonds within 10",
-     "week": "W11",
+     "week": "W22",
      "codes": [
       "K.OA.A.3"
      ],
@@ -116,7 +116,7 @@
     {
      "id": "K_Number_bonds_to_10",
      "title": "Number bonds to 10",
-     "week": "W12",
+     "week": "W22",
      "codes": [
       "K.OA.A.4"
      ],
@@ -130,7 +130,7 @@
     {
      "id": "K_Addition_add_together",
      "title": "Addition - add together",
-     "week": "W12",
+     "week": "W23",
      "codes": [
       "K.OA.A.1"
      ],
@@ -144,7 +144,7 @@
     {
      "id": "K_Addition_add_more",
      "title": "Addition - add more",
-     "week": "W12",
+     "week": "W23",
      "codes": [
       "K.OA.A.2"
      ],
@@ -158,7 +158,7 @@
     {
      "id": "K_Addition_problems",
      "title": "Addition problems",
-     "week": "W13",
+     "week": "W23",
      "codes": [
       "K.OA.A.2"
      ],
@@ -172,7 +172,7 @@
     {
      "id": "K_Find_a_part",
      "title": "Find a part",
-     "week": "W13",
+     "week": "W24",
      "codes": [
       "K.OA.A.3"
      ],
@@ -186,7 +186,7 @@
     {
      "id": "K_Fact_families_the_eight_facts",
      "title": "Fact families - the eight facts",
-     "week": "W13",
+     "week": "W25",
      "codes": [
       "K.OA.A.1",
       "1.OA.B.3",
@@ -202,11 +202,11 @@
     {
      "id": "K_Subtraction_find_a_part",
      "title": "Subtraction - find a part",
-     "week": "W14",
+     "week": "W25",
      "codes": [
       "K.OA.A.1"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -216,11 +216,11 @@
     {
      "id": "K_Subtraction_take_away_cross_out",
      "title": "Subtraction - take away cross out (How many left )",
-     "week": "W14",
+     "week": "W25",
      "codes": [
       "K.OA.A.1"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -230,7 +230,7 @@
     {
      "id": "K_Subtraction_take_away_How_many_left",
      "title": "Subtraction - take away (How many left )",
-     "week": "W14",
+     "week": "W26",
      "codes": [
       "K.OA.A.2"
      ],
@@ -244,7 +244,7 @@
     {
      "id": "K_Subtraction_on_a_number_line",
      "title": "Subtraction on a number line",
-     "week": "W14",
+     "week": "W26",
      "codes": [
       "K.OA.A.1"
      ],
@@ -257,7 +257,7 @@
     {
      "id": "K_Add_or_subtract_1_or_2",
      "title": "Add or subtract 1 or 2",
-     "week": "W15",
+     "week": "W26",
      "codes": [
       "K.OA.A.5"
      ],
@@ -271,7 +271,7 @@
     {
      "id": "K_Add_subtract_within_5_column",
      "title": "Add and subtract within 5 written vertically (column form)",
-     "week": "W15",
+     "week": "W27",
      "codes": [
       "K.OA.A.5"
      ],
@@ -285,12 +285,12 @@
     {
      "id": "K_Add_by_counting_on_within_20",
      "title": "Add by counting on within 10",
-     "week": "W15",
+     "week": "W27",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -300,7 +300,7 @@
     {
      "id": "K_Doubles",
      "title": "Doubles",
-     "week": "W16",
+     "week": "W27",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -315,7 +315,7 @@
     {
      "id": "K_Subtraction_counting_back",
      "title": "Subtraction - counting back",
-     "week": "W16",
+     "week": "W28",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.5"
@@ -330,12 +330,12 @@
     {
      "id": "K_Subtraction_finding_the_difference",
      "title": "Subtraction - finding the difference",
-     "week": "W17",
+     "week": "W28",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.5"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -345,7 +345,7 @@
     {
      "id": "K_Missing_number_problems",
      "title": "Missing number problems",
-     "week": "W17",
+     "week": "W29",
      "codes": [
       "K.OA.A.1",
       "1.OA.D.8"
@@ -358,7 +358,7 @@
     {
      "id": "K_Make_doubles",
      "title": "Make doubles",
-     "week": "W17",
+     "week": "W29",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -379,91 +379,91 @@
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W10) has no item: the exam samples the lessons"
+      "msg": "\"Introduce parts and wholes\" (K_Introduce_parts_and_wholes, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Part-whole model\" (K_Part_whole_model, W10) has no item: the exam samples the lessons"
+      "msg": "\"Part-whole model\" (K_Part_whole_model, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Write number sentences\" (K_Write_number_sentences, W10) has no item: the exam samples the lessons"
+      "msg": "\"Write number sentences\" (K_Write_number_sentences, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Fact families - addition facts\" (K_Fact_families_addition_facts, W11) has no item: the exam samples the lessons"
+      "msg": "\"Fact families - addition facts\" (K_Fact_families_addition_facts, W22) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Number bonds within 10\" (K_Number_bonds_within_10, W11) has no item: the exam samples the lessons"
+      "msg": "\"Number bonds within 10\" (K_Number_bonds_within_10, W22) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Addition - add together\" (K_Addition_add_together, W12) has no item: the exam samples the lessons"
+      "msg": "\"Addition - add together\" (K_Addition_add_together, W23) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Addition - add more\" (K_Addition_add_more, W12) has no item: the exam samples the lessons"
+      "msg": "\"Addition - add more\" (K_Addition_add_more, W23) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Fact families - the eight facts\" (K_Fact_families_the_eight_facts, W13) has no item: the exam samples the lessons"
+      "msg": "\"Fact families - the eight facts\" (K_Fact_families_the_eight_facts, W25) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Subtraction - find a part\" (K_Subtraction_find_a_part, W14) has no item: the exam samples the lessons"
+      "msg": "\"Subtraction on a number line\" (K_Subtraction_on_a_number_line, W26) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Subtraction - take away cross out (How many left )\" (K_Subtraction_take_away_cross_out, W14) has no item: the exam samples the lessons"
+      "msg": "\"Add by counting on within 10\" (K_Add_by_counting_on_within_20, W27) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Subtraction on a number line\" (K_Subtraction_on_a_number_line, W14) has no item: the exam samples the lessons"
+      "msg": "\"Doubles\" (K_Doubles, W27) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Doubles\" (K_Doubles, W16) has no item: the exam samples the lessons"
+      "msg": "\"Subtraction - counting back\" (K_Subtraction_counting_back, W28) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Subtraction - counting back\" (K_Subtraction_counting_back, W16) has no item: the exam samples the lessons"
+      "msg": "\"Subtraction - finding the difference\" (K_Subtraction_finding_the_difference, W28) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Missing number problems\" (K_Missing_number_problems, W17) has no item: the exam samples the lessons"
+      "msg": "\"Missing number problems\" (K_Missing_number_problems, W29) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Make doubles\" (K_Make_doubles, W17) has no item: the exam samples the lessons"
+      "msg": "\"Make doubles\" (K_Make_doubles, W29) has no item: the exam samples the lessons"
      }
     ]
    },
@@ -472,7 +472,7 @@
      "name": "Pre-assessment",
      "paper": "domain-k-oa/domain-pre.pdf",
      "key": "domain-k-oa/domain-pre-key.pdf",
-     "pages": 5,
+     "pages": 3,
      "minutes": 15,
      "items": [
       {
@@ -507,7 +507,7 @@
         "id": "K_Systematic_number_bonds_within_10",
         "title": "Systematic number bonds within 10",
         "url": "/lessons/k-systematic-number-bonds-within-10/",
-        "week": "W11",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "crow",
         "slug": "k-systematic-number-bonds-within-10"
@@ -524,7 +524,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
@@ -537,13 +537,14 @@
        "review": false,
        "ccss_label": "K.OA.A.4",
        "prompt": "The whole is 10. One part is 2. Find the other part.",
-       "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10",
-       "form": "as on paper",
-       "kind": "number",
+       "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10 Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "8",
+       "answer": "8; 10",
        "accept": [
-        "8"
+        "8; 10",
+        "8, 10"
        ],
        "paper_answer": "8",
        "answer_full": "8. 2 + 8 = 10",
@@ -559,7 +560,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W12",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "pw",
         "slug": "k-number-bonds-to-10"
@@ -577,7 +578,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
@@ -612,7 +613,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W12",
+        "week": "W22",
         "problem": "You Do 4",
         "helper": "bar10",
         "slug": "k-number-bonds-to-10"
@@ -630,7 +631,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
@@ -666,7 +667,7 @@
         "id": "K_Addition_problems",
         "title": "Addition problems",
         "url": "/lessons/k-addition-problems/",
-        "week": "W13",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "story",
         "slug": "k-addition-problems"
@@ -685,7 +686,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
@@ -698,13 +699,13 @@
        "review": false,
        "ccss_label": "K.OA.A.3",
        "prompt": "6 crayons. 4 are red. Find the blue crayons.",
-       "form_prompt": "6 crayons. 4 are red. Find the blue crayons. ___ + 4 = 6",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "6 crayons. 4 are red. Find the blue crayons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2 blue crayons. 2",
+       "answer": "1",
        "accept": [
-        "2 blue crayons. 2"
+        "1"
        ],
        "paper_answer": "2 blue crayons",
        "answer_full": "2 blue crayons. 2 + 4 = 6",
@@ -720,7 +721,7 @@
         "id": "K_Find_a_part",
         "title": "Find a part",
         "url": "/lessons/k-find-a-part/",
-        "week": "W13",
+        "week": "W24",
         "problem": "You Do 2",
         "helper": "pw_side",
         "slug": "k-find-a-part"
@@ -738,13 +739,120 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
       {
        "id": "DOMAIN_K_OA-domain-pre-6",
        "n": 6,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part. 7 − 6 = ___ Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 1",
+       "accept": [
+        "1; 1",
+        "1, 1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "1. 7 − 6 = 1",
+       "points": 1,
+       "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"7 − 6 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"7 − 6 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "7 − 6 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-6.png",
+       "source_lesson": {
+        "id": "K_Subtraction_find_a_part",
+        "title": "Subtraction - find a part",
+        "url": "/lessons/k-subtraction-find-a-part/",
+        "week": "W25",
+        "problem": "You Do 4",
+        "helper": "pw_small",
+        "slug": "k-subtraction-find-a-part"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6",
+        "8": "7"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W21-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_OA-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "4 frogs. 1 jumps away. Complete the sentence.",
+       "form_prompt": "4 frogs. 1 jumps away. Complete the sentence. Now there are ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "Now there are 3",
+       "answer_full": "Now there are 3. (First there were 4. Then 1 was taken away.)",
+       "points": 1,
+       "help": "Say: \"4 frogs. 1 jumps away. Complete the sentence.\" Point to the picture. Read the answer line: \"Now there are blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"4 frogs. 1 jumps away. Complete the sentence.\" Point to the picture. Read the answer line: \"Now there are blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Now there are ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-7.png",
+       "source_lesson": {
+        "id": "K_Subtraction_take_away_cross_out",
+        "title": "Subtraction - take away cross out (How many left )",
+        "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "take_row",
+        "slug": "k-subtraction-take-away-cross-out-how-many-left"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "4": "3"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W21-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_OA-domain-pre-8",
+       "n": 8,
        "ccss": [
         "K.OA.A.2"
        ],
@@ -769,12 +877,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-6.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-8.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left )",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
-        "week": "W14",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "tfx",
         "slug": "k-subtraction-take-away-how-many-left"
@@ -793,50 +901,50 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
       {
-       "id": "DOMAIN_K_OA-domain-pre-7",
-       "n": 7,
+       "id": "DOMAIN_K_OA-domain-pre-9",
+       "n": 9,
        "ccss": [
         "K.OA.A.5"
        ],
        "review": false,
        "ccss_label": "K.OA.A.5",
-       "prompt": "Jo has 8 candies. Ben has 2 fewer than Jo. Find how many Ben has.",
-       "form_prompt": "Jo has 8 candies. Ben has 2 fewer than Jo. Find how many Ben has. 8 − 2 = ___",
+       "prompt": "Use the number line. Complete the subtraction.",
+       "form_prompt": "Use the number line. Complete the subtraction. 6 − 1 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "5",
        "accept": [
-        "6"
+        "5"
        ],
-       "paper_answer": "8 − 2 = 6",
-       "answer_full": "8 − 2 = 6. Ben has 6 candies.",
+       "paper_answer": "6 − 1 = 5",
+       "answer_full": "6 − 1 = 5",
        "points": 1,
-       "help": "Say: \"Jo has 8 candies. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"8 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Jo has 8 candies. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"8 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "8 − 2 = ___",
+       "answer_line": "6 − 1 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-7.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-9.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W15",
-        "problem": "Exit ticket 2",
+        "week": "W26",
+        "problem": "You Do 2",
         "helper": "nlj",
         "slug": "k-add-or-subtract-1-or-2"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "9": "8",
-        "7": "6"
+        "7": "6",
+        "6": "5"
        },
        "pacings": [
         "S",
@@ -846,13 +954,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
       {
-       "id": "DOMAIN_K_OA-domain-pre-8",
-       "n": 8,
+       "id": "DOMAIN_K_OA-domain-pre-10",
+       "n": 10,
        "ccss": [
         "K.OA.A.5"
        ],
@@ -876,12 +984,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-8.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-10.png",
        "source_lesson": {
         "id": "K_Add_subtract_within_5_column",
         "title": "Add and subtract within 5 written vertically (column form)",
         "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "week": "W15",
+        "week": "W27",
         "problem": "You Do 5",
         "helper": "col",
         "slug": "k-add-and-subtract-within-5-written-vertically-column-form"
@@ -898,125 +1006,18 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_K_OA-domain-pre-9",
-       "n": 9,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now?",
-       "form_prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5. 3 + 5 = 8.",
-       "points": 1,
-       "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "3 5 3 + 5 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-9.png",
-       "source_lesson": {
-        "id": "K_Add_by_counting_on_within_20",
-        "title": "Add by counting on within 10",
-        "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W15",
-        "problem": "Exit ticket 2",
-        "helper": "first_then",
-        "slug": "k-add-by-counting-on-within-20"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "6": "5"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W10-W18"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_K_OA-domain-pre-10",
-       "n": 10,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Mo has 4 cars. Ali has 7 cars. How many more does Ali have?",
-       "form_prompt": "Mo has 4 cars. Ali has 7 cars. How many more does Ali have? Ali has ___ more.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3",
-       "points": 1,
-       "help": "Say: \"Mo has 4 cars. Ali has 7 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Mo has 4 cars. Ali has 7 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Ali has ___ more.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-10.png",
-       "source_lesson": {
-        "id": "K_Subtraction_finding_the_difference",
-        "title": "Subtraction - finding the difference",
-        "url": "/lessons/k-subtraction-finding-the-difference/",
-        "week": "W17",
-        "problem": "Exit ticket 1",
-        "helper": "diff_rows",
-        "slug": "k-subtraction-finding-the-difference"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4",
-        "9": "7",
-        "4": "3"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       }
      ],
-     "week": "W10"
+     "week": "W21"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "domain-k-oa/domain-post.pdf",
      "key": "domain-k-oa/domain-post-key.pdf",
-     "pages": 5,
+     "pages": 4,
      "minutes": 15,
      "items": [
       {
@@ -1051,7 +1052,7 @@
         "id": "K_Systematic_number_bonds_within_10",
         "title": "Systematic number bonds within 10",
         "url": "/lessons/k-systematic-number-bonds-within-10/",
-        "week": "W11",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "crow",
         "slug": "k-systematic-number-bonds-within-10"
@@ -1068,7 +1069,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
@@ -1081,13 +1082,14 @@
        "review": false,
        "ccss_label": "K.OA.A.4",
        "prompt": "The whole is 10. One part is 4. Find the other part.",
-       "form_prompt": "The whole is 10. One part is 4. Find the other part. 4 + ___ = 10",
-       "form": "as on paper",
-       "kind": "number",
+       "form_prompt": "The whole is 10. One part is 4. Find the other part. 4 + ___ = 10 Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "6; 10",
        "accept": [
-        "6"
+        "6; 10",
+        "6, 10"
        ],
        "paper_answer": "6",
        "answer_full": "6. 4 + 6 = 10",
@@ -1103,7 +1105,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W12",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "pw",
         "slug": "k-number-bonds-to-10"
@@ -1121,7 +1123,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
@@ -1156,7 +1158,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W12",
+        "week": "W22",
         "problem": "You Do 4",
         "helper": "bar10",
         "slug": "k-number-bonds-to-10"
@@ -1174,7 +1176,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
@@ -1210,7 +1212,7 @@
         "id": "K_Addition_problems",
         "title": "Addition problems",
         "url": "/lessons/k-addition-problems/",
-        "week": "W13",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "story",
         "slug": "k-addition-problems"
@@ -1229,7 +1231,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
@@ -1242,13 +1244,13 @@
        "review": false,
        "ccss_label": "K.OA.A.3",
        "prompt": "7 crayons. 5 are red. Find the blue crayons.",
-       "form_prompt": "7 crayons. 5 are red. Find the blue crayons. ___ + 5 = 7",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "7 crayons. 5 are red. Find the blue crayons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2 blue crayons. 2",
+       "answer": "1",
        "accept": [
-        "2 blue crayons. 2"
+        "1"
        ],
        "paper_answer": "2 blue crayons",
        "answer_full": "2 blue crayons. 2 + 5 = 7",
@@ -1264,7 +1266,7 @@
         "id": "K_Find_a_part",
         "title": "Find a part",
         "url": "/lessons/k-find-a-part/",
-        "week": "W13",
+        "week": "W24",
         "problem": "You Do 2",
         "helper": "pw_side",
         "slug": "k-find-a-part"
@@ -1282,13 +1284,120 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
       {
        "id": "DOMAIN_K_OA-domain-post-6",
        "n": 6,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part. 6 − 5 = ___ Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 1",
+       "accept": [
+        "1; 1",
+        "1, 1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "1. 6 − 5 = 1",
+       "points": 1,
+       "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"6 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"6 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "6 − 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-6.png",
+       "source_lesson": {
+        "id": "K_Subtraction_find_a_part",
+        "title": "Subtraction - find a part",
+        "url": "/lessons/k-subtraction-find-a-part/",
+        "week": "W25",
+        "problem": "You Do 4",
+        "helper": "pw_small",
+        "slug": "k-subtraction-find-a-part"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5",
+        "8": "6"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W21-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_OA-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "3 frogs. 1 jumps away. Complete the sentence.",
+       "form_prompt": "3 frogs. 1 jumps away. Complete the sentence. Now there are ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "Now there are 2",
+       "answer_full": "Now there are 2. (First there were 3. Then 1 was taken away.)",
+       "points": 1,
+       "help": "Say: \"3 frogs. 1 jumps away. Complete the sentence.\" Point to the picture. Read the answer line: \"Now there are blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"3 frogs. 1 jumps away. Complete the sentence.\" Point to the picture. Read the answer line: \"Now there are blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Now there are ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-7.png",
+       "source_lesson": {
+        "id": "K_Subtraction_take_away_cross_out",
+        "title": "Subtraction - take away cross out (How many left )",
+        "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "take_row",
+        "slug": "k-subtraction-take-away-cross-out-how-many-left"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "4": "2"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W21-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_OA-domain-post-8",
+       "n": 8,
        "ccss": [
         "K.OA.A.2"
        ],
@@ -1313,12 +1422,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-6.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-8.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left )",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
-        "week": "W14",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "tfx",
         "slug": "k-subtraction-take-away-how-many-left"
@@ -1336,50 +1445,50 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
       {
-       "id": "DOMAIN_K_OA-domain-post-7",
-       "n": 7,
+       "id": "DOMAIN_K_OA-domain-post-9",
+       "n": 9,
        "ccss": [
         "K.OA.A.5"
        ],
        "review": false,
        "ccss_label": "K.OA.A.5",
-       "prompt": "Jo has 7 candies. Ben has 2 fewer than Jo. Find how many Ben has.",
-       "form_prompt": "Jo has 7 candies. Ben has 2 fewer than Jo. Find how many Ben has. 7 − 2 = ___",
+       "prompt": "Use the number line. Complete the subtraction.",
+       "form_prompt": "Use the number line. Complete the subtraction. 5 − 1 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "4",
        "accept": [
-        "5"
+        "4"
        ],
-       "paper_answer": "7 − 2 = 5",
-       "answer_full": "7 − 2 = 5. Ben has 5 candies.",
+       "paper_answer": "5 − 1 = 4",
+       "answer_full": "5 − 1 = 4",
        "points": 1,
-       "help": "Say: \"Jo has 7 candies. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"7 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Jo has 7 candies. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"7 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"5 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"5 − 1 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "7 − 2 = ___",
+       "answer_line": "5 − 1 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-7.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-9.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W15",
-        "problem": "Exit ticket 2",
+        "week": "W26",
+        "problem": "You Do 2",
         "helper": "nlj",
         "slug": "k-add-or-subtract-1-or-2"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "9": "7",
-        "7": "5"
+        "7": "5",
+        "6": "4"
        },
        "pacings": [
         "S",
@@ -1389,13 +1498,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       },
       {
-       "id": "DOMAIN_K_OA-domain-post-8",
-       "n": 8,
+       "id": "DOMAIN_K_OA-domain-post-10",
+       "n": 10,
        "ccss": [
         "K.OA.A.5"
        ],
@@ -1419,12 +1528,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-8.png",
+       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-10.png",
        "source_lesson": {
         "id": "K_Add_subtract_within_5_column",
         "title": "Add and subtract within 5 written vertically (column form)",
         "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "week": "W15",
+        "week": "W27",
         "problem": "You Do 5",
         "helper": "col",
         "slug": "k-add-and-subtract-within-5-written-vertically-column-form"
@@ -1441,120 +1550,12 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W10-W18"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_K_OA-domain-post-9",
-       "n": 9,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now?",
-       "form_prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4. 3 + 4 = 7.",
-       "points": 1,
-       "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Point to the picture. Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "3 4 3 + 4 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-9.png",
-       "source_lesson": {
-        "id": "K_Add_by_counting_on_within_20",
-        "title": "Add by counting on within 10",
-        "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W15",
-        "problem": "Exit ticket 2",
-        "helper": "first_then",
-        "slug": "k-add-by-counting-on-within-20"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3",
-        "6": "4",
-        "8": "7"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W10-W18"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_K_OA-domain-post-10",
-       "n": 10,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Mo has 6 cars. Ali has 8 cars. How many more does Ali have?",
-       "form_prompt": "Mo has 6 cars. Ali has 8 cars. How many more does Ali have? Ali has ___ more.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Mo has 6 cars. Ali has 8 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Mo has 6 cars. Ali has 8 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Ali has ___ more.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-10.png",
-       "source_lesson": {
-        "id": "K_Subtraction_finding_the_difference",
-        "title": "Subtraction - finding the difference",
-        "url": "/lessons/k-subtraction-finding-the-difference/",
-        "week": "W17",
-        "problem": "Exit ticket 1",
-        "helper": "diff_rows",
-        "slug": "k-subtraction-finding-the-difference"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6",
-        "9": "8",
-        "4": "2"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W10-W18"
+         "weeks": "W21-W30"
         }
        ]
       }
      ],
-     "week": "W18"
+     "week": "W30"
     }
    }
   }
@@ -1565,11 +1566,11 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W10-W18"
+   "weeks": "W21-W30"
   }
  ],
- "pre_week": "W10",
- "post_week": "W18",
+ "pre_week": "W21",
+ "post_week": "W30",
  "standards_taught": [
   "K.OA.A.1",
   "K.OA.A.2",

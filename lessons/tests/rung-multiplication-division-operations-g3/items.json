@@ -29,31 +29,11 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G3_Multiples_of_3",
-     "title": "Multiples of 3",
-     "week": "W00",
-     "codes": [
-      "3.OA.C.7",
-      "4.OA.B.4"
-     ],
-     "tested": true
-    },
-    {
      "id": "G3_Multiply_and_divide_by_6",
      "title": "Multiply and divide by 6",
      "week": "W00",
      "codes": [
       "3.OA.B.5",
-      "3.OA.C.7"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G3_6_times_table_and_division_facts",
-     "title": "6 times-table and division facts",
-     "week": "W00",
-     "codes": [
-      "3.OA.B.6",
       "3.OA.C.7"
      ],
      "tested": true
@@ -79,16 +59,6 @@
      "tested": true
     },
     {
-     "id": "G3_12_times_table_and_division_facts",
-     "title": "12 times-table and division facts",
-     "week": "W00",
-     "codes": [
-      "3.OA.B.6",
-      "3.OA.C.7"
-     ],
-     "tested": true
-    },
-    {
      "id": "G3_One_step_multiplication_and_division_word_problems",
      "title": "One-step multiplication and division word problems",
      "week": "W00",
@@ -96,245 +66,237 @@
       "3.OA.A.3"
      ],
      "tested": true
+    },
+    {
+     "id": "G3_Multiply_three_numbers",
+     "title": "Multiply three numbers",
+     "week": "W00",
+     "codes": [
+      "3.OA.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Factor_pairs",
+     "title": "Factor pairs",
+     "week": "W00",
+     "codes": [
+      "3.OA.A.4",
+      "4.OA.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Multiply_by_10",
+     "title": "Multiply by 10",
+     "week": "W00",
+     "codes": [
+      "3.NBT.A.3"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 39,
+    "warn": 33,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Multiples_of_3 as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Multiply_and_divide_by_6 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Multiples_of_3 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Multiply_and_divide_by_6 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Multiply_and_divide_by_6 as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Multiply_and_divide_by_6 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_6_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_7_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_6_times_table_and_division_facts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G3 Step pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_9_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_7_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_9_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_One_step_multiplication_and_division_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step pre 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_7_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Multiply_three_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step pre 10",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_7_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_Multiply_three_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step pre 11",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_12_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step pre 12",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_12_times_table_and_division_facts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G3 Step pre 14",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_One_step_multiplication_and_division_word_problems as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Multiples_of_3 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Multiply_and_divide_by_6 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Multiples_of_3 as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_Multiply_and_divide_by_6 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Multiply_and_divide_by_6 as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Multiply_and_divide_by_6 as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_6_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_7_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_6_times_table_and_division_facts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G3 Step post 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_9_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_7_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_9_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 7 of G3_One_step_multiplication_and_division_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step post 9",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_7_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Multiply_three_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step post 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_7_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 5 of G3_Multiply_three_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step post 11",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_12_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step post 12",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_12_times_table_and_division_facts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G3 Step post 14",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 7 of G3_One_step_multiplication_and_division_word_problems as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Multiples_of_3 as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_Multiply_and_divide_by_6 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Multiples_of_3 as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Multiply_and_divide_by_6 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Multiply_and_divide_by_6 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Multiply_and_divide_by_6 as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_9_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_6_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_7_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_6_times_table_and_division_facts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G3 Step postb 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_9_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_7_times_table_and_division_facts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step postb 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_9_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_One_step_multiplication_and_division_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step postb 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_7_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 6 of G3_Multiply_three_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step postb 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_7_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Multiply_three_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step postb 11",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_12_times_table_and_division_facts as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G3 Step postb 12",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_12_times_table_and_division_facts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G3 Step postb 14",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_One_step_multiplication_and_division_word_problems as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_Factor_pairs as the lesson has it"
      }
     ]
    },
@@ -343,92 +305,12 @@
      "name": "Before",
      "paper": "rung-multiplication-division-operations-g3/rung-pre.pdf",
      "key": "rung-multiplication-division-operations-g3/rung-pre-key.pdf",
-     "pages": 4,
+     "pages": 5,
      "minutes": 14,
      "items": [
       {
        "id": "RUNG_multiplication-division-operations_G3-rung-pre-1",
        "n": 1,
-       "ccss": [
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.C.7",
-       "prompt": "Count in 3s. Complete.",
-       "form_prompt": "Count in 3s. Complete.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "27 and 33",
-       "accept": [
-        "27 and 33"
-       ],
-       "paper_answer": "27 and 33",
-       "answer_full": "27 and 33",
-       "points": 1,
-       "help": "Say: \"Count in 3s. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 3s. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-1.png",
-       "source_lesson": {
-        "id": "G3_Multiples_of_3",
-        "title": "Multiples of 3",
-        "url": "/lessons/g3-multiples-of-3/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "track"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-multiples-of-3"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.C.7",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 4 × 3 + 1 × 3 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "15",
-       "accept": [
-        "15"
-       ],
-       "paper_answer": "15",
-       "answer_full": "15",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"4 × 3 + 1 × 3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"4 × 3 + 1 × 3 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4 × 3 + 1 × 3 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-2.png",
-       "source_lesson": {
-        "id": "G3_Multiples_of_3",
-        "title": "Multiples of 3",
-        "url": "/lessons/g3-multiples-of-3/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-multiples-of-3"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-3",
-       "n": 3,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -453,7 +335,7 @@
        "answer_line": "5 × 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
@@ -464,12 +346,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-multiply-and-divide-by-6"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-2",
+       "n": 2,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -494,7 +376,7 @@
        "answer_line": "30 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
@@ -505,95 +387,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-multiply-and-divide-by-6"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Count in 6s. Complete the track.",
-       "form_prompt": "Count in 6s. Complete the track.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "18, 24, 36",
-       "accept": [
-        "18, 24, 36"
-       ],
-       "paper_answer": "18, 24, 36",
-       "answer_full": "18, 24, 36",
-       "points": 1,
-       "help": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 6s. Complete the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G3_6_times_table_and_division_facts",
-        "title": "6 times-table and division facts",
-        "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "track"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g3-6-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 70",
-       "accept": [
-        "6; 70",
-        "6, 70"
-       ],
-       "paper_answer": "70",
-       "answer_full": "6; 70",
-       "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"6 × blank = 36 blank ÷ 7 = 10\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "6 × ___ = 36 ___ ÷ 7 = 10",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-6.png",
-       "source_lesson": {
-        "id": "G3_6_times_table_and_division_facts",
-        "title": "6 times-table and division facts",
-        "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g3-6-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-7",
-       "n": 7,
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-3",
+       "n": 3,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -619,7 +418,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
@@ -630,12 +429,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 2,
        "step": "g3-9-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-8",
-       "n": 8,
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-4",
+       "n": 4,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -647,9 +446,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "72; 4",
        "accept": [
-        "4"
+        "72; 4",
+        "72, 4"
        ],
        "paper_answer": "4",
        "answer_full": "72; 4",
@@ -660,7 +460,7 @@
        "answer_line": "8 × 9 = ___ 36 ÷ 9 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
@@ -671,12 +471,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 2,
        "step": "g3-9-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-9",
-       "n": 9,
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-5",
+       "n": 5,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -701,7 +501,7 @@
        "answer_line": "5 × 7 = ___ 7 × ___ = 35 35 ÷ 7 = ___ 35 ÷ ___ = 7",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-9.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -712,12 +512,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 3,
        "step": "g3-7-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-10",
-       "n": 10,
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-6",
+       "n": 6,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -742,7 +542,7 @@
        "answer_line": "6 × 7 = ___ 7 × 6 = ___ 42 ÷ 7 = ___ 42 ÷ 6 = ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-10.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -753,95 +553,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 3,
        "step": "g3-7-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-11",
-       "n": 11,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Find 4 × 12. Use the counters.",
-       "form_prompt": "Find 4 × 12. Use the counters. 4 × 10 = (a) ___ 4 × 2 = (b) ___ 4 × 12 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "40; 8; 48",
-       "accept": [
-        "40; 8; 48",
-        "40, 8, 48"
-       ],
-       "paper_answer": "40, 8, 48",
-       "answer_full": "40, 8, 48",
-       "points": 1,
-       "help": "Say: \"Find 4 × 12. Use the counters.\" Point to the picture. Read the answer line: \"4 × 10 = blank 4 × 2 = blank 4 × 12 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 4 × 12. Use the counters.\" Point to the picture. Read the answer line: \"4 × 10 = blank 4 × 2 = blank 4 × 12 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4 × 10 = ___ 4 × 2 = ___ 4 × 12 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-11.png",
-       "source_lesson": {
-        "id": "G3_12_times_table_and_division_facts",
-        "title": "12 times-table and division facts",
-        "url": "/lessons/g3-12-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "pvc12"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g3-12-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-12",
-       "n": 12,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "1 box holds 12 eggs. How many boxes for 36 eggs?",
-       "form_prompt": "1 box holds 12 eggs. How many boxes for 36 eggs? 36 ÷ 12 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3 boxes",
-       "answer_full": "3 boxes",
-       "points": 1,
-       "help": "Say: \"1 box holds 12 eggs. How many boxes for 36 eggs?\" Point to the picture. Read the answer line: \"36 ÷ 12 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 box holds 12 eggs. How many boxes for 36 eggs?\" Point to the picture. Read the answer line: \"36 ÷ 12 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "36 ÷ 12 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-12.png",
-       "source_lesson": {
-        "id": "G3_12_times_table_and_division_facts",
-        "title": "12 times-table and division facts",
-        "url": "/lessons/g3-12-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "eggbox"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g3-12-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-13",
-       "n": 13,
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-7",
+       "n": 7,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -865,7 +582,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-13.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-7.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -880,12 +597,12 @@
         "6": "7",
         "30": "42"
        },
-       "skill": 7,
+       "skill": 4,
        "step": "g3-one-step-multiplication-and-division-word-problems"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-pre-14",
-       "n": 14,
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-8",
+       "n": 8,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -909,7 +626,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ dates.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-14.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-8.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -920,8 +637,260 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 7,
+       "skill": 4,
        "step": "g3-one-step-multiplication-and-division-word-problems"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-9",
+       "n": 9,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Work out 3 × 4 × 5. Circle the pair you multiply first.",
+       "form_prompt": "Work out 3 × 4 × 5. Circle the pair you multiply first.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "60",
+       "accept": [
+        "60"
+       ],
+       "paper_answer": "60",
+       "answer_full": "60 (for example 4 × 5 = 20, 20 × 3 = 60)",
+       "points": 1,
+       "help": "Say: \"Work out 3 × 4 × 5. Circle the pair you multiply first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out 3 × 4 × 5. Circle the pair you multiply first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-9.png",
+       "source_lesson": {
+        "id": "G3_Multiply_three_numbers",
+        "title": "Multiply three numbers",
+        "url": "/lessons/g3-multiply-three-numbers/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "eq"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-multiply-three-numbers"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-10",
+       "n": 10,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Is 2 × 7 × 4 = 4 × 7 × 2? Circle True or False.",
+       "form_prompt": "Is 2 × 7 × 4 = 4 × 7 × 2? Circle True or False.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. The order does not change the product (56).",
+       "points": 1,
+       "help": "Say: \"Is 2 × 7 × 4 = 4 × 7 × 2? Circle True or False.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 2 × 7 × 4 = 4 × 7 × 2? Circle True or False.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "False True",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-10.png",
+       "source_lesson": {
+        "id": "G3_Multiply_three_numbers",
+        "title": "Multiply three numbers",
+        "url": "/lessons/g3-multiply-three-numbers/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "eq"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-multiply-three-numbers"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-11",
+       "n": 11,
+       "ccss": [
+        "3.OA.A.4"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Write the factor pair.",
+       "form_prompt": "Write the factor pair. (a) ___ × (b) ___ = 12 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 4",
+       "accept": [
+        "3; 4",
+        "3, 4"
+       ],
+       "paper_answer": "3 × 4 = 12",
+       "answer_full": "3 × 4 = 12 (or 4 × 3)",
+       "points": 1,
+       "help": "Say: \"Write the factor pair.\" Point to the picture. Read the answer line: \"blank × blank = 12\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the factor pair.\" Point to the picture. Read the answer line: \"blank × blank = 12\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = 12",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-11.png",
+       "source_lesson": {
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-factor-pairs"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-12",
+       "n": 12,
+       "ccss": [
+        "3.OA.A.4"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 3 × ___ = 18",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 × ___ = 18",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-12.png",
+       "source_lesson": {
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-factor-pairs"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-13",
+       "n": 13,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3",
+       "prompt": "Use the place value chart. Work out 41 × 10.",
+       "form_prompt": "Use the place value chart. Work out 41 × 10. 41 × 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "410",
+       "accept": [
+        "410"
+       ],
+       "paper_answer": "410",
+       "answer_full": "410",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. Work out 41 × 10.\" Point to the picture. Read the answer line: \"41 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. Work out 41 × 10.\" Point to the picture. Read the answer line: \"41 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "41 × 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-13.png",
+       "source_lesson": {
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "pvx"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "31": "41",
+        "310": "410"
+       },
+       "skill": 7,
+       "step": "g3-multiply-by-10"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-pre-14",
+       "n": 14,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "420",
+       "accept": [
+        "420"
+       ],
+       "paper_answer": "420",
+       "answer_full": "420",
+       "points": 1,
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-14.png",
+       "source_lesson": {
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "vcol"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "60": "70",
+        "300": "420"
+       },
+       "skill": 7,
+       "step": "g3-multiply-by-10"
       }
      ]
     },
@@ -935,92 +904,6 @@
       {
        "id": "RUNG_multiplication-division-operations_G3-rung-post-1",
        "n": 1,
-       "ccss": [
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.C.7",
-       "prompt": "Find 15 × 3. Partition 15 into 10 and 5.",
-       "form_prompt": "Find 15 × 3. Partition 15 into 10 and 5. 15 × 3 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "45",
-       "accept": [
-        "45"
-       ],
-       "paper_answer": "10 × 3 = 30, 5 × 3 = 15",
-       "answer_full": "10 × 3 = 30, 5 × 3 = 15. 30 + 15 = 45.",
-       "points": 1,
-       "help": "Say: \"Find 15 × 3. Partition 15 into 10 and 5.\" Point to the picture. Read the answer line: \"15 × 3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 15 × 3. Partition 15 into 10 and 5.\" Point to the picture. Read the answer line: \"15 × 3 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "15 × 3 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-1.png",
-       "source_lesson": {
-        "id": "G3_Multiples_of_3",
-        "title": "Multiples of 3",
-        "url": "/lessons/g3-multiples-of-3/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "split_mult"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-multiples-of-3"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.C.7",
-       "prompt": "Circle all the multiples of 3.",
-       "form_prompt": "Circle all the multiples of 3.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "9",
-        "14",
-        "15",
-        "20",
-        "18"
-       ],
-       "answer": "9, 15 and 18",
-       "accept": [
-        "9, 15 and 18"
-       ],
-       "paper_answer": "9, 15 and 18",
-       "answer_full": "9, 15 and 18",
-       "points": 1,
-       "help": "Say: \"Circle all the multiples of 3.\" Read the choices: \"9\", \"14\", \"15\", \"20\", \"18\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the multiples of 3.\" Read the choices: \"9\", \"14\", \"15\", \"20\", \"18\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "9 14 15 20 18",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-2.png",
-       "source_lesson": {
-        "id": "G3_Multiples_of_3",
-        "title": "Multiples of 3",
-        "url": "/lessons/g3-multiples-of-3/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-multiples-of-3"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-3",
-       "n": 3,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -1046,7 +929,7 @@
        "answer_line": "6 × 3 = ___ 6 × 6 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
@@ -1057,12 +940,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-multiply-and-divide-by-6"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-4",
-       "n": 4,
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-2",
+       "n": 2,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -1087,7 +970,7 @@
        "answer_line": "60 ÷ 6 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
@@ -1098,95 +981,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-multiply-and-divide-by-6"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "6 × 9 = 54. Write the 2 division facts.",
-       "form_prompt": "6 × 9 = 54. Write the 2 division facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "9; 6",
-       "answer_full": "9; 6",
-       "points": 1,
-       "help": "Say: \"6 × 9 = 54. Write the 2 division facts.\" Read the answer line: \"54 ÷ 6 = blank 54 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"6 × 9 = 54. Write the 2 division facts.\" Read the answer line: \"54 ÷ 6 = blank 54 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "54 ÷ 6 = ___ 54 ÷ 9 = ___",
-       "scoring": "teacher",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-5.png",
-       "source_lesson": {
-        "id": "G3_6_times_table_and_division_facts",
-        "title": "6 times-table and division facts",
-        "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g3-6-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 3 × (a) ___ = 18 (b) ___ ÷ 6 = 5 6 × (c) ___ = 48 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 30; 8",
-       "accept": [
-        "6; 30; 8",
-        "6, 30, 8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "6; 30; 8",
-       "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18 blank ÷ 6 = 5 6 × blank = 48\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18 blank ÷ 6 = 5 6 × blank = 48\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 × ___ = 18 ___ ÷ 6 = 5 6 × ___ = 48",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-6.png",
-       "source_lesson": {
-        "id": "G3_6_times_table_and_division_facts",
-        "title": "6 times-table and division facts",
-        "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g3-6-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-7",
-       "n": 7,
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-3",
+       "n": 3,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1211,7 +1011,7 @@
        "answer_line": "3 × 9 = 30 − 3 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
@@ -1222,12 +1022,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 2,
        "step": "g3-9-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-8",
-       "n": 8,
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-4",
+       "n": 4,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1253,7 +1053,7 @@
        "answer_line": "10 × 9 = ___ 5 × 9 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
@@ -1264,12 +1064,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 2,
        "step": "g3-9-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-9",
-       "n": 9,
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-5",
+       "n": 5,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1295,7 +1095,7 @@
        "answer_line": "7 × ___ = 77 24 ÷ ___ = 8",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-9.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-5.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -1306,12 +1106,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 3,
        "step": "g3-7-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-10",
-       "n": 10,
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-6",
+       "n": 6,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1337,7 +1137,7 @@
        "answer_line": "3 × 7 = ___ 9 × 7 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-10.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-6.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -1348,96 +1148,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 3,
        "step": "g3-7-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-11",
-       "n": 11,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Multiply or divide.",
-       "form_prompt": "Multiply or divide. 5 × 7 = (a) ___ 24 ÷ 8 = (b) ___ 12 × 10 = (c) ___ 90 ÷ 9 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "35; 3; 120; 10",
-       "accept": [
-        "35; 3; 120; 10",
-        "35, 3, 120, 10"
-       ],
-       "paper_answer": "35, 3, 120, 10",
-       "answer_full": "35, 3, 120, 10",
-       "points": 1,
-       "help": "Say: \"Multiply or divide.\" Read the answer line: \"5 × 7 = blank 24 ÷ 8 = blank 12 × 10 = blank 90 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Multiply or divide.\" Read the answer line: \"5 × 7 = blank 24 ÷ 8 = blank 12 × 10 = blank 90 ÷ 9 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "5 × 7 = ___ 24 ÷ 8 = ___ 12 × 10 = ___ 90 ÷ 9 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-11.png",
-       "source_lesson": {
-        "id": "G3_12_times_table_and_division_facts",
-        "title": "12 times-table and division facts",
-        "url": "/lessons/g3-12-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g3-12-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-12",
-       "n": 12,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Find 11 × 12. Partition 12 into 10 and 2.",
-       "form_prompt": "Find 11 × 12. Partition 12 into 10 and 2. 11 × 10 + 11 × 2 = (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "110; 22; 132",
-       "accept": [
-        "110; 22; 132",
-        "110, 22, 132"
-       ],
-       "paper_answer": "110 + 22 = 132",
-       "answer_full": "110 + 22 = 132",
-       "points": 1,
-       "help": "Say: \"Find 11 × 12. Partition 12 into 10 and 2.\" Read the answer line: \"11 × 10 + 11 × 2 = blank + blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 11 × 12. Partition 12 into 10 and 2.\" Read the answer line: \"11 × 10 + 11 × 2 = blank + blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "11 × 10 + 11 × 2 = ___ + ___ = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-12.png",
-       "source_lesson": {
-        "id": "G3_12_times_table_and_division_facts",
-        "title": "12 times-table and division facts",
-        "url": "/lessons/g3-12-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g3-12-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-13",
-       "n": 13,
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-7",
+       "n": 7,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -1461,7 +1177,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-13.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-7.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -1476,12 +1192,12 @@
         "6": "4",
         "30": "12"
        },
-       "skill": 7,
+       "skill": 4,
        "step": "g3-one-step-multiplication-and-division-word-problems"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-post-14",
-       "n": 14,
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-8",
+       "n": 8,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -1506,7 +1222,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: She pays QR ___ .",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-14.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-8.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -1517,8 +1233,262 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 7,
+       "skill": 4,
        "step": "g3-one-step-multiplication-and-division-word-problems"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-9",
+       "n": 9,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Write the multiplications for the arrays.",
+       "form_prompt": "Write the multiplications for the arrays. 2 × 5 = (a) ___ (b) ___ × 2 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 0. 10; 20",
+       "accept": [
+        "1; 0. 10; 20",
+        "1, 0. 10, 20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "2 × 5 = 10. 10 × 2 = 20.",
+       "points": 1,
+       "help": "Say: \"Write the multiplications for the arrays.\" Point to the picture. Read the answer line: \"2 × 5 = blank blank × 2 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the multiplications for the arrays.\" Point to the picture. Read the answer line: \"2 × 5 = blank blank × 2 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 × 5 = ___ ___ × 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-9.png",
+       "source_lesson": {
+        "id": "G3_Multiply_three_numbers",
+        "title": "Multiply three numbers",
+        "url": "/lessons/g3-multiply-three-numbers/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "arr_groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-multiply-three-numbers"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-10",
+       "n": 10,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "True or false? 7 × 8 = 7 × 4 × 2",
+       "form_prompt": "True or false? 7 × 8 = 7 × 4 × 2",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. 4 × 2 = 8.",
+       "points": 1,
+       "help": "Say: \"True or false? 7 × 8 = 7 × 4 × 2\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? 7 × 8 = 7 × 4 × 2\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "False True 4 × 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-10.png",
+       "source_lesson": {
+        "id": "G3_Multiply_three_numbers",
+        "title": "Multiply three numbers",
+        "url": "/lessons/g3-multiply-three-numbers/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "eq"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-multiply-three-numbers"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-11",
+       "n": 11,
+       "ccss": [
+        "3.OA.A.4"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Find the missing numbers.",
+       "form_prompt": "Find the missing numbers. (a) ___ ÷ 7 = 10 (b) ___ ÷ 9 = 5 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 45",
+       "accept": [
+        "70; 45",
+        "70, 45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "70 · 45",
+       "points": 1,
+       "help": "Say: \"Find the missing numbers.\" Read the answer line: \"blank ÷ 7 = 10 blank ÷ 9 = 5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing numbers.\" Read the answer line: \"blank ÷ 7 = 10 blank ÷ 9 = 5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ ÷ 7 = 10 ___ ÷ 9 = 5",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-11.png",
+       "source_lesson": {
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-factor-pairs"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-12",
+       "n": 12,
+       "ccss": [
+        "3.OA.A.4"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Write the factor pair.",
+       "form_prompt": "Write the factor pair. (a) ___ × (b) ___ = 12 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 4",
+       "accept": [
+        "3; 4",
+        "3, 4"
+       ],
+       "paper_answer": "3 × 4 = 12",
+       "answer_full": "3 × 4 = 12 (or 4 × 3)",
+       "points": 1,
+       "help": "Say: \"Write the factor pair.\" Point to the picture. Read the answer line: \"blank × blank = 12\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the factor pair.\" Point to the picture. Read the answer line: \"blank × blank = 12\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = 12",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-12.png",
+       "source_lesson": {
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-factor-pairs"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-13",
+       "n": 13,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3",
+       "prompt": "Use the place value chart. Work out 21 × 10.",
+       "form_prompt": "Use the place value chart. Work out 21 × 10. 21 × 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "210",
+       "accept": [
+        "210"
+       ],
+       "paper_answer": "210",
+       "answer_full": "210",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "21 × 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-13.png",
+       "source_lesson": {
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "pvx"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "31": "21",
+        "310": "210"
+       },
+       "skill": 7,
+       "step": "g3-multiply-by-10"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-post-14",
+       "n": 14,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "210",
+       "accept": [
+        "210"
+       ],
+       "paper_answer": "210",
+       "answer_full": "210",
+       "points": 1,
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-14.png",
+       "source_lesson": {
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "vcol"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "60": "70",
+        "300": "210"
+       },
+       "skill": 7,
+       "step": "g3-multiply-by-10"
       }
      ]
     },
@@ -1532,93 +1502,6 @@
       {
        "id": "RUNG_multiplication-division-operations_G3-rung-postb-1",
        "n": 1,
-       "ccss": [
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.C.7",
-       "prompt": "Work it out.",
-       "form_prompt": "Work it out.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "21",
-       "accept": [
-        "21"
-       ],
-       "paper_answer": "21",
-       "answer_full": "21",
-       "points": 1,
-       "help": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "7 × 3 =",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-1.png",
-       "source_lesson": {
-        "id": "G3_Multiples_of_3",
-        "title": "Multiples of 3",
-        "url": "/lessons/g3-multiples-of-3/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-multiples-of-3"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.C.7",
-       "prompt": "Find 5 × 3 + 1 × 3. Circle the answer.",
-       "form_prompt": "Find 5 × 3 + 1 × 3. Circle the answer.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 15",
-        "b) 16",
-        "c) 18",
-        "d) 21"
-       ],
-       "answer": "c) 18",
-       "accept": [
-        "c) 18",
-        "c",
-        "18"
-       ],
-       "paper_answer": "c) 18",
-       "answer_full": "c) 18 (6 groups of 3)",
-       "points": 1,
-       "help": "Say: \"Find 5 × 3 + 1 × 3. Circle the answer.\" Read the choices: \"a) 15\", \"b) 16\", \"c) 18\", \"d) 21\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 5 × 3 + 1 × 3. Circle the answer.\" Read the choices: \"a) 15\", \"b) 16\", \"c) 18\", \"d) 21\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 15 b) 16 c) 18 d) 21",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-2.png",
-       "source_lesson": {
-        "id": "G3_Multiples_of_3",
-        "title": "Multiples of 3",
-        "url": "/lessons/g3-multiples-of-3/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g3-multiples-of-3"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-3",
-       "n": 3,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -1643,7 +1526,7 @@
        "answer_line": "4 × 6 = ___ 6 × 4 = ___ 24 ÷ 4 = ___ 24 ÷ 6 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-1.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
@@ -1654,12 +1537,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-multiply-and-divide-by-6"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-2",
+       "n": 2,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -1684,7 +1567,7 @@
        "answer_line": "7 × 6 =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-2.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
@@ -1695,95 +1578,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g3-multiply-and-divide-by-6"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-5",
-       "n": 5,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Double the 3s fact.",
-       "form_prompt": "Double the 3s fact. 4 × 3 = (a) ___ 4 × 6 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "12; 24",
-       "accept": [
-        "12; 24",
-        "12, 24"
-       ],
-       "paper_answer": "24",
-       "answer_full": "12; 24",
-       "points": 1,
-       "help": "Say: \"Double the 3s fact.\" Read the answer line: \"4 × 3 = blank 4 × 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Double the 3s fact.\" Read the answer line: \"4 × 3 = blank 4 × 6 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4 × 3 = ___ 4 × 6 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-5.png",
-       "source_lesson": {
-        "id": "G3_6_times_table_and_division_facts",
-        "title": "6 times-table and division facts",
-        "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g3-6-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "6 × 8 = 48. Write the 2 division facts.",
-       "form_prompt": "6 × 8 = 48. Write the 2 division facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "8; 6",
-       "answer_full": "8; 6",
-       "points": 1,
-       "help": "Say: \"6 × 8 = 48. Write the 2 division facts.\" Read the answer line: \"48 ÷ 6 = blank 48 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"6 × 8 = 48. Write the 2 division facts.\" Read the answer line: \"48 ÷ 6 = blank 48 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "48 ÷ 6 = ___ 48 ÷ 8 = ___",
-       "scoring": "teacher",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-6.png",
-       "source_lesson": {
-        "id": "G3_6_times_table_and_division_facts",
-        "title": "6 times-table and division facts",
-        "url": "/lessons/g3-6-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g3-6-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-7",
-       "n": 7,
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-3",
+       "n": 3,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1809,7 +1609,7 @@
        "answer_line": "18 ÷ 9 = ___ 45 ÷ 9 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-3.png",
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
@@ -1820,12 +1620,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 2,
        "step": "g3-9-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-8",
-       "n": 8,
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-4",
+       "n": 4,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1851,7 +1651,7 @@
        "answer_line": "6 × 10 = ___ 6 × 9 = ___ − 6 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-4.png",
        "source_lesson": {
         "id": "G3_9_times_table_and_division_facts",
         "title": "9 times-table and division facts",
@@ -1862,12 +1662,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 2,
        "step": "g3-9-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-9",
-       "n": 9,
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-5",
+       "n": 5,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1893,7 +1693,7 @@
        "answer_line": "14 ÷ 7 = ___ 63 ÷ 7 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-9.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-5.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -1904,12 +1704,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 3,
        "step": "g3-7-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-10",
-       "n": 10,
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-6",
+       "n": 6,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
@@ -1935,7 +1735,7 @@
        "answer_line": "7 × ___ = 70 48 ÷ ___ = 8 ___ × 4 = 28",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-10.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-6.png",
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
@@ -1946,102 +1746,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 3,
        "step": "g3-7-times-table-and-division-facts"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-11",
-       "n": 11,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Circle all the facts that equal 96.",
-       "form_prompt": "Circle all the facts that equal 96.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 8 × 12",
-        "b) 12 × 8",
-        "c) 9 × 12",
-        "d) 10 × 12"
-       ],
-       "answer": "a) 8 × 12 and b) 12 × 8",
-       "accept": [
-        "a) 8 × 12 and b) 12 × 8",
-        "a",
-        "8 × 12 and b) 12 × 8"
-       ],
-       "paper_answer": "a) 8 × 12 and b) 12 × 8",
-       "answer_full": "a) 8 × 12 and b) 12 × 8",
-       "points": 1,
-       "help": "Say: \"Circle all the facts that equal 96.\" Read the choices: \"a) 8 × 12\", \"b) 12 × 8\", \"c) 9 × 12\", \"d) 10 × 12\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the facts that equal 96.\" Read the choices: \"a) 8 × 12\", \"b) 12 × 8\", \"c) 9 × 12\", \"d) 10 × 12\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 8 × 12 b) 12 × 8 c) 9 × 12 d) 10 × 12",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-11.png",
-       "source_lesson": {
-        "id": "G3_12_times_table_and_division_facts",
-        "title": "12 times-table and division facts",
-        "url": "/lessons/g3-12-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g3-12-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-12",
-       "n": 12,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.6 · 3.OA.C.7",
-       "prompt": "Complete. Partition 12 into 10 and 2.",
-       "form_prompt": "Complete. Partition 12 into 10 and 2. 9 × 12 = 9 × 10 + 9 × 2 = (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "90; 18; 108",
-       "accept": [
-        "90; 18; 108",
-        "90, 18, 108"
-       ],
-       "paper_answer": "90 + 18 = 108",
-       "answer_full": "90 + 18 = 108",
-       "points": 1,
-       "help": "Say: \"Complete. Partition 12 into 10 and 2.\" Read the answer line: \"9 × 12 = 9 × 10 + 9 × 2 = blank + blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete. Partition 12 into 10 and 2.\" Read the answer line: \"9 × 12 = 9 × 10 + 9 × 2 = blank + blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "9 × 12 = 9 × 10 + 9 × 2 = ___ + ___ = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-12.png",
-       "source_lesson": {
-        "id": "G3_12_times_table_and_division_facts",
-        "title": "12 times-table and division facts",
-        "url": "/lessons/g3-12-times-table-and-division-facts/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 6,
-       "step": "g3-12-times-table-and-division-facts"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-13",
-       "n": 13,
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-7",
+       "n": 7,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -2065,7 +1775,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-13.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-7.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -2080,12 +1790,12 @@
         "6": "7",
         "30": "21"
        },
-       "skill": 7,
+       "skill": 4,
        "step": "g3-one-step-multiplication-and-division-word-problems"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G3-rung-postb-14",
-       "n": 14,
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-8",
+       "n": 8,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -2109,7 +1819,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ dates.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-14.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-8.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -2120,8 +1830,258 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 7,
+       "skill": 4,
        "step": "g3-one-step-multiplication-and-division-word-problems"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-9",
+       "n": 9,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Use the cards 3, 5 and 6. Write 2 different multiplications.",
+       "form_prompt": "Use the cards 3, 5 and 6. Write 2 different multiplications.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "For example 3 × 5 × 6 = 90 and 5 × 6 × 3 = 90",
+       "accept": [
+        "For example 3 × 5 × 6 = 90 and 5 × 6 × 3 = 90",
+        "for example 3 × 5 × 6 = 90 and 5 × 6 × 3 = 90"
+       ],
+       "paper_answer": "For example 3 × 5 × 6 = 90 and 5 × 6 × 3 = 90",
+       "answer_full": "For example 3 × 5 × 6 = 90 and 5 × 6 × 3 = 90. Every order makes 90.",
+       "points": 1,
+       "help": "Say: \"Use the cards 3, 5 and 6. Write 2 different multiplications.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the cards 3, 5 and 6. Write 2 different multiplications.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-9.png",
+       "source_lesson": {
+        "id": "G3_Multiply_three_numbers",
+        "title": "Multiply three numbers",
+        "url": "/lessons/g3-multiply-three-numbers/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-multiply-three-numbers"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-10",
+       "n": 10,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Complete. Work out 2 × 5 × 7.",
+       "form_prompt": "Complete. Work out 2 × 5 × 7. 2 × 5 = (a) ___ (b) ___ × 7 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 0. 10; 70",
+       "accept": [
+        "1; 0. 10; 70",
+        "1, 0. 10, 70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "2 × 5 = 10. 10 × 7 = 70.",
+       "points": 1,
+       "help": "Say: \"Complete. Work out 2 × 5 × 7.\" Read the answer line: \"2 × 5 = blank blank × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete. Work out 2 × 5 × 7.\" Read the answer line: \"2 × 5 = blank blank × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 × 5 = ___ ___ × 7 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-10.png",
+       "source_lesson": {
+        "id": "G3_Multiply_three_numbers",
+        "title": "Multiply three numbers",
+        "url": "/lessons/g3-multiply-three-numbers/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-multiply-three-numbers"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-11",
+       "n": 11,
+       "ccss": [
+        "3.OA.A.4"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 3 × ___ = 18",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 × ___ = 18",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-11.png",
+       "source_lesson": {
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-factor-pairs"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-12",
+       "n": 12,
+       "ccss": [
+        "3.OA.A.4"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Find the missing numbers.",
+       "form_prompt": "Find the missing numbers. (a) ___ ÷ 7 = 10 (b) ___ ÷ 9 = 5 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 45",
+       "accept": [
+        "70; 45",
+        "70, 45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "70 · 45",
+       "points": 1,
+       "help": "Say: \"Find the missing numbers.\" Read the answer line: \"blank ÷ 7 = 10 blank ÷ 9 = 5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing numbers.\" Read the answer line: \"blank ÷ 7 = 10 blank ÷ 9 = 5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ ÷ 7 = 10 ___ ÷ 9 = 5",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-12.png",
+       "source_lesson": {
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g3-factor-pairs"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-13",
+       "n": 13,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3",
+       "prompt": "Use the place value chart. Work out 61 × 10.",
+       "form_prompt": "Use the place value chart. Work out 61 × 10. 61 × 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "610",
+       "accept": [
+        "610"
+       ],
+       "paper_answer": "610",
+       "answer_full": "610",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. Work out 61 × 10.\" Point to the picture. Read the answer line: \"61 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. Work out 61 × 10.\" Point to the picture. Read the answer line: \"61 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "61 × 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-13.png",
+       "source_lesson": {
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "pvx"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "31": "61",
+        "310": "610"
+       },
+       "skill": 7,
+       "step": "g3-multiply-by-10"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_G3-rung-postb-14",
+       "n": 14,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "200",
+       "answer_full": "200",
+       "points": 1,
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-14.png",
+       "source_lesson": {
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "vcol"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "60": "50",
+        "300": "200"
+       },
+       "skill": 7,
+       "step": "g3-multiply-by-10"
       }
      ]
     }
@@ -2139,16 +2099,6 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g3-multiples-of-3",
-   "title": "Multiples of 3",
-   "ccss": "3.OA.C.7, 4.OA.B.4",
-   "role": "key skill",
-   "lessons": [
-    "G3_Multiples_of_3"
-   ]
-  },
-  {
-   "skill": 2,
    "step": "g3-multiply-and-divide-by-6",
    "title": "Multiply and divide by 6",
    "ccss": "3.OA.B.5, 3.OA.C.7",
@@ -2158,17 +2108,7 @@
    ]
   },
   {
-   "skill": 3,
-   "step": "g3-6-times-table-and-division-facts",
-   "title": "6 times-table and division facts",
-   "ccss": "3.OA.B.6, 3.OA.C.7",
-   "role": "key skill",
-   "lessons": [
-    "G3_6_times_table_and_division_facts"
-   ]
-  },
-  {
-   "skill": 4,
+   "skill": 2,
    "step": "g3-9-times-table-and-division-facts",
    "title": "9 times-table and division facts",
    "ccss": "3.OA.B.6, 3.OA.C.7",
@@ -2178,7 +2118,7 @@
    ]
   },
   {
-   "skill": 5,
+   "skill": 3,
    "step": "g3-7-times-table-and-division-facts",
    "title": "7 times-table and division facts",
    "ccss": "3.OA.B.6, 3.OA.C.7",
@@ -2188,23 +2128,43 @@
    ]
   },
   {
-   "skill": 6,
-   "step": "g3-12-times-table-and-division-facts",
-   "title": "12 times-table and division facts",
-   "ccss": "3.OA.B.6, 3.OA.C.7",
-   "role": "key skill",
-   "lessons": [
-    "G3_12_times_table_and_division_facts"
-   ]
-  },
-  {
-   "skill": 7,
+   "skill": 4,
    "step": "g3-one-step-multiplication-and-division-word-problems",
    "title": "One-step multiplication and division word problems",
    "ccss": "3.OA.A.3",
    "role": "key skill",
    "lessons": [
     "G3_One_step_multiplication_and_division_word_problems"
+   ]
+  },
+  {
+   "skill": 5,
+   "step": "g3-multiply-three-numbers",
+   "title": "Multiply three numbers",
+   "ccss": "3.OA.B.5",
+   "role": "key skill",
+   "lessons": [
+    "G3_Multiply_three_numbers"
+   ]
+  },
+  {
+   "skill": 6,
+   "step": "g3-factor-pairs",
+   "title": "Factor pairs",
+   "ccss": "3.OA.A.4, 4.OA.B.4",
+   "role": "key skill",
+   "lessons": [
+    "G3_Factor_pairs"
+   ]
+  },
+  {
+   "skill": 7,
+   "step": "g3-multiply-by-10",
+   "title": "Multiply by 10",
+   "ccss": "3.NBT.A.3",
+   "role": "key skill",
+   "lessons": [
+    "G3_Multiply_by_10"
    ]
   }
  ],

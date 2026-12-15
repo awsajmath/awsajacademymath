@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": "Match, sort and compare",
      "subtitle": "Match, Sort and Compare",
      "paper": "quiz-pk-essential/w01.pdf",
      "key": "quiz-pk-essential/w01-key.pdf",
@@ -145,6 +147,8 @@
     "w02": {
      "name": "Week 2 quiz",
      "week": 2,
+     "unit_week": 2,
+     "block": "Match, sort and compare",
      "subtitle": "Match, Sort and Compare",
      "paper": "quiz-pk-essential/w02.pdf",
      "key": "quiz-pk-essential/w02-key.pdf",
@@ -322,14 +326,16 @@
      ]
     },
     "w03": {
-     "name": "Week 3 quiz",
+     "name": "Week 1 quiz",
      "week": 3,
+     "unit_week": 1,
+     "block": "Talk about measure and patterns",
      "subtitle": "Compare Size, Mass and Capacity; Patterns",
      "paper": "quiz-pk-essential/w03.pdf",
      "key": "quiz-pk-essential/w03-key.pdf",
      "html": "quiz-pk-essential/w03.html",
      "key_html": "quiz-pk-essential/w03-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -570,14 +576,16 @@
      ]
     },
     "w04": {
-     "name": "Week 4 quiz",
+     "name": "Week 2 quiz",
      "week": 4,
+     "unit_week": 2,
+     "block": "Talk about measure and patterns",
      "subtitle": "Numbers 1, 2 and 3",
      "paper": "quiz-pk-essential/w04.pdf",
      "key": "quiz-pk-essential/w04-key.pdf",
      "html": "quiz-pk-essential/w04.html",
      "key_html": "quiz-pk-essential/w04-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -607,7 +615,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 10,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -629,21 +637,9 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-pk-essential W04 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-pk-essential W04 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-pk-essential W04 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -671,7 +667,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -683,20 +679,20 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Circle the cards that show 2.",
-       "form_prompt": "Circle the cards that show 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the fish. Circle the number.",
+       "form_prompt": "Count the fish. Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
-       "answer_full": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Circle the cards that show 2.",
-       "read_aloud": "Circle the cards that show 2.",
+       "help": "Count the fish. Circle the number.",
+       "read_aloud": "Count the fish. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -712,11 +708,11 @@
         "url": "/lessons/pk-find-1-2-and-3/",
         "slug": "pk-find-1-2-and-3",
         "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -731,8 +727,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Look at the dots. Circle how many.",
-       "form_prompt": "Look at the dots. Circle how many.",
+       "prompt": "Look at the dots. Circle the number.",
+       "form_prompt": "Look at the dots. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -741,10 +737,10 @@
         "3"
        ],
        "paper_answer": "3",
-       "answer_full": "3 (the last card), seen without counting each dot. Then shows 3 fingers",
+       "answer_full": "3",
        "points": 1,
-       "help": "Look at the dots. Circle how many.",
-       "read_aloud": "Look at the dots. Circle how many.",
+       "help": "Look at the dots. Circle the number.",
+       "read_aloud": "Look at the dots. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -760,11 +756,11 @@
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "slug": "pk-subitise-1-2-and-3",
         "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -878,8 +874,10 @@
      ]
     },
     "w05": {
-     "name": "Week 5 quiz",
+     "name": "Week 1 quiz",
      "week": 5,
+     "unit_week": 1,
+     "block": "It's me 1, 2, 3",
      "subtitle": "Numbers 1, 2 and 3",
      "paper": "quiz-pk-essential/w05.pdf",
      "key": "quiz-pk-essential/w05-key.pdf",
@@ -904,7 +902,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -938,12 +936,6 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-pk-essential W05 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-pk-essential W05 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -956,7 +948,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -1069,20 +1061,20 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Circle the cards that show 3.",
-       "form_prompt": "Circle the cards that show 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the fingers. Circle the number.",
+       "form_prompt": "Count the fingers. Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
-       "paper_answer": "the 3 apples and the 3 ducks",
-       "answer_full": "the 3 apples and the 3 ducks",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Circle the cards that show 3.",
-       "read_aloud": "Circle the cards that show 3.",
+       "help": "Count the fingers. Circle the number.",
+       "read_aloud": "Count the fingers. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1098,11 +1090,11 @@
         "url": "/lessons/pk-find-1-2-and-3/",
         "slug": "pk-find-1-2-and-3",
         "week": "W04",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1164,8 +1156,10 @@
      ]
     },
     "w06": {
-     "name": "Week 6 quiz",
+     "name": "Week 2 quiz",
      "week": 6,
+     "unit_week": 2,
+     "block": "It's me 1, 2, 3",
      "subtitle": "Numbers 1, 2 and 3",
      "paper": "quiz-pk-essential/w06.pdf",
      "key": "quiz-pk-essential/w06-key.pdf",
@@ -1195,7 +1189,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -1229,12 +1223,6 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-pk-essential W06 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-pk-essential W06 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -1247,7 +1235,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -1408,20 +1396,20 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Count the fish. Circle the number.",
-       "form_prompt": "Count the fish. Circle the number.",
+       "prompt": "Count the fingers. Circle the number.",
+       "form_prompt": "Count the fingers. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "2",
        "accept": [
-        "3"
+        "2"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Count the fish. Circle the number.",
-       "read_aloud": "Count the fish. Circle the number.",
+       "help": "Count the fingers. Circle the number.",
+       "read_aloud": "Count the fingers. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1437,11 +1425,11 @@
         "url": "/lessons/pk-find-1-2-and-3/",
         "slug": "pk-find-1-2-and-3",
         "week": "W04",
-        "problem": "You Do 1",
-        "helper": "stack"
+        "problem": "You Do 5",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1503,8 +1491,10 @@
      ]
     },
     "w07": {
-     "name": "Week 7 quiz",
+     "name": "Week 1 quiz",
      "week": 7,
+     "unit_week": 1,
+     "block": "Circles and triangles",
      "subtitle": "Numbers 4 and 5",
      "paper": "quiz-pk-essential/w07.pdf",
      "key": "quiz-pk-essential/w07-key.pdf",
@@ -1534,7 +1524,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -1553,6 +1543,12 @@
         "where": "quiz-pk-essential W07 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W07 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1586,7 +1582,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -1647,20 +1643,20 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Color 4 balls.",
-       "form_prompt": "Color 4 balls. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Count the cookies out loud. How many?",
+       "form_prompt": "Count the cookies out loud. How many?",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "5",
        "accept": [
-        "left"
+        "5"
        ],
-       "paper_answer": "4 balls colored, 1 ball left white",
-       "answer_full": "4 balls colored, 1 ball left white",
+       "paper_answer": "5",
+       "answer_full": "5 (touches each cookie once and says “5 in all”)",
        "points": 1,
-       "help": "Color 4 balls.",
-       "read_aloud": "Color 4 balls.",
+       "help": "Count the cookies out loud. How many?",
+       "read_aloud": "Count the cookies out loud. How many?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1676,11 +1672,11 @@
         "url": "/lessons/pk-find-4-and-5/",
         "slug": "pk-find-4-and-5",
         "week": "W07",
-        "problem": "You Do 5",
-        "helper": "_w"
+        "problem": "Exit ticket 1",
+        "helper": "line_of"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1695,20 +1691,20 @@
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Look at the dots. Circle how many.",
-       "form_prompt": "Look at the dots. Circle how many.",
-       "form": "as on paper",
+       "prompt": "Circle the 2 plates with 5 dots.",
+       "form_prompt": "Circle the 2 plates with 5 dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (the slant plate), then 5 (the scattered plate), seen without counting. Then shown on fingers",
+       "paper_answer": "the ring of 5 and the 2 and 3 plate",
+       "answer_full": "the ring of 5 and the 2 and 3 plate (both 5)",
        "points": 1,
-       "help": "Look at the dots. Circle how many.",
-       "read_aloud": "Look at the dots. Circle how many.",
+       "help": "Circle the 2 plates with 5 dots.",
+       "read_aloud": "Circle the 2 plates with 5 dots.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1724,7 +1720,7 @@
         "url": "/lessons/pk-subitise-4-and-5/",
         "slug": "pk-subitise-4-and-5",
         "week": "W07",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 5",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -1842,8 +1838,10 @@
      ]
     },
     "w08": {
-     "name": "Week 8 quiz",
+     "name": "Week 1 quiz",
      "week": 8,
+     "unit_week": 1,
+     "block": "1, 2, 3, 4, 5",
      "subtitle": "Numbers 4 and 5",
      "paper": "quiz-pk-essential/w08.pdf",
      "key": "quiz-pk-essential/w08-key.pdf",
@@ -1863,7 +1861,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -1900,12 +1898,6 @@
         "where": "quiz-pk-essential W08 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-pk-essential W08 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -2026,20 +2018,20 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Count the fingers. Circle the number.",
-       "form_prompt": "Count the fingers. Circle the number.",
+       "prompt": "Count the fish. Circle the number.",
+       "form_prompt": "Count the fish. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "3",
        "accept": [
-        "2"
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Count the fingers. Circle the number.",
-       "read_aloud": "Count the fingers. Circle the number.",
+       "help": "Count the fish. Circle the number.",
+       "read_aloud": "Count the fish. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2055,11 +2047,11 @@
         "url": "/lessons/pk-find-1-2-and-3/",
         "slug": "pk-find-1-2-and-3",
         "week": "W04",
-        "problem": "You Do 5",
-        "helper": "side"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2069,8 +2061,10 @@
      ]
     },
     "w09": {
-     "name": "Week 9 quiz",
+     "name": "Week 2 quiz",
      "week": 9,
+     "unit_week": 2,
+     "block": "1, 2, 3, 4, 5",
      "subtitle": "Numbers 4 and 5",
      "paper": "quiz-pk-essential/w09.pdf",
      "key": "quiz-pk-essential/w09-key.pdf",
@@ -2100,7 +2094,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -2113,6 +2107,12 @@
         "where": "quiz-pk-essential W09 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W09 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -2140,7 +2140,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -2199,20 +2199,20 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Count all the beanbags. Circle the number.",
-       "form_prompt": "Count all the beanbags. Circle the number.",
+       "prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
+       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "4. “1 is a part and 4 is a part",
        "accept": [
-        "3"
+        "4. “1 is a part and 4 is a part"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "4. “1 is a part and 4 is a part",
+       "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",
        "points": 1,
-       "help": "Count all the beanbags. Circle the number.",
-       "read_aloud": "Count all the beanbags. Circle the number.",
+       "help": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
+       "read_aloud": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2228,11 +2228,11 @@
         "url": "/lessons/pk-composition-of-1-5/",
         "slug": "pk-composition-of-1-5",
         "week": "W09",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2395,8 +2395,10 @@
      ]
     },
     "w10": {
-     "name": "Week 10 quiz",
+     "name": "Week 1 quiz",
      "week": 10,
+     "unit_week": 1,
+     "block": "Shapes with 4 sides",
      "subtitle": "Numbers 0 to 5",
      "paper": "quiz-pk-essential/w10.pdf",
      "key": "quiz-pk-essential/w10-key.pdf",
@@ -2687,14 +2689,16 @@
      ]
     },
     "w11": {
-     "name": "Week 11 quiz",
+     "name": "Week 1 quiz",
      "week": 11,
+     "unit_week": 1,
+     "block": "Alive in 5",
      "subtitle": "Numbers 0 to 5",
      "paper": "quiz-pk-essential/w11.pdf",
      "key": "quiz-pk-essential/w11-key.pdf",
      "html": "quiz-pk-essential/w11.html",
      "key_html": "quiz-pk-essential/w11-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -2759,7 +2763,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -2967,8 +2971,10 @@
      ]
     },
     "w12": {
-     "name": "Week 12 quiz",
+     "name": "Week 2 quiz",
      "week": 12,
+     "unit_week": 2,
+     "block": "Alive in 5",
      "subtitle": "Numbers 0 to 5",
      "paper": "quiz-pk-essential/w12.pdf",
      "key": "quiz-pk-essential/w12-key.pdf",
@@ -3242,8 +3248,10 @@
      ]
     },
     "w13": {
-     "name": "Week 13 quiz",
+     "name": "Week 1 quiz",
      "week": 13,
+     "unit_week": 1,
+     "block": "Mass and capacity",
      "subtitle": "Mass and Capacity",
      "paper": "quiz-pk-essential/w13.pdf",
      "key": "quiz-pk-essential/w13-key.pdf",
@@ -3273,13 +3281,19 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-pk-essential W13 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W13 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -3339,8 +3353,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the bucket",
-       "answer_full": "the bucket (its side is lower)",
+       "paper_answer": "the brick; “It went down",
+       "answer_full": "the brick; “It went down. It is lower.”",
        "points": 1,
        "help": "Circle the heavier object.",
        "read_aloud": "Circle the heavier object.",
@@ -3359,11 +3373,11 @@
         "url": "/lessons/pk-compare-mass-spring/",
         "slug": "pk-compare-mass-spring",
         "week": "W13",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3574,8 +3588,10 @@
      ]
     },
     "w16": {
-     "name": "Week 16 quiz",
+     "name": "Week 1 quiz",
      "week": 16,
+     "unit_week": 1,
+     "block": "Growing 6, 7, 8",
      "subtitle": "Numbers 6, 7 and 8; Doubles",
      "paper": "quiz-pk-essential/w16.pdf",
      "key": "quiz-pk-essential/w16-key.pdf",
@@ -3595,7 +3611,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -3629,13 +3645,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-pk-essential W16 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-pk-essential W16 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -3699,8 +3721,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the lighter object.",
-       "form_prompt": "Circle the lighter object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the heavier object.",
+       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -3708,11 +3730,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the teddy",
-       "answer_full": "the teddy (its side is higher)",
+       "paper_answer": "the bucket",
+       "answer_full": "the bucket (its side is lower)",
        "points": 1,
-       "help": "Circle the lighter object.",
-       "read_aloud": "Circle the lighter object.",
+       "help": "Circle the heavier object.",
+       "read_aloud": "Circle the heavier object.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3728,11 +3750,11 @@
         "url": "/lessons/pk-compare-mass-spring/",
         "slug": "pk-compare-mass-spring",
         "week": "W13",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3794,8 +3816,10 @@
      ]
     },
     "w17": {
-     "name": "Week 17 quiz",
+     "name": "Week 2 quiz",
      "week": 17,
+     "unit_week": 2,
+     "block": "Growing 6, 7, 8",
      "subtitle": "Numbers 6, 7 and 8; Doubles",
      "paper": "quiz-pk-essential/w17.pdf",
      "key": "quiz-pk-essential/w17-key.pdf",
@@ -3826,7 +3850,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -3863,6 +3887,12 @@
         "where": "quiz-pk-essential W17 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W17 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -3982,8 +4012,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the heavier object.",
-       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the lighter object.",
+       "form_prompt": "Circle the lighter object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -3991,11 +4021,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the shell",
-       "answer_full": "the shell (its side is lower)",
+       "paper_answer": "the teddy",
+       "answer_full": "the teddy (its side is higher)",
        "points": 1,
-       "help": "Circle the heavier object.",
-       "read_aloud": "Circle the heavier object.",
+       "help": "Circle the lighter object.",
+       "read_aloud": "Circle the lighter object.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4011,11 +4041,11 @@
         "url": "/lessons/pk-compare-mass-spring/",
         "slug": "pk-compare-mass-spring",
         "week": "W13",
-        "problem": "You Do 3",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4025,8 +4055,10 @@
      ]
     },
     "w18": {
-     "name": "Week 18 quiz",
+     "name": "Week 3 quiz",
      "week": 18,
+     "unit_week": 3,
+     "block": "Growing 6, 7, 8",
      "subtitle": "Numbers 6, 7 and 8; Doubles",
      "paper": "quiz-pk-essential/w18.pdf",
      "key": "quiz-pk-essential/w18-key.pdf",
@@ -4096,7 +4128,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -4357,14 +4389,16 @@
      ]
     },
     "w19": {
-     "name": "Week 19 quiz",
+     "name": "Week 1 quiz",
      "week": 19,
+     "unit_week": 1,
+     "block": "Length, height and time",
      "subtitle": "Length, Height and Time",
      "paper": "quiz-pk-essential/w19.pdf",
      "key": "quiz-pk-essential/w19-key.pdf",
      "html": "quiz-pk-essential/w19.html",
      "key_html": "quiz-pk-essential/w19-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -4430,7 +4464,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4589,8 +4623,10 @@
      ]
     },
     "w20": {
-     "name": "Week 20 quiz",
+     "name": "Week 1 quiz",
      "week": 20,
+     "unit_week": 1,
+     "block": "Building 9 and 10",
      "subtitle": "Numbers 9 and 10; Bonds to 10",
      "paper": "quiz-pk-essential/w20.pdf",
      "key": "quiz-pk-essential/w20-key.pdf",
@@ -4615,7 +4651,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -4637,13 +4673,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-pk-essential W20 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-pk-essential W20 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4704,20 +4746,20 @@
         "K.CC.C.6",
         "K.CC.C.7"
        ],
-       "prompt": "Circle the ten frame with fewer.",
-       "form_prompt": "Circle the ten frame with fewer. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "1. Circle the group with more. 2. Compare the stars: same or different?",
+       "form_prompt": "1. Circle the group with more. 2. Compare the stars: same or different? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "bottom",
+       "answer": "1",
        "accept": [
-        "bottom"
+        "1"
        ],
-       "paper_answer": "the bottom ten frame",
-       "answer_full": "the bottom ten frame (9)",
+       "paper_answer": "8 cookies is more than 6 strawberries; the two rows of stars are the same",
+       "answer_full": "8 cookies is more than 6 strawberries; the two rows of stars are the same (5 and 5, none left over)",
        "points": 1,
-       "help": "Circle the ten frame with fewer.",
-       "read_aloud": "Circle the ten frame with fewer.",
+       "help": "1. Circle the group with more. 2. Compare the stars: same or different?",
+       "read_aloud": "1. Circle the group with more. 2. Compare the stars: same or different?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4733,14 +4775,12 @@
         "url": "/lessons/pk-compare-numbers-to-10/",
         "slug": "pk-compare-numbers-to-10",
         "week": "W20",
-        "problem": "You Do 4",
-        "helper": "_w"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "7": "9"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -4859,14 +4899,16 @@
      ]
     },
     "w21": {
-     "name": "Week 21 quiz",
+     "name": "Week 2 quiz",
      "week": 21,
+     "unit_week": 2,
+     "block": "Building 9 and 10",
      "subtitle": "Numbers 9 and 10; Bonds to 10",
      "paper": "quiz-pk-essential/w21.pdf",
      "key": "quiz-pk-essential/w21-key.pdf",
      "html": "quiz-pk-essential/w21.html",
      "key_html": "quiz-pk-essential/w21-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -4925,7 +4967,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -5135,14 +5177,16 @@
      ]
     },
     "w23": {
-     "name": "Week 23 quiz",
+     "name": "Week 3 quiz",
      "week": 23,
+     "unit_week": 3,
+     "block": "Building 9 and 10",
      "subtitle": "Numbers 9 and 10; Bonds to 10",
      "paper": "quiz-pk-essential/w23.pdf",
      "key": "quiz-pk-essential/w23-key.pdf",
      "html": "quiz-pk-essential/w23.html",
      "key_html": "quiz-pk-essential/w23-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -5207,7 +5251,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -5415,14 +5459,16 @@
      ]
     },
     "w24": {
-     "name": "Week 24 quiz",
+     "name": "Week 4 quiz",
      "week": 24,
+     "unit_week": 4,
+     "block": "Building 9 and 10",
      "subtitle": "3-D Shapes and Patterns",
      "paper": "quiz-pk-essential/w24.pdf",
      "key": "quiz-pk-essential/w24-key.pdf",
      "html": "quiz-pk-essential/w24.html",
      "key_html": "quiz-pk-essential/w24-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 6,
      "merged_weeks": [
       25
@@ -5500,7 +5546,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -5710,8 +5756,10 @@
      ]
     },
     "w27": {
-     "name": "Week 27 quiz",
+     "name": "Week 1 quiz",
      "week": 27,
+     "unit_week": 1,
+     "block": "Explore 3-D shapes",
      "subtitle": "Numbers Beyond 10 (to 20 and Beyond)",
      "paper": "quiz-pk-essential/w27.pdf",
      "key": "quiz-pk-essential/w27-key.pdf",
@@ -5741,7 +5789,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -5763,6 +5811,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-pk-essential W27 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-pk-essential W27 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -5775,7 +5829,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -5885,20 +5939,20 @@
         "K.CC.B.5",
         "K.NBT.A.1"
        ],
-       "prompt": "Color 10 cubes yellow. Color 9 cubes blue.",
-       "form_prompt": "Color 10 cubes yellow. Color 9 cubes blue. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Color 16 cubes. Say: “16 has 10 and ___.”",
+       "form_prompt": "Color 16 cubes. Say: “16 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
-       "paper_answer": "the first row of 10 yellow and 9 blue: 19",
-       "answer_full": "the first row of 10 yellow and 9 blue: 19",
+       "paper_answer": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "answer_full": "10 cubes and 6 more: “16 has 10 and 6.”",
        "points": 1,
-       "help": "Color 10 cubes yellow. Color 9 cubes blue.",
-       "read_aloud": "Color 10 cubes yellow. Color 9 cubes blue.",
+       "help": "Color 16 cubes. Say: “16 has 10 and.”.",
+       "read_aloud": "Color 16 cubes. Say: “16 has 10 and.”.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5914,11 +5968,11 @@
         "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
         "slug": "pk-build-numbers-beyond-10-14-20",
         "week": "W27",
-        "problem": "You Do 4",
-        "helper": "stack"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6034,8 +6088,10 @@
      ]
     },
     "w28": {
-     "name": "Week 28 quiz",
+     "name": "Week 1 quiz",
      "week": 28,
+     "unit_week": 1,
+     "block": "To 20 and beyond",
      "subtitle": "Numbers Beyond 10 (to 20 and Beyond)",
      "paper": "quiz-pk-essential/w28.pdf",
      "key": "quiz-pk-essential/w28-key.pdf",
@@ -6105,7 +6161,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
@@ -6363,8 +6419,10 @@
      ]
     },
     "w29": {
-     "name": "Week 29 quiz",
+     "name": "Week 1 quiz",
      "week": 29,
+     "unit_week": 1,
+     "block": "How many now?",
      "subtitle": "Addition and Subtraction",
      "paper": "quiz-pk-essential/w29.pdf",
      "key": "quiz-pk-essential/w29-key.pdf",
@@ -6452,7 +6510,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -6712,8 +6770,10 @@
      ]
     },
     "w30": {
-     "name": "Week 30 quiz",
+     "name": "Week 1 quiz",
      "week": 30,
+     "unit_week": 1,
+     "block": "Manipulate, compose and decompose",
      "subtitle": "Compose and Decompose Shapes",
      "paper": "quiz-pk-essential/w30.pdf",
      "key": "quiz-pk-essential/w30-key.pdf",
@@ -6779,7 +6839,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -6939,8 +6999,10 @@
      ]
     },
     "w31": {
-     "name": "Week 31 quiz",
+     "name": "Week 2 quiz",
      "week": 31,
+     "unit_week": 2,
+     "block": "Manipulate, compose and decompose",
      "subtitle": "Compose and Decompose Shapes",
      "paper": "quiz-pk-essential/w31.pdf",
      "key": "quiz-pk-essential/w31-key.pdf",
@@ -6973,7 +7035,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -7022,6 +7084,12 @@
         "where": "quiz-pk-essential W31 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W31 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -7141,20 +7209,20 @@
         "K.CC.B.5",
         "K.NBT.A.1"
        ],
-       "prompt": "Match each picture to its number.",
-       "form_prompt": "Match each picture to its number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the cubes. Circle the number.",
+       "form_prompt": "Count the cubes. Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "15",
        "accept": [
-        "1"
+        "15"
        ],
-       "paper_answer": "10 and 9 to 19; 10 and 4 to 14",
-       "answer_full": "10 and 9 to 19; 10 and 4 to 14",
+       "paper_answer": "15",
+       "answer_full": "15",
        "points": 1,
-       "help": "Match each picture to its number.",
-       "read_aloud": "Match each picture to its number.",
+       "help": "Count the cubes. Circle the number.",
+       "read_aloud": "Count the cubes. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -7170,11 +7238,11 @@
         "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
         "slug": "pk-build-numbers-beyond-10-14-20",
         "week": "W27",
-        "problem": "You Do 5",
-        "helper": "match"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7184,8 +7252,10 @@
      ]
     },
     "w33": {
-     "name": "Week 33 quiz",
+     "name": "Week 1 quiz",
      "week": 33,
+     "unit_week": 1,
+     "block": "Sharing and grouping",
      "subtitle": "Sharing and Grouping; Doubles",
      "paper": "quiz-pk-essential/w33.pdf",
      "key": "quiz-pk-essential/w33-key.pdf",
@@ -7435,14 +7505,16 @@
      ]
     },
     "w35": {
-     "name": "Week 35 quiz",
+     "name": "Week 1 quiz",
      "week": 35,
+     "unit_week": 1,
+     "block": "Visualize, build and map",
      "subtitle": "Consolidation: Patterns and Relationships",
      "paper": "quiz-pk-essential/w35.pdf",
      "key": "quiz-pk-essential/w35-key.pdf",
      "html": "quiz-pk-essential/w35.html",
      "key_html": "quiz-pk-essential/w35-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [
       39
@@ -7537,7 +7609,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {

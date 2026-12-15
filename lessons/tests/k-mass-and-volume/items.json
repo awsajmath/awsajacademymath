@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W25",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "K_Heavier_and_lighter",
      "title": "Heavier and lighter",
-     "week": "W22",
+     "week": "W14",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -43,7 +43,7 @@
     {
      "id": "K_Measure_mass",
      "title": "Measure mass",
-     "week": "W22",
+     "week": "W14",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -54,7 +54,7 @@
     {
      "id": "K_Compare_mass",
      "title": "Compare mass",
-     "week": "W23",
+     "week": "W15",
      "codes": [
       "K.MD.A.2"
      ],
@@ -63,7 +63,7 @@
     {
      "id": "K_Full_and_empty",
      "title": "Full and empty",
-     "week": "W23",
+     "week": "W15",
      "codes": [
       "K.MD.A.1"
      ],
@@ -72,7 +72,7 @@
     {
      "id": "K_Compare_volume",
      "title": "Compare volume",
-     "week": "W23",
+     "week": "W16",
      "codes": [
       "K.MD.A.2"
      ],
@@ -81,7 +81,7 @@
     {
      "id": "K_Measure_capacity",
      "title": "Measure capacity",
-     "week": "W24",
+     "week": "W16",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -92,7 +92,7 @@
     {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W25",
+     "week": "W16",
      "codes": [
       "K.MD.A.2"
      ],
@@ -181,7 +181,7 @@
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
         "url": "/lessons/k-heavier-and-lighter/",
-        "week": "W22",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "balance"
        },
@@ -220,7 +220,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W22",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -237,22 +237,22 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "5",
        "accept": [
-        "1"
+        "5"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "4 − 2 = ___ cubes",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-3.png",
@@ -260,14 +260,13 @@
         "id": "K_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "scales_ab"
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "cube_scale"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
-        "8": "4"
+        "7": "5"
        }
       },
       {
@@ -305,7 +304,7 @@
         "id": "K_Full_and_empty",
         "title": "Full and empty",
         "url": "/lessons/k-full-and-empty/",
-        "week": "W23",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "glasses_ab"
        },
@@ -343,7 +342,7 @@
         "id": "K_Compare_volume",
         "title": "Compare volume",
         "url": "/lessons/k-compare-volume/",
-        "week": "W23",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "eglass"
        },
@@ -382,7 +381,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W24",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -422,7 +421,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W25",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "holds_row"
        },
@@ -474,7 +473,7 @@
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
         "url": "/lessons/k-heavier-and-lighter/",
-        "week": "W22",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "one"
        },
@@ -513,7 +512,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W22",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -530,22 +529,22 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "6 − 3 = ___ cubes",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-3.png",
@@ -553,14 +552,13 @@
         "id": "K_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "scales_ab"
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "cube_scale"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "3",
-        "8": "6"
+        "7": "6"
        }
       },
       {
@@ -599,7 +597,7 @@
         "id": "K_Full_and_empty",
         "title": "Full and empty",
         "url": "/lessons/k-full-and-empty/",
-        "week": "W23",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "glasses_ab"
        },
@@ -640,7 +638,7 @@
         "id": "K_Compare_volume",
         "title": "Compare volume",
         "url": "/lessons/k-compare-volume/",
-        "week": "W23",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "glasses_ab"
        },
@@ -679,7 +677,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W24",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -719,7 +717,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W25",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "holds_row"
        },
@@ -735,12 +733,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W25",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "K_Heavier_and_lighter",
      "title": "Heavier and lighter",
-     "week": "W23",
+     "week": "W15",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -751,7 +749,7 @@
     {
      "id": "K_Measure_mass",
      "title": "Measure mass",
-     "week": "W23",
+     "week": "W16",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -762,7 +760,7 @@
     {
      "id": "K_Compare_mass",
      "title": "Compare mass",
-     "week": "W23",
+     "week": "W16",
      "codes": [
       "K.MD.A.2"
      ],
@@ -771,7 +769,7 @@
     {
      "id": "K_Measure_capacity",
      "title": "Measure capacity",
-     "week": "W24",
+     "week": "W17",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -782,7 +780,7 @@
     {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W25",
+     "week": "W17",
      "codes": [
       "K.MD.A.2"
      ],
@@ -847,7 +845,7 @@
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
         "url": "/lessons/k-heavier-and-lighter/",
-        "week": "W23",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "balance"
        },
@@ -886,7 +884,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W23",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -903,22 +901,22 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "5",
        "accept": [
-        "1"
+        "5"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "4 − 2 = ___ cubes",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-3.png",
@@ -926,14 +924,13 @@
         "id": "K_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "scales_ab"
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "cube_scale"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
-        "8": "4"
+        "7": "5"
        }
       },
       {
@@ -968,7 +965,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W24",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -1008,7 +1005,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W25",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": "holds_row"
        },
@@ -1060,7 +1057,7 @@
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
         "url": "/lessons/k-heavier-and-lighter/",
-        "week": "W23",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "one"
        },
@@ -1099,7 +1096,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W23",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -1116,22 +1113,22 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "6 − 3 = ___ cubes",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-3.png",
@@ -1139,14 +1136,13 @@
         "id": "K_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "scales_ab"
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "cube_scale"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "3",
-        "8": "6"
+        "7": "6"
        }
       },
       {
@@ -1181,7 +1177,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W24",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -1221,7 +1217,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W25",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": "holds_row"
        },
@@ -1237,12 +1233,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W25",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "K_Heavier_and_lighter",
      "title": "Heavier and lighter",
-     "week": "W23",
+     "week": "W15",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -1253,7 +1249,7 @@
     {
      "id": "K_Measure_mass",
      "title": "Measure mass",
-     "week": "W23",
+     "week": "W16",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -1264,7 +1260,7 @@
     {
      "id": "K_Compare_mass",
      "title": "Compare mass",
-     "week": "W23",
+     "week": "W16",
      "codes": [
       "K.MD.A.2"
      ],
@@ -1273,7 +1269,7 @@
     {
      "id": "K_Measure_capacity",
      "title": "Measure capacity",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -1284,7 +1280,7 @@
     {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W24",
+     "week": "W17",
      "codes": [
       "K.MD.A.2"
      ],
@@ -1349,7 +1345,7 @@
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
         "url": "/lessons/k-heavier-and-lighter/",
-        "week": "W23",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "balance"
        },
@@ -1388,7 +1384,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W23",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -1405,22 +1401,22 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "5",
        "accept": [
-        "1"
+        "5"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "4 − 2 = ___ cubes",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-3.png",
@@ -1428,14 +1424,13 @@
         "id": "K_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "scales_ab"
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "cube_scale"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
-        "8": "4"
+        "7": "5"
        }
       },
       {
@@ -1470,7 +1465,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -1510,7 +1505,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W24",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": "holds_row"
        },
@@ -1562,7 +1557,7 @@
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
         "url": "/lessons/k-heavier-and-lighter/",
-        "week": "W23",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "one"
        },
@@ -1601,7 +1596,7 @@
         "id": "K_Measure_mass",
         "title": "Measure mass",
         "url": "/lessons/k-measure-mass/",
-        "week": "W23",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "lv"
        },
@@ -1618,22 +1613,22 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "6 − 3 = ___ cubes",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-3.png",
@@ -1641,14 +1636,13 @@
         "id": "K_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "scales_ab"
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "cube_scale"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "3",
-        "8": "6"
+        "7": "6"
        }
       },
       {
@@ -1683,7 +1677,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -1723,7 +1717,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W24",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": "holds_row"
        },
@@ -1767,17 +1761,18 @@
    },
    {
     "n": 2,
-    "key_lesson": "K_Compare_capacity",
-    "key_title": "Compare capacity",
-    "key_slug": "k-compare-capacity",
+    "key_lesson": "K_Measure_mass",
+    "key_title": "Measure mass",
+    "key_slug": "k-measure-mass",
     "ccss": [
+     "K.MD.A.1",
      "K.MD.A.2"
     ],
     "rungs": {
      "PK": {
-      "slug": "pk-compare-capacity-spring",
-      "lesson": "PK_Compare_capacity_spring",
-      "title": "Compare capacity"
+      "slug": "pk-find-a-balance",
+      "lesson": "PK_Find_a_balance",
+      "title": "Find a balance"
      }
     }
    }
@@ -1796,7 +1791,7 @@
      "level": "WARN",
      "where": "K.MD.2 Part 1 2",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of PK_Compare_capacity_spring as the lesson has it"
+     "msg": "no number to change: You Do 2 of PK_Find_a_balance as the lesson has it"
     }
    ]
   },
@@ -1850,39 +1845,38 @@
     ],
     "review": false,
     "ccss_label": "K.MD.A.2",
-    "prompt": "Count the cups. Circle the one that holds the most.",
-    "form_prompt": "Count the cups. Circle the one that holds the most.",
-    "form": "as on paper",
+    "prompt": "Circle the scale that is balanced.",
+    "form_prompt": "Circle the scale that is balanced. Which one? Type top or bottom.",
+    "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "The jug holds the most",
+    "answer": "bottom",
     "accept": [
-     "The jug holds the most",
-     "the jug holds the most"
+     "bottom"
     ],
-    "paper_answer": "The jug holds the most",
-    "answer_full": "The jug holds the most (4 cupfuls). The glass holds 2, the bottle 3.",
+    "paper_answer": "the bottom scale",
+    "answer_full": "the bottom scale (level)",
     "points": 1,
-    "help": "Say: \"Count the cups. Circle the one that holds the most.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-    "read_aloud": "Say: \"Count the cups. Circle the one that holds the most.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "help": "Say: \"Circle the scale that is balanced.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Circle the scale that is balanced.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
     "model_boxes": false,
     "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-part1-PK-2.png",
     "source_lesson": {
-     "id": "PK_Compare_capacity_spring",
-     "title": "Compare capacity",
-     "url": "/lessons/pk-compare-capacity-spring/",
+     "id": "PK_Find_a_balance",
+     "title": "Find a balance",
+     "url": "/lessons/pk-find-a-balance/",
      "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "_row"
+     "problem": "You Do 2",
+     "helper": "stack"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "PK",
     "skill": 2,
-    "rung": "pk-compare-capacity-spring"
+    "rung": "pk-find-a-balance"
    }
   ]
  }

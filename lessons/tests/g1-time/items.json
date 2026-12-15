@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W23",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G1_Oclock_and_half_past",
      "title": "O'clock and half past",
-     "week": "W22",
+     "week": "W16",
      "codes": [
       "1.MD.B.3"
      ],
@@ -41,30 +41,30 @@
     {
      "id": "G1_Hours_in_a_day",
      "title": "Hours in a day",
-     "week": "W22",
+     "week": "W16",
      "codes": [
       "1.MD.B.3 (readiness)",
       "2.MD.C.7 (readiness)",
       "1.MD.B.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G1_Minutes_in_an_hour",
      "title": "Minutes in an hour",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.B.3 (readiness)",
       "2.MD.C.7 (readiness)",
       "1.MD.B.3",
       "4.MD.A.1"
      ],
-     "tested": true
+     "tested": false
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
@@ -76,55 +76,31 @@
       "level": "WARN",
       "where": "G1.MD.4 Standard pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Hours_in_a_day as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.MD.4 Standard pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Hours_in_a_day as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.MD.4 Standard pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Minutes_in_an_hour as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.MD.4 Standard pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Minutes_in_an_hour as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.MD.4 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.MD.4 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Hours_in_a_day as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.MD.4 Standard post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Hours_in_a_day as the lesson has it"
+      "where": "G1.MD.4 Standard",
+      "rule": "sampled",
+      "msg": "\"Hours in a day\" (G1_Hours_in_a_day, W16) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
-      "where": "G1.MD.4 Standard post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Minutes_in_an_hour as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.MD.4 Standard post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Minutes_in_an_hour as the lesson has it"
+      "where": "G1.MD.4 Standard",
+      "rule": "sampled",
+      "msg": "\"Minutes in an hour\" (G1_Minutes_in_an_hour, W17) has no problem that makes an assessment item"
      }
     ]
    },
@@ -134,7 +110,7 @@
      "paper": "g1-time/standard-pre.pdf",
      "key": "g1-time/standard-pre-key.pdf",
      "pages": 3,
-     "minutes": 6,
+     "minutes": 3,
      "items": [
       {
        "id": "G1_MD_4-standard-pre-1",
@@ -168,7 +144,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W22",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -208,7 +184,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W22",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "clock_digi"
        },
@@ -223,166 +199,46 @@
        ],
        "review": false,
        "ccss_label": "1.MD.B.3",
-       "prompt": "How many hours in 1 day?",
-       "form_prompt": "How many hours in 1 day? ___ hours",
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? It is half past ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "1",
        "accept": [
-        "24"
+        "1"
        ],
-       "paper_answer": "24 hours",
-       "answer_full": "24 hours",
+       "paper_answer": "1",
+       "answer_full": "1",
        "points": 1,
-       "help": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ hours",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-3.png",
-       "source_lesson": {
-        "id": "G1_Hours_in_a_day",
-        "title": "Hours in a day",
-        "url": "/lessons/g1-hours-in-a-day/",
-        "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_4-standard-pre-4",
-       "n": 4,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "Circle the time when a new day starts.",
-       "form_prompt": "Circle the time when a new day starts.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) noon",
-        "b) midnight"
-       ],
-       "answer": "b) midnight",
-       "accept": [
-        "b) midnight",
-        "b",
-        "midnight"
-       ],
-       "paper_answer": "b) midnight",
-       "answer_full": "b) midnight",
-       "points": 1,
-       "help": "Say: \"Circle the time when a new day starts.\" Read the choices: \"a) noon\", \"b) midnight\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the time when a new day starts.\" Read the choices: \"a) noon\", \"b) midnight\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) noon b) midnight",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-4.png",
-       "source_lesson": {
-        "id": "G1_Hours_in_a_day",
-        "title": "Hours in a day",
-        "url": "/lessons/g1-hours-in-a-day/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_4-standard-pre-5",
-       "n": 5,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "1 hour and 15 minutes. How many minutes?",
-       "form_prompt": "1 hour and 15 minutes. How many minutes? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "75",
-       "accept": [
-        "75"
-       ],
-       "paper_answer": "75",
-       "answer_full": "75",
-       "points": 1,
-       "help": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ minutes",
+       "answer_line": "It is half past ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-5.png",
+       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-3.png",
        "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "min_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_4-standard-pre-6",
-       "n": 6,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 hour: (a) ___ minutes A quarter of an hour: (b) ___ minutes Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "60; 15",
-       "accept": [
-        "60; 15",
-        "60, 15"
-       ],
-       "paper_answer": "15",
-       "answer_full": "60; 15",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 hour: blank minutes A quarter of an hour: blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 hour: blank minutes A quarter of an hour: blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1 hour: ___ minutes A quarter of an hour: ___ minutes",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-6.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
      "part1_items": 2,
-     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 8"
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 5"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g1-time/standard-post.pdf",
      "key": "g1-time/standard-post-key.pdf",
-     "pages": 3,
-     "minutes": 6,
+     "pages": 1,
+     "minutes": 3,
      "items": [
       {
        "id": "G1_MD_4-standard-post-1",
@@ -416,7 +272,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W22",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -434,21 +290,21 @@
        "review": false,
        "ccss_label": "1.MD.B.3",
        "prompt": "What time is it?",
-       "form_prompt": "What time is it? It is half past ___ .",
+       "form_prompt": "What time is it? It is ___ o’clock.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4"
        ],
-       "paper_answer": "1",
-       "answer_full": "1",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "It is half past ___ .",
+       "answer_line": "It is ___ o’clock.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-2.png",
@@ -456,8 +312,8 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W22",
-        "problem": "You Do 1",
+        "week": "W16",
+        "problem": "You Do 2",
         "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
@@ -471,157 +327,33 @@
        ],
        "review": false,
        "ccss_label": "1.MD.B.3",
-       "prompt": "Circle the times you could be asleep.",
-       "form_prompt": "Circle the times you could be asleep.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "2 at night",
-        "2 in the day",
-        "half past 10 at night",
-        "half past 10 in the morning"
-       ],
-       "answer": "2 at night and half past 10 at night",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 00",
        "accept": [
-        "2 at night",
-        "half past 10 at night"
+        "2; 00",
+        "2, 00"
        ],
-       "paper_answer": "2 at night and half past 10 at night",
-       "answer_full": "2 at night and half past 10 at night (2 in the day = mixes up day and night; half past 10 in the morning = mixes up morning and night)",
+       "paper_answer": "2:00",
+       "answer_full": "2:00",
        "points": 1,
-       "help": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"2 at night\", \"2 in the day\", \"half past 10 at night\", \"half past 10 in the morning\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"2 at night\", \"2 in the day\", \"half past 10 at night\", \"half past 10 in the morning\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A 2 at night B 2 in the day C half past 10 at night D half past 10 in the morning",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-3.png",
        "source_lesson": {
-        "id": "G1_Hours_in_a_day",
-        "title": "Hours in a day",
-        "url": "/lessons/g1-hours-in-a-day/",
-        "week": "W22",
-        "problem": "You Do 5",
-        "helper": "labeled"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "multi": true,
-       "mistakes": {
-        "2 in the day": "mixes up day and night",
-        "half past 10 in the morning": "mixes up morning and night"
-       }
-      },
-      {
-       "id": "G1_MD_4-standard-post-4",
-       "n": 4,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "How many hours in 1 day?",
-       "form_prompt": "How many hours in 1 day? ___ hours",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "24",
-       "accept": [
-        "24"
-       ],
-       "paper_answer": "24 hours",
-       "answer_full": "24 hours",
-       "points": 1,
-       "help": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ hours",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-4.png",
-       "source_lesson": {
-        "id": "G1_Hours_in_a_day",
-        "title": "Hours in a day",
-        "url": "/lessons/g1-hours-in-a-day/",
-        "week": "W22",
-        "problem": "You Do 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_4-standard-post-5",
-       "n": 5,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "1 hour and 10 minutes. How many minutes?",
-       "form_prompt": "1 hour and 10 minutes. How many minutes? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "70",
-       "accept": [
-        "70"
-       ],
-       "paper_answer": "70",
-       "answer_full": "70",
-       "points": 1,
-       "help": "Say: \"1 hour and 10 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 hour and 10 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ minutes",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-5.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "You Do 4",
-        "helper": "min_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_4-standard-post-6",
-       "n": 6,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "85 minutes is 1 hour and how many minutes?",
-       "form_prompt": "85 minutes is 1 hour and how many minutes? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "25",
-       "accept": [
-        "25"
-       ],
-       "paper_answer": "25",
-       "answer_full": "25",
-       "points": 1,
-       "help": "Say: \"85 minutes is 1 hour and how many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"85 minutes is 1 hour and how many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ minutes",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-6.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "You Do 5",
-        "helper": "min_bar"
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -633,12 +365,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W23",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G1_Oclock_and_half_past",
      "title": "O'clock and half past",
-     "week": "W22",
+     "week": "W16",
      "codes": [
       "1.MD.B.3"
      ],
@@ -647,19 +379,19 @@
     {
      "id": "G1_Minutes_in_an_hour",
      "title": "Minutes in an hour",
-     "week": "W23",
+     "week": "W16",
      "codes": [
       "1.MD.B.3 (readiness)",
       "2.MD.C.7 (readiness)",
       "1.MD.B.3",
       "4.MD.A.1"
      ],
-     "tested": true
+     "tested": false
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "findings": [
      {
       "level": "WARN",
@@ -671,31 +403,25 @@
       "level": "WARN",
       "where": "G1.MD.4 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Minutes_in_an_hour as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.MD.4 Priority pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Minutes_in_an_hour as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.MD.4 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.MD.4 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Minutes_in_an_hour as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.MD.4 Priority post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Minutes_in_an_hour as the lesson has it"
+      "where": "G1.MD.4 Priority",
+      "rule": "sampled",
+      "msg": "\"Minutes in an hour\" (G1_Minutes_in_an_hour, W16) has no problem that makes an assessment item"
      }
     ]
    },
@@ -705,7 +431,7 @@
      "paper": "g1-time/priority-pre.pdf",
      "key": "g1-time/priority-pre-key.pdf",
      "pages": 3,
-     "minutes": 4,
+     "minutes": 3,
      "items": [
       {
        "id": "G1_MD_4-priority-pre-1",
@@ -739,7 +465,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W22",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -779,7 +505,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W22",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "clock_digi"
        },
@@ -794,85 +520,46 @@
        ],
        "review": false,
        "ccss_label": "1.MD.B.3",
-       "prompt": "1 hour and 15 minutes. How many minutes?",
-       "form_prompt": "1 hour and 15 minutes. How many minutes? ___ minutes",
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? It is half past ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "75",
+       "answer": "1",
        "accept": [
-        "75"
+        "1"
        ],
-       "paper_answer": "75",
-       "answer_full": "75",
+       "paper_answer": "1",
+       "answer_full": "1",
        "points": 1,
-       "help": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ minutes",
+       "answer_line": "It is half past ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-3.png",
        "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "min_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_4-priority-pre-4",
-       "n": 4,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 hour: (a) ___ minutes A quarter of an hour: (b) ___ minutes Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "60; 15",
-       "accept": [
-        "60; 15",
-        "60, 15"
-       ],
-       "paper_answer": "15",
-       "answer_full": "60; 15",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 hour: blank minutes A quarter of an hour: blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 hour: blank minutes A quarter of an hour: blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1 hour: ___ minutes A quarter of an hour: ___ minutes",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-4.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
      "part1_items": 2,
-     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 6"
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 5"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g1-time/priority-post.pdf",
      "key": "g1-time/priority-post-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 1,
+     "minutes": 3,
      "items": [
       {
        "id": "G1_MD_4-priority-post-1",
@@ -906,7 +593,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W22",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -924,21 +611,21 @@
        "review": false,
        "ccss_label": "1.MD.B.3",
        "prompt": "What time is it?",
-       "form_prompt": "What time is it? It is half past ___ .",
+       "form_prompt": "What time is it? It is ___ o’clock.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4"
        ],
-       "paper_answer": "1",
-       "answer_full": "1",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "It is half past ___ .",
+       "answer_line": "It is ___ o’clock.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-2.png",
@@ -946,8 +633,8 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W22",
-        "problem": "You Do 1",
+        "week": "W16",
+        "problem": "You Do 2",
         "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
@@ -961,70 +648,33 @@
        ],
        "review": false,
        "ccss_label": "1.MD.B.3",
-       "prompt": "1 hour and 10 minutes. How many minutes?",
-       "form_prompt": "1 hour and 10 minutes. How many minutes? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "70",
+       "answer": "2; 00",
        "accept": [
-        "70"
+        "2; 00",
+        "2, 00"
        ],
-       "paper_answer": "70",
-       "answer_full": "70",
+       "paper_answer": "2:00",
+       "answer_full": "2:00",
        "points": 1,
-       "help": "Say: \"1 hour and 10 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 hour and 10 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ minutes",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-3.png",
        "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "You Do 4",
-        "helper": "min_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_4-priority-post-4",
-       "n": 4,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "85 minutes is 1 hour and how many minutes?",
-       "form_prompt": "85 minutes is 1 hour and how many minutes? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "25",
-       "accept": [
-        "25"
-       ],
-       "paper_answer": "25",
-       "answer_full": "25",
-       "points": 1,
-       "help": "Say: \"85 minutes is 1 hour and how many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"85 minutes is 1 hour and how many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ minutes",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-4.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "You Do 5",
-        "helper": "min_bar"
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1036,12 +686,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W23",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G1_Oclock_and_half_past",
      "title": "O'clock and half past",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.B.3"
      ],
@@ -1050,19 +700,19 @@
     {
      "id": "G1_Minutes_in_an_hour",
      "title": "Minutes in an hour",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.B.3 (readiness)",
       "2.MD.C.7 (readiness)",
       "1.MD.B.3",
       "4.MD.A.1"
      ],
-     "tested": true
+     "tested": false
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "findings": [
      {
       "level": "WARN",
@@ -1074,31 +724,25 @@
       "level": "WARN",
       "where": "G1.MD.4 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Minutes_in_an_hour as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.MD.4 Essential pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Minutes_in_an_hour as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.MD.4 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.MD.4 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Minutes_in_an_hour as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.MD.4 Essential post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Minutes_in_an_hour as the lesson has it"
+      "where": "G1.MD.4 Essential",
+      "rule": "sampled",
+      "msg": "\"Minutes in an hour\" (G1_Minutes_in_an_hour, W17) has no problem that makes an assessment item"
      }
     ]
    },
@@ -1108,7 +752,7 @@
      "paper": "g1-time/essential-pre.pdf",
      "key": "g1-time/essential-pre-key.pdf",
      "pages": 3,
-     "minutes": 4,
+     "minutes": 3,
      "items": [
       {
        "id": "G1_MD_4-essential-pre-1",
@@ -1142,7 +786,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W23",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -1182,7 +826,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W23",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": "clock_digi"
        },
@@ -1197,85 +841,46 @@
        ],
        "review": false,
        "ccss_label": "1.MD.B.3",
-       "prompt": "1 hour and 15 minutes. How many minutes?",
-       "form_prompt": "1 hour and 15 minutes. How many minutes? ___ minutes",
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? It is half past ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "75",
+       "answer": "1",
        "accept": [
-        "75"
+        "1"
        ],
-       "paper_answer": "75",
-       "answer_full": "75",
+       "paper_answer": "1",
+       "answer_full": "1",
        "points": 1,
-       "help": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ minutes",
+       "answer_line": "It is half past ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-3.png",
        "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "min_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_4-essential-pre-4",
-       "n": 4,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 hour: (a) ___ minutes A quarter of an hour: (b) ___ minutes Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "60; 15",
-       "accept": [
-        "60; 15",
-        "60, 15"
-       ],
-       "paper_answer": "15",
-       "answer_full": "60; 15",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 hour: blank minutes A quarter of an hour: blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 hour: blank minutes A quarter of an hour: blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1 hour: ___ minutes A quarter of an hour: ___ minutes",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
      "part1_items": 2,
-     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 6"
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 5"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g1-time/essential-post.pdf",
      "key": "g1-time/essential-post-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 1,
+     "minutes": 3,
      "items": [
       {
        "id": "G1_MD_4-essential-post-1",
@@ -1309,7 +914,7 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W23",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -1327,21 +932,21 @@
        "review": false,
        "ccss_label": "1.MD.B.3",
        "prompt": "What time is it?",
-       "form_prompt": "What time is it? It is half past ___ .",
+       "form_prompt": "What time is it? It is ___ o’clock.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4"
        ],
-       "paper_answer": "1",
-       "answer_full": "1",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "It is half past ___ .",
+       "answer_line": "It is ___ o’clock.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-2.png",
@@ -1349,8 +954,8 @@
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W23",
-        "problem": "You Do 1",
+        "week": "W17",
+        "problem": "You Do 2",
         "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
@@ -1364,70 +969,33 @@
        ],
        "review": false,
        "ccss_label": "1.MD.B.3",
-       "prompt": "1 hour and 10 minutes. How many minutes?",
-       "form_prompt": "1 hour and 10 minutes. How many minutes? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "70",
+       "answer": "2; 00",
        "accept": [
-        "70"
+        "2; 00",
+        "2, 00"
        ],
-       "paper_answer": "70",
-       "answer_full": "70",
+       "paper_answer": "2:00",
+       "answer_full": "2:00",
        "points": 1,
-       "help": "Say: \"1 hour and 10 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 hour and 10 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ minutes",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-3.png",
        "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "You Do 4",
-        "helper": "min_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_4-essential-post-4",
-       "n": 4,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.B.3",
-       "prompt": "85 minutes is 1 hour and how many minutes?",
-       "form_prompt": "85 minutes is 1 hour and how many minutes? ___ minutes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "25",
-       "accept": [
-        "25"
-       ],
-       "paper_answer": "25",
-       "answer_full": "25",
-       "points": 1,
-       "help": "Say: \"85 minutes is 1 hour and how many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"85 minutes is 1 hour and how many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ minutes",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-4.png",
-       "source_lesson": {
-        "id": "G1_Minutes_in_an_hour",
-        "title": "Minutes in an hour",
-        "url": "/lessons/g1-minutes-in-an-hour/",
-        "week": "W23",
-        "problem": "You Do 5",
-        "helper": "min_bar"
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W17",
+        "problem": "You Do 3",
+        "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1541,10 +1109,10 @@
     "id": "G1_MD_4-part1-K-1",
     "n": 2,
     "ccss": [
-     "K.G.B.6"
+     "K.CC.C.6"
     ],
     "review": false,
-    "ccss_label": "K.G.B.6",
+    "ccss_label": "K.CC.C.6",
     "prompt": "Are the groups equal? Circle.",
     "form_prompt": "Are the groups equal? Circle.",
     "form": "as on paper",

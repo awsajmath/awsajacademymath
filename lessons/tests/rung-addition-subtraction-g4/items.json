@@ -29,18 +29,17 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G4_Mental_strategies",
-     "title": "Mental strategies",
+     "id": "G4_Add_whole_numbers_more_than_four_digits",
+     "title": "Add whole numbers with more than four digits",
      "week": "W00",
      "codes": [
-      "4.NBT.B.4",
-      "3.NBT.A.2"
+      "4.NBT.B.4"
      ],
      "tested": true
     },
     {
-     "id": "G4_Add_whole_numbers_more_than_four_digits",
-     "title": "Add whole numbers with more than four digits",
+     "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+     "title": "Subtract whole numbers with more than four digits",
      "week": "W00",
      "codes": [
       "4.NBT.B.4"
@@ -58,15 +57,6 @@
      "tested": true
     },
     {
-     "id": "G4_Inverse_operations_add_sub",
-     "title": "Inverse operations (addition and subtraction)",
-     "week": "W00",
-     "codes": [
-      "4.NBT.B.4"
-     ],
-     "tested": true
-    },
-    {
      "id": "G4_Multi_step_addition_and_subtraction_problems",
      "title": "Multi-step addition and subtraction problems",
      "week": "W00",
@@ -74,13 +64,6 @@
       "4.NBT.B.4",
       "4.OA.A.3"
      ],
-     "tested": true
-    },
-    {
-     "id": "G4_Compare_calculations",
-     "title": "Compare calculations",
-     "week": "W00",
-     "codes": [],
      "tested": true
     },
     {
@@ -95,169 +78,133 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 27,
+    "warn": 21,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step pre 3",
+      "where": "RUNG.addition-subtraction.G4 Step pre 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step pre 4",
+      "where": "RUNG.addition-subtraction.G4 Step pre 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step pre 9",
+      "where": "RUNG.addition-subtraction.G4 Step pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G4 Step pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G4 Step pre 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step pre 10",
+      "where": "RUNG.addition-subtraction.G4 Step pre 8",
       "rule": "language",
       "msg": "prompt has 17 words (the lesson's own wording)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step pre 10",
+      "where": "RUNG.addition-subtraction.G4 Step pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step pre 11",
-      "rule": "ccss",
-      "msg": "4.NBT.A.3: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step pre 11",
-      "rule": "ccss",
-      "msg": "4.NBT.B.4: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step pre 12",
-      "rule": "ccss",
-      "msg": "4.NBT.A.3: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step pre 12",
-      "rule": "ccss",
-      "msg": "4.NBT.B.4: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step post 3",
+      "where": "RUNG.addition-subtraction.G4 Step post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step post 4",
+      "where": "RUNG.addition-subtraction.G4 Step post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step post 9",
+      "where": "RUNG.addition-subtraction.G4 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G4 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G4 Step post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step post 10",
+      "where": "RUNG.addition-subtraction.G4 Step post 8",
       "rule": "language",
       "msg": "prompt has 17 words (the lesson's own wording)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step post 10",
+      "where": "RUNG.addition-subtraction.G4 Step post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step post 11",
-      "rule": "ccss",
-      "msg": "4.NBT.A.3: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step post 11",
-      "rule": "ccss",
-      "msg": "4.NBT.B.4: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step post 12",
-      "rule": "ccss",
-      "msg": "4.NBT.A.3: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step post 12",
-      "rule": "ccss",
-      "msg": "4.NBT.B.4: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step postb 3",
+      "where": "RUNG.addition-subtraction.G4 Step postb 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step postb 4",
+      "where": "RUNG.addition-subtraction.G4 Step postb 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step postb 9",
+      "where": "RUNG.addition-subtraction.G4 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G4 Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G4 Step postb 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step postb 10",
+      "where": "RUNG.addition-subtraction.G4 Step postb 8",
       "rule": "language",
       "msg": "prompt has 17 words (the lesson's own wording)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step postb 10",
+      "where": "RUNG.addition-subtraction.G4 Step postb 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step postb 11",
-      "rule": "ccss",
-      "msg": "4.NBT.A.3: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step postb 11",
-      "rule": "ccss",
-      "msg": "4.NBT.B.4: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step postb 12",
-      "rule": "ccss",
-      "msg": "4.NBT.A.3: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.G4 Step postb 12",
-      "rule": "ccss",
-      "msg": "4.NBT.B.4: the lesson has no code; the unit's code"
      }
     ]
    },
@@ -266,102 +213,12 @@
      "name": "Before",
      "paper": "rung-addition-subtraction-g4/rung-pre.pdf",
      "key": "rung-addition-subtraction-g4/rung-pre-key.pdf",
-     "pages": 4,
-     "minutes": 14,
+     "pages": 3,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_addition-subtraction_G4-rung-pre-1",
        "n": 1,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "Find 3,435 + 2,326. Use the column method.",
-       "form_prompt": "Find 3,435 + 2,326. Use the column method.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5,761",
-       "accept": [
-        "5,761",
-        "5761"
-       ],
-       "paper_answer": "5,761",
-       "answer_full": "5,761",
-       "points": 1,
-       "help": "Say: \"Find 3,435 + 2,326. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 3,435 + 2,326. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-1.png",
-       "source_lesson": {
-        "id": "G4_Mental_strategies",
-        "title": "Mental strategies",
-        "url": "/lessons/g4-mental-strategies/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2316": "2326",
-        "3425": "3435",
-        "5741": "5761"
-       },
-       "skill": 1,
-       "step": "g4-mental-strategies"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "Find 6,224 − 2,118. Use the column method.",
-       "form_prompt": "Find 6,224 − 2,118. Use the column method.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4,106",
-       "accept": [
-        "4,106",
-        "4106"
-       ],
-       "paper_answer": "4,106",
-       "answer_full": "4,106",
-       "points": 1,
-       "help": "Say: \"Find 6,224 − 2,118. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 6,224 − 2,118. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-2.png",
-       "source_lesson": {
-        "id": "G4_Mental_strategies",
-        "title": "Mental strategies",
-        "url": "/lessons/g4-mental-strategies/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2138": "2118",
-        "6254": "6224",
-        "4116": "4106"
-       },
-       "skill": 1,
-       "step": "g4-mental-strategies"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-pre-3",
-       "n": 3,
        "ccss": [
         "4.NBT.B.4"
        ],
@@ -386,7 +243,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-1.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -397,12 +254,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g4-add-whole-numbers-with-more-than-four-digits"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_addition-subtraction_G4-rung-pre-2",
+       "n": 2,
        "ccss": [
         "4.NBT.B.4"
        ],
@@ -427,7 +284,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -438,8 +295,90 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g4-add-whole-numbers-with-more-than-four-digits"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G4-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "34,148",
+       "accept": [
+        "34,148",
+        "34148"
+       ],
+       "paper_answer": "34,148",
+       "answer_full": "34,148",
+       "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+        "title": "Subtract whole numbers with more than four digits",
+        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "S"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-subtract-whole-numbers-with-more-than-four-digits"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G4-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "35,211",
+       "accept": [
+        "35,211",
+        "35211"
+       ],
+       "paper_answer": "35,211",
+       "answer_full": "35,211",
+       "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+        "title": "Subtract whole numbers with more than four digits",
+        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "S"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-subtract-whole-numbers-with-more-than-four-digits"
       },
       {
        "id": "RUNG_addition-subtraction_G4-rung-pre-5",
@@ -538,98 +477,6 @@
        "id": "RUNG_addition-subtraction_G4-rung-pre-7",
        "n": 7,
        "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "Complete the fact family.",
-       "form_prompt": "Complete the fact family. 1,600 + 1,500 = (a) ___ 3,100 − 1,500 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3,100; 1,600",
-       "accept": [
-        "3,100; 1,600",
-        "3100; 1600",
-        "3,100, 1,600"
-       ],
-       "paper_answer": "3,100",
-       "answer_full": "3,100 · 1,600",
-       "points": 1,
-       "help": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"1,600 + 1,500 = blank 3,100 − 1,500 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"1,600 + 1,500 = blank 3,100 − 1,500 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1,600 + 1,500 = ___ 3,100 − 1,500 = ___",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-7.png",
-       "source_lesson": {
-        "id": "G4_Inverse_operations_add_sub",
-        "title": "Inverse operations (addition and subtraction)",
-        "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "bar"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "1200": "1500",
-        "1800": "1600",
-        "3000": "3100"
-       },
-       "skill": 4,
-       "step": "g4-inverse-operations-addition-and-subtraction"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-pre-8",
-       "n": 8,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "1,446 + 3,518 = 4,964. Write a subtraction that checks it.",
-       "form_prompt": "1,446 + 3,518 = 4,964. Write a subtraction that checks it. 4,964 − (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3,518; 1",
-       "accept": [
-        "3,518; 1",
-        "3518; 1",
-        "3,518, 1"
-       ],
-       "paper_answer": "4,964 − 3,518 = 1,446",
-       "answer_full": "4,964 − 3,518 = 1,446 (or 4,964 − 1,446 = 3,518)",
-       "points": 1,
-       "help": "Say: \"1,446 + 3,518 = 4,964. Write a subtraction that checks it.\" Read the answer line: \"4,964 − blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1,446 + 3,518 = 4,964. Write a subtraction that checks it.\" Read the answer line: \"4,964 − blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4,964 − ___ = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-8.png",
-       "source_lesson": {
-        "id": "G4_Inverse_operations_add_sub",
-        "title": "Inverse operations (addition and subtraction)",
-        "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "1346": "1446",
-        "2518": "3518",
-        "3864": "4964"
-       },
-       "skill": 4,
-       "step": "g4-inverse-operations-addition-and-subtraction"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-pre-9",
-       "n": 9,
-       "ccss": [
         "4.NBT.B.4",
         "4.OA.A.3"
        ],
@@ -653,7 +500,7 @@
        "answer_line": "Difference = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-9.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-7.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -664,12 +511,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g4-multi-step-addition-and-subtraction-problems"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-pre-10",
-       "n": 10,
+       "id": "RUNG_addition-subtraction_G4-rung-pre-8",
+       "n": 8,
        "ccss": [
         "4.NBT.B.4",
         "4.OA.A.3"
@@ -695,7 +542,7 @@
        "answer_line": "Pages read = ___ Pages left = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-10.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-8.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -706,190 +553,97 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g4-multi-step-addition-and-subtraction-problems"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-pre-11",
-       "n": 11,
+       "id": "RUNG_addition-subtraction_G4-rung-pre-9",
+       "n": 9,
        "ccss": [
-        "4.NBT.A.3",
         "4.NBT.B.4"
        ],
        "review": false,
-       "ccss_label": "4.NBT.A.3 · 4.NBT.B.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 7,560 − 717 ___ 7,560 − 2,380",
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "4,000 − 813 = 3,999 − □",
+       "form_prompt": "4,000 − 813 = 3,999 − □ The missing number is ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": ">",
+       "answer": "812",
        "accept": [
-        ">"
+        "812"
        ],
-       "paper_answer": ">",
-       "answer_full": ">",
+       "paper_answer": "812",
+       "answer_full": "812 (−1 from both numbers).",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"7,560 − 717 blank 7,560 − 2,380\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"7,560 − 717 blank 7,560 − 2,380\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"4,000 − 813 = 3,999 − □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"4,000 − 813 = 3,999 − □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "7,560 − 717 ___ 7,560 − 2,380",
+       "answer_line": "The missing number is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-11.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-9.png",
        "source_lesson": {
-        "id": "G4_Compare_calculations",
-        "title": "Compare calculations",
-        "url": "/lessons/g4-compare-calculations/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "917": "717",
-        "1380": "2380",
-        "4560": "7560"
-       },
-       "skill": 6,
-       "step": "g4-compare-calculations"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-pre-12",
-       "n": 12,
-       "ccss": [
-        "4.NBT.A.3",
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.A.3 · 4.NBT.B.4",
-       "prompt": "Which answer is greater? Circle.",
-       "form_prompt": "Which answer is greater? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "972 + 116",
-        "972 + 716"
-       ],
-       "answer": "972 + 716",
-       "accept": [
-        "972 + 716"
-       ],
-       "paper_answer": "972 + 716",
-       "answer_full": "972 + 716",
-       "points": 1,
-       "help": "Say: \"Which answer is greater? Circle.\" Read the choices: \"972 + 116\", \"972 + 716\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which answer is greater? Circle.\" Read the choices: \"972 + 116\", \"972 + 716\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "972 + 116 972 + 716",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-12.png",
-       "source_lesson": {
-        "id": "G4_Compare_calculations",
-        "title": "Compare calculations",
-        "url": "/lessons/g4-compare-calculations/",
+        "id": "G4_Find_missing_numbers",
+        "title": "Find missing numbers",
+        "url": "/lessons/g4-find-missing-numbers/",
         "week": "W00",
         "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "316": "116",
-        "416": "716",
-        "872": "972"
+        "513": "813",
+        "2999": "3999",
+        "512": "812",
+        "3000": "4000"
        },
-       "skill": 6,
-       "step": "g4-compare-calculations"
+       "skill": 5,
+       "step": "g4-find-missing-numbers"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-pre-13",
-       "n": 13,
+       "id": "RUNG_addition-subtraction_G4-rung-pre-10",
+       "n": 10,
        "ccss": [
         "4.OA.A.3"
        ],
        "review": false,
        "ccss_label": "4.OA.A.3",
-       "prompt": "95 − 29 = 96 − □",
-       "form_prompt": "95 − 29 = 96 − □ The missing number is ___",
+       "prompt": "2,322 − 696 = 2,522 − □",
+       "form_prompt": "2,322 − 696 = 2,522 − □ The missing number is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "30",
+       "answer": "896",
        "accept": [
-        "30"
+        "896"
        ],
-       "paper_answer": "30",
-       "answer_full": "30",
+       "paper_answer": "896",
+       "answer_full": "896",
        "points": 1,
-       "help": "Say: \"95 − 29 = 96 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"95 − 29 = 96 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"2,322 − 696 = 2,522 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"2,322 − 696 = 2,522 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "The missing number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-13.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-10.png",
        "source_lesson": {
         "id": "G4_Find_missing_numbers",
         "title": "Find missing numbers",
         "url": "/lessons/g4-find-missing-numbers/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "SUB"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "39": "29",
-        "75": "95",
-        "40": "30",
-        "76": "96"
+        "676": "696",
+        "2342": "2322",
+        "2542": "2522",
+        "876": "896"
        },
-       "skill": 7,
-       "step": "g4-find-missing-numbers"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-pre-14",
-       "n": 14,
-       "ccss": [
-        "4.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.A.3",
-       "prompt": "526 + 285 = 530 + □",
-       "form_prompt": "526 + 285 = 530 + □ The missing number is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "281",
-       "accept": [
-        "281"
-       ],
-       "paper_answer": "281",
-       "answer_full": "281 (+4 to the first number, so −4 from the second).",
-       "points": 1,
-       "help": "Say: \"526 + 285 = 530 + □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"526 + 285 = 530 + □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The missing number is ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-14.png",
-       "source_lesson": {
-        "id": "G4_Find_missing_numbers",
-        "title": "Find missing numbers",
-        "url": "/lessons/g4-find-missing-numbers/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "275": "285",
-        "536": "526",
-        "540": "530",
-        "271": "281"
-       },
-       "skill": 7,
+       "skill": 5,
        "step": "g4-find-missing-numbers"
       }
      ]
@@ -898,102 +652,12 @@
      "name": "After · Form A",
      "paper": "rung-addition-subtraction-g4/rung-post.pdf",
      "key": "rung-addition-subtraction-g4/rung-post-key.pdf",
-     "pages": 4,
-     "minutes": 14,
+     "pages": 3,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_addition-subtraction_G4-rung-post-1",
        "n": 1,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "Find 3,525 + 1,316. Use the column method.",
-       "form_prompt": "Find 3,525 + 1,316. Use the column method.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4,841",
-       "accept": [
-        "4,841",
-        "4841"
-       ],
-       "paper_answer": "4,841",
-       "answer_full": "4,841",
-       "points": 1,
-       "help": "Say: \"Find 3,525 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 3,525 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-1.png",
-       "source_lesson": {
-        "id": "G4_Mental_strategies",
-        "title": "Mental strategies",
-        "url": "/lessons/g4-mental-strategies/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2316": "1316",
-        "3425": "3525",
-        "5741": "4841"
-       },
-       "skill": 1,
-       "step": "g4-mental-strategies"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "Find 6,244 − 1,138. Use the column method.",
-       "form_prompt": "Find 6,244 − 1,138. Use the column method.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5,106",
-       "accept": [
-        "5,106",
-        "5106"
-       ],
-       "paper_answer": "5,106",
-       "answer_full": "5,106",
-       "points": 1,
-       "help": "Say: \"Find 6,244 − 1,138. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 6,244 − 1,138. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-2.png",
-       "source_lesson": {
-        "id": "G4_Mental_strategies",
-        "title": "Mental strategies",
-        "url": "/lessons/g4-mental-strategies/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2138": "1138",
-        "6254": "6244",
-        "4116": "5106"
-       },
-       "skill": 1,
-       "step": "g4-mental-strategies"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-post-3",
-       "n": 3,
        "ccss": [
         "4.NBT.B.4"
        ],
@@ -1018,7 +682,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-1.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -1029,12 +693,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g4-add-whole-numbers-with-more-than-four-digits"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-post-4",
-       "n": 4,
+       "id": "RUNG_addition-subtraction_G4-rung-post-2",
+       "n": 2,
        "ccss": [
         "4.NBT.B.4"
        ],
@@ -1059,7 +723,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -1070,8 +734,90 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g4-add-whole-numbers-with-more-than-four-digits"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G4-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Subtract. Is there an exchange?",
+       "form_prompt": "Subtract. Is there an exchange?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "27,808",
+       "accept": [
+        "27,808",
+        "27808"
+       ],
+       "paper_answer": "27,808",
+       "answer_full": "27,808",
+       "points": 1,
+       "help": "Say: \"Subtract. Is there an exchange?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. Is there an exchange?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-3.png",
+       "source_lesson": {
+        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+        "title": "Subtract whole numbers with more than four digits",
+        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "S"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-subtract-whole-numbers-with-more-than-four-digits"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G4-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "117,215",
+       "accept": [
+        "117,215",
+        "117215"
+       ],
+       "paper_answer": "117,215",
+       "answer_full": "117,215",
+       "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-4.png",
+       "source_lesson": {
+        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+        "title": "Subtract whole numbers with more than four digits",
+        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "S"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-subtract-whole-numbers-with-more-than-four-digits"
       },
       {
        "id": "RUNG_addition-subtraction_G4-rung-post-5",
@@ -1170,98 +916,6 @@
        "id": "RUNG_addition-subtraction_G4-rung-post-7",
        "n": 7,
        "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "Complete the fact family.",
-       "form_prompt": "Complete the fact family. 2,800 + 2,200 = (a) ___ 5,000 − 2,200 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5,000; 2,800",
-       "accept": [
-        "5,000; 2,800",
-        "5000; 2800",
-        "5,000, 2,800"
-       ],
-       "paper_answer": "5,000",
-       "answer_full": "5,000 · 2,800",
-       "points": 1,
-       "help": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"2,800 + 2,200 = blank 5,000 − 2,200 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"2,800 + 2,200 = blank 5,000 − 2,200 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2,800 + 2,200 = ___ 5,000 − 2,200 = ___",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-7.png",
-       "source_lesson": {
-        "id": "G4_Inverse_operations_add_sub",
-        "title": "Inverse operations (addition and subtraction)",
-        "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "bar"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "1200": "2200",
-        "1800": "2800",
-        "3000": "5000"
-       },
-       "skill": 4,
-       "step": "g4-inverse-operations-addition-and-subtraction"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-post-8",
-       "n": 8,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "1,366 + 2,508 = 3,874. Write a subtraction that checks it.",
-       "form_prompt": "1,366 + 2,508 = 3,874. Write a subtraction that checks it. 3,874 − (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2,508; 1",
-       "accept": [
-        "2,508; 1",
-        "2508; 1",
-        "2,508, 1"
-       ],
-       "paper_answer": "3,874 − 2,508 = 1,366",
-       "answer_full": "3,874 − 2,508 = 1,366 (or 3,874 − 1,366 = 2,508)",
-       "points": 1,
-       "help": "Say: \"1,366 + 2,508 = 3,874. Write a subtraction that checks it.\" Read the answer line: \"3,874 − blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1,366 + 2,508 = 3,874. Write a subtraction that checks it.\" Read the answer line: \"3,874 − blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3,874 − ___ = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-8.png",
-       "source_lesson": {
-        "id": "G4_Inverse_operations_add_sub",
-        "title": "Inverse operations (addition and subtraction)",
-        "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "1346": "1366",
-        "2518": "2508",
-        "3864": "3874"
-       },
-       "skill": 4,
-       "step": "g4-inverse-operations-addition-and-subtraction"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-post-9",
-       "n": 9,
-       "ccss": [
         "4.NBT.B.4",
         "4.OA.A.3"
        ],
@@ -1285,7 +939,7 @@
        "answer_line": "Difference = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-9.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-7.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -1296,12 +950,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g4-multi-step-addition-and-subtraction-problems"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-post-10",
-       "n": 10,
+       "id": "RUNG_addition-subtraction_G4-rung-post-8",
+       "n": 8,
        "ccss": [
         "4.NBT.B.4",
         "4.OA.A.3"
@@ -1327,7 +981,7 @@
        "answer_line": "Pages read = ___ Pages left = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-10.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-8.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -1338,190 +992,97 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g4-multi-step-addition-and-subtraction-problems"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-post-11",
-       "n": 11,
+       "id": "RUNG_addition-subtraction_G4-rung-post-9",
+       "n": 9,
        "ccss": [
-        "4.NBT.A.3",
         "4.NBT.B.4"
        ],
        "review": false,
-       "ccss_label": "4.NBT.A.3 · 4.NBT.B.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 4,660 − 927 ___ 4,660 − 1,370",
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "2,000 − 543 = 1,999 − □",
+       "form_prompt": "2,000 − 543 = 1,999 − □ The missing number is ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": ">",
+       "answer": "542",
        "accept": [
-        ">"
+        "542"
        ],
-       "paper_answer": ">",
-       "answer_full": ">",
+       "paper_answer": "542",
+       "answer_full": "542 (−1 from both numbers).",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"4,660 − 927 blank 4,660 − 1,370\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"4,660 − 927 blank 4,660 − 1,370\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"2,000 − 543 = 1,999 − □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"2,000 − 543 = 1,999 − □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4,660 − 927 ___ 4,660 − 1,370",
+       "answer_line": "The missing number is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-11.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-9.png",
        "source_lesson": {
-        "id": "G4_Compare_calculations",
-        "title": "Compare calculations",
-        "url": "/lessons/g4-compare-calculations/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "917": "927",
-        "1380": "1370",
-        "4560": "4660"
-       },
-       "skill": 6,
-       "step": "g4-compare-calculations"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-post-12",
-       "n": 12,
-       "ccss": [
-        "4.NBT.A.3",
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.A.3 · 4.NBT.B.4",
-       "prompt": "Which answer is greater? Circle.",
-       "form_prompt": "Which answer is greater? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "842 + 216",
-        "842 + 516"
-       ],
-       "answer": "842 + 516",
-       "accept": [
-        "842 + 516"
-       ],
-       "paper_answer": "842 + 516",
-       "answer_full": "842 + 516",
-       "points": 1,
-       "help": "Say: \"Which answer is greater? Circle.\" Read the choices: \"842 + 216\", \"842 + 516\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which answer is greater? Circle.\" Read the choices: \"842 + 216\", \"842 + 516\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "842 + 216 842 + 516",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-12.png",
-       "source_lesson": {
-        "id": "G4_Compare_calculations",
-        "title": "Compare calculations",
-        "url": "/lessons/g4-compare-calculations/",
+        "id": "G4_Find_missing_numbers",
+        "title": "Find missing numbers",
+        "url": "/lessons/g4-find-missing-numbers/",
         "week": "W00",
         "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "316": "216",
-        "416": "516",
-        "872": "842"
+        "513": "543",
+        "2999": "1999",
+        "512": "542",
+        "3000": "2000"
        },
-       "skill": 6,
-       "step": "g4-compare-calculations"
+       "skill": 5,
+       "step": "g4-find-missing-numbers"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-post-13",
-       "n": 13,
+       "id": "RUNG_addition-subtraction_G4-rung-post-10",
+       "n": 10,
        "ccss": [
         "4.OA.A.3"
        ],
        "review": false,
        "ccss_label": "4.OA.A.3",
-       "prompt": "65 − 49 = 66 − □",
-       "form_prompt": "65 − 49 = 66 − □ The missing number is ___",
+       "prompt": "3,342 − 666 = 3,542 − □",
+       "form_prompt": "3,342 − 666 = 3,542 − □ The missing number is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "50",
+       "answer": "866",
        "accept": [
-        "50"
+        "866"
        ],
-       "paper_answer": "50",
-       "answer_full": "50",
+       "paper_answer": "866",
+       "answer_full": "866",
        "points": 1,
-       "help": "Say: \"65 − 49 = 66 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"65 − 49 = 66 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"3,342 − 666 = 3,542 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"3,342 − 666 = 3,542 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "The missing number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-13.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-10.png",
        "source_lesson": {
         "id": "G4_Find_missing_numbers",
         "title": "Find missing numbers",
         "url": "/lessons/g4-find-missing-numbers/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "SUB"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "39": "49",
-        "75": "65",
-        "40": "50",
-        "76": "66"
+        "676": "666",
+        "2342": "3342",
+        "2542": "3542",
+        "876": "866"
        },
-       "skill": 7,
-       "step": "g4-find-missing-numbers"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-post-14",
-       "n": 14,
-       "ccss": [
-        "4.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.A.3",
-       "prompt": "636 + 295 = 640 + □",
-       "form_prompt": "636 + 295 = 640 + □ The missing number is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "291",
-       "accept": [
-        "291"
-       ],
-       "paper_answer": "291",
-       "answer_full": "291 (+4 to the first number, so −4 from the second).",
-       "points": 1,
-       "help": "Say: \"636 + 295 = 640 + □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"636 + 295 = 640 + □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The missing number is ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-14.png",
-       "source_lesson": {
-        "id": "G4_Find_missing_numbers",
-        "title": "Find missing numbers",
-        "url": "/lessons/g4-find-missing-numbers/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "275": "295",
-        "536": "636",
-        "540": "640",
-        "271": "291"
-       },
-       "skill": 7,
+       "skill": 5,
        "step": "g4-find-missing-numbers"
       }
      ]
@@ -1530,102 +1091,12 @@
      "name": "After · Form B",
      "paper": "rung-addition-subtraction-g4/rung-postb.pdf",
      "key": "rung-addition-subtraction-g4/rung-postb-key.pdf",
-     "pages": 4,
-     "minutes": 14,
+     "pages": 3,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_addition-subtraction_G4-rung-postb-1",
        "n": 1,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "Find 3,625 + 1,316. Use the column method.",
-       "form_prompt": "Find 3,625 + 1,316. Use the column method.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4,941",
-       "accept": [
-        "4,941",
-        "4941"
-       ],
-       "paper_answer": "4,941",
-       "answer_full": "4,941",
-       "points": 1,
-       "help": "Say: \"Find 3,625 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 3,625 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-1.png",
-       "source_lesson": {
-        "id": "G4_Mental_strategies",
-        "title": "Mental strategies",
-        "url": "/lessons/g4-mental-strategies/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2316": "1316",
-        "3425": "3625",
-        "5741": "4941"
-       },
-       "skill": 1,
-       "step": "g4-mental-strategies"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "Find 7,254 − 2,148. Use the column method.",
-       "form_prompt": "Find 7,254 − 2,148. Use the column method.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5,106",
-       "accept": [
-        "5,106",
-        "5106"
-       ],
-       "paper_answer": "5,106",
-       "answer_full": "5,106",
-       "points": 1,
-       "help": "Say: \"Find 7,254 − 2,148. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 7,254 − 2,148. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-2.png",
-       "source_lesson": {
-        "id": "G4_Mental_strategies",
-        "title": "Mental strategies",
-        "url": "/lessons/g4-mental-strategies/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2138": "2148",
-        "6254": "7254",
-        "4116": "5106"
-       },
-       "skill": 1,
-       "step": "g4-mental-strategies"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-postb-3",
-       "n": 3,
        "ccss": [
         "4.NBT.B.4"
        ],
@@ -1657,7 +1128,7 @@
        "answer_line": "a) 23,000 + 26,500 b) 31,250 + 19,800 c) 40,009 + 9,991 d) 28,600 + 22,500",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-1.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -1668,12 +1139,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g4-add-whole-numbers-with-more-than-four-digits"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_addition-subtraction_G4-rung-postb-2",
+       "n": 2,
        "ccss": [
         "4.NBT.B.4"
        ],
@@ -1698,7 +1169,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -1709,8 +1180,97 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g4-add-whole-numbers-with-more-than-four-digits"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G4-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Circle all the differences that are less than 20,000.",
+       "form_prompt": "Circle all the differences that are less than 20,000.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 45,000 − 26,000",
+        "b) 63,200 − 41,100",
+        "c) 30,000 − 10,500",
+        "d) 52,800 − 31,900"
+       ],
+       "answer": "a) 19,000 and c) 19,500",
+       "accept": [
+        "a) 19,000 and c) 19,500",
+        "a) 19000 and c) 19500",
+        "a",
+        "19,000 and c) 19,500"
+       ],
+       "paper_answer": "a) 19,000 and c) 19,500",
+       "answer_full": "a) 19,000 and c) 19,500",
+       "points": 1,
+       "help": "Say: \"Circle all the differences that are less than 20,000.\" Read the choices: \"a) 45,000 − 26,000\", \"b) 63,200 − 41,100\", \"c) 30,000 − 10,500\", \"d) 52,800 − 31,900\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the differences that are less than 20,000.\" Read the choices: \"a) 45,000 − 26,000\", \"b) 63,200 − 41,100\", \"c) 30,000 − 10,500\", \"d) 52,800 − 31,900\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 45,000 − 26,000 b) 63,200 − 41,100 c) 30,000 − 10,500 d) 52,800 − 31,900",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+        "title": "Subtract whole numbers with more than four digits",
+        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-subtract-whole-numbers-with-more-than-four-digits"
+      },
+      {
+       "id": "RUNG_addition-subtraction_G4-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "34,148",
+       "accept": [
+        "34,148",
+        "34148"
+       ],
+       "paper_answer": "34,148",
+       "answer_full": "34,148",
+       "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+        "title": "Subtract whole numbers with more than four digits",
+        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "S"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-subtract-whole-numbers-with-more-than-four-digits"
       },
       {
        "id": "RUNG_addition-subtraction_G4-rung-postb-5",
@@ -1808,98 +1368,6 @@
        "id": "RUNG_addition-subtraction_G4-rung-postb-7",
        "n": 7,
        "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "Complete the fact family.",
-       "form_prompt": "Complete the fact family. 1,700 + 1,500 = (a) ___ 3,200 − 1,500 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3,200; 1,700",
-       "accept": [
-        "3,200; 1,700",
-        "3200; 1700",
-        "3,200, 1,700"
-       ],
-       "paper_answer": "3,200",
-       "answer_full": "3,200 · 1,700",
-       "points": 1,
-       "help": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"1,700 + 1,500 = blank 3,200 − 1,500 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"1,700 + 1,500 = blank 3,200 − 1,500 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1,700 + 1,500 = ___ 3,200 − 1,500 = ___",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-7.png",
-       "source_lesson": {
-        "id": "G4_Inverse_operations_add_sub",
-        "title": "Inverse operations (addition and subtraction)",
-        "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "bar"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "1200": "1500",
-        "1800": "1700",
-        "3000": "3200"
-       },
-       "skill": 4,
-       "step": "g4-inverse-operations-addition-and-subtraction"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-postb-8",
-       "n": 8,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.B.4",
-       "prompt": "1,356 + 2,618 = 3,974. Write a subtraction that checks it.",
-       "form_prompt": "1,356 + 2,618 = 3,974. Write a subtraction that checks it. 3,974 − (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2,618; 1",
-       "accept": [
-        "2,618; 1",
-        "2618; 1",
-        "2,618, 1"
-       ],
-       "paper_answer": "3,974 − 2,618 = 1,356",
-       "answer_full": "3,974 − 2,618 = 1,356 (or 3,974 − 1,356 = 2,618)",
-       "points": 1,
-       "help": "Say: \"1,356 + 2,618 = 3,974. Write a subtraction that checks it.\" Read the answer line: \"3,974 − blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1,356 + 2,618 = 3,974. Write a subtraction that checks it.\" Read the answer line: \"3,974 − blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3,974 − ___ = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-8.png",
-       "source_lesson": {
-        "id": "G4_Inverse_operations_add_sub",
-        "title": "Inverse operations (addition and subtraction)",
-        "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "1346": "1356",
-        "2518": "2618",
-        "3864": "3974"
-       },
-       "skill": 4,
-       "step": "g4-inverse-operations-addition-and-subtraction"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-postb-9",
-       "n": 9,
-       "ccss": [
         "4.NBT.B.4",
         "4.OA.A.3"
        ],
@@ -1923,7 +1391,7 @@
        "answer_line": "Difference = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-9.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-7.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -1934,12 +1402,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g4-multi-step-addition-and-subtraction-problems"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-postb-10",
-       "n": 10,
+       "id": "RUNG_addition-subtraction_G4-rung-postb-8",
+       "n": 8,
        "ccss": [
         "4.NBT.B.4",
         "4.OA.A.3"
@@ -1965,7 +1433,7 @@
        "answer_line": "Pages read = ___ Pages left = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-10.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-8.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -1976,190 +1444,97 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g4-multi-step-addition-and-subtraction-problems"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-postb-11",
-       "n": 11,
+       "id": "RUNG_addition-subtraction_G4-rung-postb-9",
+       "n": 9,
        "ccss": [
-        "4.NBT.A.3",
         "4.NBT.B.4"
        ],
        "review": false,
-       "ccss_label": "4.NBT.A.3 · 4.NBT.B.4",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 2,560 − 717 ___ 2,560 − 1,480",
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "4,000 − 533 = 3,999 − □",
+       "form_prompt": "4,000 − 533 = 3,999 − □ The missing number is ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": ">",
+       "answer": "532",
        "accept": [
-        ">"
+        "532"
        ],
-       "paper_answer": ">",
-       "answer_full": ">",
+       "paper_answer": "532",
+       "answer_full": "532 (−1 from both numbers).",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"2,560 − 717 blank 2,560 − 1,480\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"2,560 − 717 blank 2,560 − 1,480\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"4,000 − 533 = 3,999 − □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"4,000 − 533 = 3,999 − □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2,560 − 717 ___ 2,560 − 1,480",
+       "answer_line": "The missing number is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-11.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-9.png",
        "source_lesson": {
-        "id": "G4_Compare_calculations",
-        "title": "Compare calculations",
-        "url": "/lessons/g4-compare-calculations/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "917": "717",
-        "1380": "1480",
-        "4560": "2560"
-       },
-       "skill": 6,
-       "step": "g4-compare-calculations"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-postb-12",
-       "n": 12,
-       "ccss": [
-        "4.NBT.A.3",
-        "4.NBT.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NBT.A.3 · 4.NBT.B.4",
-       "prompt": "Which answer is greater? Circle.",
-       "form_prompt": "Which answer is greater? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "972 + 116",
-        "972 + 616"
-       ],
-       "answer": "972 + 616",
-       "accept": [
-        "972 + 616"
-       ],
-       "paper_answer": "972 + 616",
-       "answer_full": "972 + 616",
-       "points": 1,
-       "help": "Say: \"Which answer is greater? Circle.\" Read the choices: \"972 + 116\", \"972 + 616\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which answer is greater? Circle.\" Read the choices: \"972 + 116\", \"972 + 616\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "972 + 116 972 + 616",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-12.png",
-       "source_lesson": {
-        "id": "G4_Compare_calculations",
-        "title": "Compare calculations",
-        "url": "/lessons/g4-compare-calculations/",
+        "id": "G4_Find_missing_numbers",
+        "title": "Find missing numbers",
+        "url": "/lessons/g4-find-missing-numbers/",
         "week": "W00",
         "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "316": "116",
-        "416": "616",
-        "872": "972"
+        "513": "533",
+        "2999": "3999",
+        "512": "532",
+        "3000": "4000"
        },
-       "skill": 6,
-       "step": "g4-compare-calculations"
+       "skill": 5,
+       "step": "g4-find-missing-numbers"
       },
       {
-       "id": "RUNG_addition-subtraction_G4-rung-postb-13",
-       "n": 13,
+       "id": "RUNG_addition-subtraction_G4-rung-postb-10",
+       "n": 10,
        "ccss": [
         "4.OA.A.3"
        ],
        "review": false,
        "ccss_label": "4.OA.A.3",
-       "prompt": "85 − 49 = 86 − □",
-       "form_prompt": "85 − 49 = 86 − □ The missing number is ___",
+       "prompt": "1,342 − 666 = 1,542 − □",
+       "form_prompt": "1,342 − 666 = 1,542 − □ The missing number is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "50",
+       "answer": "866",
        "accept": [
-        "50"
+        "866"
        ],
-       "paper_answer": "50",
-       "answer_full": "50",
+       "paper_answer": "866",
+       "answer_full": "866",
        "points": 1,
-       "help": "Say: \"85 − 49 = 86 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"85 − 49 = 86 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"1,342 − 666 = 1,542 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1,342 − 666 = 1,542 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "The missing number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-13.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-10.png",
        "source_lesson": {
         "id": "G4_Find_missing_numbers",
         "title": "Find missing numbers",
         "url": "/lessons/g4-find-missing-numbers/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "SUB"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "39": "49",
-        "75": "85",
-        "40": "50",
-        "76": "86"
+        "676": "666",
+        "2342": "1342",
+        "2542": "1542",
+        "876": "866"
        },
-       "skill": 7,
-       "step": "g4-find-missing-numbers"
-      },
-      {
-       "id": "RUNG_addition-subtraction_G4-rung-postb-14",
-       "n": 14,
-       "ccss": [
-        "4.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.A.3",
-       "prompt": "546 + 285 = 550 + □",
-       "form_prompt": "546 + 285 = 550 + □ The missing number is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "281",
-       "accept": [
-        "281"
-       ],
-       "paper_answer": "281",
-       "answer_full": "281 (+4 to the first number, so −4 from the second).",
-       "points": 1,
-       "help": "Say: \"546 + 285 = 550 + □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"546 + 285 = 550 + □\" Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The missing number is ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-postb-14.png",
-       "source_lesson": {
-        "id": "G4_Find_missing_numbers",
-        "title": "Find missing numbers",
-        "url": "/lessons/g4-find-missing-numbers/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "275": "285",
-        "536": "546",
-        "540": "550",
-        "271": "281"
-       },
-       "skill": 7,
+       "skill": 5,
        "step": "g4-find-missing-numbers"
       }
      ]
@@ -2178,22 +1553,22 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g4-mental-strategies",
-   "title": "Mental strategies",
-   "ccss": "4.NBT.B.4, 3.NBT.A.2",
-   "role": "key skill",
-   "lessons": [
-    "G4_Mental_strategies"
-   ]
-  },
-  {
-   "skill": 2,
    "step": "g4-add-whole-numbers-with-more-than-four-digits",
    "title": "Add whole numbers with more than four digits",
    "ccss": "4.NBT.B.4",
    "role": "key skill",
    "lessons": [
     "G4_Add_whole_numbers_more_than_four_digits"
+   ]
+  },
+  {
+   "skill": 2,
+   "step": "g4-subtract-whole-numbers-with-more-than-four-digits",
+   "title": "Subtract whole numbers with more than four digits",
+   "ccss": "4.NBT.B.4",
+   "role": "key skill",
+   "lessons": [
+    "G4_Subtract_whole_numbers_more_than_four_digits"
    ]
   },
   {
@@ -2208,16 +1583,6 @@
   },
   {
    "skill": 4,
-   "step": "g4-inverse-operations-addition-and-subtraction",
-   "title": "Inverse operations (addition and subtraction)",
-   "ccss": "4.NBT.B.4",
-   "role": "key skill",
-   "lessons": [
-    "G4_Inverse_operations_add_sub"
-   ]
-  },
-  {
-   "skill": 5,
    "step": "g4-multi-step-addition-and-subtraction-problems",
    "title": "Multi-step addition and subtraction problems",
    "ccss": "4.NBT.B.4, 4.OA.A.3",
@@ -2227,17 +1592,7 @@
    ]
   },
   {
-   "skill": 6,
-   "step": "g4-compare-calculations",
-   "title": "Compare calculations",
-   "ccss": "",
-   "role": "key skill",
-   "lessons": [
-    "G4_Compare_calculations"
-   ]
-  },
-  {
-   "skill": 7,
+   "skill": 5,
    "step": "g4-find-missing-numbers",
    "title": "Find missing numbers",
    "ccss": "4.OA.A.3",

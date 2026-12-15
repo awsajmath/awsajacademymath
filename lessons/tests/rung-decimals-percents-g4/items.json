@@ -38,6 +38,15 @@
      "tested": true
     },
     {
+     "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+     "title": "Equivalent fractions and decimals (hundredths)",
+     "week": "W00",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
      "id": "G4_Add_tenths_and_hundredths",
      "title": "Add tenths and hundredths (rename tenths as hundredths)",
      "week": "W00",
@@ -45,20 +54,11 @@
       "4.NF.C.5"
      ],
      "tested": true
-    },
-    {
-     "id": "G4_Equivalent_fractions_and_decimals",
-     "title": "Equivalent fractions and decimals",
-     "week": "W00",
-     "codes": [
-      "4.NF.C.6"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 15,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -76,19 +76,13 @@
       "level": "WARN",
       "where": "RUNG.decimals-percents.G4 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Add_tenths_and_hundredths as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G4 Step pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Equivalent_fractions_and_decimals_hundredths as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.decimals-percents.G4 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Add_tenths_and_hundredths as the lesson has it"
      },
      {
       "level": "WARN",
@@ -106,19 +100,13 @@
       "level": "WARN",
       "where": "RUNG.decimals-percents.G4 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Add_tenths_and_hundredths as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G4 Step post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Equivalent_fractions_and_decimals_hundredths as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.decimals-percents.G4 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Add_tenths_and_hundredths as the lesson has it"
      },
      {
       "level": "WARN",
@@ -136,19 +124,13 @@
       "level": "WARN",
       "where": "RUNG.decimals-percents.G4 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G4_Add_tenths_and_hundredths as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.decimals-percents.G4 Step postb 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Equivalent_fractions_and_decimals_hundredths as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.decimals-percents.G4 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+      "msg": "no number to change: You Do 4 of G4_Add_tenths_and_hundredths as the lesson has it"
      }
     ]
    },
@@ -245,6 +227,97 @@
        "id": "RUNG_decimals-percents_G4-rung-pre-3",
        "n": 3,
        "ccss": [
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
+       "prompt": "Which decimal is 6/100? Circle.",
+       "form_prompt": "Which decimal is 6/100? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 0.6",
+        "b) 0.06",
+        "c) 6.0",
+        "d) 0.17"
+       ],
+       "answer": "b) 0.06",
+       "accept": [
+        "b) 0.06",
+        "b",
+        "0.06"
+       ],
+       "paper_answer": "b) 0.06",
+       "answer_full": "b) 0.06",
+       "points": 1,
+       "help": "Say: \"Which decimal is 6/100? Circle.\" Read the choices: \"a) 0.6\", \"b) 0.06\", \"c) 6.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which decimal is 6/100? Circle.\" Read the choices: \"a) 0.6\", \"b) 0.06\", \"c) 6.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 0.6 b) 0.06 c) 6.0 d) 0.17",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6",
+        "0.7": "0.6",
+        "0.07": "0.06"
+       },
+       "skill": 2,
+       "step": "g4-equivalent-fractions-and-decimals-hundredths"
+      },
+      {
+       "id": "RUNG_decimals-percents_G4-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
+       "prompt": "Write the fraction and the decimal.",
+       "form_prompt": "Write the fraction and the decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "63/100 = 0.63",
+       "accept": [
+        "63/100 = 0.63"
+       ],
+       "paper_answer": "63/100 = 0.63",
+       "answer_full": "63/100 = 0.63",
+       "points": 1,
+       "help": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank / = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank / = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "HG"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-equivalent-fractions-and-decimals-hundredths"
+      },
+      {
+       "id": "RUNG_decimals-percents_G4-rung-pre-5",
+       "n": 5,
+       "ccss": [
         "4.NF.C.5"
        ],
        "review": false,
@@ -267,7 +340,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-pre-5.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
@@ -281,12 +354,12 @@
         "7": "5",
         "70": "50"
        },
-       "skill": 2,
+       "skill": 3,
        "step": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
       },
       {
-       "id": "RUNG_decimals-percents_G4-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_decimals-percents_G4-rung-pre-6",
+       "n": 6,
        "ccss": [
         "4.NF.C.5"
        ],
@@ -310,7 +383,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-pre-4.png",
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-pre-6.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
@@ -321,89 +394,8 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 3,
        "step": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
-      },
-      {
-       "id": "RUNG_decimals-percents_G4-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "4.NF.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.C.6",
-       "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2/4; 0.5 and 0.75",
-       "answer_full": "2/4; 0.5 and 0.75",
-       "points": 1,
-       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G4_Equivalent_fractions_and_decimals",
-        "title": "Equivalent fractions and decimals",
-        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "fline"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g4-equivalent-fractions-and-decimals"
-      },
-      {
-       "id": "RUNG_decimals-percents_G4-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "4.NF.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.C.6",
-       "prompt": "Write 1/4 and 3/5 as decimals.",
-       "form_prompt": "Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0.25; 0.6",
-       "accept": [
-        "0.25; 0.6",
-        "0.25, 0.6"
-       ],
-       "paper_answer": "0.25 and 0.6",
-       "answer_full": "0.25 and 0.6",
-       "points": 1,
-       "help": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1/4 = ___ 3/5 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-pre-6.png",
-       "source_lesson": {
-        "id": "G4_Equivalent_fractions_and_decimals",
-        "title": "Equivalent fractions and decimals",
-        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g4-equivalent-fractions-and-decimals"
       }
      ]
     },
@@ -498,6 +490,97 @@
        "id": "RUNG_decimals-percents_G4-rung-post-3",
        "n": 3,
        "ccss": [
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
+       "prompt": "Which decimal is 5/100? Circle.",
+       "form_prompt": "Which decimal is 5/100? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 0.5",
+        "b) 0.05",
+        "c) 5.0",
+        "d) 0.17"
+       ],
+       "answer": "b) 0.05",
+       "accept": [
+        "b) 0.05",
+        "b",
+        "0.05"
+       ],
+       "paper_answer": "b) 0.05",
+       "answer_full": "b) 0.05",
+       "points": 1,
+       "help": "Say: \"Which decimal is 5/100? Circle.\" Read the choices: \"a) 0.5\", \"b) 0.05\", \"c) 5.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which decimal is 5/100? Circle.\" Read the choices: \"a) 0.5\", \"b) 0.05\", \"c) 5.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 0.5 b) 0.05 c) 5.0 d) 0.17",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-post-3.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5",
+        "0.7": "0.5",
+        "0.07": "0.05"
+       },
+       "skill": 2,
+       "step": "g4-equivalent-fractions-and-decimals-hundredths"
+      },
+      {
+       "id": "RUNG_decimals-percents_G4-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
+       "prompt": "Write the fraction and the decimal.",
+       "form_prompt": "Write the fraction and the decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5/100 = 0.05",
+       "accept": [
+        "5/100 = 0.05"
+       ],
+       "paper_answer": "5/100 = 0.05",
+       "answer_full": "5/100 = 0.05",
+       "points": 1,
+       "help": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank / = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank / = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-post-4.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "HG"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-equivalent-fractions-and-decimals-hundredths"
+      },
+      {
+       "id": "RUNG_decimals-percents_G4-rung-post-5",
+       "n": 5,
+       "ccss": [
         "4.NF.C.5"
        ],
        "review": false,
@@ -520,7 +603,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-post-5.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
@@ -534,12 +617,12 @@
         "7": "6",
         "70": "60"
        },
-       "skill": 2,
+       "skill": 3,
        "step": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
       },
       {
-       "id": "RUNG_decimals-percents_G4-rung-post-4",
-       "n": 4,
+       "id": "RUNG_decimals-percents_G4-rung-post-6",
+       "n": 6,
        "ccss": [
         "4.NF.C.5"
        ],
@@ -563,7 +646,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-post-4.png",
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-post-6.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
@@ -574,88 +657,8 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 3,
        "step": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
-      },
-      {
-       "id": "RUNG_decimals-percents_G4-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "4.NF.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.C.6",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4/10 = 0.4",
-       "accept": [
-        "4/10 = 0.4"
-       ],
-       "paper_answer": "4/10 = 0.4",
-       "answer_full": "4/10 = 0.4",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"2/5 = blank /10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"2/5 = blank /10 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2/5 = ___ /10 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-post-5.png",
-       "source_lesson": {
-        "id": "G4_Equivalent_fractions_and_decimals",
-        "title": "Equivalent fractions and decimals",
-        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g4-equivalent-fractions-and-decimals"
-      },
-      {
-       "id": "RUNG_decimals-percents_G4-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "4.NF.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.C.6",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "80/100 = 0.8",
-       "accept": [
-        "80/100 = 0.8"
-       ],
-       "paper_answer": "80/100 = 0.8",
-       "answer_full": "80/100 = 0.8",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"4/5 = blank /100 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"4/5 = blank /100 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4/5 = ___ /100 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-post-6.png",
-       "source_lesson": {
-        "id": "G4_Equivalent_fractions_and_decimals",
-        "title": "Equivalent fractions and decimals",
-        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g4-equivalent-fractions-and-decimals"
       }
      ]
     },
@@ -751,6 +754,97 @@
        "id": "RUNG_decimals-percents_G4-rung-postb-3",
        "n": 3,
        "ccss": [
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
+       "prompt": "Which decimal is 9/100? Circle.",
+       "form_prompt": "Which decimal is 9/100? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 0.9",
+        "b) 0.09",
+        "c) 9.0",
+        "d) 0.17"
+       ],
+       "answer": "b) 0.09",
+       "accept": [
+        "b) 0.09",
+        "b",
+        "0.09"
+       ],
+       "paper_answer": "b) 0.09",
+       "answer_full": "b) 0.09",
+       "points": 1,
+       "help": "Say: \"Which decimal is 9/100? Circle.\" Read the choices: \"a) 0.9\", \"b) 0.09\", \"c) 9.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which decimal is 9/100? Circle.\" Read the choices: \"a) 0.9\", \"b) 0.09\", \"c) 9.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 0.9 b) 0.09 c) 9.0 d) 0.17",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9",
+        "0.7": "0.9",
+        "0.07": "0.09"
+       },
+       "skill": 2,
+       "step": "g4-equivalent-fractions-and-decimals-hundredths"
+      },
+      {
+       "id": "RUNG_decimals-percents_G4-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
+       "prompt": "Write 2 55/100 as a decimal.",
+       "form_prompt": "Write 2 55/100 as a decimal. 2 55/100 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2.55",
+       "accept": [
+        "2.55"
+       ],
+       "paper_answer": "2.55",
+       "answer_full": "2.55",
+       "points": 1,
+       "help": "Say: \"Write 2 55/100 as a decimal.\" Read the answer line: \"2 55/100 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 2 55/100 as a decimal.\" Read the answer line: \"2 55/100 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 55/100 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-equivalent-fractions-and-decimals-hundredths"
+      },
+      {
+       "id": "RUNG_decimals-percents_G4-rung-postb-5",
+       "n": 5,
+       "ccss": [
         "4.NF.C.5"
        ],
        "review": false,
@@ -773,7 +867,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-postb-3.png",
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-postb-5.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
@@ -787,12 +881,12 @@
         "7": "8",
         "70": "80"
        },
-       "skill": 2,
+       "skill": 3,
        "step": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
       },
       {
-       "id": "RUNG_decimals-percents_G4-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_decimals-percents_G4-rung-postb-6",
+       "n": 6,
        "ccss": [
         "4.NF.C.5"
        ],
@@ -816,7 +910,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-postb-4.png",
+       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-postb-6.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
@@ -827,88 +921,8 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 3,
        "step": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
-      },
-      {
-       "id": "RUNG_decimals-percents_G4-rung-postb-5",
-       "n": 5,
-       "ccss": [
-        "4.NF.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.C.6",
-       "prompt": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark.",
-       "form_prompt": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "1/5 = 0.2",
-       "accept": [
-        "1/5 = 0.2"
-       ],
-       "paper_answer": "1/5 = 0.2",
-       "answer_full": "1/5 = 0.2",
-       "points": 1,
-       "help": "Say: \"The line has 5 equal intervals. Write the fraction and the decimal for the first mark.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The line has 5 equal intervals. Write the fraction and the decimal for the first mark.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-postb-5.png",
-       "source_lesson": {
-        "id": "G4_Equivalent_fractions_and_decimals",
-        "title": "Equivalent fractions and decimals",
-        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "L5"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g4-equivalent-fractions-and-decimals"
-      },
-      {
-       "id": "RUNG_decimals-percents_G4-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "4.NF.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.C.6",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 9/20 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "45/100 = 0.45",
-       "accept": [
-        "45/100 = 0.45"
-       ],
-       "paper_answer": "45/100 = 0.45",
-       "answer_full": "45/100 = 0.45",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"9/20 = blank /100 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"9/20 = blank /100 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "9/20 = ___ /100 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/rung-decimals-percents-g4/img/RUNG_decimals-percents_G4-rung-postb-6.png",
-       "source_lesson": {
-        "id": "G4_Equivalent_fractions_and_decimals",
-        "title": "Equivalent fractions and decimals",
-        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g4-equivalent-fractions-and-decimals"
       }
      ]
     }
@@ -929,42 +943,37 @@
    "step": "g4-decimals-up-to-2-decimal-places",
    "title": "Decimals up to 2 decimal places",
    "ccss": "4.NF.C.6",
-   "role": "core step",
+   "role": "key skill",
    "lessons": [
     "G4_Decimals_up_to_2_decimal_places"
    ]
   },
   {
    "skill": 2,
-   "step": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
-   "title": "Add tenths and hundredths (rename tenths as hundredths)",
-   "ccss": "4.NF.C.5",
-   "role": "core step",
+   "step": "g4-equivalent-fractions-and-decimals-hundredths",
+   "title": "Equivalent fractions and decimals (hundredths)",
+   "ccss": "4.NF.C.6",
+   "role": "key skill",
    "lessons": [
-    "G4_Add_tenths_and_hundredths"
+    "G4_Equivalent_fractions_and_decimals_hundredths"
    ]
   },
   {
    "skill": 3,
-   "step": "g4-equivalent-fractions-and-decimals",
-   "title": "Equivalent fractions and decimals",
-   "ccss": "4.NF.C.6",
-   "role": "prerequisite",
+   "step": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
+   "title": "Add tenths and hundredths (rename tenths as hundredths)",
+   "ccss": "4.NF.C.5",
+   "role": "key skill",
    "lessons": [
-    "G4_Equivalent_fractions_and_decimals"
+    "G4_Add_tenths_and_hundredths"
    ]
   }
  ],
  "not_used": [
   {
-   "step": "g4-thousandths-as-decimals",
-   "role": "prerequisite",
-   "why": "G4_Thousandths_as_decimals: no problem makes a parallel item"
-  },
-  {
-   "step": "g4-thousandths-on-a-place-value-chart",
-   "role": "prerequisite",
-   "why": "G4_Thousandths_on_a_place_value_chart: no problem makes a parallel item"
+   "step": "g4-order-and-compare-decimals-same-number-of-decimal-places",
+   "role": "key skill",
+   "why": "only one problem makes an item"
   }
  ],
  "dropped": {}

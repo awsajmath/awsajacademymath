@@ -29,16 +29,6 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "K_Count_objects",
-     "title": "Count objects",
-     "week": "W00",
-     "codes": [
-      "K.CC.B.4",
-      "K.CC.B.5"
-     ],
-     "tested": true
-    },
-    {
      "id": "K_Count_objects_from_a_larger_group",
      "title": "Count objects from a larger group",
      "week": "W00",
@@ -48,285 +38,154 @@
      "tested": true
     },
     {
-     "id": "K_Represent_objects",
-     "title": "Represent objects",
+     "id": "K_Compare_numbers",
+     "title": "Compare numbers",
      "week": "W00",
      "codes": [
-      "K.CC.A.3",
+      "K.CC.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_1_more_and_1_less",
+     "title": "1 more and 1 less",
+     "week": "W00",
+     "codes": [
       "K.CC.B.4"
      ],
      "tested": true
     },
     {
-     "id": "K_Count_backwards_within_10",
-     "title": "Count backwards within 10",
+     "id": "K_Count_from_50_to_100",
+     "title": "Count from 50 to 100",
      "week": "W00",
-     "codes": [],
+     "codes": [
+      "K.CC.A.1",
+      "1.NBT.A.1"
+     ],
      "tested": true
     },
     {
-     "id": "K_Less_than_greater_than_equal_to",
-     "title": "Less than, greater than, equal to",
+     "id": "K_Understand_17_18_and_19",
+     "title": "Understand 17, 18 and 19",
      "week": "W00",
-     "codes": [],
+     "codes": [
+      "K.NBT.A.1"
+     ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 42,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step pre 1",
+      "where": "RUNG.counting-place-value.K Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Count_objects as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Compare_numbers as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step pre 2",
+      "where": "RUNG.counting-place-value.K Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of K_Count_objects as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_1_more_and_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Represent_objects as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step pre 7",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step pre 7",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Count_backwards_within_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step pre 8",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step pre 8",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
+      "msg": "no number to change: You Do 1 of K_1_more_and_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Count_backwards_within_10 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Count_from_50_to_100 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step pre 9",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step pre 9",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step pre 10",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step pre 10",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_17_18_and_19 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step pre 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Less_than_greater_than_equal_to as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Understand_17_18_and_19 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step post 1",
+      "where": "RUNG.counting-place-value.K Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Count_objects as the lesson has it"
+      "msg": "no number to change: You Do 8 of K_Compare_numbers as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step post 2",
+      "where": "RUNG.counting-place-value.K Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of K_Count_objects as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_1_more_and_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Represent_objects as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step post 7",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step post 7",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step post 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Count_backwards_within_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step post 8",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step post 8",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
+      "msg": "no number to change: You Do 5 of K_1_more_and_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Count_backwards_within_10 as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Count_from_50_to_100 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step post 9",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step post 9",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step post 10",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step post 10",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Understand_17_18_and_19 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step post 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Less_than_greater_than_equal_to as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Understand_17_18_and_19 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step postb 1",
+      "where": "RUNG.counting-place-value.K Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Count_objects as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Compare_numbers as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step postb 2",
+      "where": "RUNG.counting-place-value.K Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of K_Count_objects as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_1_more_and_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of K_Represent_objects as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step postb 7",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step postb 7",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step postb 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Count_backwards_within_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step postb 8",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step postb 8",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
+      "msg": "no number to change: You Do 6 of K_1_more_and_1_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step postb 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of K_Count_backwards_within_10 as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Count_from_50_to_100 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step postb 9",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step postb 9",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step postb 10",
-      "rule": "ccss",
-      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.K Step postb 10",
-      "rule": "ccss",
-      "msg": "K.CC.A.2: the lesson has no code; the unit's code"
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Understand_17_18_and_19 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.K Step postb 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of K_Less_than_greater_than_equal_to as the lesson has it"
+      "msg": "no number to change: You Do 6 of K_Understand_17_18_and_19 as the lesson has it"
      }
     ]
    },
@@ -335,99 +194,12 @@
      "name": "Before",
      "paper": "rung-counting-place-value-k/rung-pre.pdf",
      "key": "rung-counting-place-value-k/rung-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 10,
      "items": [
       {
        "id": "RUNG_counting-place-value_K-rung-pre-1",
        "n": 1,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.4 · K.CC.B.5",
-       "prompt": "Count the counters. Write the number.",
-       "form_prompt": "Count the counters. Write the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "accept": [
-        "10"
-       ],
-       "paper_answer": "10",
-       "answer_full": "10",
-       "points": 1,
-       "help": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-1.png",
-       "source_lesson": {
-        "id": "K_Count_objects",
-        "title": "Count objects",
-        "url": "/lessons/k-count-objects/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "tf1"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "k-count-objects"
-      },
-      {
-       "id": "RUNG_counting-place-value_K-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.4 · K.CC.B.5",
-       "prompt": "Circle the group with 7.",
-       "form_prompt": "Circle the group with 7.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C"
-       ],
-       "answer": "B",
-       "accept": [
-        "B",
-        "b"
-       ],
-       "paper_answer": "B",
-       "answer_full": "B",
-       "points": 1,
-       "help": "Say: \"Circle the group with 7.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the group with 7.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "A B C",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-2.png",
-       "source_lesson": {
-        "id": "K_Count_objects",
-        "title": "Count objects",
-        "url": "/lessons/k-count-objects/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "labeled"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "k-count-objects"
-      },
-      {
-       "id": "RUNG_counting-place-value_K-rung-pre-3",
-       "n": 3,
        "ccss": [
         "K.CC.B.5"
        ],
@@ -451,7 +223,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -464,12 +236,12 @@
        "numbers_changed": {
         "5": "4"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-count-objects-from-a-larger-group"
       },
       {
-       "id": "RUNG_counting-place-value_K-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_counting-place-value_K-rung-pre-2",
+       "n": 2,
        "ccss": [
         "K.CC.B.5"
        ],
@@ -493,7 +265,7 @@
        "answer_line": "___ are not circled.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -508,260 +280,346 @@
         "9": "8",
         "5": "6"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-count-objects-from-a-larger-group"
+      },
+      {
+       "id": "RUNG_counting-place-value_K-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 is less than 4",
+       "answer_full": "2 is less than 4.",
+       "points": 1,
+       "help": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "2 is greater than less than 4.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-3.png",
+       "source_lesson": {
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "towers"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "5": "4"
+       },
+       "skill": 2,
+       "step": "k-compare-numbers"
+      },
+      {
+       "id": "RUNG_counting-place-value_K-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
+       "prompt": "8 is greater than my number. Circle the numbers it could be.",
+       "form_prompt": "8 is greater than my number. Circle the numbers it could be.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "9",
+        "7",
+        "8",
+        "2"
+       ],
+       "answer": "7 and 2",
+       "accept": [
+        "7 and 2"
+       ],
+       "paper_answer": "7 and 2",
+       "answer_full": "7 and 2",
+       "points": 1,
+       "help": "Say: \"8 is greater than my number. Circle the numbers it could be.\" Read the choices: \"9\", \"7\", \"8\", \"2\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"8 is greater than my number. Circle the numbers it could be.\" Read the choices: \"9\", \"7\", \"8\", \"2\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "9 7 8 2",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-4.png",
+       "source_lesson": {
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "k-compare-numbers"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-pre-5",
        "n": 5,
        "ccss": [
-        "K.CC.A.3",
         "K.CC.B.4"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.3 · K.CC.B.4",
-       "prompt": "How many counters? Write the number.",
-       "form_prompt": "How many counters? Write the number.",
-       "form": "as on paper",
-       "kind": "number",
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Use the track. Fill in the boxes.",
+       "form_prompt": "Use the track. Fill in the boxes. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "7",
+       "answer": "18; 19",
        "accept": [
-        "7"
+        "18; 19",
+        "18, 19"
        ],
-       "paper_answer": "7",
-       "answer_full": "7",
+       "paper_answer": "18 and 19",
+       "answer_full": "18 and 19",
        "points": 1,
-       "help": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-5.png",
        "source_lesson": {
-        "id": "K_Represent_objects",
-        "title": "Represent objects",
-        "url": "/lessons/k-represent-objects/",
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "TF_"
+        "problem": "Exit ticket 1",
+        "helper": "T"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "7"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 3,
-       "step": "k-represent-objects"
+       "step": "k-1-more-and-1-less"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-pre-6",
        "n": 6,
        "ccss": [
-        "K.CC.A.3",
         "K.CC.B.4"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.3 · K.CC.B.4",
-       "prompt": "There are 7 cars. Draw 7 counters.",
-       "form_prompt": "There are 7 cars. Draw 7 counters.",
+       "ccss_label": "K.CC.B.4",
+       "prompt": "13 children sit down. 1 more child sits down. How many children now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many children now? 1 more than 13 is ___ .",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "7 counters: 5 on top, 2 below",
+       "answer": "14",
        "accept": [
-        "7 counters: 5 on top, 2 below"
+        "14"
        ],
-       "paper_answer": "7 counters: 5 on top, 2 below",
-       "answer_full": "7 counters: 5 on top, 2 below",
+       "paper_answer": "1 more than 13 is 14",
+       "answer_full": "1 more than 13 is 14.",
        "points": 1,
-       "help": "Say: \"There are 7 cars. Draw 7 counters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"There are 7 cars. Draw 7 counters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1 more than 13 is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-6.png",
        "source_lesson": {
-        "id": "K_Represent_objects",
-        "title": "Represent objects",
-        "url": "/lessons/k-represent-objects/",
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "set_and_frame"
+        "problem": "You Do 1",
+        "helper": "objs"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "k-represent-objects"
+       "step": "k-1-more-and-1-less"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-pre-7",
        "n": 7,
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.CC.A.1"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "Count back from 5. Write the numbers.",
-       "form_prompt": "Count back from 5. Write the numbers.",
-       "form": "as on paper",
-       "kind": "text",
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4, 3, 2, 1, 0",
+       "answer": "1",
        "accept": [
-        "4, 3, 2, 1, 0"
+        "1"
        ],
-       "paper_answer": "4, 3, 2, 1, 0",
-       "answer_full": "4, 3, 2, 1, 0",
+       "paper_answer": "61, 62, 63, 65",
+       "answer_full": "61, 62, 63, 65",
        "points": 1,
-       "help": "Say: \"Count back from 5. Write the numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count back from 5. Write the numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-7.png",
        "source_lesson": {
-        "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
-        "url": "/lessons/k-count-backwards-within-10/",
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "TRK"
+        "problem": "You Do 4",
+        "helper": "trk"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "80": "60",
+        "84": "64",
+        "86": "66",
+        "82": "62",
+        "83": "63",
+        "81": "61",
+        "85": "65"
+       },
        "skill": 4,
-       "step": "k-count-backwards-within-10"
+       "step": "k-count-from-50-to-100"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-pre-8",
        "n": 8,
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.CC.A.1"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "Write the missing numbers.",
-       "form_prompt": "Write the missing numbers.",
-       "form": "as on paper",
-       "kind": "text",
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3, 1",
+       "answer": "1",
        "accept": [
-        "3, 1"
+        "1"
        ],
-       "paper_answer": "3, 1",
-       "answer_full": "3, 1",
+       "paper_answer": "59, 60, 61, 62, 63",
+       "answer_full": "59, 60, 61, 62, 63",
        "points": 1,
-       "help": "Say: \"Write the missing numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the missing numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-8.png",
        "source_lesson": {
-        "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
-        "url": "/lessons/k-count-backwards-within-10/",
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "TRK"
+        "problem": "Exit ticket 1",
+        "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "k-count-backwards-within-10"
+       "step": "k-count-from-50-to-100"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-pre-9",
        "n": 9,
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "Tiny says: “5 > 3.” Circle True or False.",
-       "form_prompt": "Tiny says: “5 > 3.” Circle True or False.",
-       "form": "as on paper",
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 19 is (a) ___ ten and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "True",
+       "answer": "1; 9",
        "accept": [
-        "True",
-        "true"
+        "1; 9",
+        "1, 9"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. 5 is greater than 3.",
+       "paper_answer": "9",
+       "answer_full": "1; 9",
        "points": 1,
-       "help": "Say: \"Tiny says: “5 > 3.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Tiny says: “5 > 3.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"19 is blank ten and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"19 is blank ten and blank ones.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "19 is ___ ten and ___ ones.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-9.png",
        "source_lesson": {
-        "id": "K_Less_than_greater_than_equal_to",
-        "title": "Less than, greater than, equal to",
-        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
         "week": "W00",
-        "problem": "You Do 7",
-        "helper": "towers_sym"
+        "problem": "Exit ticket 1",
+        "helper": "teen_v"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "7": "5"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 5,
-       "step": "k-less-than-greater-than-equal-to"
+       "step": "k-understand-17-18-and-19"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-pre-10",
        "n": 10,
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "Count. Write <, > or =.",
-       "form_prompt": "Count. Write <, > or =. 5 ___ 3",
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": ">",
+       "answer": "18",
        "accept": [
-        ">"
+        "18"
        ],
-       "paper_answer": "5 > 3",
-       "answer_full": "5 > 3",
+       "paper_answer": "18",
+       "answer_full": "18",
        "points": 1,
-       "help": "Say: \"Count. Write <, > or =.\" Point to the picture. Read the answer line: \"5 blank 3\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count. Write <, > or =.\" Point to the picture. Read the answer line: \"5 blank 3\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "5 ___ 3",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-10.png",
        "source_lesson": {
-        "id": "K_Less_than_greater_than_equal_to",
-        "title": "Less than, greater than, equal to",
-        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "towers_sym"
+        "problem": "Exit ticket 2",
+        "helper": "frames"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
-       "step": "k-less-than-greater-than-equal-to"
+       "step": "k-understand-17-18-and-19"
       }
      ]
     },
@@ -769,99 +627,12 @@
      "name": "After · Form A",
      "paper": "rung-counting-place-value-k/rung-post.pdf",
      "key": "rung-counting-place-value-k/rung-post-key.pdf",
-     "pages": 4,
+     "pages": 5,
      "minutes": 10,
      "items": [
       {
        "id": "RUNG_counting-place-value_K-rung-post-1",
        "n": 1,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.4 · K.CC.B.5",
-       "prompt": "Count the counters. Write the number.",
-       "form_prompt": "Count the counters. Write the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "accept": [
-        "10"
-       ],
-       "paper_answer": "10",
-       "answer_full": "10",
-       "points": 1,
-       "help": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-1.png",
-       "source_lesson": {
-        "id": "K_Count_objects",
-        "title": "Count objects",
-        "url": "/lessons/k-count-objects/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "tf1"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "k-count-objects"
-      },
-      {
-       "id": "RUNG_counting-place-value_K-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.4 · K.CC.B.5",
-       "prompt": "Circle the group with 7.",
-       "form_prompt": "Circle the group with 7.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C"
-       ],
-       "answer": "B",
-       "accept": [
-        "B",
-        "b"
-       ],
-       "paper_answer": "B",
-       "answer_full": "B",
-       "points": 1,
-       "help": "Say: \"Circle the group with 7.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the group with 7.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "A B C",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-2.png",
-       "source_lesson": {
-        "id": "K_Count_objects",
-        "title": "Count objects",
-        "url": "/lessons/k-count-objects/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "labeled"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "k-count-objects"
-      },
-      {
-       "id": "RUNG_counting-place-value_K-rung-post-3",
-       "n": 3,
        "ccss": [
         "K.CC.B.5"
        ],
@@ -885,7 +656,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -898,12 +669,12 @@
        "numbers_changed": {
         "5": "3"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-count-objects-from-a-larger-group"
       },
       {
-       "id": "RUNG_counting-place-value_K-rung-post-4",
-       "n": 4,
+       "id": "RUNG_counting-place-value_K-rung-post-2",
+       "n": 2,
        "ccss": [
         "K.CC.B.5"
        ],
@@ -927,7 +698,7 @@
        "answer_line": "___ are not circled.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -941,63 +712,19 @@
         "4": "3",
         "9": "8"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-count-objects-from-a-larger-group"
       },
       {
-       "id": "RUNG_counting-place-value_K-rung-post-5",
-       "n": 5,
+       "id": "RUNG_counting-place-value_K-rung-post-3",
+       "n": 3,
        "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.4"
+        "K.CC.C.7"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.3 · K.CC.B.4",
-       "prompt": "How many counters? Write the number.",
-       "form_prompt": "How many counters? Write the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3",
-       "points": 1,
-       "help": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-5.png",
-       "source_lesson": {
-        "id": "K_Represent_objects",
-        "title": "Represent objects",
-        "url": "/lessons/k-represent-objects/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "TF_"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3"
-       },
-       "skill": 3,
-       "step": "k-represent-objects"
-      },
-      {
-       "id": "RUNG_counting-place-value_K-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.4"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.3 · K.CC.B.4",
-       "prompt": "Circle the ten frame that shows 6.",
-       "form_prompt": "Circle the ten frame that shows 6. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "K.CC.C.7",
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1005,197 +732,319 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A",
-       "answer_full": "A",
+       "paper_answer": "3 is less than 4",
+       "answer_full": "3 is less than 4.",
        "points": 1,
-       "help": "Say: \"Circle the ten frame that shows 6.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the ten frame that shows 6.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "3 is greater than less than 4.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-3.png",
        "source_lesson": {
-        "id": "K_Represent_objects",
-        "title": "Represent objects",
-        "url": "/lessons/k-represent-objects/",
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "lettered"
+        "problem": "You Do 4",
+        "helper": "towers"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4"
+       },
+       "skill": 2,
+       "step": "k-compare-numbers"
+      },
+      {
+       "id": "RUNG_counting-place-value_K-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.C.7",
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7 is equal to seven",
+       "answer_full": "7 is equal to seven.",
+       "points": 1,
+       "help": "Say: \"Circle the words that fit.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the words that fit.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "7 is equal to greater than seven.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-4.png",
+       "source_lesson": {
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "week": "W00",
+        "problem": "You Do 8",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "k-compare-numbers"
+      },
+      {
+       "id": "RUNG_counting-place-value_K-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "There are 15 cars. 1 car goes. How many cars are left?",
+       "form_prompt": "There are 15 cars. 1 car goes. How many cars are left? 1 less than 15 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "1 less than 15 is 14",
+       "answer_full": "1 less than 15 is 14.",
+       "points": 1,
+       "help": "Say: \"There are 15 cars. 1 car goes. How many cars are left?\" Point to the picture. Read the answer line: \"1 less than 15 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"There are 15 cars. 1 car goes. How many cars are left?\" Point to the picture. Read the answer line: \"1 less than 15 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less than 15 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-5.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "objs"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "k-represent-objects"
+       "step": "k-1-more-and-1-less"
+      },
+      {
+       "id": "RUNG_counting-place-value_K-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Color 1 more than 14 on the track.",
+       "form_prompt": "Color 1 more than 14 on the track. 1 more than 14 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "Color 15",
+       "answer_full": "Color 15. 1 more than 14 is 15.",
+       "points": 1,
+       "help": "Say: \"Color 1 more than 14 on the track.\" Point to the picture. Read the answer line: \"1 more than 14 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 1 more than 14 on the track.\" Point to the picture. Read the answer line: \"1 more than 14 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 14 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-6.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-1-more-and-1-less"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-post-7",
        "n": 7,
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.CC.A.1"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "What comes before 4?",
-       "form_prompt": "What comes before 4? Before 4 is ___ .",
-       "form": "as on paper",
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "71, 72, 73, 75",
+       "answer_full": "71, 72, 73, 75",
        "points": 1,
-       "help": "Say: \"What comes before 4?\" Point to the picture. Read the answer line: \"Before 4 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"What comes before 4?\" Point to the picture. Read the answer line: \"Before 4 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "Before 4 is ___ .",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-7.png",
        "source_lesson": {
-        "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
-        "url": "/lessons/k-count-backwards-within-10/",
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "TRK"
+        "problem": "You Do 4",
+        "helper": "trk"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "80": "70",
+        "84": "74",
+        "86": "76",
+        "82": "72",
+        "83": "73",
+        "81": "71",
+        "85": "75"
+       },
        "skill": 4,
-       "step": "k-count-backwards-within-10"
+       "step": "k-count-from-50-to-100"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-post-8",
        "n": 8,
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.CC.A.1"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "Count the cubes. Write the numbers.",
-       "form_prompt": "Count the cubes. Write the numbers. 4, 3, (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Noor says: “After 79 comes 90.” Circle True or False.",
+       "form_prompt": "Noor says: “After 79 comes 90.” Circle True or False. True False After 79 comes ___ .",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 1",
+       "answer": "80",
        "accept": [
-        "2; 1",
-        "2, 1"
+        "80"
        ],
-       "paper_answer": "2, 1",
-       "answer_full": "2, 1",
+       "paper_answer": "False",
+       "answer_full": "False. After 79 comes 80.",
        "points": 1,
-       "help": "Say: \"Count the cubes. Write the numbers.\" Point to the picture. Read the answer line: \"4, 3, blank , blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cubes. Write the numbers.\" Point to the picture. Read the answer line: \"4, 3, blank , blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Noor says: “After 79 comes 90.” Circle True or False.\" Point to the picture. Read the answer line: \"True False After 79 comes blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Noor says: “After 79 comes 90.” Circle True or False.\" Point to the picture. Read the answer line: \"True False After 79 comes blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "4, 3, ___ , ___",
+       "answer_line": "True False After 79 comes ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-8.png",
        "source_lesson": {
-        "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
-        "url": "/lessons/k-count-backwards-within-10/",
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "TOW"
+        "problem": "Exit ticket 2",
+        "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "k-count-backwards-within-10"
+       "step": "k-count-from-50-to-100"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-post-9",
        "n": 9,
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "Tiny says: “6 > 3.” Circle True or False.",
-       "form_prompt": "Tiny says: “6 > 3.” Circle True or False.",
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "True",
+       "answer": "17",
        "accept": [
-        "True",
-        "true"
+        "17"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. 6 is greater than 3.",
+       "paper_answer": "17",
+       "answer_full": "17",
        "points": 1,
-       "help": "Say: \"Tiny says: “6 > 3.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Tiny says: “6 > 3.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-9.png",
        "source_lesson": {
-        "id": "K_Less_than_greater_than_equal_to",
-        "title": "Less than, greater than, equal to",
-        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
         "week": "W00",
-        "problem": "You Do 7",
-        "helper": "towers_sym"
+        "problem": "You Do 4",
+        "helper": "teen_v"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "7": "6"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 5,
-       "step": "k-less-than-greater-than-equal-to"
+       "step": "k-understand-17-18-and-19"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-post-10",
        "n": 10,
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "Count. Write <, > or =.",
-       "form_prompt": "Count. Write <, > or =. 6 ___ 6",
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Count the empty spaces.",
+       "form_prompt": "Count the empty spaces. Empty spaces: ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "=",
+       "answer": "1",
        "accept": [
-        "="
+        "1"
        ],
-       "paper_answer": "6 = 6",
-       "answer_full": "6 = 6",
+       "paper_answer": "1",
+       "answer_full": "1",
        "points": 1,
-       "help": "Say: \"Count. Write <, > or =.\" Point to the picture. Read the answer line: \"6 blank 6\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count. Write <, > or =.\" Point to the picture. Read the answer line: \"6 blank 6\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the empty spaces.\" Point to the picture. Read the answer line: \"Empty spaces: blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the empty spaces.\" Point to the picture. Read the answer line: \"Empty spaces: blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "6 ___ 6",
+       "answer_line": "Empty spaces: ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-10.png",
        "source_lesson": {
-        "id": "K_Less_than_greater_than_equal_to",
-        "title": "Less than, greater than, equal to",
-        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "frames2"
+        "problem": "You Do 5",
+        "helper": "teen_v"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
-       "step": "k-less-than-greater-than-equal-to"
+       "step": "k-understand-17-18-and-19"
       }
      ]
     },
@@ -1203,99 +1052,12 @@
      "name": "After · Form B",
      "paper": "rung-counting-place-value-k/rung-postb.pdf",
      "key": "rung-counting-place-value-k/rung-postb-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 10,
      "items": [
       {
        "id": "RUNG_counting-place-value_K-rung-postb-1",
        "n": 1,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.4 · K.CC.B.5",
-       "prompt": "Count the counters. Write the number.",
-       "form_prompt": "Count the counters. Write the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "accept": [
-        "10"
-       ],
-       "paper_answer": "10",
-       "answer_full": "10",
-       "points": 1,
-       "help": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-1.png",
-       "source_lesson": {
-        "id": "K_Count_objects",
-        "title": "Count objects",
-        "url": "/lessons/k-count-objects/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "tf1"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "k-count-objects"
-      },
-      {
-       "id": "RUNG_counting-place-value_K-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.4 · K.CC.B.5",
-       "prompt": "Circle the group with 7.",
-       "form_prompt": "Circle the group with 7.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C"
-       ],
-       "answer": "B",
-       "accept": [
-        "B",
-        "b"
-       ],
-       "paper_answer": "B",
-       "answer_full": "B",
-       "points": 1,
-       "help": "Say: \"Circle the group with 7.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the group with 7.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "A B C",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-2.png",
-       "source_lesson": {
-        "id": "K_Count_objects",
-        "title": "Count objects",
-        "url": "/lessons/k-count-objects/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "labeled"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "k-count-objects"
-      },
-      {
-       "id": "RUNG_counting-place-value_K-rung-postb-3",
-       "n": 3,
        "ccss": [
         "K.CC.B.5"
        ],
@@ -1319,7 +1081,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -1332,12 +1094,12 @@
        "numbers_changed": {
         "5": "6"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-count-objects-from-a-larger-group"
       },
       {
-       "id": "RUNG_counting-place-value_K-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_counting-place-value_K-rung-postb-2",
+       "n": 2,
        "ccss": [
         "K.CC.B.5"
        ],
@@ -1361,7 +1123,7 @@
        "answer_line": "___ are not circled.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-2.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -1375,260 +1137,346 @@
         "4": "2",
         "9": "7"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-count-objects-from-a-larger-group"
       },
       {
-       "id": "RUNG_counting-place-value_K-rung-postb-5",
-       "n": 5,
+       "id": "RUNG_counting-place-value_K-rung-postb-3",
+       "n": 3,
        "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.4"
+        "K.CC.C.7"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.3 · K.CC.B.4",
-       "prompt": "How many counters? Write the number.",
-       "form_prompt": "How many counters? Write the number.",
-       "form": "as on paper",
+       "ccss_label": "K.CC.C.7",
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "2 is less than 3",
+       "answer_full": "2 is less than 3.",
        "points": 1,
-       "help": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "2 is greater than less than 3.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-3.png",
        "source_lesson": {
-        "id": "K_Represent_objects",
-        "title": "Represent objects",
-        "url": "/lessons/k-represent-objects/",
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "TF_"
+        "problem": "You Do 4",
+        "helper": "towers"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "4"
+        "4": "2",
+        "5": "3"
        },
-       "skill": 3,
-       "step": "k-represent-objects"
+       "skill": 2,
+       "step": "k-compare-numbers"
       },
       {
-       "id": "RUNG_counting-place-value_K-rung-postb-6",
-       "n": 6,
+       "id": "RUNG_counting-place-value_K-rung-postb-4",
+       "n": 4,
        "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.4"
+        "K.CC.C.7"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.3 · K.CC.B.4",
-       "prompt": "Count all the dots. Write the number.",
-       "form_prompt": "Count all the dots. Write the number.",
+       "ccss_label": "K.CC.C.7",
+       "prompt": "8 is greater than my number. Circle the numbers it could be.",
+       "form_prompt": "8 is greater than my number. Circle the numbers it could be.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "9",
+       "kind": "choice",
+       "choices": [
+        "9",
+        "7",
+        "8",
+        "2"
+       ],
+       "answer": "7 and 2",
        "accept": [
-        "9"
+        "7 and 2"
        ],
-       "paper_answer": "9",
-       "answer_full": "9",
+       "paper_answer": "7 and 2",
+       "answer_full": "7 and 2",
        "points": 1,
-       "help": "Say: \"Count all the dots. Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count all the dots. Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"8 is greater than my number. Circle the numbers it could be.\" Read the choices: \"9\", \"7\", \"8\", \"2\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"8 is greater than my number. Circle the numbers it could be.\" Read the choices: \"9\", \"7\", \"8\", \"2\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-6.png",
-       "source_lesson": {
-        "id": "K_Represent_objects",
-        "title": "Represent objects",
-        "url": "/lessons/k-represent-objects/",
-        "week": "W00",
-        "problem": "You Do 6",
-        "helper": "dom"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "k-represent-objects"
-      },
-      {
-       "id": "RUNG_counting-place-value_K-rung-postb-7",
-       "n": 7,
-       "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "What comes before 8?",
-       "form_prompt": "What comes before 8? Before 8 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7",
-       "points": 1,
-       "help": "Say: \"What comes before 8?\" Read the answer line: \"Before 8 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"What comes before 8?\" Read the answer line: \"Before 8 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Before 8 is ___ .",
+       "answer_line": "9 7 8 2",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-4.png",
        "source_lesson": {
-        "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
-        "url": "/lessons/k-count-backwards-within-10/",
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
         "week": "W00",
         "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
+       "skill": 2,
+       "step": "k-compare-numbers"
+      },
+      {
+       "id": "RUNG_counting-place-value_K-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Say it both ways. Fill in the numbers.",
+       "form_prompt": "Say it both ways. Fill in the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12 · 13",
+       "points": 1,
+       "help": "Say: \"Say it both ways. Fill in the numbers.\" Read the answer line: \"13 is 1 more than blank . 12 is 1 less than blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Say it both ways. Fill in the numbers.\" Read the answer line: \"13 is 1 more than blank . 12 is 1 less than blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "13 is 1 more than ___ . 12 is 1 less than ___ .",
+       "scoring": "teacher",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-5.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-1-more-and-1-less"
+      },
+      {
+       "id": "RUNG_counting-place-value_K-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Add 1 more. How many now?",
+       "form_prompt": "Add 1 more. How many now? 1 more than 17 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "1 more than 17 is 18",
+       "answer_full": "1 more than 17 is 18.",
+       "points": 1,
+       "help": "Say: \"Add 1 more. How many now?\" Point to the picture. Read the answer line: \"1 more than 17 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Add 1 more. How many now?\" Point to the picture. Read the answer line: \"1 more than 17 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 17 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-6.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "tfn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-1-more-and-1-less"
+      },
+      {
+       "id": "RUNG_counting-place-value_K-rung-postb-7",
+       "n": 7,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "51, 52, 53, 55",
+       "answer_full": "51, 52, 53, 55",
+       "points": 1,
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-7.png",
+       "source_lesson": {
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "80": "50",
+        "84": "54",
+        "86": "56",
+        "82": "52",
+        "83": "53",
+        "81": "51",
+        "85": "55"
+       },
        "skill": 4,
-       "step": "k-count-backwards-within-10"
+       "step": "k-count-from-50-to-100"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-postb-8",
        "n": 8,
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.CC.A.1"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "Write the missing numbers.",
-       "form_prompt": "Write the missing numbers.",
-       "form": "as on paper",
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Amir counts forwards from 50. Fill the 3 empty boxes.",
+       "form_prompt": "Amir counts forwards from 50. Fill the 3 empty boxes. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7, 5, 4",
+       "answer": "53; 54; 55",
        "accept": [
-        "7, 5, 4"
+        "53; 54; 55",
+        "53, 54, 55"
        ],
-       "paper_answer": "7, 5, 4",
-       "answer_full": "7, 5, 4",
+       "paper_answer": "53, 54, 55",
+       "answer_full": "53, 54, 55",
        "points": 1,
-       "help": "Say: \"Write the missing numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write the missing numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Amir counts forwards from 50. Fill the 3 empty boxes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Amir counts forwards from 50. Fill the 3 empty boxes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-8.png",
        "source_lesson": {
-        "id": "K_Count_backwards_within_10",
-        "title": "Count backwards within 10",
-        "url": "/lessons/k-count-backwards-within-10/",
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
         "week": "W00",
-        "problem": "You Do 6",
-        "helper": "TRK"
+        "problem": "You Do 1",
+        "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "k-count-backwards-within-10"
+       "step": "k-count-from-50-to-100"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-postb-9",
        "n": 9,
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "Tiny says: “5 > 2.” Circle True or False.",
-       "form_prompt": "Tiny says: “5 > 2.” Circle True or False.",
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 18 is 1 ten and ___ ones.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "True",
+       "answer": "8",
        "accept": [
-        "True",
-        "true"
+        "8"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. 5 is greater than 2.",
+       "paper_answer": "8",
+       "answer_full": "8",
        "points": 1,
-       "help": "Say: \"Tiny says: “5 > 2.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Tiny says: “5 > 2.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"18 is 1 ten and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"18 is 1 ten and blank ones.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "18 is 1 ten and ___ ones.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-9.png",
        "source_lesson": {
-        "id": "K_Less_than_greater_than_equal_to",
-        "title": "Less than, greater than, equal to",
-        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
         "week": "W00",
-        "problem": "You Do 7",
-        "helper": "towers_sym"
+        "problem": "You Do 1",
+        "helper": "teen_v"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "7": "5"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 5,
-       "step": "k-less-than-greater-than-equal-to"
+       "step": "k-understand-17-18-and-19"
       },
       {
        "id": "RUNG_counting-place-value_K-rung-postb-10",
        "n": 10,
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.1 · K.CC.A.2",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 0 (a) ___ 3 9 (b) ___ 10 Type the answers in order, with a ; between them.",
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Complete the number sentence.",
+       "form_prompt": "Complete the number sentence. 10 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0 < 3",
+       "answer": "9; 19",
        "accept": [
-        "0 < 3"
+        "9; 19",
+        "9, 19"
        ],
-       "paper_answer": "0 < 3",
-       "answer_full": "0 < 3 · 9 < 10",
+       "paper_answer": "10 + 9 = 19",
+       "answer_full": "10 + 9 = 19",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"0 blank 3 9 blank 10\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"0 blank 3 9 blank 10\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Complete the number sentence.\" Point to the picture. Read the answer line: \"10 + blank = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number sentence.\" Point to the picture. Read the answer line: \"10 + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "0 ___ 3 9 ___ 10",
-       "scoring": "teacher",
-       "picture": false,
+       "answer_line": "10 + ___ = ___",
+       "scoring": "auto",
+       "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-postb-10.png",
        "source_lesson": {
-        "id": "K_Less_than_greater_than_equal_to",
-        "title": "Less than, greater than, equal to",
-        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
         "week": "W00",
         "problem": "You Do 6",
-        "helper": ""
+        "helper": "frames"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
-       "step": "k-less-than-greater-than-equal-to"
+       "step": "k-understand-17-18-and-19"
       }
      ]
     }
@@ -1646,16 +1494,6 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "k-count-objects",
-   "title": "Count objects",
-   "ccss": "K.CC.B.4, K.CC.B.5",
-   "role": "key skill",
-   "lessons": [
-    "K_Count_objects"
-   ]
-  },
-  {
-   "skill": 2,
    "step": "k-count-objects-from-a-larger-group",
    "title": "Count objects from a larger group",
    "ccss": "K.CC.B.5",
@@ -1665,33 +1503,43 @@
    ]
   },
   {
-   "skill": 3,
-   "step": "k-represent-objects",
-   "title": "Represent objects",
-   "ccss": "K.CC.A.3, K.CC.B.4",
+   "skill": 2,
+   "step": "k-compare-numbers",
+   "title": "Compare numbers",
+   "ccss": "K.CC.C.7",
    "role": "key skill",
    "lessons": [
-    "K_Represent_objects"
+    "K_Compare_numbers"
+   ]
+  },
+  {
+   "skill": 3,
+   "step": "k-1-more-and-1-less",
+   "title": "1 more and 1 less",
+   "ccss": "K.CC.B.4",
+   "role": "key skill",
+   "lessons": [
+    "K_1_more_and_1_less"
    ]
   },
   {
    "skill": 4,
-   "step": "k-count-backwards-within-10",
-   "title": "Count backwards within 10",
-   "ccss": "",
+   "step": "k-count-from-50-to-100",
+   "title": "Count from 50 to 100",
+   "ccss": "K.CC.A.1, 1.NBT.A.1",
    "role": "key skill",
    "lessons": [
-    "K_Count_backwards_within_10"
+    "K_Count_from_50_to_100"
    ]
   },
   {
    "skill": 5,
-   "step": "k-less-than-greater-than-equal-to",
-   "title": "Less than, greater than, equal to",
-   "ccss": "",
+   "step": "k-understand-17-18-and-19",
+   "title": "Understand 17, 18 and 19",
+   "ccss": "K.NBT.A.1",
    "role": "key skill",
    "lessons": [
-    "K_Less_than_greater_than_equal_to"
+    "K_Understand_17_18_and_19"
    ]
   }
  ],

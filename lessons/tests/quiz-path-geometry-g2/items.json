@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Geometry pathway · review day",
      "paper": "quiz-path-geometry-g2/w01.pdf",
      "key": "quiz-path-geometry-g2/w01-key.pdf",
@@ -32,19 +34,21 @@
      "key_html": "quiz-path-geometry-g2/w01-key.html",
      "pages": 2,
      "minutes": 9,
-     "merged_weeks": [],
+     "merged_weeks": [
+      2
+     ],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g2-turns-and-angles",
-       "id": "G2_Turns_and_angles",
-       "title": "Turns and angles"
+       "slug": "g2-recognise-and-describe-2d-shapes",
+       "id": "G2_Recognise_and_describe_2D_shapes",
+       "title": "Recognize and describe 2D shapes"
       },
       {
-       "slug": "g2-right-angles",
-       "id": "G2_Right_angles",
-       "title": "Right angles"
+       "slug": "g2-recognise-and-describe-3d-shapes",
+       "id": "G2_Recognise_and_describe_3D_shapes",
+       "title": "Recognize and describe 3D shapes"
       },
       {
        "slug": "g2-draw-polygons",
@@ -54,7 +58,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -67,6 +71,12 @@
         "where": "quiz-path-geometry-g2 W01 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g2 W01 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -94,7 +104,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -103,30 +113,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.G.A.1"
+        "K.G.B.4"
        ],
-       "prompt": "The arrow faces E. It makes a quarter turn clockwise. Circle where it faces now.",
-       "form_prompt": "The arrow faces E. It makes a quarter turn clockwise. Circle where it faces now.",
+       "prompt": "Is this shape a triangle? Circle.",
+       "form_prompt": "Is this shape a triangle? Circle.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "N",
-        "E",
-        "S",
-        "W"
-       ],
-       "answer": "S",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes",
        "accept": [
-        "S",
-        "s"
+        "Yes",
+        "yes"
        ],
-       "paper_answer": "S",
-       "answer_full": "S",
+       "paper_answer": "Yes",
+       "answer_full": "Yes. Straight.",
        "points": 1,
-       "help": "The arrow faces E. It makes a quarter turn clockwise. Circle where it faces now. Is it N, E, S or W?",
-       "read_aloud": "The arrow faces E. It makes a quarter turn clockwise. Circle where it faces now. Is it N, E, S or W?",
+       "help": "Is this shape a triangle? Circle.",
+       "read_aloud": "Is this shape a triangle? Circle.",
        "model_boxes": false,
-       "answer_line": "N E S W",
+       "answer_line": "Yes No A triangle has 3 straight curved sides.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -135,13 +140,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G2_Turns_and_angles",
-        "title": "Turns and angles",
-        "url": "/lessons/g2-turns-and-angles/",
-        "slug": "g2-turns-and-angles",
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "slug": "g2-recognise-and-describe-2d-shapes",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "BIG"
+        "problem": "Exit ticket 2",
+        "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -157,30 +162,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.G.A.1"
+        "K.G.A.2"
        ],
-       "prompt": "The arrow faces N. It makes a three-quarter turn counterclockwise. Circle where it faces now.",
-       "form_prompt": "The arrow faces N. It makes a three-quarter turn counterclockwise. Circle where it faces now.",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "N",
-        "E",
-        "S",
-        "W"
-       ],
-       "answer": "E",
+       "kind": "text",
+       "choices": [],
+       "answer": "rectangle",
        "accept": [
-        "E",
-        "e"
+        "rectangle"
        ],
-       "paper_answer": "E",
-       "answer_full": "E",
+       "paper_answer": "rectangle",
+       "answer_full": "rectangle",
        "points": 1,
-       "help": "The arrow faces N. It makes a three-quarter turn counterclockwise. Circle where it faces now. Is it N, E, S or W?",
-       "read_aloud": "The arrow faces N. It makes a three-quarter turn counterclockwise. Circle where it faces now. Is it N, E, S or W?",
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
        "model_boxes": false,
-       "answer_line": "N E S W",
+       "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -189,16 +188,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Turns_and_angles",
-        "title": "Turns and angles",
-        "url": "/lessons/g2-turns-and-angles/",
-        "slug": "g2-turns-and-angles",
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "slug": "g2-recognise-and-describe-2d-shapes",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "BIG"
+        "problem": "You Do 3",
+        "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -211,25 +210,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.G.A.1"
+        "K.G.A.2"
        ],
-       "prompt": "Is this a right angle?",
-       "form_prompt": "Is this a right angle?",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "No",
+       "answer": "cone",
        "accept": [
-        "No",
-        "no"
+        "cone"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. It is smaller than a right angle.",
+       "paper_answer": "cone",
+       "answer_full": "cone",
        "points": 1,
-       "help": "Is this a right angle?",
-       "read_aloud": "Is this a right angle?",
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -238,13 +236,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "slug": "g2-right-angles",
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "slug": "g2-recognise-and-describe-3d-shapes",
         "week": "Week 1",
-        "problem": "You Do 2",
-        "helper": "BIG"
+        "problem": "Exit ticket 2",
+        "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -260,24 +258,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.G.A.1"
+        "K.G.A.2"
        ],
-       "prompt": "Circle all the right angles.",
-       "form_prompt": "Circle all the right angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "sphere",
        "accept": [
-        "1"
+        "sphere"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "paper_answer": "sphere",
+       "answer_full": "sphere",
        "points": 1,
-       "help": "Circle all the right angles.",
-       "read_aloud": "Circle all the right angles.",
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -286,13 +284,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "slug": "g2-right-angles",
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "slug": "g2-recognise-and-describe-3d-shapes",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "BIG"
+        "problem": "You Do 1",
+        "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -412,11 +410,11 @@
  ],
  "left_out": [
   {
-   "lesson": "g2-recognise-and-describe-2d-shapes",
+   "lesson": "g2-turns-and-angles",
    "why": "no problem that makes a quiz item"
   },
   {
-   "lesson": "g2-recognise-and-describe-3d-shapes",
+   "lesson": "g2-right-angles",
    "why": "no problem that makes a quiz item"
   }
  ]

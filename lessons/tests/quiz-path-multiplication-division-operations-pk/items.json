@@ -25,6 +25,8 @@
     "w01": {
      "name": "Week 1 quiz",
      "week": 1,
+     "unit_week": 1,
+     "block": null,
      "subtitle": "Multiplication and division pathway · review day",
      "paper": "quiz-path-multiplication-division-operations-pk/w01.pdf",
      "key": "quiz-path-multiplication-division-operations-pk/w01-key.pdf",
@@ -54,7 +56,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 10,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -107,18 +109,12 @@
        {
         "level": "WARN",
         "where": "quiz-path-multiplication-division-operations-pk W01 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-pk W01 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -321,20 +317,20 @@
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Compare the plates. Circle yes if it is fair.",
-       "form_prompt": "Compare the plates. Circle yes if it is fair.",
+       "prompt": "Share the 4 cookies. Draw them on the plates.",
+       "form_prompt": "Share the 4 cookies. Draw them on the plates.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "no",
+       "answer": "2 cookies on each plate",
        "accept": [
-        "no"
+        "2 cookies on each plate"
        ],
-       "paper_answer": "no",
-       "answer_full": "no (5 and 1: one plate has more)",
+       "paper_answer": "2 cookies on each plate",
+       "answer_full": "2 cookies on each plate",
        "points": 1,
-       "help": "Compare the plates. Circle yes if it is fair.",
-       "read_aloud": "Compare the plates. Circle yes if it is fair.",
+       "help": "Share the 4 cookies. Draw them on the plates.",
+       "read_aloud": "Share the 4 cookies. Draw them on the plates.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -350,14 +346,12 @@
         "url": "/lessons/pk-explore-sharing/",
         "slug": "pk-explore-sharing",
         "week": "Week 1",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "problem": "You Do 3",
+        "helper": "to_share"
        },
-       "how": "numbers changed",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {
-        "3": "5"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -381,7 +375,7 @@
         "no"
        ],
        "paper_answer": "no",
-       "answer_full": "no (4 and 1: one plate has more)",
+       "answer_full": "no (5 and 1: one plate has more)",
        "points": 1,
        "help": "Compare the plates. Circle yes if it is fair.",
        "read_aloud": "Compare the plates. Circle yes if it is fair.",
@@ -404,9 +398,9 @@
         "helper": "stack"
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
-        "3": "4"
+        "3": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
