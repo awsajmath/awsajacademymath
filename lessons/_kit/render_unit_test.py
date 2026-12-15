@@ -80,6 +80,8 @@ OLD_PILOT_FILES = ('intervention', 'normal', 'priority')        # the 28 Nov pil
 KEY_DGT_CSS = """.dstrip.dgt .dc::after { content: attr(data-d); display: block; text-align: center; color: #c62828; font: 700 calc(var(--dsq) * .62) Andika, sans-serif;
   line-height: calc(var(--dsq) - 0.9mm); }"""
 CSS3 = """
+/* QC 15 Dec: a working grid never runs past its card (wide calc grids in half-width cells) */
+.row > .cell.hasgrid { overflow: hidden; }
 /* audit 05 fixed choice items: option 5 (DESIGN_RULES 2): a blue letter circle, then the bare choice, one per line at the
    bottom of the card; picture letters print as the circles alone, in one row */
 p.chl5 { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6mm; margin: 2.5mm 0 1mm 3mm; flex: none; }
@@ -1529,6 +1531,7 @@ def key_note_row(c, note):
     """the red answer note on a row of its own at the bottom of the card, under everything (QC 15 Dec: never pinned
     over the picture or the answer boxes). c: one whole cell."""
     if not note: return c
+    note = re.sub(r'[.,;]?\s*\bthen:.*$', '', note, flags=re.I | re.S) or note     # QC 15 Dec: lesson follow-up talk is not the answer
     # one short line: stacked fractions as a/b (a stacked fraction made the row twice as tall)
     note = re.sub(r'<span class="sfrac[^"]*"><span class="fn">((?:(?!</span>).)*)</span><span class="fd">((?:(?!</span>).)*)</span></span>',
                   r'\1/\2', note)
