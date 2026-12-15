@@ -907,6 +907,10 @@ const MA_ROW_BTNS = [
 // "coming" for a lesson without one
 // support lessons (Tim 15 Dec): one lesson per lower grade, down to PK, for each lesson (the L8 curriculum map ladders,
 // home/support_chains.json: {slug: [[grade, slug, title], ...]}, nearest grade first)
+// a week's dates, from the Weekly Pacing calendar (PACING.weekDates): "Sep 6 to 10" (Tim 15 Dec: pacing features in the Lessons tab)
+function maWkDate(wk) { const d = (PAC.weekDates || {})[wk]; if (!d || !d.start) return ""; const M = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const a = d.start.split("-").map(Number), z = (d.end || d.start).split("-").map(Number);
+  return M[a[1] - 1] + " " + a[2] + " to " + (z[1] !== a[1] ? M[z[1] - 1] + " " : "") + z[2] + (d.q ? " · " + d.q : ""); }
 let MA_SUP = null;
 function maSup() { if (!MA_SUP) MA_SUP = fetch("home/support_chains.json").then(r => (r.ok ? r.json() : {})).catch(() => ({})); return MA_SUP; }
 const MA_SUP_COL = { PK: ["#F2C8A0", "#1A1614"], K: ["#F6C96A", "#1A1614"], G1: ["#E86A5C", "#FFF7F3"], G2: ["#9AB88B", "#0F1C10"], G3: ["#7A9AC2", "#F3F7FB"], G4: ["#C291B8", "#FBF5FA"] };
@@ -1192,7 +1196,7 @@ function MaGradeLessons({ grade }) {
         kind !== "ccss" ? h("button", { type: "button", className: "gl-go", "data-glance-to-unit": id, onClick: () => go({ k: "u", id, src: "b" + id }, '[data-glance-unit="' + id + '"]') }, "The whole unit: its lessons and assessments") : null); }
     return null; };
   const timeline = h("div", { className: "ll-tl" }, weeks.filter(W => W.items.length).map(W => h("section", { key: W.wk, className: "ll-wk" + (W.wk === wkNow ? " now" : ""), "data-week-block": W.wk },
-    h("div", { className: "rail" }, h("b", { className: "mono" }, W.wk), h("small", null, (W.wk === wkNow ? "This week · " : "") + plural(W.n, "lesson"), W.notes.length > 1 ? [h("br", { key: "br" }), W.notes.join(", ")] : null)),
+    h("div", { className: "rail" }, h("b", { className: "mono" }, W.wk), maWkDate(W.wk) ? h("small", { className: "ll-date", "data-week-date": W.wk }, maWkDate(W.wk)) : null, h("small", null, (W.wk === wkNow ? "This week · " : "") + plural(W.n, "lesson"), W.notes.length > 1 ? [h("br", { key: "br" }), W.notes.join(", ")] : null)),
     h("div", { className: "ll-items" }, ...W.items))));
   const enrich = u.kind === "enrich", hasUnits = !enrich && !!asA;
   // a closed domain: one bar in its tile color; tapping it opens that domain
