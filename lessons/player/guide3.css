@@ -298,3 +298,33 @@ html.aplus #apSupport .tws-pt{font-size:16px}
 #apSupport .g3sup-none{color:#5a6b80;font-size:15px;margin:12px 2px}
 #apSupport .g3sec.g3supsec .g3sech{min-height:36px}
 html.aplus[data-theme=dark] #apSupport .doc{color:#E6EDF7}html.aplus[data-theme=dark] #apSupport .g3suph{border-color:#E6EDF7}html.aplus[data-theme=dark] #apSupport .g3suph small{color:#9aa6b4}
+/* A+: one Teach it box (Tim, 15 Dec); Support tab in shaded groups */
+:is(#guide,#apSupport) .g3teach{padding:6px 8px 4px 12px;margin:0 0 10px}
+:is(#guide,#apSupport) .g3teach .g3th{margin:2px 0 8px}
+:is(#guide,#apSupport) .g3teach .g3l{background:#fff}
+:is(#guide,#apSupport) .g3idea{background:#fff;border:1.5px solid #d3dbe6;border-left:5px solid #1A56A0;border-radius:10px;padding:6px 10px;margin:0 0 8px;font:15.5px/1.4 Lexend,sans-serif;color:#14243a}
+:is(#guide,#apSupport) .g3tsub + .g3tsub{margin-top:6px}
+:is(#guide,#apSupport) .g3tsh{display:block;font:700 11.5px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#1F5FA8;margin:0 0 2px}
+:is(#guide,#apSupport) .g3-say .g3tsub,:is(#guide,#apSupport) .g3-look .g3tsub{margin:6px 0 0;padding-top:6px;border-top:1px dashed #b9c9de;font:15.5px/1.4 Lexend,sans-serif;color:#14243a}
+:is(#guide,#apSupport) .g3-look .g3tsub{border-top-color:#e3c79a}
+:is(#guide,#apSupport) .g3-look .g3tsh{color:#8A4300}
+:is(#guide,#apSupport) .g3-say .g3t-say .tws-say{font-size:17px;font-weight:600}
+:is(#guide,#apSupport) .g3tsub .tws-line{margin:3px 0}
+:is(#guide,#apSupport) .g3tsub .tws-pt,:is(#guide,#apSupport) .g3tsub .tws-stu{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit}
+:is(#guide,#apSupport) .g3tsub .tws-pt > .tws-pl,:is(#guide,#apSupport) .g3tsub .tws-stuh,:is(#guide,#apSupport) .g3tsub .tws-wic,:is(#guide,#apSupport) .g3tsub .tws-wh,:is(#guide,#apSupport) .g3tsub .tws-sayic{display:none}
+:is(#guide,#apSupport) .g3fix{margin:0 0 2px 26px;font:600 16px/1.35 Lexend,sans-serif;color:#B3261E}
+:is(#guide,#apSupport) .g3teach .g3stepsec{margin:0 0 8px}
+:is(#guide,#apSupport) .g3moretools{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 8px;padding:6px 10px;background:#fff;border:1.5px dashed #b9c9de;border-radius:10px;font:14px Lexend,sans-serif;color:#3b4a5c}
+:is(#guide,#apSupport) .g3moretools .g3mth{color:#1A56A0}
+:is(#guide,#apSupport) .g3moretools .g3secb{display:contents}
+:is(#guide,#apSupport) .g3matw .g3mat{margin:0 0 8px}
+#apSupport .g3supgrp{margin:0 0 12px}
+html.aplus[data-theme=dark] :is(#guide,#apSupport) .g3idea,html.aplus[data-theme=dark] :is(#guide,#apSupport) .g3moretools{background:#1b2433;color:#E6EDF7}
+:is(#guide,#apSupport) .g3-say .g3tsub p,:is(#guide,#apSupport) .g3-say .g3tsub .tws-say{font-size:17px;font-weight:600;color:#14243a}
+:is(#guide,#apSupport) .g3-look p.g3fix{display:block;font-size:16px;color:#B3261E}
+:is(#guide,#apSupport) .g3moretools .gtl,:is(#guide,#apSupport) .g3moretools .g3note{display:none}
+#apSupport .g3supsec .g3it > .g3tag{display:block;float:none;width:max-content;margin:0 0 3px}
+html.aplus #guide .g3-say .g3tsub .tws-say{font-size:17.5px!important;line-height:1.35!important;font-weight:600;color:#14243a}
+html.aplus :is(#guide,#apSupport) .g3-say .g3tsub p,html.aplus :is(#guide,#apSupport) .g3-say .g3tsub p b{font-size:17.5px;font-weight:600;color:#14243a;margin:2px 0}
+:is(#guide,#apSupport) .g3moretools .gtools{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+:is(#guide,#apSupport) .g3lesson{margin:0 0 10px}:is(#guide,#apSupport) .g3lesson .g3it > .g3tag{display:block;float:none;width:max-content;margin:0 0 3px}

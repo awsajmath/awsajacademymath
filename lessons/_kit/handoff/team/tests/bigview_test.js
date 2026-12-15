@@ -136,8 +136,11 @@ async function load(p, url, si) {
     await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await p.waitForTimeout(3500);
     // M5: the Guide part (.g3up, the sections switched on) sits right over More help (.g3mh, its four group boxes);
     // count empty boxes between them, inside the Guide part, and among More help's groups
-    const empties = async () => p.evaluate(() => { const gb = document.getElementById('guideBody'), s = gb && gb.querySelector(':scope > .g3up'); if (!s) return -1; let n = 0;
+    const empties = async () => p.evaluate(() => { const gb = document.getElementById('guideBody'), s = gb && gb.querySelector(':scope > .g3up'); let n = 0;
       const empty = e => { const r = e.getBoundingClientRect(); return r.height > 12 && getComputedStyle(e).display !== 'none' && (e.innerText || '').replace(/\s+/g, '').length <= 2; };
+      // A+ (Tim, 15 Dec): one Teach it box: no empty box in it
+      const t = gb && gb.querySelector(':scope > .g3teach'); if (!s && t) { t.querySelectorAll(':scope > *, .g3secb, .g3tsub').forEach(e => { if (empty(e)) n++; }); return n; }
+      if (!s) return -1;
       for (let e = s.nextElementSibling; e && !e.matches('.g3mh'); e = e.nextElementSibling) if (empty(e)) n++;
       s.querySelectorAll(':scope > *, .g3secb').forEach(e => { if (empty(e)) n++; });
       const m = gb.querySelector(':scope > .g3mh'); if (m) m.querySelectorAll(':scope > .g3grpbox, .g3secb').forEach(e => { if (empty(e)) n++; });
@@ -147,7 +150,7 @@ async function load(p, url, si) {
       await p.evaluate(i => window.AwsajPlayer.focusSheet(window.AwsajPlayer.sheetMap[i]), qi); await p.waitForTimeout(500);
       for (let st = 0; st <= 3; st++) { const e = await empties(); if (e >= 0) seen++; if (e > 0) bad++; await p.click('#guide .g3snext').catch(() => {}); await p.waitForTimeout(250); }
     }
-    ok(seen > 0 && bad === 0, `Guide: no empty box between the Guide part and More help, or in their groups, at every step of 3 sheet problems (${bad} of ${seen} views had one)`);
+    ok(seen > 0 && bad === 0, `Guide: no empty box in Teach it (A+), or between the Guide part and More help and in their groups, at every step of 3 sheet problems (${bad} of ${seen} views had one)`);
   }
   ok(!errs.length, `no page errors (${errs.slice(0, 3).join(' | ')})`);
   await b.close();

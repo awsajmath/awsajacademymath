@@ -248,9 +248,10 @@
     const SH = window.AwsajShort; if (SH && (SH.on() || (SH.menu && SH.menu())) && SH.printRows) h += SH.printRows();
     h += dd('stu', 'users', 'For students', 'Sheets, practice, cards');
     if (ddOpen.stu) {
-      h += row('lesson', 'file-text', 'Student sheet', 'Warm-up, lesson and exit ticket', 'Parts',
-        () => `<div class="pm-chips">${ST_SEC.filter(([k]) => stHas(k)).map(([k, , t]) => sw(k, t)).join('')}</div>`);
-      h += row('extra', 'plus', 'Extra Practice', 'The problems that did not fit on the sheet', '', null);
+      // Extra Practice is part of the student pages (Tim, 15 Dec): on by default, a Parts switch like the sections
+      const xpIn = canPart('extra');
+      h += row('lesson', 'file-text', 'Student sheet', xpIn ? 'Warm-up, lesson, exit ticket and Extra Practice' : 'Warm-up, lesson and exit ticket', 'Parts',
+        () => `<div class="pm-chips">${ST_SEC.filter(([k]) => stHas(k)).map(([k, , t]) => sw(k, t)).join('')}${xpIn ? sw('extra', 'Extra Practice') : ''}</div>`);
       // the builder (regenbtns.js): a new sheet from this lesson's problem types, each at its own level
       const RG = window.AwsajRegen;
       if (RG && RG.list && RG.list.length) h += `<button class="pm-build" data-build="1">${LU('sparkles')}<span><b>Build an Extra Practice sheet</b><small>Pick this lesson's problem types, easier or harder, new numbers</small></span>${LU('chevron-right', 'lu-s')}</button>`;
@@ -382,7 +383,7 @@
           if (want.warm !== want.lesson) notes.push('This sheet is a PDF: pages are kept whole.');
         }
       }
-      if (sel.extra && stOn('extra') && (L.extraHtml || extraUrl)) {
+      if ((sel.extra || sel.lesson) && stOn('extra') && (L.extraHtml || extraUrl)) {
         if (L.extraHtml) { const X = await loadSheetPages(L.extraHtml); if (!css.includes(X.css)) css += '\n' + X.css; bodyClass = bodyClass || X.bodyClass;
           main += `<div id="xpages" data-st="extra" data-level="${esc(X.level)}">${X.pages.map(x => x.outerHTML).join('')}</div>`; }
         else (await pdfPages(extraUrl)).forEach(src => { main += `<div class="imgpage" data-st="extra"><img src="${src}" alt=""></div>`; });
