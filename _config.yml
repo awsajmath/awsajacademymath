@@ -20,6 +20,7 @@ exclude:
   - "lessons/player/PROBSTEPS.md"
   - "lessons/tests/FORM_REPHRASED.md"
   - "tracker/DEPLOY.md"
+  - "tracker/test"
   - "lessons/draft-check.html"
   - "lessons/player/xpsheet_preview.html"
   - "lessons/tests/pilot.html"
