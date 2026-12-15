@@ -215,6 +215,7 @@ html.aplus .wyt.slim .wy-eye { padding: 0 16px; }
 .wy-pen { position: absolute; inset: 0; z-index: 3; cursor: crosshair; touch-action: none; }
 .wy-pen[hidden] { display: none; }
 .wy-ink { pointer-events: none; }
+.wy-ink .wy-inkf { stroke: none; opacity: 0.5; }   /* Magic color inside a pen loop on a tool */
 .wy-ink path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 6; }
 .wy-ink path.hi { stroke-width: 28; opacity: .35; }
 
