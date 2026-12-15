@@ -722,95 +722,24 @@ def build_html(Q, n, its, key=False):
             f'<div id="pages"></div><div id="pool">{pool}</div><script>{R2.PAGINATE_JS}</script></body></html>')
 
 
-BOX_OPEN = re.compile(r'<span class="box(?P<cls>[^"]*)"(?P<attrs>[^>]*)>')
+BOX_OPEN = RU.BOX_OPEN
 
 
 def _span_end(h, start):
     """index just after the </span> that closes the <span ...> opened at start."""
-    depth, i = 0, start
-    for t in re.finditer(r'<span\b[^>]*>|</span>', h[start:]):
-        depth += 1 if t.group().startswith('<span') else -1
-        if depth == 0: return start + t.end()
-    return len(h)
+    return RU._span_end(h, start)
 
 
 def _box_answers(it, k):
-    """the item's answer split into k box answers ("5 in each pot. 15 ÷ 3 = 5." -> ["5", "5"]), or None."""
-    for src in (it.get('form_answer'), it.get('answer_full'), it.get('answer')):
-        parts = [x.strip() for x in re.split(r';\s*|\s+·\s+|(?<=[\w)])\.\s+', str(src or '')) if x.strip()]
-        if len(parts) != k: continue
-        out = []
-        for x in parts:
-            x = x.rstrip('.').strip()
-            if '=' in x: x = x.rsplit('=', 1)[1].strip()
-            m = re.match(r'^(QR\s*)?-?[\d,]+(\.\d+)?(/\d+)?', x)
-            if m and (len(x) <= 8 or not re.search(r'[A-Za-z]{3}', x[m.end():m.end() + 1] or '')): out.append(m.group(0).strip())
-            elif len(x) <= 6: out.append(x)
-            else: return None
-        return out
-    return None
+    """the item's answer split into k box answers, or None (render_unit_test.box_answers)."""
+    return RU.box_answers(it, k)
 
 
 def fill_keys(pool, its):
-    """the key: each item's answers in red in its own boxes (digit strips digit by digit); the red note stays only
-    when a box could not be filled or the item has no box."""
-    marks = [(m.start(), int(m.group(1))) for m in re.finditer(r'<div data-q="youdo-(\d+)"', pool)]
-    if not marks: return pool
-    out = [pool[:marks[0][0]]]
-    for j, (pos, i) in enumerate(marks):
-        end = marks[j + 1][0] if j + 1 < len(marks) else len(pool)
-        c = pool[pos:end]; it = its[i]
-        frames = re.findall(r'<p class="frame">(?:(?!</p>).)*?<span class="pick">', c, flags=re.S)
-        if frames and 'class="box' not in c:              # True / False (or other) picks, one row per sentence: circle the right one
-            parts = [re.split(r'[\s(]', x.strip(), 1)[0].rstrip('.,').lower()
-                     for x in re.split(r'(?<=[\w)])\.\s+|;\s*', str(it.get('answer_full') or '')) if x.strip()]
-            rows = list(re.finditer(r'<p class="frame">(?:(?!</p>).)*</p>', c, flags=re.S))
-            rows = [r for r in rows if 'class="pick"' in r.group(0)]
-            if parts and len(parts) == len(rows):
-                ok, res, last = 0, [], 0
-                for r, want in zip(rows, parts):
-                    seg = r.group(0)
-                    seg2 = re.sub(r'<span class="pick">([^<]*)</span>', lambda mm: (f'<span class="pick kc">{mm.group(1)}</span>'
-                                  if mm.group(1).strip().lower() == want else mm.group(0)), seg)
-                    ok += seg2 != seg
-                    res.append(c[last:r.start()] + seg2); last = r.end()
-                res.append(c[last:])
-                if ok == len(rows):
-                    c = re.sub(r'<div class="knote">Answer: (?:(?!</div>).)*</div>', '', ''.join(res), count=1, flags=re.S)
-        boxes = [(m.start(), _span_end(c, m.start()), m) for m in BOX_OPEN.finditer(c)]
-        boxes = [b for k, b in enumerate(boxes) if not any(o[0] < b[0] < o[1] for o in boxes[:k])]   # outer boxes only
-        if boxes and it['kind'] != 'choice':
-            noan = [k for k, b in enumerate(boxes) if 'data-an="' not in b[2].group('attrs')]
-            per = {}
-            if noan:
-                allp = _box_answers(it, len(boxes))
-                if allp: per = {k: allp[k] for k in noan}
-                else:
-                    some = _box_answers(it, len(noan)) if len(noan) < len(boxes) else None
-                    if some: per = dict(zip(noan, some))
-            done, res, last = 0, [], 0
-            for k, (b0, b1, m) in enumerate(boxes):
-                res.append(c[last:b0]); last = b1
-                seg = c[b0:b1]
-                an = re.search(r'data-an="([^"]*)"', m.group('attrs'))
-                ans = H.unescape(an.group(1)) if an else per.get(k)
-                if ans is None: res.append(seg); continue
-                if 'dstrip' in m.group('cls') or 'dgt' in m.group('cls'):
-                    ds = iter([ch for ch in ans if ch.isdigit()])
-                    seg2 = re.sub(r'<span class="dc"></span>', lambda mm: f'<span class="dc"><span class="kd">{next(ds, "")}</span></span>', seg)
-                    if seg2 == seg and '<span class="dc"' not in seg: seg2 = seg[:m.end() - b0] + f'<span class="kan">{H.escape(ans)}</span>' + seg[m.end() - b0:]
-                    seg = seg2
-                else:
-                    fs = '' if len(ans) <= 5 else f' style="font-size:{max(.45, 5 / len(ans)):.2f}em"'
-                    seg = seg[:m.end() - b0] + f'<span class="kan"{fs}>{H.escape(ans)}</span>' + seg[m.end() - b0:]
-                res.append(seg); done += 1
-            res.append(c[last:])
-            c2 = ''.join(res)
-            if done == len(boxes):
-                c2 = re.sub(r'<div class="knote">Answer: (?:(?!</div>).)*</div>', '', c2, count=1, flags=re.S)
-            c = c2
-        out.append(c)
-    return ''.join(out)
+    """the key: each item's answers in red in its own boxes, picks and picture cells (render_unit_test.fill_keys,
+    shared by every assessment since QC 15 Dec); the red note stays only when something could not be filled, on its
+    own row at the bottom of the card."""
+    return RU.fill_keys(pool, its)
 
 
 # ------------------------------------------------------------------ key notes
@@ -834,7 +763,7 @@ def notes_html(Q, n, its):
     g = Q['grade']
     rows = []
     for it in its:
-        acc = ' · '.join(H.escape(a) for a in it['accept'])
+        acc = ' · '.join(H.escape(a) for a in RU.key_accept(it))
         link = f'<a href="../../{it["slug"]}/">{H.escape(it["lesson_title"])}</a>'
         sc = BLUE if it['section'] == 'week' else GRAY
         rows.append(f'<tr><td class="n">{it["n"]}</td><td class="ans">{RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'

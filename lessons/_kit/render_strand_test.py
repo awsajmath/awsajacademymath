@@ -205,7 +205,7 @@ def notes(s, grades, form):
     rows = []
     for G in grades:
         for it in G['forms'][form]:
-            acc = ' · '.join(H.escape(a) for a in it['accept'])
+            acc = ' · '.join(H.escape(a) for a in RU.key_accept(it))
             link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(RR.RDE.show_title(it["lesson_title"]))}</a>'
             rows.append(f'<tr><td class="n">{it["n"]}</td><td>{G["grade"]}</td><td class="ans">{RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'
                         f'<td>{RH.stack_fracs(acc)}</td><td>{"<br>".join(it["ccss"])}</td><td>{link}<br><span style="color:#555">'

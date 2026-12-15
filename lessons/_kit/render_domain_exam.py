@@ -168,7 +168,7 @@ def chooser(E, info):
     g = E['grade']
     def choose(uid, tr, ls, g_):
         usable = [l for l in ls if RU.lesson_candidates(l, uid) and RU.item_codes(l, g, uid)]
-        bases = lambda l: [RT.base_code(c) for c in RU.item_codes(l, g, uid) if RU.on_grade(c, g)]
+        bases = lambda l: [RT.base_code(c) for c in RU.top_codes(l, g, uid) if RU.on_grade(c, g)]
         need = []
         for l in usable:
             for c in bases(l):
@@ -306,7 +306,7 @@ def notes_html(E, form, its, P):
     fname = dict((f, n) for f, n, _ in RU.FORMS)[form]
     rows = []
     for it in its:
-        acc = ' · '.join(H.escape(a) for a in it['accept'])
+        acc = ' · '.join(H.escape(a) for a in RU.key_accept(it))
         link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(show_title(it["lesson_title"]))}</a>'
         rows.append(f'<tr><td class="n">{it["n"]}</td><td class="ans">{RT.RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'
                     f'<td>{RT.RH.stack_fracs(acc)}</td><td>{"<br>".join(it["ccss"])}</td><td><b>{" ".join(it["pacings"])}</b></td>'

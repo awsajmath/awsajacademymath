@@ -439,13 +439,15 @@ def page_html(uid, g_scale, title, sub, foot, sections, key, ccss_on_paper=True,
         else:
             blk(bar + rs[0], grow=True)
             for x in rs[1:]: blk(x, grow=True)
+    pool = ''.join(blocks)
+    if key: pool = RU.fill_keys(pool, [it for _c, _l, _h, _col, its in sections for it in its])   # QC 15 Dec: answers in their boxes
     pk = g_scale == 'PK'
     style = (css + R2.LAYOUT_CSS + R2.GRADE_CSS + (R2.PK_CSS if pk else '') + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + RU.CSS3
              + (RU.KEY_DGT_CSS if key else '') + RDE.NUM_CSS + SEC_CSS)
     body = f'pk fillg {R2.GRADE_SCALE["PK4"]}' if pk else RT._grade_body(g_scale)
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{style}</style></head><body class="{body}">'
             f'<template id="headTpl">{head}</template><template id="footTpl"><span>{foot}</span></template>'
-            f'<div id="pages"></div><div id="pool">{"".join(blocks)}</div><script>{R2.PAGINATE_JS}</script></body></html>')
+            f'<div id="pages"></div><div id="pool">{pool}</div><script>{R2.PAGINATE_JS}</script></body></html>')
 
 
 def clear(d):
@@ -531,7 +533,7 @@ def rung_notes(P, form):
                f'<th style="width:50mm">Right (tick one)</th><th style="width:28mm">1 of 2 or more</th></tr>{tally}</table>')
     rows = []
     for it in its:
-        acc = ' · '.join(H.escape(a) for a in it['accept'])
+        acc = ' · '.join(H.escape(a) for a in RU.key_accept(it))
         link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(RDE.show_title(it["lesson_title"]))}</a>'
         rows.append(f'<tr><td class="n">{it["n"]}</td><td>{it["skill"]}</td><td class="ans">{RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'
                     f'<td>{RH.stack_fracs(acc)}</td><td>{"<br>".join(it["ccss"])}</td>'

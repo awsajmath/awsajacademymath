@@ -1,0 +1,858 @@
+{
+ "about": "Key skill (critical) and CCSS fixes from the assessment quality check (Tim 15 Dec 2026, \"everything incl. should-fix\"): power standards spread over each rung, off-standard steps not key. Key: grade|step slug. Applied by build_pathways.py after the pacing guide.",
+ "steps": {
+  "G1|g1-add-and-subtract-10s": {
+   "critical": false
+  },
+  "G1|g1-add-and-subtract-1s": {
+   "critical": false
+  },
+  "G1|g1-add-to-the-next-10": {
+   "critical": false
+  },
+  "G1|g1-add-two-2-digit-numbers-across-a-10": {
+   "ccss": "1.NBT.C.4, 2.NBT.B.5",
+   "critical": false
+  },
+  "G1|g1-add-two-2-digit-numbers-not-across-a-10": {
+   "ccss": "1.NBT.C.4, 2.NBT.B.5",
+   "critical": false
+  },
+  "G1|g1-bonds-to-10": {
+   "critical": false
+  },
+  "G1|g1-bonds-to-100-tens": {
+   "critical": false
+  },
+  "G1|g1-compare-lengths-and-heights": {
+   "critical": false
+  },
+  "G1|g1-compare-objects": {
+   "critical": false
+  },
+  "G1|g1-count-edges-on-3d-shapes": {
+   "critical": false
+  },
+  "G1|g1-count-faces-on-3d-shapes": {
+   "critical": false
+  },
+  "G1|g1-count-objects-to-100-by-making-10s": {
+   "critical": true
+  },
+  "G1|g1-count-on-to-120": {
+   "critical": true
+  },
+  "G1|g1-count-vertices-on-3d-shapes": {
+   "critical": false
+  },
+  "G1|g1-doubling-and-halving": {
+   "ccss": "1.OA.C.6",
+   "critical": true
+  },
+  "G1|g1-draw-2d-shapes": {
+   "critical": false
+  },
+  "G1|g1-find-a-half": {
+   "critical": false
+  },
+  "G1|g1-find-a-quarter": {
+   "critical": false
+  },
+  "G1|g1-find-the-whole": {
+   "critical": false
+  },
+  "G1|g1-hours-in-a-day": {
+   "ccss": "4.MD.A.1",
+   "critical": false
+  },
+  "G1|g1-introduction-to-parts-and-whole": {
+   "critical": false
+  },
+  "G1|g1-minutes-in-an-hour": {
+   "ccss": "4.MD.A.1",
+   "critical": false
+  },
+  "G1|g1-mixed-addition-and-subtraction": {
+   "critical": false
+  },
+  "G1|g1-order-objects-and-numbers": {
+   "critical": false
+  },
+  "G1|g1-partition-numbers-to-100": {
+   "critical": true
+  },
+  "G1|g1-recognise-2d-and-3d-shapes": {
+   "critical": false
+  },
+  "G1|g1-recognise-tens-and-ones": {
+   "critical": true
+  },
+  "G1|g1-recognise-three-quarters": {
+   "critical": false
+  },
+  "G1|g1-shape-patterns-with-turns": {
+   "critical": false
+  },
+  "G1|g1-unit-fractions": {
+   "critical": false
+  },
+  "G2|g2-add-10s-across-a-100": {
+   "critical": false
+  },
+  "G2|g2-add-1s-across-a-10": {
+   "ccss": "2.NBT.B.5, 2.NBT.B.7",
+   "critical": false
+  },
+  "G2|g2-add-and-subtract-100s": {
+   "critical": false
+  },
+  "G2|g2-add-and-subtract-10s": {
+   "critical": false
+  },
+  "G2|g2-add-and-subtract-1s": {
+   "ccss": "2.NBT.B.7",
+   "critical": false
+  },
+  "G2|g2-add-lengths": {
+   "critical": false
+  },
+  "G2|g2-add-two-numbers-across-a-100": {
+   "critical": false
+  },
+  "G2|g2-add-two-numbers-no-exchange": {
+   "critical": false
+  },
+  "G2|g2-add-up-to-four-two-digit-numbers": {
+   "critical": true
+  },
+  "G2|g2-apply-number-bonds-within-10": {
+   "ccss": "2.NBT.B.7, 2.OA.B.2",
+   "critical": false
+  },
+  "G2|g2-compare-numbers-to-1000": {
+   "critical": true
+  },
+  "G2|g2-complements-to-100": {
+   "critical": false
+  },
+  "G2|g2-convert-pounds-and-pence-us-dollars-cents": {
+   "critical": false
+  },
+  "G2|g2-estimate-answers": {
+   "critical": false
+  },
+  "G2|g2-estimate-on-a-number-line-to-1000": {
+   "critical": false
+  },
+  "G2|g2-find-1-10-or-100-more-or-less": {
+   "critical": true
+  },
+  "G2|g2-find-change-us-dollars-cents": {
+   "critical": false
+  },
+  "G2|g2-flexible-partitioning-of-numbers-to-1000": {
+   "critical": false
+  },
+  "G2|g2-hundreds": {
+   "critical": false
+  },
+  "G2|g2-hundreds-tens-and-ones": {
+   "critical": false
+  },
+  "G2|g2-inverse-operations": {
+   "critical": false
+  },
+  "G2|g2-make-3d-shapes": {
+   "critical": false
+  },
+  "G2|g2-make-connections": {
+   "critical": false
+  },
+  "G2|g2-make-decisions": {
+   "critical": false
+  },
+  "G2|g2-measure-and-draw-accurately": {
+   "critical": false
+  },
+  "G2|g2-measure-in-centimetres-and-millimetres": {
+   "critical": false
+  },
+  "G2|g2-measure-in-millimetres": {
+   "critical": false
+  },
+  "G2|g2-metres-centimetres-and-millimetres": {
+   "critical": false
+  },
+  "G2|g2-multiples-of-2": {
+   "critical": false
+  },
+  "G2|g2-multiples-of-5-and-10": {
+   "critical": true
+  },
+  "G2|g2-multiplication-equal-groups": {
+   "critical": true
+  },
+  "G2|g2-number-line-to-100": {
+   "critical": false
+  },
+  "G2|g2-partition-numbers-to-100": {
+   "critical": false
+  },
+  "G2|g2-pounds-and-pence-us-dollars-cents": {
+   "critical": false
+  },
+  "G2|g2-recognise-and-describe-2d-shapes": {
+   "ccss": "2.G.A.1"
+  },
+  "G2|g2-recognise-and-describe-3d-shapes": {
+   "ccss": "2.G.A.1"
+  },
+  "G2|g2-represent-numbers-to-100": {
+   "critical": false
+  },
+  "G2|g2-right-angles": {
+   "ccss": "4.G.A.1",
+   "critical": false
+  },
+  "G2|g2-show-measurement-data-on-a-line-plot": {
+   "critical": true
+  },
+  "G2|g2-solve-shorter-by-problems-using-bar-models": {
+   "critical": false
+  },
+  "G2|g2-spot-the-pattern": {
+   "critical": false
+  },
+  "G2|g2-subtract-10s-across-a-100": {
+   "critical": false
+  },
+  "G2|g2-subtract-1s-across-a-10": {
+   "ccss": "2.NBT.B.5, 2.NBT.B.7"
+  },
+  "G2|g2-subtract-lengths": {
+   "critical": false
+  },
+  "G2|g2-subtract-money-us-dollars-cents": {
+   "critical": false
+  },
+  "G2|g2-subtract-two-numbers-across-a-100": {
+   "critical": false
+  },
+  "G2|g2-subtract-two-numbers-no-exchange": {
+   "critical": false
+  },
+  "G2|g2-tell-the-time-to-5-minutes": {
+   "critical": true
+  },
+  "G2|g2-turns-and-angles": {
+   "ccss": "4.MD.C.5",
+   "critical": false
+  },
+  "G2|g2-two-way-tables": {
+   "ccss": "8.SP.A.4"
+  },
+  "G2|g2-use-arrays": {
+   "critical": true
+  },
+  "G3|g3-11-times-table-and-division-facts": {
+   "critical": false
+  },
+  "G3|g3-12-times-table-and-division-facts": {
+   "critical": false
+  },
+  "G3|g3-6-times-table-and-division-facts": {
+   "critical": false
+  },
+  "G3|g3-area-as-multiplication": {
+   "critical": true
+  },
+  "G3|g3-compare-and-order-non-unit-fractions": {
+   "critical": true
+  },
+  "G3|g3-convert-from-the-24-hour-clock": {
+   "critical": false
+  },
+  "G3|g3-convert-to-the-24-hour-clock": {
+   "critical": false
+  },
+  "G3|g3-correspondence-problems": {
+   "critical": false
+  },
+  "G3|g3-equivalent-fraction-families": {
+   "critical": true
+  },
+  "G3|g3-equivalent-fractions-on-a-number-line": {
+   "critical": false
+  },
+  "G3|g3-factor-pairs": {
+   "critical": true
+  },
+  "G3|g3-fractions-on-a-number-line": {
+   "critical": true
+  },
+  "G3|g3-hours-minutes-and-seconds": {
+   "critical": false
+  },
+  "G3|g3-make-shapes": {
+   "critical": false
+  },
+  "G3|g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l": {
+   "critical": true
+  },
+  "G3|g3-multiples-of-3": {
+   "critical": false
+  },
+  "G3|g3-multiply-and-divide-by-7": {
+   "critical": false
+  },
+  "G3|g3-multiply-and-divide-by-9": {
+   "critical": false
+  },
+  "G3|g3-multiply-by-10": {
+   "critical": true
+  },
+  "G3|g3-multiply-three-numbers": {
+   "critical": true
+  },
+  "G3|g3-partition-shapes-into-equal-areas": {
+   "critical": false
+  },
+  "G3|g3-perimeter-of-a-rectangle": {
+   "critical": true
+  },
+  "G3|g3-properties-of-multiplication-commutative-identity-and-distributive": {
+   "critical": true
+  },
+  "G3|g3-round-to-the-nearest-10-100-or-1000": {
+   "critical": false
+  },
+  "G3|g3-the-3-6-and-9-times-tables": {
+   "critical": false
+  },
+  "G3|g3-two-step-word-problems-with-the-four-operations": {
+   "critical": true
+  },
+  "G3|g3-years-months-weeks-and-days": {
+   "critical": false
+  },
+  "G4|g4-10-100-1000-10000-100000-more-or-less": {
+   "critical": false
+  },
+  "G4|g4-add-fractions-with-total-greater-than-1": {
+   "critical": false
+  },
+  "G4|g4-add-fractions-within-1": {
+   "critical": false
+  },
+  "G4|g4-add-tenths-and-hundredths-rename-tenths-as-hundredths": {
+   "critical": true
+  },
+  "G4|g4-add-to-a-mixed-number": {
+   "critical": false
+  },
+  "G4|g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle": {
+   "critical": true
+  },
+  "G4|g4-area-of-rectangles": {
+   "critical": true
+  },
+  "G4|g4-calculate-with-timetables": {
+   "critical": false
+  },
+  "G4|g4-compare-and-order-fractions-greater-than-1": {
+   "critical": false
+  },
+  "G4|g4-compare-and-order-numbers-to-100000": {
+   "critical": false
+  },
+  "G4|g4-compare-calculations": {
+   "critical": false
+  },
+  "G4|g4-convert-between-metric-and-imperial-units": {
+   "critical": false
+  },
+  "G4|g4-convert-improper-fractions-to-mixed-numbers": {
+   "critical": false
+  },
+  "G4|g4-customary-capacity-cups-pints-quarts-and-gallons": {
+   "critical": false
+  },
+  "G4|g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds": {
+   "critical": false
+  },
+  "G4|g4-decimals-up-to-2-decimal-places": {
+   "critical": true
+  },
+  "G4|g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings": {
+   "critical": false
+  },
+  "G4|g4-divide-a-4-digit-number-by-a-1-digit-number": {
+   "critical": true
+  },
+  "G4|g4-divide-by-10-100-and-1000": {
+   "critical": false
+  },
+  "G4|g4-draw-lines-and-angles-accurately": {
+   "critical": false
+  },
+  "G4|g4-equivalent-fractions-and-decimals-hundredths": {
+   "critical": true
+  },
+  "G4|g4-extend-growing-shape-patterns": {
+   "critical": true
+  },
+  "G4|g4-factors": {
+   "critical": true
+  },
+  "G4|g4-find-fractions-equivalent-to-a-unit-fraction": {
+   "critical": false
+  },
+  "G4|g4-follow-a-given-rule-to-extend-a-number-pattern": {
+   "critical": true
+  },
+  "G4|g4-inverse-operations-addition-and-subtraction": {
+   "critical": false
+  },
+  "G4|g4-line-plots-with-fractions": {
+   "critical": true
+  },
+  "G4|g4-lines-of-symmetry": {
+   "critical": true
+  },
+  "G4|g4-measure-angles-up-to-180": {
+   "critical": true
+  },
+  "G4|g4-mental-strategies": {
+   "critical": false
+  },
+  "G4|g4-millimetres-and-millilitres": {
+   "critical": false
+  },
+  "G4|g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model": {
+   "critical": false
+  },
+  "G4|g4-multiply-a-non-unit-fraction-by-an-integer": {
+   "critical": true
+  },
+  "G4|g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30": {
+   "critical": false
+  },
+  "G4|g4-number-line-to-1000000": {
+   "critical": false
+  },
+  "G4|g4-numbers-to-10000": {
+   "critical": false
+  },
+  "G4|g4-numbers-to-1000000": {
+   "critical": false
+  },
+  "G4|g4-order-and-compare-decimals-same-number-of-decimal-places": {
+   "critical": true
+  },
+  "G4|g4-order-fractions-less-than-1": {
+   "critical": false
+  },
+  "G4|g4-perimeter-of-rectangles": {
+   "critical": true
+  },
+  "G4|g4-powers-of-10": {
+   "critical": false
+  },
+  "G4|g4-recognise-equivalent-fractions": {
+   "critical": false
+  },
+  "G4|g4-regular-and-irregular-polygons": {
+   "critical": false
+  },
+  "G4|g4-round-to-the-nearest-10-100-or-1000": {
+   "critical": false
+  },
+  "G4|g4-round-within-100000": {
+   "critical": false
+  },
+  "G4|g4-solve-problems-with-multiplication": {
+   "critical": false
+  },
+  "G4|g4-subtract-fractions": {
+   "critical": false
+  },
+  "G4|g4-subtract-from-a-mixed-number-breaking-the-whole": {
+   "critical": false
+  },
+  "G4|g4-subtract-two-mixed-numbers": {
+   "critical": false
+  },
+  "G5|g5-1-step-function-machines": {
+   "critical": false
+  },
+  "G5|g5-2-step-function-machines": {
+   "critical": false
+  },
+  "G5|g5-add-and-subtract-any-two-fractions": {
+   "critical": true
+  },
+  "G5|g5-add-and-subtract-simple-fractions": {
+   "critical": true
+  },
+  "G5|g5-calculate-with-metric-measures": {
+   "critical": false
+  },
+  "G5|g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left": {
+   "critical": false
+  },
+  "G5|g5-consolidation-of-arithmetic": {
+   "critical": false
+  },
+  "G5|g5-decimal-and-fraction-equivalents": {
+   "critical": false
+  },
+  "G5|g5-divide-a-fraction-by-an-integer": {
+   "critical": true
+  },
+  "G5|g5-divide-a-whole-number-by-a-unit-fraction": {
+   "critical": true
+  },
+  "G5|g5-divide-by-10-100-and-1000": {
+   "critical": false
+  },
+  "G5|g5-divide-by-a-decimal": {
+   "critical": false
+  },
+  "G5|g5-division-using-factors": {
+   "critical": false
+  },
+  "G5|g5-dual-bar-charts": {
+   "critical": true
+  },
+  "G5|g5-end-of-year-investigation-projects": {
+   "critical": false
+  },
+  "G5|g5-fraction-line-plots": {
+   "critical": true
+  },
+  "G5|g5-long-division-with-remainders": {
+   "critical": false
+  },
+  "G5|g5-mental-calculations-and-estimation": {
+   "critical": false
+  },
+  "G5|g5-metric-measures": {
+   "critical": false
+  },
+  "G5|g5-miles-and-kilometres": {
+   "critical": false
+  },
+  "G5|g5-mixed-questions-with-fractions": {
+   "critical": false
+  },
+  "G5|g5-multiply-and-divide-decimals-in-context": {
+   "critical": false
+  },
+  "G5|g5-multiply-decimals-by-decimals": {
+   "critical": false
+  },
+  "G5|g5-multiply-fractions-by-fractions": {
+   "critical": true
+  },
+  "G5|g5-multiply-fractions-by-integers": {
+   "critical": true
+  },
+  "G5|g5-number-line-to-10000000": {
+   "critical": false
+  },
+  "G5|g5-numbers-to-1000000": {
+   "critical": false
+  },
+  "G5|g5-place-value-within-1": {
+   "critical": false
+  },
+  "G5|g5-problem-solving-across-strands": {
+   "critical": false
+  },
+  "G5|g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form": {
+   "critical": true
+  },
+  "G5|g5-reason-from-known-facts": {
+   "critical": false
+  },
+  "G5|g5-reasoning-tasks": {
+   "critical": false
+  },
+  "G5|g5-round-decimals": {
+   "critical": true
+  },
+  "G5|g5-short-division": {
+   "critical": false
+  },
+  "G5|g5-the-mean": {
+   "ccss": "6.SP.B.5"
+  },
+  "G5|g5-volume-counting-cubes": {
+   "critical": true
+  },
+  "K|k-1-less": {
+   "critical": false
+  },
+  "K|k-1-more": {
+   "critical": false
+  },
+  "K|k-1-more-1-less": {
+   "critical": false
+  },
+  "K|k-20-30-40-and-50": {
+   "critical": false
+  },
+  "K|k-add-and-subtract-within-5-written-vertically-column-form": {
+   "critical": false
+  },
+  "K|k-addition-add-more": {
+   "critical": true
+  },
+  "K|k-compare-capacity": {
+   "critical": true
+  },
+  "K|k-compare-mass": {
+   "critical": true
+  },
+  "K|k-compare-numbers-to-20": {
+   "critical": false
+  },
+  "K|k-compose-shapes-from-smaller-shapes": {
+   "critical": true
+  },
+  "K|k-count-backwards-within-10": {
+   "critical": false
+  },
+  "K|k-count-by-making-groups-of-tens": {
+   "critical": false
+  },
+  "K|k-count-from-20-to-50": {
+   "critical": false
+  },
+  "K|k-count-objects": {
+   "critical": false
+  },
+  "K|k-count-within-20": {
+   "critical": false
+  },
+  "K|k-describe-position-above-and-below": {
+   "critical": false
+  },
+  "K|k-describe-position-forwards-and-backwards": {
+   "critical": false
+  },
+  "K|k-describe-turns": {
+   "critical": false
+  },
+  "K|k-equal-parts": {
+   "ccss": "1.G.A.3",
+   "critical": false
+  },
+  "K|k-full-and-empty": {
+   "critical": false
+  },
+  "K|k-groups-of-tens-and-ones": {
+   "critical": false
+  },
+  "K|k-less-than-greater-than-equal-to": {
+   "ccss": "K.CC.C.6, 1.NBT.B.3",
+   "critical": false
+  },
+  "K|k-make-doubles": {
+   "critical": true
+  },
+  "K|k-measure-capacity": {
+   "critical": false
+  },
+  "K|k-measure-mass": {
+   "critical": false
+  },
+  "K|k-number-bonds-to-10": {
+   "critical": true
+  },
+  "K|k-order-numbers-to-20": {
+   "critical": false
+  },
+  "K|k-order-objects-and-numbers": {
+   "critical": false
+  },
+  "K|k-part-whole-model": {
+   "critical": true
+  },
+  "K|k-partition-into-tens-and-ones": {
+   "critical": false
+  },
+  "K|k-recognise-and-name-2d-shapes": {
+   "critical": true
+  },
+  "K|k-recognise-and-name-3d-shapes": {
+   "critical": true
+  },
+  "K|k-represent-objects": {
+   "critical": false
+  },
+  "K|k-sort-2d-shapes": {
+   "critical": true
+  },
+  "K|k-sort-into-categories-count-each-group-and-find-the-total": {
+   "critical": true
+  },
+  "K|k-subtraction-take-away-how-many-left": {
+   "critical": true
+  },
+  "K|k-tens-to-100": {
+   "critical": false
+  },
+  "K|k-understand-10": {
+   "critical": false
+  },
+  "K|k-understand-11-12-and-13": {
+   "critical": false
+  },
+  "K|k-understand-14-15-and-16": {
+   "critical": false
+  },
+  "K|k-understand-20": {
+   "critical": false
+  },
+  "PK|pk-1-less": {
+   "critical": false
+  },
+  "PK|pk-1-more": {
+   "critical": false
+  },
+  "PK|pk-bonds-to-10-2-parts": {
+   "critical": false
+  },
+  "PK|pk-build-numbers-beyond-10-10-13": {
+   "critical": false
+  },
+  "PK|pk-combine-2-groups": {
+   "critical": false
+  },
+  "PK|pk-compare-amounts": {
+   "critical": false
+  },
+  "PK|pk-compare-length": {
+   "critical": false
+  },
+  "PK|pk-compare-mass": {
+   "critical": false
+  },
+  "PK|pk-composition": {
+   "critical": false
+  },
+  "PK|pk-composition-of-1-2-and-3": {
+   "critical": false
+  },
+  "PK|pk-composition-of-4-and-5": {
+   "critical": false
+  },
+  "PK|pk-composition-of-6-7-and-8": {
+   "critical": false
+  },
+  "PK|pk-composition-to-10": {
+   "critical": false
+  },
+  "PK|pk-conceptual-subitising-to-10": {
+   "critical": false
+  },
+  "PK|pk-conceptual-subitising-to-5": {
+   "critical": false
+  },
+  "PK|pk-continue-patterns-beyond-10-10-13": {
+   "critical": false
+  },
+  "PK|pk-continue-patterns-beyond-10-14-20": {
+   "critical": false
+  },
+  "PK|pk-copy-and-continue-patterns": {
+   "critical": false
+  },
+  "PK|pk-copy-and-continue-simple-patterns": {
+   "critical": false
+  },
+  "PK|pk-decompose-shapes": {
+   "critical": false
+  },
+  "PK|pk-describe-position": {
+   "critical": false
+  },
+  "PK|pk-double-to-8-find-a-double": {
+   "critical": false
+  },
+  "PK|pk-explore-simple-patterns": {
+   "ccss": "",
+   "critical": false
+  },
+  "PK|pk-find-0-to-5": {
+   "critical": false
+  },
+  "PK|pk-find-1-2-and-3": {
+   "critical": false
+  },
+  "PK|pk-find-6-7-and-8": {
+   "critical": false
+  },
+  "PK|pk-find-9-and-10": {
+   "critical": false
+  },
+  "PK|pk-identify-and-name-shapes-with-4-sides": {
+   "critical": false
+  },
+  "PK|pk-identify-units-of-repeating-patterns": {
+   "critical": false
+  },
+  "PK|pk-introduce-zero": {
+   "critical": false
+  },
+  "PK|pk-make-arrangements-of-10": {
+   "critical": false
+  },
+  "PK|pk-make-pairs-odd-and-even": {
+   "critical": false
+  },
+  "PK|pk-match-objects": {
+   "critical": false
+  },
+  "PK|pk-my-day-and-night": {
+   "critical": false
+  },
+  "PK|pk-play-with-and-build-doubles": {
+   "critical": true
+  },
+  "PK|pk-represent-0-to-5": {
+   "critical": false
+  },
+  "PK|pk-represent-1-2-and-3": {
+   "critical": false
+  },
+  "PK|pk-represent-4-and-5": {
+   "critical": false
+  },
+  "PK|pk-represent-6-7-and-8": {
+   "critical": false
+  },
+  "PK|pk-represent-9-and-10": {
+   "critical": false
+  },
+  "PK|pk-sort-objects-to-a-type": {
+   "critical": false
+  },
+  "PK|pk-subitise-0-to-5": {
+   "critical": false
+  },
+  "PK|pk-subitise-1-2-and-3": {
+   "critical": false
+  },
+  "PK|pk-subitise-4-and-5": {
+   "critical": false
+  },
+  "PK|pk-verbal-counting-beyond-20": {
+   "critical": false
+  },
+  "PK|pk-verbal-counting-patterns": {
+   "critical": false
+  }
+ }
+}

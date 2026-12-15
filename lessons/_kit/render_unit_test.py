@@ -120,6 +120,17 @@ p.choices.lets5 .ch.cl5.kc { border-radius: 50%; color: #c62828; }
 .cband .ccss { font: 700 7.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7; border: 0.7px solid #9aa6b2; border-radius: 1.5mm; padding: 0.2mm 1.3mm; }
 .knote { position: absolute; right: 1.5mm; bottom: 1mm; max-width: 70%; font: 700 10pt Andika, sans-serif; color: #c62828; text-align: right;
   background: rgba(255,255,255,.92); border: 0.8px solid #c62828; border-radius: 1.5mm; padding: 0.4mm 1.5mm; z-index: 4; }
+/* QC 15 Dec: a key's answer note that could not go in a box sits on its own row at the bottom of the card, under
+   the picture and the answer row, never over them */
+.cell > .knote.krow, .cell .mleft > .knote.krow { position: static !important; flex: none; align-self: flex-end; width: max-content; max-width: 100%;
+  box-sizing: border-box; margin: 0.6mm -1mm -2mm auto; font-size: 8pt; line-height: 1.1; padding: 0.2mm 1.4mm; }   /* into the card's bottom padding */
+.cell.kr > .vis, .cell.kr .pw > .vis, .cell.kr > .pw, html body .cell.kr.kr > .vis:is(div, div), html body .cell.kr.kr .pw > .vis:is(div, div) { min-height: 0 !important; }   /* the key's picture may give the note row its height */
+.cell.calcA > .knote.krow { margin: 0.5mm 1.5mm 1mm auto; }
+/* a calculation cell's answer box at the end of the problem line (calc_box) */
+.cq .box.cqb { display: inline-block; position: relative; width: 3.2em; height: 1.15em; vertical-align: -0.22em; border: 0.55mm solid #111;
+  border-radius: 1.2mm; background: #fff; box-sizing: border-box; margin-left: 0.12em; }
+/* QC 15 Dec: the squared working grid stays inside its card (it ran past the card's border to the page margin) */
+body .row > .cell.hasgrid > .gridpad { margin: 1mm 0 0.3mm !important; border: 0.3mm solid #9fb6cf !important; border-radius: 1mm; }
 """
 
 
@@ -235,6 +246,12 @@ def item_off_grade(l, label, g):
     return bool(e and e['verdict'] == 'off_grade' and sg is not None and sg > (-1 if g == 'PK' else gnum(g)))
 
 
+def top_codes(l, g, uid=None):
+    """the CCSS codes the lesson's first-choice problem really carries (item check 15 Dec): what an item from it covers."""
+    c = lesson_candidates(l, uid) if uid else None
+    return problem_codes(l, c[0][1].label, g, uid) if c else item_codes(l, g, uid)
+
+
 def item_codes(l, g, uid=None):
     """the CCSS codes printed on an item from lesson l: its on-grade codes (at most 2), else its first code."""
     cs = [c for c in l.codes if CODE_RE.match(c) and code_g(c) <= gnum(g)]
@@ -318,8 +335,10 @@ def lesson_candidates(l, uid, wide=False):
             dB = dict(x[2][0], prompt=par['prompt'], svg=eval(par['svg'], vars(mod)), a=par['a'])
             if par.get('work'): dB['work'] = eval(par['work'], vars(mod))
             fixed.append((x[0], x[1], x[2], (dB, dict(x[2][1], sibling=par['sibling'], source_label=par['sibling'])), x[1])); continue
-        sib = next((y for y in nonum if y is not x and y[1].kind == x[1].kind and _helper(y[1]) == _helper(x[1])), None) or \
-              next((y for y in nonum if y is not x), None)
+        _xc = set(problem_codes(l, x[1].label, g, uid))           # QC 15 Dec: the post sibling tests the same standard
+        _same = lambda y: set(problem_codes(l, y[1].label, g, uid)) == _xc
+        sib = next((y for y in nonum if y is not x and _same(y) and y[1].kind == x[1].kind and _helper(y[1]) == _helper(x[1])), None) or \
+              next((y for y in nonum if y is not x and _same(y)), None)
         if sib: fixed.append((x[0], x[1], x[2], (sib[2][0], dict(sib[2][1], sibling=sib[1].label)), sib[1]))
         else: fixed.append((x[0] - 15,) + tuple(x[1:]))      # QC 15 Dec: pre and post would print the same: last choice
     fixed.sort(key=lambda x: -x[0])
@@ -405,14 +424,14 @@ def choose(uid, tr, ls, g):
         return res, [l for l in ls if l not in usable]
     need = set()
     for l in usable:
-        for c in item_codes(l, g, uid):
+        for c in top_codes(l, g, uid):
             if on_grade(c, g): need.add(RT.base_code(c))
     pick, covered = [], set()
     while need - covered:                      # greedy: the lesson that covers most uncovered standards
         mid = len(usable) / 2
         best = max((l for l in usable if l not in pick),
-                   key=lambda l: (len({RT.base_code(c) for c in item_codes(l, g, uid)} & (need - covered)), -abs(usable.index(l) - mid)))
-        gain = {RT.base_code(c) for c in item_codes(best, g, uid)} & (need - covered)
+                   key=lambda l: (len({RT.base_code(c) for c in top_codes(l, g, uid)} & (need - covered)), -abs(usable.index(l) - mid)))
+        gain = {RT.base_code(c) for c in top_codes(best, g, uid)} & (need - covered)
         if not gain: break
         pick.append(best); covered |= gain
     rest = [l for l in usable if l not in pick]
@@ -652,8 +671,52 @@ def fix_machine(a, full):
     return '; '.join(parts) if len(parts) > 1 or a.count(';') else (parts[0] if parts else a)
 
 
+VERB = {frozenset('+'): 'Add.', frozenset('−'): 'Subtract.', frozenset('-'): 'Subtract.', frozenset('×'): 'Multiply.',
+        frozenset('÷'): 'Divide.'}
+UNIT_WORDS = re.compile(r'\b(?:cm|mm|km|m|kg|g|mL|ml|L|l|QR|dh|r)\b')
+
+
+def verb_prompt(d):
+    """a prompt that is only a number sentence with no verb ("4,914 ÷ 7") gets one in front ("Divide. 4,914 ÷ 7")
+    (QC 15 Dec); an empty prompt over a bare calculation gets the verb alone. Returns the item unchanged otherwise."""
+    pr = plain(d.get('prompt') or '')
+    try: cp = R2.calc_parts(d)
+    except Exception: cp = None
+    if cp and (pr or not plain(d.get('work') or '')): return d     # a calculation cell keeps its band as it is
+    t = pr or plain(d.get('work') or '')
+    if not t or re.search(r'[A-Za-z]{2,}', UNIT_WORDS.sub('', t)) or re.search(r'[A-Za-z]{2,}', UNIT_WORDS.sub('', pr)): return d
+    u = UNIT_WORDS.sub('', t)
+    if not re.fullmatch(r'[\d,./\s+−×÷=<>()_?-]+', u) or not re.search(r'\d\s*[+−×÷-]\s*\d', u): return d
+    ops = set(re.findall(r'(?<=[\d\s])[+−×÷](?=[\s\d])', u))
+    v = VERB.get(frozenset(ops), 'Work it out.')
+    return dict(d, prompt=f'{v} {d.get("prompt")}' if pr else v)
+
+
+def frame_giveaway(w):
+    """a reason frame that gives the answer away ("It is not, because ___" after True / False): the frame starts at
+    "because", with a box wide enough for a reason (QC 15 Dec, g4-fractions-a post 7)."""
+    if not isinstance(w, str): return w
+    w = re.sub(r'\bIt (?:is not|isn[’\']t|is|does not|doesn[’\']t|was not|wasn[’\']t|was),\s*(<span class="nw">)?because\b', lambda m: (m.group(1) or '') + 'because', w)
+    return re.sub(r'(because\s*)<span class="box"></span>', r'\1<span class="box" data-aw="14"></span>', w)
+
+
+def result_of_prompt(prompt, a_full):
+    """the result of the calculation the prompt asks for, read off the answer's working ("4 ÷ 7 = 0 r 4, ...
+    4,914 ÷ 7 = 702" for "Divide. 4,914 ÷ 7" -> "702"), or None."""
+    norm = lambda x: re.sub(r'\s+', '', x.replace('-', '−'))
+    pm = re.findall(r'\d[\d,.]*\s*[+−×÷-]\s*\d[\d,.]*(?:\s*[+−×÷-]\s*\d[\d,.]*)*', plain(prompt))
+    if len(pm) != 1: return None
+    for sent in re.split(r'(?<=[\w)])\.\s+|;\s*|,\s+(?=\d)', a_full):
+        if '=' not in sent: continue
+        lhs, rhs = sent.rsplit('=', 1)
+        if norm(lhs).endswith(norm(pm[0])) and re.fullmatch(r'\s*[\d,.]+(?:\s*r\s*\d+)?\s*\.?\s*', rhs):
+            return rhs.strip().rstrip('.')
+    return None
+
+
 def make_item(uid, tr, form, n, l, P, d, info, g, tw):
     from tests import lesson_items as LI
+    d = verb_prompt(dict(d, work=frame_giveaway(d.get('work'))))
     a_full = plain(d.get('a'))
     ans = LI.main_answer(d.get('a'))
     ch = choices_of(d)
@@ -668,6 +731,22 @@ def make_item(uid, tr, form, n, l, P, d, info, g, tw):
     mp = {LI._fmt(k): LI._fmt(v) for k, v in (info.get('mapping') or {}).items() if k != v}
     fp, fa, fk, fhow = form_version(d, ans, ch, g)
     ans, fa = fix_machine(ans, a_full), fix_machine(fa, a_full)        # audit 2: the machine answer splitter
+    if not ch:                                     # QC 15 Dec: the final result, not the list of steps
+        res = result_of_prompt(d.get('prompt'), a_full)
+        if res and '=' in str(ans): ans = res
+        if res and '=' in str(fa): fa = res
+    if isinstance(fa, str): fa = '; '.join(_clean_part(x) for x in fa.split(';')) if ';' in fa else (_clean_part(fa) or fa)
+    if not ch and re.search(r'<\s*,?\s*>|\bwrite\s*<', plain(d.get('prompt')), re.I) and isinstance(fa, str) and ';' not in fa and re.search(r'\d', fa):
+        last = re.split(r',\s*so\s+|;\s*|\.\s+', fa.strip().rstrip('.'))[-1]     # "3/4 = 6/8, so 3/4 > 5/8": the sign (QC 15 Dec)
+        sg = re.findall(r'\s([<>=])\s', f' {last} ')
+        if len(sg) == 1 and len(fa) > 1: fa, fk = sg[0], 'text'
+    places = len(re.findall(r'<span class="box', str(d.get('work') or ''))) + len(svg_cells_of(d))
+    if not ch and fhow != 'paper' and places >= 2 and len([x for x in str(fa).split(';') if x.strip()]) < places:
+        parts = box_answers(dict(answer_full=a_full, answer=ans), places)     # every blank, not only the first (QC 15 Dec)
+        if parts and all(parts):
+            fa, fk = '; '.join(parts), 'text'
+            if 'with a ; between them' not in fp: fp = f'{fp} Type the {places} answers in order, with a ; between them.'
+            fhow = fhow or 'rephrased'
     kind = kind_of(ans, ch)
     if fk == 'number' and ';' in str(fa): fk = None
     if not ch and fhow != 'paper':                 # a Form question must not print its own answer ("Shade 3 blocks" -> 3)
@@ -749,11 +828,16 @@ def gate(uid, tr, forms, by, tw, untested):
             words = re.findall(r"[A-Za-z][A-Za-z'-]*", plain(it.get('prompt')))
             if len(words) > 16: add('WARN', w, 'language', f'prompt has {len(words)} words (the lesson\'s own wording)')
             if it['how'].startswith('as in the lesson'): add('WARN', w, 'numbers', f'no number to change: {it["source"]} of {L["id"]} as the lesson has it')
-        need = {RT.base_code(c) for l in by[tr] for x in lesson_candidates(l, uid) for c in problem_codes(l, x[1].label, g, uid) if on_grade(c, g)}
-        for c in sorted({RT.base_code(c) for l in by[tr] for c in item_codes(l, g, uid) if on_grade(c, g)} - need):
+        claimed = {RT.base_code(c) for l in by[tr] for c in item_codes(l, g, uid) if on_grade(c, g)}
+        need = claimed & {RT.base_code(c) for l in by[tr] if lesson_candidates(l, uid) for c in top_codes(l, g, uid) if on_grade(c, g)}
+        for c in sorted(claimed - need):
             if form == 'pre': add('WARN', name, 'coverage', f'{c}: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)')
         got = {RT.base_code(c) for it in its for c in it['ccss']}
         miss = sorted(need - got)
+        _dom = (re.findall(r'(?:^|\.)(CC|OA|NBT|NF|MD|G)(?:\.|$)', uid) or [None])[0]
+        out_dom = [c for c in miss if _dom and c.split('.')[1] != _dom]     # QC 15 Dec: real chips can sit in a neighbour domain
+        miss = [c for c in miss if c not in out_dom]
+        if out_dom: add('WARN', f'{name} {form}', 'coverage', f'{", ".join(out_dom)} (another domain, taught by these lessons) has no item')
         if miss: add('FAIL', f'{name} {form}', 'coverage', f'misses {", ".join(miss)} (taught by this version\'s lessons)')
     pre, post = forms['pre'], forms['post']
     pre = [it for it in pre if not (it.get('split') and it['split'][2])]      # a split problem counts once
@@ -1229,7 +1313,7 @@ def p1_mode(g):
 
 # ------------------------------------------------------------------ HTML
 def cell(it, n, idx, key=False):
-    c = RT.item_cell(it, n, idx, False, '')
+    c = calc_box(RT.item_cell(it, n, idx, False, ''))
     code = ccss_label(it["ccss"], it["grade"]) if it.get("grade") else " · ".join(it["ccss"])
     tag = f'<div class="ccssl"><span class="ccss">{code}</span></div>'
     wmm = 1.55 * len(code) + 4
@@ -1248,7 +1332,9 @@ def cell(it, n, idx, key=False):
     if key:
         ans = RH.stack_fracs(H.escape(it.get('key_answer') or it['answer_full'] or it['answer']))   # key_answer: audit 05 items
         if 'class="cgrid"' in c and 'calcA' in c[:300]:
-            c = c.replace('<div class="cgrid"></div>', f'<div class="cgrid"><span class="kcalc">{ans}</span></div>', 1)
+            # QC 15 Dec: the answer goes in red in the problem's answer box (calc_box, fill_keys); this note is kept
+            # only when it cannot (then on its own row at the bottom of the card)
+            c = c[:-6] + f'<div class="knote">Answer: {ans}</div>' + c[-6:]
         elif 'class="box dgt"' in str(it.get('work')):
             pass                                        # the digits print in red in their boxes (KEY_DGT_CSS)
         elif re.search(r'<span class="prompt">.*?</span></div>', c, flags=re.S):
@@ -1271,7 +1357,397 @@ def cell(it, n, idx, key=False):
             if kn: c = c.replace(kn.group(0), '<div class="ccssl kline">' + kn.group(0)[:-len(tag)] + '</div>', 1)
             else: c = c.replace(tag, '', 1)
             c = c.replace('<div class="qh">', f'<div class="qh"><span class="ccss qc">{code}</span>', 1)
+        # QC 15 Dec: the note rides on the cell as data-kn, so the key's cell is laid out exactly as the student's
+        # (rows_of, side lines); fill_cell writes the answers in place and puts the note back only when it must
+        notes = re.findall(r'<div class="knote(?: kn5)?">((?:(?!</div>).)*)</div>', c, flags=re.S)
+        if notes:
+            c = re.sub(r'<div class="knote(?: kn5)?">(?:(?!</div>).)*</div>', '', c, flags=re.S).replace('<div class="ccssl kline"></div>', '')
+            gt = c.index('>')
+            c = c[:gt] + f' data-kn="{H.escape(notes[0], quote=True)}"' + c[gt:]
     return c
+
+
+# ------------------------------------------------------------------ QC 15 Dec: shared layout and answer-key fixes
+# (every assessment builder prints its cells with cell(), RT.rows_of and RT.print_pair, so the fixes here reach unit,
+# rung, strand, domain and weekly quiz pages alike)
+CQ_LAST = re.compile(r'(<p class="cq" style="font-size:)([0-9.]+)(mm">)((?:(?!</p>).)*)(</p>)(?=</div><div class="cgrid">)', re.S)
+
+
+def calc_box(c):
+    """a calculation cell (the problem on a white band over grid paper) gets an answer box at the end of its problem
+    line, so the answer is always written in a box in the same place (QC 15 Dec: "85 cm − 13 cm =", "51 + 1")."""
+    if 'calcA' not in c[:300] or 'cqb' in c: return c
+    def one(m):
+        t = m.group(4).rstrip()
+        if not re.search(r'[=<>]\s*$', R2._text(t)): t += ' ='
+        em = max(R2._em(R2._text(t)), 2)
+        f = float(m.group(2))
+        bh = R2.ANS_H.get(R2.GRADE, 15)
+        room = (172 if re.search(r'class="[^"]*\bfull\b', c[:300]) else 86) / max(1, c.count('class="csub"'))
+        br = ''
+        if f * em + 1.6 * bh + 14 > room:                         # the box beside it does not fit: the type shrinks a little,
+            f2 = (room - 1.6 * bh - 14) / em                      # or the box goes on the line under the problem
+            if f2 >= f * .8: f = f2
+            else: br = '<br>'
+        return (f'{m.group(1)}{f:.2f}{m.group(3)}{t} {br}<span class="box cqb" style="height:{bh}mm;width:max(3.2em, {1.6 * bh:.0f}mm)">'
+                f'</span>{m.group(5)}')
+    return CQ_LAST.sub(one, c)
+
+
+def _div_end(h, start):
+    """index just after the </div> that closes the <div ...> opened at start."""
+    depth = 0
+    for t in re.finditer(r'<div\b[^>]*>|</div>', h[start:]):
+        depth += 1 if t.group().startswith('<div') else -1
+        if depth == 0: return start + t.end()
+    return len(h)
+
+
+def _span_end(h, start):
+    """index just after the </span> that closes the <span ...> opened at start."""
+    depth = 0
+    for t in re.finditer(r'<span\b[^>]*>|</span>', h[start:]):
+        depth += 1 if t.group().startswith('<span') else -1
+        if depth == 0: return start + t.end()
+    return len(h)
+
+
+BOX_OPEN = re.compile(r'<span class="box(?P<cls>[^"]*)"(?P<attrs>[^>]*)>')
+_PAREN = re.compile(r'(?<=\S)\s*\((?:[A-Da-d]|[^()]{0,40}[A-Za-z/][^()]{0,40})\)')
+
+
+def _clean_part(x):
+    """one blank's answer as typed: no "(D)" letter, no explanation in brackets, no full stop."""
+    x = _PAREN.sub('', str(x)).strip().rstrip('.').strip()
+    return x
+
+
+def box_answers(it, k):
+    """the item's answer split into k box answers ("5 in each pot. 15 ÷ 3 = 5." -> ["5", "5"]), or None."""
+    for src in (it.get('form_answer'), it.get('answer_full'), it.get('answer')):
+        parts = [x.strip() for x in re.split(r';\s*|\s+·\s+|(?<=[\w)])\.\s+', str(src or '')) if x.strip()]
+        if len(parts) != k and k > 1:            # "200, 30 and 4" / "2 (2/9) and 5 (5/12)": a plain list of k numbers
+            toks = [_clean_part(x) for x in re.split(r',\s*|\s+and\s+|(?<=\d)\.\s+', _clean_part(src or '')) if x.strip()]
+            if len(toks) == k and all(re.fullmatch(r'(QR\s*)?-?[\d,]*\d(\.\d+)?(/\d+)?(\s*[a-zA-Z²]{1,6})?', t) for t in toks): parts = toks
+        if len(parts) != k: continue
+        out = []
+        for x in parts:
+            x = _clean_part(x)
+            if '=' in x: x = x.rsplit('=', 1)[1].strip()
+            m = re.match(r'^(QR\s*)?-?[\d,]+(\.\d+)?(/\d+)?', x)
+            if m and (len(x) <= 8 or not re.search(r'[A-Za-z]{3}', x[m.end():m.end() + 1] or '')): out.append(m.group(0).strip())
+            elif len(x) <= 6: out.append(x)
+            else: return None
+        return out
+    return None
+
+
+_SVG_RECT = re.compile(r'<rect\b[^>]*>')
+_SVG_CIRC = re.compile(r'<circle\b[^>]*>')
+
+
+def _attr(tag, a):
+    m = re.search(rf'\s{a}="(-?[0-9.]+)"', tag)
+    return float(m.group(1)) if m else None
+
+
+def svg_cells(svg):
+    """the write-in cells of a picture as (x, y, w, h) in its own units: cells marked data-cell="1", else (on a
+    picture students write on) white boxes and circles with an outline that have nothing printed in them."""
+    if '<svg' in svg[5:]: return []                       # a picture inside a picture: its units are not the outer ones
+    head = svg[:svg.index('>') + 1]
+    marked = 'data-cell="1"' in svg
+    if not marked and 'data-write' not in head: return []
+    texts = [(_attr(t, 'x'), _attr(t, 'y')) for t in re.findall(r'<text\b[^>]*>', svg)]
+    out = []
+    for m in list(_SVG_RECT.finditer(svg)) + list(_SVG_CIRC.finditer(svg)):
+        t = m.group(0)
+        if 'transform=' in t: continue
+        if marked:
+            if 'data-cell="1"' not in t: continue
+        elif 'data-cell="0"' in t or not re.search(r'fill="(white|#fff|#ffffff)"', t) or 'stroke=' not in t: continue
+        if t.startswith('<rect'):
+            x, y, w, h = (_attr(t, a) for a in ('x', 'y', 'width', 'height'))
+            if None in (x, y, w, h) or not (16 <= h <= 140 and 16 <= w <= 160 and .45 <= w / h <= 2.4): continue
+        else:
+            cx, cy, r = (_attr(t, a) for a in ('cx', 'cy', 'r'))
+            if None in (cx, cy, r) or not 10 <= r <= 80: continue
+            x, y, w, h = cx - r, cy - r, 2 * r, 2 * r
+        if any(tx is not None and ty is not None and x < tx < x + w and y < ty < y + h for tx, ty in texts): continue   # printed already
+        out.append((m.start(), x, y, w, h, m.end()))
+    out.sort()
+    return [o[1:] for o in out]
+
+
+def fill_svg(svg, ans_parts):
+    """the answers in red in a picture's write-in cells: one part per cell, or one number's digits, right-aligned, one
+    per cell in a row (column addition and subtraction). Returns the picture, or None when they do not match."""
+    cells = svg_cells(svg)
+    if not cells or not ans_parts: return None
+    if len(ans_parts) == len(cells) and not (len(cells) > 1 and len(ans_parts) == 1): vals = list(ans_parts)
+    elif len(ans_parts) == 1 and re.fullmatch(r'[\d,]+', ans_parts[0]):
+        ds = [c for c in ans_parts[0] if c.isdigit()]
+        row = all(abs(c[1] - cells[0][1]) < 2 for c in cells)          # one row of cells
+        if not row or len(ds) > len(cells): return None
+        vals = [''] * (len(cells) - len(ds)) + ds
+    else: return None
+    texts = set(re.findall(r'<text\b[^>]*>\s*([^<\s]+)\s*</text>', svg))
+    def norm(v):                       # "2/3 = 6/9" -> "6/9"; a fraction in one cell: the part not printed beside it
+        v = _clean_part(v)
+        if '=' in v: v = v.rsplit('=', 1)[1].strip()
+        f = re.fullmatch(r'(\d+)\s*/\s*(\d+)', v)
+        if f and len(cells) == 1:
+            v = f.group(1) if f.group(2) in texts else f.group(2) if f.group(1) in texts else v
+        return v
+    vals = [norm(v) for v in vals]
+    if any(len(v) > 4 or '/' in v for v in vals): return None      # not one short answer per cell: the note says it
+    out, last = [], 0                  # each answer goes right after its cell, so it is drawn in the cell's own group
+    for (x, y, w, h, end), v in zip(cells, vals):
+        if not v: continue
+        fs = min(h * .7, w * 1.2 / max(1, len(v)))
+        out.append(svg[last:end]); last = end
+        out.append(f'<text x="{x + w / 2:.1f}" y="{y + h / 2 + fs * .36:.1f}" font-family="Andika, sans-serif" font-size="{fs:.1f}" '
+                   f'font-weight="700" fill="#c62828" text-anchor="middle">{H.escape(v)}</text>')
+    out.append(svg[last:])
+    return ''.join(out)
+
+
+def _outer_svgs(c):
+    out, i = [], 0
+    while True:
+        j = c.find('<svg', i)
+        if j < 0: return out
+        depth, k = 0, None
+        for t in re.finditer(r'<svg\b|</svg>', c[j:]):
+            depth += 1 if t.group() == '<svg' else -1
+            if depth == 0: k = j + t.end(); break
+        if k is None: return out
+        out.append((j, k)); i = k
+
+
+def key_note_row(c, note):
+    """the red answer note on a row of its own at the bottom of the card, under everything (QC 15 Dec: never pinned
+    over the picture or the answer boxes). c: one whole cell."""
+    if not note: return c
+    # one short line: stacked fractions as a/b (a stacked fraction made the row twice as tall)
+    note = re.sub(r'<span class="sfrac[^"]*"><span class="fn">((?:(?!</span>).)*)</span><span class="fd">((?:(?!</span>).)*)</span></span>',
+                  r'\1/\2', note)
+    row = f'<div class="knote krow">{note}</div>'
+    c = re.sub(r'class="([^"]*)"', r'class="\1 kr"', c, count=1)
+    if 'mstep' in c[:300] and '<div class="mleft">' in c:
+        i = c.index('<div class="mleft">'); e = _div_end(c, i)
+        return c[:e - 6] + row + c[e - 6:]
+    return c[:-6] + row + c[-6:]
+
+
+def frame_answers(it, k):
+    """each blank's answer read off the answer sentence by the printed frame ("39,474 + ___ = ___" against
+    "39,474 + 1,462 = 40,936" -> ["1,462", "40,936"]), when the frame has exactly k blanks; else None."""
+    w = plain(it.get('work') or '')
+    if w.count('___') != k or k < 1 or not re.search(r'[A-Za-z0-9]', w.replace('___', '')): return None
+    pat = r'[\s,;]*'.join(re.escape(x) for x in re.split(r'\s+', w.strip()))
+    pat = pat.replace(re.escape('___'), r'([^\s,;·][^;·]*?)')
+    for src in (plain(it.get('a') or ''), str(it.get('answer_full') or '')):
+        mm = re.search(pat + r'(?=$|\s|[;·(]|[.,](?:\s|$))', src)
+        if mm and all(x.strip() for x in mm.groups()):
+            out = [_clean_part(x) for x in mm.groups()]
+            if all(out) and all(len(x) <= 10 for x in out): return out
+    return None
+
+
+def circle_in_svg(c, ans):
+    """a "Circle the number" answer drawn in the picture (number cards): a red ring round the one label that reads
+    the answer. The cell, or None when no single label matches."""
+    if not re.fullmatch(r'\d{1,3}|[A-D]', ans or ''): return None
+    hits = []
+    for j, k in _outer_svgs(c):
+        for m in re.finditer(r'<text\b([^>]*)>\s*' + re.escape(ans) + r'\s*</text>', c[j:k]):
+            if 'transform=' in m.group(1) or 'text-anchor="middle"' not in m.group(1): continue
+            x, y, fs = _attr(m.group(0), 'x'), _attr(m.group(0), 'y'), _attr(m.group(0), 'font-size')
+            if None in (x, y, fs): continue
+            hits.append((j + m.end(), x, y, fs))
+    if len(hits) != 1: return None
+    e, x, y, fs = hits[0]
+    ring = (f'<ellipse cx="{x:.1f}" cy="{y - fs * .35:.1f}" rx="{fs * (.55 + .3 * len(ans)):.1f}" ry="{fs * .8:.1f}" fill="none" '
+            f'stroke="#c62828" stroke-width="{max(2, fs * .09):.1f}"/>')
+    return c[:e] + ring + c[e:]
+
+
+def _frac_role(c, pos):
+    """'fn' or 'fd' when the box at pos sits in a stacked fraction's numerator or denominator, else None."""
+    stack = []
+    for t in re.finditer(r'<span\b([^>]*)>|</span>', c[:pos]):
+        if t.group(0) == '</span>':
+            if stack: stack.pop()
+        else:
+            m = re.search(r'class="(fn|fd)\b', t.group(1) or '')
+            stack.append(m.group(1) if m else None)
+    return next((x for x in reversed(stack) if x), None)
+
+
+def frac_slots(c, boxes, it):
+    """the answers of boxes that are stacked fractions (a numerator box, then its denominator box): each fraction of
+    the answer fills one pair ("6/100; 85/100" -> 6, 100, 85, 100). {box index: answer} or {}."""
+    roles = [_frac_role(c, b[0]) for b in boxes]
+    units, i = [], 0
+    while i < len(roles):
+        if roles[i] == 'fn' and i + 1 < len(roles) and roles[i + 1] == 'fd': units.append((i, i + 1)); i += 2
+        else: units.append((i,)); i += 1
+    if len(units) == len(boxes): return {}
+    parts = box_answers(it, len(units))
+    if not parts:
+        src = _clean_part(str(it.get('answer_full') or it.get('answer') or ''))
+        src = src.rsplit('=', 1)[1] if src.count('=') == 1 and len(units) == 1 else src
+        fr = re.findall(r'\d+\s*/\s*\d+|\d[\d,.]*', src)
+        parts = fr if len(fr) == len(units) else None
+    if not parts: return {}
+    out = {}
+    for u, v in zip(units, parts):
+        f = re.fullmatch(r'(?:\d+\s+)?(\d+)\s*/\s*(\d+)', v.strip())
+        if len(u) == 2:
+            if not f: return {}
+            out[u[0]], out[u[1]] = f.group(1), f.group(2)
+        else: out[u[0]] = v
+    return out
+
+
+def fill_cell(c, it):
+    """the key of one cell (c: the whole cell): the answers in red in its boxes (digit boxes digit by digit), its
+    True / False picks and choices circled, its picture's write-in cells filled. The red note "Answer: ..." stays only
+    when something could not be filled, and then on its own row at the bottom of the card."""
+    gt = c.index('>')
+    notes = [H.unescape(x) for x in re.findall(r' data-kn="([^"]*)"', c[:gt])]
+    c = re.sub(r' data-kn="[^"]*"', '', c[:gt]) + c[gt:]
+    notes += re.findall(r'<div class="knote(?: kn5)?">((?:(?!</div>).)*)</div>', c, flags=re.S)
+    c = re.sub(r'<div class="knote(?: kn5)?">(?:(?!</div>).)*</div>', '', c, flags=re.S)
+    c = c.replace('<div class="ccssl kline"></div>', '')
+    done = 0                                                    # 1: every answer place filled, 2: nothing to fill
+    frames = re.findall(r'<p class="frame">(?:(?!</p>).)*?<span class="pick">', c, flags=re.S)
+    if frames and 'class="box' not in c:              # True / False (or other) picks, one row per sentence: circle the right one
+        parts = [re.split(r'[\s(]', x.strip(), 1)[0].rstrip('.,').lower()
+                 for x in re.split(r'(?<=[\w)])\.\s+|;\s*', str(it.get('answer_full') or '')) if x.strip()]
+        rows = [r for r in re.finditer(r'<p class="frame">(?:(?!</p>).)*</p>', c, flags=re.S) if 'class="pick"' in r.group(0)]
+        if parts and len(parts) == len(rows):
+            ok, res, last = 0, [], 0
+            for r, want in zip(rows, parts):
+                seg = r.group(0)
+                seg2 = re.sub(r'<span class="pick">([^<]*)</span>', lambda mm: (f'<span class="pick kc">{mm.group(1)}</span>'
+                              if mm.group(1).strip().lower() == want else mm.group(0)), seg)
+                ok += seg2 != seg
+                res.append(c[last:r.start()] + seg2); last = r.end()
+            res.append(c[last:])
+            if ok == len(rows): c = ''.join(res); done = 1
+    boxes = [(m.start(), _span_end(c, m.start()), m) for m in BOX_OPEN.finditer(c)]
+    boxes = [b for k, b in enumerate(boxes) if not any(o[0] < b[0] < o[1] for o in boxes[:k])]   # outer boxes only
+    filled_boxes = False
+    if boxes and it.get('kind') != 'choice':
+        noan = [k for k, b in enumerate(boxes) if 'data-an="' not in b[2].group('attrs')]
+        per = {}
+        fm = frame_answers(it, len(boxes))
+        if fm:                                         # the answer read off the sentence itself wins over a guessed data-an
+            boxes = [(b0, b1, m) for b0, b1, m in boxes]
+            c2 = c
+            for b0, b1, m in reversed(boxes):
+                if 'data-an="' in m.group('attrs'):
+                    tag = re.sub(r'\s*data-an="[^"]*"', '', m.group(0))
+                    c2 = c2[:b0] + tag + c2[b0 + len(m.group(0)):]
+            if c2 != c:
+                c = c2
+                boxes = [(m.start(), _span_end(c, m.start()), m) for m in BOX_OPEN.finditer(c)]
+                boxes = [b for k, b in enumerate(boxes) if not any(o[0] < b[0] < o[1] for o in boxes[:k])]
+            noan = list(range(len(boxes)))
+            per = dict(enumerate(fm))
+        if noan and not per:
+            allp = box_answers(it, len(boxes))
+            if allp: per = {k: allp[k] for k in noan}
+            else:
+                some = box_answers(it, len(noan)) if len(noan) < len(boxes) else None
+                if some: per = dict(zip(noan, some))
+                else: per = frac_slots(c, boxes, it)
+        for k, v in list(per.items()):                 # a fraction answer for one box of a stacked fraction: its own part
+            f = re.fullmatch(r'(\d+)\s*/\s*(\d+)', str(v))
+            role = _frac_role(c, boxes[k][0])
+            if f and role: per[k] = f.group(1) if role == 'fn' else f.group(2)
+        n_ok, res, last = 0, [], 0
+        for k, (b0, b1, m) in enumerate(boxes):
+            res.append(c[last:b0]); last = b1
+            seg = c[b0:b1]
+            an = re.search(r'data-an="([^"]*)"', m.group('attrs'))
+            ans = H.unescape(an.group(1)) if an else per.get(k)
+            if 'class="kd"' in seg or 'class="kan"' in seg or 'data-d="' in seg:     # filled already (a dgt box prints its digits from data-d)
+                res.append(seg); n_ok += 1; continue
+            if ans is None:
+                res.append(seg); continue
+            if 'dstrip' in m.group('cls') or 'dgt' in m.group('cls'):
+                ds = iter([ch for ch in ans if ch.isdigit()])
+                seg2 = re.sub(r'<span class="dc"></span>', lambda mm: f'<span class="dc"><span class="kd">{next(ds, "")}</span></span>', seg)
+                if seg2 == seg and '<span class="dc"' not in seg: seg2 = seg[:m.end() - b0] + f'<span class="kan">{H.escape(ans)}</span>' + seg[m.end() - b0:]
+                seg = seg2
+            else:
+                lim = 3 if 'cqb' in m.group('cls') else 5
+                fs = '' if len(ans) <= lim else f' style="font-size:{max(.45, lim / len(ans)):.2f}em"'
+                seg = seg[:m.end() - b0] + f'<span class="kan"{fs}>{H.escape(ans)}</span>' + seg[m.end() - b0:]
+            res.append(seg); n_ok += 1
+        res.append(c[last:])
+        c = ''.join(res)
+        filled_boxes = n_ok == len(boxes)
+        if filled_boxes: done = 1
+    if not done and not boxes and it.get('kind') != 'choice':      # the picture's own write-in cells (column frames, tracks, part-whole circles)
+        svgs = _outer_svgs(c)
+        cand = [(j, k) for j, k in svgs if svg_cells(c[j:k])]
+        if len(cand) == 1:
+            j, k = cand[0]
+            n = len(svg_cells(c[j:k]))
+            parts = box_answers(it, n) if n > 1 else None
+            lead = lambda x: (re.fullmatch(r'(\d[\d,]*)\s*[A-Za-z²]{0,6}\.?', _clean_part(x or '')) or ['', ''])[1]   # "93 cm" -> "93"
+            cands = ([parts] if parts else []) + [[_clean_part(it.get('answer') or '')], [lead(it.get('answer'))], [lead(it.get('paper_answer'))]]
+            frs = re.findall(r'(\d+)\s*/\s*(\d+)', _clean_part(it.get('answer_full') or it.get('answer') or ''))
+            cl = svg_cells(c[j:k])
+            if frs and 2 * len(frs) == n and all(abs(cl[2 * i][0] - cl[2 * i + 1][0]) < 3 and cl[2 * i + 1][1] > cl[2 * i][1] for i in range(len(frs))):
+                cands.insert(0, [x for f in frs for x in f])      # stacked fractions in the picture: numerator, then denominator
+            for p in cands:
+                s2 = fill_svg(c[j:k], [x for x in p if x])
+                if s2: c = c[:j] + s2 + c[k:]; done = 1; break
+    if not done and not boxes and re.match(r'\s*circle\b', plain(it.get('prompt')), re.I):
+        c2 = circle_in_svg(c, _clean_part(it.get('paper_answer') or it.get('answer') or ''))
+        if c2: c, done = c2, 1
+    if it.get('kind') == 'choice' and re.search(r'class="[^"]*\bkc\b', c): done = 1      # the right choice is circled
+    if not done and re.search(r'class="pick kc"|class="ch[^"]*\bkc\b', c): done = 1
+    if done or not notes: return c
+    return key_note_row(c, notes[0])
+
+
+def fill_keys(pool, its):
+    """the key: each cell's answers filled in (fill_cell). its: the items by data-q index (a list, or a dict)."""
+    get = its.get if isinstance(its, dict) else (lambda i: its[i] if 0 <= i < len(its) else None)
+    out, pos = [], 0
+    for m in re.finditer(r'<div data-q="youdo-(\d+)"', pool):
+        if m.start() < pos: continue
+        it = get(int(m.group(1)))
+        if it is None: continue
+        e = _div_end(pool, m.start())
+        out.append(pool[pos:m.start()]); out.append(fill_cell(pool[m.start():e], it)); pos = e
+    out.append(pool[pos:])
+    return ''.join(out)
+
+
+def key_accept(it):
+    """the key table's "Counts as right" / "Accepted forms": the whole answer of a question with several boxes (QC
+    15 Dec: "900" was shown for 90 and 900), else every accepted form of the one answer."""
+    acc = list(it.get('accept') or [])
+    full = str(it.get('answer_full') or '').strip()
+    ans = str(it.get('answer') or '').strip()
+    fa = [a for a in (it.get('form_accept') or []) if a]
+    multi = len(re.findall(r'<span class="box', str(it.get('work') or ''))) >= 2 or len(svg_cells_of(it)) >= 2
+    if multi and full and ans != full and it.get('kind') != 'choice':
+        whole = [a for a in fa if ';' in a] or [full.rstrip('.')]
+        return list(dict.fromkeys(whole))
+    return acc
+
+
+def svg_cells_of(it):
+    w = str(it.get('work') or '') + str(it.get('svg') or '')
+    return [x for j, k in _outer_svgs(w) for x in svg_cells(w[j:k])]
 
 
 def build_html(uid, tr, form, its, key=False, part1=None):
@@ -1326,9 +1802,11 @@ def build_html(uid, tr, form, its, key=False, part1=None):
     style = (css + R2.LAYOUT_CSS + R2.GRADE_CSS + (R2.PK_CSS if pk else '') + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + CSS3
              + (KEY_DGT_CSS if key else '') + NUM_CSS + (P1_CSS if p1 else ''))
     body = f'pk fillg {R2.GRADE_SCALE["PK4"]}' if pk else RT._grade_body(g)
+    pool = ''.join(blocks)
+    if key: pool = fill_keys(pool, {**{it['n'] - 1: it for it in (p1 or [])}, **{k0 + i: it for i, it in enumerate(its)}})
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{style}</style></head><body class="{body}">'
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
-            f'<div id="pages"></div><div id="pool">{"".join(blocks)}</div><script>{R2.PAGINATE_JS}</script></body></html>')
+            f'<div id="pages"></div><div id="pool">{pool}</div><script>{R2.PAGINATE_JS}</script></body></html>')
 
 
 def p1_notes(uid, part1, title):
@@ -1348,7 +1826,7 @@ def p1_notes(uid, part1, title):
                     f'<td></td></tr>')
     rows = []
     for it in p1:
-        acc = ' · '.join(H.escape(a) for a in it['accept'])
+        acc = ' · '.join(H.escape(a) for a in key_accept(it))
         link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(it["lesson_title"])}</a>'
         rows.append(f'<tr><td class="n">{it["n"]}</td><td class="ans">{RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'
                     f'<td>{RH.stack_fracs(acc)}</td><td>{"<br>".join(it["ccss"])}</td>'
@@ -1381,7 +1859,7 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
     k0 = len(p1) if p1 else 0
     rows = []
     for it in its:
-        acc = ' · '.join(H.escape(a) for a in it['accept'])
+        acc = ' · '.join(H.escape(a) for a in key_accept(it))
         link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(it["lesson_title"])}</a>'
         rows.append(f'<tr><td class="n">{k0 + it["n"]}</td><td class="ans">{RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'
                     f'<td>{RH.stack_fracs(acc)}</td><td>{"<br>".join(ccss_label([c], it["grade"]) if it.get("grade") else c for c in it["ccss"])}</td>'
@@ -1453,6 +1931,7 @@ def build_test(uid, tr, form, its, by, tw, untested, fc, report, part1=None, _re
                           doc=doc, kdoc=kdoc, items=len(all_its), grade=GNAME[g], its=all_its))
     for x in r['findings']:            # the lesson rule "a calculation cell is mostly grid paper" is advice on a test
         if x['rule'] == 'calc' and x['level'] == 'FAIL': x['level'] = 'WARN'; x['msg'] += ' (test: WARN)'
+    r['findings'] = [x for x in r['findings'] if not (x['rule'] == 'calc' and 'has an answer box' in x['msg'])]   # QC 15 Dec: on purpose (calc_box)
     for a in asr:                      # the pages as printed (after assessment_space): no answer row out of its cell
         for pg, over in a.get('cell_over') or []:
             lv = 'WARN' if a['file'].endswith('-key.html') and over < 1.5 else 'FAIL'     # a key's red note by a hair: WARN

@@ -602,7 +602,9 @@ def one(f, fc, hops=None, pdf=False, tops=None):
             for k in wps:
                 if k in sizes and sizes[k][1] > 40:
                     f_ = max(.5, (sizes[k][1] - d - 6) / sizes[k][1])
-                    sizes[k] = (sizes[k][0] * f_, sizes[k][1] * f_) + tuple(sizes[k][2:]); hit = True
+                    # min-height 0: a least height from the picture's def (number space, detail) would keep its box as
+                    # tall, so the shrink never cleared the overflow and ran 4 times (QC 15 Dec: key pictures at 1/5 size)
+                    sizes[k] = (sizes[k][0] * f_, sizes[k][1] * f_, sizes[k][2] if len(sizes[k]) > 2 else None, True); hit = True
         if not hit: break
         sized = setsizes(strip_sizes(sized), sizes)
         page, sp = space(sized, doc0, sizes, share=False)
