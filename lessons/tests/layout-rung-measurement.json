@@ -1,72 +1,222 @@
 {
- "RUNG.measurement.PK rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.measurement.PK rung-post": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 5
- },
- "RUNG.measurement.K rung-pre": {
-  "pages": 4,
-  "fail": 0,
-  "warn": 2
- },
- "RUNG.measurement.K rung-post": {
-  "pages": 4,
-  "fail": 0,
-  "warn": 2
- },
- "RUNG.measurement.G1 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 2
- },
- "RUNG.measurement.G1 rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 2
- },
- "RUNG.measurement.G2 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.measurement.G2 rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.measurement.G3 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 2
- },
- "RUNG.measurement.G3 rung-post": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 2
- },
- "RUNG.measurement.G4 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 6
- },
- "RUNG.measurement.G4 rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.measurement.G5 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.measurement.G5 rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 1
+ "gate": [
+  {
+   "rung": "RUNG.measurement.PK",
+   "test": true,
+   "fail": 0,
+   "skills": 4,
+   "n_crit": 4,
+   "n_crit_all": 7,
+   "roles": [
+    "key skill"
+   ],
+   "items": 8,
+   "warn": 36,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.K",
+   "test": true,
+   "fail": 0,
+   "skills": 4,
+   "n_crit": 4,
+   "n_crit_all": 4,
+   "roles": [
+    "key skill"
+   ],
+   "items": 8,
+   "warn": 26,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.G1",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 6,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 21,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 14,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 31,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 7,
+   "n_crit": 7,
+   "n_crit_all": 10,
+   "roles": [
+    "key skill"
+   ],
+   "items": 14,
+   "warn": 39,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 7,
+   "n_crit": 7,
+   "n_crit_all": 9,
+   "roles": [
+    "key skill"
+   ],
+   "items": 14,
+   "warn": 42,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.G5",
+   "test": true,
+   "fail": 0,
+   "skills": 7,
+   "n_crit": 7,
+   "n_crit_all": 8,
+   "roles": [
+    "key skill"
+   ],
+   "items": 14,
+   "warn": 42,
+   "dropped": {},
+   "not_used": [
+    {
+     "step": "g5-calculate-with-metric-measures",
+     "role": "key skill",
+     "why": "only one problem makes an item"
+    }
+   ]
+  }
+ ],
+ "layout": {
+  "RUNG.measurement.PK rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.measurement.PK rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.measurement.PK rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.measurement.K rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.measurement.K rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.measurement.K rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.measurement.G1 rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.measurement.G1 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.measurement.G1 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 7
+  },
+  "RUNG.measurement.G2 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.measurement.G2 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.measurement.G2 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 9
+  },
+  "RUNG.measurement.G3 rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.measurement.G3 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 9
+  },
+  "RUNG.measurement.G3 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.measurement.G4 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 9
+  },
+  "RUNG.measurement.G4 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 10
+  },
+  "RUNG.measurement.G4 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.measurement.G5 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.measurement.G5 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.measurement.G5 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 7
+  }
  }
 }

@@ -1,0 +1,1131 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G5.G",
+ "name": "Geometry",
+ "grade": "G5",
+ "strand": "Geometry",
+ "slug": "domain-g5-g",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G4_Read_and_plot_coordinates",
+     "title": "Read and plot coordinates",
+     "week": "W10",
+     "codes": [
+      "5.G.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Line_graphs",
+     "title": "Line graphs",
+     "week": "W26",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Draw_line_graphs",
+     "title": "Draw line graphs",
+     "week": "W26",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+     "title": "Classify two-dimensional figures in a hierarchy",
+     "week": "W27",
+     "codes": [
+      "5.G.B.3",
+      "5.G.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 22,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 1",
+      "rule": "alignment",
+      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 2",
+      "rule": "alignment",
+      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Read_and_plot_coordinates as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 5",
+      "rule": "alignment",
+      "msg": "G4_Draw_line_graphs is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 6",
+      "rule": "alignment",
+      "msg": "G4_Draw_line_graphs is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 1",
+      "rule": "alignment",
+      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 2",
+      "rule": "alignment",
+      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Read_and_plot_coordinates as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 5",
+      "rule": "alignment",
+      "msg": "G4_Draw_line_graphs is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 6",
+      "rule": "alignment",
+      "msg": "G4_Draw_line_graphs is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Draw_line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g5-g/domain-pre.pdf",
+     "key": "domain-g5-g/domain-pre-key.pdf",
+     "pages": 3,
+     "minutes": 16,
+     "items": [
+      {
+       "id": "DOMAIN_G5_G-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Plot (0, 5). Label it B.",
+       "form_prompt": "Plot (0, 5). Label it B. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B on the y-axis at 5",
+       "answer_full": "B on the y-axis at 5.",
+       "points": 1,
+       "help": "Say: \"Plot (0, 5). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot (0, 5). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Read_and_plot_coordinates",
+        "title": "Read and plot coordinates",
+        "url": "/lessons/g4-read-and-plot-coordinates/",
+        "week": "W10",
+        "problem": "Exit ticket 2",
+        "helper": "hstack",
+        "slug": "g4-read-and-plot-coordinates"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Write the coordinates of A, B and C.",
+       "form_prompt": "Write the coordinates of A, B and C.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A (1, 7), B (6, 9), C (8, 2)",
+       "points": 1,
+       "help": "Say: \"Write the coordinates of A, B and C.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the coordinates of A, B and C.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Read_and_plot_coordinates",
+        "title": "Read and plot coordinates",
+        "url": "/lessons/g4-read-and-plot-coordinates/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "hstack",
+        "slug": "g4-read-and-plot-coordinates"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find how far the bike has gone after 5 hours.",
+       "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16",
+       "answer_full": "16",
+       "points": 1,
+       "help": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "BIKE",
+        "slug": "g5-line-graphs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find how much colder London is than Doha in March.",
+       "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "25; 10; 15",
+       "accept": [
+        "25; 10; 15",
+        "25, 10, 15"
+       ],
+       "paper_answer": "25 − 10 = 15",
+       "answer_full": "25 − 10 = 15",
+       "points": 1,
+       "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "Name",
+        "slug": "g5-line-graphs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Plot the points. Join them with a ruler.",
+       "form_prompt": "Plot the points. Join them with a ruler. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Points",
+       "answer_full": "Points (1, 3), (2, 5), (3, 4), (4, 8) joined.",
+       "points": 1,
+       "help": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot the points. Join them with a ruler.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "G",
+        "slug": "g4-draw-line-graphs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form_prompt": "The data is 4, 7, 9 and 12. Circle the best scale.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 1s",
+        "b) 10s",
+        "c) 100s"
+       ],
+       "answer": "a) 1s",
+       "accept": [
+        "a) 1s",
+        "a",
+        "1s"
+       ],
+       "paper_answer": "a) 1s",
+       "answer_full": "a) 1s",
+       "points": 1,
+       "help": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The data is 4, 7, 9 and 12. Circle the best scale.\" Read the choices: \"a) 1s\", \"b) 10s\", \"c) 100s\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 1s b) 10s c) 100s",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-draw-line-graphs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
+       "prompt": "Circle True or False. All squares are rhombuses.",
+       "form_prompt": "Circle True or False. All squares are rhombuses.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "answer": "True",
+       "accept": [
+        "True"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks the right angles stop a square being a rhombus)",
+       "points": 1,
+       "help": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A True B False",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "quads_row",
+        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "mistakes": {
+        "False": "thinks the right angles stop a square being a rhombus"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
+       "prompt": "Circle every name for this rhombus.",
+       "form_prompt": "Circle every name for this rhombus.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "rhombus",
+        "square"
+       ],
+       "answer": "quadrilateral and parallelogram and rhombus",
+       "accept": [
+        "quadrilateral",
+        "parallelogram",
+        "rhombus"
+       ],
+       "paper_answer": "quadrilateral and parallelogram and rhombus",
+       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
+       "points": 1,
+       "help": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A quadrilateral B parallelogram C rectangle D rhombus E square",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "quad",
+        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
+        "square": "equal sides make it a square (a square also needs right angles)"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      }
+     ],
+     "week": "W26"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g5-g/domain-post.pdf",
+     "key": "domain-g5-g/domain-post-key.pdf",
+     "pages": 2,
+     "minutes": 16,
+     "items": [
+      {
+       "id": "DOMAIN_G5_G-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Plot (0, 6). Label it B.",
+       "form_prompt": "Plot (0, 6). Label it B. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B on the y-axis at 6",
+       "answer_full": "B on the y-axis at 6.",
+       "points": 1,
+       "help": "Say: \"Plot (0, 6). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot (0, 6). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-1.png",
+       "source_lesson": {
+        "id": "G4_Read_and_plot_coordinates",
+        "title": "Read and plot coordinates",
+        "url": "/lessons/g4-read-and-plot-coordinates/",
+        "week": "W10",
+        "problem": "Exit ticket 2",
+        "helper": "hstack",
+        "slug": "g4-read-and-plot-coordinates"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Plot the 3 points. Label them.",
+       "form_prompt": "Plot the 3 points. Label them. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "D",
+       "answer_full": "D (3, 8), E (6, 2), F (0, 4) on the y-axis.",
+       "points": 1,
+       "help": "Say: \"Plot the 3 points. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot the 3 points. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-2.png",
+       "source_lesson": {
+        "id": "G4_Read_and_plot_coordinates",
+        "title": "Read and plot coordinates",
+        "url": "/lessons/g4-read-and-plot-coordinates/",
+        "week": "W10",
+        "problem": "You Do 2",
+        "helper": "hstack",
+        "slug": "g4-read-and-plot-coordinates"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find how far the bike has gone after 1 hour.",
+       "form_prompt": "Find how far the bike has gone after 1 hour. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-3.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "BIKE",
+        "slug": "g5-line-graphs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Find the height of the plant after 5 weeks.",
+       "form_prompt": "Find the height of the plant after 5 weeks. ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Say: \"Find the height of the plant after 5 weeks.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the height of the plant after 5 weeks.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "PLANT",
+        "slug": "g5-line-graphs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Draw a line graph of the temperature.",
+       "form_prompt": "Draw a line graph of the temperature. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Points 24, 27, 30, 33, 35, 34 plotted above each time and joined",
+       "answer_full": "Points 24, 27, 30, 33, 35, 34 plotted above each time and joined.",
+       "points": 1,
+       "help": "Say: \"Draw a line graph of the temperature.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a line graph of the temperature.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-5.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W26",
+        "problem": "You Do 4",
+        "helper": "tg",
+        "slug": "g4-draw-line-graphs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
+       "prompt": "Time goes on which axis? Circle one.",
+       "form_prompt": "Time goes on which axis? Circle one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) horizontal (across)",
+        "b) vertical (up)"
+       ],
+       "answer": "a) horizontal",
+       "accept": [
+        "a) horizontal",
+        "a",
+        "horizontal"
+       ],
+       "paper_answer": "a) horizontal",
+       "answer_full": "a) horizontal",
+       "points": 1,
+       "help": "Say: \"Time goes on which axis? Circle one.\" Read the choices: \"a) horizontal (across)\", \"b) vertical (up)\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Time goes on which axis? Circle one.\" Read the choices: \"a) horizontal (across)\", \"b) vertical (up)\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) horizontal (across) b) vertical (up)",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-6.png",
+       "source_lesson": {
+        "id": "G4_Draw_line_graphs",
+        "title": "Draw line graphs",
+        "url": "/lessons/g4-draw-line-graphs/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "Constant",
+        "slug": "g4-draw-line-graphs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
+       "prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "answer": "True",
+       "accept": [
+        "True"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks a rhombus is not a parallelogram because its sides slant)",
+       "points": 1,
+       "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A True B False",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-7.png",
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "quads_row",
+        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "mistakes": {
+        "False": "thinks a rhombus is not a parallelogram because its sides slant"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
+       "prompt": "Circle every name for this parallelogram.",
+       "form_prompt": "Circle every name for this parallelogram.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "rhombus",
+        "square"
+       ],
+       "answer": "quadrilateral and parallelogram",
+       "accept": [
+        "quadrilateral",
+        "parallelogram"
+       ],
+       "paper_answer": "quadrilateral and parallelogram",
+       "answer_full": "quadrilateral and parallelogram (rectangle = any 4-sided shape is a rectangle (a parallelogram needs no right angles); rhombus = any slanted shape is a rhombus (a rhombus needs 4 equal sides); square = a square needs 4 equal sides and 4 right angles)",
+       "points": 1,
+       "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A quadrilateral B parallelogram C rectangle D rhombus E square",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-8.png",
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "week": "W27",
+        "problem": "You Do 7",
+        "helper": "quad",
+        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "rectangle": "any 4-sided shape is a rectangle (a parallelogram needs no right angles)",
+        "rhombus": "any slanted shape is a rhombus (a rhombus needs 4 equal sides)",
+        "square": "a square needs 4 equal sides and 4 right angles"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W26-W28"
+        }
+       ]
+      }
+     ],
+     "week": "W28"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "G",
+ "domain_name": "Geometry",
+ "blocks": [
+  {
+   "id": "5",
+   "weeks": "W26-W28"
+  }
+ ],
+ "pre_week": "W26",
+ "post_week": "W28",
+ "standards_taught": [
+  "5.G.A.1",
+  "5.G.A.2",
+  "5.G.B.3",
+  "5.G.B.4"
+ ],
+ "standards_covered": [
+  "5.G.A.1",
+  "5.G.A.2",
+  "5.G.B.3",
+  "5.G.B.4"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

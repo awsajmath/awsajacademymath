@@ -1,0 +1,1276 @@
+{
+ "strand": "Operations and Algebra",
+ "skills": [
+  {
+   "id": "word",
+   "name": "Solve word problems",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-add-more",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-addition-problems",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-solve-one-step-word-problems-using-bar-models",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-two-step-word-problems-with-the-four-operations",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-solve-multi-step-problems",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "patterns",
+   "name": "Find and extend patterns",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-copy-and-continue-simple-patterns",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-patterns-with-2d-and-3d-shapes",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-in-10s",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-in-2s-5s-and-10s",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-spot-the-pattern",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-patterns-on-the-multiplication-table",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-extend-growing-shape-patterns",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-generate-two-sequences-using-two-different-rules",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-form-ordered-pairs-from-corresponding-terms",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "name": "Rules and function machines",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-1-more",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-add-or-subtract-1-or-2",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-10-more-10-less",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-find-1-10-or-100-more-or-less",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-find-the-rule-in-an-input-output-table",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-1-step-function-machines",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-2-step-function-machines",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "expr",
+   "name": "Write and evaluate expressions",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-combine-2-groups",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-write-number-sentences",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-three-1-digit-numbers",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-compare-number-sentences",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multi-step-addition-and-subtraction-problems",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-compare-calculations",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-order-of-operations",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "unknown",
+   "name": "Find the unknown number",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-how-many-did-i-add",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-missing-number-problems",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-missing-number-problems",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-inverse-operations",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-two-step-word-problems-with-the-four-operations",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-find-missing-numbers",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-inverse-operations-addition-and-subtraction",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-form-expressions",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-form-equations",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-solve-1-step-equations",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "props",
+   "name": "Use multiplication properties",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-make-arrays",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-use-arrays",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-use-arrays",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "name": "Compare: add or multiply",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compare-numbers-to-10",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-subtraction-finding-the-difference",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-doubling-and-halving",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-scaling",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-find-the-rule-in-an-input-output-table",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-add-or-multiply",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "calc",
+   "name": "Multiply and divide methods",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-add-equal-groups",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-use-arrays",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-informal-written-methods-for-multiplication",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-2",
+     "key": false
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "slug": "pk-deepen-understanding",
+   "grade": "PK",
+   "skills": [
+    "word"
+   ],
+   "requires": [
+    "pk-compare-amounts",
+    "pk-find-4-and-5"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "PK consolidation task (float and sink: count, change, try again). No grade below PK, so no ladder."
+  },
+  {
+   "slug": "pk-patterns-and-relationships",
+   "grade": "PK",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "pk-compare-length",
+    "pk-play-with-and-build-doubles"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "The content is measuring with rods (4 small rods = 1 long rod; double), not patterns. No grade below PK, so no ladder."
+  },
+  {
+   "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+   "grade": "G2",
+   "skills": [
+    "calc",
+    "props"
+   ],
+   "requires": [
+    "g2-related-calculations",
+    "g2-partition-numbers-to-100"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-use-arrays"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Belongs in Multiplication and Division (see strand_moves). Not in a unit. Same I can line as g3-multiply-a-2-digit-number-by-a-1-digit-number."
+  },
+  {
+   "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange",
+   "grade": "G2",
+   "skills": [
+    "calc"
+   ],
+   "requires": [
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g2-related-calculations"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-use-arrays"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Belongs in Multiplication and Division (see strand_moves). Not in a unit."
+  },
+  {
+   "slug": "g2-the-2-4-and-8-times-tables",
+   "grade": "G2",
+   "skills": [
+    "calc"
+   ],
+   "requires": [
+    "g2-the-4-times-table",
+    "g2-the-8-times-table",
+    "g2-doubling-and-halving"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Belongs in Multiplication and Division (see strand_moves). Not in a unit. The skill is doubling."
+  },
+  {
+   "slug": "g2-solve-one-step-word-problems-using-bar-models",
+   "grade": "G2",
+   "skills": [
+    "word"
+   ],
+   "requires": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g2-make-decisions"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+   "grade": "G2",
+   "skills": [
+    "word",
+    "expr"
+   ],
+   "requires": [
+    "g2-solve-one-step-word-problems-using-bar-models",
+    "g1-mixed-addition-and-subtraction"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-2",
+   "grade": "G3",
+   "skills": [
+    "calc"
+   ],
+   "requires": [
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders"
+   ],
+   "ladder": [
+    "pk-even-and-odd-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Belongs in Multiplication and Division (see strand_moves). Not in a unit. Remainders are taught again in g4-divide-with-remainders."
+  },
+  {
+   "slug": "g3-informal-written-methods-for-multiplication",
+   "grade": "G3",
+   "skills": [
+    "calc"
+   ],
+   "requires": [
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-use-arrays",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange"
+   ],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "Belongs in Multiplication and Division (see strand_moves). Duplicates g3-multiply-a-2-digit-number-by-a-1-digit-number (partition, multiply each part, add)."
+  },
+  {
+   "slug": "g3-find-the-rule-in-an-input-output-table",
+   "grade": "G3",
+   "skills": [
+    "rules",
+    "patterns"
+   ],
+   "requires": [
+    "g3-the-3-6-and-9-times-tables",
+    "g2-find-1-10-or-100-more-or-less"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-add-or-subtract-1-or-2",
+    "g1-10-more-10-less",
+    "g2-find-1-10-or-100-more-or-less"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Ladder: apply one rule to a number (1 more, 10 more, 100 more) before finding the rule."
+  },
+  {
+   "slug": "g3-patterns-on-the-multiplication-table",
+   "grade": "G3",
+   "skills": [
+    "patterns"
+   ],
+   "requires": [
+    "g3-12-times-table-and-division-facts",
+    "g2-odd-and-even-numbers",
+    "g3-the-3-6-and-9-times-tables"
+   ],
+   "ladder": [
+    "pk-copy-and-continue-simple-patterns",
+    "k-count-in-10s",
+    "g1-count-in-2s-5s-and-10s",
+    "g2-odd-and-even-numbers"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+   "grade": "G3",
+   "skills": [
+    "props",
+    "expr"
+   ],
+   "requires": [
+    "g2-use-arrays",
+    "g3-multiply-by-1-and-0",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-use-arrays"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Arrays show the commutative property; x1 and x0 the identity; partitioning the distributive."
+  },
+  {
+   "slug": "g3-two-step-word-problems-with-the-four-operations",
+   "grade": "G3",
+   "skills": [
+    "word",
+    "unknown"
+   ],
+   "requires": [
+    "g2-solve-two-step-word-problems-identifying-both-operations",
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g2-solve-two-step-word-problems-identifying-both-operations"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Also the first lesson that uses a letter (n) for the unknown."
+  },
+  {
+   "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+   "grade": "G4",
+   "skills": [
+    "patterns",
+    "rules"
+   ],
+   "requires": [
+    "g3-find-the-rule-in-an-input-output-table",
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-add-or-subtract-1-or-2",
+    "g1-10-more-10-less",
+    "g2-find-1-10-or-100-more-or-less",
+    "g3-find-the-rule-in-an-input-output-table"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Teach first in the unit."
+  },
+  {
+   "slug": "g4-extend-growing-shape-patterns",
+   "grade": "G4",
+   "skills": [
+    "patterns"
+   ],
+   "requires": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern",
+    "g3-find-the-rule-in-an-input-output-table"
+   ],
+   "ladder": [
+    "pk-copy-and-continue-simple-patterns",
+    "k-patterns-with-2d-and-3d-shapes",
+    "g1-make-patterns-with-2d-and-3d-shapes",
+    "g2-spot-the-pattern",
+    "g3-find-the-rule-in-an-input-output-table"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Lower rungs are repeating shape patterns; growing patterns start with number patterns in G2."
+  },
+  {
+   "slug": "g4-find-emergent-features-e-g-units-digit-cycle",
+   "grade": "G4",
+   "skills": [
+    "patterns"
+   ],
+   "requires": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern",
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "ladder": [
+    "pk-copy-and-continue-simple-patterns",
+    "k-count-in-10s",
+    "g1-count-in-2s-5s-and-10s",
+    "g2-odd-and-even-numbers",
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Part of 4.OA.C.5 but no later lesson depends on it."
+  },
+  {
+   "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+   "grade": "G4",
+   "skills": [
+    "word"
+   ],
+   "requires": [
+    "g4-divide-with-remainders",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g2-solve-two-step-word-problems-identifying-both-operations",
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-add-or-multiply",
+   "grade": "G5",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-subtraction-finding-the-difference",
+    "g1-doubling-and-halving",
+    "g2-scaling",
+    "g3-find-the-rule-in-an-input-output-table",
+    "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Step 1 of the Ratio block; the other ratio lessons are in Multiplication and Division. G3 rung: decide if a rule is add or multiply."
+  },
+  {
+   "slug": "g5-1-step-function-machines",
+   "grade": "G5",
+   "skills": [
+    "rules",
+    "unknown"
+   ],
+   "requires": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern",
+    "g3-find-the-rule-in-an-input-output-table",
+    "g4-inverse-operations-addition-and-subtraction"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-add-or-subtract-1-or-2",
+    "g1-10-more-10-less",
+    "g2-find-1-10-or-100-more-or-less",
+    "g3-find-the-rule-in-an-input-output-table",
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-2-step-function-machines",
+   "grade": "G5",
+   "skills": [
+    "rules",
+    "unknown"
+   ],
+   "requires": [
+    "g5-1-step-function-machines"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-add-or-subtract-1-or-2",
+    "g1-10-more-10-less",
+    "g2-find-1-10-or-100-more-or-less",
+    "g3-find-the-rule-in-an-input-output-table",
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-order-of-operations",
+   "grade": "G5",
+   "skills": [
+    "expr"
+   ],
+   "requires": [
+    "g3-properties-of-multiplication-commutative-identity-and-distributive",
+    "g4-multi-step-addition-and-subtraction-problems"
+   ],
+   "ladder": [
+    "pk-combine-2-groups",
+    "k-write-number-sentences",
+    "g1-add-three-1-digit-numbers",
+    "g2-solve-two-step-word-problems-identifying-both-operations",
+    "g3-properties-of-multiplication-commutative-identity-and-distributive",
+    "g4-multi-step-addition-and-subtraction-problems"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Teach before the parentheses lesson. No lower grade teaches order of operations; the rungs are calculations with 2 operations."
+  },
+  {
+   "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+   "grade": "G5",
+   "skills": [
+    "expr"
+   ],
+   "requires": [
+    "g5-order-of-operations",
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "ladder": [
+    "pk-combine-2-groups",
+    "k-write-number-sentences",
+    "g1-add-three-1-digit-numbers",
+    "g2-solve-two-step-word-problems-identifying-both-operations",
+    "g3-properties-of-multiplication-commutative-identity-and-distributive",
+    "g4-multi-step-addition-and-subtraction-problems"
+   ],
+   "tag": "key",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+   "grade": "G5",
+   "skills": [
+    "expr"
+   ],
+   "requires": [
+    "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+    "g4-compare-calculations"
+   ],
+   "ladder": [
+    "pk-combine-2-groups",
+    "k-write-number-sentences",
+    "g1-compare-number-sentences",
+    "g2-solve-two-step-word-problems-identifying-both-operations",
+    "g3-properties-of-multiplication-commutative-identity-and-distributive",
+    "g4-compare-calculations"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Rungs: read a number sentence and reason about it without working it out."
+  },
+  {
+   "slug": "g5-generate-two-sequences-using-two-different-rules",
+   "grade": "G5",
+   "skills": [
+    "patterns"
+   ],
+   "requires": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern",
+    "g5-1-step-function-machines"
+   ],
+   "ladder": [
+    "pk-copy-and-continue-simple-patterns",
+    "k-count-in-10s",
+    "g1-count-in-2s-5s-and-10s",
+    "g2-spot-the-pattern",
+    "g3-patterns-on-the-multiplication-table",
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-form-ordered-pairs-from-corresponding-terms",
+   "grade": "G5",
+   "skills": [
+    "patterns"
+   ],
+   "requires": [
+    "g5-generate-two-sequences-using-two-different-rules",
+    "g5-the-first-quadrant"
+   ],
+   "ladder": [
+    "pk-copy-and-continue-simple-patterns",
+    "k-count-in-10s",
+    "g1-count-in-2s-5s-and-10s",
+    "g2-spot-the-pattern",
+    "g3-patterns-on-the-multiplication-table",
+    "g4-follow-a-given-rule-to-extend-a-number-pattern",
+    "g4-read-and-plot-coordinates"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Two G4 rungs: follow a rule, and plot coordinates."
+  },
+  {
+   "slug": "g5-solve-multi-step-problems",
+   "grade": "G5",
+   "skills": [
+    "word"
+   ],
+   "requires": [
+    "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+    "g4-multi-step-addition-and-subtraction-problems",
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g2-solve-two-step-word-problems-identifying-both-operations",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-consolidation-of-arithmetic",
+   "grade": "G5",
+   "skills": [
+    "expr"
+   ],
+   "requires": [
+    "g5-order-of-operations",
+    "g5-solve-multi-step-problems"
+   ],
+   "ladder": [
+    "pk-combine-2-groups",
+    "k-write-number-sentences",
+    "g1-add-three-1-digit-numbers",
+    "g2-solve-two-step-word-problems-identifying-both-operations",
+    "g3-properties-of-multiplication-commutative-identity-and-distributive",
+    "g4-multi-step-addition-and-subtraction-problems"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "End-of-year review."
+  },
+  {
+   "slug": "g5-end-of-year-investigation-projects",
+   "grade": "G5",
+   "skills": [
+    "word"
+   ],
+   "requires": [
+    "g5-solve-multi-step-problems",
+    "g5-consolidation-of-arithmetic"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g2-solve-two-step-word-problems-identifying-both-operations",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g5-problem-solving-across-strands",
+   "grade": "G5",
+   "skills": [
+    "word"
+   ],
+   "requires": [
+    "g5-solve-multi-step-problems",
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g2-solve-two-step-word-problems-identifying-both-operations",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Same skill as g5-solve-multi-step-problems with mixed topics."
+  },
+  {
+   "slug": "g5-reasoning-tasks",
+   "grade": "G5",
+   "skills": [
+    "word"
+   ],
+   "requires": [
+    "g5-solve-multi-step-problems",
+    "g5-problem-solving-across-strands"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-addition-problems",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g2-solve-two-step-word-problems-identifying-both-operations",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+   ],
+   "tag": "enrichment",
+   "confidence": "low",
+   "note": "Mixed topics; no single skill ladder fits. Word problem ladder used."
+  },
+  {
+   "slug": "g5-form-expressions",
+   "grade": "G5",
+   "skills": [
+    "unknown",
+    "expr"
+   ],
+   "requires": [
+    "g5-2-step-function-machines",
+    "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
+   ],
+   "ladder": [
+    "pk-how-many-did-i-add",
+    "k-missing-number-problems",
+    "g1-missing-number-problems",
+    "g2-inverse-operations",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-find-missing-numbers"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Grade 6 standard (6.EE), not in a unit. Bridge to Grade 6."
+  },
+  {
+   "slug": "g5-substitution",
+   "grade": "G5",
+   "skills": [
+    "unknown",
+    "expr"
+   ],
+   "requires": [
+    "g5-form-expressions",
+    "g5-order-of-operations"
+   ],
+   "ladder": [
+    "pk-how-many-did-i-add",
+    "k-missing-number-problems",
+    "g1-missing-number-problems",
+    "g2-inverse-operations",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-find-missing-numbers"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Grade 6 standard (6.EE), not in a unit. "
+  },
+  {
+   "slug": "g5-formulae",
+   "grade": "G5",
+   "skills": [
+    "unknown"
+   ],
+   "requires": [
+    "g5-substitution",
+    "g5-form-expressions"
+   ],
+   "ladder": [
+    "pk-how-many-did-i-add",
+    "k-missing-number-problems",
+    "g1-missing-number-problems",
+    "g2-inverse-operations",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-find-missing-numbers"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Grade 6 standard (6.EE), not in a unit. Useful for the G5 area and volume formulas."
+  },
+  {
+   "slug": "g5-form-equations",
+   "grade": "G5",
+   "skills": [
+    "unknown"
+   ],
+   "requires": [
+    "g5-form-expressions",
+    "g4-find-missing-numbers"
+   ],
+   "ladder": [
+    "pk-how-many-did-i-add",
+    "k-missing-number-problems",
+    "g1-missing-number-problems",
+    "g2-inverse-operations",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-find-missing-numbers"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Grade 6 standard (6.EE), not in a unit. "
+  },
+  {
+   "slug": "g5-solve-1-step-equations",
+   "grade": "G5",
+   "skills": [
+    "unknown"
+   ],
+   "requires": [
+    "g5-form-equations",
+    "g5-1-step-function-machines",
+    "g4-inverse-operations-addition-and-subtraction"
+   ],
+   "ladder": [
+    "pk-how-many-did-i-add",
+    "k-missing-number-problems",
+    "g1-missing-number-problems",
+    "g2-inverse-operations",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-inverse-operations-addition-and-subtraction"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Grade 6 standard (6.EE), not in a unit. "
+  },
+  {
+   "slug": "g5-solve-2-step-equations",
+   "grade": "G5",
+   "skills": [
+    "unknown"
+   ],
+   "requires": [
+    "g5-solve-1-step-equations",
+    "g5-2-step-function-machines"
+   ],
+   "ladder": [
+    "pk-how-many-did-i-add",
+    "k-missing-number-problems",
+    "g1-missing-number-problems",
+    "g2-inverse-operations",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-inverse-operations-addition-and-subtraction"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Grade 6 standard (6.EE), not in a unit. "
+  },
+  {
+   "slug": "g5-solve-problems-with-two-unknowns",
+   "grade": "G5",
+   "skills": [
+    "unknown",
+    "word"
+   ],
+   "requires": [
+    "g5-find-pairs-of-values",
+    "g5-form-equations"
+   ],
+   "ladder": [
+    "pk-how-many-did-i-add",
+    "k-missing-number-problems",
+    "g1-missing-number-problems",
+    "g2-inverse-operations",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-find-missing-numbers"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Grade 6 standard (6.EE), not in a unit. "
+  }
+ ],
+ "gaps": [],
+ "old_map_fixes": [
+  {
+   "slug": "g5-generate-two-sequences-using-two-different-rules",
+   "old": "requires g5-form-ordered-pairs-from-corresponding-terms",
+   "new": "g4-follow-a-given-rule-to-extend-a-number-pattern, g5-1-step-function-machines",
+   "why": "Backwards: students make the two sequences first, then pair the terms."
+  },
+  {
+   "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+   "old": "requires g4-find-emergent-features-e-g-units-digit-cycle",
+   "new": "g3-find-the-rule-in-an-input-output-table, g3-patterns-on-the-multiplication-table",
+   "why": "Backwards: follow the rule first, then look for extra features."
+  },
+  {
+   "slug": "g4-extend-growing-shape-patterns",
+   "old": "requires g4-prime-numbers",
+   "new": "g4-follow-a-given-rule-to-extend-a-number-pattern, g3-find-the-rule-in-an-input-output-table",
+   "why": "Prime numbers have nothing to do with growing patterns."
+  },
+  {
+   "slug": "g5-solve-multi-step-problems",
+   "old": "requires g5-primes-to-100",
+   "new": "g4-multi-step-word-problems-divide-and-interpret-the-remainder, g4-multi-step-addition-and-subtraction-problems",
+   "why": "Primes are not needed for multi-step word problems."
+  },
+  {
+   "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+   "old": "requires g3-find-the-rule-in-an-input-output-table",
+   "new": "g2-use-arrays, g3-multiply-by-1-and-0, g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+   "why": "One prerequisite for each property, not the lesson that happened to come before."
+  },
+  {
+   "slug": "g5-order-of-operations",
+   "old": "requires g5-solve-multi-step-problems",
+   "new": "g3-properties-of-multiplication-commutative-identity-and-distributive, g4-multi-step-addition-and-subtraction-problems",
+   "why": "Order of operations does not need word problems; it needs calculations with 2 operations and parentheses."
+  },
+  {
+   "slug": "g5-1-step-function-machines",
+   "old": "requires g5-write-and-interpret-numerical-expressions...",
+   "new": "g4-follow-a-given-rule-to-extend-a-number-pattern, g3-find-the-rule-in-an-input-output-table, g4-inverse-operations-addition-and-subtraction",
+   "why": "A function machine is a rule; working backwards is the inverse."
+  },
+  {
+   "slug": "g3-find-the-rule-in-an-input-output-table",
+   "old": "requires g3-divide-a-number-by-1-and-itself; chain ends pk-play-with-and-build-doubles",
+   "new": "g3-the-3-6-and-9-times-tables, g2-find-1-10-or-100-more-or-less; ladder down to pk-1-more",
+   "why": "The rule skill at lower grades is 1 more, 10 more, 100 more, not doubles."
+  },
+  {
+   "slug": "g3-two-step-word-problems-with-the-four-operations",
+   "old": "requires g3-properties-of-multiplication...",
+   "new": "g2-solve-two-step-word-problems-identifying-both-operations, g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+   "why": "Word problems build on word problems."
+  },
+  {
+   "slug": "(most old chains)",
+   "old": "K and G1 rungs empty (null); PK rung pk-how-many-did-i-take-away or pk-play-with-and-build-doubles",
+   "new": "every ladder has a K and a G1 lesson from Addition and Subtraction, Counting or Geometry, and a PK lesson for the same skill",
+   "why": "The old map only looked inside the strand, which has no K or G1 lessons."
+  },
+  {
+   "slug": "(12 lessons with no entry)",
+   "old": "no requires, no chain",
+   "new": "mapped: 3 in G2, 2 in G3, 7 in G5 (algebra)",
+   "why": "Left out of the old map."
+  }
+ ],
+ "strand_moves": [
+  {
+   "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+   "from": "Operations and Algebra",
+   "to": "Multiplication and Division",
+   "why": "A calculation method (4.NBT.B.5). Strand was a guess from the 3.OA.B.5 code."
+  },
+  {
+   "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange",
+   "from": "Operations and Algebra",
+   "to": "Multiplication and Division",
+   "why": "A calculation method (4.NBT.B.5). Strand was a guess."
+  },
+  {
+   "slug": "g2-the-2-4-and-8-times-tables",
+   "from": "Operations and Algebra",
+   "to": "Multiplication and Division",
+   "why": "A times-table lesson (3.OA.C.7). Strand was a guess."
+  },
+  {
+   "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-2",
+   "from": "Operations and Algebra",
+   "to": "Multiplication and Division",
+   "why": "Division with remainders (4.NBT.B.6). Strand was a guess."
+  },
+  {
+   "slug": "g3-informal-written-methods-for-multiplication",
+   "from": "Operations and Algebra",
+   "to": "Multiplication and Division",
+   "why": "A calculation method (4.NBT.B.5). Strand was a guess."
+  }
+ ],
+ "suggested_moves_in": [
+  {
+   "slug": "g5-find-pairs-of-values",
+   "from": "Multiplication and Division",
+   "to": "Operations and Algebra",
+   "why": "Step 9 of the same algebra block (6.EE.B.6), between solve-2-step-equations and two-unknowns."
+  }
+ ],
+ "other_notes": [
+  {
+   "slug": "g5-add-or-multiply",
+   "note": "It is the only lesson in unit G5.OA.1 Ratio. The other ratio lessons (g5-use-ratio-language, g5-ratio-problems ...) are in Multiplication and Division with no unit. Keep them together in one strand; Tim to choose which."
+  },
+  {
+   "slug": "pk-patterns-and-relationships",
+   "note": "Content is measuring with rods. Strand kept because the PK unit is a consolidation unit."
+  }
+ ]
+}

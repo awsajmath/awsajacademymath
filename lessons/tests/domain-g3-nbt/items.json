@@ -1,0 +1,1598 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G3.NBT",
+ "name": "Number and Operations in Base Ten",
+ "grade": "G3",
+ "strand": "Number and Operations in Base Ten",
+ "slug": "domain-g3-nbt",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G3_Round_to_the_nearest_10",
+     "title": "Round to the nearest 10",
+     "week": "W10",
+     "codes": [
+      "3.NBT.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Round_to_the_nearest_100",
+     "title": "Round to the nearest 100",
+     "week": "W11",
+     "codes": [
+      "3.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Round_to_nearest_10_100_or_1000",
+     "title": "Round to the nearest 10, 100 or 1,000",
+     "week": "W12",
+     "codes": [
+      "3.NBT.A.1",
+      "4.NBT.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Add_two_4digit_numbers_one_exchange",
+     "title": "Add two 3-digit numbers - one exchange",
+     "week": "W13",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+     "title": "Add two 3-digit numbers - more than one exchange",
+     "week": "W14",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+     "title": "Subtract two 3-digit numbers - one exchange",
+     "week": "W15",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+     "title": "Subtract two 3-digit numbers - more than one exchange",
+     "week": "W15",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+     "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+     "week": "W16",
+     "codes": [
+      "3.NBT.A.2",
+      "3.OA.D.8"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Multiply_by_10",
+     "title": "Multiply by 10",
+     "week": "W16",
+     "codes": [
+      "3.NBT.A.3",
+      "4.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Related_facts_multiplication_and_division",
+     "title": "Related facts - multiplication and division",
+     "week": "W16",
+     "codes": [
+      "3.NBT.A.3",
+      "3.OA.B.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Divide_2digit_by_1digit_1",
+     "title": "Divide a 2-digit number by a 1-digit number (1)",
+     "week": "W17",
+     "codes": [
+      "3.OA.B.5",
+      "4.NBT.B.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 14,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Related_facts_multiplication_and_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain pre 11",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain pre 12",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain post 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Related_facts_multiplication_and_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain post 11",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain post 12",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Round to the nearest 10\" (G3_Round_to_the_nearest_10, W10) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract two 3-digit numbers - one exchange\" (G3_Subtract_two_4digit_numbers_one_exchange, W15) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g3-nbt/domain-pre.pdf",
+     "key": "domain-g3-nbt/domain-pre-key.pdf",
+     "pages": 3,
+     "minutes": 23,
+     "items": [
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
+       "prompt": "Round 780 to the nearest 100.",
+       "form_prompt": "Round 780 to the nearest 100. 780 rounds to ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "800",
+       "accept": [
+        "800"
+       ],
+       "paper_answer": "800",
+       "answer_full": "800",
+       "points": 1,
+       "help": "Say: \"Round 780 to the nearest 100.\" Point to the picture. Read the answer line: \"780 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 780 to the nearest 100.\" Point to the picture. Read the answer line: \"780 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "780 rounds to ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "week": "W11",
+        "problem": "You Do 2",
+        "helper": "half",
+        "slug": "g3-round-to-the-nearest-100"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "580": "780",
+        "500": "700",
+        "600": "800"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
+       "prompt": "Round 3,462 to the nearest 10.",
+       "form_prompt": "Round 3,462 to the nearest 10. 3,462 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,460",
+       "accept": [
+        "3,460",
+        "3460"
+       ],
+       "paper_answer": "3,460",
+       "answer_full": "3,460",
+       "points": 1,
+       "help": "Say: \"Round 3,462 to the nearest 10.\" Point to the picture. Read the answer line: \"3,462 → blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3,462 to the nearest 10.\" Point to the picture. Read the answer line: \"3,462 → blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3,462 → ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "half",
+        "slug": "g3-round-to-the-nearest-10-100-or-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3452": "3462",
+        "3450": "3460",
+        "3460": "3470"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.2",
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "782",
+       "accept": [
+        "782"
+       ],
+       "paper_answer": "782",
+       "answer_full": "782",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "colm",
+        "slug": "g3-add-two-4-digit-numbers-one-exchange"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.2",
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "822",
+       "accept": [
+        "822"
+       ],
+       "paper_answer": "822",
+       "answer_full": "822",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "colm",
+        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.2",
+       "prompt": "Subtract 634 − 275.",
+       "form_prompt": "Subtract 634 − 275.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "359",
+       "accept": [
+        "359"
+       ],
+       "paper_answer": "359",
+       "answer_full": "359",
+       "points": 1,
+       "help": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "colm",
+        "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.2 · 3.OA.D.8",
+       "prompt": "A school has 525 books. It buys 138 more. Find how many books it has now.",
+       "form_prompt": "A school has 525 books. It buys 138 more. Find how many books it has now. ___ books",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "525 + 138 = 663",
+       "accept": [
+        "525 + 138 = 663"
+       ],
+       "paper_answer": "525 + 138 = 663 books",
+       "answer_full": "525 + 138 = 663 books",
+       "points": 1,
+       "help": "Say: \"A school has 525 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A school has 525 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "PW",
+        "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "238": "138",
+        "425": "525"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.2 · 3.OA.D.8",
+       "prompt": "740 people are at a show. 375 are adults. Find how many are children.",
+       "form_prompt": "740 people are at a show. 375 are adults. Find how many are children. ___ children",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "740 − 375 = 365",
+       "accept": [
+        "740 − 375 = 365"
+       ],
+       "paper_answer": "740 − 375 = 365 children",
+       "answer_full": "740 − 375 = 365 children",
+       "points": 1,
+       "help": "Say: \"740 people are at a show. 375 are adults. Find how many are children.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"740 people are at a show. 375 are adults. Find how many are children.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "PW",
+        "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "385": "375",
+        "760": "740",
+        "375": "365"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3",
+       "prompt": "Use the place value chart. Work out 41 × 10.",
+       "form_prompt": "Use the place value chart. Work out 41 × 10. 41 × 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "410",
+       "accept": [
+        "410"
+       ],
+       "paper_answer": "410",
+       "answer_full": "410",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. Work out 41 × 10.\" Point to the picture. Read the answer line: \"41 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. Work out 41 × 10.\" Point to the picture. Read the answer line: \"41 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "41 × 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "week": "W16",
+        "problem": "You Do 5",
+        "helper": "pvx",
+        "slug": "g3-multiply-by-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "31": "41",
+        "310": "410"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "3.NBT.A.3",
+        "3.OA.B.6"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3 · 3.OA.B.6",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 6 × 900 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5,400",
+       "accept": [
+        "5,400",
+        "5400"
+       ],
+       "paper_answer": "5,400",
+       "answer_full": "5,400",
+       "points": 1,
+       "help": "Say: \"Find the answer.\" Read the answer line: \"6 × 900 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"6 × 900 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 × 900 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G3_Related_facts_multiplication_and_division",
+        "title": "Related facts - multiplication and division",
+        "url": "/lessons/g3-related-facts-multiplication-and-division/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "",
+        "slug": "g3-related-facts-multiplication-and-division"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "700": "900",
+        "3500": "5400"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "3.NBT.A.3",
+        "3.OA.B.6"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3 · 3.OA.B.6",
+       "prompt": "I know 8 × 6 = 48. Complete.",
+       "form_prompt": "I know 8 × 6 = 48. Complete. 80 × 6 = (a) ___ 8 × 600 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "480; 4,800",
+       "accept": [
+        "480; 4,800",
+        "480; 4800",
+        "480, 4,800"
+       ],
+       "paper_answer": "4,800",
+       "answer_full": "480. 4,800.",
+       "points": 1,
+       "help": "Say: \"I know 8 × 6 = 48. Complete.\" Read the answer line: \"80 × 6 = blank 8 × 600 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"I know 8 × 6 = 48. Complete.\" Read the answer line: \"80 × 6 = blank 8 × 600 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "80 × 6 = ___ 8 × 600 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G3_Related_facts_multiplication_and_division",
+        "title": "Related facts - multiplication and division",
+        "url": "/lessons/g3-related-facts-multiplication-and-division/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g3-related-facts-multiplication-and-division"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-11",
+       "n": 11,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Partition 63. Then divide by 3.",
+       "form_prompt": "Partition 63. Then divide by 3.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "60 and 3",
+       "accept": [
+        "60 and 3"
+       ],
+       "paper_answer": "60 and 3",
+       "answer_full": "60 and 3. 20 + 1 = 21",
+       "points": 1,
+       "help": "Say: \"Partition 63. Then divide by 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 63. Then divide by 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-11.png",
+       "source_lesson": {
+        "id": "G3_Divide_2digit_by_1digit_1",
+        "title": "Divide a 2-digit number by a 1-digit number (1)",
+        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "pwd",
+        "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Complete. Find 54 ÷ 3.",
+       "form_prompt": "Complete. Find 54 ÷ 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10 + 8 = 18",
+       "answer_full": "10 + 8 = 18",
+       "points": 1,
+       "help": "Say: \"Complete. Find 54 ÷ 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete. Find 54 ÷ 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-12.png",
+       "source_lesson": {
+        "id": "G3_Divide_2digit_by_1digit_1",
+        "title": "Divide a 2-digit number by a 1-digit number (1)",
+        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": "pwd",
+        "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      }
+     ],
+     "week": "W10"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g3-nbt/domain-post.pdf",
+     "key": "domain-g3-nbt/domain-post-key.pdf",
+     "pages": 3,
+     "minutes": 23,
+     "items": [
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
+       "prompt": "Round 680 to the nearest 100.",
+       "form_prompt": "Round 680 to the nearest 100. 680 rounds to ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "700",
+       "accept": [
+        "700"
+       ],
+       "paper_answer": "700",
+       "answer_full": "700",
+       "points": 1,
+       "help": "Say: \"Round 680 to the nearest 100.\" Point to the picture. Read the answer line: \"680 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 680 to the nearest 100.\" Point to the picture. Read the answer line: \"680 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "680 rounds to ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-1.png",
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "week": "W11",
+        "problem": "You Do 2",
+        "helper": "half",
+        "slug": "g3-round-to-the-nearest-100"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "580": "680",
+        "500": "600",
+        "600": "700"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
+       "prompt": "Round 1,452 to the nearest 10.",
+       "form_prompt": "Round 1,452 to the nearest 10. 1,452 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,450",
+       "accept": [
+        "1,450",
+        "1450"
+       ],
+       "paper_answer": "1,450",
+       "answer_full": "1,450",
+       "points": 1,
+       "help": "Say: \"Round 1,452 to the nearest 10.\" Point to the picture. Read the answer line: \"1,452 → blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 1,452 to the nearest 10.\" Point to the picture. Read the answer line: \"1,452 → blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1,452 → ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-2.png",
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "half",
+        "slug": "g3-round-to-the-nearest-10-100-or-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3452": "1452",
+        "3450": "1450",
+        "3460": "1460"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.2",
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "437",
+       "accept": [
+        "437"
+       ],
+       "paper_answer": "437",
+       "answer_full": "437",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-3.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "colm",
+        "slug": "g3-add-two-4-digit-numbers-one-exchange"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.2",
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "927",
+       "accept": [
+        "927"
+       ],
+       "paper_answer": "927",
+       "answer_full": "927",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-4.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W14",
+        "problem": "You Do 2",
+        "helper": "colm",
+        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.2",
+       "prompt": "Subtract 702 − 128.",
+       "form_prompt": "Subtract 702 − 128.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "574",
+       "accept": [
+        "574"
+       ],
+       "paper_answer": "574",
+       "answer_full": "574",
+       "points": 1,
+       "help": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-5.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": "colm",
+        "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.2 · 3.OA.D.8",
+       "prompt": "A school has 415 books. It buys 228 more. Find how many books it has now.",
+       "form_prompt": "A school has 415 books. It buys 228 more. Find how many books it has now. ___ books",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "415 + 228 = 643",
+       "accept": [
+        "415 + 228 = 643"
+       ],
+       "paper_answer": "415 + 228 = 643 books",
+       "answer_full": "415 + 228 = 643 books",
+       "points": 1,
+       "help": "Say: \"A school has 415 books. It buys 228 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A school has 415 books. It buys 228 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-6.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "PW",
+        "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "238": "228",
+        "425": "415",
+        "663": "643"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.2 · 3.OA.D.8",
+       "prompt": "960 people are at a show. 485 are adults. Find how many are children.",
+       "form_prompt": "960 people are at a show. 485 are adults. Find how many are children. ___ children",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "960 − 485 = 475",
+       "accept": [
+        "960 − 485 = 475"
+       ],
+       "paper_answer": "960 − 485 = 475 children",
+       "answer_full": "960 − 485 = 475 children",
+       "points": 1,
+       "help": "Say: \"960 people are at a show. 485 are adults. Find how many are children.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"960 people are at a show. 485 are adults. Find how many are children.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-7.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "PW",
+        "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "385": "485",
+        "760": "960",
+        "375": "475"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3",
+       "prompt": "Use the place value chart. Work out 21 × 10.",
+       "form_prompt": "Use the place value chart. Work out 21 × 10. 21 × 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "210",
+       "accept": [
+        "210"
+       ],
+       "paper_answer": "210",
+       "answer_full": "210",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "21 × 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-8.png",
+       "source_lesson": {
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "week": "W16",
+        "problem": "You Do 5",
+        "helper": "pvx",
+        "slug": "g3-multiply-by-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "31": "21",
+        "310": "210"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "3.NBT.A.3",
+        "3.OA.B.6"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3 · 3.OA.B.6",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 3 × 800 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2,400",
+       "accept": [
+        "2,400",
+        "2400"
+       ],
+       "paper_answer": "2,400",
+       "answer_full": "2,400",
+       "points": 1,
+       "help": "Say: \"Find the answer.\" Read the answer line: \"3 × 800 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"3 × 800 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 × 800 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-9.png",
+       "source_lesson": {
+        "id": "G3_Related_facts_multiplication_and_division",
+        "title": "Related facts - multiplication and division",
+        "url": "/lessons/g3-related-facts-multiplication-and-division/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "",
+        "slug": "g3-related-facts-multiplication-and-division"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "700": "800",
+        "3500": "2400"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "3.NBT.A.3",
+        "3.OA.B.6"
+       ],
+       "review": false,
+       "ccss_label": "3.NBT.A.3 · 3.OA.B.6",
+       "prompt": "I know 42 ÷ 6 = 7. Complete.",
+       "form_prompt": "I know 42 ÷ 6 = 7. Complete. 420 ÷ 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "70",
+       "accept": [
+        "70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "70",
+       "points": 1,
+       "help": "Say: \"I know 42 ÷ 6 = 7. Complete.\" Read the answer line: \"420 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"I know 42 ÷ 6 = 7. Complete.\" Read the answer line: \"420 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "420 ÷ 6 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-10.png",
+       "source_lesson": {
+        "id": "G3_Related_facts_multiplication_and_division",
+        "title": "Related facts - multiplication and division",
+        "url": "/lessons/g3-related-facts-multiplication-and-division/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g3-related-facts-multiplication-and-division"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-11",
+       "n": 11,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Complete. Find 86 ÷ 2.",
+       "form_prompt": "Complete. Find 86 ÷ 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "40 + 3 = 43",
+       "answer_full": "40 + 3 = 43",
+       "points": 1,
+       "help": "Say: \"Complete. Find 86 ÷ 2.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete. Find 86 ÷ 2.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-11.png",
+       "source_lesson": {
+        "id": "G3_Divide_2digit_by_1digit_1",
+        "title": "Divide a 2-digit number by a 1-digit number (1)",
+        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "pwd",
+        "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NBT-domain-post-12",
+       "n": 12,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.B.5",
+       "prompt": "Read one row. Find 48 ÷ 4.",
+       "form_prompt": "Read one row. Find 48 ÷ 4. 48 ÷ 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"Read one row. Find 48 ÷ 4.\" Point to the picture. Read the answer line: \"48 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read one row. Find 48 ÷ 4.\" Point to the picture. Read the answer line: \"48 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "48 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-12.png",
+       "source_lesson": {
+        "id": "G3_Divide_2digit_by_1digit_1",
+        "title": "Divide a 2-digit number by a 1-digit number (1)",
+        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+        "week": "W17",
+        "problem": "You Do 2",
+        "helper": "share",
+        "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W18"
+        }
+       ]
+      }
+     ],
+     "week": "W18"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "NBT",
+ "domain_name": "Number and Operations in Base Ten",
+ "blocks": [
+  {
+   "id": "3",
+   "weeks": "W10-W18"
+  }
+ ],
+ "pre_week": "W10",
+ "post_week": "W18",
+ "standards_taught": [
+  "3.NBT.A.1",
+  "3.NBT.A.2",
+  "3.NBT.A.3",
+  "3.OA.B.5",
+  "3.OA.B.6",
+  "3.OA.D.8"
+ ],
+ "standards_covered": [
+  "3.NBT.A.1",
+  "3.NBT.A.2",
+  "3.NBT.A.3",
+  "3.OA.B.5",
+  "3.OA.B.6",
+  "3.OA.D.8"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

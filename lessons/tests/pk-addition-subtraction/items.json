@@ -163,17 +163,20 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "7",
+       "answer": "7: “First there were 4",
        "accept": [
-        "7"
+        "7: “First there were 4",
+        "7: “first there were 4"
        ],
        "paper_answer": "7: “First there were 4",
-       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 altogether.”",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
        "points": 1,
        "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -181,7 +184,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-1.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-1.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -200,6 +203,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count all the counters. Circle how many.",
        "form_prompt": "Count all the counters. Circle how many.",
        "form": "as on paper",
@@ -218,7 +223,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-2.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -237,6 +242,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -255,7 +262,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-3.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -274,6 +281,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -292,7 +301,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-4.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-4.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -311,6 +320,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 7 buns. Take away 3. Circle how many are left.",
        "form_prompt": "First 7 buns. Take away 3. Circle how many are left.",
        "form": "as on paper",
@@ -329,7 +340,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-5.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-5.png",
        "source_lesson": {
         "id": "PK_Take_away",
         "title": "Take away",
@@ -348,6 +359,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 5. Now 2. Circle how many were taken away.",
        "form_prompt": "First 5. Now 2. Circle how many were taken away.",
        "form": "as on paper",
@@ -366,7 +379,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-6.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_take_away",
         "title": "How many did I take away",
@@ -394,14 +407,16 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "There are 4 apples. Draw 2 more.",
-       "form_prompt": "There are 4 apples. Draw 2 more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "There are 4 apples. Draw 2 more.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2 apples drawn: now there are 6",
        "accept": [
-        "1"
+        "2 apples drawn: now there are 6"
        ],
        "paper_answer": "2 apples drawn: now there are 6",
        "answer_full": "2 apples drawn: now there are 6",
@@ -412,7 +427,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-1.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-1.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -431,6 +446,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "7 balls. Then 2 more. Circle how many now.",
        "form_prompt": "7 balls. Then 2 more. Circle how many now.",
        "form": "as on paper",
@@ -449,7 +466,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-2.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -468,6 +485,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -486,7 +505,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-3.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-3.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -505,6 +524,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -523,7 +544,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-4.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-4.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -542,14 +563,16 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Draw an X on 1 apple. Circle how many are left.",
-       "form_prompt": "Draw an X on 1 apple. Circle how many are left. How many are left? Type the number.",
+       "form_prompt": "Draw an X on 1 apple. Circle how many are left. Which one? Type left, middle or right.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "left",
        "accept": [
-        "3"
+        "left"
        ],
        "paper_answer": "X on 1 apple; 3 are left",
        "answer_full": "X on 1 apple; 3 are left (on the left)",
@@ -560,7 +583,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-5.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-5.png",
        "source_lesson": {
         "id": "PK_Take_away",
         "title": "Take away",
@@ -579,6 +602,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the empty circles. Circle how many were taken away.",
        "form_prompt": "Count the empty circles. Circle how many were taken away.",
        "form": "as on paper",
@@ -597,7 +622,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-6.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-6.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_take_away",
         "title": "How many did I take away",
@@ -752,17 +777,20 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "7",
+       "answer": "7: “First there were 4",
        "accept": [
-        "7"
+        "7: “First there were 4",
+        "7: “first there were 4"
        ],
        "paper_answer": "7: “First there were 4",
-       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 altogether.”",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
        "points": 1,
        "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -770,7 +798,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-1.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-1.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -789,6 +817,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count all the counters. Circle how many.",
        "form_prompt": "Count all the counters. Circle how many.",
        "form": "as on paper",
@@ -807,7 +837,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-2.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -826,6 +856,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -844,7 +876,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-3.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-3.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -863,6 +895,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -881,7 +915,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-4.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-4.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -900,6 +934,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 7 buns. Take away 3. Circle how many are left.",
        "form_prompt": "First 7 buns. Take away 3. Circle how many are left.",
        "form": "as on paper",
@@ -918,7 +954,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-5.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-5.png",
        "source_lesson": {
         "id": "PK_Take_away",
         "title": "Take away",
@@ -937,6 +973,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 5. Now 2. Circle how many were taken away.",
        "form_prompt": "First 5. Now 2. Circle how many were taken away.",
        "form": "as on paper",
@@ -955,7 +993,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-6.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_take_away",
         "title": "How many did I take away",
@@ -983,14 +1021,16 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "There are 4 apples. Draw 2 more.",
-       "form_prompt": "There are 4 apples. Draw 2 more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "There are 4 apples. Draw 2 more.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2 apples drawn: now there are 6",
        "accept": [
-        "1"
+        "2 apples drawn: now there are 6"
        ],
        "paper_answer": "2 apples drawn: now there are 6",
        "answer_full": "2 apples drawn: now there are 6",
@@ -1001,7 +1041,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-1.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-1.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -1020,6 +1060,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "7 balls. Then 2 more. Circle how many now.",
        "form_prompt": "7 balls. Then 2 more. Circle how many now.",
        "form": "as on paper",
@@ -1038,7 +1080,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-2.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -1057,6 +1099,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -1075,7 +1119,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-3.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-3.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -1094,6 +1138,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -1112,7 +1158,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-4.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-4.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -1131,14 +1177,16 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Draw an X on 1 apple. Circle how many are left.",
-       "form_prompt": "Draw an X on 1 apple. Circle how many are left. How many are left? Type the number.",
+       "form_prompt": "Draw an X on 1 apple. Circle how many are left. Which one? Type left, middle or right.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "left",
        "accept": [
-        "3"
+        "left"
        ],
        "paper_answer": "X on 1 apple; 3 are left",
        "answer_full": "X on 1 apple; 3 are left (on the left)",
@@ -1149,7 +1197,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-5.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-5.png",
        "source_lesson": {
         "id": "PK_Take_away",
         "title": "Take away",
@@ -1168,6 +1216,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the empty circles. Circle how many were taken away.",
        "form_prompt": "Count the empty circles. Circle how many were taken away.",
        "form": "as on paper",
@@ -1186,7 +1236,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-6.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-6.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_take_away",
         "title": "How many did I take away",
@@ -1312,7 +1362,7 @@
       "level": "WARN",
       "where": "PK.OA.1 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_How_many_did_I_take_away as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_How_many_did_I_take_away as the lesson has it"
      }
     ]
    },
@@ -1331,17 +1381,20 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "7",
+       "answer": "7: “First there were 4",
        "accept": [
-        "7"
+        "7: “First there were 4",
+        "7: “first there were 4"
        ],
        "paper_answer": "7: “First there were 4",
-       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 altogether.”",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
        "points": 1,
        "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1349,7 +1402,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-1.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -1368,6 +1421,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count all the counters. Circle how many.",
        "form_prompt": "Count all the counters. Circle how many.",
        "form": "as on paper",
@@ -1386,7 +1441,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-2.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -1405,6 +1460,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -1423,7 +1480,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-3.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-3.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -1442,6 +1499,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -1460,7 +1519,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-4.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-4.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -1479,6 +1538,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 5. Now 2. Circle how many were taken away.",
        "form_prompt": "First 5. Now 2. Circle how many were taken away.",
        "form": "as on paper",
@@ -1497,7 +1558,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-5.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-5.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_take_away",
         "title": "How many did I take away",
@@ -1516,6 +1577,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the empty circles. Circle how many were taken away.",
        "form_prompt": "Count the empty circles. Circle how many were taken away.",
        "form": "as on paper",
@@ -1534,7 +1597,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-6.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-6.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_take_away",
         "title": "How many did I take away",
@@ -1562,14 +1625,16 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "There are 4 apples. Draw 2 more.",
-       "form_prompt": "There are 4 apples. Draw 2 more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "There are 4 apples. Draw 2 more.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2 apples drawn: now there are 6",
        "accept": [
-        "1"
+        "2 apples drawn: now there are 6"
        ],
        "paper_answer": "2 apples drawn: now there are 6",
        "answer_full": "2 apples drawn: now there are 6",
@@ -1580,7 +1645,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-1.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-1.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -1599,6 +1664,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "7 balls. Then 2 more. Circle how many now.",
        "form_prompt": "7 balls. Then 2 more. Circle how many now.",
        "form": "as on paper",
@@ -1617,7 +1684,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-2.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -1636,6 +1703,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "Count the yellow counters. Circle how many were added.",
        "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
@@ -1654,7 +1723,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-3.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-3.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -1673,6 +1742,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
        "form": "as on paper",
@@ -1691,7 +1762,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-4.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-4.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -1710,6 +1781,8 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
        "prompt": "First 5 apples. Now 3. Circle how many were taken away.",
        "form_prompt": "First 5 apples. Now 3. Circle how many were taken away.",
        "form": "as on paper",
@@ -1728,7 +1801,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-5.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-5.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_take_away",
         "title": "How many did I take away",
@@ -1747,31 +1820,33 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "Count the empty circles. Circle how many were taken away.",
-       "form_prompt": "Count the empty circles. Circle how many were taken away.",
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "First 10 fish. Now 4. Circle how many were taken away.",
+       "form_prompt": "First 10 fish. Now 4. Circle how many were taken away.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "6",
        "accept": [
-        "2"
+        "6"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (on the left)",
+       "paper_answer": "6",
+       "answer_full": "6 (in the middle)",
        "points": 1,
-       "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"First 10 fish. Now 4. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 10 fish. Now 4. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-6.png",
+       "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-6.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_take_away",
         "title": "How many did I take away",
         "url": "/lessons/pk-how-many-did-i-take-away/",
         "week": "W29",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -1781,5 +1856,30 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [],
+  "mode": null,
+  "stop_rule": null,
+  "thin": true,
+  "notes": [
+   "PK4: no grade below, so no Part 1."
+  ],
+  "none_why": null,
+  "skills": [],
+  "gate": {
+   "fail": 0,
+   "warn": 1,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "PK.OA.1 Part 1",
+     "rule": "thin",
+     "msg": "PK4: no grade below, so no Part 1."
+    }
+   ]
+  },
+  "items": []
  }
 }

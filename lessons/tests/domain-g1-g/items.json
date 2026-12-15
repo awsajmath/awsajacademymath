@@ -1,0 +1,1354 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G1.G",
+ "name": "Geometry",
+ "grade": "G1",
+ "strand": "Geometry",
+ "slug": "domain-g1-g",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G1_Count_sides_on_2D_shapes",
+     "title": "Count sides on 2D shapes",
+     "week": "W12",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Count_vertices_on_2D_shapes",
+     "title": "Count vertices on 2D shapes",
+     "week": "W12",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Draw_2D_shapes",
+     "title": "Draw 2D shapes",
+     "week": "W13",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1",
+      "K.G.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Sort_2D_shapes",
+     "title": "Sort 2D shapes",
+     "week": "W13",
+     "codes": [
+      "1.G.A.1",
+      "K.G.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Count_faces_on_3D_shapes",
+     "title": "Count faces on 3D shapes",
+     "week": "W13",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Sort_3D_shapes",
+     "title": "Sort 3D shapes",
+     "week": "W14",
+     "codes": [
+      "1.G.A.1",
+      "K.G.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G1_Recognise_2D_and_3D_shapes",
+     "title": "Recognize 2D and 3D shapes",
+     "week": "W14",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Count_edges_on_3D_shapes",
+     "title": "Count edges on 3D shapes",
+     "week": "W14",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G1_Count_vertices_on_3D_shapes",
+     "title": "Count vertices on 3D shapes",
+     "week": "W14",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G1_Compose_and_recompose_shapes",
+     "title": "Compose and recompose shapes",
+     "week": "W15",
+     "codes": [
+      "1.G.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Introduction_to_parts_and_whole",
+     "title": "Introduction to parts and whole",
+     "week": "W15",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Equal_and_unequal_parts",
+     "title": "Equal and unequal parts",
+     "week": "W16",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Recognise_a_half",
+     "title": "Recognize a half",
+     "week": "W16",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Find_a_half",
+     "title": "Find a half",
+     "week": "W17",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Recognise_a_quarter",
+     "title": "Recognize a quarter",
+     "week": "W17",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Find_a_quarter",
+     "title": "Find a quarter",
+     "week": "W17",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Find_the_whole",
+     "title": "Find the whole",
+     "week": "W17",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Unit_fractions",
+     "title": "Unit fractions",
+     "week": "W18",
+     "codes": [
+      "1.G.A.3",
+      "3.NF.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Recognise_three_quarters",
+     "title": "Recognize three quarters",
+     "week": "W18",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Shape_patterns_with_turns",
+     "title": "Shape patterns with turns",
+     "week": "W19",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 25,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Sort_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_faces_on_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Compose_and_recompose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Introduction_to_parts_and_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Recognise_a_half as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Recognise_three_quarters as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Sort_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_faces_on_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compose_and_recompose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Introduction_to_parts_and_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Recognise_a_half as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Recognise_three_quarters as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Count sides on 2D shapes\" (G1_Count_sides_on_2D_shapes, W12) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Count vertices on 2D shapes\" (G1_Count_vertices_on_2D_shapes, W12) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Draw 2D shapes\" (G1_Draw_2D_shapes, W13) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Sort 3D shapes\" (G1_Sort_3D_shapes, W14) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W14) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Count edges on 3D shapes\" (G1_Count_edges_on_3D_shapes, W14) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Count vertices on 3D shapes\" (G1_Count_vertices_on_3D_shapes, W14) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Find a half\" (G1_Find_a_half, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Recognize a quarter\" (G1_Recognise_a_quarter, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Find a quarter\" (G1_Find_a_quarter, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Find the whole\" (G1_Find_the_whole, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Unit fractions\" (G1_Unit_fractions, W18) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Shape patterns with turns\" (G1_Shape_patterns_with_turns, W19) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g1-g/domain-pre.pdf",
+     "key": "domain-g1-g/domain-pre-key.pdf",
+     "pages": 3,
+     "minutes": 14,
+     "items": [
+      {
+       "id": "DOMAIN_G1_G-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form_prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. The triangles have 3 sides. The hexagons have 6 sides.",
+       "points": 1,
+       "help": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "hp",
+        "slug": "g1-sort-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "How many faces on each?",
+       "form_prompt": "How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "rectangular prism 6 faces",
+       "accept": [
+        "rectangular prism 6 faces"
+       ],
+       "paper_answer": "rectangular prism 6 faces",
+       "answer_full": "rectangular prism 6 faces · cylinder 2 faces (and 1 curved surface)",
+       "points": 1,
+       "help": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A ___ faces B ___ faces",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "solids",
+        "slug": "g1-count-faces-on-3d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 cubes",
+       "answer_full": "4 cubes",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "cubes",
+        "slug": "g1-compose-and-recompose-shapes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
+       "prompt": "Circle the shape the 2 triangles make.",
+       "form_prompt": "Circle the shape the 2 triangles make.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "circle",
+        "square"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square",
+       "points": 1,
+       "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "circle square",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "join",
+        "slug": "g1-compose-and-recompose-shapes"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "Which number is the whole?",
+       "form_prompt": "Which number is the whole? The whole is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "The whole is 7",
+       "answer_full": "The whole is 7. The parts are 4 and 3.",
+       "points": 1,
+       "help": "Say: \"Which number is the whole?\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which number is the whole?\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The whole is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Introduction_to_parts_and_whole",
+        "title": "Introduction to parts and whole",
+        "url": "/lessons/g1-introduction-to-parts-and-whole/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "part_whole",
+        "slug": "g1-introduction-to-parts-and-whole"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "Count the equal parts.",
+       "form_prompt": "Count the equal parts. ___ parts",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Equal_and_unequal_parts",
+        "title": "Equal and unequal parts",
+        "url": "/lessons/g1-equal-and-unequal-parts/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "poly_parts",
+        "slug": "g1-equal-and-unequal-parts"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "Split the square in half. Shade 1 part. Write the fraction.",
+       "form_prompt": "Split the square in half. Shade 1 part. Write the fraction.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1/2",
+       "accept": [
+        "1/2"
+       ],
+       "paper_answer": "1/2",
+       "answer_full": "1/2",
+       "points": 1,
+       "help": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Recognise_a_half",
+        "title": "Recognize a half",
+        "url": "/lessons/g1-recognise-a-half/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "blank",
+        "slug": "g1-recognise-a-half"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "1. Color three quarters of the circle. 2. Write the fraction.",
+       "form_prompt": "1. Color three quarters of the circle. 2. Write the fraction. (a) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3/4",
+       "accept": [
+        "3/4"
+       ],
+       "paper_answer": "3/4",
+       "answer_full": "any 3 parts colored; 3/4",
+       "points": 1,
+       "help": "Say: \"1. Color three quarters of the circle. 2. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1. Color three quarters of the circle. 2. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Recognise_three_quarters",
+        "title": "Recognize three quarters",
+        "url": "/lessons/g1-recognise-three-quarters/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "W",
+        "slug": "g1-recognise-three-quarters"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      }
+     ],
+     "week": "W12"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g1-g/domain-post.pdf",
+     "key": "domain-g1-g/domain-post-key.pdf",
+     "pages": 3,
+     "minutes": 14,
+     "items": [
+      {
+       "id": "DOMAIN_G1_G-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "Circle the word that names this shape.",
+       "form_prompt": "Circle the word that names this shape.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) triangle",
+        "b) trapezoid",
+        "c) square"
+       ],
+       "answer": "a) triangle",
+       "accept": [
+        "a) triangle",
+        "a",
+        "triangle"
+       ],
+       "paper_answer": "a) triangle",
+       "answer_full": "a) triangle (3 sides)",
+       "points": 1,
+       "help": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) triangle b) trapezoid c) square",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-1.png",
+       "source_lesson": {
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "pic",
+        "slug": "g1-sort-2d-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "True or false? A square-based pyramid has 4 faces.",
+       "form_prompt": "True or false? A square-based pyramid has 4 faces.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. It has 5 faces: 1 square and 4 triangles.",
+       "points": 1,
+       "help": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "False True",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-2.png",
+       "source_lesson": {
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "solid",
+        "slug": "g1-count-faces-on-3d-shapes"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 cubes",
+       "answer_full": "3 cubes",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-3.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "cubes",
+        "slug": "g1-compose-and-recompose-shapes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 cubes",
+       "answer_full": "4 cubes",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-4.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": "cubes",
+        "slug": "g1-compose-and-recompose-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "The house is the whole. Circle the parts.",
+       "form_prompt": "The house is the whole. Circle the parts.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "roof",
+        "window",
+        "ball",
+        "door"
+       ],
+       "answer": "roof, door, window",
+       "accept": [
+        "roof, door, window"
+       ],
+       "paper_answer": "roof, door, window",
+       "answer_full": "roof, door, window",
+       "points": 1,
+       "help": "Say: \"The house is the whole. Circle the parts.\" Point to the picture. Read the choices: \"roof\", \"window\", \"ball\", \"door\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The house is the whole. Circle the parts.\" Point to the picture. Read the choices: \"roof\", \"window\", \"ball\", \"door\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "roof window ball door",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-5.png",
+       "source_lesson": {
+        "id": "G1_Introduction_to_parts_and_whole",
+        "title": "Introduction to parts and whole",
+        "url": "/lessons/g1-introduction-to-parts-and-whole/",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": "house",
+        "slug": "g1-introduction-to-parts-and-whole"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "Count the equal parts.",
+       "form_prompt": "Count the equal parts. ___ parts",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-6.png",
+       "source_lesson": {
+        "id": "G1_Equal_and_unequal_parts",
+        "title": "Equal and unequal parts",
+        "url": "/lessons/g1-equal-and-unequal-parts/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "poly_parts",
+        "slug": "g1-equal-and-unequal-parts"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "Is one half shaded? Circle yes or no.",
+       "form_prompt": "Is one half shaded? Circle yes or no.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
+       "points": 1,
+       "help": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-7.png",
+       "source_lesson": {
+        "id": "G1_Recognise_a_half",
+        "title": "Recognize a half",
+        "url": "/lessons/g1-recognise-a-half/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "kite2",
+        "slug": "g1-recognise-a-half"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "3 parts are shaded. How much is not shaded? Circle it.",
+       "form_prompt": "3 parts are shaded. How much is not shaded? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) one quarter",
+        "b) three quarters",
+        "c) one whole"
+       ],
+       "answer": "a) one quarter",
+       "accept": [
+        "a) one quarter",
+        "a",
+        "one quarter"
+       ],
+       "paper_answer": "a) one quarter",
+       "answer_full": "a) one quarter",
+       "points": 1,
+       "help": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) one quarter b) three quarters c) one whole",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-8.png",
+       "source_lesson": {
+        "id": "G1_Recognise_three_quarters",
+        "title": "Recognize three quarters",
+        "url": "/lessons/g1-recognise-three-quarters/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "circle_parts",
+        "slug": "g1-recognise-three-quarters"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W12-W20"
+        }
+       ]
+      }
+     ],
+     "week": "W20"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "G",
+ "domain_name": "Geometry",
+ "blocks": [
+  {
+   "id": "3",
+   "weeks": "W12-W20"
+  }
+ ],
+ "pre_week": "W12",
+ "post_week": "W20",
+ "standards_taught": [
+  "1.G.A.1",
+  "1.G.A.2",
+  "1.G.A.3"
+ ],
+ "standards_covered": [
+  "1.G.A.1",
+  "1.G.A.2",
+  "1.G.A.3"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

@@ -1,0 +1,2540 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G4.MD",
+ "name": "Measurement and Data",
+ "grade": "G4",
+ "strand": "Measurement and Data",
+ "slug": "domain-g4-md",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G3_Understand_angles_as_turns",
+     "title": "Understand angles as turns",
+     "week": "W20",
+     "codes": [
+      "4.MD.C.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Perimeter_of_rectangles",
+     "title": "Perimeter of rectangles",
+     "week": "W25",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.D.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Area_of_rectangles",
+     "title": "Area of rectangles",
+     "week": "W25",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.C.7"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Area_of_compound_shapes",
+     "title": "Area of compound shapes",
+     "week": "W25",
+     "codes": [
+      "4.MD.A.3",
+      "3.MD.C.7"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Read_and_interpret_tables",
+     "title": "Read and interpret tables",
+     "week": "W25",
+     "codes": [
+      "4.OA.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Read_and_interpret_timetables",
+     "title": "Read and interpret timetables",
+     "week": "W26",
+     "codes": [
+      "4.MD.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Line_plots_with_fractions",
+     "title": "Line plots with fractions",
+     "week": "W26",
+     "codes": [
+      "4.MD.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Angles_are_additive",
+     "title": "Angles are additive: find an unknown angle in a decomposed angle",
+     "week": "W26",
+     "codes": [
+      "4.MD.C.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Two_way_tables",
+     "title": "Two-way tables",
+     "week": "W26",
+     "codes": [
+      "4.OA.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Calculate_angles_around_a_point",
+     "title": "Calculate angles around a point",
+     "week": "W27",
+     "codes": [
+      "4.MD.C.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Estimate_angles",
+     "title": "Estimate angles",
+     "week": "W27",
+     "codes": [
+      "4.MD.C.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Calculate_angles_on_a_straight_line",
+     "title": "Calculate angles on a straight line",
+     "week": "W27",
+     "codes": [
+      "4.MD.C.7"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Lengths_and_angles_in_shapes",
+     "title": "Lengths and angles in shapes",
+     "week": "W27",
+     "codes": [
+      "4.G.A.2",
+      "4.MD.C.7"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Kilograms_and_kilometres",
+     "title": "Kilograms and kilometers",
+     "week": "W28",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Millimetres_and_millilitres",
+     "title": "Millimeters and milliliters",
+     "week": "W28",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Convert_units_of_length",
+     "title": "Convert units of length",
+     "week": "W29",
+     "codes": [
+      "4.MD.A.1",
+      "5.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Convert_units_of_time",
+     "title": "Convert units of time",
+     "week": "W29",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Customary_capacity",
+     "title": "Customary capacity: cups, pints, quarts and gallons",
+     "week": "W29",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Customary_length_and_weight",
+     "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+     "week": "W29",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Convert_between_metric_and_imperial_units",
+     "title": "Convert between metric and imperial units",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Measurement_word_problems",
+     "title": "Measurement word problems: distance, time, mass, money and capacity",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Calculate_with_timetables",
+     "title": "Calculate with timetables",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Metric_measures",
+     "title": "Metric measures",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 44,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 1",
+      "rule": "alignment",
+      "msg": "G3_Understand_angles_as_turns is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Understand_angles_as_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 2",
+      "rule": "alignment",
+      "msg": "G3_Understand_angles_as_turns is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Understand_angles_as_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Area_of_compound_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Read_and_interpret_tables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_tables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Estimate_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Estimate_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 13",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Lengths_and_angles_in_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 14",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 15",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Customary_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 16",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Customary_length_and_weight as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 17",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 18",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Calculate_with_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 1",
+      "rule": "alignment",
+      "msg": "G3_Understand_angles_as_turns is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Understand_angles_as_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 2",
+      "rule": "alignment",
+      "msg": "G3_Understand_angles_as_turns is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Understand_angles_as_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Area_of_compound_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Read_and_interpret_tables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_tables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Estimate_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Estimate_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 13",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Lengths_and_angles_in_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 14",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 15",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Customary_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 16",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Customary_length_and_weight as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 17",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 18",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Calculate_with_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Perimeter of rectangles\" (G4_Perimeter_of_rectangles, W25) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Read and interpret timetables\" (G4_Read_and_interpret_timetables, W26) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Angles are additive: find an unknown angle in a decomposed angle\" (G4_Angles_are_additive, W26) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Two-way tables\" (G4_Two_way_tables, W26) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Calculate angles around a point\" (G4_Calculate_angles_around_a_point, W27) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Millimeters and milliliters\" (G4_Millimetres_and_millilitres, W28) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Convert units of length\" (G4_Convert_units_of_length, W29) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Convert units of time\" (G4_Convert_units_of_time, W29) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Convert between metric and imperial units\" (G4_Convert_between_metric_and_imperial_units, W30) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Metric measures\" (G5_Metric_measures, W30) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g4-md/domain-pre.pdf",
+     "key": "domain-g4-md/domain-pre-key.pdf",
+     "pages": 5,
+     "minutes": 36,
+     "items": [
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.5",
+       "prompt": "I face north. I make a half turn. Which way do I face now?",
+       "form_prompt": "I face north. I make a half turn. Which way do I face now? I face ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "south",
+       "accept": [
+        "south"
+       ],
+       "paper_answer": "south",
+       "answer_full": "south",
+       "points": 1,
+       "help": "Say: \"I face north. I make a half turn. Which way do I face now?\" Point to the picture. Read the answer line: \"I face blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"I face north. I make a half turn. Which way do I face now?\" Point to the picture. Read the answer line: \"I face blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "I face ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Understand_angles_as_turns",
+        "title": "Understand angles as turns",
+        "url": "/lessons/g3-understand-angles-as-turns/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "compass4",
+        "slug": "g3-understand-angles-as-turns"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.5",
+       "prompt": "Circle the size of the turn.",
+       "form_prompt": "Circle the size of the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "half turn",
+       "answer_full": "half turn",
+       "points": 1,
+       "help": "Say: \"Circle the size of the turn.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the size of the turn.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "quarter half three-quarter",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Understand_angles_as_turns",
+        "title": "Understand angles as turns",
+        "url": "/lessons/g3-understand-angles-as-turns/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "turn",
+        "slug": "g3-understand-angles-as-turns"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the area of the rectangle.",
+       "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 4; 20; 20",
+       "accept": [
+        "5; 4; 20; 20",
+        "5, 4, 20, 20"
+       ],
+       "paper_answer": "20 square cm",
+       "answer_full": "5 × 4 = 20. 20 square cm.",
+       "points": 1,
+       "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = ___ Area = ___ square cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "rect",
+        "slug": "g4-area-of-rectangles"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "7": "5",
+        "42": "20"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the area. Split it into rectangles.",
+       "form_prompt": "Find the area. Split it into rectangles. ___ cm²",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "46",
+       "accept": [
+        "46"
+       ],
+       "paper_answer": "46 cm²",
+       "answer_full": "46 cm²",
+       "points": 1,
+       "help": "Say: \"Find the area. Split it into rectangles.\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area. Split it into rectangles.\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm²",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "tri",
+        "slug": "g4-area-of-compound-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Find how many more children chose blue than red.",
+       "form_prompt": "Find how many more children chose blue than red. ___ more children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14 (17 − 3)",
+       "points": 1,
+       "help": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "colors",
+        "slug": "g4-read-and-interpret-tables"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Circle the winner of the 50 m run.",
+       "form_prompt": "Circle the winner of the 50 m run.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Amir",
+        "Dana",
+        "Rami",
+        "Omar"
+       ],
+       "answer": "Rami",
+       "accept": [
+        "Rami",
+        "rami"
+       ],
+       "paper_answer": "Rami",
+       "answer_full": "Rami (8 seconds: the smallest time)",
+       "points": 1,
+       "help": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Amir Dana Rami Omar",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "run_table",
+        "slug": "g4-read-and-interpret-tables"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.B.4",
+       "prompt": "Show the data on the line plot.",
+       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1/8: 1 X",
+       "answer_full": "1/8: 1 X · 4/8: 2 X · 6/8: 1 X",
+       "points": 1,
+       "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "show",
+        "slug": "g4-line-plots-with-fractions"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.B.4",
+       "prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6/8 − 2/8 = 4/8 inch",
+       "accept": [
+        "6/8 − 2/8 = 4/8 inch"
+       ],
+       "paper_answer": "6/8 − 2/8 = 4/8 inch",
+       "answer_full": "6/8 − 2/8 = 4/8 inch",
+       "points": 1,
+       "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "diff",
+        "slug": "g4-line-plots-with-fractions"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.6",
+       "prompt": "Circle the best estimate.",
+       "form_prompt": "Circle the best estimate.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 40°",
+        "b) 90°",
+        "c) 140°"
+       ],
+       "answer": "c) 140°",
+       "accept": [
+        "c) 140°",
+        "c",
+        "140°"
+       ],
+       "paper_answer": "c) 140°",
+       "answer_full": "c) 140°",
+       "points": 1,
+       "help": "Say: \"Circle the best estimate.\" Point to the picture. Read the choices: \"a) 40°\", \"b) 90°\", \"c) 140°\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best estimate.\" Point to the picture. Read the choices: \"a) 40°\", \"b) 90°\", \"c) 140°\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 40° b) 90° c) 140°",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G4_Estimate_angles",
+        "title": "Estimate angles",
+        "url": "/lessons/g4-estimate-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "angle",
+        "slug": "g4-estimate-angles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.6",
+       "prompt": "Estimate the angle.",
+       "form_prompt": "Estimate the angle. about ___ °",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30 (accept 20 to 40)",
+       "points": 1,
+       "help": "Say: \"Estimate the angle.\" Point to the picture. Read the answer line: \"about blank °\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Estimate the angle.\" Point to the picture. Read the answer line: \"about blank °\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "about ___ °",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G4_Estimate_angles",
+        "title": "Estimate angles",
+        "url": "/lessons/g4-estimate-angles/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "angle",
+        "slug": "g4-estimate-angles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-11",
+       "n": 11,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
+       "prompt": "Find angle a.",
+       "form_prompt": "Find angle a. a = ___ °",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "75",
+       "accept": [
+        "75"
+       ],
+       "paper_answer": "75",
+       "answer_full": "75",
+       "points": 1,
+       "help": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ °",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-11.png",
+       "source_lesson": {
+        "id": "G4_Calculate_angles_on_a_straight_line",
+        "title": "Calculate angles on a straight line",
+        "url": "/lessons/g4-calculate-angles-on-a-straight-line/",
+        "week": "W27",
+        "problem": "You Do 4",
+        "helper": "sline",
+        "slug": "g4-calculate-angles-on-a-straight-line"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "25": "15",
+        "65": "75"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "4.G.A.2",
+        "4.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2 · 4.MD.C.7",
+       "prompt": "Find the missing lengths a and b.",
+       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "42; 3",
+       "accept": [
+        "42; 3",
+        "42, 3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "42; 3",
+       "points": 1,
+       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ cm b = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-12.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "rect",
+        "slug": "g4-lengths-and-angles-in-shapes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "12": "42"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "4.G.A.2",
+        "4.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2 · 4.MD.C.7",
+       "prompt": "Find angle a.",
+       "form_prompt": "Find angle a. a = ___ °",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "62",
+       "accept": [
+        "62"
+       ],
+       "paper_answer": "62",
+       "answer_full": "62",
+       "points": 1,
+       "help": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ °",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-13.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "rect_diag",
+        "slug": "g4-lengths-and-angles-in-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-14",
+       "n": 14,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 5 kg = ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5,000",
+       "accept": [
+        "5,000",
+        "5000"
+       ],
+       "paper_answer": "5,000 g",
+       "answer_full": "5,000 g",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-14.png",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-kilograms-and-kilometres"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-15",
+       "n": 15,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert 6 quarts to pints.",
+       "form_prompt": "Convert 6 quarts to pints.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 pints",
+       "accept": [
+        "12 pints"
+       ],
+       "paper_answer": "12 pints",
+       "answer_full": "12 pints",
+       "points": 1,
+       "help": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-15.png",
+       "source_lesson": {
+        "id": "G4_Customary_capacity",
+        "title": "Customary capacity: cups, pints, quarts and gallons",
+        "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "eqs",
+        "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-16",
+       "n": 16,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-16.png",
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "conv_table",
+        "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-17",
+       "n": 17,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
+       "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+       "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600 g",
+       "answer_full": "600 g",
+       "points": 1,
+       "help": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-17.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W30",
+        "problem": "You Do 2",
+        "helper": "bm",
+        "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-18",
+       "n": 18,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
+       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
+       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 17",
+       "accept": [
+        "1; 17",
+        "1, 17"
+       ],
+       "paper_answer": "1 h 17 min",
+       "answer_full": "1 h 17 min",
+       "points": 1,
+       "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-18.png",
+       "source_lesson": {
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with timetables",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": "tline",
+        "slug": "g4-calculate-with-timetables"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      }
+     ],
+     "week": "W25"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g4-md/domain-post.pdf",
+     "key": "domain-g4-md/domain-post-key.pdf",
+     "pages": 5,
+     "minutes": 36,
+     "items": [
+      {
+       "id": "DOMAIN_G4_MD-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.5",
+       "prompt": "Circle the direction of the turn.",
+       "form_prompt": "Circle the direction of the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "clockwise",
+       "answer_full": "clockwise (a quarter turn)",
+       "points": 1,
+       "help": "Say: \"Circle the direction of the turn.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the direction of the turn.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "clockwise counterclockwise",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-1.png",
+       "source_lesson": {
+        "id": "G3_Understand_angles_as_turns",
+        "title": "Understand angles as turns",
+        "url": "/lessons/g3-understand-angles-as-turns/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "turn",
+        "slug": "g3-understand-angles-as-turns"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.5",
+       "prompt": "Draw the arrow after a quarter turn clockwise.",
+       "form_prompt": "Draw the arrow after a quarter turn clockwise. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "An arrow pointing right",
+       "answer_full": "An arrow pointing right",
+       "points": 1,
+       "help": "Say: \"Draw the arrow after a quarter turn clockwise.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the arrow after a quarter turn clockwise.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-2.png",
+       "source_lesson": {
+        "id": "G3_Understand_angles_as_turns",
+        "title": "Understand angles as turns",
+        "url": "/lessons/g3-understand-angles-as-turns/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": "W",
+        "slug": "g3-understand-angles-as-turns"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the area of the rectangle.",
+       "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 5; 40; 40",
+       "accept": [
+        "8; 5; 40; 40",
+        "8, 5, 40, 40"
+       ],
+       "paper_answer": "40 square cm",
+       "answer_full": "8 × 5 = 40. 40 square cm.",
+       "points": 1,
+       "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = ___ Area = ___ square cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-3.png",
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "rect",
+        "slug": "g4-area-of-rectangles"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "7": "8",
+        "42": "40"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the area. Split the shape into A and B.",
+       "form_prompt": "Find the area. Split the shape into A and B. A = (a) ___ cm² B = (b) ___ cm² total = (c) ___ cm² Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "24; 12; 36",
+       "accept": [
+        "24; 12; 36",
+        "24, 12, 36"
+       ],
+       "paper_answer": "A 24, B 12, total 36 cm²",
+       "answer_full": "A 24, B 12, total 36 cm²",
+       "points": 1,
+       "help": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A = ___ cm² B = ___ cm² total = ___ cm²",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-4.png",
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "tri",
+        "slug": "g4-area-of-compound-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Find the books on Tuesday.",
+       "form_prompt": "Find the books on Tuesday. ___ books",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
+       "accept": [
+        "17"
+       ],
+       "paper_answer": "17",
+       "answer_full": "17",
+       "points": 1,
+       "help": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-5.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "books",
+        "slug": "g4-read-and-interpret-tables"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Circle the day with the most books.",
+       "form_prompt": "Circle the day with the most books.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) Sunday",
+        "b) Monday",
+        "c) Wednesday",
+        "d) Thursday"
+       ],
+       "answer": "d) Thursday",
+       "accept": [
+        "d) Thursday",
+        "d",
+        "Thursday",
+        "d) thursday"
+       ],
+       "paper_answer": "d) Thursday",
+       "answer_full": "d) Thursday",
+       "points": 1,
+       "help": "Say: \"Circle the day with the most books.\" Point to the picture. Read the choices: \"a) Sunday\", \"b) Monday\", \"c) Wednesday\", \"d) Thursday\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the day with the most books.\" Point to the picture. Read the choices: \"a) Sunday\", \"b) Monday\", \"c) Wednesday\", \"d) Thursday\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) Sunday b) Monday c) Wednesday d) Thursday",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-6.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "books",
+        "slug": "g4-read-and-interpret-tables"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.B.4",
+       "prompt": "Find how many shells are 5/8 inch long.",
+       "form_prompt": "Find how many shells are 5/8 inch long. ___ shells",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 shells",
+       "answer_full": "3 shells",
+       "points": 1,
+       "help": "Say: \"Find how many shells are 5/8 inch long.\" Point to the picture. Read the answer line: \"blank shells\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many shells are 5/8 inch long.\" Point to the picture. Read the answer line: \"blank shells\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ shells",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-7.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "P",
+        "slug": "g4-line-plots-with-fractions"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.B.4",
+       "prompt": "Show the data on the line plot.",
+       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1/2: 1 X",
+       "answer_full": "1/2: 1 X · 1: 3 X · 1 1/2: 1 X · 2: 1 X",
+       "points": 1,
+       "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-8.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "show",
+        "slug": "g4-line-plots-with-fractions"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.6",
+       "prompt": "Circle the best estimate.",
+       "form_prompt": "Circle the best estimate.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 40°",
+        "b) 90°",
+        "c) 140°"
+       ],
+       "answer": "a) 40°",
+       "accept": [
+        "a) 40°",
+        "a",
+        "40°"
+       ],
+       "paper_answer": "a) 40°",
+       "answer_full": "a) 40°",
+       "points": 1,
+       "help": "Say: \"Circle the best estimate.\" Point to the picture. Read the choices: \"a) 40°\", \"b) 90°\", \"c) 140°\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best estimate.\" Point to the picture. Read the choices: \"a) 40°\", \"b) 90°\", \"c) 140°\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 40° b) 90° c) 140°",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-9.png",
+       "source_lesson": {
+        "id": "G4_Estimate_angles",
+        "title": "Estimate angles",
+        "url": "/lessons/g4-estimate-angles/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "angle",
+        "slug": "g4-estimate-angles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.6",
+       "prompt": "Circle the best estimate.",
+       "form_prompt": "Circle the best estimate.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 60°",
+        "b) 120°",
+        "c) 180°"
+       ],
+       "answer": "b) 120°",
+       "accept": [
+        "b) 120°",
+        "b",
+        "120°"
+       ],
+       "paper_answer": "b) 120°",
+       "answer_full": "b) 120°",
+       "points": 1,
+       "help": "Say: \"Circle the best estimate.\" Point to the picture. Read the choices: \"a) 60°\", \"b) 120°\", \"c) 180°\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best estimate.\" Point to the picture. Read the choices: \"a) 60°\", \"b) 120°\", \"c) 180°\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 60° b) 120° c) 180°",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-10.png",
+       "source_lesson": {
+        "id": "G4_Estimate_angles",
+        "title": "Estimate angles",
+        "url": "/lessons/g4-estimate-angles/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "angle",
+        "slug": "g4-estimate-angles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-11",
+       "n": 11,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
+       "prompt": "Find angle a.",
+       "form_prompt": "Find angle a. a = ___ °",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "55",
+       "accept": [
+        "55"
+       ],
+       "paper_answer": "55",
+       "answer_full": "55",
+       "points": 1,
+       "help": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ °",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-11.png",
+       "source_lesson": {
+        "id": "G4_Calculate_angles_on_a_straight_line",
+        "title": "Calculate angles on a straight line",
+        "url": "/lessons/g4-calculate-angles-on-a-straight-line/",
+        "week": "W27",
+        "problem": "You Do 4",
+        "helper": "sline",
+        "slug": "g4-calculate-angles-on-a-straight-line"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "25": "35",
+        "65": "55"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-12",
+       "n": 12,
+       "ccss": [
+        "4.G.A.2",
+        "4.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2 · 4.MD.C.7",
+       "prompt": "Find the missing lengths a and b.",
+       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "42; 6",
+       "accept": [
+        "42; 6",
+        "42, 6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "42; 6",
+       "points": 1,
+       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ cm b = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-12.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "rect",
+        "slug": "g4-lengths-and-angles-in-shapes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "12": "42"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-13",
+       "n": 13,
+       "ccss": [
+        "4.G.A.2",
+        "4.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2 · 4.MD.C.7",
+       "prompt": "Find the missing lengths a and b.",
+       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 4",
+       "accept": [
+        "5; 4",
+        "5, 4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "5; 4",
+       "points": 1,
+       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ cm b = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-13.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "lshape",
+        "slug": "g4-lengths-and-angles-in-shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-14",
+       "n": 14,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 3,000 m = ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 km",
+       "answer_full": "3 km",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-14.png",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-kilograms-and-kilometres"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-15",
+       "n": 15,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 gallons = 8 quarts; 3 gallons = 12 quarts",
+       "answer_full": "2 gallons = 8 quarts; 3 gallons = 12 quarts",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-15.png",
+       "source_lesson": {
+        "id": "G4_Customary_capacity",
+        "title": "Customary capacity: cups, pints, quarts and gallons",
+        "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": "TAB",
+        "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-16",
+       "n": 16,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.1",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-16.png",
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "conv_table",
+        "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-17",
+       "n": 17,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
+       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "6:55",
+       "accept": [
+        "6:55"
+       ],
+       "paper_answer": "6:55 a.m",
+       "answer_full": "6:55 a.m.",
+       "points": 1,
+       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-17.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W30",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-18",
+       "n": 18,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
+       "prompt": "Find the duration from 10:45 to 11:10.",
+       "form_prompt": "Find the duration from 10:45 to 11:10. The duration is ___ minutes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "15 + 10 = 25 minutes",
+       "answer_full": "15 + 10 = 25 minutes",
+       "points": 1,
+       "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-18.png",
+       "source_lesson": {
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with timetables",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "week": "W30",
+        "problem": "You Do 1",
+        "helper": "tline",
+        "slug": "g4-calculate-with-timetables"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W25-W31"
+        }
+       ]
+      }
+     ],
+     "week": "W31"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "MD",
+ "domain_name": "Measurement and Data",
+ "blocks": [
+  {
+   "id": "5",
+   "weeks": "W25-W31"
+  }
+ ],
+ "pre_week": "W25",
+ "post_week": "W31",
+ "standards_taught": [
+  "4.G.A.2",
+  "4.MD.A.1",
+  "4.MD.A.2",
+  "4.MD.A.3",
+  "4.MD.B.4",
+  "4.MD.C.5",
+  "4.MD.C.6",
+  "4.MD.C.7",
+  "4.OA.A.3"
+ ],
+ "standards_covered": [
+  "4.G.A.2",
+  "4.MD.A.1",
+  "4.MD.A.2",
+  "4.MD.A.3",
+  "4.MD.B.4",
+  "4.MD.C.5",
+  "4.MD.C.6",
+  "4.MD.C.7",
+  "4.OA.A.3"
+ ],
+ "standards_uncovered": {},
+ "left_out": {
+  "g4-estimate-area": "no code of this grade (off-grade lesson, D3)"
+ },
+ "dropped": {}
+}

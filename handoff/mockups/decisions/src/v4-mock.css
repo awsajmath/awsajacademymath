@@ -1,0 +1,251 @@
+/* Decisions round 4 (13 Dec), a copy of v3-mock.css with the v4 changes at the end: the daily panel, the pathway progress bars and the pathway overview summary, with the rebuilt
+   assessments. Mockups only: not loaded by the site. Loaded after main's home/fonts.css, home/lessonlist.css,
+   lessons/tests/assess.css, home/home.css, lessons/intervention/pathway.css, ladder.css and 4-mock.css (the mockup frame).
+   Site classes redrawn here for WeasyPrint (no grid auto-fit, no container queries): hm-*, gb-*, pwg-*, sg-*, pwl-pop.
+   New (proposed) pieces start with v3-. Tim's picks: the weekly quiz is yellow (--q...), told apart by the words "Weekly quiz"
+   and the Q badge; the site only marks an assessment "Given", per class; no scores anywhere. */
+:root{--q:#F6C96A;--q-bg:#FFF6DC;--q-ink:#6E4B00;--q-line:#E9C25A;--q-edge:#B98A14;--ok:#2E7D52;--ok-bg:#E8F2EB;--ok-line:#B4D3C1;--ok-ink:#1F5E3C;
+  --sf:#F6C96A;--sd:#876100;--st:#FFF1C9;--v:#6B4FBB;--v-bg:#F1EDFB;--red:#B3261E}
+body{padding:26px 28px 10px}
+
+/* ---- the frame: Before on the left, After on the right ---- */
+.v3-two{display:table;table-layout:fixed;width:100%;border-spacing:0}
+.v3-col{display:table-cell;vertical-align:top;width:50%}
+.v3-col.l{padding-right:12px}.v3-col.r{padding-left:12px}
+.mk-site{padding:16px 20px 18px}
+.v3-prop{display:inline-block;background:#fff;color:#0B5452;border-radius:999px;font-size:14px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:2px 12px;margin-left:12px;vertical-align:3px}
+.v3-pnote{margin:0 0 12px;padding:7px 14px;border:1.5px dashed #0F7C7A;border-radius:10px;background:#fff;font-size:15px;color:var(--ink-2)}
+.v3-pnote b{color:var(--ink)}
+.v3-cap{margin:16px 0 6px;font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.mk-fade{margin-top:12px;border:1.5px dashed var(--line-2);border-radius:12px;padding:9px 14px;text-align:center;font-size:14.5px;color:var(--ink-3)}
+.v3-gone{margin:0 0 12px;padding:9px 14px;border-radius:12px;background:#1A1614;color:#fff;font-size:16px}
+.v3-gone b{color:var(--q)}
+
+/* ---- the Q badge and the yellow weekly quiz (never color alone: the words and the badge) ---- */
+.v3-q{display:inline-block;width:26px;height:26px;line-height:26px;border-radius:50%;background:#1A1614;color:var(--q);font-size:15px;font-weight:800;text-align:center;vertical-align:middle;margin-right:7px}
+.v3-q.s{width:22px;height:22px;line-height:22px;font-size:13px;margin-right:5px}
+
+/* ---- Today (home/home.css), flex for WeasyPrint ---- */
+.hm-head{display:block;margin:0 0 12px}
+.hm-head .hm-k{margin:0 0 2px}
+.hm-head h2{display:inline-block;font-size:36px;margin:0 18px 0 0;line-height:1}
+.hm-head .hm-classline{display:inline-block;margin:0;font-size:17px}
+.hm-head .hm-classline u{font-weight:600;color:var(--ink);margin-left:8px}
+.hm-today{display:flex !important;margin:0 0 14px}
+.hm-big{flex:none;width:136px;display:block;position:relative;padding:14px 16px}
+.hm-big span{display:block;font-size:76px}
+.hm-big small{display:block;margin-top:10px}
+.hm-main{flex:1;min-width:0;padding:14px 18px 14px}
+.hm-pills{display:block;margin-bottom:8px}
+.hm-pill{display:inline-block;white-space:nowrap;margin:0 6px 4px 0}
+.hm-track{display:block}
+.hm-title{font-size:30px}
+.hm-sub2{margin:0 0 10px}
+.hm-tp{display:flex;gap:10px;align-items:center;flex-wrap:nowrap}
+.hm-teach{min-height:64px;min-width:170px;font-size:26px;padding:0 24px}
+.hm-partsbig{min-height:64px}
+.hm-taught{margin-top:0}
+.hm-tp u{font-size:16px;font-weight:600;margin-left:6px}
+.v3-pack{flex:1;margin-left:8px;border:1.5px dashed var(--line-2);border-radius:12px;padding:8px 12px;font-size:14px;color:var(--ink-3);text-align:center}
+.hm-todayas{margin-top:12px}
+.hm-week{margin-top:12px}
+.hm-week .hm-k{margin-bottom:6px}
+.hm-chips{display:block}
+.hm-chipw{display:inline-block;margin:0 6px 6px 0;padding:0}
+.hm-chipw .hm-chip{display:inline-block;min-height:0;padding:9px 12px;font-size:15px;line-height:1.25}
+.hm-chipw.on{padding:0}
+.hm-tag{margin-left:6px}
+.hm-chipw.v3-qc{border:2px solid var(--q-edge);background:var(--q)}
+.hm-chipw.v3-qc .hm-chip{font-weight:700;padding:6px 12px 6px 8px}
+.hm-chipw.v3-tt .hm-chip{color:var(--ink-2)}
+
+/* ---- the assessment rows (home.css hm-arow) ---- */
+.hm-assess{margin:0}
+.hm-assess ul,.hm-todayas ul{list-style:none;margin:6px 0 0;padding:0}
+.hm-ahead{display:flex;align-items:center;gap:10px;flex-wrap:nowrap}
+.hm-ahead .hm-k{flex:none}
+.hm-ahead .hm-sub2{flex:1}
+.hm-ahead u{flex:none;font-size:16px;font-weight:600}
+.hm-arow{display:flex !important;align-items:center;gap:10px;padding:7px 0}
+.hm-aday{flex:none;width:52px;min-width:0}
+.hm-aname{flex:1;display:block;min-width:0}
+.hm-aname small,.hm-aname span{display:block}
+.hm-aname span.v3-q{display:inline-block}
+.hm-aname i{font-style:normal;display:block;font-size:13.5px;font-weight:600;color:var(--ink-2);font-family:"JetBrains Mono","DejaVu Sans Mono",monospace;letter-spacing:-.02em;margin-top:1px}
+.hm-alinks{flex:none;display:flex}
+.hm-alinks a{display:block;min-height:0;padding:12px 9px;line-height:1.2}
+.v3-grp{margin:12px 0 0;padding:6px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--line-2);font-size:15.5px;font-weight:800;display:flex;align-items:center;gap:10px}
+.v3-grp small{font-weight:600;font-size:14px;color:var(--ink-2);margin-left:auto}
+.v3-grp.pw{border-left:6px solid var(--v)}
+.v3-grp.gl{border-left:6px solid #8B7FC0}
+.hm-arow.v3-qr{background:var(--q-bg);border:2px solid var(--q-edge);border-radius:12px;padding:6px 8px 6px 8px;margin:4px -10px 4px -10px}
+.hm-arow.v3-qr+.hm-arow{border-top:0}
+.hm-arow.v3-qr .hm-aname small{color:var(--q-ink);font-weight:800;font-size:14.5px}
+.hm-arow .v3-tdy{display:block;width:46px;margin:0 0 2px;font-size:12px;font-weight:800;background:#1A1614;color:#fff;border-radius:999px;padding:0;text-align:center;line-height:17px}
+/* Mark given / Given: the look of "Mark taught" (hm-btn hm-taught) */
+.v3-g{flex:none;display:inline-block;min-width:140px;min-height:48px;line-height:44px;padding:0 12px;margin-left:4px;border-radius:12px;border:2px solid var(--ink);background:#fff;color:var(--ink);font-size:16px;font-weight:700;text-align:center;white-space:nowrap}
+.v3-g.on{border-color:var(--ok);background:var(--ok-bg);color:var(--ok-ink)}
+.v3-cls{display:inline-block;line-height:24px;padding:0 8px;margin-left:6px;border-radius:7px;background:var(--ok);color:#fff;font-size:14.5px;font-weight:800;vertical-align:2px}
+.v3-ask{margin:2px 0 8px 62px;padding:10px 14px 12px;border:2px solid var(--ink);border-radius:12px;background:#fff}
+.v3-ask .gb-q{margin:0 0 8px}
+.v3-ask .gb-cl{display:flex;gap:8px;margin:0 0 10px}
+.v3-ask .gb-cl label{flex:1 1 0}
+.v3-ask .gb-fine{margin-top:8px}
+
+/* ---- This strand at a glance (lessonlist.css .ll-map.gb, pathway.js glance) ---- */
+.ll-map.gb{padding:14px 18px 16px;--gb-w:34px}
+.ll-map.gb h2{display:flex;align-items:flex-start;gap:12px;margin:0 0 10px;line-height:1.35}
+.ll-map.gb h2>div{flex:1;min-width:0}
+.ll-map.gb h2 span{font-weight:600;letter-spacing:0;text-transform:none}
+.sg-chips{flex:none;display:block;max-width:none;white-space:nowrap}
+.sg-chips>span{margin-left:8px}
+.v3-sgc{display:inline-block;border:2px solid var(--ink);border-radius:12px;background:var(--paper);color:var(--ink);font-size:14.5px;font-weight:600;letter-spacing:0;text-transform:none;white-space:nowrap;padding:8px 10px 8px 12px;line-height:1.3}
+.v3-sgc b{font-weight:800}
+.v3-sgc svg{vertical-align:-3px;margin-left:4px}
+.gb-cc{display:inline-block !important;max-width:none;padding:8px 12px;line-height:1.3}
+.gb-cc i{display:inline-block;margin-right:7px}
+.pwg-row{display:flex !important;align-items:flex-start;gap:8px;margin:0 0 8px}
+.pwg-row.pwg-start{align-items:center}
+.pwg-lab{flex:none;width:112px}
+.pwg-rung{flex:none;width:112px;display:block;min-height:0;padding-top:4px}
+.pwg-rung b{display:inline-block}
+.pwg-rung small{display:block;margin-top:4px;line-height:1.3}
+.gb-srow{flex:1;display:flex;flex-wrap:nowrap}
+.gb-srow small{flex:1}
+.gb-line{flex:1;display:block;white-space:nowrap;padding:2px;font-size:0}
+.gb-line>*,.gb-ls>*{vertical-align:top}
+.gb-ls{display:inline-block;white-space:nowrap}
+.gb-ls .gb-c{margin-right:2px}
+.v3-after .ll-map.gb{--gb-w:30px}
+.v3-after .gb-c{font-size:15px}
+.gb-c{display:inline-block;width:var(--gb-w);height:56px;padding-top:7px;text-align:center;font-size:16px}
+.gb-as{display:inline-block;text-align:center;line-height:56px;padding:0 4px}
+.gb-as.k-post::before{display:inline-block;margin-right:5px}
+.gb-as.k-strand{line-height:1.2;padding:14px 16px;min-height:0}
+.sg-fold{display:flex;margin:0 0 8px}
+.sg-fold u{flex:none;font-weight:800;color:var(--ink)}
+.sg-fold svg{flex:none}
+.gb-key{display:block;margin-top:14px;padding-top:10px}
+.gb-key>span{display:inline-block;margin:0 18px 6px 0;white-space:nowrap}
+.gb-key .gb-sw{vertical-align:-5px;margin-right:7px}
+.v3-key{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:14.5px;color:var(--ink-2)}
+.v3-key>div{display:inline-block;margin:0 22px 10px 0;white-space:nowrap}
+.v3-key b{color:var(--ink)}
+.v3-key .v3-blk,.v3-key .v3-pc,.v3-key .gb-sw{vertical-align:middle;margin:0 8px 0 0}
+.v3-key .v3-blk.qz{margin-top:0}
+
+/* the proposed assessment blocks: each has its own shape and a word or letter */
+.v3-blk{flex:none;display:inline-block;position:relative;height:56px;box-sizing:border-box;text-align:center;font-size:13.5px;font-weight:800;line-height:1.1;color:#1A1614;margin:0}
+.v3-blk.bf{width:62px;padding-top:20px;background:#fff;border:2.5px solid #1A1614;border-radius:16px 0 0 16px;margin-right:3px}
+.v3-blk.aa{width:66px;padding-top:13px;background:#fff;border:2.5px solid var(--red);border-radius:0 16px 16px 0;margin-left:3px}
+.v3-blk.ab{width:66px;padding-top:6px;background:#fff;border:2.5px dashed var(--red);border-radius:0 16px 16px 0;margin-left:5px}
+.v3-blk.aa b,.v3-blk.ab b{display:block}
+.v3-blk.ab small{display:block;font-size:10.5px;font-weight:700;line-height:1.05;color:var(--ink-2);margin-top:1px}
+.v3-blk.qz{width:38px;height:66px;margin:-5px 3px 0 3px;padding-top:6px;background:var(--q);border:2.5px solid var(--q-edge);border-radius:19px}
+.v3-blk.qz .v3-q{display:block;margin:0 auto}
+.v3-blk.qz small{display:block;font-size:10.5px;font-weight:800;margin-top:4px;color:#3D2800}
+.v3-blk.done::after{content:"✓";position:absolute;right:-5px;top:-8px;width:20px;height:20px;line-height:20px;border-radius:50%;background:var(--ok);color:#fff;font-size:13px;font-weight:800;text-align:center;box-shadow:0 0 0 2px #fff}
+.v3-blk.open{outline:3.5px solid #1A1614;outline-offset:3px}
+.v3-blk.due::before{content:"today";position:absolute;left:50%;margin-left:-22px;bottom:-21px;width:44px;line-height:16px;border-radius:999px;background:#1A1614;color:#fff;font-size:11px;font-weight:800}
+.v3-pc{flex:none;display:inline-block;position:relative;border:2.5px solid var(--v);border-radius:12px;background:var(--v-bg);padding:9px 16px;font-size:15px;font-weight:800;color:#1A1614}
+.v3-pc small{display:block;font-size:13px !important;font-weight:600;color:var(--ink-2)}
+.v3-pc.done::after{content:"✓";position:absolute;right:-8px;top:-9px;width:22px;height:22px;line-height:22px;border-radius:50%;background:var(--ok);color:#fff;font-size:14px;text-align:center;box-shadow:0 0 0 2px #fff}
+.gb-c.now{box-shadow:0 0 0 2px var(--sd),inset 0 -6px 0 #1A1614}
+.v3-wk{margin:-2px 0 10px 120px;font-size:13px;font-weight:600;color:var(--ink-3)}
+
+/* ---- the pop-ups (ladder.css .pwl-pop, lessonlist.css gb-*), drawn in the page flow ---- */
+.v3-pops{display:flex;gap:14px;align-items:flex-start;margin-top:4px}
+.v3-pops>div{flex:1 1 0;min-width:0}
+.v3-pops .v3-arrow{flex:none;width:30px;font-size:30px;font-weight:800;text-align:center;padding-top:70px;color:var(--ink-2)}
+.v3-step{font-size:14.5px;font-weight:700;color:var(--ink-2);margin:0 0 6px}
+.v3-step b{display:inline-block;width:24px;height:24px;line-height:24px;border-radius:50%;background:#1A1614;color:#fff;text-align:center;margin-right:7px;font-size:14px}
+.v3-pop{background:#fff;color:var(--ink);border:1px solid #E0D8CC;border-radius:14px;box-shadow:0 14px 36px rgba(0,0,0,.22);line-height:1.35;overflow:hidden;border-top:6px solid var(--sd);font-size:15px}
+.v3-pop.k-red{border-top-color:var(--red)}
+.pwl-ph{position:static;display:flex}
+.pwl-ph small{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+.pwl-x{display:block !important;text-align:center;line-height:42px}
+.pwl-pb{padding:10px 12px 12px}
+.gb-bt{display:flex;flex-wrap:nowrap;gap:8px}
+.gb-bt span{display:inline-block;min-height:0;line-height:46px;padding:0 14px;border-radius:10px;font-size:16px;font-weight:800;white-space:nowrap}
+.gb-bt .gb-mk{border:2px solid var(--sd);background:#fff}
+.gb-bt .gb-mk.v3-mg{border-color:#1A1614}
+.gb-bt .gb-open{border:2px solid var(--ink);background:#fff}
+.gb-bt .gb-sv{border:2px solid var(--ink);background:var(--ink);color:#fff}
+.gb-bt .gb-op{border:2px solid var(--ink);background:#fff}
+.gb-cl{display:block;margin:0 0 10px}
+.gb-cl label{display:flex;align-items:center;gap:10px;min-height:0;height:48px;margin:0 0 6px;border:1px solid var(--line-2);border-radius:10px;padding:0 12px;font-size:15.5px;font-weight:700}
+.gb-cl label.on{border:2px solid var(--ink)}
+.gb-cl label em{flex:none;font-style:normal;display:block;width:22px;height:22px;line-height:20px;border:2px solid #1A1614;border-radius:5px;text-align:center;font-size:15px;font-weight:800}
+.gb-cl label.on em{background:#1A1614;color:#fff}
+.gb-cl label small{margin-left:auto;font-weight:500;font-size:12.5px;color:var(--ink-2)}
+.v3-ccss{margin:0 0 10px;font-size:14px;color:var(--ink-2)}
+.v3-ccss b{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace;font-size:13.5px;color:var(--ink);letter-spacing:-.02em}
+.v3-pnote2{margin:0 0 10px;font-size:14.5px;color:var(--ink-2)}
+.v3-links{display:flex;gap:8px;margin:0 0 12px}
+.v3-links .as-b{display:inline-block;line-height:44px;min-height:0}
+.v3-links .as-b.as-r{background:var(--red)}
+.v3-links .as-b.as-key{color:var(--red) !important;background:#fff;line-height:40px}
+
+/* ---- 5b: the overview summary card (proposed) ---- */
+.pw-banner{margin:12px 0}
+.v3-sum{margin:12px 0;border:2px solid var(--ink);border-radius:16px;background:#fff;overflow:hidden}
+.v3-sumh{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid var(--line-2);background:var(--st)}
+.v3-sumh .hm-k{margin:0;flex:1;color:#1A1614}
+.v3-sumh small{font-size:14px;color:var(--ink-2)}
+.v3-crow{display:flex;gap:14px;align-items:flex-start;padding:12px 16px;border-bottom:1px solid var(--line)}
+.v3-cname{flex:none;width:150px}
+.v3-cname b{display:inline-block;font-size:26px;font-weight:800;border:2px solid var(--ink);border-radius:12px;padding:2px 12px;line-height:1.2}
+.v3-cname small{display:block;font-size:13.5px;font-weight:700;color:var(--ink-2);margin-top:5px;line-height:1.3}
+.v3-cname i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2E8B57;margin-right:6px}
+.v3-cnt{flex:1 1 0;min-width:0}
+.v3-cnt .l{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.v3-cnt .n{font-size:24px;font-weight:800;line-height:1.15;white-space:nowrap}
+.v3-cnt .n i{font-style:normal;font-size:16px;font-weight:600;color:var(--ink-2)}
+.v3-bar{display:block;height:12px;border-radius:6px;background:#EFE9DD;overflow:hidden;margin-top:5px;border:1px solid var(--line-2)}
+.v3-bar u{display:block;height:12px;background:var(--sd)}
+.v3-bar.g u{background:var(--ok)}
+.v3-cnt small{display:block;font-size:13px;color:var(--ink-2);margin-top:4px}
+.v3-next{flex:1.5 1 0;min-width:0;border:1.5px solid var(--line-2);border-radius:12px;padding:7px 12px 8px}
+.v3-next.q{background:var(--q-bg);border:2px solid var(--q-edge)}
+.v3-next .l{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.v3-next.q .l{color:var(--q-ink)}
+.v3-next .w{font-size:17px;font-weight:800;line-height:1.25;margin-top:2px}
+.v3-next .d{font-size:15px;font-weight:600;color:var(--ink-2)}
+.v3-next .d b{color:var(--ink)}
+.v3-sumf{padding:9px 16px;font-size:14px;color:var(--ink-2)}
+/* late fixes */
+.sg-chips>span{vertical-align:middle}
+.v3-pop{box-shadow:none;border:2px solid #1A1614;border-top:6px solid var(--sd)}
+.v3-pop.k-red{border-top-color:var(--red)}
+.v3-blk.qz{margin-left:2px;margin-right:2px}
+
+/* ================= v4 (Tim, 13 Dec) =================
+   1. the weekly quiz sits in the same box as the lessons, marked by a black circle with a white Q (not by color)
+   2. "class" becomes "instructional group"; the group NAME is the identity, the grade is small supporting text */
+/* the black circled Q: white letter on black, everywhere */
+.v3-q{background:#1A1614;color:#fff}
+/* the quiz cell in the bars: a lesson box (gb-c) with the circled Q in place of the number */
+.gb-c.v4-qz{padding-top:6px}
+.v4-qb{display:block;width:22px;height:22px;line-height:22px;margin:0 auto;border-radius:50%;background:#1A1614;color:#fff;font-size:13px;font-weight:800;text-align:center}
+.v3-key .gb-c{vertical-align:middle;height:40px;margin:0 4px 0 2px}
+.v3-key .gb-c.v4-qz.done{margin-right:10px}
+/* the quiz chip in "This week": the same box as a lesson chip */
+.hm-chipw.v3-qc{border:1px solid var(--line-2);background:var(--paper)}
+.hm-chipw.v3-qc .hm-chip{font-weight:400;padding:7px 12px 7px 9px}
+.hm-chipw.v3-qc .hm-chip b{font-weight:700}
+/* the quiz row in "Assessments this week": light tint kept, thin line, the Q is the marker */
+.hm-arow.v3-qr{border:1px solid var(--q-line);background:var(--q-bg)}
+.hm-arow.v3-qr .hm-aname small{color:var(--ink);font-weight:800}
+.v3-next.q{border:1.5px solid var(--q-line)}
+.v3-next.q .l{color:var(--ink-3)}
+/* the instructional group name as the identity */
+.v3-after .hm-big{width:178px}
+.hm-big .v4-nm{display:block;font-size:35px;font-weight:800;line-height:1.05;letter-spacing:-.02em}
+.v3-after .hm-big small{margin-top:8px;font-size:14px;line-height:1.25}
+.v4-gn{flex:none;display:inline-block;background:#1A1614;color:#fff;border-radius:8px;padding:1px 10px;font-size:15.5px;font-weight:800}
+.v3-cls{font-size:14.5px}
+.v3-g{min-width:140px;padding:0 10px}
+.v3-cname{width:160px}
+.v3-cname b{font-size:24px}
+.v4-sup{display:block;margin-top:6px;font-size:13.5px;font-weight:800;color:var(--ink)}
+.v3-cname small{margin-top:3px}

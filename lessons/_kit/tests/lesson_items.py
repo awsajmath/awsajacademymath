@@ -97,7 +97,9 @@ class Prob:
         except Exception:
             return
         pubs = L.get(kind) or []
-        key = lambda d: (re.sub(r'\s+', ' ', str(d.get('prompt', ''))).strip(), str(d.get('a', '')).strip())
+        # &nbsp; (the money amounts of _yb19 are kept on one line in the published lesson) reads as a space
+        nb = lambda t: re.sub(r'\s+', ' ', str(t).replace('&nbsp;', ' ').replace('\u00a0', ' ')).strip()
+        key = lambda d: (nb(d.get('prompt', '')), nb(d.get('a', '')))
         for j, d in enumerate(pubs):                       # the problem as the published lesson has it
             if isinstance(d, dict) and key(d) == key(self.orig): self.pos = j; break
 
@@ -448,6 +450,12 @@ class Plan:
         if frac_unit and self.gn == 3: self.frac_sets = {F(x) for x in (2, 3, 4, 6, 8)}
         if frac_unit and self.gn == 4: self.frac_sets = {F(x) for x in (2, 3, 4, 5, 6, 8, 10, 12, 100)}
         fixed |= word_values(self.text)
+        # a fraction a/b whose parts are drawn as shapes (a bar of b parts drawn from a list, not from the number b):
+        # changing b in the words would leave the picture with the old number of parts ("Shade 2/3", bar of 5 parts)
+        if d.get('svg'):
+            for a_, b_ in re.findall(r'(?<![\d.])(\d+)\s*/\s*(\d+)(?![\d.])', self.text):
+                if 2 <= int(b_) <= 12 and int(b_) != 10 and F(int(b_)) not in S:
+                    fixed |= {F(int(a_)), F(int(b_))}           # (a reason here would keep every number: not set)
         low = ctx.lower()
         for w, n in (('triangle', 3), ('square', 4), ('rectangle', 4), ('quadrilateral', 4), ('pentagon', 5), ('hexagon', 6),
                      ('heptagon', 7), ('octagon', 8), ('cube', 6), ('week', 7)):
@@ -1027,7 +1035,95 @@ KEEP_AS_LESSON = {
     ('G4_Numbers_to_1000000', 'You Do 6'): 'the chart and the key no longer agree (304,521 + 200,000 keyed 204,521)',
     ('G5_Round_decimals', 'You Do 2'): 'the number line ends became 3.6 and 5.7',
     ('G4_Estimate_capacity', 'Exit ticket 1'): "the key's working said 1,400 mL (1 L)",
+    # 13 Dec: rounding riyals and dirhams is not a relation the number changer keeps (QR 5 and 90 dh keyed QR 9)
+    ('G3_Estimate_with_money', 'You Do 1'): 'rounding QR and dh to the nearest riyal: new numbers broke the key',
+    ('G3_Estimate_with_money', 'You Do 2'): 'rounding QR and dh to the nearest riyal: QR 5 and 90 dh keyed QR 9',
+    ('G3_Estimate_with_money', 'You Do 5'): "'QR 4 and 70 dh is halfway' (only 50 dh is halfway)",
+    ('G3_Estimate_with_money', 'Exit ticket 1'): 'rounding QR and dh to the nearest riyal: new numbers broke the key',
 }
+
+
+def _cubes_example(d):
+    """G4 Cubic centimetres "Draw a solid with a volume of N unit cubes": the key's example is built from 4 by 2 layers of
+    the new N (the number changer kept "a 4 by 2 layer and 3 cubes on top", which is 11, for 21 and 31: audit 13 Dec)."""
+    m = re.search(r'volume of (\d+) unit cubes', str(d.get('prompt', '')))
+    if not m: return d
+    n = int(m.group(1)); q, r = divmod(n, 8)
+    lay = 'a 4 by 2 layer' if q == 1 else f'{q} layers of 4 by 2'
+    ex = lay + (f' and {r} cube{"s" if r != 1 else ""} on top' if r else '')
+    return dict(d, a=f'Any solid of {n} cubes, e.g. {ex}.')
+
+
+def _plates_for_groups(d):
+    """G1 Make equal groups "Draw 2 equal groups of 6": the empty plates are drawn from a list, so the number changer
+    made "Draw 3 equal groups of 7" over 2 plates (audit 13 Dec, G2 OA Q3). The plates and the key follow the new numbers."""
+    m = re.search(r'Draw (\d+) equal groups of (\d+)', str(d.get('prompt', '')))
+    if not m: return d
+    g, n = int(m.group(1)), int(m.group(2))
+    plates = getattr(sys.modules.get('defs.g1_make_equal_groups'), 'plates', None)
+    if plates is None: return d
+    return dict(d, svg=plates([0] * g, empty=True), a=f'{g} plates with {n} counters on each')
+
+
+def _tens_ones_words(d):
+    """G1 Compare objects exit 1: base ten blocks of 53 and 47 over the words "5 tens 3 ones _ 4 tens 7 ones". The number
+    changer redrew the blocks (33, 27) but kept the words (audit 13 Dec, placement and step check G1 Q1): the words
+    follow the numbers of the key."""
+    nums = re.findall(r'\d+', str(d.get('a', '')))
+    it = iter(nums)
+    def one(m):
+        v = next(it, None)
+        if v is None: return m.group(0)
+        t, o = int(v) // 10, int(v) % 10
+        return f'{t} ten{"s" if t != 1 else ""} {o} one{"s" if o != 1 else ""}'
+    return dict(d, work=re.sub(r'\d+ tens \d+ ones', one, str(d.get('work', ''))))
+
+
+def _jump_line(d):
+    """G2 Add and subtract on a number line "Find 86 − 34. Draw the jumps back.": the line was drawn 60 to 90 in the
+    lesson, so the answer 52 was off it (re-audit 13 Dec, G2 MD exam Q4). The line runs from the ten below the smaller
+    of the start and the answer to the ten above the larger, with the dot on the start."""
+    m = re.search(r'Find (\d+) ([+−-]) (\d+)', str(d.get('prompt', '')))
+    mod = sys.modules.get('defs.g2_add_subtract_number_line')
+    if not m or mod is None: return d
+    x, y = int(m.group(1)), int(m.group(3)); z = x + y if m.group(2) == '+' else x - y
+    lo, hi = min(x, z) // 10 * 10, -(-max(x, z) // 10) * 10
+    if hi - lo < 30: hi = lo + 30
+    if x == hi: hi += 10
+    return dict(d, svg=mod.half_line(lo, hi, x))
+
+
+def _arrow_boxes(d):
+    """G2 Number line to 100 "What numbers are the arrows pointing to?": the only box was "Each interval is worth", so
+    the 3 numbers the question asks for had nowhere to go (re-audit 13 Dec, CPV placement G2 Q12). A box for each arrow
+    comes first, in the order of the key, then the interval box."""
+    if not str(d.get('prompt', '')).startswith('What numbers are the arrows pointing to'): return d
+    nl = sys.modules.get('defs._g2_numberline'); L = sys.modules.get('lessons')
+    if nl is None or L is None or 'Each interval is worth' not in str(d.get('work', '')): return d
+    if str(d.get('work', '')).count(L.BOX) != 1: return d
+    return dict(d, work=nl.frame(f'The arrows point to {L.BOX}, {L.BOX} and {L.BOX}.') + d['work'])
+
+
+# the key (or picture) of a problem that the number changer cannot follow: rebuilt from the new numbers
+ANSWER_FIX = {
+    ('G4_Cubic_centimetres', 'Exit ticket 2'): _cubes_example,
+    ('G1_Make_equal_groups', 'Exit ticket 2'): _plates_for_groups,
+    ('G1_Compare_objects', 'Exit ticket 1'): _tens_ones_words,
+    **{('G2_Number_line_to_100', f'You Do {k}'): _arrow_boxes for k in range(1, 13)},
+    **{('G2_Number_line_to_100', f'Exit ticket {k}'): _arrow_boxes for k in (1, 2)},
+    **{('G2_Add_and_subtract_on_a_number_line', lab): _jump_line for lab in
+       ['Exit ticket 1', 'Exit ticket 2'] + [f'You Do {k}' for k in range(1, 13)] + [f'We Do {k}' for k in range(1, 6)]},
+}
+
+
+def _item_fix(P, d):
+    """the fixes every test item of a lesson problem gets: ANSWER_FIX, and a bare calculation with no words a prompt
+    of its own (G1 Add three 1-digit numbers exit 1 printed "8 + 5 + 2 =" under an empty prompt: audit 13 Dec)."""
+    fx = ANSWER_FIX.get((P.L.get('id'), P.label))
+    if fx: d = fx(d)
+    if d.get('calc') and not re.sub(r'<[^>]+>|\s', '', str(d.get('prompt') or '')):
+        d = dict(d, prompt='Work it out.')
+    return d
 
 
 def variant(P, grade, strand, title, form_seed, avoid=()):
@@ -1047,6 +1143,7 @@ def variant(P, grade, strand, title, form_seed, avoid=()):
             break
         d, why2 = _checked(P, orig, apply_map(P.node, mapping), mapping)
         if d is not None:
+            d = _item_fix(P, d)
             info.update(mapping=mapping, equations=len(equations(filled_text(d))))
             return d, info
         why = why2; tried.append(mapping)
@@ -1055,6 +1152,7 @@ def variant(P, grade, strand, title, form_seed, avoid=()):
     else: node, moved = reorder_choices(P.node, form_seed)
     d, why2 = _checked(P, orig, node, {})
     if d is None: return None, why2
+    d = _item_fix(P, d)
     info.update(how='as the lesson' + (' (choices in a new order)' if moved else ''), mapping={}, why=keep or why,
                 equations=len(equations(filled_text(d))))
     return d, info

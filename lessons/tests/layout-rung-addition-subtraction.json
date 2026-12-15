@@ -1,62 +1,193 @@
 {
- "RUNG.addition-subtraction.PK rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.addition-subtraction.PK rung-post": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 2
- },
- "RUNG.addition-subtraction.K rung-pre": {
-  "pages": 4,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.addition-subtraction.K rung-post": {
-  "pages": 4,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.addition-subtraction.G1 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 3
- },
- "RUNG.addition-subtraction.G1 rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 3
- },
- "RUNG.addition-subtraction.G2 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 3
- },
- "RUNG.addition-subtraction.G2 rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 3
- },
- "RUNG.addition-subtraction.G3 rung-pre": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.addition-subtraction.G3 rung-post": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.addition-subtraction.G4 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 2
- },
- "RUNG.addition-subtraction.G4 rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 4
+ "gate": [
+  {
+   "rung": "RUNG.addition-subtraction.PK",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.addition-subtraction.K",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 2,
+   "n_crit_all": 2,
+   "roles": [
+    "key skill",
+    "prerequisite"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.addition-subtraction.G1",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 14,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 24,
+   "dropped": {},
+   "not_used": [
+    {
+     "step": "g1-bonds-to-100-tens",
+     "role": "key skill",
+     "why": "only one problem makes an item"
+    }
+   ]
+  },
+  {
+   "rung": "RUNG.addition-subtraction.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 22,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.addition-subtraction.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 24,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.addition-subtraction.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 7,
+   "n_crit": 7,
+   "n_crit_all": 8,
+   "roles": [
+    "key skill"
+   ],
+   "items": 14,
+   "warn": 27,
+   "dropped": {},
+   "not_used": []
+  }
+ ],
+ "layout": {
+  "RUNG.addition-subtraction.PK rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.addition-subtraction.PK rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.addition-subtraction.PK rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.addition-subtraction.K rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.addition-subtraction.K rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.addition-subtraction.K rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.addition-subtraction.G1 rung-pre": {
+   "pages": 6,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.addition-subtraction.G1 rung-post": {
+   "pages": 6,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.addition-subtraction.G1 rung-postb": {
+   "pages": 6,
+   "fail": [],
+   "warn": 10
+  },
+  "RUNG.addition-subtraction.G2 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.addition-subtraction.G2 rung-post": {
+   "pages": 6,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.addition-subtraction.G2 rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.addition-subtraction.G3 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.addition-subtraction.G3 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.addition-subtraction.G3 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.addition-subtraction.G4 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 7
+  },
+  "RUNG.addition-subtraction.G4 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 7
+  },
+  "RUNG.addition-subtraction.G4 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 7
+  }
  }
 }

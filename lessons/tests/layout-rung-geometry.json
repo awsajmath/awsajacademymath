@@ -1,72 +1,223 @@
 {
- "RUNG.geometry.PK rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 4
- },
- "RUNG.geometry.PK rung-post": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 5
- },
- "RUNG.geometry.K rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 3
- },
- "RUNG.geometry.K rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.geometry.G1 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.geometry.G1 rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.geometry.G2 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.geometry.G2 rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.geometry.G3 rung-pre": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.geometry.G3 rung-post": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 2
- },
- "RUNG.geometry.G4 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.geometry.G4 rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 2
- },
- "RUNG.geometry.G5 rung-pre": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 3
- },
- "RUNG.geometry.G5 rung-post": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 3
+ "gate": [
+  {
+   "rung": "RUNG.geometry.PK",
+   "test": true,
+   "fail": 0,
+   "skills": 4,
+   "n_crit": 4,
+   "n_crit_all": 11,
+   "roles": [
+    "key skill"
+   ],
+   "items": 8,
+   "warn": 48,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.K",
+   "test": true,
+   "fail": 0,
+   "skills": 4,
+   "n_crit": 4,
+   "n_crit_all": 4,
+   "roles": [
+    "key skill"
+   ],
+   "items": 8,
+   "warn": 24,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.G1",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 11,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 33,
+   "dropped": {},
+   "not_used": [
+    {
+     "step": "g1-recognise-2d-and-3d-shapes",
+     "role": "key skill",
+     "why": "G1_Recognise_2D_and_3D_shapes: no problem makes a parallel item"
+    }
+   ]
+  },
+  {
+   "rung": "RUNG.geometry.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 7,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 54,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.G5",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 2,
+   "n_crit_all": 2,
+   "roles": [
+    "core step",
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  }
+ ],
+ "layout": {
+  "RUNG.geometry.PK rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.PK rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.PK rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.K rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.geometry.K rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.geometry.K rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.G1 rung-pre": {
+   "pages": 6,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.G1 rung-post": {
+   "pages": 5,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.G1 rung-postb": {
+   "pages": 6,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.geometry.G2 rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.geometry.G2 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.geometry.G2 rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.G3 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.geometry.G3 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.G3 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.G4 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.geometry.G4 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.G4 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.geometry.G5 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.geometry.G5 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.geometry.G5 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 1
+  }
  }
 }

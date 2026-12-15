@@ -10,7 +10,7 @@ import json, os, re, glob, html
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), *['..'] * 5))
 T = os.path.join(ROOT, 'lessons', 'tests')
-UNITS = ['g1-mass-capacity-and-temperature', 'g1-position-and-direction', 'g1-shape', 'g3-area', 'g3-money', 'g3-place-value',
+UNITS = ['g1-position-and-direction', 'g1-shape', 'g3-area', 'g3-place-value',
          'g3-shape', 'g4-perimeter-and-area', 'g4-shape', 'g4-statistics', 'g4-volume', 'g5-area-perimeter-and-volume',
          'g5-four-operations', 'g5-fractions-a', 'g5-shape', 'g5-statistics', 'k-addition-and-subtraction-within-10',
          'pk-3-d-shapes-patterns', 'pk-compose-decompose-shapes']

@@ -1,0 +1,108 @@
+/* Mockups 5 to 8 only (the strand ladder page). The site's own CSS is linked first; this file adds
+   (1) the site variables that index.html sets, (2) fixes for WeasyPrint, (3) the mockup frame, (4) the proposed pieces (mk-). */
+:root { --bg: #FBF7EF; --ink: #1A1614; --ink-2: #3B322A; --ink-3: #6F6556; --paper: #fff; --line: #E5DED1; --line-2: #D5CCBC; --yellow: #F6C96A; }
+html, body { margin: 0; padding: 0; }
+body { font-family: Archivo, 'DejaVu Sans', sans-serif; font-size: 16px; line-height: 1.35; color: var(--ink); background: #ECE7DD; padding: 28px 36px 8px; }
+
+/* ---- WeasyPrint fixes (no auto-fit grids, no place-items) ---- */
+.as-strip, .ll-ub .as-strip, .pwl .ll-ub .as-strip, .ll-ue .as-strip { display: block; }
+.as-num { display: inline-block; text-align: center; line-height: 26px; }
+.pwl .pw-chev { display: block; text-align: center; }
+.pwl .pw-chev svg { margin-top: 11px; }
+.as-ck { line-height: 1; }
+.pwl-fold { box-sizing: border-box; }
+.ll-wk .rail::after { top: 96px; }
+.as-b { white-space: nowrap; }
+.mono { font-family: Archivo, sans-serif; }
+
+/* ---- the mockup frame ---- */
+.mk-title { font-size: 46px; line-height: 1.1; margin: 0 0 6px; }
+.mk-sub { font-size: 24px; color: var(--ink-2); margin: 0 0 22px; }
+.mk-cols { display: flex; gap: 36px; align-items: flex-start; }
+.mk-col { width: 1396px; flex: none; }
+.mk-ch { font-size: 38px; font-weight: 800; padding: 10px 20px; border-radius: 16px 16px 0 0; color: #fff; }
+.mk-before { background: #5B5248; }
+.mk-after { background: #1F6B3A; }
+.mk-screen { background: var(--bg); border: 3px solid #5B5248; border-top: 0; border-radius: 0 0 16px 16px; padding: 22px 26px 10px 14px; }
+.mk-col:nth-child(2) .mk-screen { border-color: #1F6B3A; }
+.mk-note { margin: 14px 0 0; padding: 12px 16px; border: 3px dashed #B0500A; border-radius: 14px; background: #FFF6EA; font-size: 21px; color: #5A2A05; }
+.mk-note code, .mk-what code { font-family: 'DejaVu Sans Mono', monospace; font-size: .88em; background: #F1EADD; padding: 1px 6px; border-radius: 6px; }
+.mk-what { margin: 26px 0 20px; background: #fff; border: 2px solid var(--line-2); border-radius: 16px; padding: 16px 26px 18px; }
+.mk-what h2 { margin: 0 0 8px; font-size: 34px; }
+.mk-what ul { margin: 0; padding-left: 30px; }
+.mk-what li { font-size: 24px; line-height: 1.35; margin: 6px 0; }
+
+/* ---- today's "More assessments" fold, drawn closed ---- */
+.mk-sum { display: inline-block; line-height: 38px; min-height: 40px; padding: 0 12px; border: 1px dashed var(--as-t); border-radius: 10px; color: var(--as-t); font-weight: 600; font-size: 14.5px; }
+
+/* ---- proposed: the Placement check card ---- */
+.mk-rows .as-btns { display: block; }
+.mk-row { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
+.mk-row:last-child { margin-bottom: 0; }
+.mk-lab { width: 74px; flex: none; font-size: 16px; color: var(--as-v); }
+.mk-rule { background: var(--paper); border: 1px solid var(--u-line); border-left: 6px solid var(--as-v); border-radius: 12px; padding: 10px 14px 12px; margin: 0 0 10px; }
+.mk-rh { font-size: 13px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--as-v); margin-bottom: 4px; }
+.mk-rule p { margin: 4px 0 0; font-size: 18px; color: var(--ink); }
+
+/* ---- proposed: the Review day line (one button per week) ---- */
+.mk-review { border: 1px solid var(--u-line, var(--line)); border-left: 6px solid var(--pwl-green); border-radius: 12px; background: var(--paper); padding: 10px 12px 10px; }
+.mk-review .as-when { color: var(--pwl-green-ink); }
+.mk-review .as-num { background: var(--pwl-green); }
+.mk-wks { display: flex; flex-wrap: wrap; gap: 8px; }
+.mk-wk { display: inline-block; min-width: 76px; text-align: center; line-height: 44px; height: 48px; box-sizing: border-box; padding: 0 12px; border: 2px solid var(--pwl-green-ink); border-radius: 12px;
+  color: var(--pwl-green-ink); background: var(--paper); font-weight: 700; font-size: 15px; white-space: nowrap; }
+.mk-hint { margin: 8px 0 0; font-size: 14.5px; color: var(--ink-2); }
+
+/* ---- proposed: the STOP card with After A, the exit bar and After B ---- */
+.mk-stop .as-step { display: block; }
+.mk-stop .as-step .as-when { margin-bottom: 4px; }
+.mk-stop .as-step .as-what { margin-bottom: 8px; }
+.mk-stop .as-btns, .mk-slim .as-btns { margin-left: 0; }
+.mk-exit { display: flex; align-items: center; gap: 14px; padding: 8px 12px; background: var(--paper); border-left: 6px solid var(--as-r); border-top: 1px solid #EBC3BF; border-bottom: 1px solid #EBC3BF; }
+.mk-et { flex: 1; font-size: 18px; color: var(--ink); }
+.mk-et b { color: var(--as-r); }
+.mk-exit .as-b.as-key { color: var(--as-r) !important; }
+.as-step.as-stop.mk-missed { background: var(--paper); }
+.mk-missed .as-when { color: var(--as-r); }
+.mk-missed .as-b:first-child { background: var(--paper); color: var(--as-r) !important; border: 2px solid var(--as-r); box-shadow: inset 0 0 0 2px var(--as-r); }
+
+/* ---- proposed: three forms side by side (Option B and the Grade 4 parts) ---- */
+.pwl .ll-ub .as-strip.mk-three { display: flex; margin: 4px 0 10px; }
+.mk-three .as-step { flex: 1 1 0; border-top: 0; }
+.mk-three .as-step + .as-step { border-left-width: 6px; }
+.mk-three .as-when { margin-bottom: 2px; min-height: 26px; }
+.mk-three .as-what { font-size: 15px; min-height: 40px; margin-bottom: 6px; }
+.mk-three .as-b { font-size: 14.5px; padding: 0 11px; }
+.mk-three .as-b.as-key, .mk-three .as-b.as-sl { padding: 0 9px; }
+.mk-three .as-stop .as-b.as-key, .mk-three .as-stop .as-b.as-sl { color: var(--as-r) !important; }
+.mk-part { font-size: 19px; font-weight: 800; color: var(--u-ink); margin: 8px 0 0; }
+.mk-exit-in { border: 1px solid #EBC3BF; border-left: 6px solid var(--as-r); border-radius: 12px; margin: 0 0 10px; }
+.mk-slim .as-step { display: flex; align-items: center; gap: 8px 14px; padding: 8px 12px; }
+.mk-slim .as-what { flex: 1; font-weight: 600; font-size: 15.5px; }
+.mk-slim .as-btns { margin-left: auto; }
+
+/* ---- more WeasyPrint fixes: the kicker with the Checklist, today's STOP row on one line ---- */
+.ll-ub .k { flex-wrap: nowrap; }
+.ll-ub .k > span:first-child { flex: 1; }
+.ll-ub .k .as-ck, .pwl-card .k .as-ck { margin-left: 0; flex: none; display: block; line-height: 48px; min-height: 50px; box-sizing: border-box; white-space: nowrap; }
+.ll-ue .as-step { flex-wrap: nowrap; }
+.ll-ue .as-when { white-space: nowrap; flex: none; }
+.ll-ue .as-what { flex: 1; }
+.ll-ue .as-btns { flex: none; flex-wrap: nowrap; }
+.mk-stop .as-btns { flex-wrap: wrap; }
+.mk-two { display: block; }
+.mk-three .as-what { min-height: 22px; }
+/* the site hides these in print; WeasyPrint is a print medium, so show them again */
+.pwl-fold { display: flex !important; }
+.ll-ue .as-btns { margin-left: 0; }
+.ll-ue .as-what { flex: 1 1 0; min-width: 0; }
+.ll-ue .as-step { padding-right: 14px; }
+/* today's STOP row: one line, buttons at the right (drawn as a table, WeasyPrint clipped the flex row) */
+.mk-old .as-step { display: table; width: 100%; box-sizing: border-box; padding: 0; border-collapse: separate; border-spacing: 12px 8px; }
+.mk-old .as-when, .mk-old .as-what, .mk-old .as-btns { display: table-cell; vertical-align: middle; white-space: nowrap; margin: 0; }
+.mk-old .as-when { width: 1%; }
+.mk-old .as-when .as-num { vertical-align: middle; margin-right: 8px; }
+.mk-old .as-btns { text-align: right; width: 1%; }
+.mk-old .as-btns .as-b { display: inline-block; height: 44px; min-height: 0; line-height: 44px; box-sizing: border-box; margin-left: 8px; vertical-align: middle; }
+.mk-old .as-btns .as-b.as-key, .mk-old .as-btns .as-b.as-sl { line-height: 40px; }
+.mk-old .as-btns .as-b.as-sl::before { display: inline-block; margin-right: 6px; vertical-align: -1px; }
