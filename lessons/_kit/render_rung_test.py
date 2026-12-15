@@ -286,6 +286,12 @@ def earlier_steps(R):
 def spread(xs, n, code):
     """n of xs: one per standard first (pathway order), then evenly over the rung; kept in pathway order."""
     if len(xs) <= n: return list(xs)
+    firsts = {}
+    for x in xs: firsts.setdefault(code(x), x)
+    if len(firsts) > n:          # QC 15 Dec: more standards than places: spread them over the whole rung, not the first n
+        fs = list(firsts.values()); step = len(fs) / n
+        pick = [fs[min(len(fs) - 1, int(i * step + step / 2))] for i in range(n)]
+        return [x for x in xs if x in pick]
     pick, seen = [], set()
     for x in xs:
         c = code(x)

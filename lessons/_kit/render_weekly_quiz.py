@@ -178,6 +178,7 @@ def prepare_path(Q):
     core = [x for x in r['steps'] if x['kind'] != 'optional']
     opt = [x for x in r['steps'] if x['kind'] == 'optional']
     tl, left, seen = [], [], set()
+    pos = [0]                                     # place in the taught order: unusable lessons are still taught that week (QC 15 Dec: weeks drifted)
     def add(x):
         if x['slug'] in seen: return
         seen.add(x['slug'])
@@ -185,6 +186,7 @@ def prepare_path(Q):
         l = make_lesson(x['slug'], 0, codes)
         if l is None: left.append((x['slug'], 'no lesson def or not published')); return
         le = Les(l, 0, pseudo(folder, g, sid), g, x['slug'], dict(strand=sid, critical=x.get('critical'), kind=x['kind']))
+        le.pos = pos[0]; pos[0] += 1
         if not usable(le): left.append((x['slug'], 'no problem that makes a quiz item')); return
         tl.append(le)
     for x in core: add(x)
@@ -195,8 +197,8 @@ def prepare_path(Q):
     Q['skipped_optional'] = [x['slug'] for x in opt if x['slug'] not in seen]
     Q['left'] = left; Q['timeline'] = tl
     weeks = {}
-    for i, le in enumerate(tl):
-        le.week = i // PATH_PACE + 1
+    for le in tl:
+        le.week = le.pos // PATH_PACE + 1
         weeks.setdefault(le.week, []).append(le)
     if weeks:
         last = max(weeks)
@@ -475,6 +477,9 @@ def _blank_q(line):
     if re.fullmatch(r'[\d,./\s+−×÷=<>()_-]+', l):                 # a number sentence
         if nb == 1 and re.search(r'=\s*___$', l): return f'What is {_eq_words(l[:l.rindex("=")])}?'
         if nb == 1 and re.match(r'^___\s*=', l): return f'What is {_eq_words(l[l.index("=") + 1:])}?'
+        if nb == 1 and re.fullmatch(r'[\d,./\s]+___[\d,./\s]+', l):     # QC 15 Dec: "56 ___ 65" asks for a sign, not a number
+            a, b = [x.strip() for x in l.split('___')]
+            return f'Which sign goes between {a} and {b}: greater than, less than or equal to?'
         if nb == 1: return f'What number is missing in {_eq_words(l.replace("___", "box"))}?'
         return 'What numbers are missing in the number sentence?'
     m = re.fullmatch(r'(.+?)\s+(is|are)\s+___', l)

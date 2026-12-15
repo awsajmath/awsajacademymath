@@ -27,13 +27,15 @@ const FAKE = () => { const T = window.__taught = {}, C = [{ id: 'c1', name: '3B 
     give: (c, k, on) => { if (on) T['g|' + c + '|' + k] = 1; else delete T['g|' + c + '|' + k]; return Promise.resolve(true).then(() => { window.dispatchEvent(new Event('awsaj-progress-change')); }); } }; };
 const rgbOf = hex => 'rgb(' + [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16)).join(', ') + ')';
 // one panel's bars: per row, its ends, blocks (number, top, done, dot, colour) and what follows the last block
-const BARS = sel => [...document.querySelectorAll(sel + ' [data-glance-row]')].map(r => { const ls = r.querySelector('.gb-ls'), line = r.querySelector('.gb-line'), bl = [...r.querySelectorAll('.gb-c')];
-  const last = bl[bl.length - 1], after = last ? last.nextElementSibling : null, end = ls ? ls.lastElementChild : null;
+// (13 Dec, v4: a strand bar also has weekly quiz boxes (.gb-qz) between the lessons, and After B (k-postb) after After A (k-post))
+const BARS = sel => [...document.querySelectorAll(sel + ' [data-glance-row]')].map(r => { const ls = r.querySelector('.gb-ls'), line = r.querySelector('.gb-line'), bl = [...r.querySelectorAll('.gb-c:not(.gb-qz)')];
+  const skipQ = e => { while (e && e.matches('.gb-qz')) e = e.nextElementSibling; return e; };
+  const last = bl[bl.length - 1], after = last ? skipQ(last.nextElementSibling) : null, end = ls ? ls.querySelector(':scope > .gb-as.k-post') || ls.lastElementChild : null;
   return { id: r.dataset.glanceRow, pre: !!(line && line.firstElementChild && line.firstElementChild.matches('.gb-as.k-pre')), post: !!(end && end.matches('.gb-as.k-post')),
     postAfterLast: !!(last && end && end.matches('.k-post') && (after === end || (last.parentElement.parentElement.nextElementSibling === end && !last.nextElementSibling))),
     postTop: end ? Math.round(end.getBoundingClientRect().top) : 0, weeks: [...r.querySelectorAll('.gb-wk > span')].map(e => e.textContent), count: (r.querySelector('[data-gb-count]') || {}).textContent || '',
     goes: (r.querySelector('.gb-go') || {}).textContent || '', none: !!r.querySelector('.pwg-none'),
-    b: bl.map(e => ({ n: +e.firstChild.textContent, top: Math.round(e.getBoundingClientRect().top), done: e.classList.contains('done'), dot: !!e.querySelector('.gb-dot'), bg: getComputedStyle(e).backgroundColor, lk: e.dataset.lk, al: e.getAttribute('aria-label') || '' })) }; });
+    b: bl.map(e => ({ cell: [...r.querySelectorAll('.gb-c')].indexOf(e), n: +e.firstChild.textContent, top: Math.round(e.getBoundingClientRect().top), done: e.classList.contains('done'), dot: !!e.querySelector('.gb-dot'), bg: getComputedStyle(e).backgroundColor, lk: e.dataset.lk, al: e.getAttribute('aria-label') || '' })) }; });
 const PANEL = sel => { const m = document.querySelector(sel); return { text: m.innerText, labels: [...m.querySelectorAll('[aria-label]')].map(e => e.getAttribute('aria-label')).join(' | '),
   unlabeled: [...m.querySelectorAll('button')].filter(e => !(e.getAttribute('aria-label') || e.textContent.trim())).length, noFocus: [...m.querySelectorAll('button')].filter(e => e.tabIndex < 0).length,
   chip: (m.querySelector('.gb-cc:not([hidden])') || {}).textContent || '' }; };
@@ -62,7 +64,8 @@ async function strand(b, fake) {
     ok(R.every(r => r.pre && r.post && (r.b.length ? r.postAfterLast && r.postTop === r.b[r.b.length - 1].top : r.none)), `${L} ${view}: Pre starts each bar, Post comes right after the last lesson`);
     ok(R.every(r => r.b.every((x, i) => x.n === i + 1)), `${L} ${view}: the blocks are numbered 1..N in each grade`);
     const long = R.filter(r => r.b.length > 24);
-    if (view === 'full') ok(long.length > 0 && long.every(r => r.b.every((x, i) => !i || (i % 20 === 0 ? x.top > r.b[i - 1].top : x.top === r.b[i - 1].top))), `${L} full: a long bar wraps every 20 lessons (${long.map(r => r.id)})`);
+    // (13 Dec, v4: the weekly quiz boxes count as cells too: a long bar wraps every 20 boxes, lessons and quizzes)
+    if (view === 'full') ok(long.length > 0 && long.every(r => r.b.every((x, i) => !i || (Math.floor(x.cell / 20) > Math.floor(r.b[i - 1].cell / 20) ? x.top > r.b[i - 1].top : x.top === r.b[i - 1].top))), `${L} full: a long bar wraps every 20 boxes (${long.map(r => r.id)})`);
     const dots = R.reduce((a, r) => a + r.b.filter(x => x.dot).length, 0);
     ok(view === 'crit' ? dots === 0 : dots === critRows && dots > 0, `${L} ${view}: gold dots ${view === 'crit' ? 'are not shown' : 'mark the critical lessons only'} (${dots} dots, ${critRows} critical lessons)`);
     ok(!/connection/i.test(P.text) && !/connection/i.test(P.labels), `${L} ${view}: no "connection" in the panel or its labels`);
@@ -162,12 +165,15 @@ async function domain(b, g, di, fill, fake) {
     const gk = () => p.evaluate(s => [...document.querySelectorAll(s + ' .gb-as[data-give-key]')].map(e => ({ k: e.dataset.giveKey, on: e.classList.contains('given'), t: e.textContent, al: e.getAttribute('aria-label') })), sel);
     let G0 = await gk();
     ok(G0.length >= 2 && G0.every(x => !x.on) && G0.some(x => /^upre:/.test(x.k)) && G0.some(x => /^strand:[a-z-]+$/.test(x.k)), `${L}: the tests carry Progress page keys, none given yet (${G0.map(x => x.k).join(', ')})`);
-    await tap(`${sel} .gb-as.k-pre`); await p.click('.gl-pop [data-give]'); await p.waitForTimeout(250);
+    // (13 Dec, v4: "Mark as given" works like "Mark as taught": it asks "Given for which instructional group?", then Save)
+    await tap(`${sel} .gb-as.k-pre`); await p.click('.gl-pop [data-give]'); await p.waitForTimeout(100);
+    ok(/Given for which instructional group\?/.test(await p.evaluate(() => document.querySelector('.gl-pop').innerText)), `${L}: Mark as given asks "Given for which instructional group?"`);
+    await p.click('.gl-pop [data-give-save]'); await p.waitForTimeout(250);
     const G1 = await gk(), pre = G1.find(x => x.k === G0.find(y => /^upre:/.test(y.k)).k);
     ok(pre && pre.on && /^✓ Pre$/.test(pre.t) && /, given$/.test(pre.al) && G1.filter(x => x.on).length === 1, `${L}: Mark as given ticks the Pre button (${pre && pre.t})`);
     ok(/Given ✓/.test(await p.evaluate(() => (document.querySelector('.gl-pop [data-give]') || {}).textContent || '')), `${L}: the pop-up says Given ✓`);
-    await p.click('.gl-pop [data-give]'); await p.waitForTimeout(250);
-    ok((await gk()).every(x => !x.on), `${L}: tapping again takes the tick off`);
+    await p.click('.gl-pop [data-give]'); await p.waitForTimeout(100); await p.click('.gl-pop .gb-cl input:checked'); await p.click('.gl-pop [data-give-save]'); await p.waitForTimeout(250);
+    ok((await gk()).every(x => !x.on), `${L}: unticking the group and Save takes the tick off`);
   }
   await p.keyboard.press('Escape');
   ok(!/taught|progress/i.test(await p.evaluate(() => Object.keys(localStorage).join())), `${L}: no taught marks are written to localStorage`);

@@ -518,6 +518,7 @@ def main(argv):
     check_only = '--check-only' in argv
     want = [a for a in argv if not a.startswith('--')]
     RU.load_lessons()
+    RU.STRICT_GRADE = True
     fc = None
     if not check_only:
         from weasyprint.text.fonts import FontConfiguration

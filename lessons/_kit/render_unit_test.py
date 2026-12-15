@@ -195,6 +195,46 @@ def ccss_label(codes, g):
     return " · ".join(("Review · " + c) if code_g(c) < gnum(g) else c for c in codes)
 
 
+_ISTD = None
+STRICT_GRADE = False      # render_domain_exam.py sets True: a lower grade's task is left out, not used last
+
+
+def item_std(l, label):
+    """the item-level CCSS check of one lesson problem (tests/item_standards.json, QC 15 Dec 2026), or None when it is fine."""
+    global _ISTD
+    if _ISTD is None:
+        f = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tests', 'item_standards.json')
+        _ISTD = json.load(open(f))['items'] if os.path.exists(f) else {}
+    k = re.sub(r'[^a-z0-9]', '', str(l.L.get('id', '')).lower()) + '|' + str(label)
+    e = _ISTD.get(k)
+    if e is None and l.L.get('slug'): e = _ISTD.get(re.sub(r'[^a-z0-9]', '', l.L['slug'].lower()) + '|' + str(label))
+    return e
+
+
+def std_grade(e):
+    g = str((e or {}).get('grade') or '')
+    return -1 if g == 'PK' else 0 if g == 'K' else int(g[1]) if g[:1] == 'G' and g[1:2].isdigit() else None
+
+
+def problem_codes(l, label, g, uid=None):
+    """the CCSS codes printed on one item: the item check's codes where it re-chipped the problem, else the lesson's."""
+    e = item_std(l, label)
+    if e and e['verdict'] in ('rechip', 'too_easy'):
+        cs = [c for c in e.get('ccss') or [] if CODE_RE.match(c) and code_g(c) <= gnum(g)]
+        if cs: return cs[:2]
+    return item_codes(l, g, uid)
+
+
+def item_off_grade(l, label, g):
+    """True when the item check found the problem tests a skill above grade g (left off g's tests)."""
+    e = item_std(l, label)
+    if e and e['verdict'] == 'exclude': return True
+    if e and e['verdict'] == 'too_easy' and STRICT_GRADE: return True      # domain exams: on-grade items only (D3)
+    if e and STRICT_GRADE and e['verdict'] == 'rechip' and e.get('ccss') and all(CODE_RE.match(c) and code_g(c) < gnum(g) for c in e['ccss']): return True
+    sg = std_grade(e)
+    return bool(e and e['verdict'] == 'off_grade' and sg is not None and sg > (-1 if g == 'PK' else gnum(g)))
+
+
 def item_codes(l, g, uid=None):
     """the CCSS codes printed on an item from lesson l: its on-grade codes (at most 2), else its first code."""
     cs = [c for c in l.codes if CODE_RE.match(c) and code_g(c) <= gnum(g)]
@@ -231,6 +271,7 @@ def lesson_candidates(l, uid, wide=False):
     easy = [P for P in probs if P.stars != 3 and not ((P.orig or {}).get('multistep') or (P.orig or {}).get('work') is True)]
     for P in (probs if wide else (easy or probs)):  # star 3 / multi-step problems only when the lesson has nothing else
         o = P.orig or {}
+        if item_off_grade(l, P.label, g): continue          # QC 15 Dec: the problem tests a higher grade's skill
         if re.search(r'\b(problem|question|number) \d\b|\babove\b|\bprevious\b|\blast (problem|question)\b', plain(o.get('prompt')), re.I): continue
         pr = re.sub(r'<[^>]+>', ' ', str(o.get('prompt', '')))
         sA = zlib.crc32(f'{SALT}{l.L["id"]}|{P.kind}|{P.idx}|A'.encode()); sB = zlib.crc32(f'{SALT}{l.L["id"]}|{P.kind}|{P.idx}|B'.encode())
@@ -261,6 +302,8 @@ def lesson_candidates(l, uid, wide=False):
         if words > 14: sc -= 2
         if re.search(r'\bexplain\b|\bwhy\b', pr, re.I): sc -= 3
         if o.get('calc'): sc -= 0.5
+        _e = item_std(l, P.label)
+        if _e and _e['verdict'] == 'too_easy': sc -= 12     # QC 15 Dec: a lower grade's task, used only when nothing else
         out.append((sc, P, (dA, iA), (dB, iB)))
     out.sort(key=lambda x: -x[0])
     # a problem with no number to change: the post-test uses a sibling problem of the lesson when there is one
@@ -278,7 +321,8 @@ def lesson_candidates(l, uid, wide=False):
         sib = next((y for y in nonum if y is not x and y[1].kind == x[1].kind and _helper(y[1]) == _helper(x[1])), None) or \
               next((y for y in nonum if y is not x), None)
         if sib: fixed.append((x[0], x[1], x[2], (sib[2][0], dict(sib[2][1], sibling=sib[1].label)), sib[1]))
-        else: fixed.append(x)
+        else: fixed.append((x[0] - 15,) + tuple(x[1:]))      # QC 15 Dec: pre and post would print the same: last choice
+    fixed.sort(key=lambda x: -x[0])
     _CAND[key] = fixed
     return fixed
 
@@ -634,7 +678,7 @@ def make_item(uid, tr, form, n, l, P, d, info, g, tw):
     fk = fk or kind_of(fa, ch)
     return dict(form_prompt=fp, form_answer=fa, form_kind=fk, form_how=fhow, form_accept=accept_of(fa, fk), model_boxes=bool(d.get('model_boxes')),
         id=f'{uid.replace(".", "_")}-{tr}-{form}-{n}', n=n, unit=uid, version=tr, form=form,
-        ccss=item_codes(l, g, uid), review=[c for c in item_codes(l, g, uid) if code_g(c) < gnum(g)], grade=g, lesson=l.L['id'], lesson_title=l.L['title'], lesson_slug=T.lesson_slug(l.L), week=l.week,
+        ccss=problem_codes(l, info.get('source_label') or P.label, g, uid), review=[c for c in problem_codes(l, info.get('source_label') or P.label, g, uid) if code_g(c) < gnum(g)], grade=g, lesson=l.L['id'], lesson_title=l.L['title'], lesson_slug=T.lesson_slug(l.L), week=l.week,
         lesson_codes=l.codes, source=info.get('source_label') or P.label, source_kind=P.kind, helper=_helper(P), how=how, mapping=mp,
         equations=info.get('equations', 0), derived=info.get('derived', 0),
         prompt=d.get('prompt', ''), svg=d.get('svg'), work=d.get('work', ''), a=d.get('a', ''),
@@ -674,7 +718,8 @@ def gate(uid, tr, forms, by, tw, untested):
             for c in it['ccss']:
                 if not CODE_RE.match(c): add('FAIL', w, 'ccss', f'{c} is not a CCSS code')
                 if code_g(c) > gn: add('FAIL', w, 'ccss', f'{c} is above {g}')
-                if c not in l.codes:
+                _e = item_std(l, it['source'])
+                if c not in l.codes and not (_e and c in (_e.get('ccss') or [])):
                     if not any(CODE_RE.match(x) and code_g(x) <= gn for x in l.codes) and c in (unit_info(uid).get('ccss') or []): add('WARN', w, 'ccss', f'{c}: the lesson has no code; the unit\'s code')
                     else: add('FAIL', w, 'ccss', f'{c} is not one of the lesson\'s codes')
                 ck = RT.GKEY.get(code_g(c))
@@ -704,9 +749,9 @@ def gate(uid, tr, forms, by, tw, untested):
             words = re.findall(r"[A-Za-z][A-Za-z'-]*", plain(it.get('prompt')))
             if len(words) > 16: add('WARN', w, 'language', f'prompt has {len(words)} words (the lesson\'s own wording)')
             if it['how'].startswith('as in the lesson'): add('WARN', w, 'numbers', f'no number to change: {it["source"]} of {L["id"]} as the lesson has it')
-        need = {RT.base_code(c) for l in by[tr] for c in item_codes(l, g, uid) if on_grade(c, g) and lesson_candidates(l, uid)}
+        need = {RT.base_code(c) for l in by[tr] for x in lesson_candidates(l, uid) for c in problem_codes(l, x[1].label, g, uid) if on_grade(c, g)}
         for c in sorted({RT.base_code(c) for l in by[tr] for c in item_codes(l, g, uid) if on_grade(c, g)} - need):
-            if form == 'pre': add('WARN', name, 'coverage', f'{c}: its lessons have no problem that makes an assessment item (not tested)')
+            if form == 'pre': add('WARN', name, 'coverage', f'{c}: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)')
         got = {RT.base_code(c) for it in its for c in it['ccss']}
         miss = sorted(need - got)
         if miss: add('FAIL', f'{name} {form}', 'coverage', f'misses {", ".join(miss)} (taught by this version\'s lessons)')
