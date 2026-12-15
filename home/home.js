@@ -290,6 +290,21 @@
   };
 })();
 /* databundles:end */
+/* offline:start: keep pages working when the school network drops the connection; see sw.js at the site root */
+(function () {
+  'use strict';
+  try {
+    if (typeof navigator === 'undefined' || !('serviceWorker' in navigator) || !window.isSecureContext) return;
+    if (window.__awsajSW || /[?&]nosw\b/.test(location.search)) return;
+    window.__awsajSW = true;
+    var s = document.currentScript && document.currentScript.src;
+    var m = s && s.match(/^(.*\/)(?:lessons\/player\/player|home\/home|lessons\/paper\/paper)\.js(?:[?#].*)?$/);
+    if (!m) return;
+    var go = function () { navigator.serviceWorker.register(m[1] + 'sw.js', { scope: m[1] }).catch(function () {}); };
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+  } catch (e) {}
+})();
+/* offline:end */
 /* The home app's class setup, Today and This week (Tim, 4 Dec, "Simplify" 1, 4, 5 and 10; handoff/SPED_ELL_DECISIONS.md).
    Loaded by index.html before the app. It only defines things; they are used when the app renders, so the app's globals
    (React, PAC, GRADES, maGradePlan, customLesson, trkCurrentWeek, MaIc, MA_B, MA_PRI) are read at render time.
