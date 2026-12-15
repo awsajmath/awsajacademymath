@@ -346,3 +346,4 @@
 .ll-dbar .mono{font-size:13px;font-weight:700;opacity:.8}.ll-dbar small{font-size:15px;opacity:.85}
 .ll-dbar .ll-chev,.ll-dh .ll-chev{margin-left:auto;font-size:17px;font-weight:700;white-space:nowrap}
 .ll-dh{cursor:pointer;position:relative}.ll-dh .ll-chev{position:absolute;right:18px;top:14px}
+.ll-wk .rail .ll-date{display:block;font-weight:700;color:var(--ink-2);margin:3px 0 2px}
