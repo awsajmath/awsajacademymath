@@ -921,7 +921,17 @@ function MaHwBtn({ path }) {
   const [src, setSrc] = React.useState(undefined);
   React.useEffect(() => { let on = true; maHw().then(hw => { if (on) setSrc(hw[String(path).replace(/\/$/, "").split("/").pop()] || ""); }); return () => { on = false; }; }, [path]);
   if (!src) return React.createElement("span", { className: "ll-b ll-off", "data-hw-lesson": path, "aria-disabled": "true", title: src === undefined ? "Checking for homework" : "Homework: coming" }, React.createElement(MaIc, { n: "sheet", s: 18 }), src === undefined ? "HW" : "HW · coming");
-  return React.createElement("a", { className: "ll-b", href: "lessons/paper/?src=" + encodeURIComponent(src), target: "_blank", rel: "noreferrer", "data-hw-lesson": path, title: "Homework: this lesson's homework paper, in the player" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "HW");
+  // Tim 15 Dec: HW opens the printable paper (Print or Save as PDF), not the player
+  return React.createElement("a", { className: "ll-b", href: "lessons/paper/?src=" + encodeURIComponent(src) + "&print=sheet.html", target: "_blank", rel: "noreferrer", "data-hw-lesson": path, title: "Homework: this lesson's homework paper, ready to print or save as PDF" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "HW");
+}
+// Extra Practice (Tim 15 Dec): the lesson's extra.pdf (home/xp_index.json lists the lessons that have one)
+let MA_XP = null;
+function maXp() { if (!MA_XP) MA_XP = fetch("home/xp_index.json").then(r => (r.ok ? r.json() : {})).then(d => new Set(d.xp || [])).catch(() => new Set()); return MA_XP; }
+function MaXpBtn({ path }) {
+  const sl = String(path).replace(/\/$/, "").split("/").pop(), [on, setOn] = React.useState(undefined);
+  React.useEffect(() => { let ok = true; maXp().then(x => { if (ok) setOn(x.has(sl)); }); return () => { ok = false; }; }, [sl]);
+  if (!on) return React.createElement("span", { className: "ll-b ll-off", "data-xp-lesson": path, "aria-disabled": "true", title: on === undefined ? "Checking for Extra Practice" : "Extra Practice: coming" }, React.createElement(MaIc, { n: "sheet", s: 18 }), on === undefined ? "Extra Practice" : "Extra Practice · coming");
+  return React.createElement("a", { className: "ll-b", href: String(path).replace(/\/?$/, "/") + "extra.pdf", target: "_blank", rel: "noreferrer", "data-xp-lesson": path, title: "Extra Practice: more problems for this lesson (PDF)" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Extra Practice");
 }
 // ---- the at-a-glance pop-up (Tim, 5 Dec, SPED_ELL_DECISIONS "Interactive at-a-glance strips"): what a square, unit bar,
 // other lesson box or assessment marker stands for. Opens on a tap or click only (no hover), one at a time (any other pop-up
@@ -1017,7 +1027,7 @@ function MaGradeLessons({ grade }) {
   // ---- one lesson's buttons (the row and the at-a-glance pop-up share them, so the links are the same); only: the keys to keep
   const clOf = st => (typeof customLesson === "function" ? customLesson(st.g || grade.id, st.n, u.kind ? (st.b == null ? undefined : st.b) : b, st.s, st.wk) : null);
   const rowBtns = (cl, only) => MA_ROW_BTNS.filter(x => !only || only.includes(x[0])).map(([k, label, icon, href, title, pri]) => (k === "sheet" && !cl.sheet) ? null : k === "hw"
-    ? h(MaHwBtn, { key: k, path: cl.path })
+    ? h(React.Fragment, { key: k }, h(MaHwBtn, { path: cl.path }), h(MaXpBtn, { path: cl.path }))
     : h("a", { key: k, className: "ll-b" + (pri ? " pri" : ""), href: href(cl), target: "_blank", rel: "noreferrer", ["data-" + (k === "group" ? "group-view" : k + "-lesson")]: cl.path, title }, h(MaIc, { n: icon, s: 18 }), label));
   // ---- one lesson
   const row = (r, j) => { const st = r.st, cl = clOf(st);
