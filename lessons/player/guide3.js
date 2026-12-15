@@ -331,7 +331,8 @@
   const EARLY = /^(PK|PK4|K|G1|G2)$/i.test(String((window.LESSON || {}).grade || ''));
   // the defaults match what showed before: Best tools, the ELL and Tier 2-3 lines (Supports); PK4 to G2 Concrete/visual
   const DEF = { best: true, ell: true, tier2: true, cv: EARLY };
-  const showOn = k => { const v = LS.get(SHOW_K + k, null); return v === 'on' ? true : v === 'off' ? false : !!DEF[k]; };
+  // Best tools is always in the Guide, at its top (Tim 14 Dec: "it should always stay at the top of the guide"): no switch
+  const showOn = k => { if (k === 'best') return true; const v = LS.get(SHOW_K + k, null); return v === 'on' ? true : v === 'off' ? false : !!DEF[k]; };
   // the old settings (awsajPlayer:guidePins, awsajPlayer:npSwitch, awsajPlayer:cvGuide) move into the new ones, once
   (function migrate() {
     if (LS.get(MIG_K, null)) return;
@@ -480,7 +481,7 @@
     const s = document.createElement('div'); s.className = `g3sec g3sec-${k} g3c-${SEC(k)[2]}`; s.dataset.sec = k;
     const g = GRP.find(x => x[0] === SEC(k)[2]);
     s.innerHTML = `<div class="g3sech"><span class="g3secn" role="heading" aria-level="4">${up && k !== 'best' ? '<i class="g3dot2" aria-hidden="true"></i>' : ''}${esc(SEC(k)[1])}</span>` +
-      (up && k !== 'best' ? `<span class="g3gtag">${esc(g[1])}</span>` : '') + swHtml(k, up) + '</div><div class="g3secb"></div>';
+      (up && k !== 'best' ? `<span class="g3gtag">${esc(g[1])}</span>` : '') + (k === 'best' ? '' : swHtml(k, up)) + '</div><div class="g3secb"></div>';
     return s;
   }
   // put a section's items in its body; false when it has nothing to show
@@ -774,18 +775,11 @@
       if (b.type === 'checkbox') b.checked = on; else { b.setAttribute('aria-checked', on); b.classList.toggle('on', on); } });
   }
   function injectSettings() {
-    const ap = document.querySelector('#apSet .cols > div');
-    if (ap && !document.querySelector('#apSet [data-g3sec]')) {
-      const sec = document.createElement('div'); sec.className = 'sec g3set';
-      sec.innerHTML = '<h4>Guide: Always show</h4><p class="g3seth">Teach it always shows everything. Best tools: on, at the top of the Guide; off, under More tools. Saved on this device.</p>' +
-        SECS.filter(s => s[0] === 'best').map(([k, n]) => `<div class="ap-sw-row"><span><b>${esc(n)}</b></span><button type="button" class="ap-tg" role="switch" data-g3sec="${k}"${k === 'np' ? ' data-g3np' : k === 'cv' ? ' data-g3cv' : ''} aria-checked="false" aria-label="Always show ${esc(n)} in the Guide"></button></div>`).join('');
-      sec.querySelectorAll('[data-g3sec]').forEach(b => b.onclick = e => { e.stopPropagation(); setShow(b.dataset.g3sec, !showOn(b.dataset.g3sec)); });
-      ap.appendChild(sec);
-    }
+    // A+ Settings: no Guide switches left (Teach it always shows everything; Best tools always at the top, Tim 14 Dec)
     const dm = document.getElementById('dockMenu');
     if (dm && !dm.querySelector('[data-g3sec]')) {
       dm.insertAdjacentHTML('beforeend', '<div class="dmg">Guide, always show:</div>' +
-        SECS.map(([k, n]) => `<label class="dmz"><input type="checkbox" data-g3sec="${k}"${k === 'np' ? ' data-g3np' : k === 'cv' ? ' data-g3cv' : ''}> ${esc(n)}</label>`).join(''));
+        SECS.filter(([k]) => k !== 'best').map(([k, n]) => `<label class="dmz"><input type="checkbox" data-g3sec="${k}"${k === 'np' ? ' data-g3np' : k === 'cv' ? ' data-g3cv' : ''}> ${esc(n)}</label>`).join(''));
       dm.querySelectorAll('[data-g3sec]').forEach(i => i.onchange = e => setShow(i.dataset.g3sec, e.target.checked));
     }
     syncSettings();
