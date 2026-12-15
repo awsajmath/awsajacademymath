@@ -975,6 +975,9 @@ function MaGradeLessons({ grade }) {
   React.useEffect(() => { const f = () => setPace(maGet("awsajAssess:pace", "Standard")); window.addEventListener("awsaj-class", f); return () => window.removeEventListener("awsaj-class", f); }, []);
   const asA = maUseAssess();
   const [sup, setSup] = React.useState(() => window.__maSup || null);
+  // folding (Tim 15 Dec, design B): the open domain can close; each unit's lessons can fold away
+  const [shut, setShut] = React.useState(false), [fold, setFold] = React.useState({});
+  React.useEffect(() => { setShut(false); }, [sel, grade.id]);
   React.useEffect(() => { if (!sup) maSup().then(d => { window.__maSup = d; setSup(d); }); }, []);
   // the at-a-glance pop-up: {k: "l" (lesson j) | "u" (unit id) | "a" (assessment kind of unit id), src: what was tapped, at: its element}
   const [gp, setGp] = React.useState(null);
@@ -1066,7 +1069,8 @@ function MaGradeLessons({ grade }) {
     }
     return h("div", { key: "ub" + id, className: "ll-ub" + uc(id), "data-ucolor": UCOL[id], "data-unit-card": id, "data-unit-start": starts ? "1" : "0" },
       h("div", { className: "k" }, k2, h("span", { style: { marginLeft: "auto" }, dangerouslySetInnerHTML: { __html: c.html } })),
-      h("h2", null, h("span", null, "Unit: "), UNm(id)), ...body); };
+      h("h2", null, h("span", null, "Unit: "), UNm(id),
+        h("button", { type: "button", className: "ll-fold", "data-unit-fold": id, "aria-expanded": !fold[id], onClick: () => setFold(f => Object.assign({}, f, { [id]: !f[id] })) }, fold[id] ? "\u25B8 Open the lessons" : "\u25BE Close the lessons")), ...body); };
   const stopCard = id => { const c = ckOf(id), post = A ? A.prePostSteps(c.L, "Unit")[1].html : "";
     return h("div", { key: "ue" + id, className: "ll-ue" + uc(id), "data-ucolor": UCOL[id], "data-unit-stop": id, dangerouslySetInnerHTML: { __html: '<div class="as-strip">' + maStep(3, "stop", "Last day · STOP", "End of Unit: " + UNm(id) + ". Unit post-assessment", post) + "</div>" } }); };
   const goesOn = id => { const I = plan.unitInfo[id]; return h("div", { key: "go" + id, className: "ll-note" + uc(id), "data-unit-goes-on": id }, "Unit: " + UNm(id) + " goes on in " + maBlockName(plan.blocks[I.end.b]) + ". Its post-assessment is on its last day there, " + I.end.wk + "."); };
@@ -1076,9 +1080,10 @@ function MaGradeLessons({ grade }) {
     let W = weeks[weeks.length - 1]; if (!W || W.wk !== r.wk) { W = { wk: r.wk, items: [], n: 0, notes: [] }; weeks.push(W); }
     const unitHere = !r.other && r.id && u.kind !== "enrich";
     if (unitHere && unitRows(r.id)[0] === r) { W.items.push(unitCard(r.id)); W.notes.push("Unit " + (B.main.indexOf(r.id) + 1) + (plan.unitInfo[r.id].first.b === b ? " begins" : " continues")); }
-    W.items.push(row(r, j)); W.n++;
+    const folded = !r.other && r.id && fold[r.id];
+    if (!folded) W.items.push(row(r, j)); W.n++;
     const I = r.id && u.kind !== "enrich" ? plan.unitInfo[r.id] : null;
-    if (I && I.end.b === b && I.end.j === j) { W.items.push(stopCard(r.id)); if (!r.other) W.notes.push("Unit " + (B.main.indexOf(r.id) + 1) + " ends"); }
+    if (I && I.end.b === b && I.end.j === j) { if (!fold[r.id]) W.items.push(stopCard(r.id)); if (!r.other) W.notes.push("Unit " + (B.main.indexOf(r.id) + 1) + " ends"); }
     else if (unitHere && I && I.end.b !== b) { const ur = unitRows(r.id); if (ur[ur.length - 1] === r) W.items.push(goesOn(r.id)); }
   });
   // ---- at a glance (Tim, 13 Dec: B2 progress bar; mockups handoff L8 domainglance): one bar per unit, Pre and Post are its
@@ -1186,10 +1191,15 @@ function MaGradeLessons({ grade }) {
         kind === "strand" && !(UN[id] || {}).strand_slug ? null : h(MaGiveBox, { k: gKey(kind, id), v: pv }),
         kind !== "ccss" ? h("button", { type: "button", className: "gl-go", "data-glance-to-unit": id, onClick: () => go({ k: "u", id, src: "b" + id }, '[data-glance-unit="' + id + '"]') }, "The whole unit: its lessons and assessments") : null); }
     return null; };
-  const timeline = h("div", { className: "ll-tl" }, weeks.map(W => h("section", { key: W.wk, className: "ll-wk" + (W.wk === wkNow ? " now" : ""), "data-week-block": W.wk },
+  const timeline = h("div", { className: "ll-tl" }, weeks.filter(W => W.items.length).map(W => h("section", { key: W.wk, className: "ll-wk" + (W.wk === wkNow ? " now" : ""), "data-week-block": W.wk },
     h("div", { className: "rail" }, h("b", { className: "mono" }, W.wk), h("small", null, (W.wk === wkNow ? "This week · " : "") + plural(W.n, "lesson"), W.notes.length > 1 ? [h("br", { key: "br" }), W.notes.join(", ")] : null)),
     h("div", { className: "ll-items" }, ...W.items))));
   const enrich = u.kind === "enrich", hasUnits = !enrich && !!asA;
+  // a closed domain: one bar in its tile color; tapping it opens that domain
+  const domBar = (c, x) => { const P = plan.blocks[c], k = x.kind === "enrich" ? "E" : x.dom;
+    return h("button", { key: "db" + c, type: "button", className: "ll-dbar", "data-domain-closed": c, style: { background: MA_TILE_COL[k] || "#E9E2D3" }, onClick: () => { choose(c); setTimeout(() => { const t = document.getElementById("maLessonList"); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }, 60); } },
+      h("span", { className: "ll-ti", dangerouslySetInnerHTML: { __html: maTileIcon(k) } }), h("span", { className: "mono" }, code(c, x)), h("b", null, x.n),
+      h("small", null, x.a + " to " + x.z + (x.kind === "enrich" ? "" : " · " + plural((P.main || []).length, "unit")) + " · " + plural(P.rows.length, "lesson")), h("span", { className: "ll-chev" }, "\u25B8 Open")); };
   return h("div", { id: "maUnits", className: "ll", "data-grade-lessons": grade.id },
     h("nav", { className: "ll-doms ll-tiles", "aria-label": "Domains" }, units.map(([c, x]) => { const P = plan.blocks[c], col = MA_TILE_COL[x.kind === "enrich" ? "E" : x.dom] || "#E9E2D3";
       const us = x.kind === "enrich" ? [] : (P.main || []).map(id => { const I = plan.unitInfo[id], ws = P.rows.filter(r => !r.other && r.id === id).map(r => r.wk); return { id, ws }; }).filter(o => o.ws.length);
@@ -1202,20 +1212,25 @@ function MaGradeLessons({ grade }) {
           h("span", { className: "ll-code mono" }, code(c, x)), h("b", { className: "nm" }, x.n),
           h("span", { className: "ll-tw" }, x.a + " to " + x.z + " · " + plural(P.rows.length, "lesson"))),
         us.length ? h("ul", null, us.map(o => h("li", { key: o.id }, h("button", { type: "button", className: nowU(o) ? "now" : "", "data-tile-unit": o.id, onClick: pick(o.id) }, h("span", null, UNm(o.id)), h("small", { className: "mono" }, wr(o.ws)))))) : null); })),
+    h("div", { className: "ll-oc" }, h("span", { className: "mono" }, "Domains"), h("button", { type: "button", "data-fold-all": "open", onClick: () => { setShut(false); setFold({}); } }, "\u25BE Open all units"),
+      h("button", { type: "button", "data-fold-all": "close", onClick: () => setFold(Object.fromEntries(B.main.map(id => [id, true]))) }, "\u25B8 Close all units")),
+    units.filter(([c]) => plan.blocks[c].bi < B.bi).map(([c, x]) => domBar(c, x)),
     h("div", { id: "maLessonList", style: { display: "grid", gap: 14, minWidth: 0 } },
-      h("header", { className: "ll-dh", "data-domain-bar": u.dom || "", style: { background: MA_TILE_COL[u.kind === "enrich" ? "E" : u.dom] || grade.tint || "var(--yellow)" } },
+      h("header", { className: "ll-dh", onClick: e => { if (!e.target.closest("a,.ll-strandchip")) setShut(v => !v); }, "aria-expanded": !shut, role: "button", tabIndex: 0, "data-domain-bar": u.dom || "", style: { background: MA_TILE_COL[u.kind === "enrich" ? "E" : u.dom] || grade.tint || "var(--yellow)" } },
         h("div", { className: "k" }, kicker), h("h1", null, u.n),
         h("span", { className: "s", "data-block-summary": b }, wkRange(rows) + (hasUnits ? " · " + plural(B.main.length, "unit") : "") + " · " + plural(N, "lesson")),
+        h("span", { className: "ll-chev" }, shut ? "\u25B8 Open" : "\u25BE Close"),
         strands.length && hasUnits ? h("span", { className: "ll-strands" }, strands.map(sl => h("span", { key: sl, className: "ll-strandchip", "data-strand-chip": sl, style: { background: maSC(sl)[0], color: maSC(sl)[1] } }, strandLabel(sl)))) : null),
-      enrich ? null : h("div", null,
+      shut ? null : enrich ? null : h("div", null,
         h("div", { className: "ll-pace", role: "tablist", "aria-label": "Pacing", "data-pace": pace }, ["Standard", "Priority", "Essential"].map(v => h("button", { key: v, type: "button", role: "tab", "data-pace-btn": v, "aria-selected": pace === v, onClick: () => setP(v) },
           v, h("i", null, " pacing"), " ", h("span", { "data-pace-count": v }, "· " + plural(maGradePlan(pg, v.toLowerCase(), LU, UN).blocks[b].rows.length, "lesson"))))),
         h("p", { className: "ll-help" }, "Pacing: pick the path for this class or group. Standard has every lesson; Priority and Essential are shorter paths for students who need more time. All three finish the domain together.")),
-      !asA ? h("p", { className: "ll-help" }, "Loading the lessons…") : N ? h(React.Fragment, null, timeline, glancePop()) : h("p", { className: "ll-help" }, "No lessons in this domain on this pacing."),
-      !enrich && asA && !ex && (u.part === 2 || exIn) ? h("p", { className: "ll-help", "data-block-note": b }, u.part === 2 ? "This block finishes " + ((DOMAINS[u.dom] || {}).name || "the domain") + ". Its CCSS assessment comes at the end of " + (exIn ? maBlockName(exIn) : "the domain") + "; the unit post-assessment checks these lessons." :
+      shut ? null : !asA ? h("p", { className: "ll-help" }, "Loading the lessons…") : N ? h(React.Fragment, null, timeline, glancePop()) : h("p", { className: "ll-help" }, "No lessons in this domain on this pacing."),
+      !shut && !enrich && asA && !ex && (u.part === 2 || exIn) ? h("p", { className: "ll-help", "data-block-note": b }, u.part === 2 ? "This block finishes " + ((DOMAINS[u.dom] || {}).name || "the domain") + ". Its CCSS assessment comes at the end of " + (exIn ? maBlockName(exIn) : "the domain") + "; the unit post-assessment checks these lessons." :
         "No CCSS assessment at the end of this block. " + ((DOMAINS[u.dom] || {}).name || "The domain") + " finishes in " + maBlockName(exIn) + " (" + exIn.u.a + " to " + exIn.u.z + "); its CCSS assessment comes at the end of that block. The unit post-assessments check these lessons.") :
-      !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b, dangerouslySetInnerHTML: { __html: "■ STOP: " + (nextB ? "before " + maBlockName(nextB) + ", give" : "at the end of this domain, give") + " the CCSS assessment for this domain." +
+      !shut && !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b, dangerouslySetInnerHTML: { __html: "■ STOP: " + (nextB ? "before " + maBlockName(nextB) + ", give" : "at the end of this domain, give") + " the CCSS assessment for this domain." +
         (exHref && A ? '<span class="as-btns">' + A.ccssBtn(exHref, "CCSS assessment: " + (ex.exam.n || "")) + "</span>" : "") } }) : null),
+    units.filter(([c]) => plan.blocks[c].bi > B.bi).map(([c, x]) => domBar(c, x)),
     // the Intervention stream lives only on the Intervention pathway (Tim, 30 Nov)
     h(MaGroupPlanner, { key: "gp" + grade.id, grade: grade.id }));
 }
