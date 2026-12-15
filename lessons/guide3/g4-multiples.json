@@ -30,10 +30,10 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we find multiples of a number.",
+   "say": "Last lesson we learned to use degrees to measure turns, and today we find multiples of a number.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to choose an efficient way to divide, such as splitting the divisor into two steps.",
+    "right": "We learned to use degrees to measure turns.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },
