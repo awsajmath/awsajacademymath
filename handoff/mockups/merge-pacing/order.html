@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset=utf-8><link rel=stylesheet href="../../mockup-kit/site.css"><script src="common.js"></script><script src="extra.js"></script><script src="domhead.js"></script><script src="v4.js"></script></head><body class=aw><div id=r></div><script>
+document.head.insertAdjacentHTML('beforeend',CSS+XCSS+DCSS+V4CSS+`<style>.band{color:var(--tone)}.tile b{font-size:18px}.exn{font:600 11.5px var(--f-mono);opacity:.8}</style>`);
+const GR={K:['K','Kindergarten','#F6C96A','#1A1614','g1'],G1:['1','Grade 1','#E86A5C','#FFF7F3','g2'],G2:['2','Grade 2','#9AB88B','#0F1C10','g3'],G3:['3','Grade 3','#7A9AC2','#F3F7FB','g4'],G4:['4','Grade 4','#C291B8','#FBF5FA','g5'],G5:['5','Grade 5','#8B7FC0','#F5F3FB','g6']};
+const ST={NBT:['dots','#7A9AC2'],OA:['times','#8B7FC0'],NF:['bars','#F6C96A'],MD:['ruler','#9AB88B'],G:['shape','#E86A5C'],CC:['star','#F2C8A0'],E:['chart','#7FBFB4']};
+const NOW=14,p2=n=>'W'+String(n).padStart(2,'0'),rng=(a,b)=>a===b?p2(a):p2(a)+'-'+p2(b);
+const g=new URLSearchParams(location.search).get('g')||'G3';
+fetch('order-data.json').then(r=>r.json()).then(all=>{const G=GR[g],ds=all[g];
+ const tot=ds.reduce((s,d)=>s+d.l,0);let i=0;
+ const DM=ds.map(d=>{const lw=d.u.reduce((m,u)=>Math.max(m,u[2]),0),fw=Math.min(...d.u.map(u=>u[1]));
+  const now=d.k!=='E'&&fw<=NOW&&NOW<=lw;return {c:d.k==='E'?'E':'D'+(++i),n:d.n,i:ST[d.k][0],col:ST[d.k][1],now,
+  w:p2(fw)+' to '+p2(lw),l:d.l,ex:d.ex&&d.ex>lw+1?d.ex:null,u:d.u.map(u=>[u[0],rng(u[1],u[2]),now&&u[1]<=NOW&&NOW<=u[2]])};});
+ DOM4.length=0;DOM4.push(...DM);
+ let h=`<div class="top"><span class="logo">A</span><b style="font-size:19px">Awsaj Math</b><span class="pill dk">My Teaching</span><span class="gl">Grades</span>${['PK4','K','1','2','3','4','5'].map((x,j)=>`<span class="gr g${j}${x===G[0]?' on':''}">${x}</span>`).join('')}</div>
+<div class="band" style="background:${G[2]};--tone:${G[3]}"><div class="big">${G[0]}</div><div><div style="font:600 30px var(--f-body)">${G[1]}</div><div style="opacity:.85">Lessons this year = ${tot}</div></div>
+<div class="tabs"><span class="on" style="border-color:${G[3]}">Lessons</span><span>Overview</span><span>Standards</span><span>Units</span><span>Assessments</span></div></div><div class=wrap>`;
+ h+=tiles().replace(/<\/b><span class=st>([^<]*)<\/span>/g,'</b><span class=st>$1</span>');
+ h=h.replace(/(<span class=st>[^<]*<\/span>)/g,(m,a,off)=>a);
+ h+=DM.map(d=>sh(d)).join('');
+ r.innerHTML=h+'</div>';
+ // exam note on tiles where the domain assessment is in a later week
+ document.querySelectorAll('.tile').forEach((t,k)=>{const d=DM[k];if(d.ex)t.querySelector('.st').insertAdjacentHTML('afterend',`<span class=exn>★ Domain assessment in ${p2(d.ex)}${g==='G3'?', after the times tables':''}</span>`);});
+ document.title='done';});
+</script></body></html>
