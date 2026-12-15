@@ -332,3 +332,8 @@
 .ll-tile li button:hover{box-shadow:inset 0 0 0 2px rgba(26,22,20,.35)}
 .ll-tile li button.now{background:#FFE27A;border-color:#1A1614;box-shadow:inset 0 0 0 1px #1A1614}
 .ll-tile li small{font-size:11.5px;font-weight:600;opacity:.75;white-space:nowrap}
+/* support lessons at the end of a lesson row (Tim 15 Dec): one per lower grade, down to PK */
+.ll-sup{display:inline-flex;align-items:center;gap:4px;padding-left:10px;border-left:2px solid var(--line)}
+.ll-sup small{font:700 10.5px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-right:2px}
+.ll-sup .ll-sc{width:34px;height:40px;border-radius:8px;display:grid;place-items:center;font-weight:800;font-size:16px;text-decoration:none;border:1px solid rgba(26,22,20,.18)}
+.ll-sup .ll-sc:hover,.ll-sup .ll-sc:focus-visible{outline:3px solid #1A1614;outline-offset:1px}
